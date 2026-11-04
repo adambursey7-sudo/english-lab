@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useMemo, useState } from 'react';
 import type { Ejercicio, Item, Respuestas } from '../banco/tipos';
 import { NOMBRES_EXAMEN, TIPOS_EVALUABLES, etiquetaParte } from '../banco/tipos';
 import { ChecklistWriting, ConsejosParte } from '../componentes/ConsejosParte';
@@ -10,6 +10,10 @@ import { TextoHuecos } from '../componentes/TextoHuecos';
 import { EntradaVerdaderoFalso } from '../componentes/VerdaderoFalso';
 import { comunesDe, cuentaPalabras, letra } from '../motor/corregir';
 import { guardarEntrega } from '../motor/entregas';
+import { Diccionario } from '../componentes/Diccionario';
+import { InsigniaVez } from '../componentes/InsigniaVez';
+import { intentosDe, leerHistorial, semaforo } from '../motor/historial';
+import { perfilActivo } from '../motor/perfiles';
 
 interface Props {
   ejercicio: Ejercicio;
@@ -24,6 +28,10 @@ interface Props {
 }
 
 export function PantallaEjercicio({ ejercicio, posicion, respuestas, onCambia, onSiguiente, onSalir, inicio, onInicio }: Props) {
+  // Cuántas veces ha hecho ya este ejercicio (solo con cuenta): el fondo cambia de verde a amarillo y a rojo.
+  const intentos = useMemo(() => (perfilActivo() ? intentosDe(leerHistorial(), ejercicio.id) : []), [ejercicio.id]);
+  const vez = intentos.length + 1;
+  const conCuenta = perfilActivo() !== undefined;
   const [activo, setActivo] = useState<number | null>(null);
   const [confirmarSalida, setConfirmarSalida] = useState(false);
   // Con «elige 1 de 3» o «3 de 5», las tareas abiertas: las que ya tengan texto o las que se elijan, hasta `elegir`.
@@ -49,7 +57,7 @@ export function PantallaEjercicio({ ejercicio, posicion, respuestas, onCambia, o
   };
 
   return (
-    <div className="app">
+    <div className={`app${conCuenta ? ` fondo-vez fondo-${semaforo(vez)}` : ''}`}>
       <header className={`cabecera aula compacta tono-${ejercicio.destreza}`}>
         <div className="cabecera-dentro">
           <div style={{ minWidth: 0 }}>
@@ -67,6 +75,7 @@ export function PantallaEjercicio({ ejercicio, posicion, respuestas, onCambia, o
       </header>
 
       <main className="contenido">
+        {conCuenta && <InsigniaVez vez={vez} previos={intentos} />}
         <p className="instrucciones">{ejercicio.instrucciones}</p>
 
         {ejercicio.audio && <Reproductor key={ejercicio.id} audio={ejercicio.audio} />}
@@ -189,6 +198,7 @@ export function PantallaEjercicio({ ejercicio, posicion, respuestas, onCambia, o
           )}
         </div>
       </main>
+      <Diccionario />
     </div>
   );
 }

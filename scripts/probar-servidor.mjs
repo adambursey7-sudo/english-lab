@@ -15,7 +15,7 @@ const perfiles = join(dir, 'perfiles.ts');
 writeFileSync(perfiles, `export const PERFILES = [\n  { id: 'ana', nombre: 'Ana', examen: 'c1', pin: '${huella('ana', '1234')}' },\n  { id: 'luis', nombre: 'Luis', examen: 'pau', pin: '${huella('luis', '4321')}' },\n];\n`);
 const datos = join(dir, 'datos');
 
-const proc = spawn(process.execPath, ['servidor/servidor.mjs'], { env: { ...process.env, PUERTO: String(PUERTO), ENTREGAS_DIR: datos, PERFILES_TS: perfiles }, stdio: ['ignore', 'pipe', 'pipe'] });
+const proc = spawn(process.execPath, ['servidor/servidor.mjs'], { env: { ...process.env, DICCIONARIO_PRUEBA: '1', PUERTO: String(PUERTO), ENTREGAS_DIR: datos, PERFILES_TS: perfiles }, stdio: ['ignore', 'pipe', 'pipe'] });
 let registro = '';
 proc.stdout.on('data', (d) => (registro += d));
 proc.stderr.on('data', (d) => (registro += d));
@@ -116,6 +116,27 @@ for (let i = 0; i < 10; i++) gc.push((await fetch(`${base}/api/admin/entregas`, 
 // (el «Panel sin clave» de arriba ya contó como el primer fallo)
 prueba('Clave mala: siempre 401 (no hay bloqueo que se pueda provocar desde fuera)', gc.every((c) => c === 401), gc.join(','));
 prueba('Tras muchas claves malas, la buena de Adam sigue entrando', (await fetch(`${base}/api/admin/entregas`, { headers: adam() })).status === 200);
+
+// --- Diccionario (sin llamar a Claude: DICCIONARIO_PRUEBA=1) ---
+const dic = (cuerpo, h = json()) => post('/api/diccionario', typeof cuerpo === 'string' ? cuerpo : JSON.stringify(cuerpo), h);
+prueba('Diccionario sin PIN: 401', (await dic({ palabra: 'run' }, { 'Content-Type': 'application/json' })).status === 401);
+prueba('Diccionario con PIN malo: 401', (await dic({ palabra: 'run' }, json(alumno('ana', '0000')))).status === 401);
+const d1 = await dic({ palabra: 'Reluctant', contexto: 'She was {{3}} reluctant to leave.' });
+const f1 = await d1.json();
+prueba('Diccionario: ficha con palabra y traducción', d1.status === 200 && f1.ficha?.palabra === 'reluctant' && f1.ficha?.traduccion !== '' && f1.cache === false, JSON.stringify(f1).slice(0, 120));
+const d2 = await (await dic({ palabra: 'Reluctant', contexto: 'She was {{3}} reluctant to leave.' })).json();
+prueba('Diccionario: la misma consulta sale de la caché', d2.cache === true);
+prueba('Diccionario: palabra vacía o sin letras: 400', (await dic({ palabra: '' })).status === 400 && (await dic({ palabra: '1234 !!' })).status === 400);
+prueba('Diccionario: más de tres palabras: 400', (await dic({ palabra: 'one two three four' })).status === 400);
+prueba('Diccionario: cuerpo no JSON o lista: 400', (await dic('hola')).status === 400 && (await dic('[1]')).status === 400);
+prueba('Diccionario: cuerpo enorme: 413', (await dic({ palabra: 'run', contexto: 'x'.repeat(9000) })).status === 413);
+prueba('Diccionario: nombre con ../ no sale de la carpeta', await (async () => {
+  const r = await dic({ palabra: '../../etc/passwd' });
+  return r.status === 200 && !existsSync(join(datos, 'etc'));
+})());
+const codigosDic = [];
+for (let i = 0; i < 45; i++) codigosDic.push((await dic({ palabra: `palabra${String.fromCharCode(97 + (i % 26))}${String.fromCharCode(97 + Math.floor(i / 26))}` })).status);
+prueba('Diccionario: a las 40 consultas por hora, 429', codigosDic.includes(429) && codigosDic.slice(0, 20).every((c) => c === 200), codigosDic.join(',').slice(-60));
 
 // --- Clave en registros ---
 prueba('La clave de Adam no sale en los registros del servidor', !registro.includes(CLAVE), registro.includes('Error') ? 'hay errores en el registro' : '');

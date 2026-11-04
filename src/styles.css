@@ -607,3 +607,58 @@ button:focus-visible, [role='button']:focus-visible { outline: 2px solid var(--t
 .retomar b { font-family: var(--display); font-size: 19px; }
 .retomar .silencio { font-size: 13.5px; }
 .retomar-botones { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 4px; }
+
+/* Semáforo de intentos (loop diccionario/historial, 4/11/2026): el fondo del ejercicio dice cuántas veces lo has hecho.
+   Primera vez verde, segunda amarillo, tercera y siguientes rojo. */
+:root {
+  --vez-verde: #e3f0d6; --vez-verde-fuerte: #4e7a2e;
+  --vez-amarillo: #fbefc2; --vez-amarillo-fuerte: #8a6a00;
+  --vez-rojo: #f8dcd3; --vez-rojo-fuerte: #b4472b;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --vez-verde: #1f2d17; --vez-verde-fuerte: #9cc879;
+    --vez-amarillo: #3a3114; --vez-amarillo-fuerte: #e8c75a;
+    --vez-rojo: #3a2118; --vez-rojo-fuerte: #ec8c6c;
+  }
+}
+.fondo-vez.fondo-verde { background: var(--vez-verde); }
+.fondo-vez.fondo-amarillo { background: var(--vez-amarillo); }
+.fondo-vez.fondo-rojo { background: var(--vez-rojo); }
+.insignia-vez { display: inline-flex; gap: 4px; align-items: baseline; justify-self: start; padding: 4px 12px; border-radius: 999px; font-size: 13.5px; border: 1.5px solid currentColor; background: var(--paper2); }
+.insignia-vez.vez-verde { color: var(--vez-verde-fuerte); }
+.insignia-vez.vez-amarillo { color: var(--vez-amarillo-fuerte); }
+.insignia-vez.vez-rojo { color: var(--vez-rojo-fuerte); }
+.aviso-revision { padding: 8px 12px; border-radius: var(--radio); background: var(--marker); color: var(--marker-ink); font-size: 14px; }
+.tarjeta.vez-verde { border-left: 6px solid var(--vez-verde-fuerte); }
+.tarjeta.vez-amarillo { border-left: 6px solid var(--vez-amarillo-fuerte); }
+.tarjeta.vez-rojo { border-left: 6px solid var(--vez-rojo-fuerte); }
+.tarjeta.ejercicio-hecho { grid-template-columns: 1fr auto; }
+.tarjeta.ejercicio-hecho .recordatorio { grid-column: 1 / -1; grid-row: 3; font-size: 13.5px; font-weight: 600; }
+.tarjeta.ejercicio-hecho .acciones-ejercicio { grid-column: 1 / -1; grid-row: 4; display: flex; gap: 8px; flex-wrap: wrap; }
+.codigo { font-family: var(--mono); font-size: .9em; letter-spacing: .02em; }
+.buscar-codigo { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.buscar-codigo input { flex: 1 1 140px; min-width: 0; padding: 8px 10px; border: 1.5px solid var(--line); border-radius: var(--radio); background: var(--paper2); }
+.buscar-codigo .aviso { flex-basis: 100%; font-size: 13px; color: var(--pen); }
+.ficha-veces { display: inline-block; margin-left: 6px; padding: 1px 8px; border-radius: 999px; font-size: 12px; font-weight: 700; border: 1.5px solid currentColor; }
+.ficha-veces.vez-verde { color: var(--vez-verde-fuerte); } .ficha-veces.vez-amarillo { color: var(--vez-amarillo-fuerte); } .ficha-veces.vez-rojo { color: var(--vez-rojo-fuerte); }
+
+/* Diccionario en contexto: botón flotante, panel y «Mis palabras». */
+.diccionario-boton { position: fixed; right: max(12px, env(safe-area-inset-right, 0px)); bottom: calc(92px + env(safe-area-inset-bottom, 0px)); z-index: 30; display: inline-flex; gap: 6px; align-items: center; padding: 10px 14px; border-radius: 999px; border: 1.5px solid var(--ink); background: var(--paper2); color: var(--ink); font-weight: 600; font-size: 14px; box-shadow: 0 3px 10px rgba(0,0,0,.25); }
+.diccionario-boton.con-palabra { background: var(--marker); color: var(--marker-ink); }
+.diccionario-velo { position: fixed; inset: 0; z-index: 40; background: rgba(0,0,0,.45); display: flex; align-items: flex-end; justify-content: center; }
+.diccionario-panel { width: 100%; max-width: 680px; max-height: 82vh; overflow: auto; display: grid; gap: 12px; align-content: start; padding: 16px max(16px, env(safe-area-inset-left, 0px)) calc(20px + env(safe-area-inset-bottom, 0px)); background: var(--paper); border-radius: 16px 16px 0 0; border-top: 3px solid var(--tono-reading-use); }
+.diccionario-cabeza { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.diccionario-forma { display: flex; gap: 8px; }
+.diccionario-forma input { flex: 1; min-width: 0; padding: 10px 12px; border: 1.5px solid var(--line); border-radius: var(--radio); background: var(--paper2); font-size: 16px; }
+.diccionario-frase { font-size: 14px; color: var(--ink2); font-style: italic; }
+.diccionario-aviso { padding: 8px 12px; border-radius: var(--radio); background: var(--pen-soft); color: var(--pen); font-size: 14px; }
+.ficha-palabra { display: grid; gap: 8px; padding: 12px 14px; border-radius: var(--radio); background: var(--paper2); border-left: 5px solid var(--tono-reading-use); }
+.ficha-palabra-titulo { display: flex; gap: 8px; align-items: baseline; }
+.ficha-palabra-titulo b { font-family: var(--display); font-size: 22px; }
+.ficha-palabra-titulo small { color: var(--ink2); }
+.ficha-palabra .traduccion { font-size: 18px; font-weight: 600; color: var(--tono-reading-use); }
+.ficha-palabra .ojo { font-size: 14px; padding: 6px 10px; border-radius: 8px; background: var(--marker); color: var(--marker-ink); }
+.palabra-guardada { grid-template-columns: 1fr; }
+.palabra-guardada b, .palabra-guardada small, .palabra-guardada .acciones-ejercicio, .palabra-guardada .palabra-ficha { grid-column: 1; grid-row: auto; }
+.palabra-guardada .acciones-ejercicio { display: flex; gap: 8px; flex-wrap: wrap; }

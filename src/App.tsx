@@ -26,7 +26,7 @@ type Estado =
   | { pantalla: 'inicio' }
   | { pantalla: 'resultados' }
   | { pantalla: 'ejercicio'; lista: Ejercicio[]; i: number; respuestas: Record<string, Respuestas>; inicios: Record<string, number> }
-  | { pantalla: 'resultado'; lista: Ejercicio[]; respuestas: Record<string, Respuestas>; /** Ya apuntado y con el pop-up visto (se vuelve de Consejos). */ visto?: boolean }
+  | { pantalla: 'resultado'; lista: Ejercicio[]; respuestas: Record<string, Respuestas>; /** Ya apuntado y con el pop-up visto (se vuelve de Consejos). */ visto?: boolean; /** Revisión de un intento guardado: de cuándo era. */ revision?: string }
   | { pantalla: 'consejos'; destreza?: Destreza; parte?: number; atras: Estado };
 
 /** Rutas por hash que viven fuera del flujo normal: el cuadernillo imprimible y la página de audio del QR. */
@@ -165,7 +165,7 @@ export function App() {
 
   if (estado.pantalla === 'resultados') {
     if (!perfil) return null;
-    return <MisResultados perfil={perfil} onInicio={() => setEstado({ pantalla: 'inicio' })} onEmpezar={empezar} />;
+    return <MisResultados perfil={perfil} onInicio={() => setEstado({ pantalla: 'inicio' })} onEmpezar={empezar} onRevisar={(ejercicio, r) => setEstado({ pantalla: 'resultado', lista: [ejercicio], respuestas: { [ejercicio.id]: r.respuestas ?? {} }, visto: true, revision: new Date(r.fecha).toLocaleDateString('es-ES', { day: 'numeric', month: 'long' }) })} />;
   }
 
   if (estado.pantalla === 'ejercicio') {
@@ -209,6 +209,7 @@ export function App() {
       onInicio={() => setEstado({ pantalla: 'inicio' })}
       onConsejos={(destreza, parte) => setEstado({ pantalla: 'consejos', destreza, parte, atras: { ...estado, visto: true } })}
       visto={estado.visto}
+      revision={estado.revision}
       onEmpezar={(lista) => (lista.length > 0 ? empezar(lista) : setEstado({ pantalla: 'inicio' }))}
     />
   );

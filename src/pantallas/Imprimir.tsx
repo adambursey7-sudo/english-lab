@@ -4,6 +4,7 @@ import { useLicencia } from '../motor/useLicencia';
 import { ES_PRODUCTO } from '../marca';
 import { Fragment } from 'react';
 import type { Ejercicio, Item, ItemHablar, ItemRedaccion } from '../banco/tipos';
+import { codigoExamen } from '../motor/codigos';
 import { NOMBRES_EXAMEN, TIPOS_EVALUABLES, etiquetaParte, type Examen } from '../banco/tipos';
 import { QR } from '../componentes/QR';
 import { TextoHuecos } from '../componentes/TextoHuecos';
@@ -63,7 +64,7 @@ function Barra({ examen, numero, modo }: Props) {
   return (
     <nav className="barra-pdf no-imprimir" aria-label="Opciones del cuadernillo">
       <a className="btn sec chico" href="#/">‹ Volver a la app</a>
-      <span className="barra-titulo">{NOMBRES_EXAMEN[examen]} · Examen {numero} · {modo === 'clave' ? 'Clave de respuestas' : 'Cuadernillo'}</span>
+      <span className="barra-titulo">{NOMBRES_EXAMEN[examen]} · Examen {numero} ({codigoExamen(examen, numero)}) · {modo === 'clave' ? 'Clave de respuestas' : 'Cuadernillo'}</span>
       <a className="btn sec chico" href={modo === 'clave' ? `#/imprimir/${examen}/${numero}` : `#/imprimir/${examen}/${numero}/clave`}>
         {modo === 'clave' ? 'Ver el cuadernillo' : 'Ver la clave'}
       </a>
@@ -83,7 +84,7 @@ export function CuadernilloAlumno({ c }: { c: Cuadernillo }) {
       <section className="portada">
         <Marca />
         <h1>{c.titulo}</h1>
-        <div className="portada-numero">{c.etiqueta ?? `Examen ${c.numero}`}</div>
+        <div className="portada-numero">{c.etiqueta ?? `Examen ${c.numero} · ${codigoExamen(c.examen, c.numero)}`}</div>
         <table className="tabla papeles">
           <thead>
             <tr><th>Paper</th><th>Parts</th><th>Questions</th><th>Time</th></tr>
@@ -385,7 +386,7 @@ function HojaRespuestas({ c }: { c: Cuadernillo }) {
     <section className="papel hoja-respuestas">
       <header className="papel-cabecera">
         <div className="papel-nombre">Answer sheet</div>
-        <h2>{c.titulo} · {c.etiqueta ?? `Examen ${c.numero}`}</h2>
+        <h2>{c.titulo} · {c.etiqueta ?? `Examen ${c.numero} · ${codigoExamen(c.examen, c.numero)}`}</h2>
         <div className="papel-datos">Write one answer per box. For multiple-choice questions, write the letter.</div>
       </header>
       <div className="firma"><div><span>Name</span><span className="linea" /></div></div>
@@ -419,7 +420,7 @@ export function ClaveProfe({ c }: { c: Cuadernillo }) {
       <section className="portada clave-portada">
         <Marca />
         <h1>Answer key</h1>
-        <div className="portada-numero">{c.titulo} · {c.etiqueta ?? `Examen ${c.numero}`}</div>
+        <div className="portada-numero">{c.titulo} · {c.etiqueta ?? `Examen ${c.numero} · ${codigoExamen(c.examen, c.numero)}`}</div>
         <p className="pequena">Respuestas, otras formas aceptadas y por qué; modelos de respuesta de las partes que corrige el profesor.</p>
       </section>
       {c.papeles.map((p) => (
