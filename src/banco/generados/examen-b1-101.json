@@ -1,0 +1,1301 @@
+[
+ {
+  "destreza": "reading-use",
+  "parte": 1,
+  "titulo": "Short messages",
+  "instrucciones": "Read the five short texts. For each text, choose the correct answer: A, B or C.",
+  "secciones": [
+   {
+    "letra": "A",
+    "titulo": "Note on the fridge",
+    "texto": "Hi everyone! I am at work until six today. Please do three things before I get back. Tom, wash the dishes and put them away. Lucy, tidy the living room. Dad, start the dinner. We can watch a film together if everything is ready. Mum"
+   },
+   {
+    "letra": "B",
+    "titulo": "Text message",
+    "texto": "Sorry, Jake, I can't come to the park this morning. My grandma is coming at twelve and I have to clean my room first. Dad says I can't leave until it's tidy. Maybe I can meet you at three if she goes home early. I'll text you again at two. Ben"
+   },
+   {
+    "letra": "C",
+    "titulo": "Notice in the library",
+    "texto": "Saturday Garden Morning. Neighbours are welcome to help us clean the small garden behind the library on Saturday, from nine to eleven. We will bring gloves and bags. Please wear old clothes and bring your own water. Everyone who comes will get a free sandwich. Call Mrs Gray if you cannot find us."
+   },
+   {
+    "letra": "D",
+    "titulo": "Email",
+    "texto": "Hi Mia, thanks for offering to help with the shopping on Saturday. But could you look after Max for an hour instead? He wants to play football in the yard, but he must not be there alone. I'll do the shopping myself and I'll be back by eleven. Love, Anna"
+   },
+   {
+    "letra": "E",
+    "titulo": "Notice in a building",
+    "texto": "Dear neighbours, the lift will not work this Saturday because of repairs. If you need help with heavy bags on the stairs, please knock on Mr Lopez's door in flat 4. He has kindly offered to help between ten and one. Please do not leave bikes on the stairs. Thank you."
+   }
+  ],
+  "items": [
+   {
+    "n": 1,
+    "tipo": "opciones",
+    "pregunta": "Text A: What is the writer asking the family to do?",
+    "opciones": [
+     "Cook dinner for everyone before six",
+     "Finish some jobs before Mum comes home",
+     "Watch a film while Mum is at work"
+    ],
+    "correcta": 1,
+    "explicacion": "Mamá pide tres tareas (platos, salón, cena) antes de que ella vuelva. La película es solo para después, y solo el padre empieza la cena, no toda la familia."
+   },
+   {
+    "n": 2,
+    "tipo": "opciones",
+    "pregunta": "Text B: Why can't Ben go to the park now?",
+    "opciones": [
+     "He must tidy his room before a visit",
+     "His grandma wants to go there with him",
+     "His dad has asked him to cook lunch"
+    ],
+    "correcta": 0,
+    "explicacion": "Ben debe limpiar su cuarto antes de que llegue su abuela a las doce. La abuela viene a casa, no va al parque, y nadie menciona cocinar."
+   },
+   {
+    "n": 3,
+    "tipo": "opciones",
+    "pregunta": "Text C: What should people bring to the garden?",
+    "opciones": [
+     "Gloves for the work",
+     "A sandwich for lunch",
+     "Water to drink"
+    ],
+    "correcta": 2,
+    "explicacion": "El aviso dice que traigan su propia agua. Los guantes y las bolsas los ponen los organizadores, y el bocadillo lo dan ellos."
+   },
+   {
+    "n": 4,
+    "tipo": "opciones",
+    "pregunta": "Text D: What does Anna ask Mia to do?",
+    "opciones": [
+     "Go to the shop with her",
+     "Stay with Max while she is out",
+     "Take Max to a football match"
+    ],
+    "correcta": 1,
+    "explicacion": "Anna hará la compra sola y pide a Mia que cuide de Max una hora. Mia no va de compras ni lleva a Max a ningún partido."
+   },
+   {
+    "n": 5,
+    "tipo": "opciones",
+    "pregunta": "Text E: What can people do on Saturday?",
+    "opciones": [
+     "Leave their bikes near the stairs",
+     "Phone Mr Lopez to mend the lift",
+     "Ask a neighbour for help with bags"
+    ],
+    "correcta": 2,
+    "explicacion": "El señor Lopez ofrece ayudar con las bolsas pesadas. Las bicis no se pueden dejar en las escaleras y él no arregla el ascensor."
+   }
+  ],
+  "examen": "b1",
+  "nombreParte": "Short messages",
+  "minutos": 5,
+  "examenNumero": 101,
+  "id": "g-b1-reading-1-x1"
+ },
+ {
+  "destreza": "reading-use",
+  "parte": 2,
+  "titulo": "Matching people and texts",
+  "instrucciones": "Read the descriptions of five people and the eight texts about Saturday help at home. Choose the text (A–H) that is best for each person. There are three extra texts that you do not need.",
+  "secciones": [
+   {
+    "letra": "A",
+    "titulo": "Tidy Timer",
+    "texto": "Tidy Timer is a free phone app for families who find cleaning boring. You choose a room, press start, and everyone works hard for fifteen minutes. When the music stops, the room is done! The app gives each person points, and the winner chooses the film on Saturday night. Many parents say their children now clean without any arguments."
+   },
+   {
+    "letra": "B",
+    "titulo": "The Repair Corner",
+    "texto": "Do you have a broken lamp, a torn bag or a chair that shakes? Do not throw it away! On the first Saturday of each month, our helpers show you how to mend things yourself. Bring your problem and a little patience. We have all the tools, and the lesson is free. Last month, one man even saved his old radio."
+   },
+   {
+    "letra": "C",
+    "titulo": "Cook Together Club",
+    "texto": "Every Saturday at ten, young people between twelve and sixteen meet in our kitchen to learn how to make simple family meals. No experience is needed, because we start with the basics, such as boiling eggs and cutting vegetables safely. At one o'clock you eat what you cooked, and you take the recipe home to try again."
+   },
+   {
+    "letra": "D",
+    "titulo": "Balcony Gardeners",
+    "texto": "Living in a flat does not mean you cannot grow food. Our Saturday workshop for parents and small children shows you how to plant tomatoes and herbs in pots. We give you the seeds, the soil and a simple guide with pictures. Children enjoy watching the plants get bigger each week, and you will soon have fresh leaves for your salad."
+   },
+   {
+    "letra": "E",
+    "titulo": "Fresh and Folded",
+    "texto": "Too tired to wash clothes after a long week? Fresh and Folded collects your dirty clothes from your door on Saturday morning and brings them back clean, dry and folded before dinner. You just put them in our blue bag. The price depends on the weight, and the first bag costs half price. Spend your weekend resting instead of washing."
+   },
+   {
+    "letra": "F",
+    "titulo": "Helping Hands",
+    "texto": "Helping Hands is looking for young people to give two hours on Saturday morning to older people who live alone in our area. You might carry shopping bags, change a light bulb or just have a chat over tea. We find a person near your home and give you a card, so everyone feels safe. No special skills are needed."
+   },
+   {
+    "letra": "G",
+    "titulo": "Door-to-Door Shop",
+    "texto": "Order your weekly food on our website and choose a Saturday time between eight and twelve. Our driver brings every bag to your front door, even if you live on the fifth floor with no lift. It costs three euros for orders over thirty. This is perfect for people who have no car and find heavy bags difficult."
+   },
+   {
+    "letra": "H",
+    "titulo": "Saturday Swap Shop",
+    "texto": "Bring clean clothes, books or toys you no longer use to the Saturday Swap Shop at the town hall. For each thing you leave, you get a ticket, and you can use your tickets to take home something new. Nothing costs money. Last time, more than two hundred people came, and many left with a bag full of treasures."
+   }
+  ],
+  "opcionesComunes": [
+   "Tidy Timer (phone app)",
+   "The Repair Corner",
+   "Cook Together Club",
+   "Balcony Gardeners",
+   "Fresh and Folded (laundry)",
+   "Helping Hands",
+   "Door-to-Door Shop",
+   "Saturday Swap Shop"
+  ],
+  "items": [
+   {
+    "n": 1,
+    "tipo": "emparejar",
+    "pregunta": "Carlos is fifteen. He wants to spend his Saturday mornings doing something useful for older people near his home.",
+    "correcta": 5,
+    "explicacion": "Helping Hands busca jóvenes que dediquen las mañanas del sábado a ayudar a mayores. Door-to-Door Shop es un servicio de pago, no una forma de ayudar."
+   },
+   {
+    "n": 2,
+    "tipo": "emparejar",
+    "pregunta": "Mrs Ortega works six days a week. She wants someone else to wash her family's clothes so that she can rest on Saturday.",
+    "correcta": 4,
+    "explicacion": "Fresh and Folded recoge la ropa sucia el sábado y la devuelve limpia, así ella descansa. Tidy Timer solo organiza la limpieza de la propia familia."
+   },
+   {
+    "n": 3,
+    "tipo": "emparejar",
+    "pregunta": "Sara lives in a flat with no garden. She would like her small son to see how plants grow.",
+    "correcta": 3,
+    "explicacion": "Balcony Gardeners enseña a niños y padres a plantar en macetas en un piso, y los niños ven crecer las plantas. Ningún otro texto trata de plantas."
+   },
+   {
+    "n": 4,
+    "tipo": "emparejar",
+    "pregunta": "Mr Diaz has a broken chair and an old radio. He does not want to buy new ones and would like to learn to mend them.",
+    "correcta": 1,
+    "explicacion": "The Repair Corner enseña a arreglar objetos rotos gratis. Saturday Swap Shop cambia cosas, pero no enseña a repararlas."
+   },
+   {
+    "n": 5,
+    "tipo": "emparejar",
+    "pregunta": "Paula is thirteen and has never cooked anything. She wants to make a real lunch for her family.",
+    "correcta": 2,
+    "explicacion": "Cook Together Club es para jóvenes de 12 a 16 años sin experiencia, y comen lo que cocinan a la una. Los demás textos no hablan de cocinar."
+   }
+  ],
+  "examen": "b1",
+  "nombreParte": "Matching people and texts",
+  "minutos": 10,
+  "examenNumero": 101,
+  "id": "g-b1-reading-2-x1"
+ },
+ {
+  "destreza": "reading-use",
+  "parte": 3,
+  "titulo": "A longer text",
+  "instrucciones": "Read the blog post and choose the correct answer (A, B, C or D) for each question.",
+  "texto": "For years, I thought Saturday was the best day of the week because I did not have to do anything. I slept until eleven, ate cereal in front of the television and played games on my phone. My mother worked at the hospital on Saturdays, and my father drove a taxi, so nobody told me to help. Then, last spring, everything changed.\n\nOne Friday evening, my mother came home with a sore back. The doctor said she must rest for two weeks. My father could not stay at home because he needed the money, so on Saturday morning I woke up to a silent house. My little sister Elena was hungry, the kitchen was full of dirty plates, and there was no bread.\n\nI was angry at first. Why should I do all this on my only free day? But Elena looked at me with big eyes, so I made some toast and started to wash the dishes. Then I went to the shop, hung out the washing and helped Mum to the sofa with a blanket. By three o'clock I was so tired that I fell asleep next to the cat.\n\nWhat surprised me was my mother's face when she woke me up with a cup of tea. She smiled and said I was the best medicine she could have. Since then, I do the same jobs every Saturday, even though she is better now. I still sleep late, but only until nine. My friends sometimes laugh at me, but I don't mind. I have learned that a clean kitchen makes me feel good, and that being useful is better than being bored.",
+  "items": [
+   {
+    "n": 1,
+    "tipo": "opciones",
+    "pregunta": "Why did nobody ask the writer to help at home before last spring?",
+    "opciones": [
+     "Their parents thought Saturday jobs were unfair",
+     "Both parents were out working on that day",
+     "Elena already did all the housework",
+     "The family paid someone to clean the house"
+    ],
+    "correcta": 1,
+    "explicacion": "El texto dice que la madre trabajaba en el hospital y el padre conducía un taxi los sábados. Las otras opciones no aparecen en el texto."
+   },
+   {
+    "n": 2,
+    "tipo": "opciones",
+    "pregunta": "What happened one Friday evening?",
+    "opciones": [
+     "The writer's mother came home with a bad back",
+     "The writer's father lost his job as a driver",
+     "Elena had to go to the hospital",
+     "The doctor asked the writer to stay at home"
+    ],
+    "correcta": 0,
+    "explicacion": "La madre llegó con dolor de espalda y el médico le dijo que descansara. El padre sigue trabajando, Elena solo tenía hambre y el médico no habla con el autor."
+   },
+   {
+    "n": 3,
+    "tipo": "opciones",
+    "pregunta": "How did the writer feel at the start of that Saturday?",
+    "opciones": [
+     "Worried about what the doctor said",
+     "Pleased to be able to help the family",
+     "Sorry for sleeping so late in the morning",
+     "Unhappy about losing a free day"
+    ],
+    "correcta": 3,
+    "explicacion": "Dice que estaba enfadado y se pregunta por qué debe hacerlo en su único día libre. No estaba contento, ni se disculpa por dormir, ni se preocupa por el médico."
+   },
+   {
+    "n": 4,
+    "tipo": "opciones",
+    "pregunta": "What surprised the writer?",
+    "opciones": [
+     "How quickly Elena learned to cook",
+     "How much the shop was charging for bread",
+     "How happy the help made the writer's mother",
+     "How friendly the writer's friends were"
+    ],
+    "correcta": 2,
+    "explicacion": "Le sorprendió la cara de su madre, que sonrió y dijo que era la mejor medicina. Los amigos se ríen de él, y no se habla de cocinar ni de precios."
+   },
+   {
+    "n": 5,
+    "tipo": "opciones",
+    "pregunta": "What is the writer's attitude to Saturday jobs now?",
+    "opciones": [
+     "They are boring but someone has to do them",
+     "They make the writer feel useful and happy",
+     "They should be shared with friends",
+     "They are too hard for a young person"
+    ],
+    "correcta": 1,
+    "explicacion": "El autor sigue haciendo las tareas aunque su madre ya está mejor, y dice que ser útil es mejor que aburrirse. No las ve aburridas ni demasiado difíciles."
+   }
+  ],
+  "examen": "b1",
+  "nombreParte": "A longer text",
+  "minutos": 10,
+  "examenNumero": 101,
+  "id": "g-b1-reading-3-x1"
+ },
+ {
+  "destreza": "reading-use",
+  "parte": 4,
+  "titulo": "My month with a blue bottle",
+  "instrucciones": "Five sentences have been removed from the text. Choose from the sentences A–F the one which fits each gap. There is one extra sentence that you do not need.",
+  "texto": "Last spring I realised I was tired all the time. I worked long hours at a computer, and by four o'clock my head hurt. My sister told me to try something simple: drink more water. I laughed at first, but then I decided to give it a try for a month.\n\n{{1}} I used to have two cups of coffee before breakfast and nothing else until lunch. So I bought a big blue bottle and put it on my desk where I could always see it.\n\nThe first week was not easy. {{2}} I also had to go to the bathroom every hour, which was annoying. However, I kept going, and by the second week my body had got used to it.\n\nTo remember, I made a few small rules. {{3}} Then I drank another one before each meal. My phone also sent me a message every two hours, and I felt a bit silly, but it worked.\n\nBy the end of the month, I felt different. {{4}} My skin looked better, and I did not need so much coffee in the afternoon. My sister was right, of course!\n\n{{5}} Some days I forget, and that is fine. The important thing is to keep trying. Now I always carry my blue bottle, and my friends say it is part of me.",
+  "opcionesComunes": [
+   "The first rule was to drink a big glass of water as soon as I got up.",
+   "I could not finish the bottle, and often I forgot to drink at all.",
+   "The truth was that I almost never drank water during the day.",
+   "My headaches had nearly gone, and I woke up with more energy.",
+   "I am not perfect, though, and I do not count every glass.",
+   "Many people think that they need eight glasses every single day."
+  ],
+  "items": [
+   {
+    "n": 1,
+    "tipo": "emparejar",
+    "correcta": 2,
+    "explicacion": "La frase C explica por qué necesitaba el cambio y enlaza con «I used to have two cups of coffee… and nothing else». A habla de una regla y B de la primera semana, que llegan después."
+   },
+   {
+    "n": 2,
+    "tipo": "emparejar",
+    "correcta": 1,
+    "explicacion": "B describe la dificultad de la primera semana y «I also had to go…» añade otro problema. D es un resultado positivo y no encaja con «was not easy»."
+   },
+   {
+    "n": 3,
+    "tipo": "emparejar",
+    "correcta": 0,
+    "explicacion": "A presenta la primera regla y «Then I drank another one» se refiere a otro vaso. Sin A, «another one» no tendría referencia."
+   },
+   {
+    "n": 4,
+    "tipo": "emparejar",
+    "correcta": 3,
+    "explicacion": "D explica cómo se sentía al final del mes y «My skin looked better» continúa la lista de mejoras. E no habla de resultados."
+   },
+   {
+    "n": 5,
+    "tipo": "emparejar",
+    "correcta": 4,
+    "explicacion": "E admite que no es perfecta y «Some days I forget» lo desarrolla. F es la frase sobrante: habla de lo que piensa la gente y no encaja con el tono personal."
+   }
+  ],
+  "examen": "b1",
+  "nombreParte": "Missing sentences",
+  "minutos": 8,
+  "examenNumero": 101,
+  "id": "g-b1-reading-4-x1"
+ },
+ {
+  "destreza": "reading-use",
+  "parte": 5,
+  "titulo": "New water machines",
+  "instrucciones": "Read the text and choose the correct word for each gap. Choose A, B, C or D.",
+  "texto": "Our school has just put new water machines in the corridors. Before that, many students {{1}} bring bottles from home, but they often left them on the bus. Now everyone can fill a bottle {{2}} paying anything. The headteacher says that water makes students feel {{3}} and helps them think more clearly. 'Last year some pupils felt tired after lunch,' she told us. 'I hope that will {{4}}.' In the first week, the machines were very popular, and there was a long queue at break time. Some students say the water tastes better {{5}} the tap water at home. Others are not sure. If the machines keep working, the school will put another one in the sports hall {{6}} the end of the year.",
+  "items": [
+   {
+    "n": 1,
+    "tipo": "opciones",
+    "opciones": [
+     "used to",
+     "use to",
+     "are used to",
+     "getting used to"
+    ],
+    "correcta": 0,
+    "explicacion": "«used to + infinitivo» expresa un hábito pasado. «Use to» no es correcto aquí y «are used to» o «getting used to» van seguidos de -ing, no de «bring»."
+   },
+   {
+    "n": 2,
+    "tipo": "opciones",
+    "opciones": [
+     "unless",
+     "although",
+     "without",
+     "instead"
+    ],
+    "correcta": 2,
+    "explicacion": "«without paying anything» significa «sin pagar nada». Las otras opciones no tienen sentido con «paying»."
+   },
+   {
+    "n": 3,
+    "tipo": "opciones",
+    "opciones": [
+     "wake",
+     "waking",
+     "woken",
+     "awake"
+    ],
+    "correcta": 3,
+    "explicacion": "«feel awake» es la expresión correcta (sentirse despierto). Las demás formas del verbo no funcionan como adjetivo después de «feel»."
+   },
+   {
+    "n": 4,
+    "tipo": "opciones",
+    "opciones": [
+     "go",
+     "change",
+     "turn",
+     "move"
+    ],
+    "correcta": 1,
+    "explicacion": "«I hope that will change» significa que espera que la situación cambie. Con «go», «turn» o «move» la frase no tiene sentido."
+   },
+   {
+    "n": 5,
+    "tipo": "opciones",
+    "opciones": [
+     "than",
+     "that",
+     "as",
+     "from"
+    ],
+    "correcta": 0,
+    "explicacion": "Después de un comparativo («better») se usa «than». «As» y «from» no se combinan con «better» en esta estructura."
+   },
+   {
+    "n": 6,
+    "tipo": "opciones",
+    "opciones": [
+     "until",
+     "during",
+     "by",
+     "since"
+    ],
+    "correcta": 2,
+    "explicacion": "«by the end of the year» significa «para finales de año». «Until» y «since» no encajan con un futuro, y «during» no se usa con «the end»."
+   }
+  ],
+  "examen": "b1",
+  "nombreParte": "Multiple-choice cloze",
+  "minutos": 6,
+  "examenNumero": 101,
+  "id": "g-b1-reading-5-x1"
+ },
+ {
+  "destreza": "reading-use",
+  "parte": 6,
+  "titulo": "A new rule at the office",
+  "instrucciones": "Read the text and think of the word which best fits each gap. Use only one word in each gap.",
+  "texto": "My office has a new rule. Every morning, we all have to fill {{1}} our bottles in the kitchen before the meeting starts. At first I thought the idea was silly, but now I have got used {{2}} it. Last week, I was working on a long report {{3}} I realised my mouth was dry. I had not drunk anything all morning! If I {{4}} more water, I would not feel so tired in the afternoons. My colleague Ben says I should keep a bottle on my desk so {{5}} I always see it. He drinks about two litres a day, and he is not tired at {{6}}.",
+  "items": [
+   {
+    "n": 1,
+    "tipo": "palabra",
+    "correctas": [
+     "up"
+    ],
+    "explicacion": "«fill up» es un phrasal verb que significa llenar del todo."
+   },
+   {
+    "n": 2,
+    "tipo": "palabra",
+    "correctas": [
+     "to"
+    ],
+    "explicacion": "«get used to + algo» significa acostumbrarse a algo; la preposición necesaria es «to»."
+   },
+   {
+    "n": 3,
+    "tipo": "palabra",
+    "correctas": [
+     "when",
+     "as"
+    ],
+    "explicacion": "«when» (o «as») une la acción larga en pasado continuo con el momento en que se dio cuenta."
+   },
+   {
+    "n": 4,
+    "tipo": "palabra",
+    "correctas": [
+     "drank"
+    ],
+    "explicacion": "Segundo condicional: «If + pasado simple, would + infinitivo». El verbo es «drank»."
+   },
+   {
+    "n": 5,
+    "tipo": "palabra",
+    "correctas": [
+     "that"
+    ],
+    "explicacion": "«so that» expresa finalidad (para que). Falta «that»."
+   },
+   {
+    "n": 6,
+    "tipo": "palabra",
+    "correctas": [
+     "all"
+    ],
+    "explicacion": "«not… at all» es una expresión fija que significa «en absoluto»."
+   }
+  ],
+  "examen": "b1",
+  "nombreParte": "Open cloze",
+  "minutos": 6,
+  "examenNumero": 101,
+  "id": "g-b1-reading-6-x1"
+ },
+ {
+  "destreza": "writing",
+  "parte": 1,
+  "titulo": "Reply to an email",
+  "instrucciones": "Read the email from your friend and the notes. Then write a reply of about 100 words. You must cover all four notes.",
+  "items": [
+   {
+    "n": 1,
+    "tipo": "redaccion",
+    "tipoTexto": "email",
+    "enunciado": "You have received this email from your friend Sam, who is starting at your school on Monday.\n\nHi Alex,\nGuess what? My family is moving to your town next month, and I start at your school on Monday! I'm a bit nervous about the first day because I don't know anybody. Could you meet me before the lessons? Also, I'm not sure what to bring with me. Write soon!\nSam\n\nWrite your email to Sam in about 100 words. In your email you must:\n- say yes and say where and when you can meet\n- suggest what Sam should bring\n- tell Sam about one teacher you like\n- ask Sam a question about his or her hobbies",
+    "minPalabras": 90,
+    "maxPalabras": 130,
+    "modelo": "Hi Sam,\n\nThat's great news! Of course I can meet you before lessons. Let's meet at the main gate at 8:15, because the doors open at 8:30. I'll wait for you there.\n\nDon't worry about what to bring. You need a pen, a notebook and a bottle of water. We have lunch at school, so you don't need to bring food. If you have sport on Monday, wear comfortable shoes.\n\nI think you'll like our English teacher, Mrs Hill. She is very funny and she never gives too much homework.\n\nBy the way, which hobbies do you have? We have a good music club, and I'm sure you will enjoy it.\n\nSee you on Monday!\nAlex",
+    "criterios": [
+     "Says yes and gives a place and a time to meet",
+     "Suggests at least two things to bring",
+     "Tells Sam about one teacher and says why",
+     "Asks a question about Sam's hobbies",
+     "Uses a friendly, informal style with a greeting and a closing",
+     "Writes about 100 words with correct basic grammar and linkers"
+    ],
+    "explicacion": "Debes cubrir los cuatro puntos de las notas con un tono informal y amistoso. Si falta algún punto o te alejas mucho de las 100 palabras, pierdes nota de contenido y de organización."
+   }
+  ],
+  "examen": "b1",
+  "nombreParte": "Reply to an email",
+  "minutos": 20,
+  "examenNumero": 101,
+  "id": "g-b1-writing-1-x1"
+ },
+ {
+  "destreza": "writing",
+  "parte": 2,
+  "titulo": "Article or story",
+  "instrucciones": "Choose ONE of the two tasks. Write about 100 words.",
+  "elegir": 1,
+  "items": [
+   {
+    "n": 1,
+    "tipo": "redaccion",
+    "tipoTexto": "article",
+    "enunciado": "You see this announcement in your school magazine.\n\nARTICLES WANTED: How to enjoy your first day at a new school\nWrite an article giving advice to students who are starting at a new school. Say what they should do and what they should not worry about.\n\nWrite your article in about 100 words.",
+    "minPalabras": 90,
+    "maxPalabras": 130,
+    "modelo": "How to Enjoy Your First Day\n\nStarting at a new school can be scary, but it doesn't have to be. First, arrive early so that you can find your classroom without hurrying. Second, smile and say hello to the people near you. Most students are happy to help someone new. Third, don't be afraid to ask questions if you get lost. Teachers know that everything is strange at the beginning. Finally, remember that nobody is perfect on the first day. When I started here last year, I forgot my books and went into the wrong room! Now it's a funny story, and I have many good friends.",
+    "criterios": [
+     "Has a title and a clear, interesting opening",
+     "Gives at least three pieces of advice",
+     "Mentions things not to worry about",
+     "Uses linkers such as first, second, finally or so that",
+     "Speaks directly to the reader in an engaging way",
+     "Writes about 100 words with correct basic grammar"
+    ],
+    "explicacion": "Un artículo necesita título, consejos claros y un tono que hable al lector. Organiza las ideas con conectores y no olvides decir de qué no deben preocuparse."
+   },
+   {
+    "n": 2,
+    "tipo": "redaccion",
+    "tipoTexto": "story",
+    "enunciado": "You have decided to enter a short story competition. Your story must begin with this sentence:\n\nWhen Mia opened the classroom door, everyone turned to look at her.\n\nWrite your story in about 100 words.",
+    "minPalabras": 90,
+    "maxPalabras": 130,
+    "modelo": "When Mia opened the classroom door, everyone turned to look at her. Her face went red, and she wanted to run away. Then a boy near the window waved and pointed at the empty chair next to him. \"I'm Leo,\" he whispered. \"Don't worry. The teacher is nice.\" Mia sat down and took out her pen, but she had left her notebook at home. Leo smiled and gave her some paper. By lunchtime they were laughing together, and Mia was sure that the rest of the day would be fine. At the end of the lesson she said, \"Thank you. See you tomorrow!\"",
+    "criterios": [
+     "Begins with the given sentence",
+     "Has a clear beginning, middle and end",
+     "Uses past tenses correctly (past simple and past continuous)",
+     "Includes feelings and some concrete detail",
+     "Uses time linkers such as then, when, by lunchtime",
+     "Writes about 100 words"
+    ],
+    "explicacion": "El relato debe empezar con la frase dada y contarse en pasado, con un orden claro de los hechos. Añade sentimientos y detalles para que se lea como una historia real."
+   }
+  ],
+  "examen": "b1",
+  "nombreParte": "Article or story",
+  "minutos": 20,
+  "examenNumero": 101,
+  "id": "g-b1-writing-2-x1"
+ },
+ {
+  "destreza": "listening",
+  "parte": 1,
+  "titulo": "Seven short extracts",
+  "instrucciones": "You will hear seven short extracts. For each question, choose the correct picture, A, B or C.",
+  "audio": {
+   "hablantes": [
+    {
+     "id": "A",
+     "descripcion": "Mum",
+     "voz": "en-GB-LibbyNeural"
+    },
+    {
+     "id": "B",
+     "descripcion": "Tom, a boy",
+     "voz": "en-GB-RyanNeural"
+    },
+    {
+     "id": "C",
+     "descripcion": "School receptionist",
+     "voz": "en-GB-SoniaNeural"
+    },
+    {
+     "id": "D",
+     "descripcion": "New girl",
+     "voz": "en-AU-NatashaNeural"
+    },
+    {
+     "id": "E",
+     "descripcion": "Boy at school",
+     "voz": "en-IE-ConnorNeural"
+    },
+    {
+     "id": "F",
+     "descripcion": "Girl at school",
+     "voz": "en-GB-MaisieNeural"
+    },
+    {
+     "id": "G",
+     "descripcion": "Teacher",
+     "voz": "en-GB-ThomasNeural"
+    },
+    {
+     "id": "H",
+     "descripcion": "Ella, a girl",
+     "voz": "en-US-AriaNeural"
+    }
+   ],
+   "guion": [
+    {
+     "quien": "A",
+     "texto": "Have you got everything for your first day, Tom, or do you want to check your bag again?"
+    },
+    {
+     "quien": "B",
+     "texto": "I put my pencil case and my lunch in my bag, but I forgot my calculator for maths."
+    },
+    {
+     "quien": "A",
+     "texto": "Don't worry, you can take mine, so put it in the front pocket of your bag."
+    },
+    {
+     "pausa": 2500
+    },
+    {
+     "quien": "D",
+     "texto": "Excuse me, I'm new here and I don't know where my classroom is."
+    },
+    {
+     "quien": "C",
+     "texto": "You're in Class 7B, so go up the stairs and turn left, next to the library. Don't go to the gym, because that's in the other direction."
+    },
+    {
+     "pausa": 2500
+    },
+    {
+     "quien": "E",
+     "texto": "Does school start at eight, because my brother told me to arrive early?"
+    },
+    {
+     "quien": "F",
+     "texto": "That's when the gates open, but lessons begin at a quarter to nine, so you have plenty of time to find your room."
+    },
+    {
+     "pausa": 2500
+    },
+    {
+     "quien": "D",
+     "texto": "My new school is far from home, so I can't walk there every day. At first I went by bus, but it was always late. Now my dad takes me in his car when he goes to work."
+    },
+    {
+     "pausa": 2500
+    },
+    {
+     "quien": "F",
+     "texto": "How was the canteen today? I heard the food there is really good."
+    },
+    {
+     "quien": "E",
+     "texto": "It was good, but they had no pasta, so I had a chicken sandwich and an apple. They had soup too, but I prefer sandwiches."
+    },
+    {
+     "pausa": 2500
+    },
+    {
+     "quien": "G",
+     "texto": "We have football, chess and drama clubs, so which one would you like to join?"
+    },
+    {
+     "quien": "H",
+     "texto": "I like football, but I'm not good at it, so I'd rather act. I love plays and I want to be on stage."
+    },
+    {
+     "pausa": 2500
+    },
+    {
+     "quien": "A",
+     "texto": "It's very cold today, Ella, so please take your hat with you when you leave."
+    },
+    {
+     "quien": "H",
+     "texto": "I don't like it, so I'll wear my scarf instead."
+    },
+    {
+     "quien": "A",
+     "texto": "And take your umbrella too, because the forecast says it will rain this afternoon."
+    },
+    {
+     "quien": "H",
+     "texto": "No, thanks, it's too big for my bag."
+    }
+   ],
+   "veces": 2,
+   "archivo": "audio/g-b1-listening-1-x1.mp3"
+  },
+  "items": [
+   {
+    "n": 1,
+    "tipo": "opciones",
+    "pregunta": "What does Tom need to borrow?",
+    "opciones": [
+     "A pencil case on a desk",
+     "A calculator next to a book",
+     "A lunch box on a table"
+    ],
+    "correcta": 1,
+    "explicacion": "Tom ya lleva el estuche y la comida, pero olvidó la calculadora y su madre le deja la suya. Las otras dos cosas ya están en su bolsa."
+   },
+   {
+    "n": 2,
+    "tipo": "opciones",
+    "pregunta": "Where is the new girl's classroom?",
+    "opciones": [
+     "A door next to the toilets",
+     "A door opposite the gym",
+     "A door next to the library"
+    ],
+    "correcta": 2,
+    "explicacion": "La recepcionista dice que hay que subir las escaleras y girar a la izquierda, junto a la biblioteca. El gimnasio está en la otra dirección y los baños no se mencionan."
+   },
+   {
+    "n": 3,
+    "tipo": "opciones",
+    "pregunta": "What time do the lessons begin?",
+    "opciones": [
+     "A clock showing a quarter to nine",
+     "A clock showing eight o'clock",
+     "A clock showing a quarter past eight"
+    ],
+    "correcta": 0,
+    "explicacion": "A las ocho solo se abren las puertas; las clases empiezan a las nueve menos cuarto. Las ocho y cuarto no se dicen."
+   },
+   {
+    "n": 4,
+    "tipo": "opciones",
+    "pregunta": "How does the girl go to school now?",
+    "opciones": [
+     "A girl riding a bike",
+     "A girl waiting at a bus stop",
+     "A girl getting into a car"
+    ],
+    "correcta": 2,
+    "explicacion": "Al principio iba en autobús, pero siempre llegaba tarde. Ahora su padre la lleva en coche. La bicicleta no se menciona."
+   },
+   {
+    "n": 5,
+    "tipo": "opciones",
+    "pregunta": "What did the boy have for lunch?",
+    "opciones": [
+     "A bowl of soup",
+     "A sandwich and an apple",
+     "A plate of pasta"
+    ],
+    "correcta": 1,
+    "explicacion": "No quedaba pasta, así que comió un bocadillo de pollo y una manzana. La sopa se menciona, pero él prefiere los bocadillos."
+   },
+   {
+    "n": 6,
+    "tipo": "opciones",
+    "pregunta": "Which club does the girl want to join?",
+    "opciones": [
+     "A girl acting on a stage",
+     "A girl kicking a ball",
+     "Two people playing chess"
+    ],
+    "correcta": 0,
+    "explicacion": "Le gusta el fútbol pero no se le da bien; prefiere actuar porque le encantan las obras de teatro, es decir, el club de teatro."
+   },
+   {
+    "n": 7,
+    "tipo": "opciones",
+    "pregunta": "What does Ella decide to take?",
+    "opciones": [
+     "A girl holding an umbrella",
+     "A girl wearing a hat",
+     "A girl wearing a scarf"
+    ],
+    "correcta": 2,
+    "explicacion": "Ella rechaza el gorro y el paraguas (es demasiado grande para su bolsa) y dice que se pondrá la bufanda."
+   }
+  ],
+  "examen": "b1",
+  "nombreParte": "Seven short extracts",
+  "minutos": 8,
+  "examenNumero": 101,
+  "id": "g-b1-listening-1-x1"
+ },
+ {
+  "destreza": "listening",
+  "parte": 2,
+  "titulo": "Six short conversations",
+  "instrucciones": "You will hear six short conversations. For each question, choose the correct answer, A, B or C.",
+  "audio": {
+   "hablantes": [
+    {
+     "id": "A",
+     "descripcion": "Nina, a girl",
+     "voz": "en-GB-SoniaNeural"
+    },
+    {
+     "id": "B",
+     "descripcion": "Her friend, a boy",
+     "voz": "en-GB-RyanNeural"
+    },
+    {
+     "id": "C",
+     "descripcion": "Jake, a boy",
+     "voz": "en-IE-ConnorNeural"
+    },
+    {
+     "id": "D",
+     "descripcion": "His friend, a girl",
+     "voz": "en-US-AriaNeural"
+    },
+    {
+     "id": "E",
+     "descripcion": "Student, a girl",
+     "voz": "en-AU-NatashaNeural"
+    },
+    {
+     "id": "F",
+     "descripcion": "Teacher, a man",
+     "voz": "en-GB-ThomasNeural"
+    },
+    {
+     "id": "G",
+     "descripcion": "Mother",
+     "voz": "en-GB-LibbyNeural"
+    },
+    {
+     "id": "H",
+     "descripcion": "Son",
+     "voz": "en-GB-MaisieNeural"
+    },
+    {
+     "id": "I",
+     "descripcion": "Girl",
+     "voz": "en-GB-LibbyNeural"
+    },
+    {
+     "id": "J",
+     "descripcion": "Boy",
+     "voz": "en-GB-RyanNeural"
+    },
+    {
+     "id": "K",
+     "descripcion": "Woman on the phone",
+     "voz": "en-GB-SoniaNeural"
+    },
+    {
+     "id": "L",
+     "descripcion": "Secretary",
+     "voz": "en-GB-ThomasNeural"
+    }
+   ],
+   "guion": [
+    {
+     "quien": "B",
+     "texto": "Are you ready for your first day at the new school tomorrow, Nina?"
+    },
+    {
+     "quien": "A",
+     "texto": "Not really, because I don't know anyone there and I'm afraid nobody will talk to me."
+    },
+    {
+     "quien": "B",
+     "texto": "Don't worry, you are friendly, so you will make new friends very quickly."
+    },
+    {
+     "quien": "A",
+     "texto": "I hope you are right, although I still feel a bit nervous."
+    },
+    {
+     "pausa": 2500
+    },
+    {
+     "quien": "C",
+     "texto": "Guess what? Mr Green has put me in the football team at my new school!"
+    },
+    {
+     "quien": "D",
+     "texto": "Already? You have only been there for one day, so that's amazing."
+    },
+    {
+     "quien": "C",
+     "texto": "He saw me play at break, and I scored two goals, so I can go to training on Friday."
+    },
+    {
+     "pausa": 2500
+    },
+    {
+     "quien": "E",
+     "texto": "Excuse me, I can't find my timetable, and I think I left it in the canteen."
+    },
+    {
+     "quien": "F",
+     "texto": "Don't worry, I have a copy here, and you have science now in Room 12."
+    },
+    {
+     "quien": "E",
+     "texto": "Thank you very much, but I'm afraid I'm already late for the lesson."
+    },
+    {
+     "pausa": 2500
+    },
+    {
+     "quien": "G",
+     "texto": "How was your history teacher today, and do you think you will enjoy the subject?"
+    },
+    {
+     "quien": "H",
+     "texto": "Mr Cole is quite strict, but his lessons are interesting because he tells great stories."
+    },
+    {
+     "quien": "G",
+     "texto": "So you like him, then?"
+    },
+    {
+     "quien": "H",
+     "texto": "Yes, I think he's one of the best teachers."
+    },
+    {
+     "pausa": 2500
+    },
+    {
+     "quien": "I",
+     "texto": "Do you want to eat in the canteen today, or shall we go somewhere else?"
+    },
+    {
+     "quien": "J",
+     "texto": "It's too crowded at the moment, so let's take our sandwiches to the garden."
+    },
+    {
+     "quien": "I",
+     "texto": "That's a good idea, because the weather is lovely, and I'll get my bag."
+    },
+    {
+     "pausa": 2500
+    },
+    {
+     "quien": "K",
+     "texto": "Hello, my son Jack starts on Monday, so could you tell me about the uniform?"
+    },
+    {
+     "quien": "L",
+     "texto": "Of course, students wear a blue jumper and black trousers from the shop on Park Road."
+    },
+    {
+     "quien": "K",
+     "texto": "Thank you, that is all I needed to know."
+    }
+   ],
+   "veces": 2,
+   "archivo": "audio/g-b1-listening-2-x1.mp3"
+  },
+  "items": [
+   {
+    "n": 1,
+    "tipo": "opciones",
+    "pregunta": "What is Nina worried about?",
+    "opciones": [
+     "Getting lost on the way",
+     "Making new friends",
+     "Being late for class"
+    ],
+    "correcta": 1,
+    "explicacion": "Nina dice que no conoce a nadie y teme que nadie hable con ella. No menciona perderse ni llegar tarde."
+   },
+   {
+    "n": 2,
+    "tipo": "opciones",
+    "pregunta": "Why is Jake happy?",
+    "opciones": [
+     "He got a good mark.",
+     "He changed classes.",
+     "He joined a team."
+    ],
+    "correcta": 2,
+    "explicacion": "El profesor lo ha puesto en el equipo de fútbol. No habla de notas ni de cambiar de clase."
+   },
+   {
+    "n": 3,
+    "tipo": "opciones",
+    "pregunta": "What is the girl's problem?",
+    "opciones": [
+     "She has lost her timetable.",
+     "She has forgotten her homework.",
+     "She is in the wrong room."
+    ],
+    "correcta": 0,
+    "explicacion": "No encuentra su horario y cree que lo dejó en la cantina. No habla de deberes ni de estar en el aula equivocada."
+   },
+   {
+    "n": 4,
+    "tipo": "opciones",
+    "pregunta": "What does the boy think of his history teacher?",
+    "opciones": [
+     "He is kind but boring.",
+     "He is strict but interesting.",
+     "He is funny but disorganised."
+    ],
+    "correcta": 1,
+    "explicacion": "Dice que es estricto pero que sus clases son interesantes porque cuenta buenas historias. Por eso no es aburrido ni desorganizado."
+   },
+   {
+    "n": 5,
+    "tipo": "opciones",
+    "pregunta": "What are the two friends going to do at lunchtime?",
+    "opciones": [
+     "Have lunch in the garden.",
+     "Eat in the canteen.",
+     "Do homework in the library."
+    ],
+    "correcta": 0,
+    "explicacion": "La cantina está demasiado llena y deciden llevar los bocadillos al jardín. La biblioteca no se menciona."
+   },
+   {
+    "n": 6,
+    "tipo": "opciones",
+    "pregunta": "Why is the woman phoning the school?",
+    "opciones": [
+     "To change the start date.",
+     "To book a school trip.",
+     "To get information about the uniform."
+    ],
+    "correcta": 2,
+    "explicacion": "La mujer pregunta por el uniforme de su hijo y la secretaria se lo explica. No pide cambiar fechas ni reservar excursiones."
+   }
+  ],
+  "examen": "b1",
+  "nombreParte": "Six short conversations",
+  "minutos": 8,
+  "examenNumero": 101,
+  "id": "g-b1-listening-2-x1"
+ },
+ {
+  "destreza": "listening",
+  "parte": 3,
+  "titulo": "Notes from a talk",
+  "instrucciones": "You will hear a coach talking to families at the start of the year. Complete the notes with ONE word or number for each gap.",
+  "texto": "Town swim team – start of the year\n- The youngest group trains on {{1}} evenings.\n- Come {{2}} minutes before the session starts.\n- The pool has only {{3}} lanes for one month.\n- Bring a swim hat and {{4}}.\n- A team shirt costs £{{5}}.\n- First race: a friendly day in {{6}}.",
+  "audio": {
+   "hablantes": [
+    {
+     "id": "A",
+     "descripcion": "Tom, the coach of the team",
+     "voz": "en-GB-RyanNeural"
+    }
+   ],
+   "guion": [
+    {
+     "quien": "A",
+     "texto": "Hello, everyone, and welcome to the first meeting of the year for our town swim team. My name is Tom, and I'm the coach. First, here is the news about training. The youngest group swims on Monday evenings, the middle group swims on Wednesdays, and the older group comes on Fridays. Each session starts at six and ends at half past seven. Please come ten minutes early, so that we can start on time."
+    },
+    {
+     "pausa": 800
+    },
+    {
+     "quien": "A",
+     "texto": "Next, I must tell you about the pool. For one month, it will have only six lanes, because workers are fixing the roof. This means each group can have just twenty children. Now, what should you bring? You need a swim hat and goggles, and a bottle of water is a good idea too, as it gets hot in the pool. You don't have to buy a team shirt, but many families like them. They cost twelve pounds."
+    },
+    {
+     "pausa": 800
+    },
+    {
+     "quien": "A",
+     "texto": "Finally, our first race is on the fourteenth of March in Oakfield. It's a friendly day, so it's great for new members. If you want to join, please tell Maria before the end of the month. Thank you for coming, and I hope you all have a great year."
+    }
+   ],
+   "veces": 2,
+   "archivo": "audio/g-b1-listening-3-x1.mp3"
+  },
+  "items": [
+   {
+    "n": 1,
+    "tipo": "palabra",
+    "correctas": [
+     "Monday",
+     "monday",
+     "Mondays"
+    ],
+    "pregunta": "The youngest group trains on ... evenings.",
+    "explicacion": "El entrenador dice que el grupo más joven nada los lunes (Monday). Miércoles y viernes son otros grupos."
+   },
+   {
+    "n": 2,
+    "tipo": "palabra",
+    "correctas": [
+     "ten",
+     "10"
+    ],
+    "pregunta": "Come ... minutes before the session starts.",
+    "explicacion": "Dice «come ten minutes early». No confundir con las seis o las siete y media, que son horas de la sesión."
+   },
+   {
+    "n": 3,
+    "tipo": "palabra",
+    "correctas": [
+     "six",
+     "6"
+    ],
+    "pregunta": "The pool has only ... lanes.",
+    "explicacion": "Se dice «only six lanes». Los veinte es el máximo de niños por grupo, no el número de calles."
+   },
+   {
+    "n": 4,
+    "tipo": "palabra",
+    "correctas": [
+     "goggles",
+     "googles"
+    ],
+    "pregunta": "Bring a swim hat and ...",
+    "explicacion": "Dice «you need a swim hat and goggles». La botella de agua solo es una buena idea, no algo necesario."
+   },
+   {
+    "n": 5,
+    "tipo": "palabra",
+    "correctas": [
+     "twelve",
+     "12"
+    ],
+    "pregunta": "A team shirt costs £...",
+    "explicacion": "Las camisetas cuestan «twelve pounds». El catorce (fourteenth) es la fecha de la carrera."
+   },
+   {
+    "n": 6,
+    "tipo": "palabra",
+    "correctas": [
+     "Oakfield",
+     "oakfield"
+    ],
+    "pregunta": "First race: a friendly day in ...",
+    "explicacion": "La primera carrera es el 14 de marzo en Oakfield. Maria es la persona a la que hay que avisar, no un lugar."
+   }
+  ],
+  "examen": "b1",
+  "nombreParte": "Notes from a talk",
+  "minutos": 6,
+  "examenNumero": 101,
+  "id": "g-b1-listening-3-x1"
+ },
+ {
+  "destreza": "listening",
+  "parte": 4,
+  "titulo": "An interview",
+  "instrucciones": "You will hear an interview with a teenage swimmer. For each question, choose the correct answer, A, B or C.",
+  "audio": {
+   "hablantes": [
+    {
+     "id": "A",
+     "descripcion": "Presenter of a local radio programme",
+     "voz": "en-GB-SoniaNeural"
+    },
+    {
+     "id": "B",
+     "descripcion": "Ben, captain of a young swimming team",
+     "voz": "en-IE-ConnorNeural"
+    }
+   ],
+   "guion": [
+    {
+     "quien": "A",
+     "texto": "Today I'm talking to Ben, captain of the Harbour Swimming Team. Ben, you train six times a week. Do you ever get tired of it?"
+    },
+    {
+     "quien": "B",
+     "texto": "Of course, sometimes. In winter it's hard to leave a warm bed at five in the morning. But I never regret it afterwards. I always feel more awake at school."
+    },
+    {
+     "quien": "A",
+     "texto": "Some people think swimming is a lonely sport, because you're alone in the water. Do you agree?"
+    },
+    {
+     "quien": "B",
+     "texto": "Not really. It looks that way, but the team is very important to me. We cheer for each other at every race, and the friends I've made here are my closest ones. Honestly, I'd find it much harder to train alone."
+    },
+    {
+     "pausa": 800
+    },
+    {
+     "quien": "A",
+     "texto": "What do you think about winning? Is it the main reason to compete?"
+    },
+    {
+     "quien": "B",
+     "texto": "Winning is nice, but it isn't everything. Last year I came fourth in the county final, and I was happier than when I won a small race the year before, because I had beaten my own best time. For me, improving matters more than a medal."
+    },
+    {
+     "quien": "A",
+     "texto": "You also help the younger children. Why?"
+    },
+    {
+     "quien": "B",
+     "texto": "When I started, an older swimmer helped me a lot, so I want to do the same. Some of the children are very nervous at first. It's a great feeling when they finally jump in with a smile."
+    },
+    {
+     "pausa": 800
+    },
+    {
+     "quien": "A",
+     "texto": "Many people say the club needs a new pool. Is that your opinion too?"
+    },
+    {
+     "quien": "B",
+     "texto": "I think the old pool is fine, to be honest. It's small, but it has a lot of character. What we really need is more volunteers, because we've only got three coaches for sixty swimmers."
+    },
+    {
+     "quien": "A",
+     "texto": "Finally, what advice would you give to a teenager who wants to join?"
+    },
+    {
+     "quien": "B",
+     "texto": "Don't worry about being the best. Just come along and try it for a month. If you enjoy it, stay. If not, you've lost nothing."
+    }
+   ],
+   "veces": 2,
+   "archivo": "audio/g-b1-listening-4-x1.mp3"
+  },
+  "items": [
+   {
+    "n": 1,
+    "tipo": "opciones",
+    "pregunta": "How does Ben feel about training early in winter?",
+    "opciones": [
+     "He often misses sessions in winter.",
+     "He is glad he does it in the end.",
+     "He feels sleepy at school after it."
+    ],
+    "correcta": 1,
+    "explicacion": "Ben dice que es duro levantarse, pero «I never regret it afterwards». No falta a sesiones y en el colegio se siente más despierto, no con sueño."
+   },
+   {
+    "n": 2,
+    "tipo": "opciones",
+    "pregunta": "What does Ben think about swimming being a lonely sport?",
+    "opciones": [
+     "He agrees, but he likes being alone.",
+     "He thinks friends spoil his training.",
+     "He feels supported by the other swimmers."
+    ],
+    "correcta": 2,
+    "explicacion": "Ben responde «Not really» y explica que el equipo se anima en cada carrera. No está de acuerdo, no prefiere estar solo y los amigos no estorban."
+   },
+   {
+    "n": 3,
+    "tipo": "opciones",
+    "pregunta": "What does Ben say about winning?",
+    "opciones": [
+     "Beating his own time matters more to him.",
+     "He is unhappy when he does not win.",
+     "Small races are more important than finals."
+    ],
+    "correcta": 0,
+    "explicacion": "Fue más feliz con un cuarto puesto que mejoró su marca que con una victoria pequeña: «improving matters more than a medal». Las otras opciones no lo dice."
+   },
+   {
+    "n": 4,
+    "tipo": "opciones",
+    "pregunta": "Why does Ben help the younger children?",
+    "opciones": [
+     "He needs to earn some money.",
+     "The coaches told him to do it.",
+     "Someone helped him when he was younger."
+    ],
+    "correcta": 2,
+    "explicacion": "Dice que un nadador mayor le ayudó mucho cuando empezó y quiere hacer lo mismo. No menciona dinero ni órdenes de los entrenadores."
+   },
+   {
+    "n": 5,
+    "tipo": "opciones",
+    "pregunta": "What is Ben's opinion about the club's pool?",
+    "opciones": [
+     "The club needs more helpers more than a new pool.",
+     "The old pool is too small and must be replaced.",
+     "The club has too many coaches for its swimmers."
+    ],
+    "correcta": 0,
+    "explicacion": "Ben cree que la piscina vieja está bien y que lo que falta son voluntarios. Admite que es pequeña, pero no pide cambiarla, y tiene pocos entrenadores (tres para sesenta), no demasiados."
+   },
+   {
+    "n": 6,
+    "tipo": "opciones",
+    "pregunta": "What advice does Ben give to a teenager who wants to join?",
+    "opciones": [
+     "Join only if you are very fast.",
+     "Try it for a month and then decide.",
+     "Practise alone before joining the team."
+    ],
+    "correcta": 1,
+    "explicacion": "Ben aconseja probar un mes y quedarse si gusta: «Just come along and try it for a month». Dice que no hay que preocuparse por ser el mejor, y no habla de practicar a solas."
+   }
+  ],
+  "examen": "b1",
+  "nombreParte": "An interview",
+  "minutos": 8,
+  "examenNumero": 101,
+  "id": "g-b1-listening-4-x1"
+ }
+]

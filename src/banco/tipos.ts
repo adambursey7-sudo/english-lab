@@ -79,7 +79,7 @@ export interface ItemVerdaderoFalso extends ItemBase {
   explicacion: string;
 }
 
-export type TipoTexto = 'essay' | 'email' | 'letter' | 'proposal' | 'report' | 'review' | 'composition' | 'situation' | 'dialogue' | 'story' | 'blog' | 'note' | 'mediation';
+export type TipoTexto = 'essay' | 'email' | 'letter' | 'proposal' | 'report' | 'review' | 'composition' | 'situation' | 'dialogue' | 'story' | 'article' | 'blog' | 'note' | 'mediation';
 
 /** Texto libre que corrige Adam: Writing del C1, redacción y situaciones de la PAU, réplicas del diálogo. Se enseña un modelo. */
 export interface ItemRedaccion extends ItemBase {

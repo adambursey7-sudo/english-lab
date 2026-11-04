@@ -17,6 +17,7 @@ const NOMBRE_TIPO: Record<ItemRedaccion['tipoTexto'], string> = {
   situation: 'Situación',
   dialogue: 'Diálogo',
   story: 'Story',
+  article: 'Article',
   blog: 'Blog post',
   note: 'Note / message',
   mediation: 'Mediación escrita',
