@@ -26,6 +26,7 @@ export const ESTILO_GENERAL: Record<Examen, string[]> = {
     'Level: CEFR C1. Natural, current British English; vocabulary and structures a good B2/C1 learner is expected to master (collocations, phrasal verbs, inversion, cleft sentences, mixed conditionals, participle clauses, nuanced linking words).',
     'Texts must read like real articles, essays, reviews or fiction extracts: a clear voice, concrete detail, no textbook feel. Original content only: invent the topic, the people and the facts.',
     'Avoid sensitive or distressing topics (violence, politics of living people, explicit content). Prefer science, culture, work, travel, education, environment, technology, sport, arts and everyday life.',
+    'Difficulty: aim at the upper half of C1, as in a real Cambridge C1 Advanced paper. Distractors must be plausible to a strong B2 student; test lower-frequency C1 vocabulary (e.g. nuance verbs, formal and academic collocations, hedging, abstract nouns, idiomatic phrases) rather than obvious words, and never make the answer guessable from the grammar of the sentence alone.',
   ],
   b1: [
     'Level: CEFR B1 (Cambridge B1 Preliminary). Clear, natural British English with common vocabulary and everyday topics; structures a B1 learner knows (present perfect, comparatives, first conditional, modals of advice and obligation, passive in the present and past, reported speech basics). No idioms that need explaining.',

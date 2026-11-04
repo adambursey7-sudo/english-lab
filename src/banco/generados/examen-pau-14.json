@@ -1,0 +1,362 @@
+[
+ {
+  "id": "pau-prueba-5-x14",
+  "examen": "pau",
+  "destreza": "prueba",
+  "parte": 5,
+  "nombreParte": "Comment on a situation",
+  "instrucciones": "5. Choose ONLY 3 of the following situations and WRITE what you would say in each one to show that you understand the context of the situation. Write between 10 and 25 words. (1.5 points) Only the first three you answer will be marked.",
+  "minutos": 10,
+  "elegir": 3,
+  "items": [
+   {
+    "n": 1,
+    "tipo": "redaccion",
+    "tipoTexto": "situation",
+    "enunciado": "a) Your teacher has banned mobile phones in class and a friend thinks it is unfair. Give your opinion.",
+    "minPalabras": 10,
+    "maxPalabras": 25,
+    "modelo": "I think the rule is fair. Phones distract us from the lesson, and without them we can concentrate and learn much more.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ],
+    "explicacion": "Dar una opinión: «I think / In my opinion…» con una razón. 10–25 palabras."
+   },
+   {
+    "n": 2,
+    "tipo": "redaccion",
+    "tipoTexto": "situation",
+    "enunciado": "b) Your phone rings loudly in the middle of a lesson. Apologise to your teacher.",
+    "minPalabras": 10,
+    "maxPalabras": 25,
+    "modelo": "I’m very sorry, Miss. I forgot to switch my phone off this morning. It won’t happen again, I promise.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ],
+    "explicacion": "Pedir perdón: «I’m very sorry…», explicar el motivo y prometer que no se repetirá."
+   },
+   {
+    "n": 3,
+    "tipo": "redaccion",
+    "tipoTexto": "situation",
+    "enunciado": "c) A classmate keeps looking at his phone during an exam and you are sitting next to him. Advise him.",
+    "minPalabras": 10,
+    "maxPalabras": 25,
+    "modelo": "You should put your phone away now. If the teacher sees it, she might think you are cheating, and you could fail.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ],
+    "explicacion": "Aconsejar: «You should… / You’d better…» y una consecuencia. 10–25 palabras."
+   },
+   {
+    "n": 4,
+    "tipo": "redaccion",
+    "tipoTexto": "situation",
+    "enunciado": "d) A friend asks to borrow your phone during class to check social media. Refuse politely.",
+    "minPalabras": 10,
+    "maxPalabras": 25,
+    "modelo": "Sorry, but I’d rather not. We’re not allowed to use phones in class, and I don’t want to get into trouble. Maybe at break.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ],
+    "explicacion": "Rechazar con educación: «Sorry, but I’d rather not…», dar una razón y, si se quiere, una alternativa."
+   },
+   {
+    "n": 5,
+    "tipo": "redaccion",
+    "tipoTexto": "situation",
+    "enunciado": "e) Your classmates are using their phones loudly during group work, and you cannot concentrate. Complain to them.",
+    "minPalabras": 10,
+    "maxPalabras": 25,
+    "modelo": "Excuse me, could you turn the volume down, please? I can’t concentrate with all this noise, and we have to finish the project.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ],
+    "explicacion": "Quejarse con educación: «Excuse me, could you…?», explicar el problema y pedir un cambio."
+   }
+  ],
+  "examenNumero": 14
+ },
+ {
+  "id": "pau-prueba-4-x14",
+  "examen": "pau",
+  "destreza": "prueba",
+  "parte": 4,
+  "nombreParte": "Complete a conversation",
+  "titulo": "Joining a video game club at school",
+  "instrucciones": "4. READ this conversation and COMPLETE your part. Write the numbers (1-6) and complete each sentence on your exam paper. (1.5 points) If a gap ends with a question mark, you must write a question.",
+  "minutos": 10,
+  "texto": "Your friend: Did you see the poster in the corridor? The school is starting a video game club.\nYou: Yes, I did! {{1}}\nYour friend: It says we will play strategy games and learn to work as a team.\nYou: That sounds interesting. And {{2}}?\nYour friend: Every Thursday after lunch, in the computer room.\nYou: Great. {{3}}\nYour friend: No, it’s free, but we have to sign up with Mr Lopez before Monday.\nYou: OK, I’ll do it tomorrow. {{4}}\nYour friend: I think so. My brother said that some games help you learn history and maths.\nYou: That’s a good point. And {{5}}?\nYour friend: Maybe ten or twelve students. They want to keep the groups small.\nYour friend: So, shall we go together on Thursday?\nYou: {{6}}",
+  "items": [
+   {
+    "n": 1,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 1",
+    "minPalabras": 2,
+    "maxPalabras": 25,
+    "modelo": "What does it say about the club?  /  I’d love to know more about it.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ],
+    "explicacion": "El amigo responde con lo que dice el cartel («It says we will play strategy games»), así que preguntas por la información del club."
+   },
+   {
+    "n": 2,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 2 (acaba en «?»: tiene que ser una pregunta)",
+    "minPalabras": 2,
+    "maxPalabras": 25,
+    "modelo": "when does the club meet  /  what time are the sessions",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ],
+    "explicacion": "Contesta «Every Thursday after lunch, in the computer room»: preguntas cuándo (y dónde) es el club. El «And» y el «?» ya están escritos."
+   },
+   {
+    "n": 3,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 3",
+    "minPalabras": 2,
+    "maxPalabras": 25,
+    "modelo": "Do we have to pay anything to join?  /  Is it expensive to join the club?",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ],
+    "explicacion": "«No, it’s free» responde a una pregunta sobre el precio o el pago."
+   },
+   {
+    "n": 4,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 4",
+    "minPalabras": 2,
+    "maxPalabras": 25,
+    "modelo": "Do you think video games can really help us learn?  /  Can games be useful for studying?",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ],
+    "explicacion": "El amigo contesta «I think so» y añade que los juegos ayudan a aprender historia y matemáticas: preguntas si los videojuegos sirven para aprender."
+   },
+   {
+    "n": 5,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 5 (acaba en «?»: tiene que ser una pregunta)",
+    "minPalabras": 2,
+    "maxPalabras": 25,
+    "modelo": "how many students can join  /  how many people will be in the club",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ],
+    "explicacion": "La respuesta «Maybe ten or twelve students» indica que preguntas cuántos alumnos participan."
+   },
+   {
+    "n": 6,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 6",
+    "minPalabras": 2,
+    "maxPalabras": 25,
+    "modelo": "Yes, let’s meet at the door of the computer room.  /  Sure! I’m looking forward to it.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ],
+    "explicacion": "Responde a la propuesta «shall we go together on Thursday?» aceptando y, si quieres, concretando dónde quedar."
+   }
+  ],
+  "examenNumero": 14
+ },
+ {
+  "id": "pau-prueba-1-x14",
+  "examen": "pau",
+  "destreza": "prueba",
+  "parte": 1,
+  "nombreParte": "Comprensión del texto",
+  "titulo": "The city that wants to turn down the volume",
+  "instrucciones": "Read the text and answer questions 1, 2 and 3. In question 1, copy the exact words from the text as evidence; in question 2, copy no more than 10 words; in question 3, find the word in the text that matches each definition.",
+  "minutos": 25,
+  "texto": "In the busy port city of Valmora, the loudest sound is no longer the traffic. Last year the council began a campaign called “Quiet Streets”, after a survey showed that nearly six in ten residents felt that the city was too noisy to relax in. The campaign has already changed the daily life of many young people who live in the centre.\n\nThe main problem, according to the survey, was not one single sound but a constant mixture of them: motorbikes, building work, loud music from bars and delivery vans at night. Doctors in the city say that this kind of noise can cause headaches and make it harder to sleep. Teenagers are particularly affected, because they need about nine hours of rest to concentrate at school.\n\nThe council has introduced several measures. Heavy lorries cannot enter the centre after ten o’clock at night, and bars must close their terraces by midnight. In addition, the city has planted more than two thousand trees along the main roads, as leaves help to absorb sound. Some schools have also received special windows, which reduce street noise inside the classrooms by half.\n\nNot everybody is happy about the changes. The owner of a popular bar, Marta Ruiz, says that the new rules are hurting her business. “Young people want to meet their friends in the evening,” she explains. “If we have to close early, they will simply go to another town.” However, a recent study suggests that the number of customers has fallen by only five per cent, while complaints from neighbours have dropped dramatically.\n\nThe most surprising result of the campaign has come from a group of students at the local university. They have created an app that allows citizens to record noise with their phones and mark the exact place on a map. In three months, more than eight thousand reports have arrived, and the council now uses this information to decide where to act first. As student Leo Banks says, “For the first time, people feel that someone is listening to them.”",
+  "items": [
+   {
+    "n": 1,
+    "tipo": "verdaderoFalso",
+    "pregunta": "1. Say whether the following sentences are TRUE or FALSE according to the text. COPY the evidence from the text. No marks will be given without the evidence. (1.5 points)",
+    "afirmacion": "a) Most residents of Valmora thought that their city was quiet enough.",
+    "correcta": false,
+    "pruebas": [
+     "nearly six in ten residents felt that the city was too noisy to relax in",
+     "a survey showed that nearly six in ten residents felt that the city was too noisy to relax in"
+    ],
+    "explicacion": "FALSE: casi seis de cada diez residentes consideraban la ciudad demasiado ruidosa. La prueba hay que copiarla tal cual del texto, sin puntos suspensivos ni número de línea."
+   },
+   {
+    "n": 2,
+    "tipo": "verdaderoFalso",
+    "afirmacion": "b) Trees have been planted because they help to reduce noise.",
+    "correcta": true,
+    "pruebas": [
+     "the city has planted more than two thousand trees along the main roads, as leaves help to absorb sound",
+     "leaves help to absorb sound"
+    ],
+    "explicacion": "TRUE: el texto dice que las hojas ayudan a absorber el sonido, por eso se plantaron los árboles."
+   },
+   {
+    "n": 3,
+    "tipo": "verdaderoFalso",
+    "afirmacion": "c) The number of complaints from neighbours has increased since the new rules.",
+    "correcta": false,
+    "pruebas": [
+     "complaints from neighbours have dropped dramatically",
+     "while complaints from neighbours have dropped dramatically"
+    ],
+    "explicacion": "FALSE: las quejas de los vecinos han bajado mucho (dropped dramatically), no han aumentado."
+   },
+   {
+    "n": 4,
+    "tipo": "palabra",
+    "pregunta": "2. ANSWER the questions below. COPY no more than 10 words and/or a number from the text to answer each question. (1.5 points)\na) How many hours of sleep do teenagers need?",
+    "correctas": [
+     "about nine hours",
+     "nine hours",
+     "about nine hours of rest",
+     "nine hours of rest"
+    ],
+    "maxPalabras": 10,
+    "explicacion": "«they need about nine hours of rest to concentrate at school». Hay que copiar del texto, no parafrasear."
+   },
+   {
+    "n": 5,
+    "tipo": "palabra",
+    "pregunta": "b) What can the university students’ app do?",
+    "correctas": [
+     "record noise with their phones",
+     "allows citizens to record noise with their phones",
+     "record noise with their phones and mark the exact place on a map",
+     "mark the exact place on a map"
+    ],
+    "maxPalabras": 10,
+    "explicacion": "«an app that allows citizens to record noise with their phones and mark the exact place on a map» (hasta 10 palabras copiadas)."
+   },
+   {
+    "n": 6,
+    "tipo": "palabra",
+    "pregunta": "c) What do the special windows in some schools do?",
+    "correctas": [
+     "reduce street noise inside the classrooms by half",
+     "reduce street noise inside the classrooms"
+    ],
+    "maxPalabras": 10,
+    "explicacion": "«special windows, which reduce street noise inside the classrooms by half»."
+   },
+   {
+    "n": 7,
+    "tipo": "palabra",
+    "pregunta": "3. FIND a word or expression in the text that means… (1 point)\nd) a planned series of actions to achieve something (paragraph 1)",
+    "correctas": [
+     "campaign"
+    ],
+    "explicacion": "«the council began a campaign called “Quiet Streets”». Hay que escribir la palabra tal cual aparece en el texto."
+   },
+   {
+    "n": 8,
+    "tipo": "palabra",
+    "pregunta": "e) all the time, without stopping (paragraph 2)",
+    "correctas": [
+     "constant"
+    ],
+    "explicacion": "«a constant mixture of them»."
+   },
+   {
+    "n": 9,
+    "tipo": "palabra",
+    "pregunta": "f) take in a liquid, sound or energy so that it does not pass through (paragraph 3)",
+    "correctas": [
+     "absorb"
+    ],
+    "explicacion": "«leaves help to absorb sound»."
+   },
+   {
+    "n": 10,
+    "tipo": "palabra",
+    "pregunta": "g) went down in number or amount (paragraph 4)",
+    "correctas": [
+     "dropped"
+    ],
+    "explicacion": "«complaints from neighbours have dropped dramatically»."
+   }
+  ],
+  "examenNumero": 14
+ },
+ {
+  "id": "pau-prueba-6-x14",
+  "examen": "pau",
+  "destreza": "prueba",
+  "parte": 6,
+  "nombreParte": "Composition",
+  "instrucciones": "6. Choose ONE of the following topics and WRITE a composition of about 140-180 words. If you choose the email, DO NOT SIGN it. (3 points)",
+  "minutos": 30,
+  "elegir": 1,
+  "items": [
+   {
+    "n": 1,
+    "tipo": "redaccion",
+    "tipoTexto": "composition",
+    "enunciado": "a) Noise is a growing problem in big cities. Do you think cities should do more to reduce it? Give your opinion.",
+    "minPalabras": 140,
+    "maxPalabras": 180,
+    "modelo": "Living in a big city can be exciting, but the constant noise is a problem that many people ignore. In my opinion, city councils should do much more to reduce it.\n\nFirst of all, too much noise is bad for our health. Traffic, building work and loud bars can cause stress, headaches and sleep problems. Moreover, students find it very difficult to concentrate on their homework when there is a loud street outside their window.\n\nSecondly, there are simple solutions. Cities could plant more trees, which help to absorb sound, and they could create more streets without cars. In addition, building work could be forbidden at night, and electric buses are much quieter than old ones.\n\nOf course, some people say that noise is part of city life and that it is impossible to avoid. However, I think that a little more silence would make cities nicer places to live in.\n\nIn conclusion, I believe that reducing noise would improve our health and our quality of life, so councils should take action now.",
+    "criterios": [
+     "Presentación: párrafos claros, puntuación correcta.",
+     "Organización: estructura del tipo de texto (email; for & against; opinion essay), registro adecuado, ideas enlazadas con conectores.",
+     "Contenido: me ciño al tema, ideas suficientes y variadas, sin repeticiones.",
+     "Corrección gramatical: frases bien construidas, variedad de estructuras, sin traducir del español.",
+     "Vocabulario: rico y no copiado del texto; menos de 4 faltas de ortografía (más de 3 restan)."
+    ],
+    "explicacion": "Opinion essay: introducción con la postura, un párrafo por idea con conectores (first of all, moreover, in addition, however, in conclusion), conclusión. Entre 140 y 180 palabras: por debajo de 140 baja el tope de nota."
+   },
+   {
+    "n": 2,
+    "tipo": "redaccion",
+    "tipoTexto": "email",
+    "enunciado": "b) Write an email to a friend who is coming to study in your city next year. Tell him or her about the noise in your neighbourhood and suggest some quiet places where you can study or relax.",
+    "minPalabras": 140,
+    "maxPalabras": 180,
+    "modelo": "Hi Lucas,\n\nHow are things? I was so happy to hear that you are coming to study here next year. It is going to be great to have you in the city!\n\nBefore you arrive, I want to give you some advice about where to live. As you know, my neighbourhood is very lively, but it can also be really noisy. There are always cars and motorbikes in the street, and the bars near my flat are open until very late, so it is sometimes hard to sleep. I would look for a flat on a quiet street, away from the main square.\n\nThe good news is that there are some lovely quiet places in the city. My favourite one is the university library, which is open until midnight and has comfortable desks. There is also a big park near the river where I go to read or relax after classes. It is perfect on sunny afternoons.\n\nWhy don’t we visit them together when you arrive? I could show you the whole area.\n\nWrite soon and tell me your plans!\n\nBest wishes,",
+    "criterios": [
+     "Presentación: párrafos claros, puntuación correcta.",
+     "Organización: estructura del tipo de texto (email; for & against; opinion essay), registro adecuado, ideas enlazadas con conectores.",
+     "Contenido: me ciño al tema, ideas suficientes y variadas, sin repeticiones.",
+     "Corrección gramatical: frases bien construidas, variedad de estructuras, sin traducir del español.",
+     "Vocabulario: rico y no copiado del texto; menos de 4 faltas de ortografía (más de 3 restan)."
+    ],
+    "explicacion": "Email informal: saludo, motivo, cuerpo con consejos sobre el ruido del barrio y lugares tranquilos, propuesta («Why don’t we…?») y despedida SIN firmar."
+   }
+  ],
+  "examenNumero": 14
+ }
+]
