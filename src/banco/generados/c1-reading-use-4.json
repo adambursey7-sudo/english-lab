@@ -92,5 +92,103 @@
     "explicacion": "Comparative of \"long\": \"much / far longer than\" expresses a big difference."
    }
   ]
+ },
+ {
+  "id": "gen-c1-reading-use-4-mw8e3d2o0",
+  "examen": "c1",
+  "destreza": "reading-use",
+  "parte": 4,
+  "nombreParte": "Key word transformations",
+  "instrucciones": "For questions 25–30, complete the second sentence so that it has a similar meaning to the first sentence, using the word given. Do not change the word given. You must use between three and six words, including the word given.",
+  "minutos": 12,
+  "items": [
+   {
+    "n": 25,
+    "tipo": "transformacion",
+    "clave": "TIME",
+    "frase": "You really should start looking for a new flat now, as the lease ends next month.",
+    "inicio": "It's high",
+    "fin": "looking for a new flat, as the lease ends next month.",
+    "correctas": [
+     "time you started",
+     "time you began",
+     "time that you started",
+     "time that you began"
+    ],
+    "explicacion": "\"It's high time + past simple\" expresses that something should be done now and is overdue: \"high time you started\"."
+   },
+   {
+    "n": 26,
+    "tipo": "transformacion",
+    "clave": "WISHED",
+    "frase": "Maya regrets having sold her grandfather's old camera at the market.",
+    "inicio": "Maya",
+    "fin": "her grandfather's old camera at the market.",
+    "correctas": [
+     "wished she had not sold",
+     "wished she hadn't sold",
+     "wished that she had not sold",
+     "wished that she hadn't sold"
+    ],
+    "explicacion": "A regret about the past reported in the past: \"wished + past perfect\" (wished she hadn't sold)."
+   },
+   {
+    "n": 27,
+    "tipo": "transformacion",
+    "clave": "HAD",
+    "frase": "If the engineers hadn't spotted the fault, the bridge would have remained dangerous for years.",
+    "inicio": "Had",
+    "fin": "the bridge would have remained dangerous for years.",
+    "correctas": [
+     "the engineers not spotted the fault",
+     "the engineers not noticed the fault",
+     "the engineers not detected the fault"
+    ],
+    "explicacion": "Conditional without \"if\": inversion with \"Had + subject + not + past participle\"."
+   },
+   {
+    "n": 28,
+    "tipo": "transformacion",
+    "clave": "ONLY",
+    "frase": "I'd love to be able to play the cello, but I never learned as a child.",
+    "inicio": "If",
+    "fin": "the cello as a child, I could play it now.",
+    "correctas": [
+     "only I had learned",
+     "only I had learnt",
+     "only I'd learned",
+     "only I'd learnt"
+    ],
+    "explicacion": "\"If only + past perfect\" expresses a regret about the past, here with a mixed conditional result: \"If only I had learned\"."
+   },
+   {
+    "n": 29,
+    "tipo": "transformacion",
+    "clave": "RATHER",
+    "frase": "I would prefer you not to mention the surprise to Tom before the party.",
+    "inicio": "I'd",
+    "fin": "the surprise to Tom before the party.",
+    "correctas": [
+     "rather you did not mention",
+     "rather you didn't mention",
+     "rather you didn't say anything about"
+    ],
+    "explicacion": "\"Would rather + subject + past simple\" expresses a preference about someone else's action: \"rather you didn't mention\"."
+   },
+   {
+    "n": 30,
+    "tipo": "transformacion",
+    "clave": "BUT",
+    "frase": "We would have missed the last train if the taxi hadn't arrived so quickly.",
+    "inicio": "We would have missed the last train",
+    "fin": "the taxi arriving so quickly.",
+    "correctas": [
+     "but for",
+     "if it had not been for",
+     "had it not been for"
+    ],
+    "explicacion": "\"But for + noun/gerund phrase\" means \"if it hadn't been for\": \"but for the taxi arriving so quickly\"."
+   }
+  ]
  }
 ]
