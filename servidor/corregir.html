@@ -32,6 +32,7 @@
     <div class="fila"><input id="clave" type="password" placeholder="Clave de Adam" autocomplete="off"><button id="entrar">Entrar</button><span id="msg" class="meta"></span></div>
   </div>
   <div class="filtros" id="filtros" hidden><label><input type="checkbox" id="verHechas"> Ver también las corregidas</label> <button id="recargar">Actualizar</button></div>
+  <div id="avisos"></div>
   <div id="lista"></div>
 </main>
 <script>
@@ -47,6 +48,26 @@ async function cargar() {
   try { sessionStorage.setItem('el-clave', clave); } catch (e) {}
   $('acceso').hidden = true; $('filtros').hidden = false;
   pintar(await r.json());
+  const ra = await fetch('/api/admin/avisos', { headers: cab() });
+  if (ra.ok) pintarAvisos(await ra.json());
+}
+
+const MOTIVOS = { 'respuesta-mal': 'La respuesta correcta parece estar mal', 'pregunta-rara': 'Error en la pregunta u opciones', 'audio-texto': 'El audio o el texto no cuadran', otro: 'Otra cosa' };
+function pintarAvisos(avisos) {
+  const c = $('avisos'); c.replaceChildren();
+  if (!avisos.length) return;
+  c.append(elem('h2', '⚑ Avisos de ejercicios con posible error (' + avisos.length + ')'));
+  for (const a of avisos) {
+    const t = elem('div', null, 'tarjeta');
+    t.append(elem('div', (a.ejercicio) + ' · pregunta ' + a.n + (a.numero ? ' · examen ' + a.numero : ''), 'quien'),
+      elem('div', a.alumno + ' · ' + new Date(a.fecha).toLocaleString('es-ES', { dateStyle: 'medium', timeStyle: 'short' }) + ' · ' + (MOTIVOS[a.motivo] || a.motivo), 'meta'));
+    if (a.respuesta) t.append(elem('div', 'Respondió: ' + a.respuesta, 'meta'));
+    if (a.comentario) t.append(elem('pre', a.comentario));
+    const b = elem('button', 'Ya revisado');
+    b.onclick = async () => { await fetch('/api/admin/aviso-resuelto', { method: 'POST', headers: { ...cab(), 'Content-Type': 'application/json' }, body: JSON.stringify({ id: a.id }) }); cargar(); };
+    const fila = elem('div', null, 'fila'); fila.append(b); t.append(fila);
+    c.append(t);
+  }
 }
 
 function elem(tag, texto, clase) { const e = document.createElement(tag); if (texto != null) e.textContent = texto; if (clase) e.className = clase; return e; }

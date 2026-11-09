@@ -10,6 +10,7 @@ import { TextoHuecos } from '../componentes/TextoHuecos';
 import { EntradaVerdaderoFalso } from '../componentes/VerdaderoFalso';
 import { comunesDe, cuentaPalabras, letra } from '../motor/corregir';
 import { guardarEntrega } from '../motor/entregas';
+import { AvisoEjercicio } from '../componentes/AvisoEjercicio';
 import { Diccionario } from '../componentes/Diccionario';
 import { InsigniaVez } from '../componentes/InsigniaVez';
 import { intentosDe, leerHistorial, semaforo } from '../motor/historial';
@@ -164,6 +165,7 @@ export function PantallaEjercicio({ ejercicio, posicion, respuestas, onCambia, o
         <div className="items lado-items">
           {ejercicio.items.map((item) => (
             <div key={item.n} id={`item-${item.n}`} className={`item${activo === item.n ? ' activo' : ''}`} onFocus={() => setActivo(item.n)}>
+              <AvisoEjercicio ejercicio={ejercicio} n={item.n} respuesta={respuestas[item.n] ?? ''} />
               <ItemEntrada
                 item={item}
                 valor={respuestas[item.n] ?? ''}

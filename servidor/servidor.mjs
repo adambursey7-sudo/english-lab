@@ -8,7 +8,7 @@
 // 15 minutos; la página de Adam pide una clave larga (clave-adam.txt, creada al primer arranque); tamaños limitados.
 import { createHash, randomBytes, timingSafeEqual } from 'node:crypto';
 import { createServer } from 'node:http';
-import { existsSync, mkdirSync, readFileSync, readdirSync, renameSync, writeFileSync, createReadStream, statSync } from 'node:fs';
+import { existsSync, mkdirSync, readFileSync, readdirSync, renameSync, unlinkSync, writeFileSync, createReadStream, statSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { consultar, limpiaContexto, limpiaPalabra } from './diccionario.mjs';
@@ -157,6 +157,7 @@ function listarEntregas(alumno) {
   return todas.sort((x, y) => y.fecha.localeCompare(x.fecha));
 }
 
+const carpetaAvisos = join(RAIZ, 'avisos');
 const archivoNotas = join(RAIZ, 'notas.json');
 const leerNotas = () => (existsSync(archivoNotas) ? JSON.parse(readFileSync(archivoNotas, 'utf8')) : {});
 
@@ -223,11 +224,40 @@ const servidor = createServer(async (req, res) => {
       return responder(res, 200, { [alumno]: leerNotas()[alumno] ?? [] }, cors);
     }
 
+    // Aviso de «este ejercicio parece tener un error»: un archivo por alumno + ejercicio + pregunta (reenviar lo pisa).
+    if (req.method === 'POST' && url.pathname === '/api/aviso') {
+      const alumno = alumnoDe(req);
+      if (demasiados(`aviso:${alumno}`)) throw new Fallo(429, 'Demasiados avisos seguidos.');
+      const d = objetoJson(await cuerpo(req, 5_000));
+      const ejercicio = idEjercicio(d.ejercicio);
+      const n = Math.trunc(Number(d.n));
+      if (!ejercicio || !Number.isInteger(n) || n < 1 || n > 99) throw new Fallo(400, 'Aviso no válido.');
+      const motivo = ['respuesta-mal', 'pregunta-rara', 'audio-texto', 'otro'].includes(d.motivo) ? d.motivo : 'otro';
+      mkdirSync(carpetaAvisos, { recursive: true });
+      const nombre = `${alumno}__${ejercicio}__${n}.json`;
+      const aviso = { id: nombre.slice(0, -5), alumno, fecha: new Date().toISOString(), ejercicio, n, numero: Number(d.numero) || 0, parte: Number(d.parte) || 0, motivo, comentario: limpio(d.comentario, 500), respuesta: limpio(d.respuesta, 300) };
+      writeFileSync(join(carpetaAvisos, nombre), JSON.stringify(aviso, null, 1));
+      return responder(res, 201, { ok: true }, cors);
+    }
+
     // ---- Adam ----
     if (url.pathname === '/corregir' && req.method === 'GET') return responder(res, 200, readFileSync(join(AQUI, 'corregir.html'), 'utf8'), { 'Content-Security-Policy': "default-src 'self' blob:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; media-src blob:; connect-src 'self'" });
     if (url.pathname.startsWith('/api/admin/')) {
       adamAutorizado(req);
       if (req.method === 'GET' && url.pathname === '/api/admin/entregas') return responder(res, 200, listarEntregas(), cors);
+      if (req.method === 'GET' && url.pathname === '/api/admin/avisos') {
+        const lista = existsSync(carpetaAvisos) ? readdirSync(carpetaAvisos).filter((f) => f.endsWith('.json')).map((f) => { try { return JSON.parse(readFileSync(join(carpetaAvisos, f), 'utf8')); } catch { return null; } }).filter(Boolean) : [];
+        return responder(res, 200, lista.sort((a, b) => String(b.fecha).localeCompare(String(a.fecha))), cors);
+      }
+      if (req.method === 'POST' && url.pathname === '/api/admin/aviso-resuelto') {
+        const d = objetoJson(await cuerpo(req, 2_000));
+        const id = String(d.id ?? '');
+        if (!/^[a-z0-9-]+__[\w-]+__\d{1,2}$/.test(id)) throw new Fallo(400, 'Aviso no válido.');
+        const ruta = join(carpetaAvisos, `${id}.json`);
+        if (!existsSync(ruta)) throw new Fallo(404, 'No existe.');
+        unlinkSync(ruta);
+        return responder(res, 200, { ok: true }, cors);
+      }
       const m = /^\/api\/admin\/audio\/([a-z0-9-]+)\/([0-9T-]+-[0-9a-f]{6}\.(?:m4a|webm|ogg|mp3))$/.exec(url.pathname);
       if (req.method === 'GET' && m) {
         const ruta = join(RAIZ, 'entregas', m[1], m[2]);

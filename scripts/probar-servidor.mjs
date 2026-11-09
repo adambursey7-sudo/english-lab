@@ -150,6 +150,17 @@ prueba('GitHub Pages sí tiene CORS', ok.headers.get('access-control-allow-origi
 const pag = await fetch(`${base}/corregir`);
 prueba('La página de corregir lleva Content-Security-Policy', (pag.headers.get('content-security-policy') ?? '').includes("default-src 'self'"));
 
+// --- Avisos de ejercicios con posible error ---
+const aviso = { ejercicio: 'c1-reading-use-1', n: 3, numero: 1, parte: 1, motivo: 'respuesta-mal', comentario: 'La B también vale', respuesta: 'B' };
+prueba('Aviso sin PIN: 401', (await post('/api/aviso', JSON.stringify(aviso), { 'Content-Type': 'application/json' })).status === 401);
+prueba('Aviso con PIN: 201', (await post('/api/aviso', JSON.stringify(aviso), json())).status === 201);
+prueba('Aviso sin número de pregunta: 400', (await post('/api/aviso', JSON.stringify({ ...aviso, n: 0 }), json())).status === 400);
+prueba('Aviso repetido no duplica', (await post('/api/aviso', JSON.stringify(aviso), json())).status === 201 && (await (await fetch(`${base}/api/admin/avisos`, { headers: adam() })).json()).filter((x) => x.n === 3).length === 1);
+prueba('Lista de avisos sin clave: 401', (await fetch(`${base}/api/admin/avisos`)).status === 401);
+prueba('Aviso con ruta en el ejercicio: queda limpio', (await post('/api/aviso', JSON.stringify({ ...aviso, ejercicio: '../../x' }), json())).status === 201 && (await (await fetch(`${base}/api/admin/avisos`, { headers: adam() })).json()).every((x) => /^[\w-]+$/.test(x.ejercicio)));
+const av = (await (await fetch(`${base}/api/admin/avisos`, { headers: adam() })).json())[0];
+prueba('Marcar aviso revisado: 200 y desaparece', (await post('/api/admin/aviso-resuelto', JSON.stringify({ id: av.id }), json(adam())).then((r) => r.status)) === 200 && !(await (await fetch(`${base}/api/admin/avisos`, { headers: adam() })).json()).some((x) => x.id === av.id));
+
 // --- Cuota de disco por alumno (aquí 3 MB) ---
 const audioBueno = alumno('ana', '1234', { 'Content-Type': 'audio/webm' });
 const c1 = (await post('/api/audio?ejercicio=x', audioFalso(2_000_000), audioBueno)).status;
