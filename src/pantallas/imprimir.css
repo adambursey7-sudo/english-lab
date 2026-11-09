@@ -166,3 +166,5 @@ body:has(.imprimir) { background: #fff; }
   position: fixed; inset: 0; z-index: 50; pointer-events: none; display: grid; place-items: center;
   font: 700 150pt Arial, Helvetica, sans-serif; letter-spacing: .1em; color: rgba(0, 0, 0, .07); transform: rotate(-32deg);
 }
+
+.imprimir .no-afiliacion { font-size: 8.5pt; color: #555; margin: 8pt 0 0; text-align: center; }

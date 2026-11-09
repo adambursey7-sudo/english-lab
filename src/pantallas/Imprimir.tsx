@@ -127,6 +127,7 @@ export function CuadernilloAlumno({ c }: { c: Cuadernillo }) {
             </div>
           </div>
         )}
+        <p className="no-afiliacion">Practice material written for this course. It is not affiliated with, or endorsed by, any examination board or official test provider.</p>
       </section>
 
       {c.papeles.map((p, i) => (
@@ -333,7 +334,7 @@ function ItemImpreso({ e, it }: { e: Ejercicio; it: Item }) {
 const NOMBRE_TIPO: Record<ItemRedaccion['tipoTexto'], string> = {
   essay: 'Essay', email: 'Email', letter: 'Letter', proposal: 'Proposal', report: 'Report', review: 'Review',
   composition: 'Composition', situation: 'Situation', dialogue: 'Dialogue',
-  story: 'Story', blog: 'Blog post', note: 'Note / message', mediation: 'Written mediation',
+  story: 'Story', article: 'Article', blog: 'Blog post', note: 'Note / message', mediation: 'Written mediation',
 };
 
 function RedaccionImpresa({ it }: { it: ItemRedaccion }) {
