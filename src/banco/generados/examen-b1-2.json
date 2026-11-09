@@ -96,7 +96,7 @@
   "examen": "b1",
   "nombreParte": "Short messages",
   "minutos": 5,
-  "examenNumero": 101,
+  "examenNumero": 2,
   "id": "g-b1-reading-1-x1"
  },
  {
@@ -196,7 +196,7 @@
   "examen": "b1",
   "nombreParte": "Matching people and texts",
   "minutos": 10,
-  "examenNumero": 101,
+  "examenNumero": 2,
   "id": "g-b1-reading-2-x1"
  },
  {
@@ -275,7 +275,7 @@
   "examen": "b1",
   "nombreParte": "A longer text",
   "minutos": 10,
-  "examenNumero": 101,
+  "examenNumero": 2,
   "id": "g-b1-reading-3-x1"
  },
  {
@@ -327,7 +327,7 @@
   "examen": "b1",
   "nombreParte": "Missing sentences",
   "minutos": 8,
-  "examenNumero": 101,
+  "examenNumero": 2,
   "id": "g-b1-reading-4-x1"
  },
  {
@@ -413,7 +413,7 @@
   "examen": "b1",
   "nombreParte": "Multiple-choice cloze",
   "minutos": 6,
-  "examenNumero": 101,
+  "examenNumero": 2,
   "id": "g-b1-reading-5-x1"
  },
  {
@@ -476,7 +476,7 @@
   "examen": "b1",
   "nombreParte": "Open cloze",
   "minutos": 6,
-  "examenNumero": 101,
+  "examenNumero": 2,
   "id": "g-b1-reading-6-x1"
  },
  {
@@ -507,7 +507,7 @@
   "examen": "b1",
   "nombreParte": "Reply to an email",
   "minutos": 20,
-  "examenNumero": 101,
+  "examenNumero": 2,
   "id": "g-b1-writing-1-x1"
  },
  {
@@ -557,7 +557,7 @@
   "examen": "b1",
   "nombreParte": "Article or story",
   "minutos": 20,
-  "examenNumero": 101,
+  "examenNumero": 2,
   "id": "g-b1-writing-2-x1"
  },
  {
@@ -784,7 +784,7 @@
   "examen": "b1",
   "nombreParte": "Seven short extracts",
   "minutos": 8,
-  "examenNumero": 101,
+  "examenNumero": 2,
   "id": "g-b1-listening-1-x1"
  },
  {
@@ -1032,7 +1032,7 @@
   "examen": "b1",
   "nombreParte": "Six short conversations",
   "minutos": 8,
-  "examenNumero": 101,
+  "examenNumero": 2,
   "id": "g-b1-listening-2-x1"
  },
  {
@@ -1138,7 +1138,7 @@
   "examen": "b1",
   "nombreParte": "Notes from a talk",
   "minutos": 6,
-  "examenNumero": 101,
+  "examenNumero": 2,
   "id": "g-b1-listening-3-x1"
  },
  {
@@ -1295,7 +1295,131 @@
   "examen": "b1",
   "nombreParte": "An interview",
   "minutos": 8,
-  "examenNumero": 101,
+  "examenNumero": 2,
   "id": "g-b1-listening-4-x1"
+ },
+ {
+  "id": "b1-speaking-1-x2",
+  "examen": "b1",
+  "destreza": "speaking",
+  "parte": 1,
+  "nombreParte": "Interview",
+  "instrucciones": "The examiner asks you questions about yourself. Answer in full sentences and give reasons: two or three sentences per question is about right. About 2 minutes.",
+  "minutos": 2,
+  "items": [
+   {
+    "n": 1,
+    "tipo": "hablar",
+    "interlocutor": "Good morning. My name is Sarah and this is my colleague, David. And what are your names? … Thank you. First, we'd like to ask you some questions about yourself.",
+    "preguntas": [
+     "Where do you live, and who do you live with?",
+     "What do you usually do at the weekend with your friends or family?",
+     "What is your favourite food, and can you cook it yourself?",
+     "Tell me about your last birthday. What did you do?",
+     "Have you ever been to a surprise party? What was it like?",
+     "What are you going to do next weekend?"
+    ],
+    "segundos": 120,
+    "modelo": "Respuestas de dos o tres frases, con una razón o un ejemplo: «I live in a small town with my parents and my brother. I like it because it is quiet and my school is near.». Para la pregunta sobre tu último cumpleaños usa el pasado simple («For my last birthday I had dinner with my family and we ate a big cake»). Para el fin de semana que viene usa «I'm going to…» o «I'm meeting…» y da un detalle. Si nunca has ido a una fiesta sorpresa, puedes decirlo y explicar si te gustaría organizar una para un amigo y por qué. Evita responder solo «yes» o «no» y no memorices un discurso."
+   }
+  ],
+  "examenNumero": 2
+ },
+ {
+  "id": "b1-speaking-2-x2",
+  "examen": "b1",
+  "destreza": "speaking",
+  "parte": 2,
+  "nombreParte": "Collaborative task",
+  "instrucciones": "You and your partner talk about a situation together for about 2 minutes. The examiner describes the situation and shows you five pictures with ideas. Talk about the ideas, say what you think about each one and then decide together which is best. You get 10 seconds to look at the task first.",
+  "minutos": 3,
+  "items": [
+   {
+    "n": 1,
+    "tipo": "hablar",
+    "interlocutor": "Now, I'd like you to talk about something together for about two minutes. A new student from another country is joining your class next week. Your teacher wants to help the student feel welcome and make friends quickly. Here are some things the class could do. First you have a little time to look at the pictures. … Now, talk together about the different things the class could do to welcome the new student and say which would be the best.",
+    "preguntaCentral": "A new student from another country is joining your class. What could the class do to make the student feel welcome, and which is the best idea?",
+    "ideas": [
+     "make a welcome card",
+     "show the student around the school",
+     "have lunch together",
+     "play a game after class",
+     "invite the student to a sports club"
+    ],
+    "preguntas": [
+     "Now decide together which idea is the best way to welcome the new student."
+    ],
+    "segundos": 120,
+    "segundosLectura": 10,
+    "modelo": "Habla con tu compañero, no solo con el examinador. Propón («Why don't we…?», «How about…?», «We could…») y pregunta su opinión («What do you think?», «Do you agree?»). Reacciona a lo que dice («That's a good idea», «I'm not sure, because…», «Yes, and also…»). Da una razón sencilla para cada idea («It's friendly because…», «It might be difficult if the student is shy…»). No hace falta hablar de las cinco con el mismo detalle. Al final decidid juntos con frases como «So, shall we choose…?» o «I think the best idea is… because…», y no olvides escuchar y esperar tu turno."
+   }
+  ],
+  "examenNumero": 2
+ },
+ {
+  "id": "b1-speaking-4-x2",
+  "examen": "b1",
+  "destreza": "speaking",
+  "parte": 4,
+  "nombreParte": "Discussion",
+  "instrucciones": "The examiner asks each of you questions related to the topic of Part 3. Answer with your own ideas and give reasons. About 3 minutes.",
+  "minutos": 4,
+  "items": [
+   {
+    "n": 1,
+    "tipo": "hablar",
+    "interlocutor": "Ask each candidate in turn: … What about you? … Why / Why not? … Do you agree?",
+    "preguntas": [
+     "Do you like going to the shopping centre? Why / Why not?",
+     "What do you usually do when the weather is bad and you can't go outside?",
+     "Do you prefer shopping with friends, with your family or on your own? Why?",
+     "Have you ever bought something online instead of going to a shop? What was it?",
+     "Do you think shopping centres are good places for young people to spend their free time? Why / Why not?"
+    ],
+    "segundos": 180,
+    "modelo": "Responde cada pregunta con una opinión clara, una razón y un pequeño ejemplo personal, en 2–3 frases («I like going to the shopping centre because there are many shops in one place. Last month I went with my cousin and we had lunch there.»). Si no vas a menudo, explica por qué («I don't go very often because I prefer being outside»). En la pregunta sobre el mal tiempo, habla de tus hábitos: ver series, jugar, quedar con amigos o leer. Usa «because», «so», «but» y «also» para enlazar ideas. Si no sabes qué decir, gana tiempo con «Let me think… I suppose…». Escucha a tu compañero y reacciona brevemente («I agree with you» / «I think differently because…»), sin interrumpirle."
+   }
+  ],
+  "examenNumero": 2
+ },
+ {
+  "id": "b1-speaking-3-x2",
+  "examen": "b1",
+  "destreza": "speaking",
+  "parte": 3,
+  "nombreParte": "Describing a photo",
+  "instrucciones": "You each get one photograph and talk about it on your own for about one minute. Say where the people are, what they are doing, what they look like and how they feel. Then your partner answers a short question about your photograph. About 3 minutes in total.",
+  "minutos": 3,
+  "items": [
+   {
+    "n": 1,
+    "tipo": "hablar",
+    "pregunta": "Moving into a new flat",
+    "interlocutor": "Now, I'm going to give each of you a photograph. I'd like you to talk about your photograph on your own for about one minute. Lucia, here is your photograph. It shows some young people moving into a new flat. Please tell us what you can see in your photograph.",
+    "imagenes": [
+     "Two young people, a man and a woman, carry a large brown sofa through the open door of a bright flat. The woman is walking backwards and laughing. The man is wearing a grey T-shirt and looks tired but happy. In the hall there are cardboard boxes, a lamp and a plant on the floor. Sunlight comes in through a window at the end of the corridor."
+    ],
+    "preguntas": [
+     "Please tell us what you can see in your photograph."
+    ],
+    "segundos": 60,
+    "modelo": "Estructura para describir una foto: 1) Dónde: «This photo shows a flat. I think they are moving in.» 2) Qué hacen: «A man and a woman are carrying a big sofa through the door.» 3) Cómo son: «They’re young and the man is wearing a grey T-shirt.» 4) Cómo se sienten: «They look tired, but they’re laughing, so I think they feel happy.» Usa el presente continuo, there are, in the hall, on the floor, at the end of. Si no sabes una palabra, explícala con otras («the big box for clothes»). Pregunta para el compañero (unos 30 s): «Would you like to live in a flat with your friends? Why? / Why not?»"
+   },
+   {
+    "n": 2,
+    "tipo": "hablar",
+    "pregunta": "Cooking together at home",
+    "interlocutor": "Now, Marco, here is your photograph. It shows some people making a meal together at home. Please tell us what you can see in your photograph.",
+    "imagenes": [
+     "Three friends stand in a small, tidy kitchen and prepare dinner together. A girl with long dark hair is cutting tomatoes on a wooden board. Next to her, a boy in a blue shirt is stirring a pot on the cooker. A second girl is laughing and holding a bowl of salad. On the table there are plates, glasses and a bottle of orange juice, and a window above the sink shows a sunny street."
+    ],
+    "preguntas": [
+     "Please tell us what you can see in your photograph."
+    ],
+    "segundos": 60,
+    "modelo": "Estructura para describir una foto: 1) Dónde: «They are in a kitchen, maybe in a flat or a house.» 2) Qué hacen: «They’re cooking dinner. One girl is cutting tomatoes and the boy is stirring a pot.» 3) Cómo son: «They’re teenagers and the boy is wearing a blue shirt.» 4) Cómo se sienten: «They look relaxed and happy, and I think they’re having fun.» Usa el presente continuo, next to, on the table, above. Añade una opinión: «I think cooking with friends is a nice way to spend an evening.» Pregunta para el compañero (unos 30 s): «Do you like cooking? What can you cook?»"
+   }
+  ],
+  "examenNumero": 2
  }
 ]
