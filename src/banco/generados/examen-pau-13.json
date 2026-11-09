@@ -1,0 +1,363 @@
+[
+ {
+  "id": "pau-prueba-4-x13",
+  "examen": "pau",
+  "destreza": "prueba",
+  "parte": 4,
+  "nombreParte": "Complete a conversation",
+  "titulo": "Saving energy at home with your brother",
+  "instrucciones": "4. READ this conversation and COMPLETE your part. Write the numbers (1-6) and complete each sentence on your exam paper. (1.5 points) If a gap ends with a question mark, you must write a question.",
+  "minutos": 10,
+  "texto": "Your brother: Have you seen the electricity bill this month? It’s much higher than usual.\nYou: Really? {{1}}\nYour brother: Mum says we use too much energy, especially in the evenings.\nYou: I think you’re right. {{2}}\nYour brother: Yes, I always forget to switch off my computer when I go to bed.\nYou: Then we should make a list of simple rules. And {{3}}?\nYour brother: Probably the heater in the living room. It’s on all day, even when nobody is at home.\nYou: {{4}}\nYour brother: Good idea. We can also use LED bulbs, because they use less electricity.\nYou: Great. And {{5}}?\nYour brother: Next Saturday. There’s a shop near the market with good prices.\nYou: {{6}}\nYour brother: Me too. Let’s tell Mum about our plan tonight.",
+  "items": [
+   {
+    "n": 1,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 1",
+    "minPalabras": 2,
+    "maxPalabras": 25,
+    "modelo": "Why is it so high?  /  What does Mum think is the reason?",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ],
+    "explicacion": "El hermano responde con la opinión de su madre sobre el gasto excesivo: preguntas por la causa de la factura alta."
+   },
+   {
+    "n": 2,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 2",
+    "minPalabras": 2,
+    "maxPalabras": 25,
+    "modelo": "We often leave the lights on in empty rooms.  /  Do you leave your things plugged in at night?",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ],
+    "explicacion": "El hermano contesta «Yes, I always forget to switch off my computer»: encaja una pregunta o un comentario sobre malos hábitos con aparatos encendidos."
+   },
+   {
+    "n": 3,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 3 (acaba en «?»: tiene que ser una pregunta)",
+    "minPalabras": 2,
+    "maxPalabras": 25,
+    "modelo": "which appliance uses the most energy  /  what uses the most electricity in our house",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ],
+    "explicacion": "Responde «Probably the heater»: preguntas qué aparato gasta más. El «And» y el «?» ya están escritos."
+   },
+   {
+    "n": 4,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 4",
+    "minPalabras": 2,
+    "maxPalabras": 25,
+    "modelo": "We could turn it off when we leave the house.  /  Let’s use it only when we are in the room.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ],
+    "explicacion": "Tras el problema de la calefacción y antes de «Good idea», propones una solución."
+   },
+   {
+    "n": 5,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 5 (acaba en «?»: tiene que ser una pregunta)",
+    "minPalabras": 2,
+    "maxPalabras": 25,
+    "modelo": "when are we going to buy them  /  when shall we go to the shop",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ],
+    "explicacion": "Contesta «Next Saturday»: preguntas cuándo comprar las bombillas."
+   },
+   {
+    "n": 6,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 6",
+    "minPalabras": 2,
+    "maxPalabras": 25,
+    "modelo": "I’m sure Mum will be happy about it.  /  I hope we can save a lot of money.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ],
+    "explicacion": "El hermano dice «Me too», así que antes expresas una esperanza o una opinión sobre el plan."
+   }
+  ],
+  "examenNumero": 13
+ },
+ {
+  "id": "pau-prueba-5-x13",
+  "examen": "pau",
+  "destreza": "prueba",
+  "parte": 5,
+  "nombreParte": "Comment on a situation",
+  "instrucciones": "5. Choose ONLY 3 of the following situations and WRITE what you would say in each one to show that you understand the context of the situation. Write between 10 and 25 words. (1.5 points) Only the first three you answer will be marked.",
+  "minutos": 10,
+  "elegir": 3,
+  "items": [
+   {
+    "n": 1,
+    "tipo": "redaccion",
+    "tipoTexto": "situation",
+    "enunciado": "a) Your friend says, “Teenagers shouldn’t have part-time jobs because they need time to study.” Give your opinion.",
+    "minPalabras": 10,
+    "maxPalabras": 25,
+    "modelo": "I partly agree, but a small job a few hours a week can teach us responsibility, and we can still find time to study.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ],
+    "explicacion": "Dar una opinión: «I (don’t) agree because…» con una razón o un matiz. 10–25 palabras."
+   },
+   {
+    "n": 2,
+    "tipo": "redaccion",
+    "tipoTexto": "situation",
+    "enunciado": "b) Your cousin wants to earn some money this summer but doesn’t know where to look. Suggest a possible job.",
+    "minPalabras": 10,
+    "maxPalabras": 25,
+    "modelo": "Why don’t you work as a waiter at a beach café? There are always vacancies in summer, and you could also practise your English.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ],
+    "explicacion": "Sugerir: «Why don’t you…?», «You could…», «How about…?», con una razón."
+   },
+   {
+    "n": 3,
+    "tipo": "redaccion",
+    "tipoTexto": "situation",
+    "enunciado": "c) You are late for your shift at the supermarket because the bus broke down. Apologise to your manager.",
+    "minPalabras": 10,
+    "maxPalabras": 25,
+    "modelo": "I’m very sorry I’m late. My bus broke down on the way here. I’ll stay twenty minutes longer today to make up for it.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ],
+    "explicacion": "Pedir perdón: «I’m very sorry…», explicar el motivo (pasado) y ofrecer compensar."
+   },
+   {
+    "n": 4,
+    "tipo": "redaccion",
+    "tipoTexto": "situation",
+    "enunciado": "d) Your boss asks you to work an extra shift on Saturday, but you have an exam on Monday. Refuse politely.",
+    "minPalabras": 10,
+    "maxPalabras": 25,
+    "modelo": "Thank you for asking, but I’m afraid I can’t work on Saturday. I have an important exam on Monday and I need to study.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ],
+    "explicacion": "Rechazar con educación: agradecer, «I’m afraid I can’t…» y dar una razón."
+   },
+   {
+    "n": 5,
+    "tipo": "redaccion",
+    "tipoTexto": "situation",
+    "enunciado": "e) Your friend is tired because she works every evening and her marks are getting worse. Advise her.",
+    "minPalabras": 10,
+    "maxPalabras": 25,
+    "modelo": "You should talk to your boss and ask for fewer hours. If you rest more, you will study better and your marks will improve.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ],
+    "explicacion": "Aconsejar: «You should…», «If I were you, I would…», con una consecuencia."
+   }
+  ],
+  "examenNumero": 13
+ },
+ {
+  "id": "pau-prueba-1-x13",
+  "examen": "pau",
+  "destreza": "prueba",
+  "parte": 1,
+  "nombreParte": "Comprensión del texto",
+  "titulo": "A year abroad before university",
+  "instrucciones": "Read the text and answer questions 1, 2 and 3. In question 1, copy the exact words from the text as evidence; in question 2, copy no more than 10 words; in question 3, find the word in the text that matches each definition.",
+  "minutos": 25,
+  "texto": "Every September, thousands of teenagers across Europe pack a suitcase and leave their families for ten months. They are exchange students, and their destination might be a farming village in Canada, a busy suburb in Australia or a small town in Finland. For many of them, it is the first time they have lived away from home.\n\nMarta Ruiz, a seventeen-year-old from Tenerife, spent last year in Ireland. “The first month was very hard,” she remembers. “I could not follow conversations at dinner, and I missed my mother’s cooking.” Her host family, however, was patient. They spoke slowly, corrected her mistakes kindly and invited her to join the local football team. By Christmas, Marta was dreaming in English.\n\nExperts say that the benefits go far beyond language. According to a recent survey, students who spend a year abroad are more independent and more confident when they return. They also find it easier to work in groups and to adapt to new situations, skills that employers value highly. Moreover, many exchange students keep in touch with their host families for life.\n\nHowever, exchange programmes are not cheap. A year abroad can cost more than ten thousand euros, and this is out of reach for many families. Some schools and local governments offer grants, but there are never enough places for all the applicants. Critics argue that, in this way, the experience is mainly available to wealthy students.\n\nTo solve the problem, a group of teachers in Spain has created a scheme that sends students abroad for only three months and uses money raised by the students themselves. Pupils organise concerts, sell cakes and collect old clothes to pay for their trip. “It teaches them to work hard for something they want,” says Laura Vidal, one of the organisers. This year, forty students will travel thanks to the scheme, twice as many as last year.",
+  "items": [
+   {
+    "n": 1,
+    "tipo": "verdaderoFalso",
+    "pregunta": "1. Say whether the following sentences are TRUE or FALSE according to the text. COPY the evidence from the text. No marks will be given without the evidence. (1.5 points)",
+    "afirmacion": "a) Marta found her first month in Ireland easy.",
+    "correcta": false,
+    "pruebas": [
+     "The first month was very hard",
+     "“The first month was very hard,”"
+    ],
+    "explicacion": "FALSE: Marta dice que el primer mes fue muy duro. La prueba se copia tal cual del texto."
+   },
+   {
+    "n": 2,
+    "tipo": "verdaderoFalso",
+    "afirmacion": "b) Students who go abroad usually become more independent.",
+    "correcta": true,
+    "pruebas": [
+     "students who spend a year abroad are more independent and more confident when they return",
+     "are more independent and more confident when they return"
+    ],
+    "explicacion": "TRUE: la encuesta dice que son más independientes y más seguros al volver."
+   },
+   {
+    "n": 3,
+    "tipo": "verdaderoFalso",
+    "afirmacion": "c) Critics think that exchange programmes are available to every family.",
+    "correcta": false,
+    "pruebas": [
+     "Critics argue that, in this way, the experience is mainly available to wealthy students",
+     "the experience is mainly available to wealthy students",
+     "this is out of reach for many families"
+    ],
+    "explicacion": "FALSE: los críticos dicen que la experiencia es sobre todo para estudiantes con dinero."
+   },
+   {
+    "n": 4,
+    "tipo": "palabra",
+    "pregunta": "2. ANSWER the questions below. COPY no more than 10 words and/or a number from the text to answer each question. (1.5 points)\na) How long does an exchange year usually last?",
+    "correctas": [
+     "ten months",
+     "for ten months",
+     "leave their families for ten months"
+    ],
+    "maxPalabras": 10,
+    "explicacion": "«leave their families for ten months» (primer párrafo)."
+   },
+   {
+    "n": 5,
+    "tipo": "palabra",
+    "pregunta": "b) What did Marta's host family invite her to join?",
+    "correctas": [
+     "the local football team",
+     "local football team",
+     "join the local football team"
+    ],
+    "maxPalabras": 10,
+    "explicacion": "«invited her to join the local football team» (segundo párrafo)."
+   },
+   {
+    "n": 6,
+    "tipo": "palabra",
+    "pregunta": "c) How do students pay for the trip in the new Spanish scheme?",
+    "correctas": [
+     "money raised by the students themselves",
+     "uses money raised by the students themselves",
+     "Pupils organise concerts, sell cakes and collect old clothes",
+     "organise concerts, sell cakes and collect old clothes"
+    ],
+    "maxPalabras": 10,
+    "explicacion": "«uses money raised by the students themselves»; también vale la lista de actividades del último párrafo."
+   },
+   {
+    "n": 7,
+    "tipo": "palabra",
+    "pregunta": "3. FIND a word or expression in the text that means… (1 point)\nd) the place where someone is going (paragraph 1)",
+    "correctas": [
+     "destination"
+    ],
+    "explicacion": "«their destination might be a farming village in Canada»."
+   },
+   {
+    "n": 8,
+    "tipo": "palabra",
+    "pregunta": "e) showing calm acceptance of problems or delays (paragraph 2)",
+    "correctas": [
+     "patient"
+    ],
+    "explicacion": "«Her host family, however, was patient»."
+   },
+   {
+    "n": 9,
+    "tipo": "palabra",
+    "pregunta": "f) people who ask formally for a place or a job (paragraph 4)",
+    "correctas": [
+     "applicants"
+    ],
+    "explicacion": "«there are never enough places for all the applicants»."
+   },
+   {
+    "n": 10,
+    "tipo": "palabra",
+    "pregunta": "g) money given to a student to help pay for studies (paragraph 4)",
+    "correctas": [
+     "grants"
+    ],
+    "explicacion": "«Some schools and local governments offer grants»."
+   }
+  ],
+  "examenNumero": 13
+ },
+ {
+  "id": "pau-prueba-6-x13",
+  "examen": "pau",
+  "destreza": "prueba",
+  "parte": 6,
+  "nombreParte": "Composition",
+  "instrucciones": "6. Choose ONE of the following topics and WRITE a composition of about 140-180 words. If you choose the email, DO NOT SIGN it. (3 points)",
+  "minutos": 30,
+  "elegir": 1,
+  "items": [
+   {
+    "n": 1,
+    "tipo": "redaccion",
+    "tipoTexto": "composition",
+    "enunciado": "a) Do you think student exchange programmes are a good idea for teenagers? Give your opinion.",
+    "minPalabras": 140,
+    "maxPalabras": 180,
+    "modelo": "Every year thousands of teenagers spend a few months in another country as exchange students. In my opinion, these programmes are a very good idea, although they are not perfect for everybody.\n\nFirst of all, living abroad is the best way to learn a language. When you have to order food, ask for directions or talk to your host family every day, you improve much faster than in a classroom. Moreover, students discover a different culture and learn to see their own country from a new point of view.\n\nAlso, an exchange makes young people more independent. They have to solve problems without their parents and make new friends on their own.\n\nHowever, there are some disadvantages. Exchanges can be expensive, and some teenagers feel homesick or lonely at the beginning.\n\nIn conclusion, I believe the advantages are greater than the disadvantages. With some preparation and an open mind, an exchange can be an unforgettable experience.",
+    "criterios": [
+     "Presentación: párrafos claros, puntuación correcta.",
+     "Organización: estructura del tipo de texto (email; for & against; opinion essay), registro adecuado, ideas enlazadas con conectores.",
+     "Contenido: me ciño al tema, ideas suficientes y variadas, sin repeticiones.",
+     "Corrección gramatical: frases bien construidas, variedad de estructuras, sin traducir del español.",
+     "Vocabulario: rico y no copiado del texto; menos de 4 faltas de ortografía (más de 3 restan)."
+    ],
+    "explicacion": "Opinion essay: introducción con la postura, un párrafo por idea con conectores (first of all, moreover, also, however, in conclusion), conclusión con la opinión final. Entre 140 y 180 palabras: por debajo de 140 baja el tope de nota."
+   },
+   {
+    "n": 2,
+    "tipo": "redaccion",
+    "tipoTexto": "email",
+    "enunciado": "b) Write an email to a friend who is going to study abroad next year. Tell him or her about your own trip to another country and give some advice.",
+    "minPalabras": 140,
+    "maxPalabras": 180,
+    "modelo": "Hi Daniel,\n\nHow are you? I was really happy to hear that you are going to study in Ireland next year. I'm sure it will be a great adventure, and I would like to give you some advice because I spent a month in Scotland last summer.\n\nAt first, I felt a bit nervous because I could not understand people when they spoke fast. But after two weeks everything was easier, and now I miss my host family a lot. They took me to the mountains and taught me to cook a typical Scottish breakfast!\n\nHere are my tips. First, talk to everybody, even if you make mistakes. Second, try new food and join the activities at school, because that is the best way to make friends. Finally, don't forget to call your parents from time to time.\n\nWhy don't we meet next weekend? I can show you my photos and tell you more.\n\nWrite soon,",
+    "criterios": [
+     "Presentación: párrafos claros, puntuación correcta.",
+     "Organización: estructura del tipo de texto (email; for & against; opinion essay), registro adecuado, ideas enlazadas con conectores.",
+     "Contenido: me ciño al tema, ideas suficientes y variadas, sin repeticiones.",
+     "Corrección gramatical: frases bien construidas, variedad de estructuras, sin traducir del español.",
+     "Vocabulario: rico y no copiado del texto; menos de 4 faltas de ortografía (más de 3 restan)."
+    ],
+    "explicacion": "Email informal: saludo, motivo, relato de la propia experiencia en pasado, consejos con imperativos o «You should…», propuesta final y despedida SIN firmar."
+   }
+  ],
+  "examenNumero": 13
+ }
+]

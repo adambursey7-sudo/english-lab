@@ -3,7 +3,9 @@ import { BANCO } from '../banco';
 import { DESTREZAS_DE as DESTREZAS, NOMBRES_DESTREZA, NOMBRES_EXAMEN, etiquetaParte, nombreDestreza, type Ejercicio } from '../banco/tipos';
 import { bandaDe } from '../motor/corregir';
 import { practicarParte } from '../motor/examen';
-import { borrarHistorial, leerHistorial, paraMejorar, porcentaje, resumenDestreza, type ParteParaMejorar, type Registro } from '../motor/historial';
+import { MisPalabras } from '../componentes/MisPalabras';
+import { codigoEjercicio } from '../motor/codigos';
+import { borrarHistorial, fichasDeEjercicios, leerHistorial, ordinal, paraMejorar, porcentaje, resumenDestreza, type ParteParaMejorar, type Registro } from '../motor/historial';
 import { cargarNotas, fechaNota, leerNotasGuardadas, mediaNotas, notasDe, sobreDiez, textoNota, tituloNota, type NotaProfe, type NotasProfe } from '../motor/notas';
 import { examenesDe, examenesPropios, type Perfil } from '../motor/perfiles';
 
@@ -12,6 +14,8 @@ interface Props {
   onInicio: () => void;
   /** Practicar una parte desde «Para mejorar». */
   onEmpezar: (lista: Ejercicio[]) => void;
+  /** Volver a ver los errores de un intento guardado. */
+  onRevisar: (ejercicio: Ejercicio, registro: Registro) => void;
 }
 
 const TEXTO_ESTADO: Record<ParteParaMejorar['estado'], string> = {
@@ -22,13 +26,14 @@ const TEXTO_ESTADO: Record<ParteParaMejorar['estado'], string> = {
 };
 
 /** Progreso del alumno: resumen por destreza, dónde mejorar, las notas que pone Adam y todo lo hecho, por días. */
-export function MisResultados({ perfil, onInicio, onEmpezar }: Props) {
+export function MisResultados({ perfil, onInicio, onEmpezar, onRevisar }: Props) {
   const [historial, setHistorial] = useState<Registro[]>(() => leerHistorial(perfil.id));
   const [notas, setNotas] = useState<NotasProfe>(leerNotasGuardadas);
   const [cargando, setCargando] = useState(true);
   const [confirmar, setConfirmar] = useState(false);
   const porId = new Map<string, Ejercicio>(BANCO.map((e) => [e.id, e]));
   const dias = agruparPorDia(historial);
+  const fichas = fichasDeEjercicios(historial, (id) => porId.get(id));
   const misNotas = notasDe(notas, perfil.id);
   const examenes = examenesDe(perfil).filter((x) => examenesPropios(perfil).includes(x) ||historial.some((r) => porId.get(r.id)?.examen === x) || misNotas.some((n) => n.examen === x));
   const mejorar = examenes.flatMap((x) => paraMejorar(historial, x));
@@ -138,6 +143,29 @@ export function MisResultados({ perfil, onInicio, onEmpezar }: Props) {
               )}
             </section>
 
+            <MisPalabras />
+
+            {fichas.length > 0 && (
+              <section className="bloque">
+                <h2>Mis ejercicios</h2>
+                <p className="silencio pequeno">El color dice cuántas veces lo has hecho: verde, una; amarillo, dos; rojo, tres o más. Debajo, los errores de cada vez.</p>
+                <div className="lista">
+                  {fichas.slice(0, 40).map((f) => (
+                    <div key={f.ejercicio.id} className={`tarjeta quieta ejercicio-hecho vez-${f.semaforo} tono-${f.ejercicio.destreza}`}>
+                      <b><span className="codigo">{codigoEjercicio(f.ejercicio)}</span> · {f.ejercicio.nombreParte}</b>
+                      <small>{NOMBRES_EXAMEN[f.ejercicio.examen]} · {NOMBRES_DESTREZA[f.ejercicio.destreza]} · {f.intentos.length} {f.intentos.length === 1 ? 'vez' : 'veces'} (la {ordinal(f.intentos.length)})</small>
+                      {f.recordatorio && <span className="recordatorio">{f.recordatorio}</span>}
+                      <span className="acciones-ejercicio">
+                        {f.revisable && <button type="button" className="btn chico sec" onClick={() => onRevisar(f.ejercicio, f.revisable!)}>Ver mis errores</button>}
+                        <button type="button" className="btn chico sec" onClick={() => onEmpezar([f.ejercicio])}>Repetir</button>
+                      </span>
+                    </div>
+                  ))}
+                </div>
+                {fichas.length > 40 && <p className="silencio pequeno">Se enseñan los 40 últimos.</p>}
+              </section>
+            )}
+
             {historial.length > 0 && (
               <section className="bloque">
                 <h2>Todo lo hecho</h2>
@@ -152,7 +180,7 @@ export function MisResultados({ perfil, onInicio, onEmpezar }: Props) {
                         return (
                           <div key={`${r.id}-${r.fecha}-${i}`} className={`tarjeta quieta${e ? ` tono-${e.destreza}` : ''}`}>
                             <b>{e ? `${etiquetaParte(e.examen, e.parte)} · ${e.nombreParte}` : 'Ejercicio retirado del banco'}</b>
-                            <small>{e ? `${NOMBRES_EXAMEN[e.examen]} · ${NOMBRES_DESTREZA[e.destreza]}` : ''}{e?.examenNumero ? ` · examen ${e.examenNumero}` : ''} · {hora(r.fecha)}</small>
+                            <small>{e ? `${NOMBRES_EXAMEN[e.examen]} · ${NOMBRES_DESTREZA[e.destreza]}` : ''}{e?.examenNumero ? ` · ${codigoEjercicio(e).split(' · ')[0]}` : ''} · {hora(r.fecha)}</small>
                             {nota === null ? (
                               <span className="mejor neutro">enviado</span>
                             ) : (

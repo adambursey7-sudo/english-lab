@@ -1,5 +1,6 @@
 import { destrezasDe, ejerciciosDe, partesDe } from '../banco';
-import type { Destreza, Examen } from '../banco/tipos';
+import type { Destreza, Ejercicio, Examen, Respuestas } from '../banco/tipos';
+import { TIPOS_EVALUABLES } from '../banco/tipos';
 import { perfilActivo } from './perfiles';
 
 /** Un ejercicio corregido en este móvil: cuántas acertó de cuántas se corrigen solas (0 de 0 en Writing y Speaking). */
@@ -8,10 +9,12 @@ export interface Registro {
   fecha: string;
   aciertos: number;
   total: number;
+  /** Lo que contestó (solo lo que se corrige solo), para poder volver a ver sus errores. Solo se guarda en el último intento de cada ejercicio. */
+  respuestas?: Respuestas;
 }
 
 const CLAVE = 'english-lab.historial';
-const MAX = 500;
+const MAX = 1500;
 
 /** Cada alumno tiene su historial en el móvil; sin alumno elegido se usa la clave antigua. */
 function claveDe(perfilId: string | undefined): string {
@@ -34,7 +37,10 @@ export function apuntarResultado(resultados: Omit<Registro, 'fecha'>[], ahora = 
   try {
     const fecha = ahora.toISOString();
     const nuevos = resultados.map((r) => ({ ...r, fecha }));
-    localStorage.setItem(claveDe(perfilId), JSON.stringify([...leerHistorial(perfilId), ...nuevos].slice(-MAX)));
+    // Las respuestas solo se guardan del último intento de cada ejercicio: los anteriores conservan la nota, no el detalle.
+    const ids = new Set(nuevos.filter((r) => r.respuestas).map((r) => r.id));
+    const antes = leerHistorial(perfilId).map((r) => (r.respuestas && ids.has(r.id) ? { id: r.id, fecha: r.fecha, aciertos: r.aciertos, total: r.total } : r));
+    localStorage.setItem(claveDe(perfilId), JSON.stringify([...antes, ...nuevos].slice(-MAX)));
   } catch {
     // Sin almacenamiento (modo privado): el inicio no enseñará progreso, nada más.
   }
@@ -154,4 +160,80 @@ export function paraMejorar(historial: Registro[], examen: Examen): ParteParaMej
     }
   }
   return lista.sort((a, b) => orden[a.estado] - orden[b.estado] || porcentaje(a.mejor ?? { aciertos: 0, total: 0 }) - porcentaje(b.mejor ?? { aciertos: 0, total: 0 }) || a.destreza.localeCompare(b.destreza) || a.parte - b.parte);
+}
+
+/** Las respuestas que merece la pena guardar para revisar: solo los items que se corrigen solos. */
+export function respuestasCorregibles(ejercicio: Ejercicio, respuestas: Respuestas): Respuestas {
+  const sal: Respuestas = {};
+  for (const i of ejercicio.items) if (TIPOS_EVALUABLES.has(i.tipo) && respuestas[i.n] !== undefined) sal[i.n] = respuestas[i.n];
+  return sal;
+}
+
+// ---- Cuántas veces se ha hecho cada ejercicio (el semáforo y el recordatorio) ----
+
+/** Todos los intentos de un ejercicio, del primero al último. */
+export function intentosDe(historial: Registro[], id: string): Registro[] {
+  return historial.filter((r) => r.id === id);
+}
+
+/** Errores de un intento (solo cuenta lo que se corrige solo); null si no se corrige solo. */
+export function erroresDe(r: Pick<Registro, 'aciertos' | 'total'>): number | null {
+  return r.total === 0 ? null : r.total - r.aciertos;
+}
+
+export type Semaforo = 'verde' | 'amarillo' | 'rojo';
+
+/** El color de la vez N de un ejercicio: la primera, verde; la segunda, amarillo; la tercera y siguientes, rojo. */
+export function semaforo(vez: number): Semaforo {
+  return vez <= 1 ? 'verde' : vez === 2 ? 'amarillo' : 'rojo';
+}
+
+export function ordinal(vez: number): string {
+  return vez === 1 ? 'primera' : vez === 2 ? 'segunda' : vez === 3 ? 'tercera' : `${vez}.ª`;
+}
+
+/** «4 → 2 → 0 errores» (o «4 errores»): lo que fue pasando en cada intento; los que no se corrigen solos no cuentan. */
+export function recordatorio(intentos: Registro[]): string {
+  const errores = intentos.map(erroresDe).filter((x): x is number => x !== null);
+  if (errores.length === 0) return '';
+  return `${errores.join(' → ')} ${errores.length === 1 && errores[0] === 1 ? 'error' : 'errores'}`;
+}
+
+/** Un ejercicio con todo lo que se sabe de sus intentos, para la lista «Mis ejercicios». */
+export interface FichaEjercicio {
+  ejercicio: Ejercicio;
+  intentos: Registro[];
+  semaforo: Semaforo;
+  recordatorio: string;
+  /** Último intento con respuestas guardadas (se puede revisar). */
+  revisable?: Registro;
+}
+
+/** Los ejercicios que se han hecho, el último hecho primero. */
+export function fichasDeEjercicios(historial: Registro[], buscar: (id: string) => Ejercicio | undefined): FichaEjercicio[] {
+  const porId = new Map<string, Registro[]>();
+  for (const r of historial) porId.set(r.id, [...(porId.get(r.id) ?? []), r]);
+  const fichas: FichaEjercicio[] = [];
+  for (const [id, intentos] of porId) {
+    const ejercicio = buscar(id);
+    if (!ejercicio) continue;
+    const ultimo = intentos[intentos.length - 1];
+    fichas.push({ ejercicio, intentos, semaforo: semaforo(intentos.length), recordatorio: recordatorio(intentos), revisable: ultimo.respuestas ? ultimo : undefined });
+  }
+  return fichas.sort((a, b) => b.intentos[b.intentos.length - 1].fecha.localeCompare(a.intentos[a.intentos.length - 1].fecha));
+}
+
+/** Cuántas veces se ha hecho un examen numerado: lo máximo que se ha repetido cualquiera de sus partes. */
+export function vecesExamen(historial: Registro[], examen: Examen, destreza: Destreza, numero: number): number {
+  const ids = ejerciciosDe(examen, destreza).filter((e) => e.examenNumero === numero).map((e) => e.id);
+  return ids.reduce((m, id) => Math.max(m, intentosDe(historial, id).length), 0);
+}
+
+/** El primer examen numerado que el alumno todavía no ha hecho entero (todas sus partes con algún intento); si los ha hecho todos, el primero. */
+export function siguienteNumero(historial: Registro[], examen: Examen, destreza: Destreza, numeros: number[]): number | undefined {
+  const hecho = (n: number) => {
+    const ids = ejerciciosDe(examen, destreza).filter((e) => e.examenNumero === n).map((e) => e.id);
+    return ids.length > 0 && ids.every((id) => intentosDe(historial, id).length > 0);
+  };
+  return numeros.find((n) => !hecho(n)) ?? numeros[0];
 }

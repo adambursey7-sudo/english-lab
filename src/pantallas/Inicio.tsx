@@ -1,10 +1,11 @@
 import { ES_PRODUCTO, leerMarca, urlLogo } from '../marca';
-import { useEffect, useState } from 'react';
+import { useEffect, useState, type FormEvent } from 'react';
 import { destrezasDe, partesDe } from '../banco';
 import { DESTREZAS_DE as DESTREZAS, NOMBRES_DESTREZA, NOMBRES_EXAMEN, etiquetaParte, nombreDestreza, type Destreza, type Ejercicio, type Examen } from '../banco/tipos';
 import { Instalar } from '../componentes/Instalar';
 import { minutosDe, montarExamen, montarExamenNumero, numerosExamen, practicarParte } from '../motor/examen';
-import { hechosEstaSemana, leerHistorial, mejorDeParte, paraMejorar, porcentaje, rachaDias, resumenDestreza } from '../motor/historial';
+import { hechosEstaSemana, leerHistorial, mejorDeParte, ordinal, paraMejorar, porcentaje, rachaDias, resumenDestreza, semaforo, siguienteNumero, vecesExamen } from '../motor/historial';
+import { codigoExamen, leerCodigo } from '../motor/codigos';
 import { cargarNotas, leerNotasGuardadas, mediaNotas, notasDe, sobreDiez, textoNota, type NotasProfe } from '../motor/notas';
 import { Cara } from '../componentes/Cara';
 import { etiquetaExamenes, examenesDe, type Perfil } from '../motor/perfiles';
@@ -48,13 +49,18 @@ export function Inicio({ perfil, onEmpezar, onResultados, onCambiarPerfil, onCon
   const [historial] = useState(() => (perfil ? leerHistorial(perfil.id) : []));
   const [notas, setNotas] = useState<NotasProfe>(leerNotasGuardadas);
   /** Qué examen completo: un número concreto o 'azar' (una parte de cada, al azar). */
-  const [numeroElegido, setNumero] = useState<number | 'azar'>(1);
+  const [numeroElegido, setNumero] = useState<number | 'azar' | undefined>(undefined);
+  const [codigoTexto, setCodigoTexto] = useState('');
+  const [avisoCodigo, setAvisoCodigo] = useState('');
   // Al cambiar de examen, la destreza tiene que existir en él (la PAU solo tiene «prueba»).
   const destreza = DESTREZAS[examen].includes(destrezaElegida) ? destrezaElegida : DESTREZAS[examen][0];
   const disponibles = destrezasDe(examen);
   const partes = partesDe(examen, destreza);
   const numeros = numerosExamen(examen, destreza);
-  const numero = numeroElegido !== 'azar' && !numeros.includes(numeroElegido) ? (numeros[0] ?? 'azar') : numeroElegido;
+  // Sin elegir nada, se ofrece el primer examen que todavía no ha hecho entero (todos los alumnos van en el mismo orden).
+  const sugerido = siguienteNumero(historial, examen, destreza, numeros);
+  const numero = numeroElegido === 'azar' ? 'azar' : numeroElegido !== undefined && numeros.includes(numeroElegido) ? numeroElegido : (sugerido ?? 'azar');
+  const veces = perfil && numero !== 'azar' ? vecesExamen(historial, examen, destreza, numero) : 0;
   const examenCompleto = numero === 'azar' ? montarExamen(examen, destreza) : montarExamenNumero(examen, destreza, numero);
   const semana = hechosEstaSemana(historial);
   const misNotas = perfil ? notasDe(notas, perfil.id) : [];
@@ -62,6 +68,20 @@ export function Inicio({ perfil, onEmpezar, onResultados, onCambiarPerfil, onCon
   // Lo primero de «Para mejorar» que no vaya ya bien: lo que toca hoy.
   const toca = perfil ? paraMejorar(historial, examen).find((p) => p.estado !== 'bien') : undefined;
   const ultimaNota = misNotas[0]; // vienen de la más nueva a la más vieja
+
+  /** Buscar un examen por su código (C1-003): cambia a su examen y su destreza y lo deja elegido. */
+  const buscarCodigo = (ev: FormEvent) => {
+    ev.preventDefault();
+    const c = leerCodigo(codigoTexto, examen);
+    if (!c) return setAvisoCodigo('No entiendo ese código. Escribe algo como C1-003 o PAU-002.');
+    if (!examenes.includes(c.examen)) return setAvisoCodigo(`${codigoExamen(c.examen, c.numero)} no es de tu examen.`);
+    const d = DESTREZAS[c.examen].find((x) => numerosExamen(c.examen, x).includes(c.numero));
+    if (!d) return setAvisoCodigo(`${codigoExamen(c.examen, c.numero)} todavía no existe.`);
+    setAvisoCodigo('');
+    setExamen(c.examen);
+    setDestreza(d);
+    setNumero(c.numero);
+  };
 
   // Las notas de Adam se bajan al abrir (si no hay red, quedan las de la última vez).
   useEffect(() => {
@@ -164,6 +184,12 @@ export function Inicio({ perfil, onEmpezar, onResultados, onCambiarPerfil, onCon
           </div>
         )}
 
+        <form className="buscar-codigo" onSubmit={buscarCodigo}>
+          <input type="text" inputMode="text" autoCapitalize="characters" autoComplete="off" spellCheck={false} placeholder="Buscar examen por código: C1-003" aria-label="Código del examen" value={codigoTexto} onChange={(e) => { setCodigoTexto(e.target.value); setAvisoCodigo(''); }} />
+          <button type="submit" className="btn chico sec">Buscar</button>
+          {avisoCodigo && <span className="aviso" role="alert">{avisoCodigo}</span>}
+        </form>
+
         {ES_PRODUCTO && (
           <a className="btn" href="#/crear" style={{ textAlign: 'center', textDecoration: 'none' }}>Crear un examen nuevo para imprimir</a>
         )}
@@ -172,23 +198,28 @@ export function Inicio({ perfil, onEmpezar, onResultados, onCambiarPerfil, onCon
         {examenCompleto.length > 0 && (
           <section className={`examen-completo tono-${destreza}`}>
             <div>
-              <h2>Examen completo</h2>
+              <h2>Examen completo{numero !== 'azar' && <> · <span className="codigo">{codigoExamen(examen, numero)}</span></>}</h2>
               <p className="silencio">
                 {nombreDestreza(examen, destreza)}: {examenCompleto.length === 1 ? 'una parte' : `${examenCompleto.length} partes seguidas`}, {minutosDe(examenCompleto)} min. Como el día del examen; se corrige al final.
+                {perfil && numero !== 'azar' && (
+                  <span className={`ficha-veces vez-${semaforo(veces === 0 ? 1 : veces)}`}>
+                    {veces === 0 ? 'Nuevo' : `Hecho ${veces} ${veces === 1 ? 'vez' : 'veces'} (la ${ordinal(veces)})`}
+                  </span>
+                )}
               </p>
             </div>
             <button className="btn chico" onClick={() => onEmpezar(examenCompleto)}>Empezar</button>
             {numeros.length > 1 && (
               <div className="numeros fichas" role="group" aria-label="Qué examen">
                 {numeros.map((n) => (
-                  <button key={n} className="ficha mini" aria-pressed={numero === n} onClick={() => setNumero(n)}>Examen {n}</button>
+                  <button key={n} className="ficha mini codigo" aria-pressed={numero === n} onClick={() => setNumero(n)}>{codigoExamen(examen, n)}</button>
                 ))}
                 <button className="ficha mini" aria-pressed={numero === 'azar'} onClick={() => setNumero('azar')}>Mezcla</button>
               </div>
             )}
             {numero !== 'azar' && (
               <a className="enlace-pdf" href={`#/imprimir/${examen}/${numero}`} target="_blank" rel="noopener">
-                Cuadernillo en PDF del examen {numero} <span className="silencio">(todas las partes, para hacerlo en papel)</span>
+                Cuadernillo en PDF del examen {codigoExamen(examen, numero)} <span className="silencio">(todas las partes, para hacerlo en papel)</span>
               </a>
             )}
           </section>

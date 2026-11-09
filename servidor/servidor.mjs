@@ -11,6 +11,7 @@ import { createServer } from 'node:http';
 import { existsSync, mkdirSync, readFileSync, readdirSync, renameSync, writeFileSync, createReadStream, statSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { consultar, limpiaContexto, limpiaPalabra } from './diccionario.mjs';
 
 const AQUI = dirname(fileURLToPath(import.meta.url));
 const PUERTO = Number(process.env.PUERTO ?? 4180);
@@ -72,6 +73,17 @@ function demasiados(id) {
   if (lista.length >= 60) return true;
   lista.push(ahora);
   envios.set(id, lista);
+  return false;
+}
+
+// Consultas al diccionario: 40 por hora y alumno (cada una que no esté en la caché gasta cuota de Claude).
+const consultas = new Map();
+function demasiadasConsultas(id) {
+  const ahora = Date.now();
+  const lista = (consultas.get(id) ?? []).filter((t) => ahora - t < 3_600_000);
+  if (lista.length >= 40) return true;
+  lista.push(ahora);
+  consultas.set(id, lista);
   return false;
 }
 
@@ -193,6 +205,18 @@ const servidor = createServer(async (req, res) => {
       const meta = { id, alumno, fecha: new Date().toISOString(), tipo: 'audio', ejercicio: idEjercicio(url.searchParams.get('ejercicio')), n: Number(url.searchParams.get('n')) || 0, numero: Number(url.searchParams.get('numero')) || 0, parte: Number(url.searchParams.get('parte')) || 0, titulo: limpio(url.searchParams.get('titulo'), 200), audio: `${id}.${ext}` };
       writeFileSync(join(c, `${id}.json`), JSON.stringify(meta, null, 1));
       return responder(res, 201, { ok: true, id }, cors);
+    }
+    if (req.method === 'POST' && url.pathname === '/api/diccionario') {
+      const alumno = alumnoDe(req);
+      if (demasiadasConsultas(alumno)) throw new Fallo(429, 'Demasiadas consultas seguidas: espera un poco.');
+      const datos = objetoJson(await cuerpo(req, 5_000));
+      const palabra = limpiaPalabra(datos.palabra);
+      if (!palabra) throw new Fallo(400, 'Escribe una palabra (o una expresión de hasta tres).');
+      try {
+        return responder(res, 200, await consultar(RAIZ, palabra, limpiaContexto(datos.contexto)), cors);
+      } catch (e) {
+        throw new Fallo(e.estado ?? 502, e.message);
+      }
     }
     if (req.method === 'GET' && url.pathname === '/api/notas') {
       const alumno = alumnoDe(req);

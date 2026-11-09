@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { estadoDe, hechosEstaSemana, mejorDeParte, mejorNota, paraMejorar, porcentaje, rachaDias, resumenDestreza, type Registro } from './historial';
+import { erroresDe, fichasDeEjercicios, ordinal, recordatorio, semaforo, siguienteNumero, vecesExamen, estadoDe, hechosEstaSemana, mejorDeParte, mejorNota, paraMejorar, porcentaje, rachaDias, resumenDestreza, type Registro } from './historial';
 import { ejerciciosDe } from '../banco';
 
 const c1 = ejerciciosDe('c1', 'reading-use');
@@ -70,5 +70,43 @@ describe('rachaDias', () => {
   it('un hueco corta la racha', () => {
     expect(rachaDias([en('2026-10-25'), en('2026-10-29')], hoy)).toBe(1);
     expect(rachaDias([], hoy)).toBe(0);
+  });
+});
+
+describe('veces hechas, semáforo y recordatorio', () => {
+  const intentos: Registro[] = [
+    { id: part1.id, fecha: '2026-10-20T10:00:00.000Z', aciertos: 4, total: 8 },
+    { id: part1.id, fecha: '2026-10-21T10:00:00.000Z', aciertos: 6, total: 8 },
+    { id: part1.id, fecha: '2026-10-22T10:00:00.000Z', aciertos: 8, total: 8 },
+  ];
+  it('verde la primera vez, amarillo la segunda y rojo la tercera y siguientes', () => {
+    expect([1, 2, 3, 4, 9].map(semaforo)).toEqual(['verde', 'amarillo', 'rojo', 'rojo', 'rojo']);
+    expect([1, 2, 3, 4].map(ordinal)).toEqual(['primera', 'segunda', 'tercera', '4.ª']);
+  });
+  it('el recordatorio cuenta los errores de cada vez', () => {
+    expect(erroresDe({ aciertos: 6, total: 8 })).toBe(2);
+    expect(erroresDe({ aciertos: 0, total: 0 })).toBeNull();
+    expect(recordatorio(intentos)).toBe('4 → 2 → 0 errores');
+    expect(recordatorio(intentos.slice(0, 1))).toBe('4 errores');
+    expect(recordatorio([{ id: 'x', fecha: '', aciertos: 7, total: 8 }])).toBe('1 error');
+    expect(recordatorio([{ id: 'w', fecha: '', aciertos: 0, total: 0 }])).toBe('');
+  });
+  it('las fichas agrupan los intentos y dejan revisar el último con respuestas', () => {
+    const con: Registro[] = [intentos[0], { ...intentos[1], respuestas: { 1: '0' } }];
+    const fichas = fichasDeEjercicios(con, (id) => (id === part1.id ? part1 : undefined));
+    expect(fichas).toHaveLength(1);
+    expect(fichas[0].semaforo).toBe('amarillo');
+    expect(fichas[0].recordatorio).toBe('4 → 2 errores');
+    expect(fichas[0].revisable?.respuestas).toEqual({ 1: '0' });
+    expect(fichasDeEjercicios(con, () => undefined)).toEqual([]);
+  });
+  it('cuenta las veces de un examen numerado y elige el siguiente sin hacer', () => {
+    const ex1 = ejerciciosDe('c1', 'reading-use').filter((e) => e.examenNumero === 1);
+    const todos = ex1.map((e) => ({ id: e.id, fecha: '2026-10-20T10:00:00.000Z', aciertos: 1, total: 2 }));
+    expect(vecesExamen([], 'c1', 'reading-use', 1)).toBe(0);
+    expect(vecesExamen([...todos, todos[0]], 'c1', 'reading-use', 1)).toBe(2);
+    expect(siguienteNumero([], 'c1', 'reading-use', [1, 2, 3])).toBe(1);
+    expect(siguienteNumero(todos, 'c1', 'reading-use', [1, 2, 3])).toBe(2);
+    expect(siguienteNumero(todos.slice(1), 'c1', 'reading-use', [1, 2, 3])).toBe(1);
   });
 });

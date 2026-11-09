@@ -1,0 +1,363 @@
+[
+ {
+  "id": "pau-prueba-5-x12",
+  "examen": "pau",
+  "destreza": "prueba",
+  "parte": 5,
+  "nombreParte": "Comment on a situation",
+  "instrucciones": "5. Choose ONLY 3 of the following situations and WRITE what you would say in each one to show that you understand the context of the situation. Write between 10 and 25 words. (1.5 points) Only the first three you answer will be marked.",
+  "minutos": 10,
+  "elegir": 3,
+  "items": [
+   {
+    "n": 1,
+    "tipo": "redaccion",
+    "tipoTexto": "situation",
+    "enunciado": "a) Your school is thinking of offering cooking classes for teenagers after lessons. A classmate asks if you think it is a good idea. Give your opinion.",
+    "minPalabras": 10,
+    "maxPalabras": 25,
+    "modelo": "I think it's a great idea. Cooking is a useful skill, and it would help us eat healthier food when we live on our own.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ],
+    "explicacion": "Dar una opinión: «I think… / In my opinion…» con una razón (habilidad útil, comida sana, independencia). 10–25 palabras."
+   },
+   {
+    "n": 2,
+    "tipo": "redaccion",
+    "tipoTexto": "situation",
+    "enunciado": "b) Your friend wants to learn to cook but does not know where to start. Suggest something he could do.",
+    "minPalabras": 10,
+    "maxPalabras": 25,
+    "modelo": "Why don't you start with something easy, like pasta or an omelette? You could also watch some videos online and practise at home.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ],
+    "explicacion": "Sugerir: «Why don't you…?», «You could…», «How about…?» con una idea concreta y fácil."
+   },
+   {
+    "n": 3,
+    "tipo": "redaccion",
+    "tipoTexto": "situation",
+    "enunciado": "c) You burnt the cake you were baking for your sister's birthday. Apologise to her.",
+    "minPalabras": 10,
+    "maxPalabras": 25,
+    "modelo": "I'm really sorry, I left the cake in the oven for too long and it burnt. Let's buy a new one together this afternoon.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ],
+    "explicacion": "Pedir perdón: «I'm really sorry…», explicar brevemente lo ocurrido (pasado) y ofrecer una solución."
+   },
+   {
+    "n": 4,
+    "tipo": "redaccion",
+    "tipoTexto": "situation",
+    "enunciado": "d) A friend invites you to a cooking class on Saturday morning, but you have a football match. Refuse politely.",
+    "minPalabras": 10,
+    "maxPalabras": 25,
+    "modelo": "Thanks for inviting me, but I'm afraid I can't come on Saturday because I have a match. Maybe we could go together next time.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ],
+    "explicacion": "Rechazar con educación: agradecer, «I'm afraid I can't…», dar la razón y, si se quiere, proponer otra ocasión."
+   },
+   {
+    "n": 5,
+    "tipo": "redaccion",
+    "tipoTexto": "situation",
+    "enunciado": "e) You paid for a cooking course, but the teacher cancelled three lessons without warning. Complain to the manager.",
+    "minPalabras": 10,
+    "maxPalabras": 25,
+    "modelo": "Excuse me, I'm not happy because three lessons were cancelled without warning. I would like some of my money back, please.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ],
+    "explicacion": "Quejarse con educación: «I'm not happy because…», exponer el problema y pedir una solución (devolución, clases nuevas)."
+   }
+  ],
+  "examenNumero": 12
+ },
+ {
+  "id": "pau-prueba-4-x12",
+  "examen": "pau",
+  "destreza": "prueba",
+  "parte": 4,
+  "nombreParte": "Complete a conversation",
+  "titulo": "Talking about a career in e-sports",
+  "instrucciones": "4. READ this conversation and COMPLETE your part. Write the numbers (1-6) and complete each sentence on your exam paper. (1.5 points) If a gap ends with a question mark, you must write a question.",
+  "minutos": 10,
+  "texto": "Your friend: Guess what? I’ve decided to try to become a professional e-sports player.\nYou: Really? {{1}}\nYour friend: I’ve been playing since I was twelve, and last month my team won a small tournament.\nYou: That’s impressive! And {{2}}?\nYour friend: About five hours a day, after school and at weekends.\nYou: That’s a lot of time. {{3}}\nYour friend: Yes, my parents are worried about that. They want me to finish my studies first.\nYou: I think they are right. {{4}}\nYour friend: That’s a good idea. I could study computer science at university and keep playing.\nYou: And {{5}}?\nYour friend: There’s a big competition in Madrid next spring. We want to take part.\nYour friend: Thanks for listening. Your advice is really important to me.\nYou: {{6}}",
+  "items": [
+   {
+    "n": 1,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 1",
+    "minPalabras": 2,
+    "maxPalabras": 25,
+    "modelo": "How long have you been playing?  /  What makes you think you are good enough?",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ],
+    "explicacion": "El amigo contesta «I’ve been playing since I was twelve»: preguntas por su experiencia o por qué cree que puede conseguirlo."
+   },
+   {
+    "n": 2,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 2 (acaba en «?»: tiene que ser una pregunta)",
+    "minPalabras": 2,
+    "maxPalabras": 25,
+    "modelo": "how many hours do you practise every day  /  how often do you train",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ],
+    "explicacion": "La respuesta «About five hours a day» indica que preguntas cuánto tiempo practica. El «And» y el «?» ya están escritos."
+   },
+   {
+    "n": 3,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 3",
+    "minPalabras": 2,
+    "maxPalabras": 25,
+    "modelo": "Don’t you think it might affect your studies?  /  Do your parents agree with your plan?",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ],
+    "explicacion": "La respuesta «my parents are worried... finish my studies first» encaja con una pregunta sobre los estudios o sobre los padres."
+   },
+   {
+    "n": 4,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 4",
+    "minPalabras": 2,
+    "maxPalabras": 25,
+    "modelo": "You should finish school and then play in your free time.  /  Why don’t you study first and play professionally later?",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ],
+    "explicacion": "Tras «I think they are right», das un consejo que lleva al amigo a decir «That’s a good idea» y a hablar de la universidad."
+   },
+   {
+    "n": 5,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 5 (acaba en «?»: tiene que ser una pregunta)",
+    "minPalabras": 2,
+    "maxPalabras": 25,
+    "modelo": "what is your next competition  /  when is your team’s next tournament",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ],
+    "explicacion": "El amigo habla de «a big competition in Madrid next spring», así que preguntas por su próximo torneo."
+   },
+   {
+    "n": 6,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 6",
+    "minPalabras": 2,
+    "maxPalabras": 25,
+    "modelo": "You’re welcome! I hope you do well in the competition.  /  No problem. Good luck with everything!",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ],
+    "explicacion": "Cierra la conversación respondiendo a «Thanks for listening» con cortesía y deseando suerte."
+   }
+  ],
+  "examenNumero": 12
+ },
+ {
+  "id": "pau-prueba-1-x12",
+  "examen": "pau",
+  "destreza": "prueba",
+  "parte": 1,
+  "nombreParte": "Comprensión del texto",
+  "titulo": "Two weeks away from home",
+  "instrucciones": "Read the text and answer questions 1, 2 and 3. In question 1, copy the exact words from the text as evidence; in question 2, copy no more than 10 words; in question 3, find the word in the text that matches each definition.",
+  "minutos": 25,
+  "texto": "Every July, thousands of Spanish teenagers pack their suitcases and fly to summer camps in Ireland, England or Malta. For two weeks they live with other young people from many countries, speak English all day and try activities they have never done before. Parents see the camps as a good way to improve their children's language skills, but many teenagers say they learn much more than grammar.\n\nLucía Navarro, a sixteen-year-old from Las Palmas, attended a camp near Dublin last summer. “At first I felt nervous because I could not understand the accents,” she remembers. “By the third day, however, I was joking with a boy from Poland and a girl from Italy.” Each morning the students had three hours of lessons, and in the afternoon they chose between sailing, drama and football. In the evenings, the group organised a talent show.\n\nCamps are not cheap. A two-week course can cost between 2,000 and 3,000 euros, and many families need to save for months. Because of this, some regional governments now offer grants to students with good marks and low family income. Last year, more than four hundred young people in the Canary Islands received this kind of help.\n\nSome experts, however, warn that a camp is not a magic solution. “Two weeks are not enough to become fluent,” says language teacher Mark Doyle. “What a camp really does is give students confidence. Once they realise that they can communicate with strangers, they want to keep learning.” He also advises families to choose carefully, because the quality of the programmes varies a lot.\n\nFor Lucía, the best part was not the lessons but the friendships. She still talks every week with her new friends online, and next summer she hopes to visit the girl from Italy. “I came back more independent,” she says. “And I stopped being afraid of making mistakes.”",
+  "items": [
+   {
+    "n": 1,
+    "tipo": "verdaderoFalso",
+    "pregunta": "1. Say whether the following sentences are TRUE or FALSE according to the text. COPY the evidence from the text. No marks will be given without the evidence. (1.5 points)",
+    "afirmacion": "a) Lucía found it easy to understand the accents from the beginning.",
+    "correcta": false,
+    "pruebas": [
+     "At first I felt nervous because I could not understand the accents",
+     "I felt nervous because I could not understand the accents"
+    ],
+    "explicacion": "FALSE: al principio Lucía estaba nerviosa porque no entendía los acentos. La prueba hay que copiarla tal cual del texto, sin puntos suspensivos ni número de línea."
+   },
+   {
+    "n": 2,
+    "tipo": "verdaderoFalso",
+    "afirmacion": "b) Some regional governments help students who have good marks and low family income.",
+    "correcta": true,
+    "pruebas": [
+     "some regional governments now offer grants to students with good marks and low family income",
+     "offer grants to students with good marks and low family income"
+    ],
+    "explicacion": "TRUE: el texto dice que algunos gobiernos regionales ofrecen becas a estudiantes con buenas notas y pocos ingresos familiares."
+   },
+   {
+    "n": 3,
+    "tipo": "verdaderoFalso",
+    "afirmacion": "c) Mark Doyle thinks that two weeks at a camp are enough to speak English fluently.",
+    "correcta": false,
+    "pruebas": [
+     "Two weeks are not enough to become fluent",
+     "a camp is not a magic solution"
+    ],
+    "explicacion": "FALSE: según Mark Doyle, dos semanas no bastan para dominar el idioma; el campamento da sobre todo confianza."
+   },
+   {
+    "n": 4,
+    "tipo": "palabra",
+    "pregunta": "2. ANSWER the questions below. COPY no more than 10 words and/or a number from the text to answer each question. (1.5 points)\na) How many hours of lessons did the students have each morning?",
+    "correctas": [
+     "three hours of lessons",
+     "three hours",
+     "the students had three hours of lessons",
+     "Each morning the students had three hours of lessons"
+    ],
+    "maxPalabras": 10,
+    "explicacion": "«Each morning the students had three hours of lessons». Hay que copiar del texto, no parafrasear."
+   },
+   {
+    "n": 5,
+    "tipo": "palabra",
+    "pregunta": "b) How much can a two-week course cost?",
+    "correctas": [
+     "between 2,000 and 3,000 euros",
+     "A two-week course can cost between 2,000 and 3,000 euros",
+     "can cost between 2,000 and 3,000 euros"
+    ],
+    "maxPalabras": 10,
+    "explicacion": "«A two-week course can cost between 2,000 and 3,000 euros» (hasta 10 palabras copiadas)."
+   },
+   {
+    "n": 6,
+    "tipo": "palabra",
+    "pregunta": "c) What does Lucía hope to do next summer?",
+    "correctas": [
+     "visit the girl from Italy",
+     "to visit the girl from Italy",
+     "she hopes to visit the girl from Italy",
+     "next summer she hopes to visit the girl from Italy"
+    ],
+    "maxPalabras": 10,
+    "explicacion": "«next summer she hopes to visit the girl from Italy»."
+   },
+   {
+    "n": 7,
+    "tipo": "palabra",
+    "pregunta": "3. FIND a word or expression in the text that means… (1 point)\nd) money given by an institution to help pay for studies (paragraph 3)",
+    "correctas": [
+     "grants"
+    ],
+    "explicacion": "«some regional governments now offer grants». Hay que escribir la palabra tal cual aparece en el texto."
+   },
+   {
+    "n": 8,
+    "tipo": "palabra",
+    "pregunta": "e) able to speak a language easily and correctly (paragraph 4)",
+    "correctas": [
+     "fluent"
+    ],
+    "explicacion": "«Two weeks are not enough to become fluent»."
+   },
+   {
+    "n": 9,
+    "tipo": "palabra",
+    "pregunta": "f) people you do not know (paragraph 4)",
+    "correctas": [
+     "strangers"
+    ],
+    "explicacion": "«communicate with strangers»."
+   },
+   {
+    "n": 10,
+    "tipo": "palabra",
+    "pregunta": "g) able to do things without help from others (paragraph 5)",
+    "correctas": [
+     "independent"
+    ],
+    "explicacion": "«I came back more independent»."
+   }
+  ],
+  "examenNumero": 12
+ },
+ {
+  "id": "pau-prueba-6-x12",
+  "examen": "pau",
+  "destreza": "prueba",
+  "parte": 6,
+  "nombreParte": "Composition",
+  "instrucciones": "6. Choose ONE of the following topics and WRITE a composition of about 140-180 words. If you choose the email, DO NOT SIGN it. (3 points)",
+  "minutos": 30,
+  "elegir": 1,
+  "items": [
+   {
+    "n": 1,
+    "tipo": "redaccion",
+    "tipoTexto": "composition",
+    "enunciado": "a) Should teenagers spend part of their summer holidays at a camp in another country? Give your opinion.",
+    "minPalabras": 140,
+    "maxPalabras": 180,
+    "modelo": "Every summer, thousands of teenagers travel abroad to join language or adventure camps. In my opinion, this is a great experience, although it is not suitable for everybody.\n\nFirst of all, a camp abroad is an excellent way to learn a language. When you have to order food, ask for directions and make friends in English, you improve much faster than in a classroom. Moreover, you meet people from different countries and learn to respect other cultures.\n\nAnother advantage is that young people become more independent. They have to organise their things, follow a timetable and solve small problems without their parents. This can give them a lot of confidence.\n\nHowever, camps can be expensive, and some teenagers feel homesick when they are far from their families. In these cases, it may be better to start with a short camp in their own country.\n\nIn conclusion, I think that a summer camp abroad is worth trying if you are ready to leave home for a few weeks. It is fun, useful and unforgettable.",
+    "criterios": [
+     "Presentación: párrafos claros, puntuación correcta.",
+     "Organización: estructura del tipo de texto (email; for & against; opinion essay), registro adecuado, ideas enlazadas con conectores.",
+     "Contenido: me ciño al tema, ideas suficientes y variadas, sin repeticiones.",
+     "Corrección gramatical: frases bien construidas, variedad de estructuras, sin traducir del español.",
+     "Vocabulario: rico y no copiado del texto; menos de 4 faltas de ortografía (más de 3 restan)."
+    ],
+    "explicacion": "Opinion essay: introducción con la postura, un párrafo por idea (aprendizaje de idiomas, independencia) con conectores (first of all, moreover, however, in conclusion), un contraargumento y conclusión. Entre 140 y 180 palabras: por debajo de 140 baja el tope de nota."
+   },
+   {
+    "n": 2,
+    "tipo": "redaccion",
+    "tipoTexto": "email",
+    "enunciado": "b) Write an email to a friend telling him or her about a weekend trip you took with your class and inviting your friend to go on a similar trip with you next month.",
+    "minPalabras": 140,
+    "maxPalabras": 180,
+    "modelo": "Hi Lucas,\n\nHow are things? I hope you are enjoying your new school. I’m writing to tell you about the amazing weekend I had last week.\n\nOur class went on a trip to a small village in the mountains. We left on Friday afternoon by coach and arrived just before dinner. We slept in a big wooden house and cooked our meals together, which was a lot of fun, although my pasta was a disaster! On Saturday we went hiking to a lake and had a picnic next to the water. In the evening we played cards and our teacher told us some scary stories.\n\nI loved it because I got to know my classmates much better and I took hundreds of photos.\n\nNext month my cousins and I are planning to go camping near the coast. Why don’t you come with us? We could swim, play volleyball and make a fire at night. It would be great to see you again.\n\nWrite back soon and tell me if you can come.\n\nBest wishes,",
+    "criterios": [
+     "Presentación: párrafos claros, puntuación correcta.",
+     "Organización: estructura del tipo de texto (email; for & against; opinion essay), registro adecuado, ideas enlazadas con conectores.",
+     "Contenido: me ciño al tema, ideas suficientes y variadas, sin repeticiones.",
+     "Corrección gramatical: frases bien construidas, variedad de estructuras, sin traducir del español.",
+     "Vocabulario: rico y no copiado del texto; menos de 4 faltas de ortografía (más de 3 restan)."
+    ],
+    "explicacion": "Email informal: saludo, motivo, relato de la excursión en pasado (simple past), invitación con «Why don’t you come…?» y despedida SIN firmar."
+   }
+  ],
+  "examenNumero": 12
+ }
+]

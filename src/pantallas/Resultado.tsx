@@ -1,7 +1,9 @@
 import { MODO_CLASE, PROFE } from '../marca';
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import type { Destreza, Ejercicio, Respuestas } from '../banco/tipos';
-import { apuntarResultado } from '../motor/historial';
+import { apuntarResultado, intentosDe, leerHistorial, respuestasCorregibles } from '../motor/historial';
+import { Diccionario } from '../componentes/Diccionario';
+import { InsigniaVez } from '../componentes/InsigniaVez';
 import { NOMBRES_EXAMEN, etiquetaParte } from '../banco/tipos';
 import { TextoHuecos } from '../componentes/TextoHuecos';
 import { FRASES_VINETA, alternativasDe, bandaDe, comunesDe, corrigeEjercicio, letra, partesVerdaderoFalso, textoRespuesta, vinetaDe, type ItemCorregido } from '../motor/corregir';
@@ -23,9 +25,14 @@ interface Props {
   onConsejos?: (destreza: Destreza, parte: number) => void;
   /** Ya se apuntó y se vio el pop-up (se vuelve de Consejos): no repetir ninguna de las dos cosas. */
   visto?: boolean;
+  /** Se está revisando un intento de otro día (desde «Mis ejercicios»): no se apunta nada y se dice de cuándo era. */
+  revision?: string;
 }
 
-export function Resultado({ lista, respuestas, onRepetir, onInicio, onEmpezar, onConsejos, visto }: Props) {
+export function Resultado({ lista, respuestas, onRepetir, onInicio, onEmpezar, onConsejos, visto, revision }: Props) {
+  // Lo que había apuntado antes de esta corrección (se lee una vez, antes de apuntar la de ahora).
+  const apuntado = useRef(false);
+  const [antes] = useState(() => (revision ? [] : leerHistorial()));
   const corregidos = lista.map((e) => corrigeEjercicio(e, respuestas[e.id] ?? {}));
   const fallos = fallosDe(corregidos);
   const aciertos = corregidos.reduce((n, c) => n + c.aciertos, 0);
@@ -44,14 +51,15 @@ export function Resultado({ lista, respuestas, onRepetir, onInicio, onEmpezar, o
 
   // Se apunta una vez por corrección, al entrar en la pantalla (el inicio enseña el progreso con esto).
   useEffect(() => {
-    if (visto) return;
-    apuntarResultado(corregidos.map((c) => ({ id: c.ejercicio.id, aciertos: c.aciertos, total: c.total })));
+    if (visto || revision || apuntado.current) return;
+    apuntado.current = true;
+    apuntarResultado(corregidos.map((c) => ({ id: c.ejercicio.id, aciertos: c.aciertos, total: c.total, respuestas: respuestasCorregibles(c.ejercicio, respuestas[c.ejercicio.id] ?? {}) })));
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
   return (
     <div className="app">
-      {!soloLibre && !visto && (MODO_CLASE || fallos.length > 0) && (
+      {!soloLibre && !visto && !revision && (MODO_CLASE || fallos.length > 0) && (
         <ResumenPopup vineta={MODO_CLASE ? vinetaDe(porcentaje) : undefined} fallos={fallos} onVerTodo={() => irAlFallo(fallos[0]?.ancla)} />
       )}
       <header className={`cabecera aula compacta tono-${destreza}`}>
@@ -65,6 +73,7 @@ export function Resultado({ lista, respuestas, onRepetir, onInicio, onEmpezar, o
       </header>
 
       <main className="contenido">
+        {revision && <p className="aviso-revision">Estás viendo tu intento de {revision}. Aquí no se apunta nada nuevo.</p>}
         {soloLibre ? (
           <div className="hoja nota-grande">
             <div className="cifra" style={{ fontSize: 28 }}>{pendientes > 0 ? 'Guardado' : 'Terminado'}</div>
@@ -98,6 +107,12 @@ export function Resultado({ lista, respuestas, onRepetir, onInicio, onEmpezar, o
               {etiquetaParte(c.ejercicio.examen, c.ejercicio.parte)} · {c.ejercicio.nombreParte}
               {c.total > 0 && <span className="silencio"> · {c.aciertos}/{c.total}</span>}
             </h2>
+            {!revision && perfilActivo() && (() => {
+              // Con `visto` ya se apuntó esta vez (se vuelve de Consejos): los de antes son uno menos.
+              const previos = intentosDe(antes, c.ejercicio.id);
+              const aqui = visto ? previos.slice(0, -1) : previos;
+              return <InsigniaVez vez={aqui.length + 1} previos={[...aqui, { id: c.ejercicio.id, fecha: '', aciertos: c.aciertos, total: c.total }]} />;
+            })()}
 
             {c.ejercicio.texto && (
               <div className="hoja">
@@ -205,6 +220,7 @@ export function Resultado({ lista, respuestas, onRepetir, onInicio, onEmpezar, o
           </div>
         </div>
       </main>
+      <Diccionario />
     </div>
   );
 }
