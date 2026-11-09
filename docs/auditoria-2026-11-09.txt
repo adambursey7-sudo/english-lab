@@ -1,0 +1,19 @@
+AUDITORÍA Y MEJORA DE ENGLISH LAB · 9/11/2026 · rama loop/auditoria (copia english-lab-t-auditoria, desde master 05e0cea)
+
+COMPROBADO (todo en verde)
+- typecheck, 109 tests, build normal, build:pages, build:producto + test:producto (sin alumnos ni logo de Kate en el producto).
+- Auditoría del banco: 306 ejercicios en 28 exámenes, 0 errores, 25 avisos (todos ya conocidos: prácticas sueltas sin número de examen,
+  alguna pregunta con respuestas repetidas en Use of English y el reparto de letras del B1 1, con 19 de 35 en la B).
+- Batería del servidor (scripts/probar-servidor.mjs): todo bien, con la prueba nueva de cuota.
+- Recorrido de alumno en móvil (390 px): reloj, reanudar, audio en modo examen/práctica, enviar a Adam y caída a WhatsApp: bien. El único ✘ del
+  script («sin red: el audio avisa») es del propio test: el audio ya estaba en caché y sonaba sin red.
+- Sin claves ni secretos en el repo; los PIN no están, solo sus huellas.
+
+MEJORADO
+- Servidor: cuota de disco por alumno (500 MB, MAX_DISCO_ALUMNO); pasada la cuota, 507 y la app cae a compartir. Con un PIN robado ya no se puede llenar el PC.
+
+NO TOCADO (decide Adam; ya anotado el 2/11)
+- PIN de 4 cifras con huella pública en la app: se puede sacar con la huella. Vale para clases pequeñas; para vender a academias hay que cambiarlo (PIN comprobado solo por el servidor).
+- Bloqueo por alumno: alguien que sepa su nombre puede bloquearlo con PIN malos.
+- Letras del B1 1: reordenar opciones obliga a reescribir las explicaciones («A no, B sí»).
+- Revisar a mano los exámenes generados (nadie los ha leído) y las 23 preguntas de vocabulario dudosas de calidad.txt.

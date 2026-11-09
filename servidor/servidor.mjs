@@ -17,6 +17,7 @@ const PUERTO = Number(process.env.PUERTO ?? 4180);
 const RAIZ = resolve(process.env.ENTREGAS_DIR ?? 'C:\\dev\\english-lab-entregas');
 const MAX_JSON = 200_000;
 const MAX_AUDIO = 25_000_000;
+const MAX_DISCO_ALUMNO = Number(process.env.MAX_DISCO_ALUMNO ?? 500_000_000); // bytes por alumno: con su PIN nadie llena el disco del PC
 const ORIGENES = new Set([
   'https://adambursey7-sudo.github.io',
   'https://msi.tail0b94b8.ts.net:8443',
@@ -123,6 +124,13 @@ const limpio = (t, max = 120) => String(t ?? '').replace(/[^\p{L}\p{N} _.,:;()·
 const carpetaDe = (alumno) => { const c = join(RAIZ, 'entregas', alumno); mkdirSync(c, { recursive: true }); return c; };
 const nuevoId = () => `${new Date().toISOString().replace(/[:.]/g, '-').slice(0, 19)}-${randomBytes(3).toString('hex')}`;
 
+/** Bytes que ya ocupan las entregas de un alumno. */
+function discoDe(alumno) {
+  const c = join(RAIZ, 'entregas', alumno);
+  if (!existsSync(c)) return 0;
+  return readdirSync(c).reduce((s, f) => { try { return s + statSync(join(c, f)).size; } catch { return s; } }, 0);
+}
+
 function listarEntregas(alumno) {
   const base = join(RAIZ, 'entregas');
   const alumnos = alumno ? [alumno] : existsSync(base) ? readdirSync(base) : [];
@@ -161,6 +169,7 @@ const servidor = createServer(async (req, res) => {
     if (req.method === 'POST' && url.pathname === '/api/entrega') {
       const alumno = alumnoDe(req);
       if (demasiados(alumno)) throw new Fallo(429, 'Demasiados envíos seguidos.');
+      if (discoDe(alumno) > MAX_DISCO_ALUMNO) throw new Fallo(507, 'Espacio lleno: avisa a Adam.');
       const datos = objetoJson(await cuerpo(req, MAX_JSON));
       if (typeof datos.texto !== 'string') throw new Fallo(400, 'No hay texto.');
       const texto = datos.texto.slice(0, 20_000);
@@ -175,6 +184,7 @@ const servidor = createServer(async (req, res) => {
       const tipo = String(req.headers['content-type'] ?? '');
       const ext = /mp4|m4a|aac/.test(tipo) ? 'm4a' : /webm/.test(tipo) ? 'webm' : /ogg/.test(tipo) ? 'ogg' : /mpeg|mp3/.test(tipo) ? 'mp3' : '';
       if (!ext) throw new Fallo(415, 'Formato de audio no admitido.');
+      if (discoDe(alumno) > MAX_DISCO_ALUMNO) throw new Fallo(507, 'Espacio lleno: avisa a Adam.');
       const datos = await cuerpo(req, MAX_AUDIO);
       if (datos.length < 1000) throw new Fallo(400, 'La grabación está vacía.');
       const id = nuevoId();

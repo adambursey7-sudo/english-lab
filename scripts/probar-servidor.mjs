@@ -15,7 +15,7 @@ const perfiles = join(dir, 'perfiles.ts');
 writeFileSync(perfiles, `export const PERFILES = [\n  { id: 'ana', nombre: 'Ana', examen: 'c1', pin: '${huella('ana', '1234')}' },\n  { id: 'luis', nombre: 'Luis', examen: 'pau', pin: '${huella('luis', '4321')}' },\n];\n`);
 const datos = join(dir, 'datos');
 
-const proc = spawn(process.execPath, ['servidor/servidor.mjs'], { env: { ...process.env, PUERTO: String(PUERTO), ENTREGAS_DIR: datos, PERFILES_TS: perfiles }, stdio: ['ignore', 'pipe', 'pipe'] });
+const proc = spawn(process.execPath, ['servidor/servidor.mjs'], { env: { ...process.env, PUERTO: String(PUERTO), ENTREGAS_DIR: datos, PERFILES_TS: perfiles, MAX_DISCO_ALUMNO: '3000000' }, stdio: ['ignore', 'pipe', 'pipe'] });
 let registro = '';
 proc.stdout.on('data', (d) => (registro += d));
 proc.stderr.on('data', (d) => (registro += d));
@@ -128,6 +128,14 @@ const ok = await fetch(`${base}/api/ping`, { headers: { Origin: 'https://adambur
 prueba('GitHub Pages sí tiene CORS', ok.headers.get('access-control-allow-origin') === 'https://adambursey7-sudo.github.io');
 const pag = await fetch(`${base}/corregir`);
 prueba('La página de corregir lleva Content-Security-Policy', (pag.headers.get('content-security-policy') ?? '').includes("default-src 'self'"));
+
+// --- Cuota de disco por alumno (aquí 3 MB) ---
+const audioBueno = alumno('ana', '1234', { 'Content-Type': 'audio/webm' });
+const c1 = (await post('/api/audio?ejercicio=x', audioFalso(2_000_000), audioBueno)).status;
+const c2 = (await post('/api/audio?ejercicio=x', audioFalso(2_000_000), audioBueno)).status;
+const c3 = (await post('/api/audio?ejercicio=x', audioFalso(5000), audioBueno)).status;
+const c4 = (await post('/api/entrega', entrega(), json())).status;
+prueba('Cuota de disco: pasada la cuota, 507 en audio y texto', c1 === 201 && c2 === 201 && c3 === 507 && c4 === 507, [c1, c2, c3, c4].join(','));
 
 proc.kill();
 if (process.env.VER_REGISTRO) console.log('--- registro ---\n' + registro);
