@@ -8,6 +8,8 @@ import { Reproductor } from '../componentes/Reproductor';
 import { Temporizador } from '../componentes/Temporizador';
 import { TextoHuecos } from '../componentes/TextoHuecos';
 import { EntradaVerdaderoFalso } from '../componentes/VerdaderoFalso';
+import { AvisoConexion } from '../componentes/AvisoConexion';
+import { Confirmar } from '../componentes/Confirmar';
 import { comunesDe, cuentaPalabras, letra } from '../motor/corregir';
 import { guardarEntrega } from '../motor/entregas';
 
@@ -26,6 +28,11 @@ interface Props {
 export function PantallaEjercicio({ ejercicio, posicion, respuestas, onCambia, onSiguiente, onSalir, inicio, onInicio }: Props) {
   const [activo, setActivo] = useState<number | null>(null);
   const [confirmarSalida, setConfirmarSalida] = useState(false);
+  const [confirmarHuecos, setConfirmarHuecos] = useState(false);
+  // Grabaciones del speaking hechas y aún sin enviar: no se dejan perder sin avisar.
+  const [sinEnviar, setSinEnviar] = useState<number[]>([]);
+  const marcaSinEnviar = (n: number, pendiente: boolean) =>
+    setSinEnviar((l) => (pendiente ? (l.includes(n) ? l : [...l, n]) : l.filter((x) => x !== n)));
   // Con «elige 1 de 3» o «3 de 5», las tareas abiertas: las que ya tengan texto o las que se elijan, hasta `elegir`.
   const [elegidas, setElegidas] = useState<number[]>(() => ejercicio.items.filter((i) => (respuestas[i.n] ?? '').trim() !== '').map((i) => i.n));
   const contestados = ejercicio.items.filter((i) => (respuestas[i.n] ?? '').trim() !== '').length;
@@ -38,9 +45,18 @@ export function PantallaEjercicio({ ejercicio, posicion, respuestas, onCambia, o
   const ultimo = posicion.i === posicion.total;
   const seCorrige = ejercicio.items.some((i) => TIPOS_EVALUABLES.has(i.tipo));
 
-  const terminar = () => {
+  const sinContestar = ejercicio.elegir !== undefined ? Math.max(0, porContestar - contestados) : ejercicio.items.filter((i) => (respuestas[i.n] ?? '').trim() === '').length;
+  const numerosSin = ejercicio.elegir === undefined ? ejercicio.items.filter((i) => (respuestas[i.n] ?? '').trim() === '').map((i) => i.n) : [];
+  const listaNumeros = numerosSin.length > 0 && numerosSin.length <= 6 ? ` (${numerosSin.length > 1 ? `${numerosSin.slice(0, -1).join(', ')} y ${numerosSin[numerosSin.length - 1]}` : numerosSin[0]})` : '';
+
+  const pasar = () => {
     for (const i of ejercicio.items) if (i.tipo === 'redaccion') guardarEntrega(ejercicio, i.n, respuestas[i.n] ?? '');
     onSiguiente();
+  };
+  // Antes de corregir o pasar de parte: si falta algo o hay una grabación sin enviar, se pregunta.
+  const terminar = () => {
+    if (sinContestar > 0 || sinEnviar.length > 0) setConfirmarHuecos(true);
+    else pasar();
   };
 
   const irA = (n: number) => {
@@ -50,6 +66,26 @@ export function PantallaEjercicio({ ejercicio, posicion, respuestas, onCambia, o
 
   return (
     <div className="app">
+      <AvisoConexion guarda />
+      {confirmarHuecos && (
+        <Confirmar
+          titulo={contestados === 0 ? 'Todavía no has contestado nada' : sinContestar > 0 ? `Te faltan ${sinContestar} sin contestar${listaNumeros}` : 'Tienes una grabación sin enviar'}
+          seguro={{ texto: 'Volver al examen', alPulsar: () => setConfirmarHuecos(false) }}
+          otro={{ texto: contestados === 0 ? (ultimo ? 'Corregir igual (no se apunta en tu progreso)' : 'Seguir igual') : ultimo ? 'Corregir así' : 'Seguir así', alPulsar: () => { setConfirmarHuecos(false); pasar(); } }}
+        >
+          {sinContestar > 0 && <p>{contestados === 0 ? '¿Quieres corregir así o volver y contestar?'.replace('corregir', ultimo && seCorrige ? 'corregir' : 'seguir') : '¿Las revisas o sigues así?'}</p>}
+          {sinEnviar.length > 0 && <p>Tu grabación del speaking todavía no se ha enviado. Si sigues, se pierde.</p>}
+        </Confirmar>
+      )}
+      {confirmarSalida && (
+        <Confirmar
+          titulo="¿Salir del ejercicio?"
+          seguro={{ texto: 'Seguir con el examen', alPulsar: () => setConfirmarSalida(false) }}
+          otro={{ texto: 'Salir y borrar mis respuestas', alPulsar: onSalir }}
+        >
+          <p>Si sales ahora se borran tus respuestas y no se corrige nada.</p>
+        </Confirmar>
+      )}
       <header className={`cabecera aula compacta tono-${ejercicio.destreza}`}>
         <div className="cabecera-dentro">
           <div style={{ minWidth: 0 }}>
@@ -156,6 +192,7 @@ export function PantallaEjercicio({ ejercicio, posicion, respuestas, onCambia, o
           {ejercicio.items.map((item) => (
             <div key={item.n} id={`item-${item.n}`} className={`item${activo === item.n ? ' activo' : ''}`} onFocus={() => setActivo(item.n)}>
               <ItemEntrada
+                onSinEnviar={marcaSinEnviar}
                 item={item}
                 valor={respuestas[item.n] ?? ''}
                 onCambia={(v) => onCambia(item.n, v)}
@@ -179,14 +216,7 @@ export function PantallaEjercicio({ ejercicio, posicion, respuestas, onCambia, o
           <button className="btn" onClick={terminar}>
             {ultimo ? (seCorrige ? 'Corregir' : 'Terminar') : 'Siguiente parte'} · {contestados}/{porContestar} {porContestar === 1 ? 'hecha' : 'hechas'}
           </button>
-          {confirmarSalida ? (
-            <div className="fila" style={{ display: 'flex', gap: 8 }}>
-              <button className="btn sec" onClick={onSalir}>Sí, salir sin corregir</button>
-              <button className="btn sec" onClick={() => setConfirmarSalida(false)}>Seguir</button>
-            </div>
-          ) : (
-            <button className="btn enlace" onClick={() => setConfirmarSalida(true)}>Salir del ejercicio</button>
-          )}
+          <button className="btn enlace" onClick={() => (contestados === 0 && sinEnviar.length === 0 ? onSalir() : setConfirmarSalida(true))}>Salir del ejercicio</button>
         </div>
       </main>
     </div>
@@ -204,9 +234,10 @@ interface PropsItem {
   onElegir?: () => void;
   onQuitar?: () => void;
   ejercicio?: Ejercicio;
+  onSinEnviar?: (n: number, pendiente: boolean) => void;
 }
 
-function ItemEntrada({ item, valor, onCambia, comunes = [], elegible, abierta, cupoLleno, onElegir, onQuitar, ejercicio }: PropsItem) {
+function ItemEntrada({ onSinEnviar, item, valor, onCambia, comunes = [], elegible, abierta, cupoLleno, onElegir, onQuitar, ejercicio }: PropsItem) {
   if (item.tipo === 'emparejar') {
     const cortas = comunes.every((o) => o.length <= 24);
     return (
@@ -304,7 +335,7 @@ function ItemEntrada({ item, valor, onCambia, comunes = [], elegible, abierta, c
   }
 
   if (item.tipo === 'hablar') {
-    return <EntradaHablar item={item} valor={valor} onCambia={onCambia} ejercicio={ejercicio} />;
+    return <EntradaHablar item={item} valor={valor} onCambia={onCambia} ejercicio={ejercicio} onSinEnviar={onSinEnviar} />;
   }
 
   if (item.tipo === 'verdaderoFalso') {

@@ -10,6 +10,9 @@ interface Props {
 
 type Modo = 'cargando' | 'mp3' | 'voz' | 'sin-voz';
 
+const SIN_RED = 'El audio necesita internet para empezar. Conéctate y toca ▶. Tus respuestas están guardadas.';
+const NO_CARGA = 'No hemos podido cargar el audio. Toca ▶ otra vez; si sigue igual, puedes oírlo con la voz del móvil.';
+
 /**
  * Reproductor del listening: el mp3 hecho en el PC (con las instrucciones y las pausas del examen) y, si no existe,
  * la voz del móvil leyendo el guion. Sin transcripción a la vista: esa sale al corregir.
@@ -29,13 +32,23 @@ export function Reproductor({ audio, base = import.meta.env.BASE_URL }: Props) {
 
   useEffect(() => {
     let vivo = true;
-    fetch(src, { method: 'HEAD' })
+    // Sin respuesta en 6 s no se queda «Preparando…» para siempre: se pasa a probar el mp3 directamente.
+    const control = new AbortController();
+    const espera = window.setTimeout(() => control.abort(), 6000);
+    fetch(src, { method: 'HEAD', signal: control.signal })
       .then((r) => {
         if (!vivo) return;
         if (r.ok && (r.headers.get('content-type') ?? '').includes('audio')) setModo('mp3');
         else setModo('speechSynthesis' in window ? 'voz' : 'sin-voz');
       })
-      .catch(() => vivo && setModo('speechSynthesis' in window ? 'voz' : 'sin-voz'));
+      .catch(() => {
+        // No es que el mp3 no exista: es que no ha habido forma de preguntar (sin internet o muy lento).
+        // Se deja el reproductor normal y se explica qué hacer; la voz del móvil solo si de verdad no hay mp3.
+        if (!vivo) return;
+        setModo('mp3');
+        if (!navigator.onLine) setFallo(SIN_RED);
+      })
+      .finally(() => window.clearTimeout(espera));
     return () => {
       vivo = false;
       cancelado.current = true;
@@ -57,10 +70,10 @@ export function Reproductor({ audio, base = import.meta.env.BASE_URL }: Props) {
       const nombre = e instanceof DOMException ? e.name : '';
       setFallo(
         !navigator.onLine
-          ? 'Sin conexión: el audio se descarga al reproducirlo. Conéctate y vuelve a tocar ▶.'
+          ? SIN_RED
           : nombre === 'NotAllowedError'
-            ? 'El móvil no deja arrancar el audio. Toca ▶ otra vez (y comprueba que no está en silencio).'
-            : 'El audio no arranca. Toca ▶ otra vez o usa la voz del móvil.',
+            ? 'El móvil no deja arrancar el audio. Toca ▶ otra vez y comprueba que no está en silencio.'
+            : NO_CARGA,
       );
     });
   };
@@ -111,7 +124,7 @@ export function Reproductor({ audio, base = import.meta.env.BASE_URL }: Props) {
   if (modo === 'cargando') return <div className="reproductor"><span className="silencio">Preparando el audio…</span></div>;
 
   if (modo === 'sin-voz') {
-    return <div className="reproductor"><span className="silencio">Este móvil no puede reproducir el audio. Prueba en otro navegador.</span></div>;
+    return <div className="reproductor"><span className="silencio">Este móvil no puede reproducir el audio. Prueba con otro navegador.</span></div>;
   }
 
   if (modo === 'voz') {
@@ -125,7 +138,7 @@ export function Reproductor({ audio, base = import.meta.env.BASE_URL }: Props) {
         <div className="reproductor-datos">
           <span className="reproductor-titulo">Audio con la voz del móvil</span>
           <span className="silencio pequeno">
-            {sonando ? `Leyendo… ${hechas}/${total}` : 'No hay grabación todavía: el móvil lee el guion con sus voces. Se oye dos veces, como en el examen.'}
+            {sonando ? `Leyendo… ${hechas}/${total}` : 'Ahora lo lee la voz del móvil, no la grabación del examen. Se oye dos veces, como en el examen.'}
           </span>
         </div>
       </div>
@@ -143,7 +156,7 @@ export function Reproductor({ audio, base = import.meta.env.BASE_URL }: Props) {
         onTimeUpdate={(e) => setTiempo(e.currentTarget.currentTime)}
         onLoadedMetadata={(e) => setDuracion(e.currentTarget.duration)}
         onEnded={() => setSonando(false)}
-        onError={() => setFallo(navigator.onLine ? 'No se pudo cargar el audio.' : 'Sin conexión: el audio se descarga al reproducirlo. Conéctate y recarga.')}
+        onError={() => setFallo(navigator.onLine ? NO_CARGA : SIN_RED)}
         playsInline
       />
       <button type="button" className="btn-play" onClick={alternar} aria-label={sonando ? 'Pausa' : 'Reproducir'}>
@@ -166,7 +179,14 @@ export function Reproductor({ audio, base = import.meta.env.BASE_URL }: Props) {
             <button type="button" className="btn enlace" onClick={() => setLibre((v) => !v)} aria-pressed={libre}>{libre ? 'Modo examen' : 'Practicar'}</button>
           </span>
         </div>
-        {fallo && <span className="aviso pequeno" role="alert">{fallo}</span>}
+        {fallo && (
+          <span className="aviso pequeno" role="alert">
+            {fallo}
+            {fallo === NO_CARGA && 'speechSynthesis' in window && (
+              <button type="button" className="btn chico sec" onClick={() => { setFallo(''); setModo('voz'); }}>Usar la voz del móvil</button>
+            )}
+          </span>
+        )}
         <span className="silencio pequeno">
           {libre ? 'Modo práctica: puedes volver atrás.' : 'Como en el examen: no se puede volver atrás.'} Con las instrucciones y las pausas del examen; cada parte se oye dos veces.
         </span>

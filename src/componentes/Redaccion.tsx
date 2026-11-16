@@ -4,7 +4,7 @@ import { palabrasRedaccion } from '../motor/corregir';
 import { avisoPalabras, bandaPalabras, compartir, textoParaCompartir } from '../motor/entregas';
 import { perfilActivo } from '../motor/perfiles';
 import { PROFE } from '../marca';
-import { enviarTexto, hayServidor } from '../motor/servidor';
+import { enviarTexto, hayServidor, textoFalloEnvio } from '../motor/servidor';
 
 const NOMBRE_TIPO: Record<ItemRedaccion['tipoTexto'], string> = {
   essay: 'Essay',
@@ -127,19 +127,30 @@ export function ResultadoRedaccion({ ejercicio, item, texto }: PropsResultado) {
   const banda = bandaPalabras(palabras, item.minPalabras, item.maxPalabras);
   const escrito = texto.trim() !== '';
 
+  const [fallo, setFallo] = useState(false);
+
+  const porOtroMedio = async () => {
+    const que = await compartir(textoParaCompartir(ejercicio, item, texto, perfilActivo()?.nombre), 'English Lab · redacción');
+    setAviso(que === 'compartido' ? 'Enviado.' : que === 'copiado' ? 'Texto copiado y WhatsApp abierto: pégalo en el chat de ' + PROFE + '.' : 'No se pudo compartir: copia el texto a mano.');
+    setFallo(false);
+  };
+
   const enviar = async () => {
     if (aviso === 'Enviando…' || aviso.startsWith('Enviado')) return;
     if (hayServidor()) {
       setAviso('Enviando…');
+      setFallo(false);
       const r = await enviarTexto(ejercicio, item.n, texto, `${ejercicio.nombreParte} (${item.tipoTexto})`);
       if (r === 'enviado') {
         setAviso(`Enviado a ${PROFE}. Te pondrá la nota en «Mi progreso».`);
         return;
       }
-      setAviso(`El ordenador de ${PROFE} no responde; abro compartir.`);
+      // Sin enviar: se dice qué pasó y qué hacer, y el alumno elige (no se abre WhatsApp solo).
+      setAviso(textoFalloEnvio(r, PROFE, 'texto'));
+      setFallo(true);
+      return;
     }
-    const que = await compartir(textoParaCompartir(ejercicio, item, texto, perfilActivo()?.nombre), 'English Lab · redacción');
-    setAviso(que === 'compartido' ? 'Enviado.' : que === 'copiado' ? 'Texto copiado y WhatsApp abierto: pégalo en el chat de ' + PROFE + '.' : 'No se pudo compartir: copia el texto a mano.');
+    await porOtroMedio();
   };
 
   return (
@@ -154,7 +165,8 @@ export function ResultadoRedaccion({ ejercicio, item, texto }: PropsResultado) {
           <div className="tu-texto">{texto.split(/\n\n+/).map((p, i) => <p key={i}>{p}</p>)}</div>
           <div className="fila" style={{ gap: 8 }}>
             <button type="button" className="btn chico" onClick={enviar} disabled={aviso === 'Enviando…' || aviso.startsWith('Enviado')}>Enviar a {PROFE}</button>
-            {aviso && <span className="silencio pequeno">{aviso}</span>}
+            {fallo && <button type="button" className="btn chico sec" onClick={porOtroMedio}>Mandar por WhatsApp</button>}
+            {aviso && <span className={`pequeno ${fallo ? 'aviso-fallo' : 'silencio'}`} role="status">{aviso}</span>}
           </div>
           <p className="silencio pequeno">La corrección de los writings la hace {PROFE}. Mientras, compárala con el modelo y repasa la lista.</p>
         </>
