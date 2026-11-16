@@ -1,4 +1,4 @@
-import type { ReactNode } from 'react';
+import { useEffect, type ReactNode } from 'react';
 
 interface Props {
   titulo: string;
@@ -10,6 +10,12 @@ interface Props {
 
 /** Cuadro para decidir antes de algo que no se puede deshacer (corregir con huecos, salir y perder lo escrito). */
 export function Confirmar({ titulo, children, seguro, otro }: Props) {
+  // Escape = la opción segura (volver), como el botón «atrás».
+  useEffect(() => {
+    const tecla = (e: KeyboardEvent) => e.key === 'Escape' && seguro.alPulsar();
+    window.addEventListener('keydown', tecla);
+    return () => window.removeEventListener('keydown', tecla);
+  }, [seguro]);
   return (
     <div className="confirmar-velo" role="dialog" aria-modal="true" aria-label={titulo}>
       <div className="confirmar">

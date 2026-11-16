@@ -130,7 +130,12 @@ export function ResultadoRedaccion({ ejercicio, item, texto }: PropsResultado) {
   const [fallo, setFallo] = useState(false);
 
   const porOtroMedio = async () => {
-    const que = await compartir(textoParaCompartir(ejercicio, item, texto, perfilActivo()?.nombre), 'English Lab · redacción');
+    let que: Awaited<ReturnType<typeof compartir>>;
+    try {
+      que = await compartir(textoParaCompartir(ejercicio, item, texto, perfilActivo()?.nombre), 'English Lab · redacción');
+    } catch {
+      que = 'nada';
+    }
     setAviso(que === 'compartido' ? 'Enviado.' : que === 'copiado' ? 'Texto copiado y WhatsApp abierto: pégalo en el chat de ' + PROFE + '.' : 'No se pudo compartir: copia el texto a mano.');
     setFallo(false);
   };

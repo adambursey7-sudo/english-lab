@@ -1,3 +1,4 @@
+import { useState } from 'react';
 import { puedeGuardar, useConexion } from '../motor/conexion';
 
 /**
@@ -6,6 +7,7 @@ import { puedeGuardar, useConexion } from '../motor/conexion';
  */
 export function AvisoConexion({ guarda = false }: { guarda?: boolean }) {
   const estado = useConexion();
+  const [guardable] = useState(puedeGuardar);
   if (estado === 'bien') return null;
   if (estado === 'recuperada') {
     return <div className="cinta-red vuelta" role="status">Ya tienes internet otra vez.</div>;
@@ -13,7 +15,7 @@ export function AvisoConexion({ guarda = false }: { guarda?: boolean }) {
   return (
     <div className="cinta-red" role="alert">
       Te has quedado sin internet.{' '}
-      {guarda && puedeGuardar() ? 'Tranquilo/a: lo que escribes se guarda en el móvil y el reloj sigue. Puedes terminar y corregir igual.' : 'Lo que ya está en pantalla sigue funcionando.'}
+      {guarda && guardable ? 'Tranquilo/a: lo que escribes se guarda en el móvil y el reloj sigue. Puedes terminar y corregir igual.' : 'Lo que ya está en pantalla sigue funcionando.'}
     </div>
   );
 }

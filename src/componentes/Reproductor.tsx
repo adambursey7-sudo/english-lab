@@ -182,7 +182,7 @@ export function Reproductor({ audio, base = import.meta.env.BASE_URL }: Props) {
         {fallo && (
           <span className="aviso pequeno" role="alert">
             {fallo}
-            {fallo === NO_CARGA && 'speechSynthesis' in window && (
+            {'speechSynthesis' in window && (
               <button type="button" className="btn chico sec" onClick={() => { setFallo(''); setModo('voz'); }}>Usar la voz del móvil</button>
             )}
           </span>

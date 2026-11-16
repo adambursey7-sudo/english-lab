@@ -89,7 +89,7 @@ await ultimoBtn.click();
 await p.waitForSelector('.confirmar');
 const blanco = await texto('.confirmar');
 await foto('04-en-blanco-cuadro');
-anota('En blanco: cuadro «Todavía no has contestado nada»', blanco.includes('Todavía no has contestado nada'), blanco.replace(/\n/g, ' · '));
+anota('En blanco: cuadro «Todavía no has contestado nada»', blanco.includes('Todavía no has contestado nada en esta parte'), blanco.replace(/\n/g, ' · '));
 await p.getByRole('button', { name: /volver al examen/i }).click();
 anota('Volver al examen cierra el cuadro', (await p.locator('.confirmar').count()) === 0);
 await ultimoBtn.click();

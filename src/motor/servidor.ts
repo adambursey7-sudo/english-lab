@@ -11,7 +11,7 @@ export type ResultadoEnvio = 'enviado' | 'sin-servidor' | 'sin-sesion' | 'sin-ac
 /** Qué ha pasado según lo que contestó el servidor: no es lo mismo «apagado» que «te ha rechazado». */
 export function resultadoDe(estado: number): ResultadoEnvio {
   if (estado >= 200 && estado < 300) return 'enviado';
-  if (estado === 401) return 'sin-acceso';
+  if (estado === 401 || estado === 403) return 'sin-acceso';
   if (estado === 429) return 'saturado';
   if (estado === 413) return 'demasiado-grande';
   return 'sin-servidor';
@@ -25,7 +25,7 @@ export function textoFalloEnvio(r: ResultadoEnvio, profe: string, que: 'texto' |
     case 'saturado':
       return 'Has mandado muchas cosas seguidas. Espera unos minutos y vuelve a probar.';
     case 'demasiado-grande':
-      return 'La grabación es demasiado larga para enviarla así. Compártela con el botón de abajo.';
+      return que === 'texto' ? 'Ese texto es demasiado largo para enviarlo así. Mándaselo por WhatsApp con el botón.' : 'La grabación es demasiado larga para enviarla así. Compártela con el botón.';
     default:
       return que === 'texto'
         ? `No hemos podido enviárselo a ${profe} ahora mismo. Prueba otra vez en un rato o mándaselo por WhatsApp con el botón.`

@@ -37,6 +37,8 @@ export function EntradaHablar({ item, valor, onCambia, ejercicio, onSinEnviar }:
   const [avisoMicro, setAvisoMicro] = useState('');
   const [envio, setEnvio] = useState('');
   const [falloEnvio, setFalloEnvio] = useState(false);
+  /** La grabación ya salió (enviada, compartida o guardada en el móvil): ya no hay nada que perder. */
+  const [salida, setSalida] = useState(false);
   const grabadora = useRef<MediaRecorder | null>(null);
   const trozos = useRef<Blob[]>([]);
 
@@ -82,6 +84,9 @@ export function EntradaHablar({ item, valor, onCambia, ejercicio, onSinEnviar }:
         flujo?.getTracks().forEach((p) => p.stop());
         const blob = new Blob(trozos.current, { type: g.mimeType });
         setAudioUrl(URL.createObjectURL(blob));
+        setSalida(false);
+        setEnvio('');
+        setFalloEnvio(false);
         setGrabando(false);
       };
       g.start();
@@ -111,13 +116,19 @@ export function EntradaHablar({ item, valor, onCambia, ejercicio, onSinEnviar }:
   };
 
   useEffect(() => {
-    onSinEnviar?.(item.n, audioUrl !== null && !envio.startsWith('Enviado') && !envio.startsWith('Compartido'));
+    onSinEnviar?.(item.n, audioUrl !== null && !salida);
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [audioUrl, envio]);
+  }, [audioUrl, salida]);
 
   const porOtroMedio = async () => {
     if (!audioUrl) return;
-    const blob = await (await fetch(audioUrl)).blob();
+    let blob: Blob;
+    try {
+      blob = await (await fetch(audioUrl)).blob();
+    } catch {
+      setEnvio('No hemos podido preparar la grabación. Vuelve a grabarla.');
+      return;
+    }
     const archivo = new File([blob], `speaking-part-${item.n}.${blob.type.includes('mp4') ? 'm4a' : 'webm'}`, { type: blob.type });
     const nav = navigator as Navigator & { canShare?: (d: { files: File[] }) => boolean; share?: (d: { files: File[]; title?: string }) => Promise<void> };
     if (nav.canShare?.({ files: [archivo] }) && nav.share) {
@@ -125,6 +136,7 @@ export function EntradaHablar({ item, valor, onCambia, ejercicio, onSinEnviar }:
         await nav.share({ files: [archivo], title: 'English Lab · speaking' });
         setEnvio('Compartido.');
         setFalloEnvio(false);
+        setSalida(true);
         return;
       } catch {
         // cancelado
@@ -137,17 +149,25 @@ export function EntradaHablar({ item, valor, onCambia, ejercicio, onSinEnviar }:
     a.click();
     setEnvio('Hemos guardado la grabación en tu móvil (en Descargas o Archivos). Mándasela a ' + PROFE + ' desde ahí.');
     setFalloEnvio(false);
+    setSalida(true);
   };
 
   const compartirAudio = async () => {
     if (!audioUrl || envio === 'Enviando…' || envio.startsWith('Enviado')) return;
     if (ejercicio && hayServidor()) {
-      const blob = await (await fetch(audioUrl)).blob();
+      let blob: Blob;
+      try {
+        blob = await (await fetch(audioUrl)).blob();
+      } catch {
+        setEnvio('No hemos podido preparar la grabación. Vuelve a grabarla.');
+        return;
+      }
       setEnvio('Enviando…');
       setFalloEnvio(false);
       const r = await enviarAudio(blob, ejercicio, item.n, `${ejercicio.nombreParte}`);
       if (r === 'enviado') {
         setEnvio(`Enviado a ${PROFE}. Te pondrá la nota en «Mi progreso».`);
+        setSalida(true);
         return;
       }
       setEnvio(textoFalloEnvio(r, PROFE, 'grabacion'));

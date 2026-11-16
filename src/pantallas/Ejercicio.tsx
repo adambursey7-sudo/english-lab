@@ -69,11 +69,11 @@ export function PantallaEjercicio({ ejercicio, posicion, respuestas, onCambia, o
       <AvisoConexion guarda />
       {confirmarHuecos && (
         <Confirmar
-          titulo={contestados === 0 ? 'Todavía no has contestado nada' : sinContestar > 0 ? `Te faltan ${sinContestar} sin contestar${listaNumeros}` : 'Tienes una grabación sin enviar'}
+          titulo={contestados === 0 ? 'Todavía no has contestado nada en esta parte' : sinContestar > 0 ? `Te faltan ${sinContestar} sin contestar${listaNumeros}` : 'Tienes una grabación sin enviar'}
           seguro={{ texto: 'Volver al examen', alPulsar: () => setConfirmarHuecos(false) }}
-          otro={{ texto: contestados === 0 ? (ultimo ? 'Corregir igual (no se apunta en tu progreso)' : 'Seguir igual') : ultimo ? 'Corregir así' : 'Seguir así', alPulsar: () => { setConfirmarHuecos(false); pasar(); } }}
+          otro={{ texto: contestados === 0 ? (ultimo ? 'Corregir igual' : 'Seguir igual') : ultimo ? 'Corregir así' : 'Seguir así', alPulsar: () => { setConfirmarHuecos(false); pasar(); } }}
         >
-          {sinContestar > 0 && <p>{contestados === 0 ? '¿Quieres corregir así o volver y contestar?'.replace('corregir', ultimo && seCorrige ? 'corregir' : 'seguir') : '¿Las revisas o sigues así?'}</p>}
+          {sinContestar > 0 && <p>{contestados === 0 ? (ultimo ? '¿Quieres corregir así o volver y contestar?' : '¿Quieres seguir así o volver y contestar?') : '¿Las revisas o sigues así?'}</p>}
           {sinEnviar.length > 0 && <p>Tu grabación del speaking todavía no se ha enviado. Si sigues, se pierde.</p>}
         </Confirmar>
       )}
