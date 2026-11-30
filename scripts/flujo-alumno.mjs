@@ -77,7 +77,7 @@ anota('El reloj no se reinicia al reanudar', reloj3 <= reloj2, `${reloj2} → ${
 await foto('04-reanudado');
 // Descartar
 await pagina.getByRole('button', { name: /salir del ejercicio/i }).click();
-await pagina.getByRole('button', { name: /sí, salir/i }).click();
+await pagina.getByRole('button', { name: /salir y borrar/i }).click();
 await pagina.waitForSelector('.cabecera');
 anota('Salir sin corregir borra el borrador', (await pagina.locator('[aria-label="Ejercicio a medias"]').count()) === 0);
 
@@ -107,7 +107,7 @@ await contexto.setOffline(false);
 // 5. Writing: enviar a Adam con el servidor caído (cae a compartir/WhatsApp)
 await pagina.route('**/*.ts.net:10000/**', (r) => r.abort());
 await pagina.getByRole('button', { name: /salir del ejercicio/i }).click();
-await pagina.getByRole('button', { name: /sí, salir/i }).click();
+await pagina.getByRole('button', { name: /salir y borrar/i }).click();
 await pagina.waitForSelector('.cabecera');
 await pagina.getByRole('button', { name: /writing/i }).first().click().catch(() => {});
 await pagina.locator('.tarjeta').filter({ hasText: /essay|part 1/i }).first().click();

@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import type { Ejercicio, ItemHablar } from '../banco/tipos';
 import { formatoReloj } from '../motor/entregas';
 import { PROFE } from '../marca';
-import { enviarAudio, hayServidor } from '../motor/servidor';
+import { enviarAudio, hayServidor, textoFalloEnvio } from '../motor/servidor';
 
 type Fase = 'quieto' | 'leyendo' | 'hablando' | 'hecho';
 
@@ -12,6 +12,8 @@ interface Props {
   onCambia: (v: string) => void;
   /** El ejercicio al que pertenece, para decirle a Adam qué parte del speaking es. */
   ejercicio?: Ejercicio;
+  /** Avisa al ejercicio de si hay una grabación hecha que todavía no se ha enviado (para no dejar que se pierda sin querer). */
+  onSinEnviar?: (n: number, pendiente: boolean) => void;
 }
 
 /** Qué decirle al alumno según por qué falló el micro (permiso denegado, sin micro, sin HTTPS, navegador antiguo…). */
@@ -27,13 +29,16 @@ export function avisoDeMicro(e: unknown): string {
 }
 
 /** Una parte del Speaking: lo que dice el examinador, las preguntas o la hoja, un reloj por fases y grabar con el micro (opcional). */
-export function EntradaHablar({ item, valor, onCambia, ejercicio }: Props) {
+export function EntradaHablar({ item, valor, onCambia, ejercicio, onSinEnviar }: Props) {
   const [fase, setFase] = useState<Fase>(valor === 'hecho' ? 'hecho' : 'quieto');
   const [restante, setRestante] = useState(0);
   const [grabando, setGrabando] = useState(false);
   const [audioUrl, setAudioUrl] = useState<string | null>(null);
   const [avisoMicro, setAvisoMicro] = useState('');
   const [envio, setEnvio] = useState('');
+  const [falloEnvio, setFalloEnvio] = useState(false);
+  /** La grabación ya salió (enviada, compartida o guardada en el móvil): ya no hay nada que perder. */
+  const [salida, setSalida] = useState(false);
   const grabadora = useRef<MediaRecorder | null>(null);
   const trozos = useRef<Blob[]>([]);
 
@@ -79,6 +84,9 @@ export function EntradaHablar({ item, valor, onCambia, ejercicio }: Props) {
         flujo?.getTracks().forEach((p) => p.stop());
         const blob = new Blob(trozos.current, { type: g.mimeType });
         setAudioUrl(URL.createObjectURL(blob));
+        setSalida(false);
+        setEnvio('');
+        setFalloEnvio(false);
         setGrabando(false);
       };
       g.start();
@@ -107,32 +115,66 @@ export function EntradaHablar({ item, valor, onCambia, ejercicio }: Props) {
     if (grabadora.current && grabadora.current.state !== 'inactive') grabadora.current.stop();
   };
 
-  const compartirAudio = async () => {
-    if (!audioUrl || envio === 'Enviando…' || envio.startsWith('Enviado')) return;
-    const blob = await (await fetch(audioUrl)).blob();
-    if (ejercicio && hayServidor()) {
-      setEnvio('Enviando…');
-      const r = await enviarAudio(blob, ejercicio, item.n, `${ejercicio.nombreParte}`);
-      if (r === 'enviado') {
-        setEnvio(`Enviado a ${PROFE}. Te pondrá la nota en «Mi progreso».`);
-        return;
-      }
-      setEnvio(`El ordenador de ${PROFE} no responde ahora; elige cómo mandárselo.`);
+  useEffect(() => {
+    onSinEnviar?.(item.n, audioUrl !== null && !salida);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [audioUrl, salida]);
+
+  const porOtroMedio = async () => {
+    if (!audioUrl) return;
+    let blob: Blob;
+    try {
+      blob = await (await fetch(audioUrl)).blob();
+    } catch {
+      setEnvio('No hemos podido preparar la grabación. Vuelve a grabarla.');
+      return;
     }
     const archivo = new File([blob], `speaking-part-${item.n}.${blob.type.includes('mp4') ? 'm4a' : 'webm'}`, { type: blob.type });
     const nav = navigator as Navigator & { canShare?: (d: { files: File[] }) => boolean; share?: (d: { files: File[]; title?: string }) => Promise<void> };
     if (nav.canShare?.({ files: [archivo] }) && nav.share) {
       try {
         await nav.share({ files: [archivo], title: 'English Lab · speaking' });
+        setEnvio('Compartido.');
+        setFalloEnvio(false);
+        setSalida(true);
         return;
       } catch {
         // cancelado
+        return;
       }
     }
     const a = document.createElement('a');
     a.href = audioUrl;
     a.download = archivo.name;
     a.click();
+    setEnvio('Hemos guardado la grabación en tu móvil (en Descargas o Archivos). Mándasela a ' + PROFE + ' desde ahí.');
+    setFalloEnvio(false);
+    setSalida(true);
+  };
+
+  const compartirAudio = async () => {
+    if (!audioUrl || envio === 'Enviando…' || envio.startsWith('Enviado')) return;
+    if (ejercicio && hayServidor()) {
+      let blob: Blob;
+      try {
+        blob = await (await fetch(audioUrl)).blob();
+      } catch {
+        setEnvio('No hemos podido preparar la grabación. Vuelve a grabarla.');
+        return;
+      }
+      setEnvio('Enviando…');
+      setFalloEnvio(false);
+      const r = await enviarAudio(blob, ejercicio, item.n, `${ejercicio.nombreParte}`);
+      if (r === 'enviado') {
+        setEnvio(`Enviado a ${PROFE}. Te pondrá la nota en «Mi progreso».`);
+        setSalida(true);
+        return;
+      }
+      setEnvio(textoFalloEnvio(r, PROFE, 'grabacion'));
+      setFalloEnvio(true);
+      return;
+    }
+    await porOtroMedio();
   };
 
   return (
@@ -197,7 +239,8 @@ export function EntradaHablar({ item, valor, onCambia, ejercicio }: Props) {
         <div className="fila" style={{ gap: 10, alignItems: 'center' }}>
           <audio controls src={audioUrl} style={{ maxWidth: '100%' }} />
           <button type="button" className="btn sec chico" onClick={compartirAudio} disabled={envio === 'Enviando…' || envio.startsWith('Enviado')}>Enviar a {PROFE}</button>
-          {envio && <span className="silencio pequeno">{envio}</span>}
+          {falloEnvio && <button type="button" className="btn sec chico" onClick={porOtroMedio}>Compartir la grabación</button>}
+          {envio && <span className={`pequeno ${falloEnvio ? 'aviso-fallo' : 'silencio'}`} role="status">{envio}</span>}
         </div>
       )}
       {item.modelo && (

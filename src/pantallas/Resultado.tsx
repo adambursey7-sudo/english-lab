@@ -1,4 +1,5 @@
 import { MODO_CLASE, PROFE } from '../marca';
+import { AvisoConexion } from '../componentes/AvisoConexion';
 import { useEffect, useRef, useState } from 'react';
 import type { Destreza, Ejercicio, Respuestas } from '../banco/tipos';
 import { apuntarResultado, intentosDe, leerHistorial, respuestasCorregibles } from '../motor/historial';
@@ -40,6 +41,8 @@ export function Resultado({ lista, respuestas, onRepetir, onInicio, onEmpezar, o
   const porcentaje = total === 0 ? 0 : Math.round((aciertos / total) * 100);
   const pendientes = corregidos.reduce((n, c) => n + c.pendientes, 0);
   const soloLibre = total === 0;
+  // Nada contestado en toda la corrección: se enseña, pero no cuenta como intento en su progreso.
+  const todoVacio = lista.every((e) => e.items.every((i) => (respuestas[e.id]?.[i.n] ?? '').trim() === ''));
   const primero = lista[0];
   const examen = primero?.examen ?? 'c1';
   const destreza = primero?.destreza ?? 'reading-use';
@@ -51,7 +54,7 @@ export function Resultado({ lista, respuestas, onRepetir, onInicio, onEmpezar, o
 
   // Se apunta una vez por corrección, al entrar en la pantalla (el inicio enseña el progreso con esto).
   useEffect(() => {
-    if (visto || revision || apuntado.current) return;
+    if (visto || revision || todoVacio || apuntado.current) return;
     apuntado.current = true;
     apuntarResultado(corregidos.map((c) => ({ id: c.ejercicio.id, aciertos: c.aciertos, total: c.total, respuestas: respuestasCorregibles(c.ejercicio, respuestas[c.ejercicio.id] ?? {}) })));
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -59,7 +62,8 @@ export function Resultado({ lista, respuestas, onRepetir, onInicio, onEmpezar, o
 
   return (
     <div className="app">
-      {!soloLibre && !visto && !revision && (MODO_CLASE || fallos.length > 0) && (
+      <AvisoConexion />
+      {!soloLibre && !todoVacio && !visto && !revision && (MODO_CLASE || fallos.length > 0) && (
         <ResumenPopup vineta={MODO_CLASE ? vinetaDe(porcentaje) : undefined} fallos={fallos} onVerTodo={() => irAlFallo(fallos[0]?.ancla)} />
       )}
       <header className={`cabecera aula compacta tono-${destreza}`}>
@@ -76,9 +80,11 @@ export function Resultado({ lista, respuestas, onRepetir, onInicio, onEmpezar, o
         {revision && <p className="aviso-revision">Estás viendo tu intento de {revision}. Aquí no se apunta nada nuevo.</p>}
         {soloLibre ? (
           <div className="hoja nota-grande">
-            <div className="cifra" style={{ fontSize: 28 }}>{pendientes > 0 ? 'Guardado' : 'Terminado'}</div>
+            <div className="cifra" style={{ fontSize: 28 }}>{todoVacio ? 'Sin contestar' : pendientes > 0 ? 'Guardado' : 'Terminado'}</div>
             <p className="silencio">
-              {pendientes > 0
+              {todoVacio
+                ? 'No has escrito ni hecho nada en esta parte. Abajo tienes el modelo, y puedes repetirla cuando quieras.'
+                : pendientes > 0
                 ? 'Esta parte no se corrige sola: mándasela a ' + PROFE + ' con el botón y, mientras, compárala con el modelo.'
                 : 'Esta parte no se corrige sola. Lee «Cómo hacerlo bien» y repítela cuando quieras.'}
             </p>
@@ -96,7 +102,7 @@ export function Resultado({ lista, respuestas, onRepetir, onInicio, onEmpezar, o
             </div>
             <div className="barra" aria-hidden="true"><div style={{ width: `${porcentaje}%` }} /></div>
             <p><b>{banda.etiqueta}.</b> <span className="silencio">{banda.detalle}</span></p>
-            <p className="silencio">{frase(porcentaje)}</p>
+            {todoVacio ? <p className="silencio">No has contestado nada, así que esta corrección no se ha apuntado en tu progreso. Puedes repetirla cuando quieras.</p> : <p className="silencio">{frase(porcentaje)}</p>}
             {pendientes > 0 && <p className="silencio pequeno">Además hay {pendientes} {pendientes === 1 ? 'texto' : 'textos'} para que corrija {PROFE}.</p>}
           </div>
         )}

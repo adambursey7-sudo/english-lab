@@ -21,7 +21,7 @@ interface Props {
 const TEXTO_ESTADO: Record<ParteParaMejorar['estado'], string> = {
   floja: 'Floja: repásala',
   regular: 'Regular: una vez más',
-  'sin-hacer': 'Sin hacer todavía',
+  'sin-hacer': 'Aún sin hacer',
   bien: 'Va bien',
 };
 
@@ -73,8 +73,8 @@ export function MisResultados({ perfil, onInicio, onEmpezar, onRevisar }: Props)
       <main className="contenido resultados">
         {vacio ? (
           <div className="hoja vacio">
-            <h3>Todavía no hay nada, {perfil.nombre}</h3>
-            <p className="silencio">Cuando corrijas un ejercicio, aquí quedará apuntado con su nota, verás dónde flojeas y las notas que te ponga Adam en los speaking y los writing.</p>
+            <h3>Aún no hay nada apuntado, {perfil.nombre}</h3>
+            <p className="silencio">Cuando corrijas un ejercicio saldrá aquí con su nota, y verás en qué puedes mejorar. Las notas de Adam de tus speaking y writing también aparecerán aquí.</p>
             <button type="button" className="btn" onClick={onInicio}>Empezar a practicar</button>
           </div>
         ) : (
@@ -133,7 +133,7 @@ export function MisResultados({ perfil, onInicio, onEmpezar, onRevisar }: Props)
             <section className="bloque">
               <h2>Notas de Adam</h2>
               {misNotas.length === 0 ? (
-                <p className="silencio">{cargando ? 'Buscando notas nuevas…' : 'Cuando Adam corrija un speaking o un writing, la nota y su comentario saldrán aquí.'}</p>
+                <p className="silencio">{cargando ? 'Mirando si hay notas nuevas…' : 'Aún no tienes notas de Adam. Cuando corrija tu writing o tu speaking, aparecerán aquí.'}</p>
               ) : (
                 <div className="lista">
                   {misNotas.map((n, i) => (

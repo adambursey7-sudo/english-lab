@@ -110,7 +110,7 @@ export function Inicio({ perfil, onEmpezar, onResultados, onCambiarPerfil, onCon
                 <div className="titulo">Hola, {perfil.nombre}</div>
                 <button type="button" className="racha" onClick={onResultados}>
                   {racha >= 2 ? <span className="fuego">🔥 {racha} días seguidos</span> : null}
-                  {semana === 0 ? 'Nada hecho esta semana todavía' : `${semana} ${semana === 1 ? 'ejercicio' : 'ejercicios'} esta semana`}
+                  {historial.length === 0 ? 'Aquí irá apareciendo tu progreso. Empieza cuando quieras.' : semana === 0 ? 'Nada hecho esta semana todavía' : `${semana} ${semana === 1 ? 'ejercicio' : 'ejercicios'} esta semana`}
                   <span className="racha-enlace">Mi progreso ›</span>
                 </button>
               </div>
@@ -159,7 +159,7 @@ export function Inicio({ perfil, onEmpezar, onResultados, onCambiarPerfil, onCon
                 <small>Hoy te toca</small>
                 <b>{NOMBRES_DESTREZA[toca.destreza]} · {etiquetaParte(toca.examen, toca.parte)}</b>
                 <span className="silencio">
-                  {toca.nombreParte} · {toca.mejor ? `tu mejor: ${toca.mejor.aciertos}/${toca.mejor.total}` : 'todavía sin hacer'}
+                  {toca.nombreParte} · {toca.mejor ? `tu mejor: ${toca.mejor.aciertos}/${toca.mejor.total}` : 'aún no la has hecho'}
                 </span>
                 <span className="btn chico">Empezar</span>
               </button>
@@ -255,8 +255,8 @@ export function Inicio({ perfil, onEmpezar, onResultados, onCambiarPerfil, onCon
 
         {partes.length === 0 ? (
           <div className="hoja">
-            <h3>Todavía no hay ejercicios aquí</h3>
-            <p className="silencio">Esta parte del banco está en preparación.</p>
+            <h3>Aún no hay ejercicios aquí</h3>
+            <p className="silencio">Estamos preparando esta parte. Mientras, prueba con otra.</p>
           </div>
         ) : (
           <section className="bloque">
