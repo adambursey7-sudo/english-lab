@@ -5,11 +5,11 @@ AVANCE DE EXÁMENES (meta: 40 de cada tipo)
 Tipo   Hechos   Revisados uno a uno   Faltan
 C1       15            1                25
 B2        2            2                38
-B1        2            0                38
+B1        3            1                37
 PAU      15            1                25
 
-CUPO GASTADO EN EXÁMENES NUEVOS: 21 llamadas (B2 número 2: 8; PAU número 15: 4; C1 número 15: 9). Faltan 126
-exámenes, unas 925 llamadas. El B1 número 3 se lanzó a las 15:00 (unas 8 más).
+CUPO GASTADO EN EXÁMENES NUEVOS: 29 llamadas (B2 2: 8; PAU 15: 4; C1 15: 9; B1 3: 8). Faltan 125 exámenes, unas
+915 llamadas. La PAU número 16 se lanzó a las 15:50 (unas 4 más).
 
 REPARTO EN SESIONES PARALELAS (30/11, lo pidió Adam: «terminar lo antes posible, si quieres más sesiones me lo
 pides»). Instrucciones para él: docs\loop-banco-40\sesiones\LEEME-para-Adam.txt. Receta común: como-revisar.txt.
@@ -48,14 +48,21 @@ OJO: la siguiente PAU (16) es la prueba de que sale bien sola; revisarla entera 
 C1 NÚMERO 15 (nuevo): TERMINADO el 30/11 y dentro de la app. Nota 10, 9 llamadas, 56 de 56 y 30 de 30 a ciegas,
 86 explicaciones, 4 audios. Diez retoques a mano (ficha en revision/c1-15.txt). En el generador: contexto de los
 extractos del Listening 1, «dos minutos» en la tarea en pareja y respuestas sin repetidos.
+B1 NÚMERO 3 (nuevo): TERMINADO el 30/11 y dentro de la app. Nota 9,9, 8 llamadas, 32 de 32 y 25 de 25 a ciegas,
+57 explicaciones, 4 audios (cortos). Arreglada una pregunta de lectura que no cuadraba con su texto y siete
+frases forzadas de los audios (ficha en revision/b1-3.txt). En el generador: sin mínimo de palabras por frase en
+los diálogos, habla natural y audios de B1 más largos.
+PENDIENTE DE DECIDIR CON ADAM: los B1 1 y 2 llevan las partes 2 y 3 del Speaking en el orden antiguo (primero la
+tarea en pareja y luego la foto). El B1 3 va en el orden actual. src/motor/validar.ts admite los dos.
 ADAM ESTÁ FUERA DE CASA desde las 15:00 del 30/11: seguir sin preguntar y avisarle por Telegram (sin rutas ni
 códigos) al terminar cada examen y si algo se atasca.
 
 SIGUIENTES PASOS DE ESTA SESIÓN (por orden)
-1. Exámenes nuevos, máximo 3 por vuelta, diciendo antes las llamadas: hechos la PAU 15 y el C1 15; en marcha el B1 3
-   (registro en salida/b1-3-registro.txt del generador); después la PAU 16, el B2 3 y alternar.
+1. Exámenes nuevos, máximo 3 por vuelta, diciendo antes las llamadas: hechos la PAU 15, el C1 15 y el B1 3; en marcha la
+   PAU 16 (registro en salida/pau-16-registro.txt del generador; mirar si ya sale con el formato de la app sin
+   tocarla); después el B2 3 y alternar los cuatro tipos.
    Lanzar: cd C:\dev\examenes-lab; node src\generar.mjs <nivel> <n> --speaking --max-llamadas 11
-   (número siguiente: C1 16, PAU 16, B1 3, B2 3; la PAU va sin --speaking). Después: ver-ciego, revisar, python scriptsudios.py,
+   (número siguiente: C1 16, PAU 16, B1 4, B2 3; la PAU va sin --speaking). Después: ver-ciego, revisar, python scriptsudios.py,
    node scripts\exportar.mjs <nivel> <n>, añadir a EXIGIDOS en src\banco\explica.test.ts, npm test, auditoría
    (node scriptsuditar-banco.mjs y restaurar docs\loop-mejora-total\calidad-auditoria.txt), ficha y commit.
 2. /code-review low del tramo 0 y de lo de hoy (generador frente a loop/generador; esta copia frente a eecad36).

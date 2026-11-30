@@ -1,0 +1,61 @@
+REVISIÓN UNO A UNO · B1 examen 3 (nuevo, hecho con el generador de C:\dev\examenes-lab)
+Fecha: 30/11/2026. Resuelto entero sin ver la clave y comparado después.
+
+VEREDICTO: LISTO CON CAMBIOS (una pregunta de lectura no cuadraba con su texto y varios diálogos sonaban forzados).
+
+CÓMO SE HIZO
+- Generador: nota 9,9 sobre 10, 8 llamadas a Claude. Seis partes no pasaron los controles a la primera y las
+  rehízo en una llamada. Su revisor automático falló 2 de 57 preguntas (lectura 1, pregunta 1, y huecos con
+  opciones, pregunta 6); las he mirado aparte: las dos tienen una sola respuesta y el fallo era del revisor,
+  aunque la primera se podía decir mejor (ver cambios).
+- Temas: repartir periódicos antes de clase (lecturas 1, 2 y 3), un robot para un concurso del colegio (lecturas
+  4, 5 y 6), un tercer idioma en el colegio (Writing y Listening 1 y 2), una maleta que acaba en otra ciudad
+  (Listening 3 y 4) y una visita a un observatorio (Speaking). No coinciden con los de los B1 1 y 2.
+
+RESULTADO A CIEGAS (mío)
+- Reading: 32 de 32 coinciden con la clave.
+- Listening: 25 de 25.
+
+LO QUE HE CAMBIADO
+- Lectura 3, pregunta 1: el tendero decía «If the papers arrive late, nobody will thank you…» y la respuesta
+  buena era «la gente nota los errores, no el trabajo bien hecho». No cuadraba. El texto dice ahora «arrive on
+  time» y una opción mala se ha cambiado para que no haya duda. Explicación rehecha.
+- Lectura 1, pregunta 1: la opción buena decía «each morning» y el reparto es de lunes a sábado. Ahora «early in
+  the morning».
+- Listening 1 y 2: siete frases de los diálogos estaban alargadas con un «because» que nadie diría («Which book
+  do you need for Italian class today, because I'm going to the classroom now?»). Reescritas en dos frases
+  naturales.
+- Listening 1, pregunta 1: una opción («unos auriculares») no era un libro y otra no se nombraba en el audio.
+  Ahora las tres opciones se nombran y Ben descarta dos.
+- Listening 2: «Sam, a boy» hablaba con voz de chica. Ahora es una chica y la pregunta dice «her daughter».
+- Listening 1: las instrucciones hablaban de elegir «el dibujo»; las opciones son frases. Corregido.
+- Una explicación en español mal construida.
+
+LO QUE ESTÁ BIEN
+- Lectura 2 (emparejar personas y anuncios): cada persona encaja en un solo anuncio y los tres que sobran fallan
+  por un dato concreto (edad, días o paga).
+- Lectura 4 (frases que faltan): cada hueco se resuelve por una pista clara («Then», «It», «So») y la frase que
+  sobra no encaja en ninguno.
+- Huecos: «that | which», «because | as | since», «photo | picture | photograph», «receipt | receipts», «inside
+  | in» aceptan las formas válidas.
+- Las 57 explicaciones en tres partes, en inglés y en español, hablan de la pregunta concreta.
+- Writing: correo de 110 palabras que responde a las cuatro notas; artículo de 109 e historia de 107.
+- Minutos: 45 en Reading, 45 en Writing, 35 en Listening y 12 en Speaking, como el examen.
+
+MEJORABLE (no impide usarlo)
+- Los audios son cortos: 1 min 43 s, 1 min 54 s, 1 min 29 s y 2 min 2 s. En el examen real cada parte dura algo
+  más. El generador ya pide audios más largos en los B1 siguientes.
+- Falta oír los audios enteros una vez.
+
+OJO, VISTO DE PASO EN LOS B1 1 Y 2 (sin tocar)
+- En el examen actual, la parte 2 del Speaking es la foto y la 3 la tarea en pareja. Este examen las lleva así.
+  Los B1 1 y 2 las llevan al revés (orden antiguo). No se han cambiado porque habría que renombrar ejercicios
+  que los alumnos ya pueden tener en su historial: decidirlo con Adam. La auditoría admite las dos formas.
+
+ARREGLADO EN EL GENERADOR PARA LOS SIGUIENTES
+- En los audios con varias personas ya no se exige una frase media mínima (era lo que provocaba los «because»).
+- Se pide habla natural, que la voz cuadre con la persona y que las tres opciones cortas se nombren en el audio.
+- Audios de B1 algo más largos.
+
+PENDIENTE
+- Vocabulario para el diccionario (cuando esté definido el formato).

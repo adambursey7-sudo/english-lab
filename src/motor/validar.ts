@@ -76,8 +76,10 @@ export const REGLAS: Record<string, ReglasParte> = {
   'b1/listening/3': { preguntas: [6, 6], tipos: ['palabra'] },
   'b1/listening/4': { preguntas: [6, 6], tipos: ['opciones'] },
   'b1/speaking/1': { preguntas: [1, 1], tipos: ['hablar'] },
-  'b1/speaking/2': { preguntas: [1, 1], tipos: ['hablar'] },
-  'b1/speaking/3': { preguntas: [2, 2], tipos: ['hablar'] },
+  // En el examen actual la parte 2 es la foto (un item por alumno) y la 3 la tarea en pareja (un item). Los B1 1 y 2
+  // las llevan al revés (orden antiguo); se admiten las dos formas hasta que se reordenen.
+  'b1/speaking/2': { preguntas: [1, 2], tipos: ['hablar'] },
+  'b1/speaking/3': { preguntas: [1, 2], tipos: ['hablar'] },
   'b1/speaking/4': { preguntas: [1, 1], tipos: ['hablar'] },
   // B2 First (Reading and Use of English 7 partes, Writing 2, Listening 4, Speaking 4)
   'b2/reading-use/1': { preguntas: [8, 8], palabrasTexto: [120, 260], tipos: ['opciones'] },
