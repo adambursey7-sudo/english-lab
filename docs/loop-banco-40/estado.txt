@@ -6,10 +6,10 @@ Tipo   Hechos   Revisados uno a uno   Faltan
 C1       15            1                25
 B2        2            2                38
 B1        3            1                37
-PAU      15            1                25
+PAU      16            2                24
 
-CUPO GASTADO EN EXÁMENES NUEVOS: 29 llamadas (B2 2: 8; PAU 15: 4; C1 15: 9; B1 3: 8). Faltan 125 exámenes, unas
-915 llamadas. La PAU número 16 se lanzó a las 15:50 (unas 4 más).
+CUPO GASTADO EN EXÁMENES NUEVOS: 31 llamadas (B2 2: 8; PAU 15: 4; C1 15: 9; B1 3: 8; PAU 16: 2). Faltan 124
+exámenes, unas 905 llamadas. El B2 número 3 se lanzó a las 16:15 (unas 8 más).
 
 REPARTO EN SESIONES PARALELAS (30/11, lo pidió Adam: «terminar lo antes posible, si quieres más sesiones me lo
 pides»). Instrucciones para él: docs\loop-banco-40\sesiones\LEEME-para-Adam.txt. Receta común: como-revisar.txt.
@@ -43,7 +43,8 @@ estaba bien pero el formato no era el de las PAU 1 a 14 (títulos de pregunta, c
 en inglés): rehecho a mano. Ficha en revision/pau-15.txt.
 GENERADOR, PAU: archivo nuevo src/pau.mjs que sella el formato de la app y lo controla; encargo de la PAU
 reescrito (texto de tipo noticia, conversación sin pistas, dos citas por afirmación). 50 pruebas en verde.
-OJO: la siguiente PAU (16) es la prueba de que sale bien sola; revisarla entera antes de lanzar más de una.
+PAU NÚMERO 16 (nueva): TERMINADA el 30/11 y dentro de la app. Salió ya con el formato bueno, con 2 llamadas.
+Solo cuatro retoques pequeños (ficha en revision/pau-16.txt). Ya se pueden lanzar PAU seguidas.
 
 C1 NÚMERO 15 (nuevo): TERMINADO el 30/11 y dentro de la app. Nota 10, 9 llamadas, 56 de 56 y 30 de 30 a ciegas,
 86 explicaciones, 4 audios. Diez retoques a mano (ficha en revision/c1-15.txt). En el generador: contexto de los
@@ -58,11 +59,10 @@ ADAM ESTÁ FUERA DE CASA desde las 15:00 del 30/11: seguir sin preguntar y avisa
 códigos) al terminar cada examen y si algo se atasca.
 
 SIGUIENTES PASOS DE ESTA SESIÓN (por orden)
-1. Exámenes nuevos, máximo 3 por vuelta, diciendo antes las llamadas: hechos la PAU 15, el C1 15 y el B1 3; en marcha la
-   PAU 16 (registro en salida/pau-16-registro.txt del generador; mirar si ya sale con el formato de la app sin
-   tocarla); después el B2 3 y alternar los cuatro tipos.
+1. Exámenes nuevos, máximo 3 por vuelta, diciendo antes las llamadas: hechos PAU 15 y 16, C1 15 y B1 3; en marcha el B2 3
+   (registro en salida/b2-3-registro.txt del generador); después alternar: PAU 17, C1 16, B1 4, B2 4…
    Lanzar: cd C:\dev\examenes-lab; node src\generar.mjs <nivel> <n> --speaking --max-llamadas 11
-   (número siguiente: C1 16, PAU 16, B1 4, B2 3; la PAU va sin --speaking). Después: ver-ciego, revisar, python scriptsudios.py,
+   (número siguiente: C1 16, PAU 17, B1 4, B2 3; la PAU va sin --speaking). Después: ver-ciego, revisar, python scriptsudios.py,
    node scripts\exportar.mjs <nivel> <n>, añadir a EXIGIDOS en src\banco\explica.test.ts, npm test, auditoría
    (node scriptsuditar-banco.mjs y restaurar docs\loop-mejora-total\calidad-auditoria.txt), ficha y commit.
 2. /code-review low del tramo 0 y de lo de hoy (generador frente a loop/generador; esta copia frente a eecad36).

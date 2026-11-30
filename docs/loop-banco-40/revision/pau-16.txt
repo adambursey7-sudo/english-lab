@@ -1,0 +1,40 @@
+REVISIÓN UNO A UNO · PAU examen 16 (nuevo, hecho con el generador de C:\dev\examenes-lab)
+Fecha: 30/11/2026. Resuelto entero sin ver la clave y comparado después.
+
+VEREDICTO: LISTO CON CAMBIOS (mínimos). Es la primera PAU que sale del generador ya con el formato de la app.
+
+CÓMO SE HIZO
+- Generador: 2 llamadas a Claude (una para escribir y una para revisar; no hubo que rehacer nada). Nota 8,8:
+  la bajaban dos cosas que no eran fallos del examen (ver abajo) y ya están corregidas en el generador.
+- Tema: 400 voluntarios plantan 3.000 árboles en una colina («A hill gets its trees back»). Texto de tipo noticia,
+  con cifras y la opinión de dos personas, como las PAU 1 a 14.
+
+RESULTADO A CIEGAS (mío)
+- Lectura: 10 de 10 coinciden con la clave.
+
+LO QUE HE CAMBIADO
+- «How many trees did the volunteers plant?»: solo valía «3,000 young trees». Ahora también «3,000» y «3000»
+  (es lo que contestó el revisor automático, y por eso le contó un fallo).
+- «Why will the group visit the hill every month?»: añadida «give them water».
+- El texto traía las citas entre «» en vez de comillas inglesas. Cambiadas.
+- Los dos enunciados de redacción repetían «Write 140–180 words», que ya está en las instrucciones. Quitado.
+
+LO QUE ESTÁ BIEN
+- Formato igual que las PAU 1 a 14 sin tocarlo a mano: instrucciones, títulos de pregunta, letras, criterios y
+  minutos (25 + 10 + 10 + 30 = 75).
+- Verdadero o falso: dos falsas y una verdadera, cada una con su cita corta y la frase entera.
+- Vocabulario: bare, buckets, homemade y struggle están en el párrafo que se indica.
+- Conversación sin pistas: cada hueco se deduce de lo que contesta el amigo («Four hundred people?», «until the
+  afternoon», «Oak trees…», «It will be in March», «Just a water bottle…»). Dos huecos son preguntas.
+- Cinco situaciones con cinco actos distintos (opinar, disculparse, aconsejar, quejarse, rechazar).
+- Modelos de 172 y 173 palabras. Las diez explicaciones citan el texto.
+
+MEJORABLE (no impide usarlo)
+- La auditoría avisa de que la conversación tiene vocabulario sencillo. Es normal en un diálogo entre amigos.
+
+ARREGLADO EN EL GENERADOR PARA LAS SIGUIENTES
+- Comillas inglesas en los textos y enunciados sin el recuento repetido, puestos solos.
+- La nota de nivel ya no penaliza las conversaciones por tener frases cortas.
+
+PENDIENTE
+- Vocabulario para el diccionario (cuando esté definido el formato).

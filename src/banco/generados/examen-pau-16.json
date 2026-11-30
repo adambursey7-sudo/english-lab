@@ -1,0 +1,489 @@
+[
+ {
+  "destreza": "prueba",
+  "parte": 1,
+  "titulo": "A hill gets its trees back",
+  "texto": "Last Saturday, more than 400 volunteers climbed Mount Alder, a bare hill above the town of Corvale, to plant 3,000 young trees. The project is part of a five-year plan to bring back the forest that disappeared from the hill after a series of dry summers and heavy grazing.\n\nThe volunteers arrived at eight in the morning and worked until the afternoon. Each person received a small oak, pine or cherry tree, a pair of gloves and a map showing where to dig. Many families came together, and some children carried the buckets of water up the path.\n\nAccording to Marta Selva, who leads the project, the trees will do much more than make the hill look green. \"Their roots hold the soil in place, so heavy rain no longer washes it down into the village,\" she explained. \"In ten years, we also hope to see birds and small animals returning.\"\n\nThe work is not cheap. Each tree costs about two euros, and the town council has paid for half of them. The rest of the money came from local shops and from a school that sold homemade cakes for three weeks. Experts say that about one in five young trees may die in the first summer, so the group will visit the hill every month to give them water.\n\nNot everyone is completely happy. Tomás Ruiz, a farmer whose sheep used to eat the grass on Mount Alder, says he understands the idea but misses the open land. \"I agree that the hill needs trees,\" he said, \"but we should leave some space for animals. Without it, small farms like mine will struggle.\" The council has promised to find a new field for his sheep.\n\nThe next planting day will take place in March. Organisers hope that at least 600 people will join them, and they are asking everyone to bring their own water bottle and strong shoes.",
+  "items": [
+   {
+    "n": 1,
+    "tipo": "verdaderoFalso",
+    "afirmacion": "a) The forest on Mount Alder was destroyed by a fire.",
+    "correcta": false,
+    "pruebas": [
+     "after a series of dry summers and heavy grazing",
+     "The project is part of a five-year plan to bring back the forest that disappeared from the hill after a series of dry summers and heavy grazing."
+    ],
+    "explica": {
+     "error": {
+      "en": "You may think a forest disappears because of fire, but the text never mentions fire.",
+      "es": "Puedes pensar que un bosque desaparece por un incendio, pero el texto nunca habla de fuego."
+     },
+     "regla": {
+      "en": "For true/false, look for the exact cause in the text and compare it with the statement.",
+      "es": "En verdadero/falso, busca la causa exacta en el texto y compárala con la afirmación."
+     },
+     "correcto": {
+      "en": "False: the forest disappeared «after a series of dry summers and heavy grazing».",
+      "es": "Falso: el bosque desapareció «after a series of dry summers and heavy grazing» (veranos secos y exceso de pastoreo)."
+     }
+    },
+    "pregunta": "1. Say whether the following sentences are TRUE or FALSE according to the text. COPY the evidence from the text. No marks will be given without the evidence. (1.5 points)",
+    "explicacion": "For true/false, look for the exact cause in the text and compare it with the statement. False: the forest disappeared «after a series of dry summers and heavy grazing»."
+   },
+   {
+    "n": 2,
+    "tipo": "verdaderoFalso",
+    "afirmacion": "b) The town council paid for all the young trees.",
+    "correcta": false,
+    "pruebas": [
+     "the town council has paid for half of them",
+     "Each tree costs about two euros, and the town council has paid for half of them."
+    ],
+    "explica": {
+     "error": {
+      "en": "You may see «the town council has paid» and forget the word «half».",
+      "es": "Puedes ver «the town council has paid» y olvidar la palabra «half»."
+     },
+     "regla": {
+      "en": "Small words about quantity (all, half, some) decide true/false answers.",
+      "es": "Las palabras pequeñas de cantidad (all, half, some) deciden las respuestas de verdadero/falso."
+     },
+     "correcto": {
+      "en": "False: the council paid for «half of them», and shops and a school paid the rest.",
+      "es": "Falso: el ayuntamiento pagó «half of them» (la mitad) y el resto lo pagaron tiendas y un colegio."
+     }
+    },
+    "explicacion": "Small words about quantity (all, half, some) decide true/false answers. False: the council paid for «half of them», and shops and a school paid the rest."
+   },
+   {
+    "n": 3,
+    "tipo": "verdaderoFalso",
+    "afirmacion": "c) Some young people helped by taking water up to the planting area.",
+    "correcta": true,
+    "pruebas": [
+     "some children carried the buckets of water up the path",
+     "Many families came together, and some children carried the buckets of water up the path."
+    ],
+    "explica": {
+     "error": {
+      "en": "You may say false because the text does not use the word «young people», but «children» means the same here.",
+      "es": "Puedes decir falso porque el texto no dice «young people», pero «children» significa lo mismo aquí."
+     },
+     "regla": {
+      "en": "The statement uses different words from the text; look for the same idea, not the same words.",
+      "es": "La afirmación usa palabras distintas al texto; busca la misma idea, no las mismas palabras."
+     },
+     "correcto": {
+      "en": "True: «some children carried the buckets of water up the path».",
+      "es": "Verdadero: «some children carried the buckets of water up the path» (unos niños subieron los cubos de agua)."
+     }
+    },
+    "explicacion": "The statement uses different words from the text; look for the same idea, not the same words. True: «some children carried the buckets of water up the path»."
+   },
+   {
+    "n": 4,
+    "tipo": "palabra",
+    "pregunta": "2. ANSWER the questions below. COPY no more than 10 words and/or a number from the text to answer each question. (1.5 points)\na) How many trees did the volunteers plant?",
+    "correctas": [
+     "3,000 young trees",
+     "3,000",
+     "3000",
+     "to plant 3,000 young trees"
+    ],
+    "maxPalabras": 10,
+    "explica": {
+     "error": {
+      "en": "You may write «400», but that is the number of volunteers, not trees.",
+      "es": "Puedes escribir «400», pero ese es el número de voluntarios, no de árboles."
+     },
+     "regla": {
+      "en": "With «How many…?», find the number that goes with the thing in the question.",
+      "es": "Con «How many…?», busca el número que va con lo que pregunta la pregunta."
+     },
+     "correcto": {
+      "en": "The first paragraph says they came «to plant 3,000 young trees».",
+      "es": "El primer párrafo dice que fueron «to plant 3,000 young trees»."
+     }
+    },
+    "explicacion": "With «How many…?», find the number that goes with the thing in the question. The first paragraph says they came «to plant 3,000 young trees»."
+   },
+   {
+    "n": 5,
+    "tipo": "palabra",
+    "pregunta": "b) Why will the group visit the hill every month?",
+    "correctas": [
+     "to give them water",
+     "give them water",
+     "will visit the hill every month to give them water"
+    ],
+    "maxPalabras": 10,
+    "explica": {
+     "error": {
+      "en": "You may answer «because trees may die», but the question asks for the purpose of the visits.",
+      "es": "Puedes responder «because trees may die», pero la pregunta pide el motivo de las visitas."
+     },
+     "regla": {
+      "en": "«Why» answers often start with «to» + verb, showing the purpose.",
+      "es": "Las respuestas a «Why» suelen empezar con «to» + verbo e indican la finalidad."
+     },
+     "correcto": {
+      "en": "The text says the group will visit the hill «to give them water».",
+      "es": "El texto dice que el grupo visitará la colina «to give them water» (para regarlos)."
+     }
+    },
+    "explicacion": "«Why» answers often start with «to» + verb, showing the purpose. The text says the group will visit the hill «to give them water»."
+   },
+   {
+    "n": 6,
+    "tipo": "palabra",
+    "pregunta": "c) How did the school help to pay for the trees?",
+    "correctas": [
+     "sold homemade cakes",
+     "a school that sold homemade cakes",
+     "sold homemade cakes for three weeks"
+    ],
+    "maxPalabras": 10,
+    "explica": {
+     "error": {
+      "en": "You may say «it paid half», but that was the town council, not the school.",
+      "es": "Puedes decir «it paid half», pero eso fue el ayuntamiento, no el colegio."
+     },
+     "regla": {
+      "en": "Find the name in the question (the school) and read the words around it.",
+      "es": "Busca en el texto el nombre de la pregunta (the school) y lee las palabras de alrededor."
+     },
+     "correcto": {
+      "en": "The school «sold homemade cakes for three weeks».",
+      "es": "El colegio «sold homemade cakes for three weeks» (vendió pasteles caseros)."
+     }
+    },
+    "explicacion": "Find the name in the question (the school) and read the words around it. The school «sold homemade cakes for three weeks»."
+   },
+   {
+    "n": 7,
+    "tipo": "palabra",
+    "pregunta": "3. FIND a word or expression in the text that means… (1 point)\nd) with no trees or plants covering it (paragraph 1)",
+    "correctas": [
+     "bare"
+    ],
+    "explica": {
+     "error": {
+      "en": "You may write «dry» or «hill», but they do not mean «with nothing covering it».",
+      "es": "Puedes escribir «dry» o «hill», pero no significan «sin nada que lo cubra»."
+     },
+     "regla": {
+      "en": "Look in the paragraph for an adjective that describes the hill and matches the definition.",
+      "es": "Busca en el párrafo un adjetivo que describa la colina y encaje con la definición."
+     },
+     "correcto": {
+      "en": "«a bare hill» means a hill without trees.",
+      "es": "«a bare hill» significa una colina sin árboles."
+     }
+    },
+    "explicacion": "Look in the paragraph for an adjective that describes the hill and matches the definition. «a bare hill» means a hill without trees."
+   },
+   {
+    "n": 8,
+    "tipo": "palabra",
+    "pregunta": "e) containers with a handle, used for carrying water (paragraph 2)",
+    "correctas": [
+     "buckets"
+    ],
+    "explica": {
+     "error": {
+      "en": "You may choose «gloves», but those are for your hands, not for carrying water.",
+      "es": "Puedes elegir «gloves», pero sirven para las manos, no para llevar agua."
+     },
+     "regla": {
+      "en": "Find the noun that goes with «of water» in the paragraph.",
+      "es": "Busca el sustantivo que va con «of water» en el párrafo."
+     },
+     "correcto": {
+      "en": "«the buckets of water» are the containers the children carried.",
+      "es": "«the buckets of water» son los recipientes que llevaron los niños."
+     }
+    },
+    "explicacion": "Find the noun that goes with «of water» in the paragraph. «the buckets of water» are the containers the children carried."
+   },
+   {
+    "n": 9,
+    "tipo": "palabra",
+    "pregunta": "f) made at home, not bought in a shop (paragraph 4)",
+    "correctas": [
+     "homemade"
+    ],
+    "explica": {
+     "error": {
+      "en": "You may write «local», but that describes the shops, not the cakes.",
+      "es": "Puedes escribir «local», pero eso describe las tiendas, no los pasteles."
+     },
+     "regla": {
+      "en": "«Home» + «made» in one word describes things you make yourself.",
+      "es": "«Home» + «made» en una palabra describe cosas que haces tú mismo."
+     },
+     "correcto": {
+      "en": "«homemade cakes» are cakes made at home.",
+      "es": "«homemade cakes» son pasteles hechos en casa."
+     }
+    },
+    "explicacion": "«Home» + «made» in one word describes things you make yourself. «homemade cakes» are cakes made at home."
+   },
+   {
+    "n": 10,
+    "tipo": "palabra",
+    "pregunta": "g) to have difficulty, to find something hard (paragraph 5)",
+    "correctas": [
+     "struggle"
+    ],
+    "explica": {
+     "error": {
+      "en": "You may write «agree» or «misses», but they are about opinions and feelings, not difficulty.",
+      "es": "Puedes escribir «agree» o «misses», pero hablan de opiniones y sentimientos, no de dificultad."
+     },
+     "regla": {
+      "en": "Look for a verb after «will» that shows a bad result for the farms.",
+      "es": "Busca un verbo detrás de «will» que muestre un mal resultado para las granjas."
+     },
+     "correcto": {
+      "en": "«small farms like mine will struggle» means they will have difficulty.",
+      "es": "«small farms like mine will struggle» significa que tendrán dificultades."
+     }
+    },
+    "explicacion": "Look for a verb after «will» that shows a bad result for the farms. «small farms like mine will struggle» means they will have difficulty."
+   }
+  ],
+  "examen": "pau",
+  "nombreParte": "Comprensión del texto",
+  "minutos": 25,
+  "examenNumero": 16,
+  "id": "g-pau-prueba-1-x16",
+  "instrucciones": "Read the text and answer questions 1, 2 and 3. In question 1, copy the exact words from the text as evidence; in question 2, copy no more than 10 words; in question 3, find the word in the text that matches each definition."
+ },
+ {
+  "destreza": "prueba",
+  "parte": 4,
+  "titulo": "Talking to a friend about a tree planting day",
+  "texto": "Your friend: Hi! I heard you went to plant trees on Mount Alder last Saturday. How was it?\nYou: It was tiring but great fun. {{1}}\nYour friend: Four hundred people? That's a lot! Did you work all day?\nYou: {{2}}\nYour friend: Wow, until the afternoon! And what kind of trees did you plant?\nYou: {{3}}\nYour friend: Oak trees can live for hundreds of years! I would like to join you next time.\nYou: And {{4}}?\nYour friend: It will be in March, I think.\nYou: Perfect. {{5}}?\nYour friend: Just a water bottle and strong shoes. They give you gloves.\nYou: Great! {{6}}\nYour friend: Good idea! The more people come, the better.",
+  "items": [
+   {
+    "n": 1,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 1",
+    "modelo": "There were more than four hundred people  /  We were about four hundred volunteers",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ],
+    "minPalabras": 2,
+    "maxPalabras": 25
+   },
+   {
+    "n": 2,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 2",
+    "modelo": "Yes, we worked from eight until the afternoon  /  Yes, we were there all day, until the afternoon",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ],
+    "minPalabras": 2,
+    "maxPalabras": 25
+   },
+   {
+    "n": 3,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 3",
+    "modelo": "I planted a small oak tree  /  They gave me an oak, so I planted it near the path",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ],
+    "minPalabras": 2,
+    "maxPalabras": 25
+   },
+   {
+    "n": 4,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 4 (acaba en «?»: tiene que ser una pregunta)",
+    "modelo": "when is the next planting day  /  when will they plant trees again",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ],
+    "minPalabras": 2,
+    "maxPalabras": 25
+   },
+   {
+    "n": 5,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 5 (acaba en «?»: tiene que ser una pregunta)",
+    "modelo": "do I need to bring anything  /  what should I bring with me",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ],
+    "minPalabras": 2,
+    "maxPalabras": 25
+   },
+   {
+    "n": 6,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 6",
+    "modelo": "I will ask my brother to come with us  /  Maybe I can invite some classmates too",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ],
+    "minPalabras": 2,
+    "maxPalabras": 25
+   }
+  ],
+  "examen": "pau",
+  "nombreParte": "Complete a conversation",
+  "minutos": 10,
+  "examenNumero": 16,
+  "id": "g-pau-prueba-4-x16",
+  "instrucciones": "4. READ this conversation and COMPLETE your part. Write the numbers (1-6) and complete each sentence on your exam paper. (1.5 points) If a gap ends with a question mark, you must write a question."
+ },
+ {
+  "destreza": "prueba",
+  "parte": 5,
+  "elegir": 3,
+  "items": [
+   {
+    "n": 1,
+    "tipo": "redaccion",
+    "tipoTexto": "situation",
+    "enunciado": "a) Your neighbour wants to cut down a tree in the street to make a parking space. Give your opinion.",
+    "modelo": "I think it is a bad idea. Trees give shade and clean air, so we should keep it and find another place.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ],
+    "minPalabras": 10,
+    "maxPalabras": 25
+   },
+   {
+    "n": 2,
+    "tipo": "redaccion",
+    "tipoTexto": "situation",
+    "enunciado": "b) You promised to help at a tree planting day, but you stayed at home. Apologise.",
+    "modelo": "I am really sorry that I did not come. I forgot the date, but I promise I will be there next time.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ],
+    "minPalabras": 10,
+    "maxPalabras": 25
+   },
+   {
+    "n": 3,
+    "tipo": "redaccion",
+    "tipoTexto": "situation",
+    "enunciado": "c) Your cousin wants to plant a tree, but he only has a very small balcony. Advise him.",
+    "modelo": "You should choose a small tree, like a cherry, and plant it in a big pot. Remember to water it often.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ],
+    "minPalabras": 10,
+    "maxPalabras": 25
+   },
+   {
+    "n": 4,
+    "tipo": "redaccion",
+    "tipoTexto": "situation",
+    "enunciado": "d) Some visitors have left plastic bottles on the path of a new forest. Complain to them.",
+    "modelo": "Excuse me, please take your bottles with you. This is a new forest, and plastic is bad for the animals and the trees.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ],
+    "minPalabras": 10,
+    "maxPalabras": 25
+   },
+   {
+    "n": 5,
+    "tipo": "redaccion",
+    "tipoTexto": "situation",
+    "enunciado": "e) A friend invites you to plant trees on Sunday, but you have an exam on Monday. Refuse politely.",
+    "modelo": "Thanks for asking, but I can't come on Sunday. I have an important exam on Monday. Please ask me again next time!",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ],
+    "minPalabras": 10,
+    "maxPalabras": 25
+   }
+  ],
+  "examen": "pau",
+  "nombreParte": "Comment on a situation",
+  "minutos": 10,
+  "examenNumero": 16,
+  "id": "g-pau-prueba-5-x16",
+  "instrucciones": "5. Choose ONLY 3 of the following situations and WRITE what you would say in each one to show that you understand the context of the situation. Write between 10 and 25 words. (1.5 points) Only the first three you answer will be marked."
+ },
+ {
+  "destreza": "prueba",
+  "parte": 6,
+  "elegir": 1,
+  "items": [
+   {
+    "n": 1,
+    "tipo": "redaccion",
+    "tipoTexto": "composition",
+    "enunciado": "a) Some people think that every town should plant more trees on the hills around it. Do you agree? Write a composition giving your opinion and your reasons.",
+    "minPalabras": 140,
+    "maxPalabras": 180,
+    "modelo": "Nowadays many towns have hills with very few trees, and I believe that planting more of them is a good idea. In this composition I will explain the advantages and one problem.\n\nFirst of all, trees protect the land. Roots keep the earth together, so strong rain cannot carry it away. In addition, a green hill is a home for birds and small animals, and it makes the air cleaner for everybody who lives nearby.\n\nMoreover, a forest is a nice place for young people. We can walk, run or have a picnic there instead of staying at home with our phones. Planting trees together also helps neighbours to meet and work as a team.\n\nHowever, there is one problem. Young trees need water, and some of them die if nobody looks after them. For this reason, towns must organise regular visits to the hill after the planting day.\n\nIn conclusion, I am sure that the benefits are bigger than the problems, so I strongly agree that more trees should be planted.",
+    "criterios": [
+     "Presentación: párrafos claros, puntuación correcta.",
+     "Organización: estructura del tipo de texto (email; for & against; opinion essay), registro adecuado, ideas enlazadas con conectores.",
+     "Contenido: me ciño al tema, ideas suficientes y variadas, sin repeticiones.",
+     "Corrección gramatical: frases bien construidas, variedad de estructuras, sin traducir del español.",
+     "Vocabulario: rico y no copiado del texto; menos de 4 faltas de ortografía (más de 3 restan)."
+    ]
+   },
+   {
+    "n": 2,
+    "tipo": "redaccion",
+    "tipoTexto": "email",
+    "enunciado": "b) Your friend Sam lives in another town and wants to start a tree project there. Write an email to Sam telling him about a planting day you joined and giving him some advice.",
+    "minPalabras": 140,
+    "maxPalabras": 180,
+    "modelo": "Hi Sam,\n\nThanks for your message! I am really happy that you want to start a tree project in your town. Last month I joined a planting day on a hill near my house, so I can give you some ideas.\n\nFirst, find a group of people to help you. We were about two hundred, and everybody brought a bag with lunch. It was much more fun than I expected! Second, ask the town hall for permission and a little money. They gave us small trees and some tools, which was a big help.\n\nAlso, choose trees that grow well in your area, because they need less water. And do not forget that young trees need care, so make a plan to visit them every few weeks.\n\nIf you like, I can send you our map and the list of things we needed. Perhaps you could come here in spring and join our next day as well. We would have a great time together!\n\nWrite back soon and tell me what you decide.",
+    "criterios": [
+     "Presentación: párrafos claros, puntuación correcta.",
+     "Organización: estructura del tipo de texto (email; for & against; opinion essay), registro adecuado, ideas enlazadas con conectores.",
+     "Contenido: me ciño al tema, ideas suficientes y variadas, sin repeticiones.",
+     "Corrección gramatical: frases bien construidas, variedad de estructuras, sin traducir del español.",
+     "Vocabulario: rico y no copiado del texto; menos de 4 faltas de ortografía (más de 3 restan)."
+    ]
+   }
+  ],
+  "examen": "pau",
+  "nombreParte": "Composition",
+  "minutos": 30,
+  "examenNumero": 16,
+  "id": "g-pau-prueba-6-x16",
+  "instrucciones": "6. Choose ONE of the following topics and WRITE a composition of about 140-180 words. If you choose the email, DO NOT SIGN it. (3 points)"
+ }
+]
