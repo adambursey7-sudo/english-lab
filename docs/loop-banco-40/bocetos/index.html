@@ -1,0 +1,145 @@
+<title>Bocetos Banco de 40</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@500;700&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* Cuaderno de avance: una columna, lo último arriba; barras de avance y dos bocetos dibujados a tamaño de móvil. */
+:root {
+  --papel: #f5f6fa; --hoja: #ffffff; --tinta: #18203a; --tinta2: #55607c; --raya: #d9dded;
+  --navy: #24356b; --navy-tinta: #ffffff; --rotulador: #ffe27a; --rotulador-tinta: #3d3000;
+  --bien: #2c7a4b; --bien-fondo: #e2f2e7; --mal: #b3261e; --mal-fondo: #fbe6e3; --regla-fondo: #e8ecfb;
+  --titulo: "Zilla Slab", Georgia, serif; --texto: Inter, system-ui, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --papel: #12172a; --hoja: #1b2238; --tinta: #eef0f8; --tinta2: #a5adc6; --raya: #323b59;
+  --navy: #33488f; --navy-tinta: #ffffff; --rotulador: #5a4a0c; --rotulador-tinta: #ffeaa0;
+  --bien: #7fd3a0; --bien-fondo: #17352a; --mal: #ff9d94; --mal-fondo: #40201e; --regla-fondo: #232d52; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --papel: #12172a; --hoja: #1b2238; --tinta: #eef0f8; --tinta2: #a5adc6; --raya: #323b59;
+  --navy: #33488f; --navy-tinta: #ffffff; --rotulador: #5a4a0c; --rotulador-tinta: #ffeaa0;
+  --bien: #7fd3a0; --bien-fondo: #17352a; --mal: #ff9d94; --mal-fondo: #40201e; --regla-fondo: #232d52; color-scheme: dark }
+body { background: var(--papel); color: var(--tinta); font-family: var(--texto); font-size: 16px; line-height: 1.55; }
+.pagina { max-width: 760px; margin: 0 auto; padding-block: 28px 56px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); display: grid; gap: 36px; }
+h1, h2, h3 { font-family: var(--titulo); text-wrap: balance; margin: 0; line-height: 1.15; }
+h1 { font-size: 2.1rem; } h2 { font-size: 1.45rem; } h3 { font-size: 1.1rem; }
+p { margin: 0; }
+.sobre { color: var(--tinta2); font-size: .82rem; letter-spacing: .08em; text-transform: uppercase; font-weight: 600; }
+.cabeza { display: grid; gap: 8px; }
+.cabeza p { color: var(--tinta2); max-width: 60ch; }
+section { display: grid; gap: 14px; }
+.nota { color: var(--tinta2); font-size: .92rem; }
+
+.avance { display: grid; gap: 12px; }
+.fila { display: grid; grid-template-columns: 3.2rem 1fr auto; gap: 12px; align-items: center; }
+.fila b { font-family: var(--titulo); font-size: 1.15rem; }
+.barra { height: 14px; border-radius: 7px; background: var(--raya); overflow: hidden; }
+.barra i { display: block; height: 100%; background: var(--navy); border-radius: 7px; }
+.fila span { font-variant-numeric: tabular-nums; font-size: .92rem; color: var(--tinta2); white-space: nowrap; }
+
+.bocetos { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 20px; align-items: start; }
+.movil { background: var(--hoja); border: 1px solid var(--raya); border-radius: 18px; padding: 14px; display: grid; gap: 10px; font-size: .9rem; min-width: 0; }
+.movil header { background: var(--navy); color: var(--navy-tinta); border-radius: 10px; padding: 8px 12px; font-weight: 600; font-size: .85rem; }
+.pregunta { font-style: italic; }
+.tuya { background: var(--mal-fondo); color: var(--mal); border-radius: 8px; padding: 6px 10px; font-weight: 600; }
+.parte { border-radius: 8px; padding: 8px 10px; display: grid; gap: 2px; }
+.parte small { font-weight: 600; letter-spacing: .06em; text-transform: uppercase; font-size: .7rem; }
+.parte.error { background: var(--mal-fondo); } .parte.error small { color: var(--mal); }
+.parte.regla { background: var(--regla-fondo); } .parte.regla small { color: var(--tinta2); }
+.parte.correcto { background: var(--bien-fondo); } .parte.correcto small { color: var(--bien); }
+.correo-linea { display: flex; justify-content: space-between; gap: 8px; border-bottom: 1px solid var(--raya); padding-bottom: 6px; }
+.correo-linea b { font-variant-numeric: tabular-nums; }
+.pie { color: var(--tinta2); font-size: .85rem; }
+.boton { display: inline-block; background: var(--rotulador); color: var(--rotulador-tinta); border-radius: 8px; padding: 6px 12px; font-weight: 600; justify-self: start; }
+
+.entrada { background: var(--hoja); border: 1px solid var(--raya); border-radius: 12px; padding: 18px; display: grid; gap: 12px; }
+.entrada ul { margin: 0; padding-left: 1.2em; display: grid; gap: 6px; }
+.dos { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px; }
+.dos > div { display: grid; gap: 8px; align-content: start; min-width: 0; }
+.etiqueta { display: inline-block; justify-self: start; border-radius: 999px; padding: 2px 12px; font-size: .8rem; font-weight: 600; }
+.etiqueta.hecho { background: var(--bien-fondo); color: var(--bien); }
+.etiqueta.mejorable { background: var(--rotulador); color: var(--rotulador-tinta); }
+.pendiente { border-left: 4px solid var(--navy); padding-left: 14px; display: grid; gap: 8px; }
+.pendiente ol { margin: 0; padding-left: 1.2em; display: grid; gap: 6px; }
+</style>
+
+<div class="pagina">
+  <div class="cabeza">
+    <span class="sobre">English Lab · carpeta C:\dev\english-lab-t-banco-40</span>
+    <h1>Banco de 40</h1>
+    <p>40 exámenes completos de C1, B2, B1 y PAU, revisados uno a uno. Registro de cada intento, un correo por intento y cada fallo explicado en tres partes.</p>
+  </div>
+
+  <section>
+    <h2>Cómo va el banco</h2>
+    <div class="avance">
+      <div class="fila"><b>C1</b><div class="barra"><i style="width:35%"></i></div><span>14 de 40</span></div>
+      <div class="fila"><b>B2</b><div class="barra"><i style="width:2.5%"></i></div><span>1 de 40</span></div>
+      <div class="fila"><b>B1</b><div class="barra"><i style="width:5%"></i></div><span>2 de 40</span></div>
+      <div class="fila"><b>PAU</b><div class="barra"><i style="width:35%"></i></div><span>14 de 40</span></div>
+    </div>
+    <p class="nota">Revisados uno a uno: 0 de 31. Faltan 129 exámenes nuevos. Actualizado el 30 de noviembre.</p>
+  </section>
+
+  <section>
+    <h2>Cómo va a quedar</h2>
+    <p class="nota">Dos bocetos dibujados. Todavía no están hechos en la app; el contenido es un ejemplo.</p>
+    <div class="bocetos">
+      <div class="movil">
+        <header>Lo que ve el alumno al fallar</header>
+        <p class="pregunta">17 · …the <u>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</u> of working from home. (FLEXIBLE)</p>
+        <p class="tuya">Tú pusiste: flexible</p>
+        <div class="parte error"><small>Cuál es el error</small><span>Has dejado el adjetivo. Entre «the» y «of» no cabe un adjetivo solo.</span></div>
+        <div class="parte regla"><small>Qué hay que saber</small><span>the + nombre + of. Los adjetivos en -ble hacen el nombre en -bility: possible → possibility.</span></div>
+        <div class="parte correcto"><small>Cómo es</small><span><b>flexibility</b> · the flexibility of working from home.</span></div>
+      </div>
+      <div class="movil">
+        <header>El correo que te llega a ti</header>
+        <p><b>Laurita · PAU, examen 6</b><br><span class="pie">Segundo intento · hoy, 18:42 · 31 minutos</span></p>
+        <div class="correo-linea"><span>Nota del test</span><b>7,5 de 10</b></div>
+        <div class="correo-linea"><span>Fallos</span><b>3</b></div>
+        <div class="correo-linea"><span>Redacción</span><b>propuesta: 6,5</b></div>
+        <p class="pie">Debajo, cada fallo con sus tres partes y el examen entero en verde y rojo. La redacción llega corregida como propuesta: la alumna no la ve hasta que tú la apruebes.</p>
+        <span class="boton">Revisar y aprobar</span>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Diario</h2>
+    <article class="entrada">
+      <span class="sobre">30 de noviembre · primera vuelta</span>
+      <h3>La copia de trabajo está lista y en verde</h3>
+      <div class="dos">
+        <div>
+          <span class="etiqueta hecho">Hecho</span>
+          <ul>
+            <li>Juntadas en una sola copia las dos versiones que estaban separadas: la de la bandera de aviso por pregunta y la de los avisos de error del alumno.</li>
+            <li>211 pruebas pasan y la app compila en sus tres versiones.</li>
+            <li>Auditoría del banco: 0 errores y 34 avisos.</li>
+            <li>Plan completo escrito, con tus tres decisiones de hoy.</li>
+          </ul>
+        </div>
+        <div>
+          <span class="etiqueta mejorable">Mejorable</span>
+          <ul>
+            <li>6 preguntas tienen una respuesta repetida en la clave (C1 4, 5, 8, 11 y 14, y una de PAU).</li>
+            <li>En el B1 1 la respuesta correcta casi nunca es la D y casi siempre la B.</li>
+            <li>La app solo guarda lo que contestó el alumno en su último intento. Hay que guardar todos.</li>
+            <li>Las explicaciones son un solo texto. Hay que pasarlas a las tres partes.</li>
+          </ul>
+        </div>
+      </div>
+      <p class="nota">Lo mejorable lo arregla el propio loop en la revisión uno a uno.</p>
+    </article>
+  </section>
+
+  <section>
+    <h2>Lo que necesito de ti</h2>
+    <div class="pendiente">
+      <ol>
+        <li>La contraseña de aplicación de la cuenta de correo que va a enviar los avisos. Sin ella dejo todo probado, pero no sale ningún correo de verdad.</li>
+        <li>Las explicaciones de los fallos: ¿en español para todos, o en inglés en C1 y B2?</li>
+        <li>Los ejercicios en los que viste errores, para empezar la revisión por ahí.</li>
+      </ol>
+    </div>
+  </section>
+</div>
