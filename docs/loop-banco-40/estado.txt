@@ -6,9 +6,10 @@ Tipo   Hechos   Revisados uno a uno   Faltan
 C1       14            0                26
 B2        2            2                38
 B1        2            0                38
-PAU      14            0                26
+PAU      15            1                25
 
-CUPO GASTADO EN EXÁMENES NUEVOS: 8 llamadas (B2 número 2). Faltan 128 exámenes, unas 940 llamadas.
+CUPO GASTADO EN EXÁMENES NUEVOS: 12 llamadas (B2 número 2: 8; PAU número 15: 4). Faltan 127 exámenes, unas 935
+llamadas.
 
 REPARTO EN SESIONES PARALELAS (30/11, lo pidió Adam: «terminar lo antes posible, si quieres más sesiones me lo
 pides»). Instrucciones para él: docs\loop-banco-40\sesiones\LEEME-para-Adam.txt. Receta común: como-revisar.txt.
@@ -35,18 +36,24 @@ GENERADOR (C:\dev\examenes-lab, rama loop/banco-40, commit daeee86): con lo vist
 lectura larga de B2, la frase de situación del Listening 1, el Speaking de B1, B2 y C1 (formato de la app y
 control automático nuevo) y los minutos del B2. 47 pruebas en verde. Herramienta nueva para revisar sin ver la
 clave antes de exportar: node scriptser-ciego.mjs <nivel> <n> [destreza] [--clave].
-PENDIENTE EN EL GENERADOR: minutos de C1 (suma 93 y 36; oficial 90 y 40) y de B1 (Writing 40; oficial 45), al
-generar el primero de cada uno.
+Minutos oficiales ya puestos también en B1, C1 y PAU (commit 2ebd7d4).
+
+PAU NÚMERO 15 (nueva): TERMINADA el 30/11 y dentro de la app. Nota 10, 4 llamadas, 10 de 10 a ciegas. El contenido
+estaba bien pero el formato no era el de las PAU 1 a 14 (títulos de pregunta, conversación con pistas, criterios
+en inglés): rehecho a mano. Ficha en revision/pau-15.txt.
+GENERADOR, PAU: archivo nuevo src/pau.mjs que sella el formato de la app y lo controla; encargo de la PAU
+reescrito (texto de tipo noticia, conversación sin pistas, dos citas por afirmación). 50 pruebas en verde.
+OJO: la siguiente PAU (16) es la prueba de que sale bien sola; revisarla entera antes de lanzar más de una.
 
 SIGUIENTES PASOS DE ESTA SESIÓN (por orden)
-1. Exámenes nuevos, máximo 3 por vuelta, diciendo antes las llamadas: primero una PAU (unas 4 llamadas), un C1
-   (unas 9) y un B1 (unas 8) para probar el generador en cada nivel; después alternar los cuatro tipos.
+1. Exámenes nuevos, máximo 3 por vuelta, diciendo antes las llamadas: hecha la PAU 15; ahora un C1 (el 15, unas 9
+   llamadas) y un B1 (el 3, unas 8) para probar el generador en cada nivel; después la PAU 16 y alternar.
    Lanzar: cd C:\dev\examenes-lab; node src\generar.mjs <nivel> <n> --speaking --max-llamadas 11
-   (número siguiente: C1 15, PAU 15, B1 3, B2 3). Después: ver-ciego, revisar, python scriptsudios.py,
+   (número siguiente: C1 15, PAU 16, B1 3, B2 3; la PAU va sin --speaking). Después: ver-ciego, revisar, python scriptsudios.py,
    node scripts\exportar.mjs <nivel> <n>, añadir a EXIGIDOS en src\banco\explica.test.ts, npm test, auditoría
    (node scriptsuditar-banco.mjs y restaurar docs\loop-mejora-total\calidad-auditoria.txt), ficha y commit.
 2. /code-review low del tramo 0 y de lo de hoy (generador frente a loop/generador; esta copia frente a eecad36).
-3. Mirar con git log si las ramas loop/b40-* tienen commits y unirlas. El 30/11 a las 13:40 seguían sin ninguno
+3. Mirar con git log si las ramas loop/b40-* tienen commits y unirlas. El 30/11 a las 14:15 seguían sin ninguno
    (Adam no ha abierto aún esas sesiones).
 
 HISTORIA DE ESTA MAÑANA (ya hecho)

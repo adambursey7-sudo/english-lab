@@ -1,0 +1,52 @@
+REVISIÓN UNO A UNO · PAU examen 15 (nuevo, hecho con el generador de C:\dev\examenes-lab)
+Fecha: 30/11/2026. Resuelto entero sin ver la clave y comparado después.
+
+VEREDICTO: LISTO CON CAMBIOS (el contenido estaba bien; el formato no era el de las PAU de la app y se ha rehecho).
+
+CÓMO SE HIZO
+- Generador: nota 10 sobre 10, resolución a ciegas del propio generador 100 %, 4 llamadas a Claude.
+  Dos partes no pasaron los controles a la primera (la lectura y la conversación) y las rehízo solo.
+- Tema: una chica que monta un grupo para recoger basura junto al río («The River Friends»). No coincide con
+  ninguna de las 14 PAU anteriores.
+
+RESULTADO A CIEGAS (mío)
+- Lectura: 10 de 10 coinciden con la clave (3 de verdadero o falso, 3 de respuesta corta, 4 de vocabulario).
+
+LO QUE HE CAMBIADO
+- Formato entero, para que sea igual que las PAU 1 a 14: instrucciones oficiales de cada pregunta, títulos
+  «1. Say whether…», «2. ANSWER…», «3. FIND…», letras a) b) c), criterios de corrección en español y minutos
+  25 + 10 + 10 + 30 = 75.
+- Conversación: el generador decía al alumno qué escribir en cada hueco («Say that you enjoyed it…»). En el
+  examen real no hay pistas: se deduce de lo que contesta el amigo. La he reescrito así, con seis huecos, dos
+  de ellos preguntas (acaban en «?»), y dos respuestas modelo por hueco.
+- Verdadero o falso: cada afirmación acepta ahora dos o tres formas de copiar la prueba (el trozo corto y la
+  frase entera). La primera afirmación se ha afinado para que la pruebe una sola frase del texto.
+- Respuestas cortas: más formas válidas («Six», «Six people», «Six people came»; «the town council», «the town
+  council collects the bags afterwards»…).
+- Vocabulario: la definición lleva el párrafo entre paréntesis, como en las demás PAU.
+- Redacción: enunciados con la forma del examen; el correo va a un amigo inglés que vive en tu ciudad.
+
+LO QUE ESTÁ BIEN
+- Las diez preguntas tienen una sola respuesta defendible y la prueba está copiada tal cual del texto.
+- Las cuatro palabras de vocabulario están en el párrafo que se indica (alone, retired, admitted, embarrassment).
+- Las diez explicaciones en tres partes (error típico, qué hay que saber, lo correcto), en inglés y en español,
+  hablan de esa pregunta concreta y citan el texto.
+- Modelos: situaciones de 21 a 23 palabras; redacción de 171 y correo de 153 (el examen pide 140–180).
+
+MEJORABLE (no impide usarlo)
+- El texto es algo más sencillo y más «de cuento» que los de las PAU 1 a 14, que son de tipo noticia con cifras
+  y opiniones. Sirve, pero queda en la parte fácil.
+- La conversación, las situaciones y la redacción no llevan explicación: se corrigen con los criterios.
+
+ARREGLADO EN EL GENERADOR PARA LAS SIGUIENTES
+- Archivo nuevo src\pau.mjs: pone solo las instrucciones, los títulos, las letras, «Hueco n», los criterios y
+  los límites de palabras, siempre iguales. Controles nuevos: dos citas por afirmación, la palabra de
+  vocabulario tiene que estar en el párrafo que se dice, huecos dentro de las frases de «You» y al menos dos
+  preguntas en la conversación.
+- El encargo de la PAU pide ahora un texto de tipo noticia (cifras y opinión de dos personas), conversación sin
+  pistas y dos modelos por hueco. La conversación ya no se mide con el control de «frases demasiado cortas».
+- 50 pruebas en verde.
+
+PENDIENTE
+- Vocabulario para el diccionario (cuando esté definido el formato).
+- Ver en la segunda PAU nueva (la 16) si el generador ya la da con este formato sin tocarla a mano.

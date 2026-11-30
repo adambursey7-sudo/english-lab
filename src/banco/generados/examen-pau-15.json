@@ -1,0 +1,490 @@
+[
+ {
+  "destreza": "prueba",
+  "parte": 1,
+  "titulo": "The River Friends",
+  "instrucciones": "Read the text and answer questions 1, 2 and 3. In question 1, copy the exact words from the text as evidence; in question 2, copy no more than 10 words; in question 3, find the word in the text that matches each definition.",
+  "texto": "When Lucia Marín was twelve, she walked to school along the river every morning. She loved the water, but she hated the rubbish on the grass: plastic bottles, old bags and sweet wrappers. \"Nobody seems to care,\" she told her mother one evening. Her mother answered, \"Then why don't you do something about it?\"\n\nThat question stayed in Lucia's head for a week. On a sunny Saturday in March, she took a pair of gardening gloves and three large bags to the riverside. She worked alone for two hours and filled all the bags. A neighbour who was walking his dog stopped to watch her. \"You are wasting your time,\" he said. \"It will be dirty again next week.\" Lucia kept working.\n\nHe was right about one thing. The following Saturday there was more rubbish, so she came back. This time her best friend, Paula, joined her, and they posted a photo online with the message \"Join us at the bridge at ten o'clock\". Six people came. A month later, there were twenty.\n\nToday the group, called River Friends, has more than sixty members, from schoolchildren to retired teachers. They meet every second Saturday and usually collect about forty bags of rubbish. A local shop gives them free gloves, and the town council collects the bags afterwards. The members also count what they find, so they can see which things are the most common. Cigarette ends and plastic bottles are always at the top of the list.\n\nLucia is now fifteen, and she says the biggest change is not in the river, but in people. \"At first, I felt shy asking strangers for help,\" she explains. \"Now I know that most people want to help if someone asks them.\" Even the neighbour with the dog has changed his mind. Last month he arrived with his own bag and, he admitted, a little embarrassment.\n\nNext year the group wants to visit schools and teach younger children why rubbish is a problem for animals. \"We can't clean everything,\" says Lucia, \"but we can show that small actions matter.\"",
+  "items": [
+   {
+    "n": 1,
+    "tipo": "verdaderoFalso",
+    "afirmacion": "a) It was Lucia's mother who suggested that she should do something about the rubbish.",
+    "correcta": true,
+    "pruebas": [
+     "Her mother answered, \"Then why don't you do something about it?\"",
+     "Then why don't you do something about it?"
+    ],
+    "explica": {
+     "error": {
+      "en": "Some students think Lucia decided alone, because she was the one who complained about the rubbish.",
+      "es": "Algunos piensan que Lucía lo decidió sola, porque fue ella quien se quejó de la basura."
+     },
+     "regla": {
+      "en": "Look at what happens right after a character receives advice: the next paragraph shows the result.",
+      "es": "Fíjate en lo que ocurre justo después de un consejo: el párrafo siguiente muestra el resultado."
+     },
+     "correcto": {
+      "en": "True: her mother says \"Then why don't you do something about it?\" and Lucia goes to the river on Saturday.",
+      "es": "Verdadero: su madre dice «Then why don't you do something about it?» y Lucía va al río el sábado."
+     }
+    },
+    "pregunta": "1. Say whether the following sentences are TRUE or FALSE according to the text. COPY the evidence from the text. No marks will be given without the evidence. (1.5 points)",
+    "explicacion": "Look at what happens right after a character receives advice: the next paragraph shows the result. True: her mother says \"Then why don't you do something about it?\" and Lucia goes to the river on Saturday."
+   },
+   {
+    "n": 2,
+    "tipo": "verdaderoFalso",
+    "afirmacion": "b) The neighbour encouraged Lucia on the first Saturday.",
+    "correcta": false,
+    "pruebas": [
+     "\"You are wasting your time,\" he said.",
+     "You are wasting your time",
+     "\"You are wasting your time,\" he said. \"It will be dirty again next week.\""
+    ],
+    "explica": {
+     "error": {
+      "en": "Students see that the neighbour stopped to watch her and think he was being kind.",
+      "es": "Se ve que el vecino se paró a mirarla y se piensa que fue amable."
+     },
+     "regla": {
+      "en": "Do not stop at the action; read what the person says to know his attitude.",
+      "es": "No te quedes en la acción; lee lo que dice la persona para saber su actitud."
+     },
+     "correcto": {
+      "en": "False: he says \"You are wasting your time\", so he was negative, not encouraging.",
+      "es": "Falso: dice «You are wasting your time», así que fue negativo, no la animó."
+     }
+    },
+    "explicacion": "Do not stop at the action; read what the person says to know his attitude. False: he says \"You are wasting your time\", so he was negative, not encouraging."
+   },
+   {
+    "n": 3,
+    "tipo": "verdaderoFalso",
+    "afirmacion": "c) Paula helped Lucia on the second Saturday.",
+    "correcta": true,
+    "pruebas": [
+     "This time her best friend, Paula, joined her",
+     "her best friend, Paula, joined her",
+     "This time her best friend, Paula, joined her, and they posted a photo online with the message \"Join us at the bridge at ten o'clock\"."
+    ],
+    "explica": {
+     "error": {
+      "en": "Some students think Paula came later, when the online message was posted.",
+      "es": "Algunos creen que Paula llegó más tarde, cuando se publicó el mensaje en internet."
+     },
+     "regla": {
+      "en": "\"The following Saturday\" means the second Saturday; check which sentence follows it.",
+      "es": "«The following Saturday» es el segundo sábado; mira qué frase viene después."
+     },
+     "correcto": {
+      "en": "True: \"The following Saturday ... This time her best friend, Paula, joined her.\"",
+      "es": "Verdadero: «The following Saturday ... This time her best friend, Paula, joined her»."
+     }
+    },
+    "explicacion": "\"The following Saturday\" means the second Saturday; check which sentence follows it. True: \"The following Saturday ... This time her best friend, Paula, joined her.\""
+   },
+   {
+    "n": 4,
+    "tipo": "palabra",
+    "pregunta": "2. ANSWER the questions below. COPY no more than 10 words and/or a number from the text to answer each question. (1.5 points)\na) What did Lucia take to the riverside on her first Saturday?",
+    "correctas": [
+     "a pair of gardening gloves and three large bags",
+     "gardening gloves and three large bags"
+    ],
+    "maxPalabras": 10,
+    "explica": {
+     "error": {
+      "en": "Students write only \"bags\" and forget the gloves, which are also part of the answer.",
+      "es": "Se escribe solo «bags» y se olvidan los guantes, que también forman parte de la respuesta."
+     },
+     "regla": {
+      "en": "When a question asks \"what\" and the text gives a list, copy the whole list.",
+      "es": "Cuando la pregunta es «what» y el texto da una lista, copia la lista completa."
+     },
+     "correcto": {
+      "en": "She took \"a pair of gardening gloves and three large bags\".",
+      "es": "Llevó «a pair of gardening gloves and three large bags»."
+     }
+    },
+    "explicacion": "When a question asks \"what\" and the text gives a list, copy the whole list. She took \"a pair of gardening gloves and three large bags\"."
+   },
+   {
+    "n": 5,
+    "tipo": "palabra",
+    "pregunta": "b) How many people came after the first online message?",
+    "correctas": [
+     "Six people",
+     "Six",
+     "Six people came"
+    ],
+    "maxPalabras": 10,
+    "explica": {
+     "error": {
+      "en": "Students answer \"twenty\", which is the number of people one month later.",
+      "es": "Se responde «twenty», que es el número de personas un mes después."
+     },
+     "regla": {
+      "en": "Match the time in the question (after the first message) with the time in the text.",
+      "es": "Relaciona el momento de la pregunta (tras el primer mensaje) con el del texto."
+     },
+     "correcto": {
+      "en": "\"Six people came\" after the message; twenty came only \"a month later\".",
+      "es": "«Six people came» tras el mensaje; veinte llegaron solo «a month later»."
+     }
+    },
+    "explicacion": "Match the time in the question (after the first message) with the time in the text. \"Six people came\" after the message; twenty came only \"a month later\"."
+   },
+   {
+    "n": 6,
+    "tipo": "palabra",
+    "pregunta": "c) Who collects the full bags after the meetings?",
+    "correctas": [
+     "the town council",
+     "town council",
+     "the town council collects the bags afterwards",
+     "the town council collects the bags"
+    ],
+    "maxPalabras": 10,
+    "explica": {
+     "error": {
+      "en": "Students answer \"a local shop\" because it is named in the same sentence, but the shop only gives gloves.",
+      "es": "Se responde «a local shop» porque aparece en la misma frase, pero la tienda solo da guantes."
+     },
+     "regla": {
+      "en": "When two subjects share a sentence, check which verb belongs to which one.",
+      "es": "Si dos sujetos comparten frase, comprueba qué verbo corresponde a cada uno."
+     },
+     "correcto": {
+      "en": "The text says \"the town council collects the bags afterwards\", so the answer is \"the town council\".",
+      "es": "El texto dice «the town council collects the bags afterwards», así que la respuesta es «the town council»."
+     }
+    },
+    "explicacion": "When two subjects share a sentence, check which verb belongs to which one. The text says \"the town council collects the bags afterwards\", so the answer is \"the town council\"."
+   },
+   {
+    "n": 7,
+    "tipo": "palabra",
+    "pregunta": "3. FIND a word or expression in the text that means… (1 point)\nd) without any other person (paragraph 2)",
+    "correctas": [
+     "alone"
+    ],
+    "explica": {
+     "error": {
+      "en": "Students write \"neighbour\" or \"watch\", because these words are near the idea of people, but they do not mean \"without others\".",
+      "es": "Se escribe «neighbour» o «watch», porque están cerca de la idea de personas, pero no significan «sin otros»."
+     },
+     "regla": {
+      "en": "Look for a word of the same type: here you need an adverb that says how Lucia worked.",
+      "es": "Busca una palabra del mismo tipo: aquí necesitas un adverbio que diga cómo trabajó Lucía."
+     },
+     "correcto": {
+      "en": "\"She worked alone for two hours\": alone means without any other person.",
+      "es": "«She worked alone for two hours»: alone significa sin ninguna otra persona."
+     }
+    },
+    "explicacion": "Look for a word of the same type: here you need an adverb that says how Lucia worked. \"She worked alone for two hours\": alone means without any other person."
+   },
+   {
+    "n": 8,
+    "tipo": "palabra",
+    "pregunta": "e) no longer working because of age (paragraph 4)",
+    "correctas": [
+     "retired"
+    ],
+    "explica": {
+     "error": {
+      "en": "Students choose \"local\" or \"free\", which describe other nouns in the same paragraph.",
+      "es": "Se elige «local» o «free», que describen otros sustantivos del mismo párrafo."
+     },
+     "regla": {
+      "en": "The word describes people, so look next to a group of people in the text.",
+      "es": "La palabra describe a personas, así que busca junto a un grupo de personas en el texto."
+     },
+     "correcto": {
+      "en": "\"from schoolchildren to retired teachers\": retired means no longer working because of age.",
+      "es": "«from schoolchildren to retired teachers»: retired significa que ya no trabajan por la edad."
+     }
+    },
+    "explicacion": "The word describes people, so look next to a group of people in the text. \"from schoolchildren to retired teachers\": retired means no longer working because of age."
+   },
+   {
+    "n": 9,
+    "tipo": "palabra",
+    "pregunta": "f) said that something was true, although not happily (paragraph 5)",
+    "correctas": [
+     "admitted"
+    ],
+    "explica": {
+     "error": {
+      "en": "Students write \"explains\" or \"says\", but these do not show that the person is a little unwilling.",
+      "es": "Se escribe «explains» o «says», pero no muestran que la persona lo dice a regañadientes."
+     },
+     "regla": {
+      "en": "Check the tense of the word: the meaning is in the past, so look for a past form.",
+      "es": "Fíjate en el tiempo verbal: el significado está en pasado, así que busca una forma de pasado."
+     },
+     "correcto": {
+      "en": "\"he admitted, a little embarrassment\": admitted means he said it was true.",
+      "es": "«he admitted, a little embarrassment»: admitted significa que reconoció que era verdad."
+     }
+    },
+    "explicacion": "Check the tense of the word: the meaning is in the past, so look for a past form. \"he admitted, a little embarrassment\": admitted means he said it was true."
+   },
+   {
+    "n": 10,
+    "tipo": "palabra",
+    "pregunta": "g) a feeling of shame in front of other people (paragraph 5)",
+    "correctas": [
+     "embarrassment"
+    ],
+    "explica": {
+     "error": {
+      "en": "Students write \"shy\", but shy describes a person, not a feeling after a mistake.",
+      "es": "Se escribe «shy», pero describe a una persona, no un sentimiento tras un error."
+     },
+     "regla": {
+      "en": "The definition begins with \"a feeling\", so you need a noun, not an adjective.",
+      "es": "La definición empieza con «a feeling», así que necesitas un sustantivo, no un adjetivo."
+     },
+     "correcto": {
+      "en": "\"a little embarrassment\": it is the noun for the feeling of shame the neighbour had.",
+      "es": "«a little embarrassment»: es el sustantivo del sentimiento de vergüenza que tenía el vecino."
+     }
+    },
+    "explicacion": "The definition begins with \"a feeling\", so you need a noun, not an adjective. \"a little embarrassment\": it is the noun for the feeling of shame the neighbour had."
+   }
+  ],
+  "examen": "pau",
+  "nombreParte": "Comprensión del texto",
+  "minutos": 25,
+  "examenNumero": 15,
+  "id": "g-pau-prueba-1-x15"
+ },
+ {
+  "destreza": "prueba",
+  "parte": 4,
+  "titulo": "A morning with the litter-picking group",
+  "instrucciones": "4. READ this conversation and COMPLETE your part. Write the numbers (1-6) and complete each sentence on your exam paper. (1.5 points) If a gap ends with a question mark, you must write a question.",
+  "texto": "Your friend: Hi! Somebody told me that you went to the litter-picking group in the park on Saturday.\nYou: Yes, I did. {{1}}\nYour friend: I'm glad you liked it. What did you have to do there?\nYou: {{2}}\nYour friend: Two hours! That must have been tiring. I think I would like to try it too.\nYou: Great idea! But {{3}}?\nYour friend: No, I'm busy this Saturday, but I'm free the one after.\nYou: Perfect. {{4}}\nYour friend: At ten, at the main gate. OK, I'll be there. Do I need to bring anything?\nYou: {{5}}\nYour friend: That's easy. My brother loves being outside. Can he come as well?\nYou: Of course! And {{6}}?\nYour friend: He's fourteen, so he is old enough to help.",
+  "items": [
+   {
+    "n": 1,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 1",
+    "minPalabras": 2,
+    "maxPalabras": 25,
+    "modelo": "It was great, and the people were really friendly.  /  I enjoyed it much more than I expected.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   },
+   {
+    "n": 2,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 2",
+    "minPalabras": 2,
+    "maxPalabras": 25,
+    "modelo": "We picked up rubbish with gloves and big bags for two hours.  /  We collected all the rubbish in the park, and we worked for two hours.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   },
+   {
+    "n": 3,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 3 (acaba en «?»: tiene que ser una pregunta)",
+    "minPalabras": 2,
+    "maxPalabras": 25,
+    "modelo": "are you free this Saturday  /  can you come with me this Saturday",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   },
+   {
+    "n": 4,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 4",
+    "minPalabras": 2,
+    "maxPalabras": 25,
+    "modelo": "We meet at ten o'clock at the main gate of the park.  /  The group meets at ten at the main gate.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   },
+   {
+    "n": 5,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 5",
+    "minPalabras": 2,
+    "maxPalabras": 25,
+    "modelo": "Not really, only some water and comfortable shoes.  /  No, they give you the gloves and the bags, but you should wear old clothes.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   },
+   {
+    "n": 6,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 6 (acaba en «?»: tiene que ser una pregunta)",
+    "minPalabras": 2,
+    "maxPalabras": 25,
+    "modelo": "how old is he  /  how old is your brother",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   }
+  ],
+  "examen": "pau",
+  "nombreParte": "Complete a conversation",
+  "minutos": 10,
+  "examenNumero": 15,
+  "id": "g-pau-prueba-4-x15"
+ },
+ {
+  "destreza": "prueba",
+  "parte": 5,
+  "instrucciones": "5. Choose ONLY 3 of the following situations and WRITE what you would say in each one to show that you understand the context of the situation. Write between 10 and 25 words. (1.5 points) Only the first three you answer will be marked.",
+  "elegir": 3,
+  "items": [
+   {
+    "n": 1,
+    "tipo": "redaccion",
+    "tipoTexto": "situation",
+    "enunciado": "a) A friend says that picking up rubbish in the park is a waste of time. Give your opinion.",
+    "minPalabras": 10,
+    "maxPalabras": 25,
+    "modelo": "I don't agree. A clean park is nicer for everyone, and when people see us working, they may start to throw less rubbish.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   },
+   {
+    "n": 2,
+    "tipo": "redaccion",
+    "tipoTexto": "situation",
+    "enunciado": "b) You promised to go to the Saturday clean-up with Lucia, but you slept late. Apologise to her.",
+    "minPalabras": 10,
+    "maxPalabras": 25,
+    "modelo": "I'm really sorry, Lucia. I slept late and missed the clean-up. Please forgive me. I'll be there on time next Saturday.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   },
+   {
+    "n": 3,
+    "tipo": "redaccion",
+    "tipoTexto": "situation",
+    "enunciado": "c) A classmate asks you to help sell cakes on Sunday morning, but you have a football match. Refuse politely.",
+    "minPalabras": 10,
+    "maxPalabras": 25,
+    "modelo": "Thanks for asking, but I'm afraid I can't come on Sunday because I have a football match. Maybe I can help another time.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   },
+   {
+    "n": 4,
+    "tipo": "redaccion",
+    "tipoTexto": "situation",
+    "enunciado": "d) Your teacher asks if you would like to give a short talk about the litter-picking group. Accept and ask a question.",
+    "minPalabras": 10,
+    "maxPalabras": 25,
+    "modelo": "Yes, I'd love to give a talk. Thank you for asking. How long should it be, and can I show some photos?",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   },
+   {
+    "n": 5,
+    "tipo": "redaccion",
+    "tipoTexto": "situation",
+    "enunciado": "e) You think the group needs more members. Suggest an idea to the leader.",
+    "minPalabras": 10,
+    "maxPalabras": 25,
+    "modelo": "Why don't we make some posters and put them in the school and in the shops? I think more people would join us.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   }
+  ],
+  "examen": "pau",
+  "nombreParte": "Comment on a situation",
+  "minutos": 10,
+  "examenNumero": 15,
+  "id": "g-pau-prueba-5-x15"
+ },
+ {
+  "destreza": "prueba",
+  "parte": 6,
+  "instrucciones": "6. Choose ONE of the following topics and WRITE a composition of about 140-180 words. If you choose the email, DO NOT SIGN it. (3 points)",
+  "elegir": 1,
+  "items": [
+   {
+    "n": 1,
+    "tipo": "redaccion",
+    "tipoTexto": "composition",
+    "enunciado": "a) Some people think that young people should spend part of their free time cleaning public places such as parks and beaches. Do you agree? Give reasons for and against and say what you think.",
+    "minPalabras": 140,
+    "maxPalabras": 180,
+    "modelo": "Many teenagers today are worried about the environment, and some of them give up their weekends to pick up rubbish. In my opinion, this is a very good idea, although it has some problems.\n\nFirst of all, cleaning a park or a beach has a clear result. After two hours, you can see the difference, and that makes you feel proud. In addition, young people meet new friends and learn to work in a team. Finally, a clean place is better for animals and for everybody who lives nearby.\n\nHowever, some people think teenagers already have too little free time because of homework and exams. They also say that cleaning is the job of the town council, not of schoolchildren. I understand this point, but I believe a few hours a month do not harm anybody.\n\nTo sum up, I think litter-picking is a useful and enjoyable activity. Young people can do it for a few hours each month, and their example may make adults throw less rubbish on the ground.",
+    "criterios": [
+     "Presentación: párrafos claros, puntuación correcta.",
+     "Organización: estructura del tipo de texto (email; for & against; opinion essay), registro adecuado, ideas enlazadas con conectores.",
+     "Contenido: me ciño al tema, ideas suficientes y variadas, sin repeticiones.",
+     "Corrección gramatical: frases bien construidas, variedad de estructuras, sin traducir del español.",
+     "Vocabulario: rico y no copiado del texto; menos de 4 faltas de ortografía (más de 3 restan)."
+    ]
+   },
+   {
+    "n": 2,
+    "tipo": "redaccion",
+    "tipoTexto": "email",
+    "enunciado": "b) Write an email to Sam, an English friend who lives in your town and loves being outdoors. Tell him or her about the litter-picking group you have joined (when and where it meets and what people do) and invite him or her to come.",
+    "minPalabras": 140,
+    "maxPalabras": 180,
+    "modelo": "Hi Sam,\n\nI'm writing to tell you about something new I have started. Last Saturday I joined a group that cleans the park near my house, and I enjoyed it a lot!\n\nWe meet every second Saturday at ten o'clock by the main gate. The town council gives us bags and gloves, so you don't need to bring anything, only comfortable shoes. We work for about two hours, and then we usually have a drink together in the square.\n\nI think you would like it because you love being outdoors and you always say that the park is too dirty. You could also bring your cousin, if she wants to come. We need more people, especially to help with the heavy bags.\n\nWould you like to come on the 14th? If you can't, we could try another weekend. Please let me know before Thursday so that I can tell the others.\n\nWrite soon!",
+    "criterios": [
+     "Presentación: párrafos claros, puntuación correcta.",
+     "Organización: estructura del tipo de texto (email; for & against; opinion essay), registro adecuado, ideas enlazadas con conectores.",
+     "Contenido: me ciño al tema, ideas suficientes y variadas, sin repeticiones.",
+     "Corrección gramatical: frases bien construidas, variedad de estructuras, sin traducir del español.",
+     "Vocabulario: rico y no copiado del texto; menos de 4 faltas de ortografía (más de 3 restan)."
+    ]
+   }
+  ],
+  "examen": "pau",
+  "nombreParte": "Composition",
+  "minutos": 30,
+  "examenNumero": 15,
+  "id": "g-pau-prueba-6-x15"
+ }
+]
