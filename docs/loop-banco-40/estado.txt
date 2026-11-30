@@ -1,0 +1,40 @@
+ESTADO DEL LOOP «BANCO DE 40» (English Lab, carpeta C:\dev\english-lab-t-banco-40)
+Plan: docs\loop-banco-40.txt
+
+AVANCE DE EXÁMENES (meta: 40 de cada tipo)
+Tipo   Hechos   Revisados uno a uno   Faltan
+C1       14            0                26
+B2        1            0                39
+B1        2            0                38
+PAU      14            0                26
+
+CUPO GASTADO EN EXÁMENES NUEVOS: 0 llamadas.
+
+HECHO
+- 30/11 Tramo 0, paso 0.1: instalada la copia y unida la rama de los avisos de error del alumno (3 choques resueltos a
+  mano en Ejercicio.tsx, Resultado.tsx y styles.css, conservando las dos cosas). 211 pruebas, tipos y las tres
+  compilaciones (normal, pages, producto) en verde.
+- 30/11 Tramo 0, paso 0.2: auditoría del banco guardada en docs\loop-banco-40\auditoria-inicial.txt.
+  0 errores, 34 avisos. Los avisos son: ejercicios sueltos sin número de examen, 6 preguntas con respuestas
+  repetidas en la clave (C1 4, 5, 8, 11 y 14, y una PAU suelta) y el B1 1 con las letras correctas mal repartidas
+  (9/19/7/0). Todo eso se arregla en la revisión uno a uno (tramo 4).
+
+SIGUIENTE PASO
+- Tramo 0, paso 0.3: elegir generador (el de C:\dev\examenes-lab o scripts\examen-completo.mjs) sin gastar cupo y
+  hacer la lista de temas ya usados por tipo de examen. Después 0.4 (ya está esta tabla; falta solo cerrarla).
+
+LO QUE YA EXISTE Y HAY QUE TENER EN CUENTA
+- Las explicaciones son hoy un solo texto por pregunta, en inglés en C1 (mirar B1, B2 y PAU antes del paso 1.2).
+- El historial del móvil (src\motor\historial.ts) ya guarda lo que contestó el alumno, pero SOLO del último intento
+  de cada ejercicio; los anteriores se quedan con la nota y sin detalle. El tramo 2 tiene que guardar todos.
+- Ya hay pantalla para revisar un intento de otro día (Resultado con «revision») y «Mis ejercicios» con semáforo.
+- El servidor ya tiene avisos de bandera (/api/aviso) y lista para Adam en /corregir. Falta mandarlos por correo.
+- scripts\auditar-banco.mjs escribe también en docs\loop-mejora-total\calidad-auditoria.txt: no guardar ese cambio.
+
+DUDAS PARA ADAM (preguntar juntas al cerrar el tramo)
+1. Las explicaciones de los fallos, ¿en español para todos, o en inglés en C1 y B2 y en español en B1 y PAU?
+2. Contraseña de aplicación de la cuenta que envía el correo (hace falta para el envío real).
+3. Qué ejercicios vio con errores (lo dijo el 9/11).
+
+BOCETOS
+- Página de bocetos: (enlace al publicarla)
