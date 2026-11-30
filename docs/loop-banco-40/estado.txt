@@ -8,9 +8,32 @@ B2        1            0 (el 1 a medias)  39
 B1        2            0                38
 PAU      14            0                26
 
-CUPO GASTADO EN EXÁMENES NUEVOS: B2 número 2 en marcha (lanzado el 30/11 a las 13:14, máximo 11 llamadas).
+CUPO GASTADO EN EXÁMENES NUEVOS: 8 llamadas (B2 número 2).
 
-EN CURSO (30/11, mediodía)
+REPARTO EN SESIONES PARALELAS (30/11, lo pidió Adam: «terminar lo antes posible, si quieres más sesiones me lo
+pides»). Instrucciones para él: docs\loop-banco-40\sesiones\LEEME-para-Adam.txt. Receta común: como-revisar.txt.
+Cada sesión trabaja en su carpeta y su rama (salen de loop/banco-40, commit 73a09ec) y apunta su avance en
+docs\loop-banco-40\sesiones\estado-<nombre>.txt DENTRO DE SU CARPETA:
+  · C:\dev\english-lab-t-b40-c1          rama loop/b40-c1          revisar los 14 C1
+  · C:\dev\english-lab-t-b40-pau         rama loop/b40-pau         revisar las 14 PAU y los 2 B1
+  · C:\dev\english-lab-t-b40-correccion  rama loop/b40-correccion  tramo 1 (corrección, tres partes, diccionario)
+  · C:\dev\english-lab-t-b40-profesor    rama loop/b40-profesor    tramos 2 y 3 (registro, profesor, avisos)
+ESTA SESIÓN (principal) se queda con: exámenes nuevos con el generador y su revisión, terminar el B2 1 (Writing y
+Speaking), y UNIR las ramas de las otras cuando avancen (git merge loop/b40-<nombre> en loop/banco-40; los
+exámenes son archivos distintos, así que solo puede chocar src\banco\explica.test.ts, la lista EXIGIDOS, y el final
+de styles.css). En cada vuelta: mirar con git log si las otras ramas tienen commits nuevos, unirlos, pasar npm
+test y poner su avance en la página de bocetos. Si Adam no ha abierto alguna sesión, ese trabajo sigue pendiente.
+
+B2 NÚMERO 2 (nuevo): generado el 30/11, nota 10 sobre 10, 100 % a ciegas, 8 llamadas. Adam ya está avisado (chat
+y Telegram). Está en C:\dev\examenes-lab\banco\b2\examen-b2-2.json. FALTA: revisarlo uno a uno (las
+transformaciones no entran en la resolución a ciegas: mirarlas a mano), grabar audios
+(python scripts\audios.py banco\b2\examen-b2-2.json), exportar a esta copia (node scripts\exportar.mjs b2 2),
+npm test y ficha en revision\b2-2.txt. En el generador hay 2 commits más sin anotar aquí: 349a647.
+
+B2 NÚMERO 1: las 82 preguntas tienen ya la explicación en tres partes (prueba src\banco\explica.test.ts lo exige).
+Falta revisar su Writing y su Speaking y hacer su vocabulario.
+
+HISTORIA DE ESTA MAÑANA (ya hecho)
 - B2 número 2 generándose en C:\dev\examenes-lab (registro en salida\b2-2-registro.txt; resultado en salida\b2-2\
   y, si saca 8 o más, en banco\b2\examen-b2-2.json). Iba por la llamada 6 (rehacer 6 partes: los 4 listening y
   speaking 2 y 3 fallaron los controles automáticos a la primera). Al terminar: mirar nota e informe, revisarlo
