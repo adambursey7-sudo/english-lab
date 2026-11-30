@@ -1,0 +1,512 @@
+[
+ {
+  "destreza": "prueba",
+  "parte": 1,
+  "titulo": "The experiment that failed",
+  "texto": "Last Friday, the science fair at Riverside Secondary School ended with a surprise. The most popular project was not the winner, but an experiment that failed completely. Sixteen-year-old Nora Collins wanted to show that plants grow faster when they listen to music. After three weeks of work, her results showed nothing at all.\n\nMarta planted forty bean seeds in two groups. One group listened to calm music for four hours every day, while the other stayed in silence. She measured the plants every Monday and wrote down the numbers. At the end, both groups had grown about the same, around twelve centimetres.\n\nAt first, Nora felt disappointed. “I had spent all my pocket money on seeds, pots and a small speaker,” she said. “I thought my teachers would laugh at me.” Instead, the judges asked her to explain what had gone wrong. She told them that the room had been too cold and that she had forgotten to check the light.\n\nHer science teacher, Mr Daniel Reyes, says that failed experiments are more useful than people think. “Every year, about half of our students get results they did not expect,” he explained. “Those students usually learn more than the ones whose projects work perfectly, because they have to ask new questions.”\n\nSome visitors agreed. Dr Helen Ward, a biologist who attended the fair, said that many famous discoveries began with mistakes. “Scientists rarely talk about their failures,” she said, “but they are an important part of the job. Nora was honest, and that is what matters.” The audience gave Nora the biggest round of applause of the day.\n\nMarta has not given up. Next spring she plans to repeat the experiment in a warmer room, with a better lamp and more plants. She also wants to ask a friend to help her measure the results. “This time,” she smiled, “I will keep a notebook for every small change.”",
+  "items": [
+   {
+    "n": 1,
+    "tipo": "verdaderoFalso",
+    "afirmacion": "a) Nora's project gave clear proof that music helps plants grow.",
+    "correcta": false,
+    "pruebas": [
+     "her results showed nothing at all",
+     "After three weeks of work, her results showed nothing at all.",
+     "results showed nothing at all",
+     "an experiment that failed completely",
+     "both groups had grown about the same",
+     "At the end, both groups had grown about the same",
+     "At the end, both groups had grown about the same, around twelve centimetres."
+    ],
+    "explica": {
+     "error": {
+      "en": "You may think the project proved something because it was the most popular one, but being popular is not the same as having a result.",
+      "es": "Puedes pensar que el proyecto demostró algo porque fue el más popular, pero ser popular no es lo mismo que tener un resultado."
+     },
+     "regla": {
+      "en": "Look for what the results say, not for how people reacted to the project.",
+      "es": "Busca lo que dicen los resultados, no cómo reaccionó la gente al proyecto."
+     },
+     "correcto": {
+      "en": "False: “her results showed nothing at all”, and later both groups grew “about the same”.",
+      "es": "Falso: «her results showed nothing at all» y después los dos grupos crecieron «about the same»."
+     }
+    },
+    "pregunta": "1. Say whether the following sentences are TRUE or FALSE according to the text. COPY the evidence from the text. No marks will be given without the evidence. (1.5 points)",
+    "explicacion": "Look for what the results say, not for how people reacted to the project. False: “her results showed nothing at all”, and later both groups grew “about the same”."
+   },
+   {
+    "n": 2,
+    "tipo": "verdaderoFalso",
+    "afirmacion": "b) Nora used her own money to buy the things she needed for her project.",
+    "correcta": true,
+    "pruebas": [
+     "spent all my pocket money on seeds, pots and a small speaker",
+     "“I had spent all my pocket money on seeds, pots and a small speaker,” she said.",
+     "I had spent all my pocket money on seeds, pots and a small speaker",
+     "I had spent all my pocket money",
+     "spent all my pocket money"
+    ],
+    "explica": {
+     "error": {
+      "en": "You may think the school bought the seeds and the speaker, because the text does not say who paid until Nora speaks.",
+      "es": "Puedes pensar que el colegio compró las semillas y el altavoz, porque el texto no dice quién pagó hasta que habla Nora."
+     },
+     "regla": {
+      "en": "“Pocket money” is the money a young person gets for personal use, so it is her own money.",
+      "es": "«Pocket money» es el dinero que recibe un joven para sus gastos, es decir, su propio dinero."
+     },
+     "correcto": {
+      "en": "True: Nora says she “had spent all my pocket money on seeds, pots and a small speaker”.",
+      "es": "Verdadero: Nora dice que «had spent all my pocket money on seeds, pots and a small speaker»."
+     }
+    },
+    "explicacion": "“Pocket money” is the money a young person gets for personal use, so it is her own money. True: Nora says she “had spent all my pocket money on seeds, pots and a small speaker”."
+   },
+   {
+    "n": 3,
+    "tipo": "verdaderoFalso",
+    "afirmacion": "c) Mr Reyes thinks that students whose projects work perfectly learn the most.",
+    "correcta": false,
+    "pruebas": [
+     "Those students usually learn more than the ones whose projects work perfectly",
+     "Those students usually learn more than the ones whose projects work perfectly, because they have to ask new questions.",
+     "Those students usually learn more",
+     "Those students usually learn more than the ones whose projects work perfectly, because they have to ask new questions"
+    ],
+    "explica": {
+     "error": {
+      "en": "You may link “learn” with “work perfectly” and choose true, but Mr Reyes says the opposite.",
+      "es": "Puedes unir «learn» con «work perfectly» y elegir verdadero, pero el profesor dice lo contrario."
+     },
+     "regla": {
+      "en": "In “A learn more than B”, A learns more. Find who “those students” are in the sentence before.",
+      "es": "En «A learn more than B», A aprende más. Busca quiénes son «those students» en la frase anterior."
+     },
+     "correcto": {
+      "en": "False: the students with unexpected results “learn more than the ones whose projects work perfectly”.",
+      "es": "Falso: los alumnos con resultados inesperados «learn more than the ones whose projects work perfectly»."
+     }
+    },
+    "explicacion": "In “A learn more than B”, A learns more. Find who “those students” are in the sentence before. False: the students with unexpected results “learn more than the ones whose projects work perfectly”."
+   },
+   {
+    "n": 4,
+    "tipo": "palabra",
+    "pregunta": "2. ANSWER the questions below. COPY no more than 10 words and/or a number from the text to answer each question. (1.5 points)\na) How many bean seeds did Nora plant?",
+    "correctas": [
+     "forty",
+     "40",
+     "forty bean seeds",
+     "forty seeds",
+     "Nora planted forty bean seeds",
+     "Nora planted forty bean seeds in two groups",
+     "forty bean seeds in two groups"
+    ],
+    "maxPalabras": 10,
+    "explica": {
+     "error": {
+      "en": "You may write “twelve” or “four”, which are other numbers in the same paragraph.",
+      "es": "Puedes escribir «twelve» o «four», que son otros números del mismo párrafo."
+     },
+     "regla": {
+      "en": "“How many” asks for a number: find the number that goes with the thing in the question (seeds).",
+      "es": "«How many» pide un número: busca el número que acompaña a lo que pregunta (seeds)."
+     },
+     "correcto": {
+      "en": "“Nora planted forty bean seeds in two groups.” The answer is forty.",
+      "es": "«Nora planted forty bean seeds in two groups.» La respuesta es forty."
+     }
+    },
+    "explicacion": "“How many” asks for a number: find the number that goes with the thing in the question (seeds). “Nora planted forty bean seeds in two groups.” The answer is forty."
+   },
+   {
+    "n": 5,
+    "tipo": "palabra",
+    "pregunta": "b) What does Nora say about the temperature of the room?",
+    "correctas": [
+     "too cold",
+     "the room had been too cold",
+     "had been too cold",
+     "that the room had been too cold",
+     "it had been too cold",
+     "She told them that the room had been too cold",
+     "the room was too cold",
+     "it was too cold"
+    ],
+    "maxPalabras": 10,
+    "explica": {
+     "error": {
+      "en": "You may answer “forgotten to check the light”, but that is a different mistake, not about temperature.",
+      "es": "Puedes responder «forgotten to check the light», pero es otro error distinto, no habla de la temperatura."
+     },
+     "regla": {
+      "en": "Match the key word of the question (temperature) with a word of the same idea in the text (cold).",
+      "es": "Relaciona la palabra clave de la pregunta (temperature) con una del mismo campo en el texto (cold)."
+     },
+     "correcto": {
+      "en": "Nora told the judges “the room had been too cold”, so the answer is too cold.",
+      "es": "Nora dijo a los jueces «the room had been too cold», así que la respuesta es too cold."
+     }
+    },
+    "explicacion": "Match the key word of the question (temperature) with a word of the same idea in the text (cold). Nora told the judges “the room had been too cold”, so the answer is too cold."
+   },
+   {
+    "n": 6,
+    "tipo": "palabra",
+    "pregunta": "c) What will Nora use next time to write down every small change?",
+    "correctas": [
+     "a notebook",
+     "notebook",
+     "keep a notebook",
+     "I will keep a notebook",
+     "a notebook for every small change",
+     "keep a notebook for every small change",
+     "I will keep a notebook for every small change"
+    ],
+    "maxPalabras": 10,
+    "explica": {
+     "error": {
+      "en": "You may write “a better lamp”, because it is also something she plans to use next spring.",
+      "es": "Puedes escribir «a better lamp», porque también es algo que piensa usar la próxima primavera."
+     },
+     "regla": {
+      "en": "Read the last words of the question (“write down every small change”) and find them in the text.",
+      "es": "Lee las últimas palabras de la pregunta («write down every small change») y búscalas en el texto."
+     },
+     "correcto": {
+      "en": "“I will keep a notebook for every small change.” The answer is a notebook.",
+      "es": "«I will keep a notebook for every small change.» La respuesta es a notebook."
+     }
+    },
+    "explicacion": "Read the last words of the question (“write down every small change”) and find them in the text. “I will keep a notebook for every small change.” The answer is a notebook."
+   },
+   {
+    "n": 7,
+    "tipo": "palabra",
+    "pregunta": "3. FIND a word or expression in the text that means… (1 point)\nd) quiet and relaxed, not loud or exciting (paragraph 2)",
+    "correctas": [
+     "calm"
+    ],
+    "explica": {
+     "error": {
+      "en": "You may write “silence”, but that is a noun meaning no sound at all, and the music had sound.",
+      "es": "Puedes escribir «silence», pero es un sustantivo que significa ausencia de sonido, y la música sí sonaba."
+     },
+     "regla": {
+      "en": "Choose the word that describes the music (an adjective before “music”).",
+      "es": "Elige la palabra que describe la música (un adjetivo antes de «music»)."
+     },
+     "correcto": {
+      "en": "“One group listened to calm music”: calm means quiet and relaxed.",
+      "es": "«One group listened to calm music»: calm significa tranquilo y relajado."
+     }
+    },
+    "explicacion": "Choose the word that describes the music (an adjective before “music”). “One group listened to calm music”: calm means quiet and relaxed."
+   },
+   {
+    "n": 8,
+    "tipo": "palabra",
+    "pregunta": "e) sad because something is not as good as you hoped (paragraph 3)",
+    "correctas": [
+     "disappointed"
+    ],
+    "explica": {
+     "error": {
+      "en": "You may write “surprise”, but that word is in paragraph 1, and a surprise is not a feeling of sadness.",
+      "es": "Puedes escribir «surprise», pero esa palabra está en el párrafo 1 y una sorpresa no es tristeza."
+     },
+     "regla": {
+      "en": "Look in the paragraph asked for and find the word that describes how Nora felt.",
+      "es": "Busca en el párrafo indicado la palabra que describe cómo se sintió Nora."
+     },
+     "correcto": {
+      "en": "“At first, Nora felt disappointed”: she hoped for good results but got nothing.",
+      "es": "«At first, Nora felt disappointed»: esperaba buenos resultados pero no obtuvo nada."
+     }
+    },
+    "explicacion": "Look in the paragraph asked for and find the word that describes how Nora felt. “At first, Nora felt disappointed”: she hoped for good results but got nothing."
+   },
+   {
+    "n": 9,
+    "tipo": "palabra",
+    "pregunta": "f) almost never (paragraph 5)",
+    "correctas": [
+     "rarely"
+    ],
+    "explica": {
+     "error": {
+      "en": "You may write “usually”, which is another adverb of frequency, but it is in paragraph 4 and means the opposite.",
+      "es": "Puedes escribir «usually», otro adverbio de frecuencia, pero está en el párrafo 4 y significa lo contrario."
+     },
+     "regla": {
+      "en": "Adverbs of frequency go before the main verb: find the one in paragraph 5 that means “not often”.",
+      "es": "Los adverbios de frecuencia van antes del verbo principal: busca en el párrafo 5 el que significa «casi nunca»."
+     },
+     "correcto": {
+      "en": "“Scientists rarely talk about their failures”: rarely means almost never.",
+      "es": "«Scientists rarely talk about their failures»: rarely significa casi nunca."
+     }
+    },
+    "explicacion": "Adverbs of frequency go before the main verb: find the one in paragraph 5 that means “not often”. “Scientists rarely talk about their failures”: rarely means almost never."
+   },
+   {
+    "n": 10,
+    "tipo": "palabra",
+    "pregunta": "g) stopped trying to do something (paragraph 6)",
+    "correctas": [
+     "given up",
+     "give up"
+    ],
+    "explica": {
+     "error": {
+      "en": "You may write only “given”, which is not complete, or “not given up”, which has the opposite meaning.",
+      "es": "Puedes escribir solo «given», que está incompleto, o «not given up», que tiene el sentido contrario."
+     },
+     "regla": {
+      "en": "“Give up” is a phrasal verb: both words are needed to give the meaning of stopping.",
+      "es": "«Give up» es un verbo con partícula: hacen falta las dos palabras para dar el sentido de dejar de intentarlo."
+     },
+     "correcto": {
+      "en": "“Nora has not given up”: she will try again next spring, so she has not stopped trying.",
+      "es": "«Nora has not given up»: lo intentará otra vez la próxima primavera, así que no ha dejado de intentarlo."
+     }
+    },
+    "explicacion": "“Give up” is a phrasal verb: both words are needed to give the meaning of stopping. “Nora has not given up”: she will try again next spring, so she has not stopped trying."
+   }
+  ],
+  "examen": "pau",
+  "nombreParte": "Comprensión del texto",
+  "minutos": 25,
+  "examenNumero": 18,
+  "id": "g-pau-prueba-1-x18",
+  "instrucciones": "Read the text and answer questions 1, 2 and 3. In question 1, copy the exact words from the text as evidence; in question 2, copy no more than 10 words; in question 3, find the word in the text that matches each definition."
+ },
+ {
+  "destreza": "prueba",
+  "parte": 4,
+  "titulo": "Talking to a friend about a failed experiment",
+  "texto": "Your friend: Hi! I saw you at the science fair on Friday. You looked a bit sad.\nYou: {{1}}\nYour friend: Oh no, I'm sorry. What did you want to show?\nYou: {{2}}\nYour friend: That's a clever idea! I did a project on solar energy last year.\nYou: Really? {{3}}?\nYour friend: It took me a whole month, but I enjoyed every day.\nYou: {{4}}\nYour friend: A warmer room is a good idea. I can lend you my lamp too.\nYou: Thanks! {{5}}?\nYour friend: Of course, I'd love to help. What time shall I come on Saturday?\nYou: {{6}}\nYour friend: Ten o'clock suits me fine. See you then!",
+  "items": [
+   {
+    "n": 1,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 1",
+    "minPalabras": 2,
+    "maxPalabras": 25,
+    "modelo": "Yes, my experiment failed completely  /  I am sad because my project did not work",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   },
+   {
+    "n": 2,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 2",
+    "minPalabras": 2,
+    "maxPalabras": 25,
+    "modelo": "I wanted to show that plants grow faster with music  /  I wanted to prove that music helps plants grow",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   },
+   {
+    "n": 3,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 3 (acaba en «?»: tiene que ser una pregunta)",
+    "minPalabras": 2,
+    "maxPalabras": 25,
+    "modelo": "how long did it take you  /  how long did you work on it",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   },
+   {
+    "n": 4,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 4",
+    "minPalabras": 2,
+    "maxPalabras": 25,
+    "modelo": "Yes, I will repeat it in a warmer room  /  I want to try again next spring in a warmer place",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   },
+   {
+    "n": 5,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 5 (acaba en «?»: tiene que ser una pregunta)",
+    "minPalabras": 2,
+    "maxPalabras": 25,
+    "modelo": "could you help me measure the plants  /  would you like to help me with the experiment",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   },
+   {
+    "n": 6,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 6",
+    "minPalabras": 2,
+    "maxPalabras": 25,
+    "modelo": "Come at ten o'clock, please  /  Ten o'clock would be great",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   }
+  ],
+  "examen": "pau",
+  "nombreParte": "Complete a conversation",
+  "minutos": 10,
+  "examenNumero": 18,
+  "id": "g-pau-prueba-4-x18",
+  "instrucciones": "4. READ this conversation and COMPLETE your part. Write the numbers (1-6) and complete each sentence on your exam paper. (1.5 points) If a gap ends with a question mark, you must write a question."
+ },
+ {
+  "destreza": "prueba",
+  "parte": 5,
+  "elegir": 3,
+  "items": [
+   {
+    "n": 1,
+    "tipo": "redaccion",
+    "tipoTexto": "situation",
+    "enunciado": "a) Your friend's project for the science fair did not work, and she wants to leave the science club. Advise her.",
+    "minPalabras": 10,
+    "maxPalabras": 25,
+    "modelo": "I think you should stay in the club. Everybody makes mistakes, and you can try again with a better plan next time.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   },
+   {
+    "n": 2,
+    "tipo": "redaccion",
+    "tipoTexto": "situation",
+    "enunciado": "b) You promised to help a classmate with his experiment on Saturday, but you are ill. Apologise.",
+    "minPalabras": 10,
+    "maxPalabras": 25,
+    "modelo": "I'm really sorry, but I can't come on Saturday because I'm ill. Could we do the experiment on Sunday instead?",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   },
+   {
+    "n": 3,
+    "tipo": "redaccion",
+    "tipoTexto": "situation",
+    "enunciado": "c) A classmate asks to borrow your new lamp for his experiment, but you need it tomorrow. Refuse politely.",
+    "minPalabras": 10,
+    "maxPalabras": 25,
+    "modelo": "I'm sorry, but I need the lamp tomorrow for my own project. Maybe you can ask Laura, because she has a spare one.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   },
+   {
+    "n": 4,
+    "tipo": "redaccion",
+    "tipoTexto": "situation",
+    "enunciado": "d) You want to enter next year's science fair, but you do not know the dates. Ask for information.",
+    "minPalabras": 10,
+    "maxPalabras": 25,
+    "modelo": "Excuse me, could you tell me when the next science fair is? Also, how can I put my name on the list?",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   },
+   {
+    "n": 5,
+    "tipo": "redaccion",
+    "tipoTexto": "situation",
+    "enunciado": "e) Your cousin says that a failed experiment is a waste of time. Give your opinion.",
+    "minPalabras": 10,
+    "maxPalabras": 25,
+    "modelo": "I don't agree. A failed experiment shows you what not to do, so you can learn something useful from it.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   }
+  ],
+  "examen": "pau",
+  "nombreParte": "Comment on a situation",
+  "minutos": 10,
+  "examenNumero": 18,
+  "id": "g-pau-prueba-5-x18",
+  "instrucciones": "5. Choose ONLY 3 of the following situations and WRITE what you would say in each one to show that you understand the context of the situation. Write between 10 and 25 words. (1.5 points) Only the first three you answer will be marked."
+ },
+ {
+  "destreza": "prueba",
+  "parte": 6,
+  "elegir": 1,
+  "items": [
+   {
+    "n": 1,
+    "tipo": "redaccion",
+    "tipoTexto": "composition",
+    "enunciado": "a) Some people say that students learn more from experiments that fail than from experiments that work. Write a composition giving your opinion.",
+    "minPalabras": 140,
+    "maxPalabras": 180,
+    "modelo": "Many schools ask students to prepare experiments for a science fair, and sometimes the results are not what they expected. In my opinion, a failed experiment can teach us more than a successful one.\n\nFirst of all, when something goes wrong, we have to find out why. We check our notes, think about our mistakes and ask other people for help. This is a good way to learn, because we remember the problem for a long time.\n\nSecondly, a failure makes us more patient. Nobody likes to lose weeks of work, but students who try again usually become more confident and more careful.\n\nHowever, there are some disadvantages. If a student has little time or money, a failed project can be very discouraging, and some people may stop trying.\n\nTo sum up, I believe that failures are useful as long as teachers support the students and give them a second chance. Without mistakes, nobody would ever improve.",
+    "criterios": [
+     "Presentación: párrafos claros, puntuación correcta.",
+     "Organización: estructura del tipo de texto (email; for & against; opinion essay), registro adecuado, ideas enlazadas con conectores.",
+     "Contenido: me ciño al tema, ideas suficientes y variadas, sin repeticiones.",
+     "Corrección gramatical: frases bien construidas, variedad de estructuras, sin traducir del español.",
+     "Vocabulario: rico y no copiado del texto; menos de 4 faltas de ortografía (más de 3 restan)."
+    ]
+   },
+   {
+    "n": 2,
+    "tipo": "redaccion",
+    "tipoTexto": "email",
+    "enunciado": "b) A friend from another school has written to you: his experiment for the science fair failed and he feels bad. Write an email to him. Cheer him up, tell him about a time when something went wrong for you, and suggest what he can do next.",
+    "minPalabras": 140,
+    "maxPalabras": 180,
+    "modelo": "Hi Tom,\n\nThanks for your message. I'm really sorry to hear that your experiment didn't work, but please don't feel so bad about it!\n\nLast year I made a small volcano for my science class, and it never worked. I had bought all the materials and worked for two weekends, so I was very angry. My teacher told me that the mistake was in the amounts: I had used too much water. Now I check everything twice, and I even write a list.\n\nMy advice is to write down everything you did, step by step. Then you can look for the problem and try again. If you want, I can come to your house on Saturday and help you. We could also ask your teacher for some ideas.\n\nRemember that most scientists fail many times before they find something good. You are not alone, and I am sure your next project will be better.\n\nWrite soon and tell me what you decide!\n\nBest wishes",
+    "criterios": [
+     "Presentación: párrafos claros, puntuación correcta.",
+     "Organización: estructura del tipo de texto (email; for & against; opinion essay), registro adecuado, ideas enlazadas con conectores.",
+     "Contenido: me ciño al tema, ideas suficientes y variadas, sin repeticiones.",
+     "Corrección gramatical: frases bien construidas, variedad de estructuras, sin traducir del español.",
+     "Vocabulario: rico y no copiado del texto; menos de 4 faltas de ortografía (más de 3 restan)."
+    ]
+   }
+  ],
+  "examen": "pau",
+  "nombreParte": "Composition",
+  "minutos": 30,
+  "examenNumero": 18,
+  "id": "g-pau-prueba-6-x18",
+  "instrucciones": "6. Choose ONE of the following topics and WRITE a composition of about 140-180 words. If you choose the email, DO NOT SIGN it. (3 points)"
+ }
+]
