@@ -18,6 +18,13 @@ RESULTADO A CIEGAS (mío)
 LO QUE HE CAMBIADO
 - Use of English, parte 2, hueco 4 («If you had waited ___ hour»): aceptaba «an» y «another»; añadido «one».
 - Use of English, parte 2, hueco 3: aceptaba «Although», «Though» y «While»; añadido «Whilst».
+- Speaking (lo avisó la auditoría de la app al pasarlo): la parte de las fotos traía un solo juego de fotos y
+  una hoja de ideas que no existe en esa parte. Ahora tiene dos juegos de dos fotos, uno por alumno (viajar solo
+  y preparar un viaje), cada uno con su pregunta y la pregunta corta para el compañero. La parte 1 pasa de 4 a 6
+  preguntas, la 4 de 5 a 6, y la 3 lleva la pregunta de debatir en el centro, la de decidir después y los 15
+  segundos de lectura. Nombres oficiales de las partes (Interview, Long turn, Collaborative task, Discussion).
+- Minutos de cada parte: sumaban 62 en Reading y Use of English y 34 en Listening. Ahora suman 75 y 40, como
+  el examen.
 
 LO QUE ESTÁ BIEN
 - Una sola respuesta defendible en todas las preguntas de elegir. He probado cada opción mala en su hueco.
@@ -30,7 +37,9 @@ LO QUE ESTÁ BIEN
   los tres enunciados que sobran aparecen negados en lo que dicen los hablantes, como en el examen real.
 - Writing: redacción de opinión con dos ideas dadas y una propia; artículo, correo y reseña a elegir. Los cuatro
   modelos están entre 173 y 185 palabras (se piden 140–190) y son de nivel B2.
-- Speaking: cuatro partes con el formato correcto y las fotos descritas con palabras.
+- Speaking: cuatro partes y las fotos descritas con palabras (formato corregido, ver arriba).
+- Audios grabados: 3,4, 2,8, 2,7 y 2,9 minutos. En la app el B2 2 entra con 82 de 82 explicaciones, las 214
+  pruebas pasan, la app compila y la auditoría da 0 errores.
 - Explicaciones: las 82 preguntas traen ya las tres partes en inglés y español, escritas para cada pregunta
   (citan el texto o el audio). En las de elegir opción explican por qué falla cada opción mala.
 
@@ -43,6 +52,19 @@ MEJORABLE (no impide que entre)
 - Cada parte empieza a numerar en 1 (así lo hace el generador). Es coherente dentro de cada parte.
 - El Listening 1 no lleva la frase de situación de cada audio («You hear a man talking about…») escrita en
   pantalla; la pregunta ya dice quién habla.
+
+- Los audios de las partes 2 y 4 duran algo menos de 3 minutos (en el examen real, de 3 a 4).
+- La auditoría de la app avisa de que el texto de los huecos libres (parte 2) tiene vocabulario sencillo. Es un
+  texto corto de gramática y se lee bien; no se cambia.
+
+ARREGLADO EN EL GENERADOR PARA LOS SIGUIENTES (C:\dev\examenes-lab)
+- Lectura larga de B2: pide texto de revista de verdad y tres preguntas de opinión o de deducir.
+- Primera parte: ninguna palabra puede ser la respuesta de dos huecos.
+- Listening 1: cada pregunta empieza con la frase de situación.
+- Speaking de B1, B2 y C1: el formato que pinta la app (fotos por alumno, hoja de ideas solo en la parte 3,
+  número de preguntas), con control automático nuevo y dos pruebas.
+- Minutos del B2 con la suma oficial. Pendiente lo mismo en C1 (suma 93 y 36; oficial 90 y 40) y B1 (Writing 40;
+  oficial 45): hacerlo al generar el primero de cada uno.
 
 PENDIENTE EN ESTE EXAMEN
 - Vocabulario del examen para el diccionario.
