@@ -1,0 +1,61 @@
+SESIÓN «REGISTRO, PROFESOR Y AVISOS» · loop «Banco de 40» de English Lab
+Carpeta de esta sesión: C:\dev\english-lab-t-b40-profesor (rama loop/b40-profesor). Solo se trabaja aquí.
+
+ANTES DE EMPEZAR (primera vuelta)
+- Leer CLAUDE.md del proyecto y docs\loop-banco-40.txt (decisiones de Adam y reglas; valen todas; este encargo son
+  sus TRAMOS 2 y 3, con las decisiones 9, 10 y 11).
+- npm install, npm test, npm run typecheck y node scripts\probar-servidor.mjs (todo en verde antes de tocar nada).
+- Crear docs\loop-banco-40\sesiones\estado-app-profesor.txt con los pasos de abajo y su estado.
+
+LO QUE QUIERE ADAM
+- Registro de todo lo que hace cada alumno, y que el alumno vea qué contestó en CADA intento.
+- Una parte de profesor dentro de la app. Que le salten notificaciones. El correo solo es el aviso con el enlace:
+  la revisión se hace en la app. Cuando él aprueba, al alumno le llega solo.
+- El writing le llega con una propuesta de corrección hecha por Claude en su PC; el alumno no la ve hasta su visto
+  bueno. El speaking le llega en audio.
+
+ENCARGO (en este orden)
+1. Registro de intentos (pasos 2.1 y 2.2 del plan). Hoy src\motor\historial.ts guarda lo que contestó el alumno
+   SOLO del último intento de cada ejercicio. Guardar todos: alumno, fecha, examen, parte, respuestas, aciertos,
+   nota, tiempo y si lo dejó a medias; en el móvil y en el servidor del PC. Sin conexión, cola en el móvil que sube
+   sola. «Mis intentos»: lista por fecha, ver cada intento tal como lo dejó, comparar dos intentos del mismo examen.
+2. Parte de profesor dentro de la app (paso 2.3): «Por revisar», ficha de cada alumno, ver un intento como lo ve
+   el alumno, aprobar o cambiar la propuesta del writing, nota y comentario. Solo el perfil de Adam, con su clave
+   del servidor además del PIN. Diseñar antes 2 o 3 formas con boceto y elegir la más simple (skill
+   frontend-design). El panel viejo /corregir se queda de respaldo.
+3. Avisos (tramo 3): notificación que salta (diseñar y elegir entre notificación de la propia app instalada, el
+   bot de Telegram que Adam ya usa, o las dos; apuntar ventajas e inconvenientes), contador de «por revisar»,
+   y correo corto por intento con el enlace que abre ese intento en la parte de profesor. La misma cuenta de Gmail
+   envía y recibe. Configuración en C:\dev\english-lab-entregas\correo.json, nunca en el repo. Si existe
+   C:\dev\english-lab-entregas\correo-clave.txt (lo deja Adam), usarlo para crear correo.json y avisarle; no
+   borrarlo sin decírselo. Sin configuración, el servidor no envía y guarda el correo como archivo.
+   También correo cuando un alumno marca la bandera de aviso de una pregunta.
+4. Propuesta de corrección del writing con «claude -p» en el PC (paso 3.4): fallos, explicación en tres partes,
+   nota orientativa y comentario. El texto va al modelo sin el nombre del alumno. Si falla, llega sin propuesta.
+   Probar con UN writing de mentira (1 llamada) y decir antes que se va a gastar.
+5. Seguridad y límites (paso 3.7) y pruebas con servidor de correo de mentira (paso 3.6).
+
+LO QUE PUEDE TOCAR ESTA SESIÓN
+src\motor\historial.ts, servidor.ts, notas.ts y nuevos (intentos, profesor); src\pantallas\MisResultados.tsx y
+pantallas nuevas; src\App.tsx (solo rutas nuevas); servidor\ (menos diccionario.mjs); scripts\probar-servidor.mjs,
+flujo-alumno.mjs y flujo-errores.mjs; estilos al FINAL de src\styles.css dentro de un bloque marcado; su estado y
+sus capturas en docs\loop-banco-40\sesiones\.
+LO QUE NO PUEDE TOCAR
+- Los exámenes del banco, src\motor\corregir.ts, el diccionario y la pantalla de resultado (lo lleva otra sesión).
+  En Resultado.tsx solo puede cambiar la llamada que apunta el resultado (apuntarResultado).
+- Los datos reales de C:\dev\english-lab-entregas (las pruebas usan una carpeta de mentira). No reiniciar el
+  servidor que esté abierto. No tocar los PIN ni la clave de licencias. docs\loop-banco-40\estado.txt.
+- Nada de alumnos, correos ni contraseñas en el repo (es público). Solo nombres de pila.
+
+CADA VUELTA
+1. Leer el estado propio y hacer el siguiente paso. Comprobar ejecutando: pruebas, typecheck, batería del
+   servidor y recorrido del alumno. Cerrar Vite, el servidor de prueba y Chrome al acabar (poca RAM libre).
+2. Commit local en loop/b40-profesor (nunca push, nunca unir).
+3. Actualizar el estado propio y su propia página de bocetos (Artifact nuevo, con capturas reales, «Hecho» y
+   «Mejorable»; el enlace se apunta en el estado propio).
+4. Al cerrar cada punto: /code-review medium (toca datos de alumnos) y «buen momento para /compact».
+5. Al acabar todo: /security-review una vez, resumen final en el estado y parar.
+
+CON ADAM
+Español sencillo, frases cortas, sin códigos ni nombres de rama. Las dudas que solo él puede resolver se apuntan en
+el estado propio, se sigue con lo que no dependa de ellas y se le preguntan juntas.

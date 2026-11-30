@@ -1,0 +1,55 @@
+SESIÓN «CORRECCIÓN Y DICCIONARIO» · loop «Banco de 40» de English Lab
+Carpeta de esta sesión: C:\dev\english-lab-t-b40-correccion (rama loop/b40-correccion). Solo se trabaja aquí.
+
+ANTES DE EMPEZAR (primera vuelta)
+- Leer CLAUDE.md del proyecto, docs\loop-banco-40.txt (decisiones de Adam y reglas; valen todas; este encargo es
+  su TRAMO 1) y docs\formatos.md.
+- npm install, npm test y npm run typecheck (todo en verde antes de tocar nada).
+- Crear docs\loop-banco-40\sesiones\estado-app-correccion.txt con los pasos de abajo y su estado.
+- Datos para probar: el B2 examen 1 ya tiene TODAS sus explicaciones en la forma nueva (campo `explica` de cada
+  pregunta; tipos `Explica` y `Bilingue` en src\banco\tipos.ts). Los demás exámenes aún tienen solo el texto viejo
+  (`explicacion`): la app tiene que seguir enseñándolos bien.
+
+ENCARGO (en este orden)
+1. Corrección acorde al examen real (src\motor\corregir.ts y sus pruebas). Paso 1.1 del plan:
+   puntos oficiales por pregunta y por parte en C1, B2, B1 y PAU (las transformaciones valen 2 y admiten 1 punto
+   por media respuesta), paso a nota, y qué se acepta y qué no al comparar (mayúsculas, espacios, apóstrofos,
+   contracciones, británico y americano; no faltas de ortografía en Use of English, no más palabras de las
+   permitidas, no cambiar la palabra clave). Cada regla con su prueba. Lo que no esté claro se busca en la guía
+   oficial y se apunta la fuente en docs\formatos.md. No inventar reglas.
+2. Pantalla de resultado con la explicación en tres partes. Paso 1.3:
+   en cada fallo: «What went wrong» (por qué falla SU respuesta: en las de elegir opción, el texto de la opción
+   que marcó; en las demás, el fallo típico), «What you need to know» y «The right answer». Primero en inglés, con
+   un botón «Traducir» en cada explicación y otro arriba para todas. En los aciertos, plegada.
+   Lo mismo en la clave del cuadernillo PDF, en inglés. Diseño con el skill frontend-design; hacer 2 o 3 formas
+   con boceto y elegir la más clara; probar a 390 px de ancho, en claro y en oscuro.
+3. Diccionario completo sin salir de la app. Paso 1.5:
+   la ficha de cada palabra da tipo de palabra bien visible, traducción, significado en esa frase, sinónimos (2 o
+   3, del nivel), ejemplo, y si es verbo irregular o lleva preposición fija. Que funcione también en la pantalla
+   de resultado y dentro de las explicaciones. Que no dependa del PC de Adam: cada examen puede traer su
+   vocabulario ya hecho (definir dónde va y su forma, y dejarlo cargado para el B2 1 como muestra, escrito a mano);
+   el PC queda para las palabras que no estén.
+4. Validador. Paso 1.4: aviso (no error) si una pregunta que se corrige sola no tiene la explicación nueva.
+
+LO QUE PUEDE TOCAR ESTA SESIÓN
+src\motor\corregir.ts, fallos.ts, diccionario.ts, validar.ts y sus pruebas; src\pantallas\Resultado.tsx e
+Imprimir.tsx; src\componentes\ (los de explicación y diccionario, y nuevos); servidor\diccionario.mjs;
+docs\formatos.md; estilos al FINAL de src\styles.css dentro de un bloque marcado con un comentario; un archivo de
+vocabulario para el B2 1; su propio estado y su carpeta de capturas en docs\loop-banco-40\sesiones\.
+LO QUE NO PUEDE TOCAR
+- Los exámenes del banco (los arreglan otras sesiones), src\motor\historial.ts, servidor\servidor.mjs y lo del
+  registro de intentos y la parte de profesor (lo lleva otra sesión), docs\loop-banco-40\estado.txt.
+- En Resultado.tsx, no cambiar la línea que apunta el resultado (apuntarResultado): es de la otra sesión.
+- No lanzar el generador ni gastar cupo con «claude -p». No tocar los datos reales de C:\dev\english-lab-entregas.
+
+CADA VUELTA
+1. Leer el estado propio y hacer el siguiente paso. Comprobar ejecutando: pruebas, typecheck, compilar y abrir la
+   app (capturas con Playwright, ver CLAUDE.md del proyecto). Cerrar Vite y Chrome al acabar (poca RAM libre).
+2. Commit local en loop/b40-correccion (nunca push, nunca unir).
+3. Actualizar el estado propio y su propia página de bocetos (Artifact nuevo, con capturas reales, «Hecho» y
+   «Mejorable»; el enlace se apunta en el estado propio).
+4. Al cerrar cada uno de los 4 puntos: /code-review low y «buen momento para /compact».
+5. Al acabar todo: resumen final en el estado y parar.
+
+CON ADAM
+Español sencillo, frases cortas, sin códigos ni nombres de rama.

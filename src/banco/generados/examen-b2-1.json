@@ -16,7 +16,21 @@
     "correctas": [
      "for"
     ],
-    "explicacion": "\"For nearly forty years\" indica duración; se usa \"for\" con un periodo de tiempo."
+    "explicacion": "Present perfect + for + a length of time (for nearly forty years). Use since + the starting point. “Bellini's has been serving pasta … for nearly forty years.”",
+    "explica": {
+     "error": {
+      "en": "Students often write “since” or “during”. “Since” needs the moment something started (since 1985), and “during” does not say how long.",
+      "es": "Se suele poner «since» o «during». «Since» necesita el momento en que empezó algo (since 1985) y «during» no dice cuánto tiempo."
+     },
+     "regla": {
+      "en": "Present perfect + for + a length of time (for nearly forty years). Use since + the starting point.",
+      "es": "Present perfect + for + una cantidad de tiempo (for nearly forty years). Since va con el momento de inicio."
+     },
+     "correcto": {
+      "en": "“Bellini's has been serving pasta … for nearly forty years.”",
+      "es": "«Bellini's has been serving pasta … for nearly forty years»."
+     }
+    }
    },
    {
     "n": 2,
@@ -25,7 +39,21 @@
      "who",
      "that"
     ],
-    "explicacion": "Pronombre relativo de sujeto que se refiere a \"neighbours\" (personas): \"who\" (o \"that\")."
+    "explicacion": "Relative pronoun for people who do the action: who (or that). The verb comes straight after it. “neighbours who came in every Friday” (“that” is also accepted).",
+    "explica": {
+     "error": {
+      "en": "Writing “which” is the usual mistake: “which” is for things, and “neighbours” are people.",
+      "es": "El fallo habitual es poner «which»: «which» es para cosas y «neighbours» son personas."
+     },
+     "regla": {
+      "en": "Relative pronoun for people who do the action: who (or that). The verb comes straight after it.",
+      "es": "Pronombre relativo para personas que hacen la acción: who (o that). Detrás va directamente el verbo."
+     },
+     "correcto": {
+      "en": "“neighbours who came in every Friday” (“that” is also accepted).",
+      "es": "«neighbours who came in every Friday» (también vale «that»)."
+     }
+    }
    },
    {
     "n": 3,
@@ -33,7 +61,21 @@
     "correctas": [
      "whom"
     ],
-    "explicacion": "\"Many of whom\": tras preposición \"of\" se usa \"whom\" para personas."
+    "explicacion": "quantity + of + whom (people) or which (things): many of whom, some of which. “our regulars, many of whom are now retired”.",
+    "explica": {
+     "error": {
+      "en": "“Who”, “which” and “them” are common here. After a preposition the form for people is “whom”, and “many of them are” would need a new sentence, not a comma.",
+      "es": "Aquí se pone mucho «who», «which» o «them». Detrás de preposición, para personas va «whom», y «many of them are» necesitaría una frase nueva, no una coma."
+     },
+     "regla": {
+      "en": "quantity + of + whom (people) or which (things): many of whom, some of which.",
+      "es": "cantidad + of + whom (personas) o which (cosas): many of whom, some of which."
+     },
+     "correcto": {
+      "en": "“our regulars, many of whom are now retired”.",
+      "es": "«our regulars, many of whom are now retired»."
+     }
+    }
    },
    {
     "n": 4,
@@ -41,7 +83,21 @@
     "correctas": [
      "for"
     ],
-    "explicacion": "\"Stay open for another year\": \"for\" con un periodo de tiempo."
+    "explicacion": "for + period says how long something continues: stay open for another year. “we would not be able to stay open for another year”.",
+    "explica": {
+     "error": {
+      "en": "“During another year” and “until another year” are typical mistakes.",
+      "es": "Son fallos típicos «during another year» y «until another year»."
+     },
+     "regla": {
+      "en": "for + period says how long something continues: stay open for another year.",
+      "es": "for + periodo dice cuánto dura algo: stay open for another year."
+     },
+     "correcto": {
+      "en": "“we would not be able to stay open for another year”.",
+      "es": "«we would not be able to stay open for another year»."
+     }
+    }
    },
    {
     "n": 5,
@@ -49,7 +105,21 @@
     "correctas": [
      "would"
     ],
-    "explicacion": "Tercer condicional: \"if we had kept... nobody would have complained\"."
+    "explicacion": "Third conditional, for an imagined past: if + had + past participle, would + have + past participle. “if we had kept everything as it was, nobody would have complained”.",
+    "explica": {
+     "error": {
+      "en": "Students often write “had” or “will”. The if-part already has “had kept”; the result needs “would have”.",
+      "es": "Se suele poner «had» o «will». La parte del «if» ya lleva «had kept»; el resultado necesita «would have»."
+     },
+     "regla": {
+      "en": "Third conditional, for an imagined past: if + had + past participle, would + have + past participle.",
+      "es": "Tercer condicional, para un pasado imaginado: if + had + participio, would + have + participio."
+     },
+     "correcto": {
+      "en": "“if we had kept everything as it was, nobody would have complained”.",
+      "es": "«if we had kept everything as it was, nobody would have complained»."
+     }
+    }
    },
    {
     "n": 6,
@@ -57,7 +127,21 @@
     "correctas": [
      "been"
     ],
-    "explicacion": "Past perfect continuous: \"He had been working\" indica una acción anterior que duró un tiempo."
+    "explicacion": "Past perfect continuous: had + been + -ing, for an activity that went on before another moment in the past. “He had been working in a big hotel kitchen in Milan.”",
+    "explica": {
+     "error": {
+      "en": "“He had working” is missing a word, and “was” cannot follow “had”.",
+      "es": "A «he had working» le falta una palabra, y «was» no puede ir detrás de «had»."
+     },
+     "regla": {
+      "en": "Past perfect continuous: had + been + -ing, for an activity that went on before another moment in the past.",
+      "es": "Past perfect continuous: had + been + -ing, para una actividad que duró antes de otro momento del pasado."
+     },
+     "correcto": {
+      "en": "“He had been working in a big hotel kitchen in Milan.”",
+      "es": "«He had been working in a big hotel kitchen in Milan»."
+     }
+    }
    },
    {
     "n": 7,
@@ -87,7 +171,21 @@
     "correctas": [
      "more"
     ],
-    "explicacion": "\"More than anything else\" = por encima de todo; expresión fija."
+    "explicacion": "more than anything else = above all. “Than” always follows a comparative (more, better), never “most”. “what matters more than anything else is that families keep coming”.",
+    "explica": {
+     "error": {
+      "en": "“Most than” mixes two forms: before “than” you need the comparative.",
+      "es": "«Most than» mezcla dos formas: delante de «than» va el comparativo."
+     },
+     "regla": {
+      "en": "more than anything else = above all. “Than” always follows a comparative (more, better), never “most”.",
+      "es": "more than anything else = por encima de todo. «Than» va siempre detrás de un comparativo (more, better), nunca de «most»."
+     },
+     "correcto": {
+      "en": "“what matters more than anything else is that families keep coming”.",
+      "es": "«what matters more than anything else is that families keep coming»."
+     }
+    }
    }
   ],
   "examenNumero": 1
@@ -110,7 +208,21 @@
     "correctas": [
      "impossible"
     ],
-    "explicacion": "Adjetivo con prefijo negativo: im- + possible. Se duplica la m del prefijo por la p siguiente: \"feel impossible\"."
+    "explicacion": "The negative prefix is im- before p, m and b: impossible, impatient, immature. “getting out of bed can feel impossible”.",
+    "explica": {
+     "error": {
+      "en": "Leaving “possible” gives the opposite meaning: getting up feels very hard. “Unpossible” uses the wrong prefix.",
+      "es": "Dejar «possible» dice lo contrario: levantarse cuesta muchísimo. «Unpossible» lleva el prefijo equivocado."
+     },
+     "regla": {
+      "en": "The negative prefix is im- before p, m and b: impossible, impatient, immature.",
+      "es": "El prefijo negativo es im- delante de p, m y b: impossible, impatient, immature."
+     },
+     "correcto": {
+      "en": "“getting out of bed can feel impossible”.",
+      "es": "«getting out of bed can feel impossible»."
+     }
+    }
    },
    {
     "n": 18,
@@ -142,7 +254,21 @@
     "correctas": [
      "production"
     ],
-    "explicacion": "Sustantivo tras \"the\" y antes de \"of a hormone\": production. Cambia -uce por -uction."
+    "explicacion": "the + noun + of. Verbs in -duce make the noun in -duction: produce → production, reduce → reduction. “delays the production of a hormone that helps us feel sleepy”.",
+    "explica": {
+     "error": {
+      "en": "“Product” is another noun: the thing that is made. Here you need the process of making it.",
+      "es": "«Product» es otro nombre: la cosa que se fabrica. Aquí hace falta el proceso de producirla."
+     },
+     "regla": {
+      "en": "the + noun + of. Verbs in -duce make the noun in -duction: produce → production, reduce → reduction.",
+      "es": "the + nombre + of. Los verbos en -duce hacen el nombre en -duction: produce → production, reduce → reduction."
+     },
+     "correcto": {
+      "en": "“delays the production of a hormone that helps us feel sleepy”.",
+      "es": "«delays the production of a hormone that helps us feel sleepy»."
+     }
+    }
    },
    {
     "n": 20,
@@ -151,7 +277,21 @@
     "correctas": [
      "unable"
     ],
-    "explicacion": "Adjetivo con prefijo negativo: \"are unable to concentrate\"."
+    "explicacion": "be + adjective + to + verb. The negative of able is unable (“inable” does not exist). “many students are unable to concentrate in the first lessons”.",
+    "explica": {
+     "error": {
+      "en": "“Able” gives the opposite meaning and “disable” is a verb. The text says their exam results can suffer, so they cannot concentrate.",
+      "es": "«Able» dice lo contrario y «disable» es un verbo. El texto dice que sus notas pueden bajar, así que no pueden concentrarse."
+     },
+     "regla": {
+      "en": "be + adjective + to + verb. The negative of able is unable (“inable” does not exist).",
+      "es": "be + adjetivo + to + verbo. El negativo de able es unable («inable» no existe)."
+     },
+     "correcto": {
+      "en": "“many students are unable to concentrate in the first lessons”.",
+      "es": "«many students are unable to concentrate in the first lessons»."
+     }
+    }
    },
    {
     "n": 21,
@@ -160,7 +300,21 @@
     "correctas": [
      "surprisingly"
     ],
-    "explicacion": "Adverbio que modifica \"encouraging\": \"surprisingly encouraging results\"."
+    "explicacion": "adverb + adjective + noun. Add -ly to the -ing adjective: surprising → surprisingly. “with surprisingly encouraging results”.",
+    "explica": {
+     "error": {
+      "en": "“Surprising” is an adjective. The gap describes another adjective (“encouraging”), so it must be an adverb.",
+      "es": "«Surprising» es un adjetivo. El hueco describe a otro adjetivo («encouraging»), así que tiene que ser un adverbio."
+     },
+     "regla": {
+      "en": "adverb + adjective + noun. Add -ly to the -ing adjective: surprising → surprisingly.",
+      "es": "adverbio + adjetivo + nombre. Se añade -ly al adjetivo en -ing: surprising → surprisingly."
+     },
+     "correcto": {
+      "en": "“with surprisingly encouraging results”.",
+      "es": "«with surprisingly encouraging results»."
+     }
+    }
    },
    {
     "n": 22,
@@ -192,7 +346,21 @@
     "correctas": [
      "uncomfortable"
     ],
-    "explicacion": "Adjetivo con prefijo negativo: \"seem uncomfortable at first\"; un- + comfort + -able."
+    "explicacion": "seem + adjective. Read to the end of the sentence to see if the meaning is negative: comfort → comfortable → uncomfortable. “It may seem uncomfortable at first.”",
+    "explica": {
+     "error": {
+      "en": "“Comfortable” gives the opposite meaning. “At first … but most teenagers soon notice an improvement” shows that the beginning is hard.",
+      "es": "«Comfortable» dice lo contrario. «At first … but most teenagers soon notice an improvement» indica que el principio cuesta."
+     },
+     "regla": {
+      "en": "seem + adjective. Read to the end of the sentence to see if the meaning is negative: comfort → comfortable → uncomfortable.",
+      "es": "seem + adjetivo. Lee hasta el final de la frase para ver si el sentido es negativo: comfort → comfortable → uncomfortable."
+     },
+     "correcto": {
+      "en": "“It may seem uncomfortable at first.”",
+      "es": "«It may seem uncomfortable at first»."
+     }
+    }
    },
    {
     "n": 24,
@@ -201,7 +369,21 @@
     "correctas": [
      "noticeable"
     ],
-    "explicacion": "Adjetivo ante \"improvement\": noticeable. Se mantiene la e de notice antes de -able."
+    "explicacion": "a + adjective + noun. Verb + -able = that can be done. Words ending in -ce keep the e: noticeable. “a noticeable improvement in how they feel” = one you can clearly see.",
+    "explica": {
+     "error": {
+      "en": "“Noticed” is a verb form, and “noticable” without the e is a spelling mistake.",
+      "es": "«Noticed» es una forma del verbo, y «noticable» sin la e es una falta de ortografía."
+     },
+     "regla": {
+      "en": "a + adjective + noun. Verb + -able = that can be done. Words ending in -ce keep the e: noticeable.",
+      "es": "a + adjetivo + nombre. Verbo + -able = que se puede. Las palabras en -ce conservan la e: noticeable."
+     },
+     "correcto": {
+      "en": "“a noticeable improvement in how they feel” = one you can clearly see.",
+      "es": "«a noticeable improvement in how they feel» = una mejora que se nota claramente."
+     }
+    }
    }
   ],
   "examenNumero": 1
@@ -534,9 +716,24 @@
     "fin": "photos on a smartphone, but now I prefer a film camera.",
     "correctas": [
      "used to take",
+     "always used to take",
      "used to always take"
     ],
-    "explicacion": "\"Used to + infinitivo\" expresa un hábito pasado que ya no se tiene: \"used to take\"."
+    "explicacion": "used to + infinitive = something you did regularly in the past and do not do now. “I used to take photos on a smartphone, but now I prefer a film camera.”",
+    "explica": {
+     "error": {
+      "en": "“Was used to taking” means was accustomed to, which is a different idea. “Use to take” forgets the d.",
+      "es": "«Was used to taking» significa estar acostumbrado, que es otra idea. A «use to take» le falta la d."
+     },
+     "regla": {
+      "en": "used to + infinitive = something you did regularly in the past and do not do now.",
+      "es": "used to + infinitivo = algo que hacías habitualmente y ya no haces."
+     },
+     "correcto": {
+      "en": "“I used to take photos on a smartphone, but now I prefer a film camera.”",
+      "es": "«I used to take photos on a smartphone, but now I prefer a film camera»."
+     }
+    }
    },
    {
     "n": 26,
@@ -549,7 +746,21 @@
      "wish I had brought",
      "wish I'd brought"
     ],
-    "explicacion": "Lamento sobre el pasado: \"wish + past perfect\" (wish I had brought)."
+    "explicacion": "wish + past perfect = you are sorry about something in the past: I wish I had brought. “I wish I had brought my camera to the festival yesterday.”",
+    "explica": {
+     "error": {
+      "en": "“Wish I brought” uses the past simple, which is for wishes about now. “Yesterday” is the past.",
+      "es": "«Wish I brought» usa el pasado simple, que sirve para deseos sobre el presente. «Yesterday» es pasado."
+     },
+     "regla": {
+      "en": "wish + past perfect = you are sorry about something in the past: I wish I had brought.",
+      "es": "wish + past perfect = lamentas algo del pasado: I wish I had brought."
+     },
+     "correcto": {
+      "en": "“I wish I had brought my camera to the festival yesterday.”",
+      "es": "«I wish I had brought my camera to the festival yesterday»."
+     }
+    }
    },
    {
     "n": 27,
@@ -562,7 +773,21 @@
      "had all my holiday films",
      "had all of my holiday films"
     ],
-    "explicacion": "Causativa: \"have + objeto + participio\" para algo que otra persona hace por nosotros: \"had all my holiday films developed\"."
+    "explicacion": "have + object + past participle = someone does it for you. The object goes in the middle: had my films developed. “I had all my holiday films developed by a local photographer.”",
+    "explica": {
+     "error": {
+      "en": "“Had developed all my films” means I developed them myself. The photographer did it.",
+      "es": "«Had developed all my films» significa que los revelé yo. Lo hizo el fotógrafo."
+     },
+     "regla": {
+      "en": "have + object + past participle = someone does it for you. The object goes in the middle: had my films developed.",
+      "es": "have + objeto + participio = alguien te lo hace. El objeto va en medio: had my films developed."
+     },
+     "correcto": {
+      "en": "“I had all my holiday films developed by a local photographer.”",
+      "es": "«I had all my holiday films developed by a local photographer»."
+     }
+    }
    },
    {
     "n": 28,
@@ -574,7 +799,21 @@
     "correctas": [
      "unless the light is"
     ],
-    "explicacion": "\"Unless\" = \"if ... not\" en un condicional de tipo 1: \"unless the light is good\"."
+    "explicacion": "unless + present simple = if … not. “The photos won't turn out well unless the light is good.”",
+    "explica": {
+     "error": {
+      "en": "“Unless the light isn't good” has two negatives: “unless” already means “if not”. “Will be” is not used after “unless”.",
+      "es": "«Unless the light isn't good» lleva dos negaciones: «unless» ya significa «si no». Detrás de «unless» no va «will be»."
+     },
+     "regla": {
+      "en": "unless + present simple = if … not.",
+      "es": "unless + presente simple = if … not."
+     },
+     "correcto": {
+      "en": "“The photos won't turn out well unless the light is good.”",
+      "es": "«The photos won't turn out well unless the light is good»."
+     }
+    }
    },
    {
     "n": 29,
@@ -587,7 +826,21 @@
      "must have closed",
      "must have been closed"
     ],
-    "explicacion": "Deducción segura sobre el pasado: \"must have + participio\" (must have closed)."
+    "explicacion": "must + have + past participle = I am sure it happened. “The shop must have closed down, because the windows are covered in dust.”",
+    "explica": {
+     "error": {
+      "en": "“Must close” is an obligation now, and “must closed” is missing “have”.",
+      "es": "«Must close» es una obligación de ahora, y a «must closed» le falta «have»."
+     },
+     "regla": {
+      "en": "must + have + past participle = I am sure it happened.",
+      "es": "must + have + participio = estoy seguro de que pasó."
+     },
+     "correcto": {
+      "en": "“The shop must have closed down, because the windows are covered in dust.”",
+      "es": "«The shop must have closed down, because the windows are covered in dust»."
+     }
+    }
    },
    {
     "n": 30,
@@ -641,7 +894,32 @@
      "Residents objected to the council's plan."
     ],
     "correcta": 1,
-    "explicacion": "«Nobody loved it, so nobody minded» (B). La gente se encogió de hombros: ni lo quería arreglar (A) ni se opuso (D); lo de «el más largo» no se dice (C)."
+    "explicacion": "Find the sentence that gives the town's attitude: “Nobody loved it, so nobody minded.” “Shrugged” also shows they did not care. B: the wall was in poor condition (“faded posters, peeling paint”) and nobody was bothered by it.",
+    "explica": {
+     "regla": {
+      "en": "Find the sentence that gives the town's attitude: “Nobody loved it, so nobody minded.” “Shrugged” also shows they did not care.",
+      "es": "Busca la frase que da la actitud del pueblo: «Nobody loved it, so nobody minded». «Shrugged» también indica que les daba igual."
+     },
+     "correcto": {
+      "en": "B: the wall was in poor condition (“faded posters, peeling paint”) and nobody was bothered by it.",
+      "es": "B: el muro estaba en mal estado («faded posters, peeling paint») y a nadie le molestaba."
+     },
+     "porOpcion": [
+      {
+       "en": "Nobody had asked for a change: “most people … shrugged” when the plan was announced.",
+       "es": "Nadie había pedido un cambio: «most people … shrugged» cuando se anunció el plan."
+      },
+      null,
+      {
+       "en": "The text gives its length (“nearly forty metres”) but never compares it with other walls.",
+       "es": "El texto da su longitud («nearly forty metres»), pero no lo compara con otros muros."
+      },
+      {
+       "en": "People did not object. They did not care either way: they “shrugged”.",
+       "es": "La gente no se opuso. Les daba igual: «shrugged»."
+      }
+     ]
+    }
    },
    {
     "n": 32,
@@ -654,7 +932,32 @@
      "She discovered that her original idea for the mural was too limited."
     ],
     "correcta": 3,
-    "explicacion": "«I'd assumed I would paint what I thought the town looked like… I'd been looking at it for years without really seeing it» (D). Las quejas del aparcamiento fueron solo parte de lo que oyó (C); no se menciona nerviosismo ni petición del ayuntamiento."
+    "explicacion": "Look for Marta's own words about her plan: “I'd assumed I would paint what I thought the town looked like … I'd been looking at it for years without really seeing it.” D: her first idea came only from her own view of the town, and listening showed her it was not enough.",
+    "explica": {
+     "regla": {
+      "en": "Look for Marta's own words about her plan: “I'd assumed I would paint what I thought the town looked like … I'd been looking at it for years without really seeing it.”",
+      "es": "Busca lo que dice Marta de su plan: «I'd assumed I would paint what I thought the town looked like … I'd been looking at it for years without really seeing it»."
+     },
+     "correcto": {
+      "en": "D: her first idea came only from her own view of the town, and listening showed her it was not enough.",
+      "es": "D: su primera idea salía solo de cómo veía ella el pueblo, y al escuchar vio que no bastaba."
+     },
+     "porOpcion": [
+      {
+       "en": "Nothing says she was nervous. Waiting was her “first decision”.",
+       "es": "Nada dice que estuviera nerviosa. Esperar fue su «first decision»."
+      },
+      {
+       "en": "The council chose her, but it did not ask her to collect opinions. Sitting by the wall was her own idea.",
+       "es": "El ayuntamiento la eligió, pero no le pidió recoger opiniones. Sentarse junto al muro fue idea suya."
+      },
+      {
+       "en": "Some people complained about the car park, but that was only one of the things she heard, not her aim.",
+       "es": "Algunos se quejaron del aparcamiento, pero fue solo una de las cosas que oyó, no su objetivo."
+      },
+      null
+     ]
+    }
    },
    {
     "n": 33,
@@ -667,7 +970,32 @@
      "She wants to avoid answering critical questions."
     ],
     "correcta": 0,
-    "explicacion": "Dice que prefiere que la gente discuta en el café: quiere que cada uno interprete (A). No muestra disgusto (B) ni considera la obra demasiado compleja (C)."
+    "explicacion": "Read the next sentence: “I would rather they argued about it in the café.” She wants people to discuss it. A: if a mural needs explaining it has failed, so each person should find their own meaning.",
+    "explica": {
+     "regla": {
+      "en": "Read the next sentence: “I would rather they argued about it in the café.” She wants people to discuss it.",
+      "es": "Lee la frase siguiente: «I would rather they argued about it in the café». Quiere que la gente lo discuta."
+     },
+     "correcto": {
+      "en": "A: if a mural needs explaining it has failed, so each person should find their own meaning.",
+      "es": "A: si un mural necesita explicación, ha fracasado; cada uno debe encontrarle su sentido."
+     },
+     "porOpcion": [
+      null,
+      {
+       "en": "She refused to explain it to the council. The text does not say the council failed to understand it or that she was unhappy.",
+       "es": "Ella se negó a explicárselo al ayuntamiento. El texto no dice que el ayuntamiento no lo entendiera ni que ella estuviera disgustada."
+      },
+      {
+       "en": "She does not say it is too difficult. She wants people to talk about it.",
+       "es": "No dice que sea demasiado difícil. Quiere que la gente hable de él."
+      },
+      {
+       "en": "She welcomes argument, so she is not hiding from criticism.",
+       "es": "Le gusta que haya discusión, así que no huye de las críticas."
+      }
+     ]
+    }
    },
    {
     "n": 34,
@@ -680,7 +1008,32 @@
      "Visitors were more positive about it than residents."
     ],
     "correcta": 1,
-    "explicacion": "Ancianos del cine, adolescentes y visitantes de otros pueblos se acercan al muro (B). No se dice que cambiaran de opinión (A) ni que solo interesara a jóvenes (C) o que los visitantes fueran más positivos (D)."
+    "explicacion": "Count who appears in the paragraph: newspaper readers, retired cinema staff, teenagers and visitors from other villages. B: very different groups of people all came to the same wall.",
+    "explica": {
+     "regla": {
+      "en": "Count who appears in the paragraph: newspaper readers, retired cinema staff, teenagers and visitors from other villages.",
+      "es": "Cuenta quién aparece en el párrafo: lectores del periódico, antiguos empleados del cine, adolescentes y visitantes de otros pueblos."
+     },
+     "correcto": {
+      "en": "B: very different groups of people all came to the same wall.",
+      "es": "B: grupos muy distintos acabaron todos junto al mismo muro."
+     },
+     "porOpcion": [
+      {
+       "en": "One letter was negative and another was positive. Nobody is said to change their mind.",
+       "es": "Una carta era negativa y otra positiva. No se dice que nadie cambiara de opinión."
+      },
+      null,
+      {
+       "en": "Teenagers met there, but so did retired cinema staff and visitors.",
+       "es": "Los adolescentes quedaban allí, pero también fueron los antiguos empleados del cine y los visitantes."
+      },
+      {
+       "en": "Visitors came to see it, but their opinions are not compared with the residents' opinions.",
+       "es": "Los visitantes venían a verlo, pero no se compara su opinión con la de los vecinos."
+      }
+     ]
+    }
    },
    {
     "n": 35,
@@ -693,7 +1046,32 @@
      "Unwilling to repair the damage."
     ],
     "correcta": 1,
-    "explicacion": "Vuelve a pintar sin quejarse y dice «I just wish they'd been a bit more imaginative» (B). No se enfada (A), el ayuntamiento le ha propuesto otro muro (C) y sí lo repara (D)."
+    "explicacion": "“Without complaint” and “I don't think of it as vandalism” show her attitude. “I just wish they'd been a bit more imaginative” is her only criticism. B: she accepts it calmly and only regrets that the tags were not more creative.",
+    "explica": {
+     "regla": {
+      "en": "“Without complaint” and “I don't think of it as vandalism” show her attitude. “I just wish they'd been a bit more imaginative” is her only criticism.",
+      "es": "«Without complaint» y «I don't think of it as vandalism» muestran su actitud. «I just wish they'd been a bit more imaginative» es su única crítica."
+     },
+     "correcto": {
+      "en": "B: she accepts it calmly and only regrets that the tags were not more creative.",
+      "es": "B: lo acepta con calma y solo lamenta que las pintadas no fueran más creativas."
+     },
+     "porOpcion": [
+      {
+       "en": "She repainted “without complaint”, so she is not angry.",
+       "es": "Volvió a pintar «without complaint», así que no está enfadada."
+      },
+      null,
+      {
+       "en": "The council has asked her to paint a second wall, so it is not discouraged.",
+       "es": "El ayuntamiento le ha pedido que pinte un segundo muro, así que no se ha desanimado."
+      },
+      {
+       "en": "She repaired it both times: she “has gone back with a roller and a pot of paint”.",
+       "es": "Lo arregló las dos veces: «has gone back with a roller and a pot of paint»."
+      }
+     ]
+    }
    },
    {
     "n": 36,
@@ -706,7 +1084,32 @@
      "The heron has become more popular than the clock tower."
     ],
     "correcta": 2,
-    "explicacion": "Cierra diciendo que la discusión revela una ciudad que «is talking to itself»: el arte público ayuda a la identidad local (C). Los demás no se afirman en el texto."
+    "explicacion": "The main point of a last paragraph is usually in its final sentences: “a town that, for the first time in years, is talking to itself”. C: the mural has made the town discuss what defines it (“the stories its residents refuse to forget”).",
+    "explica": {
+     "regla": {
+      "en": "The main point of a last paragraph is usually in its final sentences: “a town that, for the first time in years, is talking to itself”.",
+      "es": "La idea principal de un último párrafo suele estar en sus frases finales: «a town that, for the first time in years, is talking to itself»."
+     },
+     "correcto": {
+      "en": "C: the mural has made the town discuss what defines it (“the stories its residents refuse to forget”).",
+      "es": "C: el mural ha hecho que el pueblo discuta qué lo define («the stories its residents refuse to forget»)."
+     },
+     "porOpcion": [
+      {
+       "en": "The writer says towns are “often described by the buildings they preserve”, but does not ask for more buildings to be preserved.",
+       "es": "El autor dice que los pueblos «are often described by the buildings they preserve», pero no pide conservar más edificios."
+      },
+      {
+       "en": "She will use the same slow method again. Nothing says it will be easier.",
+       "es": "Va a usar otra vez el mismo método lento. Nada dice que vaya a ser más fácil."
+      },
+      null,
+      {
+       "en": "The clock tower group appears in an earlier paragraph, and popularity is never compared.",
+       "es": "El grupo de la torre del reloj sale en un párrafo anterior y no se compara cuál gusta más."
+      }
+     ]
+    }
    }
   ],
   "examenNumero": 1
@@ -760,70 +1163,210 @@
     "tipo": "emparejar",
     "pregunta": "Which person has changed their mind about the best way to respond to complaints about foxes?",
     "correcta": 1,
-    "explicacion": "Dev (B): antes eliminaba zorros, pero «it never worked for long» y ahora da consejos en lugar de eso."
+    "explicacion": "Look for a before and an after: “For twelve years my job was to get rid of foxes … These days I give advice instead.” B (Dev): he used to remove foxes when people complained, and now he advises them.",
+    "explica": {
+     "error": {
+      "en": "D also talks to the public, but he corrects wrong ideas. He has not changed what he does.",
+      "es": "D también habla con el público, pero corrige ideas equivocadas. No ha cambiado su forma de actuar."
+     },
+     "regla": {
+      "en": "Look for a before and an after: “For twelve years my job was to get rid of foxes … These days I give advice instead.”",
+      "es": "Busca un antes y un después: «For twelve years my job was to get rid of foxes … These days I give advice instead»."
+     },
+     "correcto": {
+      "en": "B (Dev): he used to remove foxes when people complained, and now he advises them.",
+      "es": "B (Dev): antes quitaba los zorros cuando la gente se quejaba y ahora les da consejos."
+     }
+    }
    },
    {
     "n": 38,
     "tipo": "emparejar",
     "pregunta": "Which person stopped doing something because it was altering the animals' natural behaviour?",
     "correcta": 0,
-    "explicacion": "Maya (A): dejó de ponerles pollo porque los zorros esperaban en su puerta e ignoraban el tráfico."
+    "explicacion": "Find someone who did something and then stopped: “I put out some chicken … so I stopped immediately.” A (Maya): the foxes were “waiting at my gate … and ignoring the traffic”, which is “what a wild animal should not do”.",
+    "explica": {
+     "error": {
+      "en": "E mentions feeding too, but there it is the parents who leave food out, and nobody has stopped.",
+      "es": "E también habla de dar de comer, pero ahí son los padres quienes dejan comida, y nadie ha dejado de hacerlo."
+     },
+     "regla": {
+      "en": "Find someone who did something and then stopped: “I put out some chicken … so I stopped immediately.”",
+      "es": "Busca a alguien que hacía algo y lo dejó: «I put out some chicken … so I stopped immediately»."
+     },
+     "correcto": {
+      "en": "A (Maya): the foxes were “waiting at my gate … and ignoring the traffic”, which is “what a wild animal should not do”.",
+      "es": "A (Maya): los zorros estaban «waiting at my gate … and ignoring the traffic», que es «what a wild animal should not do»."
+     }
+    }
    },
    {
     "n": 39,
     "tipo": "emparejar",
     "pregunta": "Which person thinks the number of foxes is lower than many people believe?",
     "correcta": 3,
-    "explicacion": "Ruben (D): «fewer than a dozen adults»; el mismo animal lo ven muchos hogares."
+    "explicacion": "“People tell me they are surrounded by foxes … but our cameras tell a different story.” D (Ruben): “there were fewer than a dozen adults”, seen by many households because they travel a lot.",
+    "explica": {
+     "error": {
+      "en": "B gives numbers too (“nine complaints in ten”), but they are about complaints, not about how many foxes there are.",
+      "es": "B también da cifras («nine complaints in ten»), pero son de quejas, no de cuántos zorros hay."
+     },
+     "regla": {
+      "en": "“People tell me they are surrounded by foxes … but our cameras tell a different story.”",
+      "es": "«People tell me they are surrounded by foxes … but our cameras tell a different story»."
+     },
+     "correcto": {
+      "en": "D (Ruben): “there were fewer than a dozen adults”, seen by many households because they travel a lot.",
+      "es": "D (Ruben): «there were fewer than a dozen adults», vistos por muchas casas porque se mueven mucho."
+     }
+    }
    },
    {
     "n": 40,
     "tipo": "emparejar",
     "pregunta": "Which person was angry at first about damage to their garden?",
     "correcta": 2,
-    "explicacion": "Helen (C): «I was furious. They dug up my tulips…»."
+    "explicacion": "Look for a strong feeling and a garden together: “I was furious. They dug up my tulips, left muddy holes in the lawn”. C (Helen): she was furious about the damage before the cubs changed her mind.",
+    "explica": {
+     "error": {
+      "en": "B mentions people who are “fed up”, but that is about noise at night, and they are his clients, not him.",
+      "es": "B habla de gente que está «fed up», pero es por el ruido de noche, y son sus clientes, no él."
+     },
+     "regla": {
+      "en": "Look for a strong feeling and a garden together: “I was furious. They dug up my tulips, left muddy holes in the lawn”.",
+      "es": "Busca un sentimiento fuerte junto a un jardín: «I was furious. They dug up my tulips, left muddy holes in the lawn»."
+     },
+     "correcto": {
+      "en": "C (Helen): she was furious about the damage before the cubs changed her mind.",
+      "es": "C (Helen): estaba furiosa por los destrozos antes de que los cachorros la hicieran cambiar."
+     }
+    }
    },
    {
     "n": 41,
     "tipo": "emparejar",
     "pregunta": "Which person is concerned that their work may have encouraged people to do something unhelpful?",
     "correcta": 4,
-    "explicacion": "Chloe (E): algunos padres dejan comida a los zorros por el proyecto, «the opposite of what we taught»."
+    "explicacion": "“What worries me a little is the way parents have reacted. A few have started leaving food out”. E (Chloe): her class project led parents to feed foxes, “the opposite of what we taught”.",
+    "explica": {
+     "error": {
+      "en": "A fed the foxes herself and stopped. She is not worried about what other people do.",
+      "es": "A dio de comer a los zorros ella misma y lo dejó. No le preocupa lo que hagan otros."
+     },
+     "regla": {
+      "en": "“What worries me a little is the way parents have reacted. A few have started leaving food out”.",
+      "es": "«What worries me a little is the way parents have reacted. A few have started leaving food out»."
+     },
+     "correcto": {
+      "en": "E (Chloe): her class project led parents to feed foxes, “the opposite of what we taught”.",
+      "es": "E (Chloe): su proyecto de clase hizo que algunos padres dieran de comer a los zorros, «the opposite of what we taught»."
+     }
+    }
    },
    {
     "n": 42,
     "tipo": "emparejar",
     "pregunta": "Which person says that vehicles are the greatest threat to foxes in cities?",
     "correcta": 3,
-    "explicacion": "Ruben (D): «nothing kills as many as the road»."
+    "explicacion": "Look for the idea of the greatest: “the main reason is traffic … nothing kills as many as the road”. D (Ruben): vehicles are the main reason city foxes live barely two years.",
+    "explica": {
+     "error": {
+      "en": "A mentions traffic (“ignoring the traffic”), but she does not say it kills more foxes than anything else.",
+      "es": "A nombra el tráfico («ignoring the traffic»), pero no dice que sea lo que más zorros mata."
+     },
+     "regla": {
+      "en": "Look for the idea of the greatest: “the main reason is traffic … nothing kills as many as the road”.",
+      "es": "Busca la idea de «lo que más»: «the main reason is traffic … nothing kills as many as the road»."
+     },
+     "correcto": {
+      "en": "D (Ruben): vehicles are the main reason city foxes live barely two years.",
+      "es": "D (Ruben): los vehículos son la razón principal de que los zorros de ciudad vivan apenas dos años."
+     }
+    }
    },
    {
     "n": 43,
     "tipo": "emparejar",
     "pregunta": "Which person regularly writes down what they observe?",
     "correcta": 2,
-    "explicacion": "Helen (C): «began to keep a notebook… I have two full volumes by now»."
+    "explicacion": "“began to keep a notebook, writing down the date, the weather and what the cubs were up to. I have two full volumes by now.” C (Helen): she keeps a notebook of what the cubs do.",
+    "explica": {
+     "error": {
+      "en": "D uses cameras and E's pupils drew sightings on a poster, but the question says “writes down” and “regularly”.",
+      "es": "D usa cámaras y los alumnos de E dibujaron los avistamientos en un póster, pero la pregunta dice «writes down» y «regularly»."
+     },
+     "regla": {
+      "en": "“began to keep a notebook, writing down the date, the weather and what the cubs were up to. I have two full volumes by now.”",
+      "es": "«began to keep a notebook, writing down the date, the weather and what the cubs were up to. I have two full volumes by now»."
+     },
+     "correcto": {
+      "en": "C (Helen): she keeps a notebook of what the cubs do.",
+      "es": "C (Helen): lleva un cuaderno con lo que hacen los cachorros."
+     }
+    }
    },
    {
     "n": 44,
     "tipo": "emparejar",
     "pregunta": "Which person says that a simple practical step solves most problems with foxes?",
     "correcta": 1,
-    "explicacion": "Dev (B): cerrar las tapas de los contenedores y retirar restos de comida elimina nueve de cada diez quejas."
+    "explicacion": "“shut the bin lids and clear away the food waste. Do that and perhaps nine complaints in ten simply disappear.” B (Dev): a simple, boring action solves most complaints.",
+    "explica": {
+     "error": {
+      "en": "D explains facts at public talks, but he gives no practical step for residents.",
+      "es": "D explica datos en sus charlas, pero no da ninguna medida práctica a los vecinos."
+     },
+     "regla": {
+      "en": "“shut the bin lids and clear away the food waste. Do that and perhaps nine complaints in ten simply disappear.”",
+      "es": "«shut the bin lids and clear away the food waste. Do that and perhaps nine complaints in ten simply disappear»."
+     },
+     "correcto": {
+      "en": "B (Dev): a simple, boring action solves most complaints.",
+      "es": "B (Dev): una medida sencilla y aburrida resuelve casi todas las quejas."
+     }
+    }
    },
    {
     "n": 45,
     "tipo": "emparejar",
     "pregunta": "Which person noticed that young people stopped being afraid of foxes?",
     "correcta": 4,
-    "explicacion": "Chloe (E): al principio varios alumnos tenían miedo; al final discutían quién había visto más."
+    "explicacion": "“At the start, several of them were frightened … By the end they were arguing over who had spotted the most”. E (Chloe): her nine-year-old pupils lost their fear of foxes.",
+    "explica": {
+     "error": {
+      "en": "C changed her own feelings, but she was angry, not afraid, and she is not young.",
+      "es": "C cambió lo que sentía, pero estaba enfadada, no asustada, y no es joven."
+     },
+     "regla": {
+      "en": "“At the start, several of them were frightened … By the end they were arguing over who had spotted the most”.",
+      "es": "«At the start, several of them were frightened … By the end they were arguing over who had spotted the most»."
+     },
+     "correcto": {
+      "en": "E (Chloe): her nine-year-old pupils lost their fear of foxes.",
+      "es": "E (Chloe): sus alumnos de nueve años perdieron el miedo a los zorros."
+     }
+    }
    },
    {
     "n": 46,
     "tipo": "emparejar",
     "pregunta": "Which person needed a lot of patience before getting the result they wanted?",
     "correcta": 0,
-    "explicacion": "Maya (A): seis semanas de frío antes de una buena foto, y esperar quieta cada tarde."
+    "explicacion": "“I spent six weeks standing in the cold before I got a single decent picture … it was worth every frozen evening.” A (Maya): she waited night after night to get the photo she wanted.",
+    "explica": {
+     "error": {
+      "en": "C was told “to be patient” by her neighbour, but she did not listen and was not trying to get any result.",
+      "es": "A C su vecino le dijo «to be patient», pero no le hizo caso y no buscaba ningún resultado."
+     },
+     "regla": {
+      "en": "“I spent six weeks standing in the cold before I got a single decent picture … it was worth every frozen evening.”",
+      "es": "«I spent six weeks standing in the cold before I got a single decent picture … it was worth every frozen evening»."
+     },
+     "correcto": {
+      "en": "A (Maya): she waited night after night to get the photo she wanted.",
+      "es": "A (Maya): esperó noche tras noche hasta conseguir la foto que quería."
+     }
+    }
    }
   ],
   "examenNumero": 1
@@ -986,7 +1529,21 @@
      "strike",
      "a bus strike"
     ],
-    "explicacion": "«The real reason was a bus strike». Ponerse en forma y ahorrar en billetes son los distractores («People usually assume…»)."
+    "explicacion": "Speakers often give a wrong idea first and then correct it: “they usually assume … In fact, the real reason was …”. “the real reason was a bus strike that lasted two weeks”.",
+    "explica": {
+     "error": {
+      "en": "Writing “to get fit” or “to save money” copies what other people assume, not his real reason.",
+      "es": "Poner «to get fit» o «to save money» copia lo que supone la gente, no su motivo real."
+     },
+     "regla": {
+      "en": "Speakers often give a wrong idea first and then correct it: “they usually assume … In fact, the real reason was …”.",
+      "es": "Muchas veces se da primero una idea equivocada y luego se corrige: «they usually assume … In fact, the real reason was …»."
+     },
+     "correcto": {
+      "en": "“the real reason was a bus strike that lasted two weeks”.",
+      "es": "«the real reason was a bus strike that lasted two weeks»."
+     }
+    }
    },
    {
     "n": 10,
@@ -996,7 +1553,21 @@
      "eleven",
      "11"
     ],
-    "explicacion": "«My journey is eleven kilometres each way». Doce es la distancia de la ruta del autobús."
+    "explicacion": "When you hear two numbers, check which one matches the sentence. The sentence is about “Daniel's journey”. “My journey is eleven kilometres each way.”",
+    "explica": {
+     "error": {
+      "en": "“Twelve” is the length of the bus route, not of his journey by bike.",
+      "es": "«Twelve» es lo que mide la ruta del autobús, no su trayecto en bici."
+     },
+     "regla": {
+      "en": "When you hear two numbers, check which one matches the sentence. The sentence is about “Daniel's journey”.",
+      "es": "Cuando oigas dos cifras, mira cuál encaja con la frase. La frase habla de «Daniel's journey»."
+     },
+     "correcto": {
+      "en": "“My journey is eleven kilometres each way.”",
+      "es": "«My journey is eleven kilometres each way»."
+     }
+    }
    },
    {
     "n": 11,
@@ -1007,7 +1578,21 @@
      "thirty five",
      "35"
     ],
-    "explicacion": "«The whole trip takes me thirty-five minutes». Cincuenta era lo que tardaba el autobús."
+    "explicacion": "The sentence says “by bike”. Listen for the number that comes after “On my bike”. “the whole trip takes me thirty-five minutes”.",
+    "explica": {
+     "error": {
+      "en": "“Fifty” is how long the bus used to take.",
+      "es": "«Fifty» es lo que tardaba el autobús."
+     },
+     "regla": {
+      "en": "The sentence says “by bike”. Listen for the number that comes after “On my bike”.",
+      "es": "La frase dice «by bike». Atento a la cifra que viene después de «On my bike»."
+     },
+     "correcto": {
+      "en": "“the whole trip takes me thirty-five minutes”.",
+      "es": "«the whole trip takes me thirty-five minutes»."
+     }
+    }
    },
    {
     "n": 12,
@@ -1019,7 +1604,21 @@
      "a neighbour",
      "a neighbor"
     ],
-    "explicacion": "«I bought it from a neighbour who was moving abroad»."
+    "explicacion": "After “from a” you need a person or a place. Listen for “I bought it from …”. “I bought it from a neighbour who was moving abroad”.",
+    "explica": {
+     "error": {
+      "en": "“Second-hand” answers another question: what kind of bike it was, not who he bought it from.",
+      "es": "«Second-hand» contesta a otra pregunta: qué tipo de bici era, no a quién se la compró."
+     },
+     "regla": {
+      "en": "After “from a” you need a person or a place. Listen for “I bought it from …”.",
+      "es": "Después de «from a» hace falta una persona o un sitio. Atento a «I bought it from …»."
+     },
+     "correcto": {
+      "en": "“I bought it from a neighbour who was moving abroad”.",
+      "es": "«I bought it from a neighbour who was moving abroad»."
+     }
+    }
    },
    {
     "n": 13,
@@ -1028,7 +1627,21 @@
     "correctas": [
      "lights"
     ],
-    "explicacion": "«The most important thing you can buy is a good set of lights». Casco y chaqueta se mencionan, pero no son lo principal."
+    "explicacion": "“but I think the most important thing …” marks the answer. What comes before “but” is there to distract you. “the most important thing you can buy is a good set of lights”.",
+    "explica": {
+     "error": {
+      "en": "“Helmet” and “jacket” are heard first, but he only says that they help.",
+      "es": "«Helmet» y «jacket» se oyen primero, pero solo dice que ayudan."
+     },
+     "regla": {
+      "en": "“but I think the most important thing …” marks the answer. What comes before “but” is there to distract you.",
+      "es": "«but I think the most important thing …» marca la respuesta. Lo que va antes de «but» está para despistar."
+     },
+     "correcto": {
+      "en": "“the most important thing you can buy is a good set of lights”.",
+      "es": "«the most important thing you can buy is a good set of lights»."
+     }
+    }
    },
    {
     "n": 14,
@@ -1038,7 +1651,21 @@
      "roundabout",
      "roundabout near the station"
     ],
-    "explicacion": "«The big roundabout near the station». Es el único punto que de verdad le preocupa."
+    "explicacion": "The sentence gives you “near the station”. Listen for those words and take the noun just before them. “the big roundabout near the station”.",
+    "explica": {
+     "error": {
+      "en": "Writing “bridge” mixes this with the later part about the wind.",
+      "es": "Poner «bridge» lo mezcla con la parte del viento, que viene después."
+     },
+     "regla": {
+      "en": "The sentence gives you “near the station”. Listen for those words and take the noun just before them.",
+      "es": "La frase te da «near the station». Espera a oír esas palabras y coge el nombre que va justo antes."
+     },
+     "correcto": {
+      "en": "“the big roundabout near the station”.",
+      "es": "«the big roundabout near the station»."
+     }
+    }
    },
    {
     "n": 15,
@@ -1047,7 +1674,21 @@
     "correctas": [
      "wind"
     ],
-    "explicacion": "«Rain… doesn’t bother me much… What I find really tiring is the wind». La lluvia es el distractor."
+    "explicacion": "“Many people believe … but …” and then “What I find really tiring is …” gives his own view. “What I find really tiring is the wind, especially on the bridge”.",
+    "explica": {
+     "error": {
+      "en": "“Rain” is what many people believe is the main problem. He says it does not bother him much.",
+      "es": "«Rain» es lo que la gente cree que es el problema principal. Él dice que no le molesta mucho."
+     },
+     "regla": {
+      "en": "“Many people believe … but …” and then “What I find really tiring is …” gives his own view.",
+      "es": "«Many people believe … but …» y después «What I find really tiring is …» da su propia opinión."
+     },
+     "correcto": {
+      "en": "“What I find really tiring is the wind, especially on the bridge”.",
+      "es": "«What I find really tiring is the wind, especially on the bridge»."
+     }
+    }
    },
    {
     "n": 16,
@@ -1058,7 +1699,21 @@
      "showers",
      "shower room"
     ],
-    "explicacion": "Hay aparcamiento para bicis, pero «what I appreciate most is the shower»."
+    "explicacion": "“which is useful, but what I appreciate most is …”: the answer comes after “most”. “what I appreciate most is the shower”.",
+    "explica": {
+     "error": {
+      "en": "The bike “racks” are described as useful, but they are not what he values most.",
+      "es": "Los «racks» para las bicis son útiles, pero no es lo que más valora."
+     },
+     "regla": {
+      "en": "“which is useful, but what I appreciate most is …”: the answer comes after “most”.",
+      "es": "«which is useful, but what I appreciate most is …»: la respuesta viene después de «most»."
+     },
+     "correcto": {
+      "en": "“what I appreciate most is the shower”.",
+      "es": "«what I appreciate most is the shower»."
+     }
+    }
    },
    {
     "n": 17,
@@ -1071,7 +1726,21 @@
      "400",
      "four hundred"
     ],
-    "explicacion": "«I save about four hundred pounds a year, once I take away the cost of repairs»."
+    "explicacion": "Check numbers on the second listening. The amount comes with “a year”, the same words as in the sentence. “I save about four hundred pounds a year”. You can write £400 or four hundred pounds.",
+    "explica": {
+     "error": {
+      "en": "A common slip is hearing “four thousand” instead of “four hundred”.",
+      "es": "Un despiste frecuente es oír «four thousand» en vez de «four hundred»."
+     },
+     "regla": {
+      "en": "Check numbers on the second listening. The amount comes with “a year”, the same words as in the sentence.",
+      "es": "Las cifras se comprueban en la segunda escucha. La cantidad va con «a year», las mismas palabras de la frase."
+     },
+     "correcto": {
+      "en": "“I save about four hundred pounds a year”. You can write £400 or four hundred pounds.",
+      "es": "«I save about four hundred pounds a year». Puedes escribir £400 o four hundred pounds."
+     }
+    }
    },
    {
     "n": 18,
@@ -1081,7 +1750,21 @@
      "Sunday",
      "a Sunday"
     ],
-    "explicacion": "«Try your route on a Sunday first. The roads are quiet»."
+    "explicacion": "After “on a” you need a day. Listen for “my advice is to …”. “try your route on a Sunday first”, because the roads are quiet.",
+    "explica": {
+     "error": {
+      "en": "“Weekend” or “quiet day” is too general. He names one day.",
+      "es": "«Weekend» o «quiet day» es demasiado general. Él dice un día concreto."
+     },
+     "regla": {
+      "en": "After “on a” you need a day. Listen for “my advice is to …”.",
+      "es": "Después de «on a» hace falta un día. Atento a «my advice is to …»."
+     },
+     "correcto": {
+      "en": "“try your route on a Sunday first”, because the roads are quiet.",
+      "es": "«try your route on a Sunday first», porque hay poco tráfico."
+     }
+    }
    }
   ],
   "examenNumero": 1
@@ -1494,7 +2177,28 @@
      "the service from the staff"
     ],
     "correcta": 0,
-    "explicacion": "Esperaba una habitación pequeña, pero era grande; la comida y el personal eran buenos (B y C son cosas que menciona de pasada). Lo que recordará es estar despierto viendo el haz de luz y oyendo el mar: «I would not have missed it» (A)."
+    "explicacion": "Listen for the words that mark the favourite thing: “What I will remember, though, is …”. “Though” tells you the important part is coming. A: lying awake, watching the beam and listening to the sea. “I would not have missed it for anything.”",
+    "explica": {
+     "regla": {
+      "en": "Listen for the words that mark the favourite thing: “What I will remember, though, is …”. “Though” tells you the important part is coming.",
+      "es": "Fíjate en las palabras que marcan lo preferido: «What I will remember, though, is …». «Though» avisa de que ahora viene lo importante."
+     },
+     "correcto": {
+      "en": "A: lying awake, watching the beam and listening to the sea. “I would not have missed it for anything.”",
+      "es": "A: estar despierto mirando el haz de luz y oyendo el mar. «I would not have missed it for anything»."
+     },
+     "porOpcion": [
+      null,
+      {
+       "en": "The room was bigger than his flat, but he mentions it only as a surprise.",
+       "es": "La habitación era más grande que su piso, pero solo lo cuenta como una sorpresa."
+      },
+      {
+       "en": "He says “the staff were lovely” before “though”, so it is not what he liked best.",
+       "es": "Dice «the staff were lovely» antes de «though», así que no es lo que más le gustó."
+      }
+     ]
+    }
    },
    {
     "n": 2,
@@ -1506,7 +2210,28 @@
      "to complain about the caterers"
     ],
     "correcta": 1,
-    "explicacion": "Dice «I wondered whether we could move the meeting to three o'clock instead» (B). No cancela la reunión (A) y solo informa del problema del catering, sin quejarse (C)."
+    "explicacion": "The reason for a call often comes after “So I wondered whether …”. B: “I wondered whether we could move the meeting to three o'clock instead.”",
+    "explica": {
+     "regla": {
+      "en": "The reason for a call often comes after “So I wondered whether …”.",
+      "es": "El motivo de una llamada suele venir después de «So I wondered whether …»."
+     },
+     "correcto": {
+      "en": "B: “I wondered whether we could move the meeting to three o'clock instead.”",
+      "es": "B: «I wondered whether we could move the meeting to three o'clock instead»."
+     },
+     "porOpcion": [
+      {
+       "en": "He wants to move the meeting to another time, not cancel it.",
+       "es": "Quiere cambiar la reunión de hora, no cancelarla."
+      },
+      null,
+      {
+       "en": "He explains the problem with the caterers, but he is not complaining to Priya about them.",
+       "es": "Explica el problema con la empresa de comida, pero no se está quejando de ella a Priya."
+      }
+     ]
+    }
    },
    {
     "n": 3,
@@ -1518,7 +2243,28 @@
      "It has become a habit she would miss."
     ],
     "correcta": 2,
-    "explicacion": "Empezó por consejo del médico (A no) y dice «I still do not love the early mornings» (B no). Al final: «now I would feel strange if I did not go» (C)."
+    "explicacion": "“I would feel strange if I did not go” is another way of saying that she would miss it. C: running has become part of her routine.",
+    "explica": {
+     "regla": {
+      "en": "“I would feel strange if I did not go” is another way of saying that she would miss it.",
+      "es": "«I would feel strange if I did not go» es otra forma de decir que lo echaría de menos."
+     },
+     "correcto": {
+      "en": "C: running has become part of her routine.",
+      "es": "C: correr se ha convertido en parte de su rutina."
+     },
+     "porOpcion": [
+      {
+       "en": "She says “I did not choose it”: her doctor suggested more exercise.",
+       "es": "Dice «I did not choose it»: fue el médico quien le recomendó más ejercicio."
+      },
+      {
+       "en": "“I still do not love the early mornings” says the opposite.",
+       "es": "«I still do not love the early mornings» dice lo contrario."
+      },
+      null
+     ]
+    }
    },
    {
     "n": 4,
@@ -1530,7 +2276,28 @@
      "He does not have enough time to finish it."
     ],
     "correcta": 1,
-    "explicacion": "Ya tiene la investigación hecha (A no). Su problema es que la conclusión suena a repetir la introducción (B). Menciona la fecha límite, pero no dice que le falte tiempo para terminarlo (C no)."
+    "explicacion": "Listen for “but” after the good news: “I've got all the research done, but the conclusion keeps defeating me.” B: “it sounds as if I'm just repeating the introduction”.",
+    "explica": {
+     "regla": {
+      "en": "Listen for “but” after the good news: “I've got all the research done, but the conclusion keeps defeating me.”",
+      "es": "Atento al «but» después de la buena noticia: «I've got all the research done, but the conclusion keeps defeating me»."
+     },
+     "correcto": {
+      "en": "B: “it sounds as if I'm just repeating the introduction”.",
+      "es": "B: «it sounds as if I'm just repeating the introduction»."
+     },
+     "porOpcion": [
+      {
+       "en": "He says “I've got all the research done”.",
+       "es": "Dice «I've got all the research done»."
+      },
+      null,
+      {
+       "en": "The deadline is tomorrow, but he plans to finish tonight. Time is not the problem he describes.",
+       "es": "La entrega es mañana, pero piensa terminarlo esta noche. El tiempo no es el problema que cuenta."
+      }
+     ]
+    }
    },
    {
     "n": 5,
@@ -1542,7 +2309,28 @@
      "It is a good way to begin learning."
     ],
     "correcta": 2,
-    "explicacion": "Esperaba un «gimmick» pero cambió de opinión (A no). Dice «Will it make me fluent? No chance» (B no). Concluye que para empezar es mejor que cualquier libro de texto (C)."
+    "explicacion": "An opinion can change during the extract. The last view is the one that counts: “But as a way of getting started, it's better than any textbook”. C: it is a good way to begin learning.",
+    "explica": {
+     "regla": {
+      "en": "An opinion can change during the extract. The last view is the one that counts: “But as a way of getting started, it's better than any textbook”.",
+      "es": "Una opinión puede cambiar durante el audio. Cuenta la última: «But as a way of getting started, it's better than any textbook»."
+     },
+     "correcto": {
+      "en": "C: it is a good way to begin learning.",
+      "es": "C: es una buena forma de empezar a aprender."
+     },
+     "porOpcion": [
+      {
+       "en": "He expected a gimmick, but after three months he can order a meal in Portuguese.",
+       "es": "Esperaba un juguete sin más, pero a los tres meses ya sabe pedir una comida en portugués."
+      },
+      {
+       "en": "“Will it make me fluent? No chance.”",
+       "es": "«Will it make me fluent? No chance»."
+      },
+      null
+     ]
+    }
    },
    {
     "n": 6,
@@ -1554,7 +2342,28 @@
      "to warn her about building work"
     ],
     "correcta": 2,
-    "explicacion": "«I wanted to warn you before it starts. The builders are coming on Monday» (C). No se queja (A) y no pide ayuda; al contrario, le ofrece su cuarto del jardín (B no)."
+    "explicacion": "The purpose is often in the first lines: “I wanted to warn you before it starts.” C: the builders are coming on Monday to do the roof.",
+    "explica": {
+     "regla": {
+      "en": "The purpose is often in the first lines: “I wanted to warn you before it starts.”",
+      "es": "El propósito suele estar en las primeras frases: «I wanted to warn you before it starts»."
+     },
+     "correcto": {
+      "en": "C: the builders are coming on Monday to do the roof.",
+      "es": "C: los albañiles vienen el lunes a arreglar el tejado."
+     },
+     "porOpcion": [
+      {
+       "en": "He is the one who will cause the noise, so he is not complaining about it.",
+       "es": "Es él quien va a hacer el ruido, así que no se queja de él."
+      },
+      {
+       "en": "He offers help (the garden room). He does not ask for it.",
+       "es": "Ofrece ayuda (la habitación del jardín). No la pide."
+      },
+      null
+     ]
+    }
    },
    {
     "n": 7,
@@ -1566,7 +2375,28 @@
      "remembering the route"
     ],
     "correcta": 0,
-    "explicacion": "Dice que el tráfico no es lo más difícil (B no) y que podría hacer la ruta con los ojos cerrados (C no). Lo que le afecta es que el horario no deje tiempo para un descanso (A)."
+    "explicacion": "“If I'm honest, what gets to me is …” introduces the real difficulty. “Gets to me” means bothers me. A: “the timetable doesn't leave time for a proper break”.",
+    "explica": {
+     "regla": {
+      "en": "“If I'm honest, what gets to me is …” introduces the real difficulty. “Gets to me” means bothers me.",
+      "es": "«If I'm honest, what gets to me is …» presenta la dificultad de verdad. «Gets to me» significa que me afecta."
+     },
+     "correcto": {
+      "en": "A: “the timetable doesn't leave time for a proper break”.",
+      "es": "A: «the timetable doesn't leave time for a proper break»."
+     },
+     "porOpcion": [
+      null,
+      {
+       "en": "He says people assume it is the traffic, and then adds “It isn't.”",
+       "es": "Dice que la gente supone que es el tráfico y añade «It isn't»."
+      },
+      {
+       "en": "He could do the route “with my eyes shut”.",
+       "es": "Podría hacer la ruta «with my eyes shut»."
+      }
+     ]
+    }
    },
    {
     "n": 8,
@@ -1578,7 +2408,28 @@
      "She would like to see it again."
     ],
     "correcta": 1,
-    "explicacion": "Elogia la interpretación (A no) y dice que la historia saltaba en el tiempo y no sabía quién había hecho qué (B). Quien quiere volver a verla es él; ella solo bromea «Maybe, with a notebook» (C no)."
+    "explicacion": "After the praise, “But” brings the problem: “the story kept jumping about in time”. B: “by the end I wasn't sure who had done what”.",
+    "explica": {
+     "regla": {
+      "en": "After the praise, “But” brings the problem: “the story kept jumping about in time”.",
+      "es": "Después de los elogios, «But» trae el problema: «the story kept jumping about in time»."
+     },
+     "correcto": {
+      "en": "B: “by the end I wasn't sure who had done what”.",
+      "es": "B: «by the end I wasn't sure who had done what»."
+     },
+     "porOpcion": [
+      {
+       "en": "She says “The acting was brilliant”.",
+       "es": "Ella dice «The acting was brilliant»."
+      },
+      null,
+      {
+       "en": "It is the man who would “happily see it again”. She only says “Maybe, with a notebook.”",
+       "es": "Es el hombre quien «happily see it again». Ella solo dice «Maybe, with a notebook»."
+      }
+     ]
+    }
    }
   ],
   "examenNumero": 1
@@ -1775,7 +2626,28 @@
      "She was unexpectedly drawn to one particular dog."
     ],
     "correcta": 2,
-    "explicacion": "Siempre pensó comprar un cachorro; fue al centro solo para acompañar a su amiga y volvió tres veces por Biscuit: «I can't really explain it» (C). A no: «never planned to». B no: la amiga solo la llevó de compañía."
+    "explicacion": "“I went back three times that week. I can't really explain it” shows an attraction she did not expect. C: she only went to keep a friend company, and Biscuit caught her attention.",
+    "explica": {
+     "regla": {
+      "en": "“I went back three times that week. I can't really explain it” shows an attraction she did not expect.",
+      "es": "«I went back three times that week. I can't really explain it» muestra una atracción que no esperaba."
+     },
+     "correcto": {
+      "en": "C: she only went to keep a friend company, and Biscuit caught her attention.",
+      "es": "C: fue solo por acompañar a una amiga y Biscuit le llamó la atención."
+     },
+     "porOpcion": [
+      {
+       "en": "“I had never planned to”: she assumed she would buy a puppy.",
+       "es": "«I had never planned to»: daba por hecho que compraría un cachorro."
+      },
+      {
+       "en": "The friend only “dragged me along … to keep her company”. She did not persuade her to adopt.",
+       "es": "La amiga solo «dragged me along … to keep her company». No la convenció de adoptar."
+      },
+      null
+     ]
+    }
    },
    {
     "n": 25,
@@ -1787,7 +2659,28 @@
      "how much exercise the dog needs."
     ],
     "correcta": 1,
-    "explicacion": "«It's the early behaviour that catches people out… much more than the cost or the time» (B). El coste y el tiempo se mencionan como lo que preocupa menos (A y C no)."
+    "explicacion": "Listen for the same idea as the question: “That's what they are least prepared for”. B: “it's the early behaviour that catches people out”.",
+    "explica": {
+     "regla": {
+      "en": "Listen for the same idea as the question: “That's what they are least prepared for”.",
+      "es": "Espera a oír la misma idea de la pregunta: «That's what they are least prepared for»."
+     },
+     "correcto": {
+      "en": "B: “it's the early behaviour that catches people out”.",
+      "es": "B: «it's the early behaviour that catches people out»."
+     },
+     "porOpcion": [
+      {
+       "en": "Cost is named only to say that it matters less: “much more than the cost or the time involved”.",
+       "es": "El coste solo se nombra para decir que importa menos: «much more than the cost or the time involved»."
+      },
+      null,
+      {
+       "en": "Tom does not mention exercise.",
+       "es": "Tom no habla de ejercicio."
+      }
+     ]
+    }
    },
    {
     "n": 26,
@@ -1799,7 +2692,28 @@
      "taking Biscuit to a professional trainer"
     ],
     "correcta": 1,
-    "explicacion": "Tom le dijo que se sentara tranquila sin hacer nada: «It felt completely wrong… but it worked» (B). Intentar animarlo era justo lo que Tom le dijo que dejara (A no). No se menciona ningún adiestrador (C no)."
+    "explicacion": "“It felt completely wrong … but it worked”: “but” gives the result. B: Tom told her to sit quietly and do nothing, and it worked.",
+    "explica": {
+     "regla": {
+      "en": "“It felt completely wrong … but it worked”: “but” gives the result.",
+      "es": "«It felt completely wrong … but it worked»: «but» da el resultado."
+     },
+     "correcto": {
+      "en": "B: Tom told her to sit quietly and do nothing, and it worked.",
+      "es": "B: Tom le dijo que se sentara tranquila sin hacer nada, y funcionó."
+     },
+     "porOpcion": [
+      {
+       "en": "Tom told her to stop trying to cheer the dog up, the opposite of playing more.",
+       "es": "Tom le dijo que dejara de intentar animar al perro, lo contrario de jugar más."
+      },
+      null,
+      {
+       "en": "She phoned Tom. No trainer is mentioned.",
+       "es": "Llamó a Tom. No se nombra a ningún adiestrador."
+      }
+     ]
+    }
    },
    {
     "n": 27,
@@ -1811,7 +2725,28 @@
      "She expected quick results from the dog."
     ],
     "correcta": 0,
-    "explicacion": "«Priya was better than most… She listened, which not everybody does» (A). Lo de los resultados rápidos lo dice de «some people», no de ella (C no); no compara la gravedad de sus problemas (B no)."
+    "explicacion": "“Priya was better than most, actually. She listened, which not everybody does.” A: she accepted advice more readily than many owners.",
+    "explica": {
+     "regla": {
+      "en": "“Priya was better than most, actually. She listened, which not everybody does.”",
+      "es": "«Priya was better than most, actually. She listened, which not everybody does»."
+     },
+     "correcto": {
+      "en": "A: she accepted advice more readily than many owners.",
+      "es": "A: aceptó los consejos mejor que muchos dueños."
+     },
+     "porOpcion": [
+      null,
+      {
+       "en": "Asked if her case was unusual, Tom answers “Not at all”.",
+       "es": "Cuando le preguntan si su caso era raro, Tom contesta «Not at all»."
+      },
+      {
+       "en": "“Some people want a quick fix” describes other owners, in contrast with Priya.",
+       "es": "«Some people want a quick fix» describe a otros dueños, en contraste con Priya."
+      }
+     ]
+    }
    },
    {
     "n": 28,
@@ -1823,7 +2758,28 @@
      "She has become bored with the daily routine."
     ],
     "correcta": 0,
-    "explicacion": "«I've got to know people on my street, which I never expected» (A). Las vacaciones son «a headache», no ha dejado de ir (B no). Sale a diario por gusto, no hay aburrimiento (C no)."
+    "explicacion": "Listen for the benefit she did not expect: “I've got to know people on my street, which I never expected”. A: she goes out twice a day and has met her neighbours.",
+    "explica": {
+     "regla": {
+      "en": "Listen for the benefit she did not expect: “I've got to know people on my street, which I never expected”.",
+      "es": "Atento a la ventaja que no esperaba: «I've got to know people on my street, which I never expected»."
+     },
+     "correcto": {
+      "en": "A: she goes out twice a day and has met her neighbours.",
+      "es": "A: sale dos veces al día y ha conocido a sus vecinos."
+     },
+     "porOpcion": [
+      null,
+      {
+       "en": "“Holidays are a headache now” means they are harder to organise, not that she has stopped going.",
+       "es": "«Holidays are a headache now» significa que son más difíciles de organizar, no que haya dejado de ir."
+      },
+      {
+       "en": "She never says she is bored. She says her life has changed “completely”.",
+       "es": "Nunca dice que se aburra. Dice que su vida ha cambiado «completely»."
+      }
+     ]
+    }
    },
    {
     "n": 29,
@@ -1835,7 +2791,28 @@
      "their owners' circumstances change."
     ],
     "correcta": 2,
-    "explicacion": "«It's rarely because of the dog. Usually it's a change in the owner's circumstances» (C). Admite que pueden mejorar las preguntas, pero solo para evitar devoluciones tras una semana, no como causa habitual (B no)."
+    "explicacion": "“Usually” in the question matches “Usually it's a change in the owner's circumstances”. C: a new job, or a move to a home that does not allow pets.",
+    "explica": {
+     "regla": {
+      "en": "“Usually” in the question matches “Usually it's a change in the owner's circumstances”.",
+      "es": "El «usually» de la pregunta coincide con «Usually it's a change in the owner's circumstances»."
+     },
+     "correcto": {
+      "en": "C: a new job, or a move to a home that does not allow pets.",
+      "es": "C: un trabajo nuevo o una mudanza a una casa donde no admiten animales."
+     },
+     "porOpcion": [
+      {
+       "en": "“it's rarely because of the dog”.",
+       "es": "«it's rarely because of the dog»."
+      },
+      {
+       "en": "He says the centre could ask better questions, but that is about the few dogs returned after a week, not the usual reason.",
+       "es": "Dice que el centro podría preguntar mejor, pero se refiere a los pocos perros devueltos a la semana, no al motivo habitual."
+      },
+      null
+     ]
+    }
    },
    {
     "n": 30,
@@ -1847,7 +2824,28 @@
      "She thinks she was foolish to expect a perfect pet."
     ],
     "correcta": 1,
-    "explicacion": "«I thought I was rescuing Biscuit, but… it was the other way round. He's the reason I'm calmer» (B). Cambia de opinión sobre quién rescató a quién (A no). Aconseja no buscar la mascota perfecta, pero no dice que ella fuera tonta (C no)."
+    "explicacion": "“I thought I was rescuing Biscuit, but if anything it was the other way round.” B: he is the reason she is calmer and less lonely.",
+    "explica": {
+     "regla": {
+      "en": "“I thought I was rescuing Biscuit, but if anything it was the other way round.”",
+      "es": "«I thought I was rescuing Biscuit, but if anything it was the other way round»."
+     },
+     "correcto": {
+      "en": "B: he is the reason she is calmer and less lonely.",
+      "es": "B: gracias a él está más tranquila y menos sola."
+     },
+     "porOpcion": [
+      {
+       "en": "She says the rescuing went the other way, so she does not present herself as the one who did good.",
+       "es": "Dice que el rescate fue al revés, así que no se presenta como la que hizo el bien."
+      },
+      null,
+      {
+       "en": "She tells others not to expect a perfect pet, but she does not say she was foolish.",
+       "es": "Aconseja a otros no esperar una mascota perfecta, pero no dice que ella fuera tonta."
+      }
+     ]
+    }
    }
   ],
   "examenNumero": 1
@@ -2072,35 +3070,105 @@
     "tipo": "emparejar",
     "pregunta": "Speaker 1",
     "correcta": 1,
-    "explicacion": "Sus alumnos antes querían irse a la ciudad y ahora quieren montar un negocio allí: los jóvenes se quedan (B)."
+    "explicacion": "Listen for the change: before, students “talked about moving to the city”; now one would “rather start a business in the town”. B: young people are choosing to stay in the town.",
+    "explica": {
+     "error": {
+      "en": "D (proud of traditions) is tempting because she sounds pleased, but she talks about her students' plans, not about traditions.",
+      "es": "La D (orgullo por las tradiciones) tienta porque se la oye contenta, pero habla de los planes de sus alumnos, no de tradiciones."
+     },
+     "regla": {
+      "en": "Listen for the change: before, students “talked about moving to the city”; now one would “rather start a business in the town”.",
+      "es": "Fíjate en el cambio: antes los alumnos «talked about moving to the city»; ahora una prefiere «start a business in the town»."
+     },
+     "correcto": {
+      "en": "B: young people are choosing to stay in the town.",
+      "es": "B: los jóvenes están eligiendo quedarse en el pueblo."
+     }
+    }
    },
    {
     "n": 20,
     "tipo": "emparejar",
     "pregunta": "Speaker 2",
     "correcta": 4,
-    "explicacion": "Alquilan su habitación libre en la semana del festival y eso paga la calefacción y el tejado: ingresos extra para las familias (E)."
+    "explicacion": "The money words give the answer: “It pays for our heating … it even covered a new roof … a lot of our neighbours do the same”. E: local families earn extra money from visitors.",
+    "explica": {
+     "error": {
+      "en": "A (shops open all year) is wrong: he talks about one week and about his own home, not about shops.",
+      "es": "La A (tiendas abiertas todo el año) no vale: habla de una semana y de su propia casa, no de tiendas."
+     },
+     "regla": {
+      "en": "The money words give the answer: “It pays for our heating … it even covered a new roof … a lot of our neighbours do the same”.",
+      "es": "Las palabras de dinero dan la respuesta: «It pays for our heating … it even covered a new roof … a lot of our neighbours do the same»."
+     },
+     "correcto": {
+      "en": "E: local families earn extra money from visitors.",
+      "es": "E: las familias del pueblo ganan un dinero extra con los visitantes."
+     }
+    }
    },
    {
     "n": 21,
     "tipo": "emparejar",
     "pregunta": "Speaker 3",
     "correcta": 2,
-    "explicacion": "Carretera cortada, aparcamientos llenos, atascos: moverse en coche es difícil (C). Menciona el ambiente, pero no habla de ruido ni de masificación como efecto principal."
+    "explicacion": "He is a bus driver: “The main road is closed … I spend hours stuck behind coaches … People … just want to get to work”. C: getting around by car has become much harder.",
+    "explica": {
+     "error": {
+      "en": "F (noisy and crowded) is the trap. He mentions coaches and full car parks, but his point is traffic, and he says he enjoys the atmosphere.",
+      "es": "La F (ruido y gente) es la trampa. Nombra autocares y aparcamientos llenos, pero habla del tráfico, y dice que el ambiente le gusta."
+     },
+     "regla": {
+      "en": "He is a bus driver: “The main road is closed … I spend hours stuck behind coaches … People … just want to get to work”.",
+      "es": "Es conductor de autobús: «The main road is closed … I spend hours stuck behind coaches … People … just want to get to work»."
+     },
+     "correcto": {
+      "en": "C: getting around by car has become much harder.",
+      "es": "C: moverse en coche se ha vuelto mucho más difícil."
+     }
+    }
    },
    {
     "n": 22,
     "tipo": "emparejar",
     "pregunta": "Speaker 4",
     "correcta": 6,
-    "explicacion": "Con los beneficios se reformó el viejo cine abandonado: un edificio recuperado (G)."
+    "explicacion": "“the old cinema … broken glass and pigeons … There's a new roof, a proper stage”. G: an old building has been brought back to life.",
+    "explica": {
+     "error": {
+      "en": "E can attract because he says “profits”, but the money went into a building, not to families.",
+      "es": "La E puede atraer porque dice «profits», pero el dinero fue a un edificio, no a las familias."
+     },
+     "regla": {
+      "en": "“the old cinema … broken glass and pigeons … There's a new roof, a proper stage”.",
+      "es": "«the old cinema … broken glass and pigeons … There's a new roof, a proper stage»."
+     },
+     "correcto": {
+      "en": "G: an old building has been brought back to life.",
+      "es": "G: un edificio antiguo ha vuelto a la vida."
+     }
+    }
    },
    {
     "n": 23,
     "tipo": "emparejar",
     "pregunta": "Speaker 5",
     "correcta": 3,
-    "explicacion": "Las danzas tradicionales se enseñan de nuevo y siente orgullo de su lugar de origen (D)."
+    "explicacion": "The feeling is said directly: “I felt really proud of where I come from”, after the old dances were taught again. D: residents feel proud of their local traditions.",
+    "explica": {
+     "error": {
+      "en": "H (visitors respect local customs) mentions customs, but she talks about local people teaching the dances and about her own feelings.",
+      "es": "La H (los visitantes respetan las costumbres) habla de costumbres, pero ella cuenta que la gente del pueblo enseñó los bailes y lo que sintió."
+     },
+     "regla": {
+      "en": "The feeling is said directly: “I felt really proud of where I come from”, after the old dances were taught again.",
+      "es": "El sentimiento se dice tal cual: «I felt really proud of where I come from», después de que se volvieran a enseñar los bailes."
+     },
+     "correcto": {
+      "en": "D: residents feel proud of their local traditions.",
+      "es": "D: los vecinos se sienten orgullosos de sus tradiciones."
+     }
+    }
    }
   ],
   "examenNumero": 1
@@ -2259,42 +3327,126 @@
     "tipo": "emparejar",
     "pregunta": "Gap 31",
     "correcta": 1,
-    "explicacion": "«My friends were right to be doubtful» responde a que los amigos le daban una semana. «The alarm clock» enlaza con el siguiente párrafo, que describe el trabajo antes del amanecer («before sunrise»). El párrafo C sobra: habla de voluntarios que se van, pero no enlaza con el resto."
+    "explicacion": "A missing paragraph must connect with the lines before and after it. Before the gap: “My friends … gave me a week”. B: “My friends were right to be doubtful” picks up the friends, and the early alarm leads to “before sunrise” in the next paragraph.",
+    "explica": {
+     "error": {
+      "en": "C looks possible because it is about not enjoying the work, but it names Dimitra, who has not been introduced yet.",
+      "es": "La C parece posible porque habla de no disfrutar del trabajo, pero nombra a Dimitra, que todavía no ha sido presentada."
+     },
+     "regla": {
+      "en": "A missing paragraph must connect with the lines before and after it. Before the gap: “My friends … gave me a week”.",
+      "es": "El párrafo que falta tiene que enlazar con lo de antes y lo de después. Antes del hueco: «My friends … gave me a week»."
+     },
+     "correcto": {
+      "en": "B: “My friends were right to be doubtful” picks up the friends, and the early alarm leads to “before sunrise” in the next paragraph.",
+      "es": "B: «My friends were right to be doubtful» recoge a los amigos, y el despertador enlaza con «before sunrise» en el párrafo siguiente."
+     }
+    }
    },
    {
     "n": 32,
     "tipo": "emparejar",
     "pregunta": "Gap 32",
     "correcta": 4,
-    "explicacion": "«That was easier said than done» se refiere a seguir el rastro hasta el nido. Los falsos nidos son el problema, y «a remedy for this» en el párrafo siguiente es la solución de Dimitra."
+    "explicacion": "Follow the reference words. “That was easier said than done” points back to a task; “this” after the gap points back to a problem. E: “That” is following each trail to the nest. The problem is false nests, and Dimitra's remedy is the thin rod.",
+    "explica": {
+     "error": {
+      "en": "Many choose C because it describes difficulties, but the next paragraph begins “Dimitra … had a remedy for this”, and there is no remedy for volunteers leaving.",
+      "es": "Muchos eligen la C porque habla de dificultades, pero el párrafo siguiente empieza «Dimitra … had a remedy for this», y no hay remedio para que los voluntarios se vayan."
+     },
+     "regla": {
+      "en": "Follow the reference words. “That was easier said than done” points back to a task; “this” after the gap points back to a problem.",
+      "es": "Sigue las palabras que remiten a otra cosa. «That was easier said than done» apunta a una tarea; «this», después del hueco, apunta a un problema."
+     },
+     "correcto": {
+      "en": "E: “That” is following each trail to the nest. The problem is false nests, and Dimitra's remedy is the thin rod.",
+      "es": "E: «That» es seguir cada rastro hasta el nido. El problema son los nidos falsos y el remedio de Dimitra es la varilla."
+     }
+    }
    },
    {
     "n": 33,
     "tipo": "emparejar",
     "pregunta": "Gap 33",
     "correcta": 6,
-    "explicacion": "«Even that» retoma la alegría de notar la diferencia en la arena. El mensaje de medianoche presenta a la tortuga, y «she dug, laid…» del párrafo siguiente continúa esa escena."
+    "explicacion": "After the gap: “We sat thirty metres away … while she dug”. “She” needs a turtle that appears in the missing paragraph. G: “Even that” is her delight at finding a nest, and the turtle nesting below the harbour wall is the “she” of the next paragraph.",
+    "explica": {
+     "error": {
+      "en": "A is tempting because it mentions eggs, but “those eggs” needs eggs that have already been laid, and that happens after this gap.",
+      "es": "La A tienta porque habla de huevos, pero «those eggs» necesita huevos ya puestos, y eso pasa después de este hueco."
+     },
+     "regla": {
+      "en": "After the gap: “We sat thirty metres away … while she dug”. “She” needs a turtle that appears in the missing paragraph.",
+      "es": "Después del hueco: «We sat thirty metres away … while she dug». «She» necesita una tortuga que aparezca en el párrafo que falta."
+     },
+     "correcto": {
+      "en": "G: “Even that” is her delight at finding a nest, and the turtle nesting below the harbour wall is the “she” of the next paragraph.",
+      "es": "G: «Even that» es su alegría al encontrar un nido, y la tortuga que anida bajo el muro del puerto es el «she» del párrafo siguiente."
+     }
+    }
    },
    {
     "n": 34,
     "tipo": "emparejar",
     "pregunta": "Gap 34",
     "correcta": 0,
-    "explicacion": "«Those eggs» se refiere a los huevos de la tortuga anterior. «The ones who arrive in August» del párrafo siguiente contrasta con los voluntarios de julio que se van antes de la eclosión."
+    "explicacion": "After the gap: “The ones who arrive in August, however”. “The ones” must be volunteers named in the missing paragraph. A: “those eggs” are the ones just laid, and “volunteers who come in July” contrasts with “the ones who arrive in August”.",
+    "explica": {
+     "error": {
+      "en": "D talks about hatchlings too, but “These lights” needs lights mentioned just before, and the last thing mentioned here is the turtle.",
+      "es": "La D también habla de crías, pero «These lights» necesita unas luces nombradas justo antes, y aquí lo último que se nombra es la tortuga."
+     },
+     "regla": {
+      "en": "After the gap: “The ones who arrive in August, however”. “The ones” must be volunteers named in the missing paragraph.",
+      "es": "Después del hueco: «The ones who arrive in August, however». «The ones» tienen que ser voluntarios nombrados en el párrafo que falta."
+     },
+     "correcto": {
+      "en": "A: “those eggs” are the ones just laid, and “volunteers who come in July” contrasts with “the ones who arrive in August”.",
+      "es": "A: «those eggs» son los recién puestos, y «volunteers who come in July» contrasta con «the ones who arrive in August»."
+     }
+    }
    },
    {
     "n": 35,
     "tipo": "emparejar",
     "pregunta": "Gap 35",
     "correcta": 3,
-    "explicacion": "«These lights» retoma las luces de los hoteles del párrafo anterior. El siguiente párrafo («six of the eight hotels have agreed») es la consecuencia de convencer a los dueños."
+    "explicacion": "“These lights” points back to “the bright lights of the nearby hotels” at the end of the paragraph before. D: it explains the problem of the hotel lights and the request to switch them off, which the hotels then “agreed” to.",
+    "explica": {
+     "error": {
+      "en": "C does not fit: after the gap, “six of the eight hotels have agreed” needs something the hotels were asked to do.",
+      "es": "La C no encaja: después del hueco, «six of the eight hotels have agreed» necesita algo que se les haya pedido a los hoteles."
+     },
+     "regla": {
+      "en": "“These lights” points back to “the bright lights of the nearby hotels” at the end of the paragraph before.",
+      "es": "«These lights» remite a «the bright lights of the nearby hotels», al final del párrafo anterior."
+     },
+     "correcto": {
+      "en": "D: it explains the problem of the hotel lights and the request to switch them off, which the hotels then “agreed” to.",
+      "es": "D: explica el problema de las luces de los hoteles y la petición de apagarlas, que luego los hoteles «agreed»."
+     }
+    }
    },
    {
     "n": 36,
     "tipo": "emparejar",
     "pregunta": "Gap 36",
     "correcta": 5,
-    "explicacion": "«As for my friends» cierra el artículo volviendo a la apuesta del primer párrafo. Además, «the hatchlings I missed» recoge lo dicho en el hueco 34."
+    "explicacion": "The last paragraph often returns to the beginning. The article began with “My friends … gave me a week”. F: “As for my friends, they are still waiting for me to give up” answers the first paragraph and closes the story.",
+    "explica": {
+     "error": {
+      "en": "C, the extra paragraph, is sometimes put here, but an article like this does not end with a new complaint.",
+      "es": "A veces se pone aquí la C, el párrafo que sobra, pero un artículo así no termina con una queja nueva."
+     },
+     "regla": {
+      "en": "The last paragraph often returns to the beginning. The article began with “My friends … gave me a week”.",
+      "es": "El último párrafo suele volver al principio. El artículo empezaba con «My friends … gave me a week»."
+     },
+     "correcto": {
+      "en": "F: “As for my friends, they are still waiting for me to give up” answers the first paragraph and closes the story.",
+      "es": "F: «As for my friends, they are still waiting for me to give up» responde al primer párrafo y cierra la historia."
+     }
+    }
    }
   ],
   "examenNumero": 1

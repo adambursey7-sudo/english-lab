@@ -1,0 +1,39 @@
+BANCO DE 40 DE ENGLISH LAB · SESIONES EN PARALELO
+Para terminar antes, el trabajo está repartido en 5 sesiones. Cada una tiene su propia carpeta, así que no se pisan.
+
+LA SESIÓN PRINCIPAL (la que ya tienes abierta)
+Hace los exámenes nuevos con el generador, revisa cada uno, termina el B2 y junta lo que hagan las demás.
+
+LAS 4 SESIONES NUEVAS
+Para cada una: en VS Code, abre la carpeta que se indica (Archivo > Abrir carpeta), abre Claude Code ahí y pega
+la línea tal cual.
+
+1) Revisión de los 14 exámenes de C1
+   Carpeta:  C:\dev\english-lab-t-b40-c1
+   Pegar:    /loop Sigue docs\loop-banco-40\sesiones\revision-c1.txt
+
+2) Revisión de las 14 PAU y los 2 B1
+   Carpeta:  C:\dev\english-lab-t-b40-pau
+   Pegar:    /loop Sigue docs\loop-banco-40\sesiones\revision-pau-b1.txt
+
+3) Corrección perfecta, explicación en tres partes con «Traducir» y diccionario
+   Carpeta:  C:\dev\english-lab-t-b40-correccion
+   Pegar:    /loop Sigue docs\loop-banco-40\sesiones\app-correccion.txt
+
+4) Registro de intentos, parte de profesor, notificaciones y correo
+   Carpeta:  C:\dev\english-lab-t-b40-profesor
+   Pegar:    /loop Sigue docs\loop-banco-40\sesiones\app-profesor.txt
+
+SI EL PORTÁTIL VA JUSTO
+Abre primero la 1 y la 2. Cuando veas que va bien, abre la 3 y la 4. Cinco sesiones a la vez gastan el cupo de
+Claude mucho más deprisa: si alguna se queda sin cupo, para sola y sigue cuando vuelva.
+
+CÓMO SABER CÓMO VA CADA UNA
+Cada sesión apunta su avance en un archivo de texto dentro de su carpeta:
+   docs\loop-banco-40\sesiones\estado-revision-c1.txt
+   docs\loop-banco-40\sesiones\estado-revision-pau-b1.txt
+   docs\loop-banco-40\sesiones\estado-app-correccion.txt
+   docs\loop-banco-40\sesiones\estado-app-profesor.txt
+La sesión principal lo junta todo en la página de bocetos: https://claude.ai/artifact/XuVPhxWCk4inFX75GfJgaf
+
+NINGUNA SESIÓN SUBE NI PUBLICA NADA. Todo se queda en tu PC hasta que tú digas que se publique.

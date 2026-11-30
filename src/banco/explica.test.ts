@@ -1,0 +1,39 @@
+import { describe, expect, it } from 'vitest';
+import { BANCO } from './index';
+import { TIPOS_EVALUABLES, type Bilingue, type Item } from './tipos';
+
+// Explicación en tres partes y dos lenguas (decisión de Adam, 30/11/2026). Mientras se convierten los ejercicios
+// antiguos, solo se comprueba la forma de las que ya existen; los exámenes de EXIGIDOS tienen que tenerlas todas.
+// Al cerrar el loop «Banco de 40», EXIGIDOS pasa a ser todo el banco de C1, B2, B1 y PAU.
+const EXIGIDOS: [string, number][] = [['b2', 1]];
+
+function esBilingue(b: Bilingue | null | undefined): boolean {
+  return !!b && typeof b.en === 'string' && typeof b.es === 'string' && b.en.trim().length >= 12 && b.es.trim().length >= 12 && b.en.trim() !== b.es.trim();
+}
+
+function problemas(id: string, i: Item): string[] {
+  const x = i.explica;
+  if (!x) return [];
+  const f: string[] = [];
+  if (!esBilingue(x.regla)) f.push(`${id} #${i.n}: regla`);
+  if (!esBilingue(x.correcto)) f.push(`${id} #${i.n}: correcto`);
+  if (i.tipo === 'opciones') {
+    if (!x.porOpcion || x.porOpcion.length !== i.opciones.length) f.push(`${id} #${i.n}: porOpcion necesita una entrada por opción`);
+    else x.porOpcion.forEach((b, k) => {
+      if (k === i.correcta ? b !== null : !esBilingue(b)) f.push(`${id} #${i.n}: porOpcion[${k}]`);
+    });
+  } else if (!esBilingue(x.error)) f.push(`${id} #${i.n}: error`);
+  return f;
+}
+
+describe('explicaciones en tres partes', () => {
+  it('las que existen tienen la forma correcta, en inglés y en español', () => {
+    expect(BANCO.flatMap((e) => e.items.flatMap((i) => problemas(e.id, i)))).toEqual([]);
+  });
+
+  it.each(EXIGIDOS)('el examen %s %i las tiene en todas las preguntas que se corrigen solas', (examen, numero) => {
+    const sin = BANCO.filter((e) => e.examen === examen && e.examenNumero === numero)
+      .flatMap((e) => e.items.filter((i) => TIPOS_EVALUABLES.has(i.tipo) && !i.explica).map((i) => `${e.id} #${i.n}`));
+    expect(sin).toEqual([]);
+  });
+});

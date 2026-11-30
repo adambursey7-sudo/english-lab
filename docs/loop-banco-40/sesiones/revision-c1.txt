@@ -1,0 +1,42 @@
+SESIÓN «REVISIÓN C1» · loop «Banco de 40» de English Lab
+Carpeta de esta sesión: C:\dev\english-lab-t-b40-c1 (rama loop/b40-c1). Solo se trabaja aquí.
+
+ANTES DE EMPEZAR (primera vuelta)
+- Leer docs\loop-banco-40.txt (decisiones de Adam y reglas; valen todas) y docs\loop-banco-40\como-revisar.txt
+  (la receta, paso a paso). Mirar la ficha de ejemplo docs\loop-banco-40\revision\b2-1.txt.
+- npm install y npm test (tiene que salir todo en verde antes de tocar nada).
+- Crear docs\loop-banco-40\sesiones\estado-revision-c1.txt con la lista de los 14 exámenes y su estado.
+
+ENCARGO
+Revisar uno a uno los 14 exámenes de C1 que ya existen y dejar cada uno «Listo»:
+- C1 4 a 14: src\banco\generados\examen-c1-<n>.json
+- C1 1 a 3 (hechos a mano): src\banco\c1\*.ts (el 1 en use-of-english.ts, reading.ts, writing.ts, listening.ts,
+  speaking.ts; el 2 y el 3 en reading-use-2.ts, listening-2.ts, etc.)
+Orden: primero los que la auditoría marcó con respuestas repetidas en la clave (4, 5, 8, 11 y 14), luego 6, 7, 9,
+10, 12 y 13, y al final 1, 2 y 3.
+Cada examen: resolver a ciegas, arreglar errores, explicaciones en tres partes y dos lenguas en TODAS las
+preguntas que se corrigen solas, Writing y Speaking revisados, audios regrabados si cambia un guion, ficha escrita.
+Un C1 es largo: como mucho 2 exámenes por vuelta, y dentro de cada uno ir papel por papel.
+Los ejercicios sueltos sin número de examen (ids que empiezan por gen-c1-) no entran en este encargo.
+
+LO QUE PUEDE TOCAR ESTA SESIÓN
+- Los archivos de exámenes de C1 de arriba y sus audios (public\audio\c1-*.mp3).
+- docs\loop-banco-40\revision\c1-<n>.txt (una ficha por examen) y su propio estado-revision-c1.txt.
+- Sus archivos de trabajo en salida\ (no se guardan en git).
+- Cuando un examen quede con todas sus explicaciones, añadirlo a la lista EXIGIDOS de src\banco\explica.test.ts.
+LO QUE NO PUEDE TOCAR
+- Nada de la app (src\motor, src\pantallas, src\componentes, servidor), ni los scripts comunes, ni exámenes de
+  otro tipo, ni docs\loop-banco-40\estado.txt, ni la página de bocetos. Si una herramienta común falla o le falta
+  algo, apuntarlo en el estado propio para que lo arregle la sesión principal.
+- No lanzar el generador ni nada que gaste cupo de Claude con «claude -p».
+
+CADA VUELTA
+1. Leer estado-revision-c1.txt y seguir por el siguiente examen.
+2. Comprobar con npm test.
+3. Commit local en loop/b40-c1 (nunca push, nunca unir).
+4. Actualizar estado-revision-c1.txt: exámenes listos, errores encontrados en palabras normales, dudas para Adam.
+5. Programar la siguiente vuelta. Al acabar los 14: /code-review low sobre lo cambiado, resumen final en el estado
+   y parar. Decir «buen momento para /compact» cada 2 exámenes.
+
+CON ADAM
+Español sencillo, frases cortas, sin códigos ni nombres de rama; decir «el C1 número 5», no un id.

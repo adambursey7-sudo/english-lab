@@ -1,0 +1,48 @@
+SESIÓN «REVISIÓN PAU Y B1» · loop «Banco de 40» de English Lab
+Carpeta de esta sesión: C:\dev\english-lab-t-b40-pau (rama loop/b40-pau). Solo se trabaja aquí.
+
+ANTES DE EMPEZAR (primera vuelta)
+- Leer docs\loop-banco-40.txt (decisiones de Adam y reglas; valen todas) y docs\loop-banco-40\como-revisar.txt
+  (la receta, paso a paso). Mirar la ficha de ejemplo docs\loop-banco-40\revision\b2-1.txt y docs\formatos.md
+  (cómo es la PAU de Canarias y el B1).
+- npm install y npm test (todo en verde antes de tocar nada).
+- Crear docs\loop-banco-40\sesiones\estado-revision-pau-b1.txt con la lista de exámenes y su estado.
+
+ENCARGO
+Revisar uno a uno y dejar «Listo» cada uno de estos 16 exámenes:
+- B1 1 y B1 2: src\banco\generados\examen-b1-<n>.json. EMPEZAR POR AQUÍ: la auditoría dice que en el B1 1 la
+  respuesta correcta casi nunca es la D y casi siempre la B (9/19/7/0); hay que repartir las letras.
+- PAU 4 a 14: src\banco\generados\examen-pau-<n>.json
+- PAU 1 a 3 (hechos a mano): src\banco\pau\examen-1.ts, examen-2.ts, examen-3.ts
+Cada examen: resolver a ciegas, arreglar errores, explicaciones en tres partes y dos lenguas en TODAS las
+preguntas que se corrigen solas, redacciones y diálogos revisados (enunciado, modelo, criterios), ficha escrita.
+En la PAU, además:
+- Verdadero/falso: la prueba copiada del texto tiene que ser la justa; añadir como válidos los otros trozos del
+  texto que también lo demuestren, y ninguno que no lo demuestre.
+- Preguntas de copiar del texto y de buscar la palabra: que la respuesta esté tal cual en el texto y que no haya
+  otra palabra del texto que también valga.
+- Que las tres afirmaciones de verdadero/falso no tengan todas la misma respuesta.
+Como mucho 3 exámenes de PAU o 1 de B1 por vuelta.
+Los ejercicios sueltos sin número de examen (ids que empiezan por gen-pau-) no entran en este encargo.
+
+LO QUE PUEDE TOCAR ESTA SESIÓN
+- Los archivos de exámenes de PAU y B1 de arriba y los audios del B1 (public\audio\b1-*.mp3 y g-b1-*.mp3).
+- docs\loop-banco-40\revision\pau-<n>.txt y b1-<n>.txt, y su propio estado-revision-pau-b1.txt.
+- Sus archivos de trabajo en salida\ (no se guardan en git).
+- Cuando un examen quede con todas sus explicaciones, añadirlo a la lista EXIGIDOS de src\banco\explica.test.ts.
+LO QUE NO PUEDE TOCAR
+- Nada de la app (src\motor, src\pantallas, src\componentes, servidor), ni los scripts comunes, ni exámenes de
+  C1 o B2, ni docs\loop-banco-40\estado.txt, ni la página de bocetos. Si una herramienta común falla o le falta
+  algo, apuntarlo en el estado propio para que lo arregle la sesión principal.
+- No lanzar el generador ni nada que gaste cupo de Claude con «claude -p».
+
+CADA VUELTA
+1. Leer estado-revision-pau-b1.txt y seguir por el siguiente examen.
+2. Comprobar con npm test.
+3. Commit local en loop/b40-pau (nunca push, nunca unir).
+4. Actualizar el estado propio: exámenes listos, errores encontrados en palabras normales, dudas para Adam.
+5. Programar la siguiente vuelta. Al acabar los 16: /code-review low sobre lo cambiado, resumen final en el estado
+   y parar. Decir «buen momento para /compact» cada 3 exámenes.
+
+CON ADAM
+Español sencillo, frases cortas, sin códigos ni nombres de rama; decir «la PAU número 7», no un id.

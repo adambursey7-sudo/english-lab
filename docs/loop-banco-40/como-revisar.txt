@@ -1,0 +1,68 @@
+CÓMO SE REVISA UN EXAMEN UNO A UNO (loop «Banco de 40» de English Lab)
+Receta común para todas las sesiones. Ejemplo ya hecho entero: B2 examen 1 (ficha en revision\b2-1.txt).
+
+QUÉ QUIERE ADAM
+«Lo quiero todo perfecto». Exámenes buenos, corrección acorde al examen real, y cada fallo explicado en tres partes:
+cuál es el error, qué hay que saber para no equivocarse y cómo es lo correcto. Primero en inglés, y en español
+detrás del botón «Traducir».
+
+PASOS POR CADA EXAMEN (ninguno gasta cupo de Claude con el generador)
+1. Sacar el examen SIN respuestas y resolverlo como un alumno, por partes para no cargar de más:
+     node scripts/revision-ciega.mjs <c1|b2|b1|pau> <número> [reading-use|listening|writing|speaking|prueba]
+2. Apuntar tus respuestas en salida\rev-<tipo>-<n>.json  →  { "<id del ejercicio>": { "<n>": "A" | "palabra" | "T" } }
+   y compararlas con la clave:
+     node scripts/revision-ciega.mjs <tipo> <número> --comparar salida\rev-<tipo>-<n>.json
+   Cada «DISTINTA» se estudia: o te equivocaste tú, o la pregunta tiene dos respuestas, o la clave está mal.
+3. Ver la clave con sus alternativas y explicaciones:
+     node scripts/revision-ciega.mjs <tipo> <número> [destreza] --clave
+4. Comprobar, pregunta a pregunta:
+   - UNA sola respuesta defendible. En las de elegir palabra, probar cada opción mala en el hueco: si un nativo la
+     diría, hay que cambiarla (en el B2 1 había tres así: «filled with enthusiasm», «gathered up», «accompany me»).
+   - La clave es correcta y las alternativas aceptadas son todas válidas y no falta ninguna habitual
+     (who/that, cifra y letra, con y sin artículo, británico y americano).
+   - Letras bien repartidas: que la correcta no sea casi siempre la misma (en el B2 1 las ocho eran la A).
+   - Word formation: la raíz existe y no es la propia respuesta. Transformaciones: 2–5 palabras en B2, 3–6 en C1,
+     con la palabra clave sin cambiar, y la segunda frase significa lo mismo.
+   - Nivel justo. Texto natural, sin errores de inglés. Temas que no se repiten dentro del examen.
+   - Numeración de las preguntas sin repetidos dentro del mismo papel (Listening sobre todo).
+   - Listening: la respuesta se OYE en el guion; las opciones malas también se nombran; no se acierta sin oír.
+     Si cambias algo que dice el guion, hay que regrabar ese audio:
+       node scripts/exportar-guiones.mjs  &&  python scripts/audios.py --solo <id del ejercicio> --forzar
+   - Explicaciones viejas con avisos internos sin borrar («Sustituir: esta opción no es válida», «ver nota»).
+   - Writing y Speaking: enunciado claro, modelo del nivel y dentro de las palabras pedidas, criterios correctos.
+5. Arreglar lo que esté mal.
+   - Exámenes en src\banco\generados\examen-<tipo>-<n>.json: con un script de Python escrito con la herramienta
+     Write en salida\ (los heredocs largos de Bash fallan). Ejemplo: salida\arreglo-b2-1-reading.py, si sigue ahí,
+     o mirar el commit c9e80f5.
+   - Exámenes hechos a mano en .ts (C1 1–3 en src\banco\c1\, PAU 1–3 en src\banco\pau\): editar el .ts.
+6. Escribir las explicaciones en tres partes y dos lenguas de TODAS las preguntas que se corrigen solas.
+   - Exámenes .json: escribirlas en salida\explica-<tipo>-<n>.json y meterlas con
+       node scripts/aplicar-explicaciones.mjs salida\explica-<tipo>-<n>.json
+       node scripts/aplicar-explicaciones.mjs --faltan <tipo> <número>      (tiene que decir que no falta ninguna)
+     Formato (cada texto es un par [inglés, español]):
+       { "<id>": { "<n>": { "error": [en, es], "regla": [en, es], "correcto": [en, es] } } }
+     En las de elegir opción, en vez de "error" va "porOpcion": una entrada por opción, en el mismo orden, null en
+     la correcta y [en, es] en cada mala. Con "correctas": [...] se cambian las respuestas aceptadas.
+   - Exámenes .ts: añadir en cada pregunta  explica: { error: {en, es}, regla: {en, es}, correcto: {en, es} }
+     (o regla, correcto y porOpcion). El tipo es `Explica` de src\banco\tipos.ts. La prueba
+     src\banco\explica.test.ts comprueba la forma.
+   CÓMO SE ESCRIBEN (mirar las del B2 1 como modelo):
+   - "error": el fallo típico EN ESTA pregunta y por qué está mal; nombra la respuesta mala que tienta.
+   - "regla": lo que hay que saber, dicho para que sirva otra vez (la regla de gramática, la colocación, el patrón
+     de formar la palabra, o la pista del texto o del audio que hay que buscar).
+   - "correcto": la respuesta buena y por qué, con la frase completa o las palabras del texto que lo prueban.
+   - "porOpcion": por qué falla ESA opción, con la cita del texto que la descarta.
+   - Inglés sencillo, un nivel por debajo del examen. Una o dos frases cortas por parte. El español, natural, de
+     España, no palabra por palabra. Nunca relleno («lee con atención»).
+   - Comillas: mejor “así” en inglés y «así» en español; así no hay que escapar nada al escribir el .json.
+7. Pasar npm test. Tiene que seguir todo en verde.
+8. Escribir la ficha en docs\loop-banco-40\revision\<tipo>-<n>.txt con: veredicto («Listo», «Listo con cambios»
+   o «Fuera»), resultado a ciegas, cada error encontrado y arreglado en palabras normales, lo que está bien, lo
+   pendiente y los temas del examen.
+9. Commit local en la rama de tu sesión. Nunca push, nunca unir.
+
+NO TOCAR TODAVÍA
+- El número de las preguntas del Reading aunque no sea el oficial: cambiarlo descoloca los intentos que los alumnos
+  ya tienen guardados. Se decidirá con el registro de intentos nuevo. (En el Listening sí se arregla si hay
+  números repetidos dentro del mismo papel.)
+- Los ids de los ejercicios.
