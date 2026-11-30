@@ -1,0 +1,47 @@
+REVISIÓN UNO A UNO · B1 examen 4 (nuevo, hecho con el generador de C:\dev\examenes-lab)
+Fecha: 30/11/2026. Resuelto entero sin ver la clave y comparado después.
+
+VEREDICTO: LISTO CON CAMBIOS (una pregunta de Listening tenía dos respuestas posibles; el resto, detalles).
+
+CÓMO SE HIZO
+- Generador: nota 10 sobre 10, 9 llamadas a Claude en total. Se cortó en la tercera llamada porque Claude
+  devolvió una respuesta mal formada; se arregló el generador para que repita la llamada y se retomó donde iba.
+- Temas: una función de baile de fin de trimestre (lecturas 1, 2 y 3), un paseo para contar mariposas (lecturas
+  4, 5 y 6), un caballo que vuelve solo a casa (Writing y Listening 1 y 2), unas elecciones al consejo de
+  alumnos (Listening 3 y 4) y un grupo de teatro joven (Speaking). No coinciden con los de los B1 1, 2 y 3.
+
+RESULTADO A CIEGAS (mío)
+- Reading: 32 de 32 coinciden con la clave.
+- Listening: 25 de 25.
+
+LO QUE HE CAMBIADO
+- Listening 2, pregunta 2: «What does the girl want to do?» admitía dos respuestas, porque la chica también
+  quiere visitar la granja. Ahora pregunta «What will the girl do on Friday?» y la opción buena es «Show her
+  photos of the horse in class». Explicación ajustada.
+- Lectura 1, texto B: la pregunta nombraba a «Mia» y el mensaje no iba firmado. Añadida la firma.
+- Había tres Mia distintas en el examen. La de la lectura 2 pasa a llamarse Zoe.
+- Listening 1: las instrucciones hablaban de elegir «el dibujo»; las opciones son frases.
+- Writing 2: comillas inglesas en lugar de «» en los dos enunciados.
+
+LO QUE ESTÁ BIEN
+- Los diálogos de los audios suenan naturales (ya no hay frases alargadas a la fuerza) y en el Listening 1 las
+  tres opciones de cada pregunta se nombran en el audio.
+- Lectura 2: cada persona encaja en un solo anuncio. Lectura 4: cada hueco tiene su pista («She also», «this
+  matters», «She laughed») y la frase que sobra no encaja en ninguno.
+- Huecos libres con sus formas válidas («because | as | since», «will | could | might | may | can»).
+- Las 57 explicaciones en tres partes, en inglés y en español.
+- Writing: correo de 107 palabras que responde a las cuatro notas; artículo de 116 e historia de 104.
+- Speaking en el orden actual del examen (entrevista, foto, tarea en pareja, conversación).
+- Audios de 2 min 20 s, 2 min 23 s, 1 min 33 s y 2 min 10 s: más largos que los del B1 3.
+
+MEJORABLE (no impide usarlo)
+- La auditoría avisa de que el texto de huecos libres tiene vocabulario sencillo. Es un mensaje entre amigas.
+- La charla del Listening 3 sigue algo corta (minuto y medio).
+- Falta oír los audios enteros una vez.
+
+ARREGLADO EN EL GENERADOR PARA LOS SIGUIENTES
+- Si Claude devuelve una respuesta mal formada, repite la llamada una vez en lugar de abortar el examen.
+- Las comillas «» de textos y enunciados en inglés se cambian solas por comillas inglesas.
+
+PENDIENTE
+- Vocabulario para el diccionario (cuando esté definido el formato).

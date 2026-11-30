@@ -5,11 +5,11 @@ AVANCE DE EXÁMENES (meta: 40 de cada tipo)
 Tipo   Hechos   Revisados uno a uno   Faltan
 C1       16            2                24
 B2        3            3                37
-B1        3            1                37
+B1        4            2                36
 PAU      17            3                23
 
-CUPO GASTADO EN EXÁMENES NUEVOS: 52 llamadas hasta el C1 16 (B2 2: 8; PAU 15: 4; C1 15: 9; B1 3: 8; PAU 16: 2;
-B2 3: 8; PAU 17: 3; C1 16: 10), más las del B1 4, ya generado y pendiente de revisar. Faltan 121 exámenes.
+CUPO GASTADO EN EXÁMENES NUEVOS: 61 llamadas (B2 2: 8; PAU 15: 4; C1 15: 9; B1 3: 8; PAU 16: 2; B2 3: 8; PAU 17:
+3; C1 16: 10; B1 4: 9). Faltan 120 exámenes, unas 870 llamadas.
 
 REPARTO EN SESIONES PARALELAS (30/11, lo pidió Adam: «terminar lo antes posible, si quieres más sesiones me lo
 pides»). Instrucciones para él: docs\loop-banco-40\sesiones\LEEME-para-Adam.txt. Receta común: como-revisar.txt.
@@ -71,11 +71,11 @@ repositorio en GitHub: sigue solo en local.
 
 SIGUIENTES PASOS DE ESTA SESIÓN (por orden)
 1. Exámenes nuevos, máximo 3 por vuelta, diciendo antes las llamadas: hechos PAU 15, 16 y 17, C1 15 y 16, B1 3 y B2 3. El
-   B1 4 se cortó en la tercera llamada (respuesta mal formada; el generador ya la repite solo, commit del 30/11) y
-   se relanzó a las 18:15 para retomarlo (salida/b1-4-registro.txt). FALTA REVISARLO y pasarlo a la app;
-   después alternar: B2 4, PAU 18, C1 17…
+   B1 4 TERMINADO el 30/11 a las 19:10 y dentro de la app (9 llamadas, nota 10, 32 de 32 y 25 de 25 a ciegas;
+   ficha en revision/b1-4.txt). Lo siguiente, después alternar: B2 4, PAU 18, C1 17…
    Lanzar: cd C:\dev\examenes-lab; node src\generar.mjs <nivel> <n> --speaking --max-llamadas 11
-   (número siguiente: C1 17, PAU 18, B1 5, B2 4; la PAU va sin --speaking). Después: ver-ciego, revisar, python scriptsudios.py,
+   (número siguiente: C1 17, PAU 18, B1 5, B2 4; la PAU va sin --speaking). Si falla la grabación de audios
+   («edge-tts no devolvió audio»), repetir python scripts/audios.py: guarda los trozos ya grabados.. Después: ver-ciego, revisar, python scriptsudios.py,
    node scripts\exportar.mjs <nivel> <n>, añadir a EXIGIDOS en src\banco\explica.test.ts, npm test, auditoría
    (node scriptsuditar-banco.mjs y restaurar docs\loop-mejora-total\calidad-auditoria.txt), ficha y commit.
 2. /code-review low del tramo 0 y de lo de hoy (generador frente a loop/generador; esta copia frente a eecad36).
