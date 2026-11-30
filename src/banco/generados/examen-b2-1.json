@@ -8,7 +8,7 @@
   "titulo": "The restaurant that refused to stand still",
   "instrucciones": "For questions 1–8, read the text below and think of the word which best fits each gap. Use only one word in each gap.",
   "minutos": 6,
-  "texto": "Bellini's has been serving pasta on the same corner of our town {{1}} nearly forty years. When my grandfather opened it, the menu had just six dishes, and most of the customers were neighbours {{2}} came in every Friday without fail. Nowadays, the restaurant faces a very different situation. Two new chains have opened nearby, and our regulars, many of {{3}} are now retired, don't come as often as they used to.\n\nLast spring my mother announced that, unless we changed something, we would not be able to stay open {{4}} another year. Some of the older staff were against the idea of updating the menu. They felt that if we had kept everything as it was, nobody {{5}} have complained. My cousin Marco disagreed. He had {{6}} working in a big hotel kitchen in Milan, and he argued that tradition is only worth keeping if people still enjoy it.\n\nIn the end, we agreed to add a few vegetarian dishes while keeping grandfather's recipes. So far, the response has been better than we expected, and the dining room is busier than it has been for years. I only wish we had made these changes {{7}} earlier, but it is never too late. Marco says that what matters {{8}} than anything else is that families keep coming through our door.",
+  "texto": "Bellini's has been serving pasta on the same corner of our town {{1}} nearly forty years. When my grandfather opened it, the menu had just six dishes, and most of the customers were neighbours {{2}} came in every Friday without fail. Nowadays, the restaurant faces a very different situation. Two new chains have opened nearby, and our regulars, many of {{3}} are now retired, don't come as often as they used to.\n\nLast spring my mother announced that, unless we changed something, we would not be able to stay open {{4}} another year. Some of the older staff were against the idea of updating the menu. They felt that if we had kept everything as it was, nobody {{5}} have complained. My cousin Marco disagreed. He had {{6}} working in a big hotel kitchen in Milan, and he argued that tradition is only worth keeping if people still enjoy it.\n\nIn the end, we agreed to add a few vegetarian dishes while keeping grandfather's recipes. So far, the response has been better than we expected, and the dining room is busier than it has been for years. I only wish we had made these changes years {{7}}, but it is never too late. Marco says that what matters {{8}} than anything else is that families keep coming through our door.",
   "items": [
    {
     "n": 1,
@@ -63,11 +63,23 @@
     "n": 7,
     "tipo": "palabra",
     "correctas": [
-     "sooner",
-     "years",
-     "earlier"
+     "ago"
     ],
-    "explicacion": "Se espera una expresión que complete \"made these changes ... earlier\"; la opción natural es \"much\", pero aquí \"sooner\" no encaja con \"earlier\"; ver nota."
+    "explicacion": "period of time + ago = that long before now: years ago, a week ago. \"Ago\" goes after the time, never before it. \"I only wish we had made these changes years ago\" = I am sorry we did not do it a long time before now.",
+    "explica": {
+     "error": {
+      "en": "Many students write \"before\". \"Before\" needs a point of reference (two years before the chains opened); counting back from now, English uses \"ago\".",
+      "es": "Muchos ponen «before». «Before» necesita un punto de referencia (two years before the chains opened); contando hacia atrás desde ahora se usa «ago»."
+     },
+     "regla": {
+      "en": "period of time + ago = that long before now: years ago, a week ago. \"Ago\" goes after the time, never before it.",
+      "es": "periodo de tiempo + ago = hace ese tiempo: years ago, a week ago. «Ago» va detrás del tiempo, nunca delante."
+     },
+     "correcto": {
+      "en": "\"I only wish we had made these changes years ago\" = I am sorry we did not do it a long time before now.",
+      "es": "«I only wish we had made these changes years ago» = ojalá lo hubiéramos hecho hace años."
+     }
+    }
    },
    {
     "n": 8,
@@ -89,7 +101,7 @@
   "titulo": "Why teenagers need their sleep",
   "instrucciones": "For questions 17–24, read the text below. Use the word given in capitals at the end of some of the lines to form a word that fits in the gap in the same line.",
   "minutos": 8,
-  "texto": "Anyone who has tried to wake a teenager on a Monday morning knows that getting out of bed can feel {{17}}. Scientists now believe this is not simply laziness. During the teenage years, the body clock shifts, so young people feel tired later in the evening and find it hard to fall asleep early. Add a phone glowing beside the pillow, and the problem becomes much {{18}}.\n\nThe blue light from screens makes the brain think it is still daytime, which delays the {{19}} of a hormone that helps us feel sleepy. As a result, many students are {{20}} to concentrate in the first lessons of the day, and their exam results can suffer.\n\nSome schools have responded by starting lessons later, with {{21}} encouraging results. Teachers report that pupils are more {{22}} and arrive in a better mood. Sleep experts also suggest that families agree on a simple rule: all devices are switched off an hour before bedtime. It may seem {{23}} at first, especially for those who use their phones as alarm clocks, but most teenagers soon notice a {{24}} improvement in how they feel.",
+  "texto": "Anyone who has tried to wake a teenager on a Monday morning knows that getting out of bed can feel {{17}}. Scientists now believe this is not simply laziness. During the teenage years, the body clock shifts, so young people feel tired later in the evening and find it hard to fall asleep early. Add a phone glowing beside the pillow, and the {{18}} becomes much greater.\n\nThe blue light from screens makes the brain think it is still daytime, which delays the {{19}} of a hormone that helps us feel sleepy. As a result, many students are {{20}} to concentrate in the first lessons of the day, and their exam results can suffer.\n\nSome schools have responded by starting lessons later, with {{21}} encouraging results. Teachers report that pupils are more {{22}} and arrive in a better mood. Sleep experts also suggest that families agree on a simple rule: all devices are switched off an hour before bedtime. It may seem {{23}} at first, especially for those who use their phones as alarm clocks, but most teenagers soon notice a {{24}} improvement in how they feel.",
   "items": [
    {
     "n": 17,
@@ -103,11 +115,25 @@
    {
     "n": 18,
     "tipo": "palabra",
-    "raiz": "WORSE",
+    "raiz": "DIFFICULT",
     "correctas": [
-     "worse"
+     "difficulty"
     ],
-    "explicacion": "Sustituir: esta opción no es válida."
+    "explicacion": "the + noun + verb. Some adjectives make the noun with -y: difficult → difficulty, honest → honesty. \"the difficulty becomes much greater\": it is singular because the verb is \"becomes\".",
+    "explica": {
+     "error": {
+      "en": "Leaving the adjective \"difficult\" is the usual mistake. After \"the\" and before the verb \"becomes\" you need a noun, the subject of the sentence.",
+      "es": "El fallo habitual es dejar el adjetivo «difficult». Después de «the» y antes del verbo «becomes» hace falta un nombre, el sujeto de la frase."
+     },
+     "regla": {
+      "en": "the + noun + verb. Some adjectives make the noun with -y: difficult → difficulty, honest → honesty.",
+      "es": "the + nombre + verbo. Algunos adjetivos forman el nombre con -y: difficult → difficulty, honest → honesty."
+     },
+     "correcto": {
+      "en": "\"the difficulty becomes much greater\": it is singular because the verb is \"becomes\".",
+      "es": "«the difficulty becomes much greater»: va en singular porque el verbo es «becomes»."
+     }
+    }
    },
    {
     "n": 19,
@@ -139,11 +165,25 @@
    {
     "n": 22,
     "tipo": "palabra",
-    "raiz": "ATTENT",
+    "raiz": "ATTEND",
     "correctas": [
      "attentive"
     ],
-    "explicacion": "Sustituir: esta opción no es válida."
+    "explicacion": "be + more + adjective. From \"attend\" (pay attention) the adjective is \"attentive\", with -ive, like act → active. \"pupils are more attentive\" = they pay more attention in class.",
+    "explica": {
+     "error": {
+      "en": "Students often write \"attending\" or \"attended\". Those are verb forms; \"attending pupils\" would mean pupils who are present, not pupils who listen.",
+      "es": "Se suele poner «attending» o «attended». Son formas del verbo; «attending pupils» serían alumnos que asisten, no alumnos que atienden."
+     },
+     "regla": {
+      "en": "be + more + adjective. From \"attend\" (pay attention) the adjective is \"attentive\", with -ive, like act → active.",
+      "es": "be + more + adjetivo. De «attend» (prestar atención) el adjetivo es «attentive», con -ive, como act → active."
+     },
+     "correcto": {
+      "en": "\"pupils are more attentive\" = they pay more attention in class.",
+      "es": "«pupils are more attentive» = prestan más atención en clase."
+     }
+    }
    },
    {
     "n": 23,
@@ -181,13 +221,38 @@
     "n": 1,
     "tipo": "opciones",
     "opciones": [
-     "bursting",
+     "crowded",
      "full",
-     "filled",
+     "bursting",
      "packed"
     ],
-    "correcta": 0,
-    "explicacion": "\"Bursting with enthusiasm\" es la colocación fija. \"Full\" y \"filled\" no se usan así con \"with enthusiasm\" tras \"not exactly\", y \"packed\" no admite esta colocación."
+    "correcta": 2,
+    "explicacion": "Feelings + \"with\": bursting with enthusiasm / pride / energy. \"Full\" needs \"of\", not \"with\". The fixed phrase is \"bursting with enthusiasm\". Here \"not exactly bursting with enthusiasm\" means she did not really want to go.",
+    "explica": {
+     "regla": {
+      "en": "Feelings + \"with\": bursting with enthusiasm / pride / energy. \"Full\" needs \"of\", not \"with\".",
+      "es": "Sentimientos + «with»: bursting with enthusiasm / pride / energy. «Full» lleva «of», no «with»."
+     },
+     "correcto": {
+      "en": "The fixed phrase is \"bursting with enthusiasm\". Here \"not exactly bursting with enthusiasm\" means she did not really want to go.",
+      "es": "La expresión fija es «bursting with enthusiasm». Aquí «not exactly bursting with enthusiasm» quiere decir que no le apetecía mucho."
+     },
+     "porOpcion": [
+      {
+       "en": "\"Crowded with\" is for places full of people, not for a person's feelings.",
+       "es": "«Crowded with» se usa con lugares llenos de gente, no con lo que siente una persona."
+      },
+      {
+       "en": "\"Full\" takes \"of\": full of enthusiasm. After the gap comes \"with\", so it does not fit.",
+       "es": "«Full» va con «of»: full of enthusiasm. Detrás del hueco viene «with», así que no encaja."
+      },
+      null,
+      {
+       "en": "\"Packed with\" is for places or things full of objects or people (a bag packed with clothes), not for feelings.",
+       "es": "«Packed with» se usa con sitios o cosas llenas de objetos o gente (a bag packed with clothes), no con sentimientos."
+      }
+     ]
+    }
    },
    {
     "n": 2,
@@ -196,34 +261,109 @@
      "responsible",
      "guilty",
      "liable",
-     "accountable"
+     "capable"
     ],
     "correcta": 0,
-    "explicacion": "\"Responsible for\" + gerundio indica la tarea asignada. \"Guilty\" implica culpa, \"liable\" implica responsabilidad legal y \"accountable\" se usa con \"to\" o para rendir cuentas, no para una tarea."
+    "explicacion": "be responsible for + noun or -ing = it is your job or duty. Look at the preposition after the gap: \"for\". \"Responsible for monitoring the seabirds\": the team was given that job.",
+    "explica": {
+     "regla": {
+      "en": "be responsible for + noun or -ing = it is your job or duty. Look at the preposition after the gap: \"for\".",
+      "es": "be responsible for + nombre o -ing = es tu tarea u obligación. Mira la preposición que viene detrás del hueco: «for»."
+     },
+     "correcto": {
+      "en": "\"Responsible for monitoring the seabirds\": the team was given that job.",
+      "es": "«Responsible for monitoring the seabirds»: al equipo le tocaba esa tarea."
+     },
+     "porOpcion": [
+      null,
+      {
+       "en": "\"Guilty\" means you did something wrong, and it takes \"of\" (guilty of a crime).",
+       "es": "«Guilty» significa que has hecho algo malo y lleva «of» (guilty of a crime)."
+      },
+      {
+       "en": "\"Liable for\" is legal language: having to pay for damage. It is not used for a daily task.",
+       "es": "«Liable for» es lenguaje legal: tener que pagar unos daños. No se usa para una tarea diaria."
+      },
+      {
+       "en": "\"Capable\" takes \"of\" (capable of doing something), and it means able to, not in charge of.",
+       "es": "«Capable» lleva «of» (capable of doing something) y significa ser capaz, no estar encargado."
+      }
+     ]
+    }
    },
    {
     "n": 3,
     "tipo": "opciones",
     "opciones": [
-     "kept",
      "held",
+     "kept",
      "stayed",
      "made"
     ],
-    "correcta": 0,
-    "explicacion": "\"Keep an eye out for\" es la expresión fija (estar atento a). Las otras no forman la expresión."
+    "correcta": 1,
+    "explicacion": "The idiom is keep an eye out for (watch for something that may appear) and keep an eye on (watch something). The verb is always \"keep\". \"Kept an eye out for anyone walking too close to the edge\" = watched carefully for them.",
+    "explica": {
+     "regla": {
+      "en": "The idiom is keep an eye out for (watch for something that may appear) and keep an eye on (watch something). The verb is always \"keep\".",
+      "es": "La expresión es keep an eye out for (estar atento por si aparece algo) y keep an eye on (vigilar algo). El verbo es siempre «keep»."
+     },
+     "correcto": {
+      "en": "\"Kept an eye out for anyone walking too close to the edge\" = watched carefully for them.",
+      "es": "«Kept an eye out for anyone walking too close to the edge» = estaban atentos por si alguien se acercaba."
+     },
+     "porOpcion": [
+      {
+       "en": "\"Hold\" is used with hands or events (hold a meeting). The idiom needs \"keep\".",
+       "es": "«Hold» se usa con las manos o con actos (hold a meeting). La expresión pide «keep»."
+      },
+      null,
+      {
+       "en": "\"Stay\" has no object, so \"stayed an eye\" is not possible.",
+       "es": "«Stay» no lleva complemento directo, así que «stayed an eye» no es posible."
+      },
+      {
+       "en": "\"Make\" does not form this idiom; there is \"make eye contact\", which means something else.",
+       "es": "«Make» no forma esta expresión; existe «make eye contact», que significa otra cosa."
+      }
+     ]
+    }
    },
    {
     "n": 4,
     "tipo": "opciones",
     "opciones": [
-     "picked",
      "taken",
-     "gathered",
-     "pulled"
+     "brought",
+     "pulled",
+     "picked"
     ],
-    "correcta": 0,
-    "explicacion": "\"Pick up\" (rubbish) es el phrasal verb correcto para recoger basura. \"Taken up\", \"gathered up\" y \"pulled up\" no significan recoger basura del suelo en este contexto; \"gathered up\" es poco natural aquí."
+    "correcta": 3,
+    "explicacion": "pick up = lift something from the ground. It is the usual verb with litter and rubbish. \"Picked up enough plastic to fill twelve sacks\": they lifted the rubbish from the beach.",
+    "explica": {
+     "regla": {
+      "en": "pick up = lift something from the ground. It is the usual verb with litter and rubbish.",
+      "es": "pick up = coger algo del suelo. Es el verbo habitual con basura (litter, rubbish)."
+     },
+     "correcto": {
+      "en": "\"Picked up enough plastic to fill twelve sacks\": they lifted the rubbish from the beach.",
+      "es": "«Picked up enough plastic to fill twelve sacks»: recogieron la basura de la playa."
+     },
+     "porOpcion": [
+      {
+       "en": "\"Take up\" means start a hobby or use space or time (take up tennis), not collect things.",
+       "es": "«Take up» significa empezar una afición u ocupar espacio o tiempo (take up tennis), no recoger cosas."
+      },
+      {
+       "en": "\"Bring up\" means raise a child or mention a subject.",
+       "es": "«Bring up» significa criar a un niño o sacar un tema."
+      },
+      {
+       "en": "\"Pull up\" means pull something out of the ground, such as a plant, or stop a car.",
+       "es": "«Pull up» significa arrancar algo de la tierra, como una planta, o parar un coche."
+      },
+      null
+     ]
+    }
    },
    {
     "n": 5,
@@ -235,43 +375,143 @@
      "got"
     ],
     "correcta": 0,
-    "explicacion": "\"Make friends with\" es la colocación correcta. \"Do\", \"build\" y \"get\" no se combinan con \"friends\" en esta expresión."
+    "explicacion": "make friends (with someone) is a fixed collocation. Spanish \"hacer amigos\" is \"make\", never \"do\". \"I had made friends with people from five different countries.\"",
+    "explica": {
+     "regla": {
+      "en": "make friends (with someone) is a fixed collocation. Spanish \"hacer amigos\" is \"make\", never \"do\".",
+      "es": "make friends (with someone) es una colocación fija. «Hacer amigos» es «make», nunca «do»."
+     },
+     "correcto": {
+      "en": "\"I had made friends with people from five different countries.\"",
+      "es": "«I had made friends with people from five different countries»."
+     },
+     "porOpcion": [
+      null,
+      {
+       "en": "\"Do\" is for tasks and activities (do homework, do sport). Friends are \"made\".",
+       "es": "«Do» se usa con tareas y actividades (do homework, do sport). Los amigos se «hacen» con make."
+      },
+      {
+       "en": "You can build a friendship, but not \"build friends with\" someone.",
+       "es": "Se puede decir build a friendship, pero no «build friends with» alguien."
+      },
+      {
+       "en": "\"Get friends with\" is not English. With \"get\" the phrase is \"get on with\" or \"get to know\".",
+       "es": "«Get friends with» no existe. Con «get» se dice «get on with» o «get to know»."
+      }
+     ]
+    }
    },
    {
     "n": 6,
     "tipo": "opciones",
     "opciones": [
-     "pointed",
      "showed",
      "said",
+     "pointed",
      "turned"
     ],
-    "correcta": 0,
-    "explicacion": "\"Point out that\" = señalar que. \"Show out\", \"say out\" y \"turn out\" no tienen ese sentido con una oración subordinada."
+    "correcta": 2,
+    "explicacion": "point out (that) = tell someone a fact they may not have noticed. After the gap comes \"out that\". \"She pointed out that even small, regular efforts add up over time.\"",
+    "explica": {
+     "regla": {
+      "en": "point out (that) = tell someone a fact they may not have noticed. After the gap comes \"out that\".",
+      "es": "point out (that) = hacer notar algo a alguien. Detrás del hueco viene «out that»."
+     },
+     "correcto": {
+      "en": "\"She pointed out that even small, regular efforts add up over time.\"",
+      "es": "«She pointed out that even small, regular efforts add up over time»."
+     },
+     "porOpcion": [
+      {
+       "en": "\"Show out\" means take a visitor to the door. To use \"show\" here you would say \"she showed us that\", without \"out\".",
+       "es": "«Show out» es acompañar a alguien a la puerta. Con «show» sería «she showed us that», sin «out»."
+      },
+      {
+       "en": "\"Say out\" does not exist. You say \"she said that\", without \"out\".",
+       "es": "«Say out» no existe. Se dice «she said that», sin «out»."
+      },
+      null,
+      {
+       "en": "\"It turned out that\" needs \"it\" as the subject and means the result was. A person cannot \"turn out that\".",
+       "es": "«It turned out that» lleva «it» de sujeto y significa «resultó que». Una persona no puede «turn out that»."
+      }
+     ]
+    }
    },
    {
     "n": 7,
     "tipo": "opciones",
     "opciones": [
+     "given",
      "put",
-     "set",
      "laid",
      "placed"
     ],
-    "correcta": 0,
-    "explicacion": "\"Put your name down for\" es la expresión fija para apuntarse. Los demás verbos no forman este phrasal verb."
+    "correcta": 1,
+    "explicacion": "put your name down for something = add your name to a list to take part. \"I have already put my name down for next summer\" = I have registered.",
+    "explica": {
+     "regla": {
+      "en": "put your name down for something = add your name to a list to take part.",
+      "es": "put your name down for something = apuntarse en una lista para participar."
+     },
+     "correcto": {
+      "en": "\"I have already put my name down for next summer\" = I have registered.",
+      "es": "«I have already put my name down for next summer» = ya me he apuntado."
+     },
+     "porOpcion": [
+      {
+       "en": "You give your name to someone (I gave my name to the organiser), but you do not \"give it down\".",
+       "es": "El nombre se da a alguien (I gave my name to the organiser), pero no existe «give it down»."
+      },
+      null,
+      {
+       "en": "\"Lay down\" is used for rules or for putting an object on a surface, not for names on a list.",
+       "es": "«Lay down» se usa con normas o para dejar un objeto sobre algo, no con nombres en una lista."
+      },
+      {
+       "en": "\"Place\" is too formal and does not form this phrase; you place an order, not your name down.",
+       "es": "«Place» es demasiado formal y no forma esta expresión; se dice place an order, no «place your name down»."
+      }
+     ]
+    }
    },
    {
     "n": 8,
     "tipo": "opciones",
     "opciones": [
-     "join",
-     "enter",
      "attend",
-     "accompany"
+     "enter",
+     "unite",
+     "join"
     ],
-    "correcta": 0,
-    "explicacion": "\"Join me\" = unirse a mí en una actividad. \"Enter\" se usa para lugares o concursos, \"attend\" para eventos y \"accompany\" implicaría ir con alguien, pero no encaja con la actividad como colaboración."
+    "correcta": 3,
+    "explicacion": "join + person = go and do something with them (Will you join us?). No preposition. \"I intend to persuade my sister to join me\" = to come and do it with me.",
+    "explica": {
+     "regla": {
+      "en": "join + person = go and do something with them (Will you join us?). No preposition.",
+      "es": "join + persona = ir a hacer algo con ella (Will you join us?). Sin preposición."
+     },
+     "correcto": {
+      "en": "\"I intend to persuade my sister to join me\" = to come and do it with me.",
+      "es": "«I intend to persuade my sister to join me» = que venga a hacerlo conmigo."
+     },
+     "porOpcion": [
+      {
+       "en": "\"Attend\" is for events and classes (attend a meeting), not for a person.",
+       "es": "«Attend» se usa con actos y clases (attend a meeting), no con una persona."
+      },
+      {
+       "en": "\"Enter\" is for places or competitions (enter a room, enter a race).",
+       "es": "«Enter» se usa con lugares o concursos (enter a room, enter a race)."
+      },
+      {
+       "en": "\"Unite\" means bring people together into one group; you cannot \"unite me\".",
+       "es": "«Unite» significa juntar a varias personas en un grupo; no se puede «unite me»."
+      },
+      null
+     ]
+    }
    }
   ],
   "examenNumero": 1
@@ -353,15 +593,28 @@
     "n": 30,
     "tipo": "transformacion",
     "clave": "AS",
-    "frase": "Digital cameras are not nearly as heavy as old film cameras.",
-    "inicio": "Old film cameras are",
-    "fin": "digital ones.",
+    "frase": "Old film cameras are much heavier than digital ones.",
+    "inicio": "Digital cameras are",
+    "fin": "old film cameras.",
     "correctas": [
-     "nowhere near as light as",
-     "not nearly as light as",
-     "nowhere near as light as"
+     "not nearly as heavy as",
+     "nowhere near as heavy as"
     ],
-    "explicacion": "Comparación: \"much heavier\" invertido con \"not as ... as\" no cabe aquí; lo natural es el opuesto: \"not nearly as light as\" (heavy → light)."
+    "explicacion": "much + comparative + than ↔ not nearly as + adjective + as (or nowhere near as … as). The adjective stays the same; the two things change places. \"Digital cameras are not nearly as heavy as old film cameras.\"",
+    "explica": {
+     "error": {
+      "en": "Writing only \"not as heavy as\" loses \"much\": the first sentence says the difference is big.",
+      "es": "Poner solo «not as heavy as» pierde el «much»: la primera frase dice que la diferencia es grande."
+     },
+     "regla": {
+      "en": "much + comparative + than ↔ not nearly as + adjective + as (or nowhere near as … as). The adjective stays the same; the two things change places.",
+      "es": "much + comparativo + than ↔ not nearly as + adjetivo + as (o nowhere near as … as). El adjetivo no cambia; las dos cosas se cruzan."
+     },
+     "correcto": {
+      "en": "\"Digital cameras are not nearly as heavy as old film cameras.\"",
+      "es": "«Digital cameras are not nearly as heavy as old film cameras»."
+     }
+    }
    }
   ],
   "examenNumero": 1
@@ -1518,11 +1771,11 @@
     "pregunta": "Why did Priya adopt a rescue dog?",
     "opciones": [
      "She had been planning to do so for a long time.",
-     "She was unexpectedly drawn to one particular dog.",
-     "A friend persuaded her that it was a good idea."
+     "A friend persuaded her that it was a good idea.",
+     "She was unexpectedly drawn to one particular dog."
     ],
-    "correcta": 1,
-    "explicacion": "Siempre pensó comprar un cachorro; fue al centro solo para acompañar a su amiga y volvió tres veces por Biscuit: «I can't really explain it» (B). A no: «never planned to». C no: la amiga solo la llevó de compañía."
+    "correcta": 2,
+    "explicacion": "Siempre pensó comprar un cachorro; fue al centro solo para acompañar a su amiga y volvió tres veces por Biscuit: «I can't really explain it» (C). A no: «never planned to». B no: la amiga solo la llevó de compañía."
    },
    {
     "n": 25,
@@ -1578,11 +1831,11 @@
     "pregunta": "According to Tom, dogs are usually returned to the centre because",
     "opciones": [
      "their behaviour is too difficult to manage.",
-     "their owners' circumstances change.",
-     "the centre gave owners too little information."
+     "the centre gave owners too little information.",
+     "their owners' circumstances change."
     ],
-    "correcta": 1,
-    "explicacion": "«It's rarely because of the dog. Usually it's a change in the owner's circumstances» (B). Admite que pueden mejorar las preguntas, pero solo para evitar devoluciones tras una semana, no como causa habitual (C no)."
+    "correcta": 2,
+    "explicacion": "«It's rarely because of the dog. Usually it's a change in the owner's circumstances» (C). Admite que pueden mejorar las preguntas, pero solo para evitar devoluciones tras una semana, no como causa habitual (B no)."
    },
    {
     "n": 30,
@@ -1605,7 +1858,7 @@
   "destreza": "listening",
   "parte": 3,
   "nombreParte": "Multiple matching",
-  "instrucciones": "You will hear five short extracts in which people are talking about a music festival held every summer in their small town. For questions 15–19, choose from the list (A–H) the main effect the festival has had, according to each speaker. There are three extra options which you do not need to use. You hear the recording twice.",
+  "instrucciones": "You will hear five short extracts in which people are talking about a music festival held every summer in their small town. For questions 19–23, choose from the list (A–H) the main effect the festival has had, according to each speaker. There are three extra options which you do not need to use. You hear the recording twice.",
   "minutos": 10,
   "opcionesComunes": [
    "Shops and cafés now stay open all year round.",
@@ -1655,7 +1908,7 @@
    "guion": [
     {
      "quien": "sup",
-     "texto": "Part Three. You will hear five short extracts in which people are talking about a music festival held every summer in their small town. For questions fifteen to nineteen, choose from the list, A to H, the main effect the festival has had, according to each speaker. There are three extra options which you do not need to use. You now have thirty seconds to look at Part Three."
+     "texto": "Part Three. You will hear five short extracts in which people are talking about a music festival held every summer in their small town. For questions nineteen to twenty-three, choose from the list, A to H, the main effect the festival has had, according to each speaker. There are three extra options which you do not need to use. You now have thirty seconds to look at Part Three."
     },
     {
      "pausa": 30000
@@ -1815,35 +2068,35 @@
   },
   "items": [
    {
-    "n": 15,
+    "n": 19,
     "tipo": "emparejar",
     "pregunta": "Speaker 1",
     "correcta": 1,
     "explicacion": "Sus alumnos antes querían irse a la ciudad y ahora quieren montar un negocio allí: los jóvenes se quedan (B)."
    },
    {
-    "n": 16,
+    "n": 20,
     "tipo": "emparejar",
     "pregunta": "Speaker 2",
     "correcta": 4,
     "explicacion": "Alquilan su habitación libre en la semana del festival y eso paga la calefacción y el tejado: ingresos extra para las familias (E)."
    },
    {
-    "n": 17,
+    "n": 21,
     "tipo": "emparejar",
     "pregunta": "Speaker 3",
     "correcta": 2,
     "explicacion": "Carretera cortada, aparcamientos llenos, atascos: moverse en coche es difícil (C). Menciona el ambiente, pero no habla de ruido ni de masificación como efecto principal."
    },
    {
-    "n": 18,
+    "n": 22,
     "tipo": "emparejar",
     "pregunta": "Speaker 4",
     "correcta": 6,
     "explicacion": "Con los beneficios se reformó el viejo cine abandonado: un edificio recuperado (G)."
    },
    {
-    "n": 19,
+    "n": 23,
     "tipo": "emparejar",
     "pregunta": "Speaker 5",
     "correcta": 3,

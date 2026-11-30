@@ -4,11 +4,25 @@ Plan: docs\loop-banco-40.txt
 AVANCE DE EXÁMENES (meta: 40 de cada tipo)
 Tipo   Hechos   Revisados uno a uno   Faltan
 C1       14            0                26
-B2        1            0                39
+B2        1            0 (el 1 a medias)  39
 B1        2            0                38
 PAU      14            0                26
 
-CUPO GASTADO EN EXÁMENES NUEVOS: 0 llamadas.
+CUPO GASTADO EN EXÁMENES NUEVOS: B2 número 2 en marcha (lanzado el 30/11 a las 13:14, máximo 11 llamadas).
+
+EN CURSO (30/11, mediodía)
+- B2 número 2 generándose en C:\dev\examenes-lab (registro en salida\b2-2-registro.txt; resultado en salida\b2-2\
+  y, si saca 8 o más, en banco\b2\examen-b2-2.json). Iba por la llamada 6 (rehacer 6 partes: los 4 listening y
+  speaking 2 y 3 fallaron los controles automáticos a la primera). Al terminar: mirar nota e informe, revisarlo
+  uno a uno, grabar audios (python scripts\audios.py banco\b2\examen-b2-2.json), exportar a esta copia
+  (node scripts\exportar.mjs b2 2), pruebas, y AVISAR A ADAM en el chat y por Telegram (lo pidió).
+- Revisión uno a uno del B2 número 1: hecha la parte que se corrige sola, con 9 errores arreglados. Ficha en
+  docs\loop-banco-40\revision\b2-1.txt (ahí está lo que falta: 70 explicaciones en tres partes, Writing y Speaking).
+  Herramienta nueva: scripts\revision-ciega.mjs (examen sin respuestas, clave, y comparar mis respuestas).
+  Los arreglos se hacen con un script de Python escrito con Write en salida\ (los heredocs largos fallan).
+- Ya hechos del «orden cambiado» de abajo: puntos 2 y 3 (tipos Explica/Bilingue en src\banco\tipos.ts; el generador
+  pide y valida la explicación en tres partes y dos lenguas, commit 349a647 de examenes-lab, 45 pruebas).
+  Sigue pendiente el punto 1 (/code-review low del tramo 0).
 
 HECHO
 - 30/11 Tramo 0, paso 0.1: instalada la copia y unida la rama de los avisos de error del alumno (3 choques resueltos a
