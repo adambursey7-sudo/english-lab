@@ -3,13 +3,13 @@ Plan: docs\loop-banco-40.txt
 
 AVANCE DE EXÁMENES (meta: 40 de cada tipo)
 Tipo   Hechos   Revisados uno a uno   Faltan
-C1       15            1                25
+C1       16            2                24
 B2        3            3                37
 B1        3            1                37
 PAU      17            3                23
 
-CUPO GASTADO EN EXÁMENES NUEVOS: 42 llamadas (B2 2: 8; PAU 15: 4; C1 15: 9; B1 3: 8; PAU 16: 2; B2 3: 8; PAU 17:
-3). Faltan 122 exámenes, unas 890 llamadas. El C1 número 16 se lanzó a las 17:20 (unas 9 más).
+CUPO GASTADO EN EXÁMENES NUEVOS: 52 llamadas hasta el C1 16 (B2 2: 8; PAU 15: 4; C1 15: 9; B1 3: 8; PAU 16: 2;
+B2 3: 8; PAU 17: 3; C1 16: 10), más las del B1 4, ya generado y pendiente de revisar. Faltan 121 exámenes.
 
 REPARTO EN SESIONES PARALELAS (30/11, lo pidió Adam: «terminar lo antes posible, si quieres más sesiones me lo
 pides»). Instrucciones para él: docs\loop-banco-40\sesiones\LEEME-para-Adam.txt. Receta común: como-revisar.txt.
@@ -61,14 +61,17 @@ frases forzadas de los audios (ficha en revision/b1-3.txt). En el generador: sin
 los diálogos, habla natural y audios de B1 más largos.
 PENDIENTE DE DECIDIR CON ADAM: los B1 1 y 2 llevan las partes 2 y 3 del Speaking en el orden antiguo (primero la
 tarea en pareja y luego la foto). El B1 3 va en el orden actual. src/motor/validar.ts admite los dos.
-ADAM ESTÁ FUERA DE CASA desde las 15:00 del 30/11: seguir sin preguntar y avisarle por Telegram (sin rutas ni
-códigos) al terminar cada examen y si algo se atasca.
+C1 NÚMERO 16 (nuevo): TERMINADO el 30/11 y dentro de la app. Nota 9,9, 10 llamadas, 56 de 56 y 30 de 30 a ciegas,
+86 explicaciones, 4 audios. Cuatro retoques (ficha en revision/c1-16.txt).
+ADAM VOLVIÓ A CASA el 30/11 por la tarde y pidió: «termina y súbelo a GitHub». Se sube la rama loop/banco-40 (no
+se une a master ni se publica a los alumnos sin que lo diga).
 
 SIGUIENTES PASOS DE ESTA SESIÓN (por orden)
-1. Exámenes nuevos, máximo 3 por vuelta, diciendo antes las llamadas: hechos PAU 15, 16 y 17, C1 15, B1 3 y B2 3; en marcha
-   el C1 16 (registro en salida/c1-16-registro.txt del generador); después alternar: B1 4, B2 4, PAU 18…
+1. Exámenes nuevos, máximo 3 por vuelta, diciendo antes las llamadas: hechos PAU 15, 16 y 17, C1 15 y 16, B1 3 y B2 3. El
+   B1 4 está generado en el banco del generador (salida/b1-4-registro.txt) y FALTA REVISARLO y pasarlo a la app;
+   después alternar: B2 4, PAU 18, C1 17…
    Lanzar: cd C:\dev\examenes-lab; node src\generar.mjs <nivel> <n> --speaking --max-llamadas 11
-   (número siguiente: C1 16, PAU 18, B1 4, B2 4; la PAU va sin --speaking). Después: ver-ciego, revisar, python scriptsudios.py,
+   (número siguiente: C1 17, PAU 18, B1 5, B2 4; la PAU va sin --speaking). Después: ver-ciego, revisar, python scriptsudios.py,
    node scripts\exportar.mjs <nivel> <n>, añadir a EXIGIDOS en src\banco\explica.test.ts, npm test, auditoría
    (node scriptsuditar-banco.mjs y restaurar docs\loop-mejora-total\calidad-auditoria.txt), ficha y commit.
 2. /code-review low del tramo 0 y de lo de hoy (generador frente a loop/generador; esta copia frente a eecad36).
