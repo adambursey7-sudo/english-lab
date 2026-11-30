@@ -5,7 +5,7 @@ import { TIPOS_EVALUABLES, type Bilingue, type Item } from './tipos';
 // Explicación en tres partes y dos lenguas (decisión de Adam, 30/11/2026). Mientras se convierten los ejercicios
 // antiguos, solo se comprueba la forma de las que ya existen; los exámenes de EXIGIDOS tienen que tenerlas todas.
 // Al cerrar el loop «Banco de 40», EXIGIDOS pasa a ser todo el banco de C1, B2, B1 y PAU.
-const EXIGIDOS: [string, number][] = [['b2', 1], ['b2', 2], ['pau', 15], ['c1', 15], ['b1', 3], ['pau', 16], ['b2', 3], ['pau', 17], ['c1', 16], ['b1', 4], ['b2', 4], ['pau', 18]];
+const EXIGIDOS: [string, number][] = [['b2', 1], ['b2', 2], ['pau', 15], ['c1', 15], ['b1', 3], ['pau', 16], ['b2', 3], ['pau', 17], ['c1', 16], ['b1', 4], ['b2', 4], ['pau', 18], ['c1', 17]];
 
 function esBilingue(b: Bilingue | null | undefined): boolean {
   return !!b && typeof b.en === 'string' && typeof b.es === 'string' && b.en.trim().length >= 12 && b.es.trim().length >= 12 && b.en.trim() !== b.es.trim();

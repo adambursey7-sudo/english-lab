@@ -1,0 +1,54 @@
+REVISIÓN UNO A UNO · C1 examen 17 (nuevo, hecho con el generador de C:\dev\examenes-lab y terminado a mano)
+Fecha: 30/11/2026. Resuelto entero sin ver la clave y comparado después.
+
+VEREDICTO: LISTO CON CAMBIOS (una lectura con vocabulario demasiado sencillo y un hueco con varias respuestas).
+
+CÓMO SE HIZO
+- Generador: 10 llamadas a Claude. Le puso un 7,9 y lo dejó fuera del banco por una décima: la lectura 8 tenía
+  un vocabulario demasiado fácil para C1. En lugar de gastar más llamadas se arregló a mano y se volvió a
+  puntuar: 9,9 sobre 10, sin fallos en ninguna parte.
+- Temas: la historia de lavarse las manos (lecturas 1 a 4), epidemias olvidadas y pueblos que se vaciaron
+  (lecturas 5 y 6), tener pocas cosas como privilegio (lecturas 7 y 8), aficiones convertidas en negocio
+  (Writing y Listening 1), prácticas sin sueldo (Listening 2, 3 y 4) y alojamientos ecológicos (Speaking).
+  No coinciden con los de los C1 1 a 16.
+
+RESULTADO A CIEGAS (mío)
+- Reading and Use of English: 56 de 56 coinciden con la clave.
+- Listening: 30 de 30.
+
+LO QUE HE CAMBIADO
+- Lectura 8: vocabulario más rico en los cinco textos («celebrate liberation», «a considerable gamble»,
+  «serviceable», «extravagance», «decluttering»…). Las citas de las explicaciones se cambiaron a la vez.
+- Lectura 2, hueco 4: además de «although» valían «when» y «yet». Ahora el texto dice «{{4}} though they often
+  ate without cutlery» y la única respuesta es «even». Explicación nueva.
+- Lectura 2, hueco 7: añadidas «below», «underneath», «across» y «over».
+- Lectura 4, frase 6: añadidas «for lack of», «through lack of» y las formas con «the lack of».
+- Nombres repetidos: la vecina de la lectura 7 se llamaba Marta (ahora Carmen) y el invitado del Listening 3,
+  Martin Hale (ahora Martin Lowe). La voz de una amiga del Listening 1 llevaba el nombre Hannah, como la
+  encargada de la lectura 8; quitado (no se decía en el audio).
+
+LO QUE ESTÁ BIEN
+- Lectura 6 (cuatro autores): cada pregunta tiene un solo autor posible y las cuatro letras salen una vez.
+- Lectura 7 (párrafos que faltan): cada hueco tiene su pista; el párrafo que sobra no encaja en ninguno.
+- Listening 1 con su contexto «Extract One/Two/Three» a la vista.
+- Listening 2: ocho huecos de una palabra o un número, con trampas justas (transporte frente a comida).
+- Listening 4: cada persona tiene una razón y un sentimiento claros, y oye de pasada otros de la lista.
+- Las 86 explicaciones en tres partes, en inglés y en español.
+- Writing: essay que elige dos puntos y dice cuál pesa más (248 palabras); carta, propuesta y reseña de 234,
+  225 y 232.
+- Speaking con el formato de la app y un modelo en cada parte.
+- Audios de 2 min 52 s, 3 min 9 s, 3 min 3 s y 2 min 58 s.
+
+MEJORABLE (no impide usarlo)
+- La lectura 1 cuenta la historia de un médico inventado, el doctor Halloran, que recuerda mucho a un médico
+  real del siglo XIX. Es un texto de examen, no una lección de historia.
+- El tema de las lecturas 5 y 6 (pueblos vaciados por una epidemia) es serio; está tratado con respeto.
+- Falta oír los audios enteros una vez.
+
+ARREGLADO EN EL GENERADOR PARA LOS SIGUIENTES
+- Herramienta nueva (scripts/admitir.mjs) para meter en el banco un examen que se quedó fuera por poco y se ha
+  arreglado a mano, sin gastar llamadas.
+- Regla nueva: nombres distintos en cada examen y sin los más repetidos (Marta, Mia, Hale…).
+
+PENDIENTE
+- Vocabulario para el diccionario (cuando esté definido el formato).
