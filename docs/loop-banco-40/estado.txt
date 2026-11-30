@@ -4,11 +4,11 @@ Plan: docs\loop-banco-40.txt
 AVANCE DE EXÁMENES (meta: 40 de cada tipo)
 Tipo   Hechos   Revisados uno a uno   Faltan
 C1       14            0                26
-B2        1            0 (el 1 a medias)  39
+B2        2            2                38
 B1        2            0                38
 PAU      14            0                26
 
-CUPO GASTADO EN EXÁMENES NUEVOS: 8 llamadas (B2 número 2).
+CUPO GASTADO EN EXÁMENES NUEVOS: 8 llamadas (B2 número 2). Faltan 128 exámenes, unas 940 llamadas.
 
 REPARTO EN SESIONES PARALELAS (30/11, lo pidió Adam: «terminar lo antes posible, si quieres más sesiones me lo
 pides»). Instrucciones para él: docs\loop-banco-40\sesiones\LEEME-para-Adam.txt. Receta común: como-revisar.txt.
@@ -24,14 +24,30 @@ exámenes son archivos distintos, así que solo puede chocar src\banco\explica.t
 de styles.css). En cada vuelta: mirar con git log si las otras ramas tienen commits nuevos, unirlos, pasar npm
 test y poner su avance en la página de bocetos. Si Adam no ha abierto alguna sesión, ese trabajo sigue pendiente.
 
-B2 NÚMERO 2 (nuevo): generado el 30/11, nota 10 sobre 10, 100 % a ciegas, 8 llamadas. Adam ya está avisado (chat
-y Telegram). Está en C:\dev\examenes-lab\banco\b2\examen-b2-2.json. FALTA: revisarlo uno a uno (las
-transformaciones no entran en la resolución a ciegas: mirarlas a mano), grabar audios
-(python scripts\audios.py banco\b2\examen-b2-2.json), exportar a esta copia (node scripts\exportar.mjs b2 2),
-npm test y ficha en revision\b2-2.txt. En el generador hay 2 commits más sin anotar aquí: 349a647.
+B2 NÚMERO 2 (nuevo): TERMINADO el 30/11 y dentro de la app (commit 18a8fbe). Revisado uno a uno (ficha en
+revision\b2-2.txt): 52 de 52 y 30 de 30 a ciegas, 82 explicaciones en tres partes, 4 audios, Speaking corregido a
+mano. Falta solo su vocabulario para el diccionario y oír los audios enteros una vez.
 
-B2 NÚMERO 1: las 82 preguntas tienen ya la explicación en tres partes (prueba src\banco\explica.test.ts lo exige).
-Falta revisar su Writing y su Speaking y hacer su vocabulario.
+B2 NÚMERO 1: TERMINADO de revisar el 30/11 (commit 98c20a6): 82 explicaciones, y Writing y Speaking corregidos
+(ficha en revision\b2-1.txt). Falta solo su vocabulario.
+
+GENERADOR (C:\dev\examenes-lab, rama loop/banco-40, commit daeee86): con lo visto en el B2 2 se han ajustado la
+lectura larga de B2, la frase de situación del Listening 1, el Speaking de B1, B2 y C1 (formato de la app y
+control automático nuevo) y los minutos del B2. 47 pruebas en verde. Herramienta nueva para revisar sin ver la
+clave antes de exportar: node scriptser-ciego.mjs <nivel> <n> [destreza] [--clave].
+PENDIENTE EN EL GENERADOR: minutos de C1 (suma 93 y 36; oficial 90 y 40) y de B1 (Writing 40; oficial 45), al
+generar el primero de cada uno.
+
+SIGUIENTES PASOS DE ESTA SESIÓN (por orden)
+1. Exámenes nuevos, máximo 3 por vuelta, diciendo antes las llamadas: primero una PAU (unas 4 llamadas), un C1
+   (unas 9) y un B1 (unas 8) para probar el generador en cada nivel; después alternar los cuatro tipos.
+   Lanzar: cd C:\dev\examenes-lab; node src\generar.mjs <nivel> <n> --speaking --max-llamadas 11
+   (número siguiente: C1 15, PAU 15, B1 3, B2 3). Después: ver-ciego, revisar, python scriptsudios.py,
+   node scripts\exportar.mjs <nivel> <n>, añadir a EXIGIDOS en src\banco\explica.test.ts, npm test, auditoría
+   (node scriptsuditar-banco.mjs y restaurar docs\loop-mejora-total\calidad-auditoria.txt), ficha y commit.
+2. /code-review low del tramo 0 y de lo de hoy (generador frente a loop/generador; esta copia frente a eecad36).
+3. Mirar con git log si las ramas loop/b40-* tienen commits y unirlas. El 30/11 a las 13:40 seguían sin ninguno
+   (Adam no ha abierto aún esas sesiones).
 
 HISTORIA DE ESTA MAÑANA (ya hecho)
 - B2 número 2 generándose en C:\dev\examenes-lab (registro en salida\b2-2-registro.txt; resultado en salida\b2-2\
@@ -99,7 +115,8 @@ español), para no tener que convertir después 129 exámenes. Orden de las pró
   5) Seguir alternando: exámenes nuevos (máx. 3 por vuelta) y los pasos 1.1, 1.3, 1.4, 1.5 y tramos 2, 3 y 4.
 
 SIGUIENTE PASO
-- El punto 1 de la lista de arriba.
+- Ver «SIGUIENTES PASOS DE ESTA SESIÓN» más arriba (lo de este bloque «orden cambiado» ya está hecho salvo el
+  /code-review).
 
 LO QUE YA EXISTE Y HAY QUE TENER EN CUENTA
 - Las explicaciones son hoy un solo texto por pregunta, en inglés en C1 (mirar B1, B2 y PAU antes del paso 1.2).
