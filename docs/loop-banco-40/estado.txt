@@ -19,9 +19,26 @@ HECHO
   repetidas en la clave (C1 4, 5, 8, 11 y 14, y una PAU suelta) y el B1 1 con las letras correctas mal repartidas
   (9/19/7/0). Todo eso se arregla en la revisión uno a uno (tramo 4).
 
+- 30/11 Tramo 0, pasos 0.3 y 0.4: GENERADOR ELEGIDO = el de C:\dev\examenes-lab (src\generar.mjs). Porqué:
+  gasta de 4 a 11 llamadas por examen (la fábrica vieja, scripts\examen-completo.mjs, unas 36 en un C1: dos por
+  parte), lleva registro de temas, pone nota de 0 a 10, retoma si se corta y ya pide las explicaciones en español.
+  Sus 35 pruebas pasan. Ensayo en seco: B1 y B2 = 5 llamadas de escribir; C1 = 6; PAU = 1; más 1-3 de revisar y
+  0-2 de rehacer. La fábrica vieja NO se usa más.
+  Lista de temas usados: docs\loop-banco-40\temas-usados.txt (sale de scripts\temas-usados.mjs, sin cupo).
+  Problemas vistos en el generador (se arreglan en el paso 0.5, ver el plan): banco de temas corto (unos 65 para
+  C1 y hacen falta 156), solo evita repetir con los 6 últimos exámenes, sus temas son casi los mismos que ya usó
+  la fábrica vieja en C1 1–14 y PAU 1–14, y numera desde el 101.
+  Solo se ha probado de verdad con un B1. El primer B2, C1 y PAU reales dirán si hay que ajustar algo.
+
+CUENTA DEL CUPO (importante para Adam)
+- Faltan 129 exámenes. Con el generador elegido son unas 950 llamadas a Claude en total
+  (B1 y B2: unas 8 por examen; C1: unas 9; PAU: unas 4).
+- En el proyecto del generador está apuntado un cupo de «unas 10 llamadas cada 24 horas». A ese ritmo serían unos
+  3 meses. Hay que preguntarle a Adam cuántas llamadas al día puede gastar este loop.
+
 SIGUIENTE PASO
-- Tramo 0, paso 0.3: elegir generador (el de C:\dev\examenes-lab o scripts\examen-completo.mjs) sin gastar cupo y
-  hacer la lista de temas ya usados por tipo de examen. Después 0.4 (ya está esta tabla; falta solo cerrarla).
+- Tramo 0, paso 0.5: preparar el generador (temas, no repetir nunca, sembrar registro, numeración). Sin cupo.
+  Con eso se cierra el tramo 0: /code-review low y preguntar las dudas a Adam.
 
 LO QUE YA EXISTE Y HAY QUE TENER EN CUENTA
 - Las explicaciones son hoy un solo texto por pregunta, en inglés en C1 (mirar B1, B2 y PAU antes del paso 1.2).
@@ -35,6 +52,8 @@ DUDAS PARA ADAM (preguntar juntas al cerrar el tramo)
 1. Las explicaciones de los fallos, ¿en español para todos, o en inglés en C1 y B2 y en español en B1 y PAU?
 2. Contraseña de aplicación de la cuenta que envía el correo (hace falta para el envío real).
 3. Qué ejercicios vio con errores (lo dijo el 9/11).
+4. Cuántas llamadas a Claude al día puede gastar el loop en exámenes nuevos (ver «Cuenta del cupo»).
+   Nota: el generador nuevo ya escribe las explicaciones en español; las de C1 hechas a mano están en inglés.
 
 BOCETOS
-- Página de bocetos: https://claude.ai/artifact/XuVPhxWCk4inFX75GfJgaf (fuente en docsoop-banco-40bocetosindex.html; desde otra sesión, publicar pasando ese enlace para no crear otra)
+- Página de bocetos: https://claude.ai/artifact/XuVPhxWCk4inFX75GfJgaf (fuente en docs\loop-banco-40\bocetos\index.html; desde otra sesión, publicar pasando ese enlace para no crear otra)

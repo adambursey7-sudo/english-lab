@@ -51,6 +51,13 @@ TRAMO 0. Base limpia (no gasta cupo)
 0.3 Elegir generador (el de C:\dev\examenes-lab o la fábrica vieja) probando sin gastar cupo qué exporta mejor al
     banco. Apuntar la decisión y el porqué en estado.txt. Hacer la lista de temas ya usados por tipo de examen.
 0.4 Crear docs\loop-banco-40\estado.txt con la tabla de avance (tipo de examen, hechos, revisados, faltan).
+0.5 Preparar el generador elegido (C:\dev\examenes-lab, en una rama nueva loop/banco-40 de ESE proyecto; sin cupo):
+    - Banco de temas grande: hacen falta unos 200 temas por nivel (B1 y B2 gastan 5 por examen, C1 6, PAU 1) y hoy
+      hay unos 65. Escribir temas nuevos, variados y del nivel, sin repetir los de docs\loop-banco-40\temas-usados.txt.
+    - Que un tema no se repita NUNCA dentro del mismo tipo de examen (hoy solo mira los 6 últimos exámenes).
+    - Sembrar su registro con los temas de los exámenes que ya hay en English Lab.
+    - Numeración seguida (C1 15, 16…; PAU 15…; B2 2…; B1 3…) en vez de empezar en el 101, y exportar a esta copia.
+    - Sus pruebas en verde. El cambio de las explicaciones a tres partes se hace después del paso 1.2.
 
 TRAMO 1. Corrección perfecta (no gasta cupo)
 1.1 Revisar src\motor\corregir.ts contra docs\formatos.md y la puntuación oficial:
