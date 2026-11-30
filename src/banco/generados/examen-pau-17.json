@@ -1,0 +1,497 @@
+[
+ {
+  "destreza": "prueba",
+  "parte": 1,
+  "titulo": "The shop where everything is made at home",
+  "texto": "When Clara Dunmore opened a small shop in the old market street of Eastbridge two years ago, many neighbours thought it would close within six months. Everything on her shelves is home-made: jam, soap, candles, wool hats and wooden toys. Today the shop, called Made at Home, has forty regular suppliers and about two hundred customers every week.\n\nThe idea is simple. Anyone who lives within twenty kilometres can bring their own products, but each item must be made by hand in a kitchen, a garden shed or a spare room. The shop keeps 20 % of the price and the maker receives the rest. Most sellers are retired people, parents with young children and students who need extra money.\n\nTom Brandt, 17, sells wooden boxes he makes after school. “I started with a box for my sister's birthday,” he says. “Now I earn about sixty pounds a month, and I am saving for a course in carpentry.” He admits that the work is slow. A single box takes him almost three hours.\n\nNot everything is easy. Clara says the biggest problem is quality. “People often bring us beautiful things, but we must test each one,” she explains. Food products, for example, need a label with the ingredients, and the shop refuses anything that could be unsafe. Last year, she sent back nearly thirty items for this reason.\n\nCustomers say they like the shop because every product has a story. Maria Lopez, a teacher who visits every Saturday, buys most of her presents there. “A shop-bought gift is fine, but a handmade one feels personal,” she says. “Besides, I know my money stays in the town.” However, she also says that prices are sometimes higher than in big stores.\n\nNext spring, Clara plans to start workshops where visitors can learn to make soap or knit scarves. She hopes that young people will join, because most makers are over fifty. “If nobody learns these skills, they will disappear,” she says. “I want the shop to keep them alive.”",
+  "items": [
+   {
+    "n": 1,
+    "tipo": "verdaderoFalso",
+    "afirmacion": "a) The business began trading roughly two years ago.",
+    "correcta": true,
+    "pruebas": [
+     "two years ago",
+     "When Clara Dunmore opened a small shop in the old market street of Eastbridge two years ago, many neighbours thought it would close within six months.",
+     "opened a small shop in the old market street of Eastbridge two years ago",
+     "When Clara Dunmore opened a small shop in the old market street of Eastbridge two years ago"
+    ],
+    "explica": {
+     "error": {
+      "en": "You may choose False because the neighbours thought the shop would close within six months. That was only their opinion, not the time the shop has been open.",
+      "es": "Puedes elegir Falso porque los vecinos pensaban que cerraría en seis meses. Era solo su opinión, no el tiempo que lleva abierta la tienda."
+     },
+     "regla": {
+      "en": "Time words such as «ago» tell you when something began.",
+      "es": "Expresiones de tiempo como «ago» te dicen cuándo empezó algo."
+     },
+     "correcto": {
+      "en": "True. Clara opened the shop «two years ago», so it has been open for about two years.",
+      "es": "Verdadero. Clara abrió la tienda «two years ago», así que lleva abierta unos dos años."
+     }
+    },
+    "pregunta": "1. Say whether the following sentences are TRUE or FALSE according to the text. COPY the evidence from the text. No marks will be given without the evidence. (1.5 points)",
+    "explicacion": "Time words such as «ago» tell you when something began. True. Clara opened the shop «two years ago», so it has been open for about two years."
+   },
+   {
+    "n": 2,
+    "tipo": "verdaderoFalso",
+    "afirmacion": "b) Sellers can come from any part of the country.",
+    "correcta": false,
+    "pruebas": [
+     "Anyone who lives within twenty kilometres",
+     "Anyone who lives within twenty kilometres can bring their own products, but each item must be made by hand in a kitchen, a garden shed or a spare room."
+    ],
+    "explica": {
+     "error": {
+      "en": "The word «Anyone» makes you think that everybody can sell. But the words after it add a limit.",
+      "es": "La palabra «Anyone» hace pensar que cualquiera puede vender. Pero las palabras que siguen añaden un límite."
+     },
+     "regla": {
+      "en": "Read the whole phrase after «Anyone who»: it can limit who the sentence is about.",
+      "es": "Lee toda la frase después de «Anyone who»: puede limitar a quién se refiere."
+     },
+     "correcto": {
+      "en": "False. Only people who live «within twenty kilometres» can bring products, not people from the whole country.",
+      "es": "Falso. Solo pueden traer productos quienes viven «within twenty kilometres», no gente de todo el país."
+     }
+    },
+    "explicacion": "Read the whole phrase after «Anyone who»: it can limit who the sentence is about. False. Only people who live «within twenty kilometres» can bring products, not people from the whole country."
+   },
+   {
+    "n": 3,
+    "tipo": "verdaderoFalso",
+    "afirmacion": "c) Tom can finish one of his boxes in a short time.",
+    "correcta": false,
+    "pruebas": [
+     "takes him almost three hours",
+     "A single box takes him almost three hours.",
+     "He admits that the work is slow.",
+     "the work is slow",
+     "He admits that the work is slow. A single box takes him almost three hours."
+    ],
+    "explica": {
+     "error": {
+      "en": "Tom makes the boxes after school, so you may think it is a quick hobby. But the text gives the opposite information.",
+      "es": "Tom hace las cajas después del colegio y puedes pensar que es una afición rápida. Pero el texto dice lo contrario."
+     },
+     "regla": {
+      "en": "Compare the idea in the sentence with numbers and words like «slow» in the text.",
+      "es": "Compara la idea de la frase con los números y palabras como «slow» del texto."
+     },
+     "correcto": {
+      "en": "False. «A single box takes him almost three hours» and he admits that the work is slow.",
+      "es": "Falso. «A single box takes him almost three hours» y él admite que el trabajo es lento."
+     }
+    },
+    "explicacion": "Compare the idea in the sentence with numbers and words like «slow» in the text. False. «A single box takes him almost three hours» and he admits that the work is slow."
+   },
+   {
+    "n": 4,
+    "tipo": "palabra",
+    "pregunta": "2. ANSWER the questions below. COPY no more than 10 words and/or a number from the text to answer each question. (1.5 points)\na) What part of the price does the shop keep?",
+    "correctas": [
+     "20 %",
+     "keeps 20 % of the price",
+     "The shop keeps 20 % of the price",
+     "20%",
+     "20 % of the price",
+     "20% of the price"
+    ],
+    "maxPalabras": 10,
+    "explica": {
+     "error": {
+      "en": "Some students write «the rest», but that is what the maker receives, not the shop.",
+      "es": "Algunos escriben «the rest», pero eso es lo que recibe quien hace el producto, no la tienda."
+     },
+     "regla": {
+      "en": "Find the verb of the question («keep») in the text and read the number next to it.",
+      "es": "Busca el verbo de la pregunta («keep») en el texto y lee el número que lo acompaña."
+     },
+     "correcto": {
+      "en": "«The shop keeps 20 % of the price», so the answer is 20 %.",
+      "es": "«The shop keeps 20 % of the price», así que la respuesta es 20 %."
+     }
+    },
+    "explicacion": "Find the verb of the question («keep») in the text and read the number next to it. «The shop keeps 20 % of the price», so the answer is 20 %."
+   },
+   {
+    "n": 5,
+    "tipo": "palabra",
+    "pregunta": "b) What is Tom saving money for?",
+    "correctas": [
+     "a course in carpentry",
+     "saving for a course in carpentry",
+     "I am saving for a course in carpentry"
+    ],
+    "maxPalabras": 10,
+    "explica": {
+     "error": {
+      "en": "Some students answer «my sister's birthday», but that was only the first box he made, not the reason for saving.",
+      "es": "Algunos responden «my sister's birthday», pero esa fue solo la primera caja que hizo, no el motivo de ahorrar."
+     },
+     "regla": {
+      "en": "The question says «saving for», so look for the same words in Tom's own speech.",
+      "es": "La pregunta dice «saving for», así que busca esas palabras en lo que dice Tom."
+     },
+     "correcto": {
+      "en": "Tom says «I am saving for a course in carpentry», so the answer is a course in carpentry.",
+      "es": "Tom dice «I am saving for a course in carpentry», así que la respuesta es a course in carpentry."
+     }
+    },
+    "explicacion": "The question says «saving for», so look for the same words in Tom's own speech. Tom says «I am saving for a course in carpentry», so the answer is a course in carpentry."
+   },
+   {
+    "n": 6,
+    "tipo": "palabra",
+    "pregunta": "c) Why does the shop refuse some products?",
+    "correctas": [
+     "anything that could be unsafe",
+     "refuses anything that could be unsafe",
+     "the shop refuses anything that could be unsafe",
+     "could be unsafe"
+    ],
+    "maxPalabras": 10,
+    "explica": {
+     "error": {
+      "en": "Some students write «we must test each one», but that is what the shop does with every product, not the reason for saying no.",
+      "es": "Algunos escriben «we must test each one», pero eso es lo que hace la tienda con todos los productos, no el motivo del rechazo."
+     },
+     "regla": {
+      "en": "When a question uses «refuse», look for the same verb in the text; the reason comes right after it.",
+      "es": "Cuando la pregunta usa «refuse», busca ese mismo verbo en el texto; el motivo viene justo después."
+     },
+     "correcto": {
+      "en": "The text says «the shop refuses anything that could be unsafe», so the reason is that the product could be unsafe.",
+      "es": "El texto dice «the shop refuses anything that could be unsafe», así que el motivo es que el producto podría ser peligroso."
+     }
+    },
+    "explicacion": "When a question uses «refuse», look for the same verb in the text; the reason comes right after it. The text says «the shop refuses anything that could be unsafe», so the reason is that the product could be unsafe."
+   },
+   {
+    "n": 7,
+    "tipo": "palabra",
+    "pregunta": "3. FIND a word or expression in the text that means… (1 point)\nd) people or companies that provide goods to a business (paragraph 1)",
+    "correctas": [
+     "suppliers"
+    ],
+    "explica": {
+     "error": {
+      "en": "You may write «customers», because it is next to the answer, but customers buy things; they do not bring goods to the shop.",
+      "es": "Puedes escribir «customers» porque está al lado, pero los clientes compran; no llevan productos a la tienda."
+     },
+     "regla": {
+      "en": "A supplier gives goods to a business; a customer is the person who buys them.",
+      "es": "Un «supplier» da productos a un negocio; el «customer» es quien los compra."
+     },
+     "correcto": {
+      "en": "«Forty regular suppliers» are the people who bring their products to the shop, so the word is suppliers.",
+      "es": "«Forty regular suppliers» son las personas que llevan sus productos a la tienda, así que la palabra es suppliers."
+     }
+    },
+    "explicacion": "A supplier gives goods to a business; a customer is the person who buys them. «Forty regular suppliers» are the people who bring their products to the shop, so the word is suppliers."
+   },
+   {
+    "n": 8,
+    "tipo": "palabra",
+    "pregunta": "e) no longer working because of age (paragraph 2)",
+    "correctas": [
+     "retired"
+    ],
+    "explica": {
+     "error": {
+      "en": "You may write «young», because it is in the same sentence, but it describes the children, not people who stopped working.",
+      "es": "Puedes escribir «young» porque está en la misma frase, pero describe a los niños, no a quienes han dejado de trabajar."
+     },
+     "regla": {
+      "en": "Look in the paragraph for a word that describes people and matches the idea of finishing a job at a certain age.",
+      "es": "Busca en el párrafo una palabra que describa a personas y encaje con la idea de dejar el trabajo por la edad."
+     },
+     "correcto": {
+      "en": "In «Most sellers are retired people», retired means they have stopped working because of their age.",
+      "es": "En «Most sellers are retired people», retired significa que han dejado de trabajar por la edad."
+     }
+    },
+    "explicacion": "Look in the paragraph for a word that describes people and matches the idea of finishing a job at a certain age. In «Most sellers are retired people», retired means they have stopped working because of their age."
+   },
+   {
+    "n": 9,
+    "tipo": "palabra",
+    "pregunta": "f) a piece of paper on a product with information about it (paragraph 4)",
+    "correctas": [
+     "label"
+    ],
+    "explica": {
+     "error": {
+      "en": "You may write «ingredients», but those are the things inside the food, not the paper that shows them.",
+      "es": "Puedes escribir «ingredients», pero son lo que lleva la comida, no el papel que los muestra."
+     },
+     "regla": {
+      "en": "Choose the noun that is the object carrying the information, not the information itself.",
+      "es": "Elige el sustantivo que es el objeto que lleva la información, no la información en sí."
+     },
+     "correcto": {
+      "en": "Food products «need a label with the ingredients», so the word is label.",
+      "es": "Los productos de comida «need a label with the ingredients», así que la palabra es label."
+     }
+    },
+    "explicacion": "Choose the noun that is the object carrying the information, not the information itself. Food products «need a label with the ingredients», so the word is label."
+   },
+   {
+    "n": 10,
+    "tipo": "palabra",
+    "pregunta": "g) to stop existing (paragraph 6)",
+    "correctas": [
+     "disappear"
+    ],
+    "explica": {
+     "error": {
+      "en": "You may write «alive», because it is in the last sentence, but it means the opposite: still existing.",
+      "es": "Puedes escribir «alive» porque está en la última frase, pero significa lo contrario: seguir existiendo."
+     },
+     "regla": {
+      "en": "Check the meaning in the sentence: if nobody learns the skills, they will stop existing.",
+      "es": "Comprueba el sentido en la frase: si nadie aprende las habilidades, dejarán de existir."
+     },
+     "correcto": {
+      "en": "In «If nobody learns these skills, they will disappear», disappear means to stop existing.",
+      "es": "En «If nobody learns these skills, they will disappear», disappear significa dejar de existir."
+     }
+    },
+    "explicacion": "Check the meaning in the sentence: if nobody learns the skills, they will stop existing. In «If nobody learns these skills, they will disappear», disappear means to stop existing."
+   }
+  ],
+  "examen": "pau",
+  "nombreParte": "Comprensión del texto",
+  "minutos": 25,
+  "examenNumero": 17,
+  "id": "g-pau-prueba-1-x17",
+  "instrucciones": "Read the text and answer questions 1, 2 and 3. In question 1, copy the exact words from the text as evidence; in question 2, copy no more than 10 words; in question 3, find the word in the text that matches each definition."
+ },
+ {
+  "destreza": "prueba",
+  "parte": 4,
+  "titulo": "Talking with a friend about a handmade shop",
+  "texto": "Your friend: Hi! I went to Made at Home yesterday. Have you ever been there?\nYou: {{1}}\nYour friend: Oh, you should go. Everything in the shop is made by local people.\nYou: Really? {{2}}?\nYour friend: Just ten pounds. I bought a bar of lavender soap.\nYou: Nice. {{3}}\nYour friend: Sure! Let's go on Saturday morning.\nYou: Good idea. {{4}}?\nYour friend: It opens at nine, but it is quiet before ten.\nYou: OK. {{5}}\nYour friend: Then look at the wooden toys. They are really cheap.\nYou: Perfect. {{6}}?\nYour friend: Outside the shop, next to the old fountain. See you there!",
+  "items": [
+   {
+    "n": 1,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 1",
+    "minPalabras": 2,
+    "maxPalabras": 25,
+    "modelo": "No, I have never been there  /  No, I haven't been there yet",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   },
+   {
+    "n": 2,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 2 (acaba en «?»: tiene que ser una pregunta)",
+    "minPalabras": 2,
+    "maxPalabras": 25,
+    "modelo": "how much did you spend there  /  how much money did you spend",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   },
+   {
+    "n": 3,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 3",
+    "minPalabras": 2,
+    "maxPalabras": 25,
+    "modelo": "I would love to visit it too  /  I would like to go with you one day",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   },
+   {
+    "n": 4,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 4 (acaba en «?»: tiene que ser una pregunta)",
+    "minPalabras": 2,
+    "maxPalabras": 25,
+    "modelo": "what time does it open  /  when does the shop open",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   },
+   {
+    "n": 5,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 5",
+    "minPalabras": 2,
+    "maxPalabras": 25,
+    "modelo": "I need a birthday present for my little brother  /  I am looking for a gift for a child",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   },
+   {
+    "n": 6,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 6 (acaba en «?»: tiene que ser una pregunta)",
+    "minPalabras": 2,
+    "maxPalabras": 25,
+    "modelo": "where shall we meet  /  where can we meet",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   }
+  ],
+  "examen": "pau",
+  "nombreParte": "Complete a conversation",
+  "minutos": 10,
+  "examenNumero": 17,
+  "id": "g-pau-prueba-4-x17",
+  "instrucciones": "4. READ this conversation and COMPLETE your part. Write the numbers (1-6) and complete each sentence on your exam paper. (1.5 points) If a gap ends with a question mark, you must write a question."
+ },
+ {
+  "destreza": "prueba",
+  "parte": 5,
+  "elegir": 3,
+  "items": [
+   {
+    "n": 1,
+    "tipo": "redaccion",
+    "tipoTexto": "situation",
+    "enunciado": "a) Your friend says that handmade gifts are better than shop-bought gifts. Give your opinion.",
+    "minPalabras": 10,
+    "maxPalabras": 25,
+    "modelo": "I partly agree. Handmade gifts are more personal, but they can be expensive, and sometimes a shop-bought gift is more useful.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   },
+   {
+    "n": 2,
+    "tipo": "redaccion",
+    "tipoTexto": "situation",
+    "enunciado": "b) You forgot to bring the cakes you promised for the school sale. Apologise to your teacher.",
+    "minPalabras": 10,
+    "maxPalabras": 25,
+    "modelo": "I am very sorry, Mrs Green. I forgot the cakes at home. Tomorrow I will bring them first thing in the morning.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   },
+   {
+    "n": 3,
+    "tipo": "redaccion",
+    "tipoTexto": "situation",
+    "enunciado": "c) A shop owner asks you to help every Saturday, but you have exams soon. Refuse politely.",
+    "minPalabras": 10,
+    "maxPalabras": 25,
+    "modelo": "Thank you for asking, but I can't work on Saturdays now. I have exams next month and I need to study.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   },
+   {
+    "n": 4,
+    "tipo": "redaccion",
+    "tipoTexto": "situation",
+    "enunciado": "d) Your cousin wants to sell his handmade bracelets but does not know how to start. Advise him.",
+    "minPalabras": 10,
+    "maxPalabras": 25,
+    "modelo": "Ask your friends what they think of the bracelets first. Then you could sell them at a school market.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   },
+   {
+    "n": 5,
+    "tipo": "redaccion",
+    "tipoTexto": "situation",
+    "enunciado": "e) You want to join a soap-making workshop at a local shop. Ask for information.",
+    "minPalabras": 10,
+    "maxPalabras": 25,
+    "modelo": "Hello, I would like to join your soap workshop. How much does it cost, and what time does it start?",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   }
+  ],
+  "examen": "pau",
+  "nombreParte": "Comment on a situation",
+  "minutos": 10,
+  "examenNumero": 17,
+  "id": "g-pau-prueba-5-x17",
+  "instrucciones": "5. Choose ONLY 3 of the following situations and WRITE what you would say in each one to show that you understand the context of the situation. Write between 10 and 25 words. (1.5 points) Only the first three you answer will be marked."
+ },
+ {
+  "destreza": "prueba",
+  "parte": 6,
+  "elegir": 1,
+  "items": [
+   {
+    "n": 1,
+    "tipo": "redaccion",
+    "tipoTexto": "composition",
+    "enunciado": "a) Some people think that handmade products are better than things from big shops. Write a composition giving your opinion and your reasons.",
+    "minPalabras": 140,
+    "maxPalabras": 180,
+    "modelo": "Nowadays many people prefer to buy handmade products instead of things from big shops. In my opinion, this is a good idea, although it also has some problems.\n\nFirst of all, handmade products are usually more special. Each jar of jam or woollen hat is different, and the maker often has a story to tell. When we give one of these things as a present, it shows that we have thought about the person.\n\nSecondly, buying from small makers helps the local community. The money stays in the town, and people who cannot find a normal job can earn something at home. Some young people even learn useful skills.\n\nOn the other hand, handmade things are often more expensive, and not everybody can pay more. Besides, they are not always available when you need them.\n\nTo sum up, I think we should buy handmade products sometimes, especially for gifts, but big shops will always be useful for everyday things.",
+    "criterios": [
+     "Presentación: párrafos claros, puntuación correcta.",
+     "Organización: estructura del tipo de texto (email; for & against; opinion essay), registro adecuado, ideas enlazadas con conectores.",
+     "Contenido: me ciño al tema, ideas suficientes y variadas, sin repeticiones.",
+     "Corrección gramatical: frases bien construidas, variedad de estructuras, sin traducir del español.",
+     "Vocabulario: rico y no copiado del texto; menos de 4 faltas de ortografía (más de 3 restan)."
+    ]
+   },
+   {
+    "n": 2,
+    "tipo": "redaccion",
+    "tipoTexto": "email",
+    "enunciado": "b) Your English friend Sam wants to sell handmade things at a weekend market. Sam asks what to make and how you can help. Write an email to Sam, answering the questions and giving some advice.",
+    "minPalabras": 140,
+    "maxPalabras": 180,
+    "modelo": "Hi Sam,\n\nThanks for your message! A stall at the weekend market sounds like a great idea, and I am happy to help.\n\nI think you should make something that is cheap and easy to produce. For example, you could sell birthday cards, because you draw very well and people always need them. Another idea is to bake biscuits, but remember to check the rules for food.\n\nYou should also think about the price. Many customers like handmade things, but they do not want to pay too much. Maybe you could start with a small number of products and see what happens.\n\nI can come to your stall on the first Saturday and help you for a few hours. We could make a colourful sign together if you want. Could you tell me the date and the place?\n\nWrite soon and tell me what you decide!\n\nBest wishes",
+    "criterios": [
+     "Presentación: párrafos claros, puntuación correcta.",
+     "Organización: estructura del tipo de texto (email; for & against; opinion essay), registro adecuado, ideas enlazadas con conectores.",
+     "Contenido: me ciño al tema, ideas suficientes y variadas, sin repeticiones.",
+     "Corrección gramatical: frases bien construidas, variedad de estructuras, sin traducir del español.",
+     "Vocabulario: rico y no copiado del texto; menos de 4 faltas de ortografía (más de 3 restan)."
+    ]
+   }
+  ],
+  "examen": "pau",
+  "nombreParte": "Composition",
+  "minutos": 30,
+  "examenNumero": 17,
+  "id": "g-pau-prueba-6-x17",
+  "instrucciones": "6. Choose ONE of the following topics and WRITE a composition of about 140-180 words. If you choose the email, DO NOT SIGN it. (3 points)"
+ }
+]

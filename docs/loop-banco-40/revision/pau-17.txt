@@ -1,0 +1,30 @@
+REVISIÓN UNO A UNO · PAU examen 17 (nuevo, hecho con el generador de C:\dev\examenes-lab)
+Fecha: 30/11/2026. Resuelto entero sin ver la clave y comparado después.
+
+VEREDICTO: LISTO CON CAMBIOS (mínimos: solo más formas válidas de respuesta).
+
+CÓMO SE HIZO
+- Generador: nota 10 sobre 10, 3 llamadas a Claude. Salió con el formato de la app sin tocarlo.
+- Tema: una tienda donde todo está hecho en casa por gente del pueblo («The shop where everything is made at
+  home»). Texto de tipo noticia, con cifras y la opinión de tres personas.
+
+RESULTADO A CIEGAS (mío)
+- Lectura: 10 de 10 coinciden con la clave.
+
+LO QUE HE CAMBIADO
+- «What part of the price does the shop keep?»: valía «20 %» con espacio; añadidas «20%» y «20 % of the price».
+- Verdadero o falso 1 y 3: más formas de copiar la prueba (media frase; «He admits that the work is slow»).
+- «Why does the shop refuse some products?»: añadida «could be unsafe».
+- Conversación, hueco 2: el amigo contesta «Just ten pounds», así que el modelo pasa a «how much did you spend
+  there».
+
+LO QUE ESTÁ BIEN
+- Una verdadera y dos falsas, las tres con paráfrasis (no copian el texto).
+- Vocabulario: suppliers, retired, label y disappear están en el párrafo que se indica.
+- Conversación sin pistas con tres huecos de pregunta; cada hueco se deduce de la respuesta del amigo.
+- Cinco situaciones con cinco actos distintos (opinar, disculparse, rechazar, aconsejar, pedir información).
+- Modelos de 159 y 148 palabras. Las diez explicaciones citan el texto.
+- Minutos 25 + 10 + 10 + 30 = 75.
+
+PENDIENTE
+- Vocabulario para el diccionario (cuando esté definido el formato).
