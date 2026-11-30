@@ -30,6 +30,20 @@ LO QUE HA DECIDIDO ADAM (30/11/2026)
    c) cómo es lo correcto (la respuesta buena, con ejemplo si ayuda).
 6. Los exámenes tienen que ser buenos: se revisan uno a uno, los viejos y los nuevos.
 
+MÁS DECISIONES DE ADAM (30/11/2026, segundo mensaje). Mandan sobre lo de arriba si chocan.
+7. Las explicaciones van PRIMERO EN INGLÉS, en todos los exámenes, y con un botón «Traducir» que las enseña en
+   español si el alumno no las entiende. O sea: cada una de las tres partes se guarda en inglés y en español.
+8. Diccionario sin salir de la app: un botón que da de cada palabra su significado, traducción, sinónimos, tipo de
+   palabra (nombre, verbo…) y demás. Ya existe uno (src\componentes\Diccionario.tsx, src\motor\diccionario.ts,
+   servidor\diccionario.mjs): da tipo de palabra, traducción, significado en la frase, definición, ejemplo y «ojo».
+   Le faltan los sinónimos, y hoy depende de que el PC de Adam esté encendido y de su cupo de Claude.
+9. La cuenta que dio Adam es también la que ENVÍA los correos. Hay que dejarla vinculada para que todo salga solo.
+10. Adam quiere una PARTE DE PROFESOR dentro de la app, y que le SALTEN NOTIFICACIONES. El correo solo sirve de
+    conexión (aviso con enlace): la revisión se hace en la app, no en el correo.
+11. Cuando Adam termina su revisión en la app, lo que toque le llega al alumno solo, sin más pasos.
+12. Seguir haciendo los exámenes y dejar el generador sin errores. No ha dado un número de llamadas al día: se
+    trabaja con el máximo de 3 exámenes nuevos por vuelta, diciendo siempre lo gastado, y se para si Claude corta.
+
 
 TERMINADO CUANDO
 - Hay 40 exámenes completos de C1, B2, B1 y PAU, cada uno con su ficha de revisión en verde.
@@ -72,9 +86,18 @@ TRAMO 1. Corrección perfecta (no gasta cupo)
 1.2 Explicación en tres partes. Cambiar el modelo (src\banco\tipos.ts) para que cada pregunta lleve: «error»,
     «regla» y «correcto». En las de elegir opción, además el porqué de cada opción mala, para decirle al alumno
     por qué SU respuesta está mal y no una explicación general. Lo viejo (un solo texto) tiene que seguir
-    funcionando mientras se convierte. Idioma de las explicaciones: el que ya usa cada examen (mirarlo antes).
-1.3 Pantalla de resultado: enseñar las tres partes claras en cada fallo (y plegadas en los aciertos). Lo mismo
-    en la clave del PDF. Diseño con el skill frontend-design; probar a 390 px de ancho.
+    funcionando mientras se convierte. Idioma: cada parte en inglés (lo que se ve primero) y en español (lo que
+    enseña el botón «Traducir»). Inglés sencillo, del nivel del examen o un poco por debajo, para que se entienda.
+1.3 Pantalla de resultado: enseñar las tres partes claras en cada fallo (y plegadas en los aciertos), en inglés,
+    con el botón «Traducir» en cada explicación (y uno arriba para traducirlas todas). Lo mismo en la clave del
+    PDF (en inglés). Diseño con el skill frontend-design; probar a 390 px de ancho.
+1.5 Diccionario completo sin salir de la app:
+    - Añadir a la ficha de la palabra: sinónimos (2 o 3, del nivel), tipo de palabra bien visible, y si es verbo
+      irregular o va con preposición fija, decirlo. Mantener traducción, significado en esa frase y ejemplo.
+    - Que funcione también en la pantalla de resultado y en las explicaciones, no solo durante el ejercicio.
+    - Que no dependa del PC: cada examen lleva ya hecho su vocabulario (las palabras difíciles de sus textos, con
+      la ficha completa), que se escribe al revisar o generar el examen. El PC de Adam queda para las palabras que
+      no estén. «Mis palabras» sigue guardando las que busca cada alumno.
 1.4 Validador y pruebas: un ejercicio sin las tres partes no entra en el banco (aviso mientras se convierten los
     viejos, error al final del loop).
 
@@ -84,17 +107,27 @@ TRAMO 2. Registro de intentos (no gasta cupo)
     Si no hay conexión, se queda en cola en el móvil y sube solo cuando vuelva. Nunca se pierde un intento.
 2.2 «Mis intentos» para el alumno: lista por fecha; al tocar uno ve el examen tal como lo dejó, con lo acertado,
     lo fallado y la explicación en tres partes. Puede comparar el intento 1 con el 2 del mismo examen.
-2.3 Panel de Adam (/corregir): ficha de cada alumno con todos sus intentos, nota media, partes flojas y los
-    fallos que más repite. Solo con la clave de Adam.
+2.3 PARTE DE PROFESOR dentro de la app (solo el perfil de Adam, con su clave del servidor además del PIN):
+    - «Por revisar»: intentos nuevos, writings con propuesta, audios de speaking y banderas de aviso.
+    - Ficha de cada alumno: todos sus intentos, nota media, partes flojas y los fallos que más repite.
+    - Revisar un intento tal como lo ve el alumno; aprobar o cambiar la propuesta del writing; poner nota y
+      comentario. Al aprobar, le llega al alumno solo (lo ve en «Mis intentos» y le salta un aviso en la app).
+    El panel viejo del servidor (/corregir) se queda como respaldo hasta que esto esté probado.
+    Diseñar antes varias formas con boceto (dónde va, qué se ve primero) y elegir la más simple.
 2.4 Pruebas del servidor (scripts\probar-servidor.mjs) y recorrido del alumno (scripts\flujo-alumno.mjs y
     scripts\flujo-errores.mjs) ampliados con el registro. Cuidar la cuota de disco por alumno que ya existe.
 
-TRAMO 3. Correos a Adam
-3.1 Envío desde el servidor del PC, sin procesos nuevos. Configuración fuera del repo, en
-    C:\dev\english-lab-entregas\correo.json (destino, cuenta que envía y contraseña de aplicación). Sin ese
-    archivo, el servidor no envía y guarda cada correo como archivo en C:\dev\english-lab-entregas\correos.
-3.2 Un correo por intento: alumno, examen, nota, lista de fallos con las tres partes de la explicación, el examen
-    entero corregido (en verde y rojo, que se lea bien en el móvil) y un enlace al panel para revisarlo.
+TRAMO 3. Avisos a Adam: notificación que salta y correo de conexión
+3.0 Notificaciones que saltan en el móvil y el PC de Adam cuando hay algo por revisar. Diseñar y elegir (con
+    boceto, ventajas e inconvenientes): notificación de la propia app instalada (push web; en iPhone solo con la
+    app añadida a la pantalla de inicio), el bot de Telegram que Adam ya usa (llamame.ps1), o las dos. Al tocar
+    la notificación se abre la parte de profesor en ese intento. Dentro de la app, contador de «por revisar».
+3.1 Envío desde el servidor del PC, sin procesos nuevos. La cuenta que dio Adam envía y recibe (se escribe a sí
+    misma). Configuración fuera del repo, en C:\dev\english-lab-entregas\correo.json (cuenta y contraseña de
+    aplicación; Adam la crea una vez y ya queda automático). Sin ese archivo, el servidor no envía y guarda cada
+    correo como archivo en C:\dev\english-lab-entregas\correos.
+3.2 Un correo por intento, CORTO: alumno, examen, nota, cuántos fallos y un botón con el enlace que abre ese
+    intento en la parte de profesor de la app. El correo es solo el aviso; la revisión se hace en la app.
     Sin apellidos ni datos de más: solo el nombre de pila del perfil.
 3.3 Correo aparte cuando un alumno marca la bandera de aviso de una pregunta (posible error del ejercicio).
 3.4 Writing con propuesta: el servidor pide a Claude en el PC (claude -p, modelo Sonnet) la corrección: cada
@@ -118,7 +151,8 @@ Se revisa leyéndolo entero y resolviéndolo como un alumno, sin mirar la clave,
 - Listening: la respuesta está en el guion, no se adivina sin oír, las opciones malas suenan posibles, el audio
   existe y dura lo que debe.
 - Writing y speaking: enunciado claro, modelo del nivel, criterios correctos.
-- Explicaciones pasadas a las tres partes, escritas para este ejercicio (nada de frases de relleno).
+- Explicaciones pasadas a las tres partes, en inglés y en español, escritas para este ejercicio (nada de relleno).
+- Vocabulario del examen hecho (las palabras difíciles con su ficha completa de diccionario).
 Lo que esté mal se arregla a mano y se apunta en la ficha qué se cambió. Si se toca un guion, se rehace el audio.
 Veredicto de la ficha: «Listo», «Listo con cambios» o «Fuera» (se retira y se sustituye por uno nuevo).
 
@@ -171,6 +205,9 @@ REGLAS
 
 
 PENDIENTE DE ADAM
-- Contraseña de aplicación de la cuenta de correo que envía (hace falta para el envío real).
+- Contraseña de aplicación de la cuenta de correo (hace falta para el envío real). Pasos que ya se le dieron el
+  30/11: activar la verificación en dos pasos de esa cuenta de Google, crear una «contraseña de aplicación» en
+  myaccount.google.com/apppasswords y guardarla en C:\dev\english-lab-entregas\correo-clave.txt. Si ese archivo
+  existe, el paso 3.1 lo usa para crear correo.json y lo borra. Nunca pedirle que la pegue en el chat.
 - Probar en el iPhone cuando haya algo que ver (intentos, resultado con las tres partes).
 - Decir qué ejercicios vio con errores (lo dijo el 9/11 y aún no los ha señalado).

@@ -48,12 +48,18 @@ LO QUE YA EXISTE Y HAY QUE TENER EN CUENTA
 - El servidor ya tiene avisos de bandera (/api/aviso) y lista para Adam en /corregir. Falta mandarlos por correo.
 - scripts\auditar-banco.mjs escribe también en docs\loop-mejora-total\calidad-auditoria.txt: no guardar ese cambio.
 
+RESPUESTAS DE ADAM (30/11, segundo mensaje; ya están en el plan como decisiones 7 a 12)
+- Explicaciones primero en inglés, con botón «Traducir» al español. OJO: el generador hoy las pide solo en
+  español; en el paso 0.5/1.2 hay que cambiar su prompt para que dé las dos lenguas.
+- Diccionario dentro de la app con significado, traducción, sinónimos y tipo de palabra (paso 1.5 nuevo).
+- La cuenta que dio envía y recibe. Parte de profesor dentro de la app, notificaciones que saltan, y el correo
+  solo como aviso con enlace (pasos 2.3, 3.0 y 3.2 cambiados).
+- «Sigue haciendo los exámenes»: no dio número de llamadas. Se usa el máximo de 3 exámenes nuevos por vuelta.
+
 DUDAS PARA ADAM (preguntar juntas al cerrar el tramo)
-1. Las explicaciones de los fallos, ¿en español para todos, o en inglés en C1 y B2 y en español en B1 y PAU?
-2. Contraseña de aplicación de la cuenta que envía el correo (hace falta para el envío real).
-3. Qué ejercicios vio con errores (lo dijo el 9/11).
-4. Cuántas llamadas a Claude al día puede gastar el loop en exámenes nuevos (ver «Cuenta del cupo»).
-   Nota: el generador nuevo ya escribe las explicaciones en español; las de C1 hechas a mano están en inglés.
+1. Contraseña de aplicación de la cuenta de correo: ya tiene los pasos (ver «Pendiente de Adam» en el plan).
+   Mirar si existe C:\dev\english-lab-entregas\correo-clave.txt al llegar al paso 3.1.
+2. Qué ejercicios vio con errores (lo dijo el 9/11).
 
 BOCETOS
 - Página de bocetos: https://claude.ai/artifact/XuVPhxWCk4inFX75GfJgaf (fuente en docs\loop-banco-40\bocetos\index.html; desde otra sesión, publicar pasando ese enlace para no crear otra)
