@@ -21,10 +21,34 @@ export function esExamen(x: unknown): x is Examen {
 /** `comprension-escrita` y `mediacion` son de B1/B2 de Canarias (`b1can`, `b2can`); `writing` y `listening` valen para todos los exámenes. */
 export type Destreza = 'reading-use' | 'comprension-escrita' | 'writing' | 'listening' | 'speaking' | 'mediacion' | 'prueba';
 
+/** Un texto en inglés (lo que el alumno ve primero) y en español (lo que enseña el botón «Traducir»). */
+export interface Bilingue {
+  en: string;
+  es: string;
+}
+
+/**
+ * Explicación de una pregunta en tres partes (decisión de Adam, 30/11/2026): cuál es el error, qué hay que saber
+ * para no equivocarse y cómo es lo correcto. En las de elegir opción, `porOpcion` dice por qué falla CADA opción mala
+ * (una entrada por opción, en el mismo orden; `null` en la buena), para explicarle al alumno su respuesta y no una
+ * cualquiera. Los ejercicios antiguos solo tienen `explicacion` (un texto); los nuevos traen las dos cosas.
+ */
+export interface Explica {
+  /** El fallo típico en esta pregunta y por qué está mal. Falta en las de elegir opción (va `porOpcion`). */
+  error?: Bilingue;
+  /** La regla o la pista del texto, dicha de forma que sirva para la próxima vez. */
+  regla: Bilingue;
+  /** La respuesta buena y por qué, con la frase completa o las palabras del texto que lo prueban. */
+  correcto: Bilingue;
+  porOpcion?: (Bilingue | null)[];
+}
+
 interface ItemBase {
   n: number;
   /** Enunciado del item cuando no basta con el hueco del texto (pregunta de Reading Part 5, definición de la PAU…). */
   pregunta?: string;
+  /** Explicación en tres partes y dos lenguas (solo en las preguntas que se corrigen solas). */
+  explica?: Explica;
 }
 
 /** Elegir una opción entre varias, propias del item (Part 1, Reading Part 5, Listening 1 y 3). `correcta` es el índice en `opciones`. */
