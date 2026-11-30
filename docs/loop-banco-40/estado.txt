@@ -36,9 +36,33 @@ CUENTA DEL CUPO (importante para Adam)
 - En el proyecto del generador está apuntado un cupo de «unas 10 llamadas cada 24 horas». A ese ritmo serían unos
   3 meses. Hay que preguntarle a Adam cuántas llamadas al día puede gastar este loop.
 
+- 30/11 Tramo 0, paso 0.5: generador preparado, en C:\dev\examenes-lab, rama nueva loop/banco-40 (commit aef7ba5;
+  allí no hay identidad de git puesta: se hace commit con -c user.name/-c user.email del commit anterior).
+  · src\temas-banco.mjs: 675 temas nuevos (15 categorías × 3 bandas × 15): banda b = B1 y PAU, m = B2, a = C1.
+    Ninguno repite los asuntos de la fábrica vieja ni los de C1 1–3 / PAU 1–3. Por eso no hizo falta sembrar el
+    registro: los temas viejos ya no están en el banco.
+  · src\temas.mjs: un tema no se repite NUNCA dentro del nivel; si se acaban, falla y pide más temas.
+    Prueba nueva: 40 B1, 40 B2, 30 C1 y 40 PAU seguidos sin repetir. C1 da para 30 exámenes más (faltan 26).
+  · scripts\exportar.mjs: el número del generador es el de English Lab (sin sumar 100), exporta a esta copia y no
+    pisa un examen distinto que ya exista (salvo --pisar). scripts\nuevo-examen.ps1: siguiente número = C1 15,
+    PAU 15, B1 3, B2 2 (comprobado). 38 pruebas en verde.
+  TRAMO 0 CERRADO (falta solo su /code-review low, ver abajo).
+
+ORDEN CAMBIADO (porque Adam pidió seguir ya con los exámenes)
+Antes de generar el primer examen nuevo hay que fijar la forma de las explicaciones (tres partes, inglés y
+español), para no tener que convertir después 129 exámenes. Orden de las próximas vueltas:
+  1) /code-review low del tramo 0 (cambios de C:\dev\examenes-lab rama loop/banco-40 frente a loop/generador, y la
+     unión de ramas en esta copia). Arreglar lo que salga.
+  2) Paso 1.2: modelo de explicación en tres partes y dos lenguas en src\banco\tipos.ts + validador, compatible
+     con lo viejo.
+  3) Cambiar el prompt del generador (FORMAS en C:\dev\examenes-lab\src\generar.mjs) para que escriba las
+     explicaciones así, y su validador. Sin cupo: probar con las pruebas y un examen de mentira.
+  4) Primer examen nuevo de verdad: un B2 (es del que menos hay), unas 8 llamadas. Revisarlo uno a uno. Con lo
+     que salga, ajustar el generador. Después un PAU, un C1 y un B1.
+  5) Seguir alternando: exámenes nuevos (máx. 3 por vuelta) y los pasos 1.1, 1.3, 1.4, 1.5 y tramos 2, 3 y 4.
+
 SIGUIENTE PASO
-- Tramo 0, paso 0.5: preparar el generador (temas, no repetir nunca, sembrar registro, numeración). Sin cupo.
-  Con eso se cierra el tramo 0: /code-review low y preguntar las dudas a Adam.
+- El punto 1 de la lista de arriba.
 
 LO QUE YA EXISTE Y HAY QUE TENER EN CUENTA
 - Las explicaciones son hoy un solo texto por pregunta, en inglés en C1 (mirar B1, B2 y PAU antes del paso 1.2).
