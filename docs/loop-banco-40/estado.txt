@@ -65,10 +65,14 @@ C1 NÚMERO 16 (nuevo): TERMINADO el 30/11 y dentro de la app. Nota 9,9, 10 llama
 86 explicaciones, 4 audios. Cuatro retoques (ficha en revision/c1-16.txt).
 ADAM VOLVIÓ A CASA el 30/11 por la tarde y pidió: «termina y súbelo a GitHub». Se sube la rama loop/banco-40 (no
 se une a master ni se publica a los alumnos sin que lo diga).
+SUBIDO A GITHUB el 30/11 a las 18:10: rama loop/banco-40 (origin/loop/banco-40), hasta el C1 16. Antes se comprobó
+que lo subido no lleva correos, contraseñas ni datos de alumnos. El generador (C:/dev/examenes-lab) no tiene
+repositorio en GitHub: sigue solo en local.
 
 SIGUIENTES PASOS DE ESTA SESIÓN (por orden)
 1. Exámenes nuevos, máximo 3 por vuelta, diciendo antes las llamadas: hechos PAU 15, 16 y 17, C1 15 y 16, B1 3 y B2 3. El
-   B1 4 está generado en el banco del generador (salida/b1-4-registro.txt) y FALTA REVISARLO y pasarlo a la app;
+   B1 4 se cortó en la tercera llamada (respuesta mal formada; el generador ya la repite solo, commit del 30/11) y
+   se relanzó a las 18:15 para retomarlo (salida/b1-4-registro.txt). FALTA REVISARLO y pasarlo a la app;
    después alternar: B2 4, PAU 18, C1 17…
    Lanzar: cd C:\dev\examenes-lab; node src\generar.mjs <nivel> <n> --speaking --max-llamadas 11
    (número siguiente: C1 17, PAU 18, B1 5, B2 4; la PAU va sin --speaking). Después: ver-ciego, revisar, python scriptsudios.py,
