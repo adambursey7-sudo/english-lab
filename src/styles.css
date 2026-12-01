@@ -789,3 +789,23 @@ a.tarjeta { color: inherit; text-decoration: none; }
 /* Mi progreso: los exámenes sin empezar, plegados debajo de los empezados. */
 .plegable.sin-empezar[open] { display: grid; gap: 6px; }
 .plegable.sin-empezar > summary { padding-block: 10px; }
+
+/* Repaso de noche: animaciones que contestan a lo que hace el alumno. Solo mover y aclarar (ligeras en móviles
+   baratos), cortas, y apagadas con «menos movimiento» por la regla general de prefers-reduced-motion. */
+@keyframes pantalla-entra { from { opacity: 0; transform: translateY(6px); } }
+@keyframes elegir { from { transform: scale(0.96); } }
+@keyframes barra-crece { from { transform: scaleX(0); } }
+/* Cambiar de pantalla: el contenido aparece; la cabecera se queda quieta. */
+.app > main.contenido { animation: pantalla-entra 0.2s ease-out; }
+/* Tocar: los botones y tarjetas se hunden un poco al apretarlos. */
+.btn, .tarjeta, .ficha, .opcion, .letra-btn { transition: transform 0.1s ease; }
+.btn:active:not(:disabled), .tarjeta:active, .ficha:active, .opcion:active, .letra-btn:active { transform: scale(0.97); }
+/* Elegir una respuesta: la opción marcada da un pequeño salto. */
+.opcion[aria-pressed='true'], .letra-btn[aria-pressed='true'] { animation: elegir 0.18s ease-out; }
+/* Corregir: la nota aparece y la barra crece hasta el porcentaje. */
+.nota-grande .cifra { animation: pantalla-entra 0.3s ease-out 0.1s both; }
+.nota-grande .barra div { transform-origin: left center; animation: barra-crece 0.7s cubic-bezier(0.2, 0.8, 0.2, 1) 0.2s both; }
+/* Guardar y enviar: la confirmación aparece, no salta de golpe. */
+.estado-envio, .palabra-guardada-aviso, .guardar-palabra.hecho, .aviso-nota { animation: aparecer 0.25s ease-out; }
+/* Abrir un plegable (modelo, por qué, exámenes sin empezar): el contenido aparece. */
+details[open] > :not(summary) { animation: aparecer 0.2s ease-out; }

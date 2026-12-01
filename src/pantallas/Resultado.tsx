@@ -43,6 +43,8 @@ export function Resultado({ lista, respuestas, onRepetir, onInicio, onEmpezar, o
   const apuntado = useRef(false);
   /** El intento de esta corrección, si se ha mandado al profesor (para decir si ha llegado). */
   const [intentoId, setIntentoId] = useState<string>();
+  /** Se ha quitado la ventana de la nota: la barra vuelve a crecer para que se vea. */
+  const [veloFuera, setVeloFuera] = useState(false);
   const [antes] = useState(() => (revision ? [] : leerHistorial()));
   const corregidos = lista.map((e) => corrigeEjercicio(e, respuestas[e.id] ?? {}));
   const fallos = fallosDe(corregidos);
@@ -81,7 +83,7 @@ export function Resultado({ lista, respuestas, onRepetir, onInicio, onEmpezar, o
     <div className="app">
       <AvisoConexion />
       {!soloLibre && !todoVacio && !visto && !revision && (MODO_CLASE || fallos.length > 0) && (
-        <ResumenPopup vineta={MODO_CLASE ? vinetaDe(porcentaje) : undefined} fallos={fallos} onVerTodo={() => irAlFallo(fallos[0]?.ancla)} />
+        <ResumenPopup vineta={MODO_CLASE ? vinetaDe(porcentaje) : undefined} fallos={fallos} onVerTodo={() => irAlFallo(fallos[0]?.ancla)} onFuera={() => setVeloFuera(true)} />
       )}
       <header className={`cabecera aula compacta tono-${destreza}`}>
         <div className="cabecera-dentro">
@@ -117,7 +119,7 @@ export function Resultado({ lista, respuestas, onRepetir, onInicio, onEmpezar, o
               {aciertos} <span>de {total}</span>
               <span className="porcentaje">{porcentaje} %</span>
             </div>
-            <div className="barra" aria-hidden="true"><div style={{ width: `${porcentaje}%` }} /></div>
+            <div className="barra" aria-hidden="true"><div key={veloFuera ? 'vista' : 'tapada'} style={{ width: `${porcentaje}%` }} /></div>
             <p><b>{banda.etiqueta}.</b> <span className="silencio">{banda.detalle}</span></p>
             {todoVacio ? <p className="silencio">No has contestado nada, así que esta corrección no se ha apuntado en tu progreso. Puedes repetirla cuando quieras.</p> : <p className="silencio">{frase(porcentaje)}</p>}
             {pendientes > 0 && <p className="silencio pequeno">Además hay {pendientes} {pendientes === 1 ? 'texto' : 'textos'} para que corrija {PROFE}.</p>}
@@ -267,7 +269,7 @@ function irAlFallo(ancla?: string) {
  * corto de por qué falló cada uno. Sin fallos se va sola a los 4 s; con fallos se queda hasta que se cierra, y
  * «Ver las correcciones» baja al primero (la pantalla de debajo tiene todas, con su explicación entera).
  */
-function ResumenPopup({ vineta, fallos, onVerTodo }: { vineta?: 1 | 2 | 3 | 4 | 5; fallos: Fallo[]; onVerTodo: () => void }) {
+function ResumenPopup({ vineta, fallos, onVerTodo, onFuera }: { vineta?: 1 | 2 | 3 | 4 | 5; fallos: Fallo[]; onVerTodo: () => void; onFuera?: () => void }) {
   const [fase, setFase] = useState<'dentro' | 'saliendo' | 'fuera'>('dentro');
   const conFallos = fallos.length > 0;
   useEffect(() => {
@@ -276,7 +278,7 @@ function ResumenPopup({ vineta, fallos, onVerTodo }: { vineta?: 1 | 2 | 3 | 4 | 
       return () => window.clearTimeout(t);
     }
     if (fase === 'saliendo') {
-      const t = window.setTimeout(() => setFase('fuera'), 400);
+      const t = window.setTimeout(() => { setFase('fuera'); onFuera?.(); }, 400);
       return () => window.clearTimeout(t);
     }
   }, [fase, conFallos]);
