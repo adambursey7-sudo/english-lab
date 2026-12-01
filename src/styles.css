@@ -690,6 +690,21 @@ button:focus-visible, [role='button']:focus-visible { outline: 2px solid var(--t
 .papel-cabeza { display: flex; align-items: center; gap: 8px; font-size: 14px; }
 .papel-cabeza span { font-size: 13px; color: var(--ink2); }
 
+/* Mis intentos: cada intento de un ejercicio en una línea, con su «Ver». */
+.tarjeta.ejercicio-hecho .intentos-lista { grid-column: 1 / -1; grid-row: 5; list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; }
+.tarjeta.ejercicio-hecho .acciones-ejercicio { grid-row: 6; }
+.intentos-lista li { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 4px 0; border-top: 1px solid var(--line); font-size: 13.5px; color: var(--ink2); }
+.intentos-lista li b { color: var(--ink); }
+.intentos-lista .btn.chico { min-height: 34px; padding: 4px 12px; }
+a.tarjeta { color: inherit; text-decoration: none; }
+/* Parte de profesor. */
+.profe-clave { display: grid; gap: 10px; }
+.profe-recordar { display: flex; gap: 8px; align-items: center; font-size: 14px; color: var(--ink2); }
+.profe-recordar input { width: 18px; height: 18px; flex: none; }
+.tarjeta.intento-profe { border-left: 6px solid var(--est, var(--line)); }
+.tarjeta.intento-profe .estado { grid-column: 1; grid-row: 3; margin-top: 2px; }
+.tarjeta.intento-profe .mejor { grid-row: 1 / span 3; }
+
 /* Diccionario en contexto: botón flotante, panel y «Mis palabras». */
 .diccionario-boton { position: fixed; right: max(12px, env(safe-area-inset-right, 0px)); bottom: calc(92px + env(safe-area-inset-bottom, 0px)); z-index: 30; display: inline-flex; gap: 6px; align-items: center; padding: 10px 14px; border-radius: 999px; border: 1.5px solid var(--ink); background: var(--paper2); color: var(--ink); font-weight: 600; font-size: 14px; box-shadow: 0 3px 10px rgba(0,0,0,.25); }
 .diccionario-boton.con-palabra { background: var(--marker); color: var(--marker-ink); }

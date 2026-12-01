@@ -93,6 +93,41 @@ PETICIÓN 1 HECHA (1/12 noche, otra sesión): COLORES SEGÚN EL RESULTADO. Commi
      reintenta.
  - PENDIENTE del generador: vetar los nombres de los alumnos (Alba, Claudia, Sergio…) en los exámenes nuevos.
 
+PETICIÓN 2 HECHA EN SU PARTE PRINCIPAL (1/12 noche): INTENTOS GUARDADOS Y CORREOS. Commit local, sin subir.
+ HECHO (pasos 2.1, 2.2, lo mínimo del 2.3, 2.4, 3.1, 3.2, 3.3, 3.6 con correo de mentira y 3.7):
+ - Móvil: cada intento guarda lo contestado (historial.ts: respuestas en TODOS los intentos, más intento, segundos
+   y vacias). src/motor/intentos.ts: monta el intento entero y lo deja en una cola por alumno
+   (english-lab.cola-intentos:<id>) que sube a /api/intento al corregir, al abrir la app y al volver la red.
+ - «Mis intentos» (antes «Mis ejercicios») en Mi progreso: cada intento con su «Ver».
+ - Servidor: POST /api/intento (un archivo por intento en <datos>\intentos\<alumno>\, no duplica por id, cuota
+   que cuenta los intentos, índice en memoria), GET /api/admin/intentos y GET|POST /api/admin/intento/<alumno>/<id>
+   (POST = visto). servidor/correo.mjs: SMTP propio sin dependencias (Gmail 465 cifrado), correo corto por
+   intento y por aviso de bandera, límites (20 por alumno y hora, 200 al día), carpeta <datos>\correos si no hay
+   cuenta, <datos>\correos\pendientes con reintento cada 5 min, rechazados aparte.
+ - Configuración fuera del repo: <datos>\correo.json, o correo-clave.txt con la dirección y la contraseña en dos
+   líneas (el servidor lo recoge y borra el .txt). Pasos para Adam: docs\loop-banco-40\correo-pasos.txt.
+ - Parte de profesor en la app (src/pantallas/Profesor.tsx, src/motor/profe.ts): rutas #/profe y
+   #/profe/intento/<alumno>/<id> (a donde lleva el botón del correo); solo perfil de profesor + clave del
+   ordenador (por defecto se guarda solo mientras dura la pestaña; casilla «Recordar en este dispositivo»).
+ - Arreglado de la revisión anterior: el diccionario en Windows (línea de órdenes escrita, corta también el
+   proceso hijo, espera de 40 s; comprobado con UNA consulta real) y los avisos de bandera (el pendiente ya no
+   sale como enviado, se reintenta al abrir, cada aviso sale con la cuenta de quien lo puso).
+ - Pruebas: node scripts/probar-correos.mjs (carpeta y servidor de correo de mentira, 67 comprobaciones),
+   node scripts/probar-servidor.mjs, 257 pruebas de la app, tres compilaciones y un recorrido en navegador
+   (alumna inventada, PC «apagado», correo, enlace, profesor). Los datos reales de C:\dev\english-lab-entregas
+   NO se han tocado; el servidor real no estaba abierto.
+ - Revisión de código en nivel medio: 10 cosas, las 10 arregladas. /security-review NO se pudo lanzar (la sesión
+   no estaba abierta en la carpeta del repo): repaso de seguridad hecho a mano; lanzarla desde esta carpeta.
+ FALTA (necesita a Adam):
+ - Su contraseña de aplicación (correo-pasos.txt) y una prueba real con un alumno de mentira (paso 3.6).
+ - Publicar: unir a la principal y reiniciar el servidor real con el código nuevo. Sin eso no hay nada en real.
+   El botón del correo abre la app pública, que hasta publicar no tiene la parte de profesor.
+ - Paso 3.0 (notificaciones que saltan: Telegram, avisos de la app o las dos): elegir.
+ - Paso 3.4 (propuesta de corrección del Writing con Claude, gasta cupo) y 3.5 (audio del Speaking en el correo).
+ - Resto del 2.3: ficha de cada alumno (partes flojas, fallos que repite) y aprobar el Writing desde la app.
+ - La nota de la lista y del correo la manda el móvil del alumno; al abrir el intento se vuelve a corregir.
+ - Salir de un ejercicio sin corregir no deja registro («lo dejó a medias» = preguntas sin contestar).
+
 SEGUNDA TANDA (30/11 noche): Adam dijo «sigue generando exámenes» y después se fue de casa (avisar por Telegram
 al terminar cada examen, sin rutas ni códigos). Lo nuevo se guarda con commit local; no se sube a GitHub ni se une
 a master sin que lo diga. Orden de esta tanda: B2 4, PAU 18, C1 17.

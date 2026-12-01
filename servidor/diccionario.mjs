@@ -54,17 +54,44 @@ export function extraerJson(texto) {
   try { return JSON.parse(texto.slice(ini, fin + 1)); } catch { return null; }
 }
 
+/** El modelo que se pide a Claude: solo letras, cifras, punto y guion (va en una línea de órdenes). */
+export function modeloSeguro(m) {
+  return /^[A-Za-z0-9.-]{1,60}$/.test(String(m ?? '')) ? String(m) : 'haiku';
+}
+
+/**
+ * Cómo se lanza `claude` sin herramientas y sin guardar sesión. En Windows se pasa por el intérprete (así vale tanto
+ * claude.exe como claude.cmd) con la línea ya escrita: si se dejaran los argumentos sueltos, el '' de --tools se
+ * perdería y --tools se comería el argumento siguiente.
+ */
+export function ordenClaude(modelo, windows = process.platform === 'win32') {
+  const m = modeloSeguro(modelo);
+  return windows
+    ? { orden: `claude -p --model ${m} --tools "" --no-session-persistence`, args: [], shell: true }
+    : { orden: 'claude', args: ['-p', '--model', m, '--tools', '', '--no-session-persistence'], shell: false };
+}
+
+/** Corta el proceso y, en Windows, también a sus hijos (si no, queda claude vivo detrás del intérprete). */
+function matar(p) {
+  if (process.platform === 'win32' && p.pid) spawn('taskkill', ['/T', '/F', '/PID', String(p.pid)], { stdio: 'ignore' }).on('error', () => p.kill());
+  else p.kill();
+}
+
+// El móvil espera 45 s: el servidor corta antes para que el alumno reciba una respuesta clara y no un silencio.
+const ESPERA_CLAUDE_MS = 40_000;
+
 function preguntarClaude(prompt) {
   return new Promise((ok, mal) => {
-    const modelo = process.env.DICCIONARIO_MODELO || 'haiku';
-    const p = spawn('claude', ['-p', '--model', modelo, '--tools', '', '--no-session-persistence'], { shell: process.platform === 'win32', stdio: ['pipe', 'pipe', 'pipe'] });
+    const { orden, args, shell } = ordenClaude(process.env.DICCIONARIO_MODELO || 'haiku');
+    const p = spawn(orden, args, { shell, stdio: ['pipe', 'pipe', 'pipe'], windowsHide: true });
     let salida = '';
     let error = '';
-    const t = setTimeout(() => { p.kill(); mal(new Error('Claude tarda demasiado')); }, 60_000);
+    const t = setTimeout(() => { matar(p); mal(new Error('Claude tarda demasiado')); }, ESPERA_CLAUDE_MS);
     p.stdout.on('data', (d) => (salida += d));
     p.stderr.on('data', (d) => (error += d));
     p.on('error', (e) => { clearTimeout(t); mal(e); });
     p.on('close', (c) => { clearTimeout(t); c === 0 ? ok(salida) : mal(new Error(`claude falló (${c}): ${error.slice(0, 200)}`)); });
+    p.stdin.on('error', () => { /* claude se cerró antes de leer: lo cuenta el «close» */ });
     p.stdin.end(prompt);
   });
 }

@@ -1,5 +1,6 @@
 // Servidor de entregas de English Lab (en el PC de Adam, sin dependencias): recibe los writings y las grabaciones de
 // speaking que los alumnos mandan desde el móvil, y deja a Adam corregirlas en una página (/corregir) y ponerles nota.
+// También guarda cada intento entero de cada alumno (/api/intento) y avisa a Adam con un correo corto (correo.mjs).
 // Los datos viven FUERA del repo (por defecto C:\dev\english-lab-entregas): son datos de alumnos.
 //
 // Uso:  node servidor/servidor.mjs            (puerto 4180)     o     servidor\arrancar.ps1
@@ -12,6 +13,7 @@ import { existsSync, mkdirSync, readFileSync, readdirSync, renameSync, unlinkSyn
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { consultar, limpiaContexto, limpiaPalabra } from './diccionario.mjs';
+import { avisarPorCorreo, correoAviso, correoIntento, enlaceApp, reintentarPendientes, unaLinea } from './correo.mjs';
 
 const AQUI = dirname(fileURLToPath(import.meta.url));
 const PUERTO = Number(process.env.PUERTO ?? 4180);
@@ -36,9 +38,13 @@ function leerPerfiles() {
   const fuente = readFileSync(process.env.PERFILES_TS ?? join(AQUI, '..', 'src', 'motor', 'perfiles.ts'), 'utf8');
   const perfiles = new Map();
   for (const m of fuente.matchAll(/\{\s*id:\s*'([a-z0-9-]+)'[^}]*?pin:\s*'([0-9a-f]{64})'/g)) perfiles.set(m[1], m[2]);
+  // El nombre de pila de cada alumno (lo único suyo que sale en los correos).
+  for (const m of fuente.matchAll(/\{\s*id:\s*'([a-z0-9-]+)',\s*nombre:\s*'([^'\\]{1,40})'/g)) NOMBRES.set(m[1], m[2]);
   return perfiles;
 }
+const NOMBRES = new Map();
 const PERFILES = leerPerfiles();
+const nombreDe = (alumno) => unaLinea(NOMBRES.get(alumno) ?? alumno, 40);
 
 const igual = (a, b) => {
   const x = Buffer.from(String(a));
@@ -157,6 +163,63 @@ function listarEntregas(alumno) {
   return todas.sort((x, y) => y.fecha.localeCompare(x.fecha));
 }
 
+// ---- intentos: todo lo que hace cada alumno, un archivo por intento ----
+const MAX_INTENTO = 150_000;
+const EXAMENES = ['c1', 'pau', 'b1', 'b2', 'b1can', 'b2can'];
+const DESTREZAS = ['reading-use', 'comprension-escrita', 'writing', 'listening', 'speaking', 'mediacion', 'prueba'];
+/** Texto que escribió el alumno: se guarda tal cual salvo caracteres de control, y recortado. */
+const textoLibre = (t, max) => String(t ?? '').replace(/[\u0000-\u0008\u000b-\u001f\u007f]/g, '').slice(0, max);
+const entero = (v, min, max) => { const n = Math.trunc(Number(v)); return Number.isFinite(n) ? Math.min(max, Math.max(min, n)) : min; };
+const carpetaIntentos = (alumno) => join(RAIZ, 'intentos', alumno);
+
+/** Deja el intento con la forma esperada, venga lo que venga del móvil. Lanza 400 si no tiene pies ni cabeza. */
+function limpiarIntento(d, alumno) {
+  const id = String(d.id ?? '');
+  if (!/^[a-z0-9]{8,40}$/.test(id)) throw new Fallo(400, 'Intento no válido.');
+  if (!Array.isArray(d.partes) || d.partes.length < 1 || d.partes.length > 20) throw new Fallo(400, 'Intento no válido.');
+  const cuando = Date.parse(String(d.fecha ?? ''));
+  const ahora = Date.now();
+  // La fecha es la del móvil (el intento pudo esperar sin conexión), pero nunca del futuro ni de hace más de un año.
+  const fecha = new Date(Number.isFinite(cuando) && cuando <= ahora + 60_000 && cuando > ahora - 366 * 86_400_000 ? cuando : ahora).toISOString();
+  const partes = d.partes.map((p) => {
+    if (!p || typeof p !== 'object') throw new Fallo(400, 'Intento no válido.');
+    const ejercicio = idEjercicio(p.ejercicio);
+    if (!ejercicio || !EXAMENES.includes(p.examen) || !DESTREZAS.includes(p.destreza)) throw new Fallo(400, 'Intento no válido.');
+    const total = entero(p.total, 0, 200);
+    const respuestas = {};
+    if (p.respuestas && typeof p.respuestas === 'object' && !Array.isArray(p.respuestas)) {
+      for (const [n, v] of Object.entries(p.respuestas).slice(0, 80)) {
+        if (/^\d{1,3}$/.test(n) && typeof v === 'string') respuestas[n] = textoLibre(v, 6000);
+      }
+    }
+    return { ejercicio, examen: p.examen, destreza: p.destreza, numero: entero(p.numero, 0, 9999), parte: entero(p.parte, 0, 99), nombreParte: limpio(p.nombreParte, 80), aciertos: entero(p.aciertos, 0, total), total, vacias: entero(p.vacias, 0, 200), segundos: entero(p.segundos, 0, 86_400), respuestas };
+  });
+  return { id, alumno, fecha, recibido: new Date(ahora).toISOString(), segundos: entero(d.segundos, 0, 86_400), partes };
+}
+
+/** Lo justo de cada intento de un alumno (sin las respuestas) y lo que ocupa. Se lee del disco una sola vez y se
+ *  mantiene en memoria: solo este servidor escribe en esa carpeta. */
+const indiceIntentos = new Map();
+function intentosDe(alumno) {
+  let lista = indiceIntentos.get(alumno);
+  if (lista) return lista;
+  lista = [];
+  const c = carpetaIntentos(alumno);
+  if (existsSync(c)) {
+    for (const f of readdirSync(c).filter((x) => x.endsWith('.json'))) {
+      try {
+        const texto = readFileSync(join(c, f), 'utf8');
+        lista.push({ ...resumenIntento(JSON.parse(texto)), bytes: Buffer.byteLength(texto) });
+      } catch { /* archivo a medias: se ignora */ }
+    }
+  }
+  indiceIntentos.set(alumno, lista);
+  return lista;
+}
+const MAX_INTENTOS_ALUMNO = 5000;
+/** Lo justo de un intento para la lista del profesor (sin las respuestas). */
+const resumenIntento = (i) => ({ id: i.id, alumno: i.alumno, nombre: nombreDe(i.alumno), fecha: i.fecha, segundos: i.segundos, visto: i.visto === true, partes: i.partes.map((p) => ({ ejercicio: p.ejercicio, examen: p.examen, destreza: p.destreza, numero: p.numero, parte: p.parte, nombreParte: p.nombreParte, aciertos: p.aciertos, total: p.total, vacias: p.vacias })) });
+
 const carpetaAvisos = join(RAIZ, 'avisos');
 const archivoNotas = join(RAIZ, 'notas.json');
 const leerNotas = () => (existsSync(archivoNotas) ? JSON.parse(readFileSync(archivoNotas, 'utf8')) : {});
@@ -219,6 +282,30 @@ const servidor = createServer(async (req, res) => {
         throw new Fallo(e.estado ?? 502, e.message);
       }
     }
+    // Un intento entero (lo que contestó en cada pregunta, la nota y el tiempo). El móvil lo reenvía hasta que llega:
+    // si ya estaba, se contesta que sí y no se guarda ni se avisa otra vez.
+    if (req.method === 'POST' && url.pathname === '/api/intento') {
+      const alumno = alumnoDe(req);
+      if (demasiados(`intento:${alumno}`)) throw new Fallo(429, 'Demasiados envíos seguidos.');
+      const intento = limpiarIntento(objetoJson(await cuerpo(req, MAX_INTENTO)), alumno);
+      const c = carpetaIntentos(alumno);
+      const ruta = join(c, `${intento.id}.json`);
+      if (existsSync(ruta)) return responder(res, 200, { ok: true, repetido: true }, cors);
+      // La cuota del alumno cuenta también lo que ocupan sus intentos, no solo sus writings y audios.
+      const suyos = intentosDe(alumno);
+      const ocupan = suyos.reduce((s, i) => s + i.bytes, 0);
+      if (discoDe(alumno) + ocupan > MAX_DISCO_ALUMNO || suyos.length >= MAX_INTENTOS_ALUMNO) throw new Fallo(507, 'Espacio lleno: avisa a Adam.');
+      const ids = new Set(intento.partes.map((p) => p.ejercicio));
+      const vez = 1 + suyos.filter((i) => i.partes.some((p) => ids.has(p.ejercicio))).length;
+      mkdirSync(c, { recursive: true });
+      const texto = JSON.stringify(intento, null, 1);
+      writeFileSync(`${ruta}.tmp`, texto);
+      renameSync(`${ruta}.tmp`, ruta);
+      suyos.push({ ...resumenIntento(intento), bytes: Buffer.byteLength(texto) });
+      // El correo sale aparte: si falla o tarda, el intento ya está guardado y el alumno no espera.
+      void avisarPorCorreo(RAIZ, alumno, correoIntento(intento, nombreDe(alumno), vez, `${enlaceApp(RAIZ)}#/profe/intento/${alumno}/${intento.id}`));
+      return responder(res, 201, { ok: true }, cors);
+    }
     if (req.method === 'GET' && url.pathname === '/api/notas') {
       const alumno = alumnoDe(req);
       return responder(res, 200, { [alumno]: leerNotas()[alumno] ?? [] }, cors);
@@ -236,7 +323,10 @@ const servidor = createServer(async (req, res) => {
       mkdirSync(carpetaAvisos, { recursive: true });
       const nombre = `${alumno}__${ejercicio}__${n}.json`;
       const aviso = { id: nombre.slice(0, -5), alumno, fecha: new Date().toISOString(), ejercicio, n, numero: Number(d.numero) || 0, parte: Number(d.parte) || 0, motivo, comentario: limpio(d.comentario, 500), respuesta: limpio(d.respuesta, 300) };
+      // Reenviar el mismo aviso pisa el archivo, pero solo el primero manda correo.
+      const nuevo = !existsSync(join(carpetaAvisos, nombre));
       writeFileSync(join(carpetaAvisos, nombre), JSON.stringify(aviso, null, 1));
+      if (nuevo) void avisarPorCorreo(RAIZ, alumno, correoAviso(aviso, nombreDe(alumno), `${enlaceApp(RAIZ)}#/profe`));
       return responder(res, 201, { ok: true }, cors);
     }
 
@@ -245,6 +335,27 @@ const servidor = createServer(async (req, res) => {
     if (url.pathname.startsWith('/api/admin/')) {
       adamAutorizado(req);
       if (req.method === 'GET' && url.pathname === '/api/admin/entregas') return responder(res, 200, listarEntregas(), cors);
+      // Los intentos de todos los alumnos, del más nuevo al más viejo (sin las respuestas: eso va en el de abajo).
+      if (req.method === 'GET' && url.pathname === '/api/admin/intentos') {
+        const todos = [...PERFILES.keys()].flatMap((a) => intentosDe(a)).sort((a, b) => String(b.fecha).localeCompare(String(a.fecha)));
+        return responder(res, 200, todos.slice(0, 400).map(({ bytes: _bytes, ...resumen }) => resumen), cors);
+      }
+      const mi = /^\/api\/admin\/intento\/([a-z0-9-]{1,40})\/([a-z0-9]{8,40})$/.exec(url.pathname);
+      if (mi && (req.method === 'GET' || req.method === 'POST')) {
+        if (!PERFILES.has(mi[1])) throw new Fallo(404, 'No existe.');
+        const ruta = join(carpetaIntentos(mi[1]), `${mi[2]}.json`);
+        if (!existsSync(ruta)) throw new Fallo(404, 'No existe.');
+        const intento = JSON.parse(readFileSync(ruta, 'utf8'));
+        // POST = Adam ya lo ha visto: deja de salir como nuevo en su lista.
+        if (req.method === 'POST' && intento.visto !== true) {
+          intento.visto = true;
+          writeFileSync(`${ruta}.tmp`, JSON.stringify(intento, null, 1));
+          renameSync(`${ruta}.tmp`, ruta);
+          const enIndice = intentosDe(mi[1]).find((x) => x.id === intento.id);
+          if (enIndice) enIndice.visto = true;
+        }
+        return responder(res, 200, { ...intento, nombre: nombreDe(intento.alumno) }, cors);
+      }
       if (req.method === 'GET' && url.pathname === '/api/admin/avisos') {
         const lista = existsSync(carpetaAvisos) ? readdirSync(carpetaAvisos).filter((f) => f.endsWith('.json')).map((f) => { try { return JSON.parse(readFileSync(join(carpetaAvisos, f), 'utf8')); } catch { return null; } }).filter(Boolean) : [];
         return responder(res, 200, lista.sort((a, b) => String(b.fecha).localeCompare(String(a.fecha))), cors);
@@ -300,6 +411,11 @@ const servidor = createServer(async (req, res) => {
     responder(res, estado, { error: e instanceof Fallo ? e.message : 'Error del servidor.' }, { ...cors, Connection: 'close' });
   }
 });
+
+// Los correos que no pudieron salir (sin red, Gmail caído) se reintentan al arrancar y cada cinco minutos.
+const reintento = setInterval(() => { void reintentarPendientes(RAIZ); }, Number(process.env.CORREO_REINTENTO_MS ?? 300_000));
+reintento.unref();
+void reintentarPendientes(RAIZ);
 
 servidor.requestTimeout = 120_000;
 servidor.listen(PUERTO, '127.0.0.1', () => {

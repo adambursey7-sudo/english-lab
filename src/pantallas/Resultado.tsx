@@ -3,6 +3,7 @@ import { AvisoConexion } from '../componentes/AvisoConexion';
 import { useEffect, useRef, useState } from 'react';
 import type { Destreza, Ejercicio, Respuestas } from '../banco/tipos';
 import { apuntarResultado, intentosDe, leerHistorial, respuestasCorregibles } from '../motor/historial';
+import { encolarIntento, montarIntento, subirPendientes } from '../motor/intentos';
 import { Diccionario } from '../componentes/Diccionario';
 import { InsigniaVez } from '../componentes/InsigniaVez';
 import { NOMBRES_EXAMEN, etiquetaParte } from '../banco/tipos';
@@ -28,9 +29,13 @@ interface Props {
   visto?: boolean;
   /** Se está revisando un intento de otro día (desde «Mis ejercicios»): no se apunta nada y se dice de cuándo era. */
   revision?: string;
+  /** El profesor está viendo el intento de un alumno: su nombre de pila. */
+  deQuien?: string;
+  /** Segundos que estuvo en cada ejercicio (para el registro del intento). */
+  tiempos?: Record<string, number>;
 }
 
-export function Resultado({ lista, respuestas, onRepetir, onInicio, onEmpezar, onConsejos, visto, revision }: Props) {
+export function Resultado({ lista, respuestas, onRepetir, onInicio, onEmpezar, onConsejos, visto, revision, deQuien, tiempos }: Props) {
   // Lo que había apuntado antes de esta corrección (se lee una vez, antes de apuntar la de ahora).
   const apuntado = useRef(false);
   const [antes] = useState(() => (revision ? [] : leerHistorial()));
@@ -56,7 +61,14 @@ export function Resultado({ lista, respuestas, onRepetir, onInicio, onEmpezar, o
   useEffect(() => {
     if (visto || revision || todoVacio || apuntado.current) return;
     apuntado.current = true;
-    apuntarResultado(corregidos.map((c) => ({ id: c.ejercicio.id, aciertos: c.aciertos, total: c.total, respuestas: respuestasCorregibles(c.ejercicio, respuestas[c.ejercicio.id] ?? {}) })));
+    // El intento entero: se apunta en el móvil (cada ejercicio con lo que contestó) y se deja en la cola para subir al
+    // PC del profesor; si ahora no hay conexión, sube solo más tarde.
+    const intento = montarIntento(corregidos, respuestas, tiempos);
+    apuntarResultado(corregidos.map((c, k) => ({ id: c.ejercicio.id, aciertos: c.aciertos, total: c.total, respuestas: respuestasCorregibles(c.ejercicio, respuestas[c.ejercicio.id] ?? {}), intento: intento.id, segundos: intento.partes[k].segundos, vacias: intento.partes[k].vacias })));
+    if (perfilActivo()) {
+      encolarIntento(intento);
+      void subirPendientes();
+    }
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
@@ -77,7 +89,7 @@ export function Resultado({ lista, respuestas, onRepetir, onInicio, onEmpezar, o
       </header>
 
       <main className="contenido">
-        {revision && <p className="aviso-revision">Estás viendo tu intento de {revision}. Aquí no se apunta nada nuevo.</p>}
+        {revision && <p className="aviso-revision">{deQuien ? `Intento de ${deQuien}, del ${revision}. Lo ves como lo ve ${deQuien}; aquí no se apunta nada.` : `Estás viendo tu intento de ${revision}. Aquí no se apunta nada nuevo.`}</p>}
         {soloLibre ? (
           <div className="hoja nota-grande">
             <div className="cifra" style={{ fontSize: 28 }}>{todoVacio ? 'Sin contestar' : pendientes > 0 ? 'Guardado' : 'Terminado'}</div>
@@ -204,6 +216,11 @@ export function Resultado({ lista, respuestas, onRepetir, onInicio, onEmpezar, o
           </section>
         ))}
 
+        {deQuien ? (
+          <div className="acciones">
+            <button className="btn" onClick={onInicio}>Volver a los intentos</button>
+          </div>
+        ) : (
         <div className="acciones">
           {onConsejos && examen === 'c1' && destreza !== 'prueba' && (
             <button type="button" className="btn sec" onClick={() => onConsejos(destreza, unaParte ? primero.parte : 0)}>
@@ -225,6 +242,7 @@ export function Resultado({ lista, respuestas, onRepetir, onInicio, onEmpezar, o
             {(siguiente || !unaParte) && <button className="btn sec" onClick={onInicio}>Inicio</button>}
           </div>
         </div>
+        )}
       </main>
       <Diccionario />
     </div>

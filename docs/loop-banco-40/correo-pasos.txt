@@ -1,0 +1,40 @@
+CORREOS DE ENGLISH LAB: QUÉ TIENES QUE HACER TÚ (una sola vez)
+
+Hoy no sale ningún correo de verdad. Todo está hecho y probado con un servidor de correo de mentira.
+Para que empiecen a llegarte, faltan estas tres cosas. Las dos primeras son tuyas.
+
+1. LA CONTRASEÑA DE LA CUENTA QUE ENVÍA
+   a) Entra en la cuenta de Gmail que elegiste para los avisos.
+   b) Activa la verificación en dos pasos, si no la tienes: myaccount.google.com > Seguridad.
+   c) Abre myaccount.google.com/apppasswords y crea una contraseña de aplicación. Ponle de nombre «English Lab».
+      Google te enseña 16 letras en cuatro grupos.
+   d) Abre el Bloc de notas y escribe dos líneas:
+        primera línea: la dirección de esa cuenta
+        segunda línea: las 16 letras (con o sin espacios, da igual)
+   e) Guárdalo como  correo-clave.txt  dentro de  C:\dev\english-lab-entregas
+   No la pegues en el chat ni la mandes por ningún sitio.
+   La próxima vez que arranque el servidor, la guarda en su sitio y borra ese archivo él solo.
+
+2. DECIR QUE SÍ A PUBLICAR
+   Los alumnos todavía usan la versión de antes. Hasta que no se una este trabajo a la versión principal y se
+   publique, sus intentos no se guardan en tu PC y no hay correos. Eso lo decides tú.
+
+3. ARRANCAR EL SERVIDOR CON LA VERSIÓN NUEVA
+   Después de publicar hay que cerrar el servidor de tu PC y abrirlo otra vez. Te aviso antes de tocarlo.
+
+CÓMO SABER QUE FUNCIONA
+   Haré una prueba con un alumno de mentira y te pediré que mires si te ha llegado el correo.
+
+MIENTRAS NO HAYA CONTRASEÑA
+   El servidor no manda nada. Cada correo que te habría llegado queda guardado como archivo en
+   C:\dev\english-lab-entregas\correos  para que puedas ver cómo es.
+
+SI UN DÍA FALLA EL ENVÍO (sin internet, Gmail caído)
+   El intento del alumno se guarda igual. El correo espera en la carpeta  correos\pendientes  y sale solo
+   cuando vuelve la conexión. No se pierde ninguno.
+
+LA CLAVE PARA ENTRAR EN LA PARTE DE PROFESOR
+   Al pulsar el botón del correo, la app te pide una vez la clave del ordenador. Es la que está en
+   C:\dev\english-lab-entregas\clave-adam.txt
+   Si marcas «Recordar en este dispositivo», no te la vuelve a pedir en ese móvil u ordenador.
+   Márcalo solo en un aparato tuyo.

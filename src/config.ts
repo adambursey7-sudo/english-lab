@@ -24,4 +24,5 @@ export function enlaceAudioMezcla(ids: string[], base: string = baseApp()): stri
  * El servidor de entregas del PC de Adam (`servidor/servidor.mjs`, abierto con Tailscale Funnel): recibe writings y
  * grabaciones de speaking y devuelve las notas. Vacío = no hay servidor y se comparte por WhatsApp como antes.
  */
-export const URL_SERVIDOR: string = import.meta.env.MODE === 'producto' ? '' : 'https://msi.tail0b94b8.ts.net:10000';
+// Al probar en local se puede apuntar a otro servidor con la variable VITE_URL_SERVIDOR (nunca en la versión de venta).
+export const URL_SERVIDOR: string = import.meta.env.MODE === 'producto' ? '' : ((import.meta.env.VITE_URL_SERVIDOR as string | undefined) ?? 'https://msi.tail0b94b8.ts.net:10000');

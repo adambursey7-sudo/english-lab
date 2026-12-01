@@ -246,7 +246,7 @@ section { display: grid; gap: 14px; }
 
   <section>
     <h2>Cómo va a quedar</h2>
-    <p class="nota">Dos bocetos dibujados. Todavía no están hechos en la app; el contenido es un ejemplo.</p>
+    <p class="nota">Dos bocetos dibujados del principio. El correo ya está hecho (más corto que este dibujo: mira el diario). Las tres partes de cada fallo todavía no.</p>
     <div class="bocetos">
       <div class="movil">
         <header>Lo que ve el alumno al fallar</header>
@@ -270,6 +270,53 @@ section { display: grid; gap: 14px; }
 
   <section>
     <h2>Diario</h2>
+    <article class="entrada">
+      <span class="sobre">1 de diciembre · noche · los correos</span>
+      <h3>Cada intento se guarda entero y te avisa con un correo corto</h3>
+      <div class="capturas">
+        <figure class="captura">
+          <img src="img/correos/correo.png" alt="El correo: «Lucía ha terminado un intento», con el examen, segundo intento, nota 4 de 8, fallos 4 y el botón «Ver el intento»" loading="lazy">
+          <figcaption>El correo. Corto, solo con el nombre de pila. El botón abre ese intento en la app.</figcaption>
+        </figure>
+        <figure class="captura">
+          <img src="img/correos/profe-lista.png" alt="Parte de profesor: lista de intentos con el nombre, el examen, la hora, la nota y la etiqueta «Nuevo» en el que no se ha abierto" loading="lazy">
+          <figcaption>Tu parte de profesor, dentro de la app. Los intentos de todos, los nuevos marcados.</figcaption>
+        </figure>
+        <figure class="captura">
+          <img src="img/correos/profe-intento.png" alt="Un intento abierto por el profesor: «Intento de Lucía, del 1 de diciembre», con la nota y la corrección" loading="lazy">
+          <figcaption>Un intento abierto. Lo ves igual que la alumna, con cada fallo y su explicación.</figcaption>
+        </figure>
+        <figure class="captura">
+          <img src="img/correos/mis-intentos.png" alt="Mis intentos, en el móvil de la alumna: el mismo ejercicio con su primer y su segundo intento, cada uno con un botón «Ver»" loading="lazy">
+          <figcaption>Lo que ve la alumna: todos sus intentos, cada uno con su «Ver».</figcaption>
+        </figure>
+      </div>
+      <div class="dos">
+        <div>
+          <span class="etiqueta hecho">Hecho</span>
+          <ul>
+            <li>Cada intento se guarda entero en el móvil y en tu PC: qué contestó, la nota, el tiempo y lo que dejó sin contestar.</li>
+            <li>Si no hay conexión o tu PC está apagado, el intento espera en el móvil y sube solo después. No se pierde.</li>
+            <li>La alumna ve todos sus intentos de cada ejercicio y puede abrir cualquiera.</li>
+            <li>Tu PC manda un correo corto por intento y otro cuando alguien marca una pregunta con la bandera.</li>
+            <li>Si el envío falla, el correo espera en una carpeta y sale solo cuando vuelve la conexión.</li>
+            <li>Parte de profesor dentro de la app: lista de intentos, filtro por alumno y cada intento abierto como lo ve el alumno.</li>
+            <li>Probado con un servidor de correo de mentira y una carpeta de mentira. Tus datos reales no se han tocado.</li>
+          </ul>
+        </div>
+        <div>
+          <span class="etiqueta mejorable">Mejorable</span>
+          <ul>
+            <li>Hoy no sale ningún correo de verdad: falta tu contraseña y falta publicar.</li>
+            <li>La nota del correo es la que calcula el móvil del alumno. Al abrir el intento, la app la vuelve a corregir.</li>
+            <li>Si un alumno sale de un ejercicio sin corregirlo, no queda registrado.</li>
+            <li>Faltan tres cosas del plan que necesitan que elijas: las notificaciones que saltan, la corrección propuesta del Writing y la ficha de cada alumno.</li>
+            <li>La revisión de seguridad automática no pudo lanzarse desde esta sesión. La hice a mano.</li>
+          </ul>
+        </div>
+      </div>
+      <p class="nota">Guardado en tu PC, sin subir a GitHub. Los pasos que te tocan están en el archivo correo-pasos.txt de la carpeta docs\loop-banco-40.</p>
+    </article>
     <article class="entrada">
       <span class="sobre">1 de diciembre · noche</span>
       <h3>El alumno ya ve qué ha hecho y cómo le ha ido</h3>
@@ -782,7 +829,9 @@ section { display: grid; gap: 14px; }
     <h2>Lo que necesito de ti</h2>
     <div class="pendiente">
       <ol>
-        <li>La contraseña de aplicación de la cuenta de Gmail que diste, para que los avisos salgan solos. Se crea una vez en myaccount.google.com/apppasswords (antes hay que activar la verificación en dos pasos). Guárdala en un archivo de texto llamado correo-clave.txt dentro de C:\dev\english-lab-entregas. No me la pegues en el chat.</li>
+        <li>La contraseña de aplicación de la cuenta de Gmail que diste, para que los correos salgan de verdad. Los pasos, uno a uno, están en C:\dev\english-lab-t-banco-40\docs\loop-banco-40\correo-pasos.txt. No me la pegues en el chat.</li>
+        <li>Decir si se publica: hasta entonces los alumnos usan la versión de antes y no hay intentos guardados ni correos.</li>
+        <li>Elegir cómo quieres las notificaciones que saltan: el Telegram que ya usas, avisos de la propia app, o las dos cosas.</li>
         <li>Los ejercicios en los que viste errores, para empezar la revisión por ahí.</li>
         <li>Abrir las cuatro sesiones nuevas para ir más rápido. Los pasos están en C:\dev\english-lab-t-banco-40\docs\loop-banco-40\sesiones\LEEME-para-Adam.txt.</li>
       </ol>

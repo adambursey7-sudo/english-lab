@@ -179,8 +179,8 @@ export function MisResultados({ perfil, onInicio, onEmpezar, onRevisar }: Props)
 
             {fichas.length > 0 && (
               <section className="bloque">
-                <h2>Mis ejercicios</h2>
-                <p className="silencio pequeno">El color dice cómo te ha ido: verde, perfecto; amarillo, a medias; rojo, mal. Debajo, los errores de cada intento.</p>
+                <h2>Mis intentos</h2>
+                <p className="silencio pequeno">Cada ejercicio con todos sus intentos. El color dice cómo te ha ido: verde, perfecto; amarillo, a medias; rojo, mal. Toca «Ver» para ver qué contestaste cada vez.</p>
                 <div className="lista">
                   {fichas.slice(0, 40).map((f) => {
                     const marca = marcaEjercicio(f.intentos, f.ejercicio, misNotas);
@@ -190,8 +190,18 @@ export function MisResultados({ perfil, onInicio, onEmpezar, onRevisar }: Props)
                       <small>{NOMBRES_EXAMEN[f.ejercicio.examen]} · {NOMBRES_DESTREZA[f.ejercicio.destreza]}</small>
                       <span className="estado"><Punto />{marca.texto} · {textoIntentos(marca.intentos)}</span>
                       {f.recordatorio && f.intentos.length > 1 && <span className="recordatorio">{f.recordatorio}</span>}
+                      {f.revisables.length > 1 && (
+                        <ul className="intentos-lista">
+                          {f.revisables.slice(-6).map(({ vez, registro }) => (
+                            <li key={`${registro.fecha}-${vez}`}>
+                              <span>{vez}.º intento · {diaCorto(registro.fecha)} · <b>{registro.aciertos} de {registro.total}</b></span>
+                              <button type="button" className="btn chico sec" aria-label={`Ver el intento ${vez}`} onClick={() => onRevisar(f.ejercicio, registro)}>Ver</button>
+                            </li>
+                          ))}
+                        </ul>
+                      )}
                       <span className="acciones-ejercicio">
-                        {f.revisable && <button type="button" className="btn chico sec" onClick={() => onRevisar(f.ejercicio, f.revisable!)}>Ver mis errores</button>}
+                        {f.revisables.length === 1 && <button type="button" className="btn chico sec" onClick={() => onRevisar(f.ejercicio, f.revisables[0].registro)}>Ver mis errores</button>}
                         <button type="button" className="btn chico sec" onClick={() => onEmpezar([f.ejercicio])}>Repetir</button>
                       </span>
                     </div>
@@ -291,6 +301,11 @@ export function agruparPorDia(historial: Registro[], ahora = new Date()): Dia[] 
 
 function claveDia(d: Date): string {
   return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+}
+
+function diaCorto(iso: string): string {
+  const d = new Date(iso);
+  return Number.isNaN(d.getTime()) ? '' : d.toLocaleDateString('es-ES', { day: 'numeric', month: 'short' });
 }
 
 function hora(iso: string): string {

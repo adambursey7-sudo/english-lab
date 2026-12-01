@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import type { Ejercicio } from '../banco/tipos';
-import { MOTIVOS, enviarAviso, yaAvisado, type MotivoAviso } from '../motor/avisos';
+import { MOTIVOS, enviarAviso, estadoAviso, type MotivoAviso } from '../motor/avisos';
 
 interface Props {
   ejercicio: Ejercicio;
@@ -13,7 +13,7 @@ export function AvisoEjercicio({ ejercicio, n, respuesta }: Props) {
   const [abierto, setAbierto] = useState(false);
   const [motivo, setMotivo] = useState<MotivoAviso>('respuesta-mal');
   const [comentario, setComentario] = useState('');
-  const [estado, setEstado] = useState<'nuevo' | 'enviando' | 'llegado' | 'pendiente'>(() => (yaAvisado(ejercicio.id, n) ? 'llegado' : 'nuevo'));
+  const [estado, setEstado] = useState<'nuevo' | 'enviando' | 'llegado' | 'pendiente'>(() => estadoAviso(ejercicio.id, n));
 
   const enviar = async () => {
     setEstado('enviando');

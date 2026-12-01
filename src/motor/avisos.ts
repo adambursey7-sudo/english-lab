@@ -4,7 +4,8 @@ import { credencialesActivas } from './perfiles';
 
 /**
  * Avisos de «este ejercicio parece tener un error». El alumno pulsa la bandera junto al número y el aviso llega al
- * PC de Adam (`/api/aviso`). Si no hay servidor o sesión, se guarda en el móvil y se reintenta en el siguiente aviso.
+ * PC de Adam (`/api/aviso`). Si no hay servidor o sesión, se guarda en el móvil y se reintenta al abrir la app, al
+ * volver la conexión y con el siguiente aviso.
  */
 export type MotivoAviso = 'respuesta-mal' | 'pregunta-rara' | 'audio-texto' | 'otro';
 
@@ -25,6 +26,8 @@ export interface Aviso {
   respuesta: string;
   fecha: string;
   enviado: boolean;
+  /** Quién lo puso (en un móvil compartido, cada aviso sale con la cuenta de su autor). Los antiguos no lo llevan. */
+  alumno?: string;
 }
 
 const CLAVE = 'english-lab:avisos:v1';
@@ -47,8 +50,37 @@ function guardar(l: Aviso[]): void {
   }
 }
 
-export function yaAvisado(ejercicio: string, n: number): boolean {
-  return leerAvisos().some((a) => a.ejercicio === ejercicio && a.n === n);
+const mismo = (a: Aviso, b: Pick<Aviso, 'ejercicio' | 'n' | 'alumno'>) => a.ejercicio === b.ejercicio && a.n === b.n && a.alumno === b.alumno;
+/** Los avisos de quien tiene la sesión abierta (los antiguos, sin autor, se enseñan a todos pero no se reenvían solos). */
+const esDe = (a: Aviso, alumno: string | undefined) => a.alumno === undefined || a.alumno === alumno;
+
+/** Cómo está el aviso de esa pregunta: sin poner, puesto y llegado al PC de Adam, o puesto y esperando para salir. */
+export function estadoAviso(ejercicio: string, n: number): 'nuevo' | 'llegado' | 'pendiente' {
+  const alumno = credencialesActivas()?.id;
+  const a = leerAvisos().find((x) => x.ejercicio === ejercicio && x.n === n && esDe(x, alumno));
+  return !a ? 'nuevo' : a.enviado ? 'llegado' : 'pendiente';
+}
+
+/** Apunta que un aviso ya llegó. Vuelve a leer lo guardado: mientras se enviaba pudo entrar otro aviso. */
+function marcarEnviado(a: Aviso): void {
+  guardar(leerAvisos().map((x) => (mismo(x, a) && x.fecha === a.fecha ? { ...x, enviado: true } : x)));
+}
+
+/** Manda los avisos pendientes de quien tiene la sesión abierta. */
+async function mandarPendientes(): Promise<void> {
+  const alumno = credencialesActivas()?.id;
+  if (!alumno) return;
+  for (const a of leerAvisos().filter((x) => !x.enviado && x.alumno === alumno)) {
+    if (!(await mandar(a))) break;
+    marcarEnviado(a);
+  }
+}
+
+/** Vuelve a mandar los avisos que se quedaron en el móvil. Devuelve cuántos de este alumno siguen esperando. */
+export async function reintentarAvisos(): Promise<number> {
+  await mandarPendientes();
+  const alumno = credencialesActivas()?.id;
+  return leerAvisos().filter((a) => !a.enviado && a.alumno === alumno).length;
 }
 
 async function mandar(a: Aviso): Promise<boolean> {
@@ -73,12 +105,13 @@ async function mandar(a: Aviso): Promise<boolean> {
 
 /** Guarda el aviso y lo manda; devuelve si ha llegado ya al PC de Adam (si no, queda pendiente en el móvil). */
 export async function enviarAviso(ejercicio: Ejercicio, n: number, motivo: MotivoAviso, comentario: string, respuesta: string): Promise<boolean> {
+  const alumno = credencialesActivas()?.id;
   const nuevo: Aviso = {
     ejercicio: ejercicio.id, n, numero: ejercicio.examenNumero ?? 0, parte: ejercicio.parte, motivo,
-    comentario: comentario.trim().slice(0, 500), respuesta: respuesta.slice(0, 300), fecha: new Date().toISOString(), enviado: false,
+    comentario: comentario.trim().slice(0, 500), respuesta: respuesta.slice(0, 300), fecha: new Date().toISOString(), enviado: false, alumno,
   };
-  const todos = [...leerAvisos().filter((a) => !(a.ejercicio === nuevo.ejercicio && a.n === n)), nuevo];
-  for (const a of todos) if (!a.enviado && (await mandar(a))) a.enviado = true;
-  guardar(todos);
-  return nuevo.enviado;
+  // Primero se guarda (sustituye al que este alumno tuviera en esa pregunta) y después se envía lo pendiente.
+  guardar([...leerAvisos().filter((a) => !(a.ejercicio === nuevo.ejercicio && a.n === n && esDe(a, alumno))), nuevo]);
+  await mandarPendientes();
+  return leerAvisos().some((a) => mismo(a, nuevo) && a.fecha === nuevo.fecha && a.enviado);
 }

@@ -182,6 +182,14 @@ export function Inicio({ perfil, onEmpezar, onResultados, onCambiarPerfil, onCon
           </section>
         )}
 
+        {perfil?.profe && !ES_PRODUCTO && (
+          <a className="tarjeta" href="#/profe">
+            <b>Parte de profesor</b>
+            <small>Los intentos de tus alumnos, los nuevos arriba</small>
+            <span className="flecha" aria-hidden="true">›</span>
+          </a>
+        )}
+
         {examenes.length > 1 && (
           <div className="fichas" role="group" aria-label="Examen">
             {examenes.map((e) => (

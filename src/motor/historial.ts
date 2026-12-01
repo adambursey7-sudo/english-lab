@@ -9,8 +9,14 @@ export interface Registro {
   fecha: string;
   aciertos: number;
   total: number;
-  /** Lo que contestó (solo lo que se corrige solo), para poder volver a ver sus errores. Solo se guarda en el último intento de cada ejercicio. */
+  /** Lo que contestó (solo lo que se corrige solo), para poder volver a ver sus errores. Se guarda en todos los intentos; los anteriores al 1/12/2026 solo lo tienen en el último. */
   respuestas?: Respuestas;
+  /** El intento al que pertenece (un examen entero son varios ejercicios con el mismo intento). */
+  intento?: string;
+  /** Segundos que estuvo en el ejercicio. */
+  segundos?: number;
+  /** Preguntas que dejó sin contestar. */
+  vacias?: number;
 }
 
 const CLAVE = 'english-lab.historial';
@@ -37,13 +43,24 @@ export function apuntarResultado(resultados: Omit<Registro, 'fecha'>[], ahora = 
   try {
     const fecha = ahora.toISOString();
     const nuevos = resultados.map((r) => ({ ...r, fecha }));
-    // Las respuestas solo se guardan del último intento de cada ejercicio: los anteriores conservan la nota, no el detalle.
-    const ids = new Set(nuevos.filter((r) => r.respuestas).map((r) => r.id));
-    const antes = leerHistorial(perfilId).map((r) => (r.respuestas && ids.has(r.id) ? { id: r.id, fecha: r.fecha, aciertos: r.aciertos, total: r.total } : r));
-    localStorage.setItem(claveDe(perfilId), JSON.stringify([...antes, ...nuevos].slice(-MAX)));
+    // Cada intento conserva lo que contestó, para poder verlo y compararlo con los demás.
+    const todos = [...leerHistorial(perfilId), ...nuevos].slice(-MAX);
+    try {
+      localStorage.setItem(claveDe(perfilId), JSON.stringify(todos));
+    } catch {
+      // Móvil lleno: se quita el detalle de la mitad más antigua (quedan sus notas) y se guarda lo nuevo.
+      const mitad = Math.floor(todos.length / 2);
+      localStorage.setItem(claveDe(perfilId), JSON.stringify(todos.map((r, i) => (i < mitad ? sinDetalle(r) : r))));
+    }
   } catch {
     // Sin almacenamiento (modo privado): el inicio no enseñará progreso, nada más.
   }
+}
+
+/** Un registro con su nota y sin lo que contestó. */
+function sinDetalle(r: Registro): Registro {
+  const { respuestas: _fuera, ...resto } = r;
+  return resto;
 }
 
 /** Borra todo el historial de este alumno en este móvil (lo pide desde «Mi progreso»). */
@@ -199,6 +216,8 @@ export interface FichaEjercicio {
   recordatorio: string;
   /** Último intento con respuestas guardadas (se puede revisar). */
   revisable?: Registro;
+  /** Los intentos que se pueden volver a ver (tienen guardado lo que contestó), con qué vez fue cada uno. */
+  revisables: { vez: number; registro: Registro }[];
 }
 
 /** Solo se puede volver a ver un intento que se corrigió solo y del que se guardó lo contestado (un Writing o un Speaking, no). */
@@ -215,7 +234,7 @@ export function fichasDeEjercicios(historial: Registro[], buscar: (id: string) =
     const ejercicio = buscar(id);
     if (!ejercicio) continue;
     const ultimo = intentos[intentos.length - 1];
-    fichas.push({ ejercicio, intentos, recordatorio: recordatorio(intentos), revisable: esRevisable(ultimo) ? ultimo : undefined });
+    fichas.push({ ejercicio, intentos, recordatorio: recordatorio(intentos), revisable: esRevisable(ultimo) ? ultimo : undefined, revisables: intentos.map((registro, i) => ({ vez: i + 1, registro })).filter((x) => esRevisable(x.registro)) });
   }
   return fichas.sort((a, b) => b.intentos[b.intentos.length - 1].fecha.localeCompare(a.intentos[a.intentos.length - 1].fecha));
 }
