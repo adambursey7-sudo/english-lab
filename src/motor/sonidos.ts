@@ -36,15 +36,24 @@ export function activarSonidos(si: boolean): void {
 }
 let apagadoAhora = false;
 
-let grabando = false;
-/** El Speaking avisa de que está grabando: mientras tanto no suena nada. */
-export function marcarGrabando(si: boolean): void {
-  grabando = si;
+let grabaciones = 0;
+/**
+ * El Speaking avisa de que empieza a grabar: mientras tanto no suena nada. Devuelve la función que avisa de que ha
+ * terminado (cuenta cada grabación, por si hay dos ejercicios de Speaking en pantalla).
+ */
+export function empiezaGrabacion(): () => void {
+  grabaciones++;
+  let terminada = false;
+  return () => {
+    if (terminada) return;
+    terminada = true;
+    grabaciones--;
+  };
 }
 
 /** ¿Hay algo sonando o grabando ahora mismo? Entonces la app se calla. */
 export function hayQueCallar(doc: Document = document): boolean {
-  if (grabando) return true;
+  if (grabaciones > 0) return true;
   if ([...doc.querySelectorAll('audio, video')].some((m) => !(m as HTMLMediaElement).paused)) return true;
   try {
     if (typeof speechSynthesis !== 'undefined' && speechSynthesis.speaking) return true;

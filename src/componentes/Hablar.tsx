@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
-import { marcarGrabando } from '../motor/sonidos';
+import { empiezaGrabacion } from '../motor/sonidos';
 import type { Ejercicio, ItemHablar } from '../banco/tipos';
 import { formatoReloj } from '../motor/entregas';
 import { PROFE } from '../marca';
@@ -35,7 +35,7 @@ export function EntradaHablar({ item, valor, onCambia, ejercicio, onSinEnviar }:
   const [restante, setRestante] = useState(0);
   const [grabando, setGrabando] = useState(false);
   // Mientras graba, los sonidos de la app se callan.
-  useEffect(() => { marcarGrabando(grabando); return () => marcarGrabando(false); }, [grabando]);
+  useEffect(() => (grabando ? empiezaGrabacion() : undefined), [grabando]);
   const [audioUrl, setAudioUrl] = useState<string | null>(null);
   const [avisoMicro, setAvisoMicro] = useState('');
   const [envio, setEnvio] = useState('');

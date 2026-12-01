@@ -1,5 +1,5 @@
 import { beforeEach, describe, expect, it } from 'vitest';
-import { NOTAS, activarSonidos, hayQueCallar, marcarGrabando, sonidosActivos } from './sonidos';
+import { NOTAS, activarSonidos, empiezaGrabacion, hayQueCallar, sonidosActivos } from './sonidos';
 
 function almacenFalso(): Storage {
   const datos = new Map<string, string>();
@@ -17,7 +17,6 @@ const docCon = (medios: { paused: boolean }[]) => ({ querySelectorAll: () => med
 describe('sonidos', () => {
   beforeEach(() => {
     Object.defineProperty(globalThis, 'localStorage', { value: almacenFalso(), configurable: true });
-    marcarGrabando(false);
   });
 
   it('vienen encendidos y el interruptor se recuerda', () => {
@@ -31,8 +30,14 @@ describe('sonidos', () => {
   it('se callan con un audio sonando o mientras se graba', () => {
     expect(hayQueCallar(docCon([{ paused: true }]))).toBe(false);
     expect(hayQueCallar(docCon([{ paused: false }]))).toBe(true);
-    marcarGrabando(true);
+    const fin1 = empiezaGrabacion();
+    const fin2 = empiezaGrabacion();
     expect(hayQueCallar(docCon([]))).toBe(true);
+    fin1();
+    fin1();
+    expect(hayQueCallar(docCon([]))).toBe(true);
+    fin2();
+    expect(hayQueCallar(docCon([]))).toBe(false);
   });
 
   it('ningún sonido baja de tono (no suenan a fallo) y todos duran menos de un segundo', () => {
