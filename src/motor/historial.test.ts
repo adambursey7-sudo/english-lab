@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { erroresDe, fichasDeEjercicios, ordinal, recordatorio, semaforo, siguienteNumero, vecesExamen, estadoDe, hechosEstaSemana, mejorDeParte, mejorNota, paraMejorar, porcentaje, rachaDias, resumenDestreza, type Registro } from './historial';
+import { erroresDe, fichasDeEjercicios, ordinal, recordatorio, siguienteNumero, estadoDe, hechosEstaSemana, mejorDeParte, mejorNota, paraMejorar, porcentaje, rachaDias, resumenDestreza, type Registro } from './historial';
 import { ejerciciosDe } from '../banco';
 
 const c1 = ejerciciosDe('c1', 'reading-use');
@@ -73,14 +73,13 @@ describe('rachaDias', () => {
   });
 });
 
-describe('veces hechas, semáforo y recordatorio', () => {
+describe('veces hechas y recordatorio', () => {
   const intentos: Registro[] = [
     { id: part1.id, fecha: '2026-10-20T10:00:00.000Z', aciertos: 4, total: 8 },
     { id: part1.id, fecha: '2026-10-21T10:00:00.000Z', aciertos: 6, total: 8 },
     { id: part1.id, fecha: '2026-10-22T10:00:00.000Z', aciertos: 8, total: 8 },
   ];
-  it('verde la primera vez, amarillo la segunda y rojo la tercera y siguientes', () => {
-    expect([1, 2, 3, 4, 9].map(semaforo)).toEqual(['verde', 'amarillo', 'rojo', 'rojo', 'rojo']);
+  it('dice qué vez es con palabras', () => {
     expect([1, 2, 3, 4].map(ordinal)).toEqual(['primera', 'segunda', 'tercera', '4.ª']);
   });
   it('el recordatorio cuenta los errores de cada vez', () => {
@@ -95,16 +94,17 @@ describe('veces hechas, semáforo y recordatorio', () => {
     const con: Registro[] = [intentos[0], { ...intentos[1], respuestas: { 1: '0' } }];
     const fichas = fichasDeEjercicios(con, (id) => (id === part1.id ? part1 : undefined));
     expect(fichas).toHaveLength(1);
-    expect(fichas[0].semaforo).toBe('amarillo');
+    expect(fichas[0].intentos).toHaveLength(2);
     expect(fichas[0].recordatorio).toBe('4 → 2 errores');
     expect(fichas[0].revisable?.respuestas).toEqual({ 1: '0' });
     expect(fichasDeEjercicios(con, () => undefined)).toEqual([]);
+    // Un Writing no se corrige solo: no hay errores que volver a ver.
+    const libre = fichasDeEjercicios([{ id: writing.id, fecha: '2026-10-27T12:00:00.000Z', aciertos: 0, total: 0, respuestas: {} }], () => writing);
+    expect(libre[0].revisable).toBeUndefined();
   });
-  it('cuenta las veces de un examen numerado y elige el siguiente sin hacer', () => {
+  it('elige el siguiente examen numerado sin hacer', () => {
     const ex1 = ejerciciosDe('c1', 'reading-use').filter((e) => e.examenNumero === 1);
     const todos = ex1.map((e) => ({ id: e.id, fecha: '2026-10-20T10:00:00.000Z', aciertos: 1, total: 2 }));
-    expect(vecesExamen([], 'c1', 'reading-use', 1)).toBe(0);
-    expect(vecesExamen([...todos, todos[0]], 'c1', 'reading-use', 1)).toBe(2);
     expect(siguienteNumero([], 'c1', 'reading-use', [1, 2, 3])).toBe(1);
     expect(siguienteNumero(todos, 'c1', 'reading-use', [1, 2, 3])).toBe(2);
     expect(siguienteNumero(todos.slice(1), 'c1', 'reading-use', [1, 2, 3])).toBe(1);

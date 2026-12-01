@@ -169,7 +169,7 @@ export function respuestasCorregibles(ejercicio: Ejercicio, respuestas: Respuest
   return sal;
 }
 
-// ---- Cuántas veces se ha hecho cada ejercicio (el semáforo y el recordatorio) ----
+// ---- Cuántas veces se ha hecho cada ejercicio y el recordatorio de errores (el color va en marcas.ts) ----
 
 /** Todos los intentos de un ejercicio, del primero al último. */
 export function intentosDe(historial: Registro[], id: string): Registro[] {
@@ -179,13 +179,6 @@ export function intentosDe(historial: Registro[], id: string): Registro[] {
 /** Errores de un intento (solo cuenta lo que se corrige solo); null si no se corrige solo. */
 export function erroresDe(r: Pick<Registro, 'aciertos' | 'total'>): number | null {
   return r.total === 0 ? null : r.total - r.aciertos;
-}
-
-export type Semaforo = 'verde' | 'amarillo' | 'rojo';
-
-/** El color de la vez N de un ejercicio: la primera, verde; la segunda, amarillo; la tercera y siguientes, rojo. */
-export function semaforo(vez: number): Semaforo {
-  return vez <= 1 ? 'verde' : vez === 2 ? 'amarillo' : 'rojo';
 }
 
 export function ordinal(vez: number): string {
@@ -203,10 +196,14 @@ export function recordatorio(intentos: Registro[]): string {
 export interface FichaEjercicio {
   ejercicio: Ejercicio;
   intentos: Registro[];
-  semaforo: Semaforo;
   recordatorio: string;
   /** Último intento con respuestas guardadas (se puede revisar). */
   revisable?: Registro;
+}
+
+/** Solo se puede volver a ver un intento que se corrigió solo y del que se guardó lo contestado (un Writing o un Speaking, no). */
+function esRevisable(r: Registro): boolean {
+  return r.total > 0 && Object.keys(r.respuestas ?? {}).length > 0;
 }
 
 /** Los ejercicios que se han hecho, el último hecho primero. */
@@ -218,15 +215,9 @@ export function fichasDeEjercicios(historial: Registro[], buscar: (id: string) =
     const ejercicio = buscar(id);
     if (!ejercicio) continue;
     const ultimo = intentos[intentos.length - 1];
-    fichas.push({ ejercicio, intentos, semaforo: semaforo(intentos.length), recordatorio: recordatorio(intentos), revisable: ultimo.respuestas ? ultimo : undefined });
+    fichas.push({ ejercicio, intentos, recordatorio: recordatorio(intentos), revisable: esRevisable(ultimo) ? ultimo : undefined });
   }
   return fichas.sort((a, b) => b.intentos[b.intentos.length - 1].fecha.localeCompare(a.intentos[a.intentos.length - 1].fecha));
-}
-
-/** Cuántas veces se ha hecho un examen numerado: lo máximo que se ha repetido cualquiera de sus partes. */
-export function vecesExamen(historial: Registro[], examen: Examen, destreza: Destreza, numero: number): number {
-  const ids = ejerciciosDe(examen, destreza).filter((e) => e.examenNumero === numero).map((e) => e.id);
-  return ids.reduce((m, id) => Math.max(m, intentosDe(historial, id).length), 0);
 }
 
 /** El primer examen numerado que el alumno todavía no ha hecho entero (todas sus partes con algún intento); si los ha hecho todos, el primero. */

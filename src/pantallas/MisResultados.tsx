@@ -1,11 +1,13 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { BANCO } from '../banco';
 import { DESTREZAS_DE as DESTREZAS, NOMBRES_DESTREZA, NOMBRES_EXAMEN, etiquetaParte, nombreDestreza, type Ejercicio } from '../banco/tipos';
 import { bandaDe } from '../motor/corregir';
 import { practicarParte } from '../motor/examen';
 import { MisPalabras } from '../componentes/MisPalabras';
-import { codigoEjercicio } from '../motor/codigos';
-import { borrarHistorial, fichasDeEjercicios, leerHistorial, ordinal, paraMejorar, porcentaje, resumenDestreza, type ParteParaMejorar, type Registro } from '../motor/historial';
+import { codigoEjercicio, codigoExamen } from '../motor/codigos';
+import { claseDeNota, estadoExamen, indexar, marcaEjercicio, numerosDe, textoIntentos } from '../motor/marcas';
+import { FilasParte, Punto, Tira, claseEstado, textoGrupo } from '../componentes/EstadoExamen';
+import { borrarHistorial, fichasDeEjercicios, leerHistorial, paraMejorar, resumenDestreza, type ParteParaMejorar, type Registro } from '../motor/historial';
 import { cargarNotas, fechaNota, leerNotasGuardadas, mediaNotas, notasDe, sobreDiez, textoNota, tituloNota, type NotaProfe, type NotasProfe } from '../motor/notas';
 import { examenesDe, examenesPropios, type Perfil } from '../motor/perfiles';
 
@@ -35,6 +37,7 @@ export function MisResultados({ perfil, onInicio, onEmpezar, onRevisar }: Props)
   const dias = agruparPorDia(historial);
   const fichas = fichasDeEjercicios(historial, (id) => porId.get(id));
   const misNotas = notasDe(notas, perfil.id);
+  const indice = useMemo(() => indexar(historial), [historial]);
   const examenes = examenesDe(perfil).filter((x) => examenesPropios(perfil).includes(x) ||historial.some((r) => porId.get(r.id)?.examen === x) || misNotas.some((n) => n.examen === x));
   const mejorar = examenes.flatMap((x) => paraMejorar(historial, x));
   const pendientes = mejorar.filter((p) => p.estado !== 'bien');
@@ -104,6 +107,35 @@ export function MisResultados({ perfil, onInicio, onEmpezar, onRevisar }: Props)
             ))}
 
             <section className="bloque">
+              <h2>Mis exámenes</h2>
+              <p className="silencio pequeno">Verde: perfecto. Amarillo: a medias. Rojo: mal o sin hacer. Cada cuadrito es una parte. Toca un examen para ver sus partes.</p>
+              {examenes.map((x) => (
+                <div key={x} className="examenes-tipo">
+                  {examenes.length > 1 && <h3>{NOMBRES_EXAMEN[x]}</h3>}
+                  {numerosDe(x).map((n) => {
+                    const est = estadoExamen(indice, x, n, misNotas);
+                    return (
+                      <details key={n} className={`examen-fila ${claseEstado(est.marca)}`}>
+                        <summary>
+                          <Punto />
+                          <span className="codigo">{codigoExamen(x, n)}</span>
+                          <span className="como">{textoGrupo(est.marca)}</span>
+                          <Tira estado={est} />
+                        </summary>
+                        {est.papeles.map((p) => (
+                          <div key={p.destreza} className="papel-detalle">
+                            {est.papeles.length > 1 && <p className={`papel-cabeza ${claseEstado(p.marca)}`}><Punto /><b>{nombreDestreza(x, p.destreza)}</b><span>{textoGrupo(p.marca)}</span></p>}
+                            <FilasParte papel={p} onEmpezar={onEmpezar} />
+                          </div>
+                        ))}
+                      </details>
+                    );
+                  })}
+                </div>
+              ))}
+            </section>
+
+            <section className="bloque">
               <h2>Para mejorar</h2>
               {pendientes.length === 0 ? (
                 <p className="silencio">Todas las partes que se corrigen solas van bien (70 % o más). ¡Sigue así!</p>
@@ -119,7 +151,7 @@ export function MisResultados({ perfil, onInicio, onEmpezar, onRevisar }: Props)
                           {p.veces > 0 && ` · ${p.veces} ${p.veces === 1 ? 'vez' : 'veces'}`}
                         </small>
                         {p.mejor ? (
-                          <span className={`mejor ${p.estado === 'regular' ? 'regular' : 'mal'}`}>{p.mejor.aciertos}/{p.mejor.total}</span>
+                          <span className={`mejor ${claseDeNota(p.mejor, p.examen)}`}>{p.mejor.aciertos}/{p.mejor.total}</span>
                         ) : (
                           <span className="flecha" aria-hidden="true">›</span>
                         )}
@@ -148,19 +180,23 @@ export function MisResultados({ perfil, onInicio, onEmpezar, onRevisar }: Props)
             {fichas.length > 0 && (
               <section className="bloque">
                 <h2>Mis ejercicios</h2>
-                <p className="silencio pequeno">El color dice cuántas veces lo has hecho: verde, una; amarillo, dos; rojo, tres o más. Debajo, los errores de cada vez.</p>
+                <p className="silencio pequeno">El color dice cómo te ha ido: verde, perfecto; amarillo, a medias; rojo, mal. Debajo, los errores de cada intento.</p>
                 <div className="lista">
-                  {fichas.slice(0, 40).map((f) => (
-                    <div key={f.ejercicio.id} className={`tarjeta quieta ejercicio-hecho vez-${f.semaforo} tono-${f.ejercicio.destreza}`}>
+                  {fichas.slice(0, 40).map((f) => {
+                    const marca = marcaEjercicio(f.intentos, f.ejercicio, misNotas);
+                    return (
+                    <div key={f.ejercicio.id} className={`tarjeta quieta ejercicio-hecho ${claseEstado(marca)} tono-${f.ejercicio.destreza}`}>
                       <b><span className="codigo">{codigoEjercicio(f.ejercicio)}</span> · {f.ejercicio.nombreParte}</b>
-                      <small>{NOMBRES_EXAMEN[f.ejercicio.examen]} · {NOMBRES_DESTREZA[f.ejercicio.destreza]} · {f.intentos.length} {f.intentos.length === 1 ? 'vez' : 'veces'} (la {ordinal(f.intentos.length)})</small>
-                      {f.recordatorio && <span className="recordatorio">{f.recordatorio}</span>}
+                      <small>{NOMBRES_EXAMEN[f.ejercicio.examen]} · {NOMBRES_DESTREZA[f.ejercicio.destreza]}</small>
+                      <span className="estado"><Punto />{marca.texto} · {textoIntentos(marca.intentos)}</span>
+                      {f.recordatorio && f.intentos.length > 1 && <span className="recordatorio">{f.recordatorio}</span>}
                       <span className="acciones-ejercicio">
                         {f.revisable && <button type="button" className="btn chico sec" onClick={() => onRevisar(f.ejercicio, f.revisable!)}>Ver mis errores</button>}
                         <button type="button" className="btn chico sec" onClick={() => onEmpezar([f.ejercicio])}>Repetir</button>
                       </span>
                     </div>
-                  ))}
+                    );
+                  })}
                 </div>
                 {fichas.length > 40 && <p className="silencio pequeno">Se enseñan los 40 últimos.</p>}
               </section>
@@ -175,8 +211,7 @@ export function MisResultados({ perfil, onInicio, onEmpezar, onRevisar }: Props)
                     <div className="lista">
                       {dia.registros.map((r, i) => {
                         const e = porId.get(r.id);
-                        const p = porcentaje(r);
-                        const nota = r.total === 0 ? null : p;
+                        const nota = r.total === 0 ? null : r;
                         return (
                           <div key={`${r.id}-${r.fecha}-${i}`} className={`tarjeta quieta${e ? ` tono-${e.destreza}` : ''}`}>
                             <b>{e ? `${etiquetaParte(e.examen, e.parte)} · ${e.nombreParte}` : 'Ejercicio retirado del banco'}</b>
@@ -184,7 +219,7 @@ export function MisResultados({ perfil, onInicio, onEmpezar, onRevisar }: Props)
                             {nota === null ? (
                               <span className="mejor neutro">enviado</span>
                             ) : (
-                              <span className={`mejor ${p >= 70 ? 'bien' : p >= 50 ? 'regular' : 'mal'}`}>{r.aciertos}/{r.total}</span>
+                              <span className={`mejor ${claseDeNota(r, e?.examen ?? perfil.examen)}`}>{r.aciertos}/{r.total}</span>
                             )}
                           </div>
                         );

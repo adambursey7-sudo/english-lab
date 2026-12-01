@@ -1,10 +1,12 @@
 import { ES_PRODUCTO, leerMarca, urlLogo } from '../marca';
-import { useEffect, useState, type FormEvent } from 'react';
+import { useEffect, useMemo, useState, type FormEvent } from 'react';
 import { destrezasDe, partesDe } from '../banco';
 import { DESTREZAS_DE as DESTREZAS, NOMBRES_DESTREZA, NOMBRES_EXAMEN, etiquetaParte, nombreDestreza, type Destreza, type Ejercicio, type Examen } from '../banco/tipos';
 import { Instalar } from '../componentes/Instalar';
 import { minutosDe, montarExamen, montarExamenNumero, numerosExamen, practicarParte } from '../motor/examen';
-import { hechosEstaSemana, leerHistorial, mejorDeParte, ordinal, paraMejorar, porcentaje, rachaDias, resumenDestreza, semaforo, siguienteNumero, vecesExamen } from '../motor/historial';
+import { hechosEstaSemana, leerHistorial, mejorDeParte, paraMejorar, rachaDias, resumenDestreza, siguienteNumero } from '../motor/historial';
+import { claseDeNota, estadoExamen, indexar } from '../motor/marcas';
+import { FilasParte, Punto, claseEstado, textoGrupo } from '../componentes/EstadoExamen';
 import { codigoExamen, leerCodigo } from '../motor/codigos';
 import { cargarNotas, leerNotasGuardadas, mediaNotas, notasDe, sobreDiez, textoNota, type NotasProfe } from '../motor/notas';
 import { Cara } from '../componentes/Cara';
@@ -60,10 +62,16 @@ export function Inicio({ perfil, onEmpezar, onResultados, onCambiarPerfil, onCon
   // Sin elegir nada, se ofrece el primer examen que todavía no ha hecho entero (todos los alumnos van en el mismo orden).
   const sugerido = siguienteNumero(historial, examen, destreza, numeros);
   const numero = numeroElegido === 'azar' ? 'azar' : numeroElegido !== undefined && numeros.includes(numeroElegido) ? numeroElegido : (sugerido ?? 'azar');
-  const veces = perfil && numero !== 'azar' ? vecesExamen(historial, examen, destreza, numero) : 0;
   const examenCompleto = numero === 'azar' ? montarExamen(examen, destreza) : montarExamenNumero(examen, destreza, numero);
   const semana = hechosEstaSemana(historial);
-  const misNotas = perfil ? notasDe(notas, perfil.id) : [];
+  const misNotas = useMemo(() => (perfil ? notasDe(notas, perfil.id) : []), [notas, perfil]);
+  // Cómo lleva cada examen numerado (solo con cuenta): el color y las palabras del examen entero, de cada papel y de cada parte.
+  const indice = useMemo(() => indexar(historial), [historial]);
+  const claveNumeros = numeros.join(',');
+  // eslint-disable-next-line react-hooks/exhaustive-deps
+  const estados = useMemo(() => new Map(perfil ? numeros.map((n) => [n, estadoExamen(indice, examen, n, misNotas)] as const) : []), [perfil, indice, examen, claveNumeros, misNotas]);
+  const estado = numero === 'azar' ? undefined : estados.get(numero);
+  const papel = estado?.papeles.find((p) => p.destreza === destreza);
   const racha = rachaDias(historial);
   // Lo primero de «Para mejorar» que no vaya ya bien: lo que toca hoy.
   const toca = perfil ? paraMejorar(historial, examen).find((p) => p.estado !== 'bien') : undefined;
@@ -201,20 +209,39 @@ export function Inicio({ perfil, onEmpezar, onResultados, onCambiarPerfil, onCon
               <h2>Examen completo{numero !== 'azar' && <> · <span className="codigo">{codigoExamen(examen, numero)}</span></>}</h2>
               <p className="silencio">
                 {nombreDestreza(examen, destreza)}: {examenCompleto.length === 1 ? 'una parte' : `${examenCompleto.length} partes seguidas`}, {minutosDe(examenCompleto)} min. Como el día del examen; se corrige al final.
-                {perfil && numero !== 'azar' && (
-                  <span className={`ficha-veces vez-${semaforo(veces === 0 ? 1 : veces)}`}>
-                    {veces === 0 ? 'Nuevo' : `Hecho ${veces} ${veces === 1 ? 'vez' : 'veces'} (la ${ordinal(veces)})`}
-                  </span>
-                )}
               </p>
+              {papel && <p className={`estado ${claseEstado(papel.marca)}`}><Punto />{textoGrupo(papel.marca)}</p>}
             </div>
             <button className="btn chico" onClick={() => onEmpezar(examenCompleto)}>Empezar</button>
             {numeros.length > 1 && (
               <div className="numeros fichas" role="group" aria-label="Qué examen">
-                {numeros.map((n) => (
-                  <button key={n} className="ficha mini codigo" aria-pressed={numero === n} onClick={() => setNumero(n)}>{codigoExamen(examen, n)}</button>
-                ))}
+                {numeros.map((n) => {
+                  const m = estados.get(n)?.papeles.find((p) => p.destreza === destreza)?.marca;
+                  return (
+                    <button key={n} className={`ficha mini codigo${m ? ` ${claseEstado(m)}` : ''}`} aria-pressed={numero === n} aria-label={m ? `${codigoExamen(examen, n)}: ${m.texto}` : undefined} onClick={() => setNumero(n)}>
+                      {m && <Punto />}{codigoExamen(examen, n)}
+                    </button>
+                  );
+                })}
                 <button className="ficha mini" aria-pressed={numero === 'azar'} onClick={() => setNumero('azar')}>Mezcla</button>
+              </div>
+            )}
+            {estado && papel && numero !== 'azar' && (
+              <div className="partes-examen">
+                <h3>Cómo llevas el examen {codigoExamen(examen, numero)}</h3>
+                {estado.papeles.length > 1 && (
+                  <div className="papeles" role="group" aria-label={`Papeles del examen ${codigoExamen(examen, numero)}`}>
+                    {estado.papeles.map((p) => (
+                      <button key={p.destreza} type="button" className={`papel ${claseEstado(p.marca)}`} aria-pressed={p.destreza === destreza} onClick={() => setDestreza(p.destreza)}>
+                        <Punto />
+                        <b>{nombreDestreza(examen, p.destreza)}</b>
+                        <small>{textoGrupo(p.marca)}</small>
+                      </button>
+                    ))}
+                  </div>
+                )}
+                <FilasParte papel={papel} onEmpezar={onEmpezar} />
+                <p className="silencio pequeno leyenda-estado">Verde: perfecto. Amarillo: a medias. Rojo: mal o sin hacer. Toca una parte para hacerla.</p>
               </div>
             )}
             {numero !== 'azar' && (
@@ -261,6 +288,7 @@ export function Inicio({ perfil, onEmpezar, onResultados, onCambiarPerfil, onCon
         ) : (
           <section className="bloque">
             <h2>Una parte suelta</h2>
+            {perfil && <p className="silencio pequeno">Un ejercicio de esa parte, de cualquier examen. Al lado, tu mejor nota en esa parte.</p>}
             <div className="lista">
               {partes.map((p) => {
                 const mejor = mejorDeParte(historial, examen, destreza, p.parte);
@@ -269,7 +297,7 @@ export function Inicio({ perfil, onEmpezar, onResultados, onCambiarPerfil, onCon
                     <b>{etiquetaParte(examen, p.parte)} · {p.nombreParte}</b>
                     <small>{p.minutos} min · {p.cuantos} {p.cuantos === 1 ? 'ejercicio' : 'ejercicios'}</small>
                     {mejor && perfil ? (
-                      <span className={`mejor ${porcentaje(mejor) >= 70 ? 'bien' : porcentaje(mejor) >= 50 ? 'regular' : 'mal'}`}>{mejor.aciertos}/{mejor.total}</span>
+                      <span className={`mejor ${claseDeNota(mejor, examen)}`}>{mejor.aciertos}/{mejor.total}</span>
                     ) : (
                       <span className="flecha" aria-hidden="true">›</span>
                     )}

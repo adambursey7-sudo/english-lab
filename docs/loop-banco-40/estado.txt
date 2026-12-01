@@ -70,6 +70,29 @@ sesiones/seguir-otra-sesion.txt. Orden:
  3) Quinta tanda (pidió «sigue con otra tanda»): B1 7, B2 7, PAU 21, C1 20 (hito). El B1 7 se lanzó y se paró en
     la primera llamada al cambiar de sesión: nada guardado en el generador, hay que lanzarlo de nuevo.
 
+PETICIÓN 1 HECHA (1/12 noche, otra sesión): COLORES SEGÚN EL RESULTADO. Commit local, sin subir.
+ - La regla está en un solo sitio: src/motor/marcas.ts (constante REGLA). Verde = ni un fallo; amarillo desde el
+   corte; rojo por debajo o sin hacer. PUESTO DE MOMENTO lo que recomiendo, a falta de que Adam elija:
+   corte = el aprobado del examen (60 % en B1, B2 y C1; 50 % en PAU y Canarias), cuenta el MEJOR intento, y
+   Writing/Speaking en amarillo («Hecho, falta la nota de Adam») hasta que haya nota suya de ese examen y parte.
+   Las tres opciones de cada cosa, con capturas reales, están en la página de bocetos.
+ - Ya no existe el color por número de veces (semaforo y vecesExamen quitados de historial.ts).
+ - Inicio: cada número de examen lleva su punto; bloque «Cómo llevas el examen» con las cuatro pruebas y cada
+   parte (resultado e intentos; tocar una la abre). Mi progreso: lista nueva «Mis exámenes» con un cuadrito por
+   parte. Componentes en src/componentes/EstadoExamen.tsx. Con una sola parte hecha el examen ya no sale «hecho».
+ - Decidido por mí (dicho a Adam): examen entero y cada prueba = rojo sin nada, amarillo si faltan partes, verde
+   solo si todo perfecto; «sin hacer» y «mal» rojos los dos (punto hueco o lleno); primera vez sin color de fondo.
+ - Probado abriendo la app a 390 px (recorrido de alumno y alumno de mentira). 245 pruebas, tipos y las tres
+   compilaciones en verde. Revisión de código en nivel bajo: nada en lo nuevo.
+ - De paso: en el B2 6 un personaje se llamaba Alba (como una alumna; la comprobación de la versión de venta
+   fallaba): ahora es Nora. Y «Ver mis errores» ya no sale en Writing y Speaking.
+ - PENDIENTE que sacó la revisión (código antiguo, se arregla con los correos, petición 2):
+   · servidor/diccionario.mjs: en Windows, spawn con shell pierde el '' de --tools y, al cortar a los 60 s, mata
+     solo el cmd y no el proceso de claude; el cliente espera 45 s y el servidor 60.
+   · src/motor/avisos.ts: un aviso de error que quedó sin enviar sale como «enviado» al recargar y casi no se
+     reintenta.
+ - PENDIENTE del generador: vetar los nombres de los alumnos (Alba, Claudia, Sergio…) en los exámenes nuevos.
+
 SEGUNDA TANDA (30/11 noche): Adam dijo «sigue generando exámenes» y después se fue de casa (avisar por Telegram
 al terminar cada examen, sin rutas ni códigos). Lo nuevo se guarda con commit local; no se sube a GitHub ni se une
 a master sin que lo diga. Orden de esta tanda: B2 4, PAU 18, C1 17.

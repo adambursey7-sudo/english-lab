@@ -611,40 +611,84 @@ button:focus-visible, [role='button']:focus-visible { outline: 2px solid var(--t
 .buscar-usuario { display: grid; gap: 10px; padding: 4px 0 8px; }
 .buscar-usuario input { font: inherit; font-size: 17px; padding: 12px 14px; border: 1px solid #c9ced8; border-radius: 12px; }
 
-/* Semáforo de intentos (loop diccionario/historial, 4/11/2026): el fondo del ejercicio dice cuántas veces lo has hecho.
-   Primera vez verde, segunda amarillo, tercera y siguientes rojo. */
+/* Colores por resultado (1/12/2026): verde = perfecto, amarillo = a medias, rojo = mal o sin hacer. La regla está en
+   src/motor/marcas.ts. El color nunca va solo: siempre lleva sus palabras al lado («Sin hacer», «5 de 8», «3 intentos»).
+   El punto también cambia de forma: lleno = perfecto o hecho, medio = a medias, hueco = sin hacer. */
 :root {
-  --vez-verde: #e3f0d6; --vez-verde-fuerte: #4e7a2e;
-  --vez-amarillo: #fbefc2; --vez-amarillo-fuerte: #8a6a00;
-  --vez-rojo: #f8dcd3; --vez-rojo-fuerte: #b4472b;
+  --vez-verde: #e3f0d6; --vez-verde-fuerte: #4e7a2e; --vez-verde-vivo: #5f9c33;
+  --vez-amarillo: #fbefc2; --vez-amarillo-fuerte: #8a6a00; --vez-amarillo-vivo: #eeb211;
+  --vez-rojo: #f8dcd3; --vez-rojo-fuerte: #b4472b; --vez-rojo-vivo: #cf4f2e;
 }
 @media (prefers-color-scheme: dark) {
   :root {
-    --vez-verde: #1f2d17; --vez-verde-fuerte: #9cc879;
-    --vez-amarillo: #3a3114; --vez-amarillo-fuerte: #e8c75a;
-    --vez-rojo: #3a2118; --vez-rojo-fuerte: #ec8c6c;
+    --vez-verde: #1f2d17; --vez-verde-fuerte: #9cc879; --vez-verde-vivo: #8fc463;
+    --vez-amarillo: #3a3114; --vez-amarillo-fuerte: #e8c75a; --vez-amarillo-vivo: #eec23a;
+    --vez-rojo: #3a2118; --vez-rojo-fuerte: #ec8c6c; --vez-rojo-vivo: #e8714c;
   }
 }
+.est-verde { --est: var(--vez-verde-fuerte); --est-soft: var(--vez-verde); --est-vivo: var(--vez-verde-vivo); }
+.est-amarillo { --est: var(--vez-amarillo-fuerte); --est-soft: var(--vez-amarillo); --est-vivo: var(--vez-amarillo-vivo); }
+.est-rojo { --est: var(--vez-rojo-fuerte); --est-soft: var(--vez-rojo); --est-vivo: var(--vez-rojo-vivo); }
+.est-gris { --est: var(--ink2); --est-soft: var(--paper); --est-vivo: var(--line); }
+.punto { flex: none; display: inline-block; width: 13px; height: 13px; border-radius: 50%; border: 2px solid var(--est, var(--ink2)); background: var(--est-vivo, var(--line)); }
+.est-amarillo > .punto { background: linear-gradient(90deg, var(--est-vivo) 50%, transparent 50%); }
+.est-sin > .punto { background: transparent; }
+.examen-fila.est-amarillo > summary > .punto { background: linear-gradient(90deg, var(--est-vivo) 50%, transparent 50%); }
+.examen-fila.est-sin > summary > .punto { background: transparent; }
+.estado { display: flex; align-items: center; gap: 7px; width: fit-content; margin-top: 6px; padding: 3px 11px 3px 8px; border-radius: 999px; background: var(--est-soft, var(--paper)); color: var(--ink); font-size: 13.5px; font-weight: 600; line-height: 1.3; }
 .fondo-vez.fondo-verde { background: var(--vez-verde); }
 .fondo-vez.fondo-amarillo { background: var(--vez-amarillo); }
 .fondo-vez.fondo-rojo { background: var(--vez-rojo); }
-.insignia-vez { display: inline-flex; gap: 4px; align-items: baseline; justify-self: start; padding: 4px 12px; border-radius: 999px; font-size: 13.5px; border: 1.5px solid currentColor; background: var(--paper2); }
+.insignia-vez { display: inline-flex; gap: 4px; align-items: baseline; justify-self: start; padding: 4px 12px; border-radius: 999px; font-size: 13.5px; border: 1.5px solid currentColor; background: var(--paper2); color: var(--ink2); }
 .insignia-vez.vez-verde { color: var(--vez-verde-fuerte); }
 .insignia-vez.vez-amarillo { color: var(--vez-amarillo-fuerte); }
 .insignia-vez.vez-rojo { color: var(--vez-rojo-fuerte); }
 .aviso-revision { padding: 8px 12px; border-radius: var(--radio); background: var(--marker); color: var(--marker-ink); font-size: 14px; }
-.tarjeta.vez-verde { border-left: 6px solid var(--vez-verde-fuerte); }
-.tarjeta.vez-amarillo { border-left: 6px solid var(--vez-amarillo-fuerte); }
-.tarjeta.vez-rojo { border-left: 6px solid var(--vez-rojo-fuerte); }
-.tarjeta.ejercicio-hecho { grid-template-columns: 1fr auto; }
-.tarjeta.ejercicio-hecho .recordatorio { grid-column: 1 / -1; grid-row: 3; font-size: 13.5px; font-weight: 600; }
-.tarjeta.ejercicio-hecho .acciones-ejercicio { grid-column: 1 / -1; grid-row: 4; display: flex; gap: 8px; flex-wrap: wrap; }
+.tarjeta.ejercicio-hecho { grid-template-columns: 1fr auto; border-left: 6px solid var(--est, var(--line)); }
+.tarjeta.ejercicio-hecho .estado { grid-column: 1 / -1; grid-row: 3; margin-top: 2px; }
+.tarjeta.ejercicio-hecho .recordatorio { grid-column: 1 / -1; grid-row: 4; font-size: 13.5px; color: var(--ink2); }
+.tarjeta.ejercicio-hecho .acciones-ejercicio { grid-column: 1 / -1; grid-row: 5; display: flex; gap: 8px; flex-wrap: wrap; }
 .codigo { font-family: var(--mono); font-size: .9em; letter-spacing: .02em; }
 .buscar-codigo { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
 .buscar-codigo input { flex: 1 1 140px; min-width: 0; padding: 8px 10px; border: 1.5px solid var(--line); border-radius: var(--radio); background: var(--paper2); }
 .buscar-codigo .aviso { flex-basis: 100%; font-size: 13px; color: var(--pen); }
-.ficha-veces { display: inline-block; margin-left: 6px; padding: 1px 8px; border-radius: 999px; font-size: 12px; font-weight: 700; border: 1.5px solid currentColor; }
-.ficha-veces.vez-verde { color: var(--vez-verde-fuerte); } .ficha-veces.vez-amarillo { color: var(--vez-amarillo-fuerte); } .ficha-veces.vez-rojo { color: var(--vez-rojo-fuerte); }
+/* Los números de examen del inicio llevan su punto de color. */
+.ficha.mini.codigo { display: inline-flex; align-items: center; gap: 6px; }
+.ficha.mini.codigo .punto { width: 11px; height: 11px; }
+.ficha.mini.codigo[aria-pressed='true'] .punto { box-shadow: 0 0 0 2px var(--paper2); }
+.examen-completo .estado { margin-top: 8px; }
+/* «Cómo llevas el examen»: los papeles del examen entero y, debajo, cada parte del papel elegido. */
+.partes-examen { grid-column: 1 / -1; display: grid; gap: 10px; padding-top: 12px; border-top: 1px solid var(--line); }
+.partes-examen h3 { font-size: 16px; }
+.papeles { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.papel { display: grid; grid-template-columns: auto 1fr; align-items: center; gap: 1px 8px; text-align: left; padding: 8px 10px; min-height: 52px; border: 1.5px solid var(--line); border-radius: var(--radio); background: var(--paper2); }
+.papel b { font-size: 14px; font-weight: 600; line-height: 1.2; }
+.papel small { grid-column: 2; font-size: 12.5px; color: var(--ink2); line-height: 1.3; }
+.papel[aria-pressed='true'] { border-color: var(--ink); box-shadow: 0 0 0 1px var(--ink); }
+.filas-parte { list-style: none; margin: 0; padding: 0; border: 1px solid var(--line); border-radius: var(--radio); overflow: hidden; background: var(--paper2); }
+.filas-parte li + li { border-top: 1px solid var(--line); }
+.fila-parte { display: grid; grid-template-columns: auto 1fr; align-items: center; gap: 1px 10px; width: 100%; min-height: 50px; padding: 8px 12px 8px 10px; text-align: left; border: 0; border-left: 5px solid var(--est, var(--line)); border-radius: 0; background: transparent; }
+.fila-parte > .punto { grid-row: 1 / span 2; }
+.fila-parte .nombre { grid-column: 2; font-size: 14.5px; font-weight: 600; line-height: 1.25; }
+.fila-parte .como { grid-column: 2; font-size: 13px; color: var(--ink2); line-height: 1.3; }
+.leyenda-estado { font-size: 12.5px; }
+/* «Mis exámenes» en Mi progreso: una fila por examen, con una tira de cuadritos (uno por parte). */
+.examenes-tipo { display: grid; gap: 6px; }
+.examenes-tipo h3 { font-size: 15px; margin-top: 6px; }
+.examen-fila { border: 1px solid var(--line); border-left: 6px solid var(--est, var(--line)); border-radius: var(--radio); background: var(--paper2); }
+.examen-fila summary { display: grid; grid-template-columns: auto auto 1fr; align-items: center; gap: 6px 10px; padding: 10px 12px; min-height: 48px; cursor: pointer; list-style: none; }
+.examen-fila summary::-webkit-details-marker { display: none; }
+.examen-fila summary .codigo { font-weight: 700; }
+.examen-fila summary .como { font-size: 13.5px; color: var(--ink2); }
+.examen-fila[open] summary { border-bottom: 1px solid var(--line); }
+.tira { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 7px; }
+.tira-papel { display: inline-flex; gap: 2px; }
+.tira i { width: 11px; height: 11px; border-radius: 3px; border: 1.5px solid var(--est); background: var(--est-vivo); }
+.tira i.est-amarillo { background: linear-gradient(90deg, var(--est-vivo) 50%, transparent 50%); }
+.tira i.est-sin { background: transparent; }
+.papel-detalle { display: grid; gap: 6px; padding: 10px 12px 12px; }
+.papel-cabeza { display: flex; align-items: center; gap: 8px; font-size: 14px; }
+.papel-cabeza span { font-size: 13px; color: var(--ink2); }
 
 /* Diccionario en contexto: botón flotante, panel y «Mis palabras». */
 .diccionario-boton { position: fixed; right: max(12px, env(safe-area-inset-right, 0px)); bottom: calc(92px + env(safe-area-inset-bottom, 0px)); z-index: 30; display: inline-flex; gap: 6px; align-items: center; padding: 10px 14px; border-radius: 999px; border: 1.5px solid var(--ink); background: var(--paper2); color: var(--ink); font-weight: 600; font-size: 14px; box-shadow: 0 3px 10px rgba(0,0,0,.25); }

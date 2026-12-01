@@ -117,7 +117,7 @@ export function Resultado({ lista, respuestas, onRepetir, onInicio, onEmpezar, o
               // Con `visto` ya se apuntó esta vez (se vuelve de Consejos): los de antes son uno menos.
               const previos = intentosDe(antes, c.ejercicio.id);
               const aqui = visto ? previos.slice(0, -1) : previos;
-              return <InsigniaVez vez={aqui.length + 1} previos={[...aqui, { id: c.ejercicio.id, fecha: '', aciertos: c.aciertos, total: c.total }]} />;
+              return <InsigniaVez ejercicio={c.ejercicio} vez={aqui.length + 1} previos={[...aqui, { id: c.ejercicio.id, fecha: '', aciertos: c.aciertos, total: c.total }]} />;
             })()}
 
             {c.ejercicio.texto && (

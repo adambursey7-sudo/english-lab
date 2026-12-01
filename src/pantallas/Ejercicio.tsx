@@ -15,7 +15,8 @@ import { guardarEntrega } from '../motor/entregas';
 import { AvisoEjercicio } from '../componentes/AvisoEjercicio';
 import { Diccionario } from '../componentes/Diccionario';
 import { InsigniaVez } from '../componentes/InsigniaVez';
-import { intentosDe, leerHistorial, semaforo } from '../motor/historial';
+import { intentosDe, leerHistorial } from '../motor/historial';
+import { marcaEjercicio } from '../motor/marcas';
 import { perfilActivo } from '../motor/perfiles';
 
 interface Props {
@@ -31,9 +32,10 @@ interface Props {
 }
 
 export function PantallaEjercicio({ ejercicio, posicion, respuestas, onCambia, onSiguiente, onSalir, inicio, onInicio }: Props) {
-  // Cuántas veces ha hecho ya este ejercicio (solo con cuenta): el fondo cambia de verde a amarillo y a rojo.
+  // Si ya ha hecho este ejercicio (solo con cuenta), el fondo lleva el color de cómo le fue; la primera vez no hay color.
   const intentos = useMemo(() => (perfilActivo() ? intentosDe(leerHistorial(), ejercicio.id) : []), [ejercicio.id]);
   const vez = intentos.length + 1;
+  const fondo = intentos.length === 0 ? '' : ` fondo-vez fondo-${marcaEjercicio(intentos, ejercicio).color}`;
   const conCuenta = perfilActivo() !== undefined;
   const [activo, setActivo] = useState<number | null>(null);
   const [confirmarSalida, setConfirmarSalida] = useState(false);
@@ -74,7 +76,7 @@ export function PantallaEjercicio({ ejercicio, posicion, respuestas, onCambia, o
   };
 
   return (
-    <div className={`app${conCuenta ? ` fondo-vez fondo-${semaforo(vez)}` : ''}`}>
+    <div className={`app${fondo}`}>
       <AvisoConexion guarda />
       {confirmarHuecos && (
         <Confirmar
@@ -112,7 +114,7 @@ export function PantallaEjercicio({ ejercicio, posicion, respuestas, onCambia, o
       </header>
 
       <main className="contenido">
-        {conCuenta && <InsigniaVez vez={vez} previos={intentos} />}
+        {conCuenta && <InsigniaVez ejercicio={ejercicio} vez={vez} previos={intentos} />}
         <p className="instrucciones">{ejercicio.instrucciones}</p>
 
         {ejercicio.audio && <Reproductor key={ejercicio.id} audio={ejercicio.audio} />}

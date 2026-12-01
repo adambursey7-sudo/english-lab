@@ -1,20 +1,24 @@
-import { ordinal, recordatorio, semaforo, type Registro } from '../motor/historial';
+import type { Ejercicio } from '../banco/tipos';
+import { ordinal, recordatorio, type Registro } from '../motor/historial';
+import { marcaEjercicio } from '../motor/marcas';
 
 interface Props {
+  ejercicio: Ejercicio;
   /** Qué vez es (1 = la primera). */
   vez: number;
-  /** Los intentos, de la primera vez a la última (la de ahora, si ya se corrigió). Sirven para el recordatorio de errores. */
+  /** Los intentos, de la primera vez a la última (la de ahora, si ya se corrigió). Dan el color y el recordatorio de errores. */
   previos: Registro[];
 }
 
-/** «Primera vez» en verde, «Segunda vez · 4 → 2 errores» en amarillo, «Tercera vez…» en rojo. */
-export function InsigniaVez({ vez, previos }: Props) {
+/** «Primera vez» sin color (todavía no hay resultado) y, después, «Segunda vez · 4 → 2 errores» con el color de cómo le ha ido. */
+export function InsigniaVez({ ejercicio, vez, previos }: Props) {
   const resumen = recordatorio(previos);
   const texto = `${ordinal(vez)[0].toUpperCase()}${ordinal(vez).slice(1)} vez`;
+  const color = previos.length === 0 ? 'nueva' : marcaEjercicio(previos, ejercicio).color;
   return (
-    <p className={`insignia-vez vez-${semaforo(vez)}`}>
+    <p className={`insignia-vez vez-${color}`}>
       <b>{texto}</b>
-      {vez > 1 && resumen ? <span> · {resumen}</span> : null}
+      {resumen ? <span> · {resumen}</span> : null}
     </p>
   );
 }

@@ -59,6 +59,27 @@ section { display: grid; gap: 14px; }
 .etiqueta.mejorable { background: var(--rotulador); color: var(--rotulador-tinta); }
 .pendiente { border-left: 4px solid var(--navy); padding-left: 14px; display: grid; gap: 8px; }
 .pendiente ol { margin: 0; padding-left: 1.2em; display: grid; gap: 6px; }
+
+/* Colores por resultado: capturas reales y las tres decisiones. */
+.elige { display: grid; gap: 22px; }
+.elige ul { margin: 0; padding-left: 1.2em; display: grid; gap: 6px; }
+.capturas { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 18px; align-items: start; }
+.captura { margin: 0; display: grid; gap: 8px; min-width: 0; }
+.captura img { display: block; width: 100%; height: auto; border: 1px solid var(--raya); border-radius: 12px; background: #fcfaf5; }
+.captura figcaption { color: var(--tinta2); font-size: .9rem; }
+.decision { background: var(--hoja); border: 1px solid var(--raya); border-radius: 12px; padding: 18px; display: grid; gap: 14px; }
+.decision > p { color: var(--tinta2); }
+.opciones { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; align-items: start; }
+.opcion { display: grid; gap: 8px; align-content: start; min-width: 0; border-top: 3px solid var(--raya); padding-top: 10px; }
+.opcion.mia { border-top-color: var(--navy); }
+.opcion h4 { margin: 0; font-family: var(--titulo); font-size: 1.05rem; line-height: 1.2; }
+.opcion img { display: block; width: 100%; height: auto; border: 1px solid var(--raya); border-radius: 10px; background: #fcfaf5; }
+.opcion ul { font-size: .9rem; list-style: none; padding: 0; }
+.opcion li { padding-left: 1.3em; position: relative; }
+.opcion li::before { position: absolute; left: 0; font-weight: 700; }
+.opcion li.mas::before { content: "+"; color: var(--bien); }
+.opcion li.menos::before { content: "−"; color: var(--mal); }
+.recomiendo { display: inline-block; justify-self: start; border-radius: 999px; padding: 1px 10px; font-size: .78rem; font-weight: 600; background: var(--regla-fondo); color: var(--tinta); }
 </style>
 
 <div class="pagina">
@@ -77,6 +98,150 @@ section { display: grid; gap: 14px; }
       <div class="fila"><b>PAU</b><div class="barra"><i style="width:50%"></i></div><span>20 de 40</span></div>
     </div>
     <p class="nota">Revisados uno a uno: 21 (los seis B2, seis PAU, cinco C1 y cuatro B1). Esta tarde han entrado cuatro exámenes nuevos y la PAU ha llegado a 20, la mitad. Faltan 109. Lo de la madrugada está subido a GitHub en una rama aparte; los cuatro de esta tarde están guardados solo en tu PC. Los alumnos aún no ven nada de esto. Actualizado el 1 de diciembre por la tarde.</p>
+  </section>
+
+  <section class="elige">
+    <h2>Colores según cómo le ha ido al alumno</h2>
+    <p>Ya está hecho en la app, en tu PC y sin publicar. Las capturas son de la app de verdad, con un alumno inventado. Faltan tres decisiones tuyas. Mientras, está puesta la opción que yo recomiendo; cambiarla es un minuto.</p>
+
+    <h3>Lo que veía el alumno hasta hoy</h3>
+    <div class="capturas">
+      <ul>
+        <li>Al terminar una parte o un examen, sí quedaba apuntado: la nota y el intento.</li>
+        <li>En la lista de exámenes no se veía cuáles tenía hechos. Todos los números salían iguales.</li>
+        <li>Con hacer una sola parte, el examen entero salía como «Hecho 1 vez».</li>
+        <li>El color salía del número de veces. Un ejercicio con 8 errores salía en verde por ser la primera vez.</li>
+        <li>Writing y Speaking solo decían «enviado», sin color.</li>
+        <li>No había ningún sitio para ver un examen entero con sus cuatro pruebas.</li>
+      </ul>
+      <figure class="captura">
+        <img src="img/colores/hoy-mis-ejercicios.png" alt="Lista de ejercicios de antes: todos con el borde verde aunque tengan 3 y 8 errores" loading="lazy">
+        <figcaption>Antes: borde verde con 8 errores, porque era la primera vez.</figcaption>
+      </figure>
+    </div>
+
+    <h3>Cómo queda</h3>
+    <p class="nota">Verde: perfecto. Amarillo: a medias. Rojo: mal o sin hacer. El color nunca va solo: al lado pone «Sin hacer», «6 de 8» o «3 intentos». El punto también cambia: lleno si está hecho, a la mitad si está a medias y hueco si está sin hacer.</p>
+    <div class="capturas">
+      <figure class="captura">
+        <img src="img/colores/nuevo-inicio.png" alt="Inicio: cada número de examen con su punto de color; debajo las cuatro pruebas del examen y las ocho partes del Reading con su resultado y sus intentos" loading="lazy">
+        <figcaption>Inicio. Cada examen lleva su punto. Debajo, las cuatro pruebas de ese examen y cada parte con su resultado y sus intentos. Al tocar una parte, se abre.</figcaption>
+      </figure>
+      <figure class="captura">
+        <img src="img/colores/nuevo-mis-examenes.png" alt="Mi progreso: lista de exámenes, cada uno con una tira de cuadritos de colores, uno por parte" loading="lazy">
+        <figcaption>Mi progreso. Todos los exámenes en una lista. Cada cuadrito es una parte: se ve de un vistazo qué falta.</figcaption>
+      </figure>
+      <figure class="captura">
+        <img src="img/colores/nuevo-ejercicio.png" alt="Pantalla de un ejercicio repetido, con el fondo amarillo y la etiqueta «4.ª vez · 5 → 3 → 2 errores»" loading="lazy">
+        <figcaption>Al repetir un ejercicio, el fondo lleva el color de cómo le fue. La primera vez no hay color.</figcaption>
+      </figure>
+    </div>
+
+    <h3>Tres cosas que eliges tú</h3>
+    <p class="nota">En cada pregunta se ve el mismo alumno con las mismas notas. Solo cambia la regla.</p>
+
+    <div class="decision">
+      <h3>1. ¿Dónde acaba el rojo y empieza el amarillo?</h3>
+      <p>Fíjate en «Open cloze» (4 de 8) y en «Gapped text» (4 de 6).</p>
+      <div class="opciones">
+        <div class="opcion">
+          <h4>La mitad</h4>
+          <img src="img/colores/corte-corte50.png" alt="Con el corte en la mitad: 4 de 8 sale amarillo y solo 2 de 6 sale rojo" loading="lazy">
+          <ul>
+            <li class="mas">Fácil de explicar: más bien que mal, amarillo.</li>
+            <li class="mas">Sale menos rojo; anima.</li>
+            <li class="menos">Un 4 de 8 sale amarillo, y en el examen real sería suspenso.</li>
+          </ul>
+        </div>
+        <div class="opcion mia">
+          <h4>El aprobado del examen</h4>
+          <span class="recomiendo">La que recomiendo</span>
+          <img src="img/colores/corte-recomendada.png" alt="Con el corte en el aprobado: 4 de 8 sale rojo y 4 de 6 sale amarillo" loading="lazy">
+          <ul>
+            <li class="mas">El rojo quiere decir «con esto suspendes».</li>
+            <li class="mas">Coincide con la nota estimada que ya da la app.</li>
+            <li class="menos">El corte no es igual en todos: 6 de cada 10 en B1, B2 y C1; 5 de cada 10 en la PAU.</li>
+          </ul>
+        </div>
+        <div class="opcion">
+          <h4>Siete de cada diez</h4>
+          <img src="img/colores/corte-corte70.png" alt="Con el corte en siete de cada diez: 4 de 8 y 4 de 6 salen rojos" loading="lazy">
+          <ul>
+            <li class="mas">Exigente: empuja a repetir.</li>
+            <li class="menos">Mucho rojo. Un aprobado justo sale rojo y desanima.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="decision">
+      <h3>2. Si repite un ejercicio, ¿qué intento manda?</h3>
+      <p>Fíjate en «Multiple choice»: la primera vez sacó 6 de 6 y la segunda, 3 de 6.</p>
+      <div class="opciones">
+        <div class="opcion mia">
+          <h4>El mejor</h4>
+          <span class="recomiendo">La que recomiendo</span>
+          <img src="img/colores/cuenta-recomendada.png" alt="Con el mejor intento: verde, 6 de 6, y al lado «la última, 3 de 6»" loading="lazy">
+          <ul>
+            <li class="mas">El color nunca empeora. Premia repetir hasta que sale.</li>
+            <li class="mas">La app ya enseñaba «tu mejor nota»: no cambia la costumbre.</li>
+            <li class="menos">Si un día le sale peor, el color no lo dice. Lo dicen las palabras: «la última, 3 de 6».</li>
+          </ul>
+        </div>
+        <div class="opcion">
+          <h4>El último</h4>
+          <img src="img/colores/cuenta-ultimo.png" alt="Con el último intento: rojo, 3 de 6" loading="lazy">
+          <ul>
+            <li class="mas">Dice cómo está hoy.</li>
+            <li class="menos">Un mal día borra un verde.</li>
+            <li class="menos">Si abre un ejercicio y lo corrige a medias, lo estropea.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="decision">
+      <h3>3. ¿Qué color llevan el Writing y el Speaking?</h3>
+      <p>No tienen nota automática: la pones tú.</p>
+      <div class="opciones">
+        <div class="opcion mia">
+          <h4>Amarillo hasta que pongas nota</h4>
+          <span class="recomiendo">La que recomiendo</span>
+          <img src="img/colores/libre-recomendada.png" alt="Writing hecho en amarillo con el texto «Hecho, falta la nota de Adam»; el otro, sin hacer, en rojo" loading="lazy">
+          <ul>
+            <li class="mas">Con tu nota cambia solo: verde con 9 o 10, amarillo si aprueba, rojo si suspende.</li>
+            <li class="mas">El verde sigue siendo «perfecto». Y se ve qué te falta por corregir.</li>
+            <li class="menos">Hoy tus notas casi nunca dicen de qué examen son. Hasta que esté la parte de profesor, casi todo se quedará en amarillo.</li>
+          </ul>
+        </div>
+        <div class="opcion">
+          <h4>Verde en cuanto lo hace</h4>
+          <img src="img/colores/libre-libreverde.png" alt="Writing hecho en verde" loading="lazy">
+          <ul>
+            <li class="mas">Sencillo.</li>
+            <li class="menos">El verde ya no sería «perfecto»: sería «entregado».</li>
+          </ul>
+        </div>
+        <div class="opcion">
+          <h4>Sin color</h4>
+          <img src="img/colores/libre-libregris.png" alt="Writing hecho en gris" loading="lazy">
+          <ul>
+            <li class="mas">No mezcla lo que corrige la app con lo que corriges tú.</li>
+            <li class="menos">Se sale de los tres colores que pediste.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="pendiente">
+      <h3>Lo que he decidido yo; dime si no</h3>
+      <ul>
+        <li>El examen entero y cada prueba: rojo si no ha hecho nada, amarillo si le faltan partes y verde solo si todas las partes están perfectas. Hecho entero, lleva el color de la nota sumada.</li>
+        <li>«Sin hacer» y «mal» son rojos los dos, como pediste. Se distinguen por el punto (hueco o lleno) y por las palabras.</li>
+        <li>Todas las notas pequeñas de la app, como «5/8», siguen ya la misma regla.</li>
+        <li>Con hacer una sola parte, el examen ya no sale como hecho.</li>
+      </ul>
+    </div>
   </section>
 
   <section>
@@ -105,6 +270,31 @@ section { display: grid; gap: 14px; }
 
   <section>
     <h2>Diario</h2>
+    <article class="entrada">
+      <span class="sobre">1 de diciembre · noche</span>
+      <h3>El alumno ya ve qué ha hecho y cómo le ha ido</h3>
+      <div class="dos">
+        <div>
+          <span class="etiqueta hecho">Hecho</span>
+          <ul>
+            <li>El color sale ahora de la nota y no del número de veces.</li>
+            <li>En el inicio, cada examen lleva su punto de color. Debajo se ven sus cuatro pruebas y cada parte, con el resultado y los intentos.</li>
+            <li>En «Mi progreso» hay una lista nueva, «Mis exámenes», con un cuadrito por parte.</li>
+            <li>Al lado del color siempre hay palabras: «Sin hacer», «6 de 8», «3 intentos».</li>
+            <li>Probado abriendo la app como un alumno, en un móvil de 390 de ancho.</li>
+          </ul>
+        </div>
+        <div>
+          <span class="etiqueta mejorable">Mejorable</span>
+          <ul>
+            <li>Faltan tus tres decisiones (están arriba). De momento va la opción que recomiendo.</li>
+            <li>El Writing y el Speaking casi siempre saldrán en amarillo hasta que exista la parte de profesor.</li>
+            <li>La lista «Una parte suelta» sigue eligiendo un ejercicio al azar de cualquier examen.</li>
+          </ul>
+        </div>
+      </div>
+      <p class="nota">Guardado en tu PC, sin subir a GitHub. Lo siguiente: los correos.</p>
+    </article>
     <article class="entrada">
       <span class="sobre">1 de diciembre · vigésima vuelta</span>
       <h3>Cuarta tanda: B1 6, B2 6, PAU 20 y C1 19 en la app</h3>
@@ -593,6 +783,7 @@ section { display: grid; gap: 14px; }
     <h2>Lo que necesito de ti</h2>
     <div class="pendiente">
       <ol>
+        <li>Elegir las tres cosas de los colores: dónde acaba el rojo, qué intento manda y el color del Writing y el Speaking. Están arriba, con capturas.</li>
         <li>La contraseña de aplicación de la cuenta de Gmail que diste, para que los avisos salgan solos. Se crea una vez en myaccount.google.com/apppasswords (antes hay que activar la verificación en dos pasos). Guárdala en un archivo de texto llamado correo-clave.txt dentro de C:\dev\english-lab-entregas. No me la pegues en el chat.</li>
         <li>Los ejercicios en los que viste errores, para empezar la revisión por ahí.</li>
         <li>Abrir las cuatro sesiones nuevas para ir más rápido. Los pasos están en C:\dev\english-lab-t-banco-40\docs\loop-banco-40\sesiones\LEEME-para-Adam.txt.</li>
