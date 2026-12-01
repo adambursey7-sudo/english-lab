@@ -39,8 +39,10 @@ POR DÓNDE VOY
        «<NIVEL> <n> en el banco» en el generador (con -c user.name="Adam Bursey" -c user.email=…, el del log).
 - Vuelta 12 (23:30): B2 7 TERMINADO (app e0e7cd7, generador 26fe97e). 81 de 82 a ciegas, 7 arreglos sin
   tocar audios (salida\arreglo-b2-7.py). PAU 21 generada (sin revisar aún).
-- SIGUIENTE: terminar PAU 21 (registro en examenes-lab\salida\pau-21-registro.txt), luego C1 20 (hito: 20 C1).
-- Quinta tanda: B1 7 y B2 7 HECHOS; faltan PAU 21 y C1 20. C1 20 = el banco llega a 20 exámenes de C1.
+- PAU 21 TERMINADA (app 653ece7, generador 1ca2888): nota 10, 3 consultas, 10 de 10 a ciegas, sin cambios.
+- C1 20 LANZADO en segundo plano (registro examenes-lab\salida\c1-20-registro.txt; al final «salida: N»). Hito: 20 C1.
+  Si la sesión se cortó y no hay «salida:», relanzar el mismo comando (sigue donde iba).
+- Quinta tanda: B1 7, B2 7 y PAU 21 HECHOS; falta el C1 20 (generándose). C1 20 = el banco llega a 20 exámenes de C1.
 
 LISTA (ordenada por lo que más nota un alumno; [x] = hecho)
 1. [x] La corrección no dice si el intento ha llegado a Adam. Se manda solo, pero el alumno no lo sabe. En Writing
@@ -70,6 +72,7 @@ LISTA (ordenada por lo que más nota un alumno; [x] = hecho)
 14. [ ] Quinta tanda: B1 7, B2 7, PAU 21, C1 20 (11 consultas como mucho cada uno, de uno en uno).
 
 HECHO (con su commit)
+- 653ece7 PAU 21 nueva, revisada una a una, sin cambios (generador: 1ca2888).
 - e0e7cd7 B2 7 nuevo, revisado uno a uno, con sus cuatro audios (generador: 26fe97e).
 - 2215386 B1 7 nuevo, revisado uno a uno, con sus cuatro audios (generador: 43b23dd).
 - 95fddee Exámenes: «Maria» → «Greta» (7 exámenes, 3 audios regrabados) y preguntas de Listening con nombres que
