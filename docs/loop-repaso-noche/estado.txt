@@ -4,7 +4,9 @@ POR DÓNDE VOY
 - Vuelta 1 (1/12, 20:00): recorrido entero hecho con datos de mentira (alumna Lucía, invitado y profesor).
   Recorrido: salida\recorridos\repaso.mjs (servidor de prueba 4392, app 5292). Capturas en salida\repaso\antes\.
 - Vuelta 1 también: punto 1 hecho (estado de envío). Página de bocetos creada.
-- Siguiente vuelta: punto 2 (botón Diccionario que tapa el texto) y punto 3 (guardar palabra en un toque).
+- Vuelta 2 (20:25): puntos 2 y 3 en parte (diccionario en el pie, aviso de guardada, Mis palabras visible).
+- Siguiente vuelta: punto 11 (Mis palabras para estudiar: «ya me la sé» y repaso rápido) y guardar palabra
+  desde los fallos de la corrección con la explicación del examen (sin gastar consultas a Claude).
 - Página de bocetos: https://claude.ai/artifact/X6og82dQ9495k9Xt46tKj8
   Se publica desde el scratchpad de la sesión (bocetos-noche); copia en docs\loop-repaso-noche\bocetos\.
   Si el scratchpad se borra, copiar la carpeta bocetos allí y publicar con url = el enlace de arriba.
@@ -15,7 +17,7 @@ LISTA (ordenada por lo que más nota un alumno; [x] = hecho)
        pone «mándasela a Adam con el botón» aunque el texto ya ha subido con el intento: dos envíos y ninguno claro.
        Hacer: una línea fija en la corrección («Ha llegado a Adam» / «Esperando en el móvil: se enviará solo») y en
        Mi progreso cuántos esperan.
-2. [ ] El botón flotante «Diccionario» tapa el texto del ejercicio y se monta sobre «Corregir» (a 390 px). Mejor
+2. [x] El botón flotante «Diccionario» tapa el texto del ejercicio y se monta sobre «Corregir» (a 390 px). Mejor
        en el pie, al lado de Corregir, o más pequeño y sin tapar.
 3. [ ] Diccionario: con una palabra seleccionada no se pudo probar en el recorrido (seleccionar en móvil es
        difícil). Guardar una palabra debería ser un toque desde donde aparece. Revisar «Mis palabras»: en Mi progreso
@@ -38,6 +40,8 @@ LISTA (ordenada por lo que más nota un alumno; [x] = hecho)
 14. [ ] Quinta tanda: B1 7, B2 7, PAU 21, C1 20 (11 consultas como mucho cada uno, de uno en uno).
 
 HECHO (con su commit)
+- f4b23fd Diccionario en el pie del ejercicio, aviso «Guardada en Mis palabras», Mis palabras visible vacía y sin
+  historial (era un fallo: no salía si no habías corregido nada). Probado con salida\recorridos\dicc.mjs.
 - 62c1d96 La corrección dice si el intento ya le ha llegado a Adam o espera en el móvil (y Mi progreso cuántos esperan).
   Probado con salida\recorridos\envio.mjs (PC encendido / apagado / vuelve).
 
