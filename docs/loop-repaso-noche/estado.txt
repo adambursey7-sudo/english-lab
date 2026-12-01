@@ -23,13 +23,22 @@ POR DÓNDE VOY
   preguntas con nombres que no se oyen → su papel en 6 Listening. Reglas nuevas sobre la app: 0 avisos. Fichas al día.
   Scripts: salida\arreglo-nombres.py, salida\fichas-nombres.py. La copia del generador (examenes-lab\banco) NO se
   ha tocado: es una versión anterior a la revisión y solo sirve para no repetir temas y textos.
-- Vuelta 11 (22:30): B1 7 LANZADO en segundo plano (node src/generar.mjs b1 7 --speaking --max-llamadas 11, registro
-  en C:/dev/examenes-lab/salida/b1-7-registro.txt; al final escribe «salida: N»). Si la sesión se cortó y no hay
-  «salida:», relanzar el mismo comando: sigue donde iba. Al terminar: pasos de como-revisar.txt.
-- (antes) SIGUIENTE VUELTA: punto 14, quinta tanda, empezando por el B1 7 (se lanza de cero). Ver en
-  C:\dev\examenes-lab\CLAUDE.md y docs\loop-examenes.txt cómo se lanza (nuevo-examen.ps1 o node src\generar.mjs) y
-  en docs\loop-banco-40\como-revisar.txt la revisión. 11 consultas como mucho; si sale mal, no repetir: apuntar.
-- Quinta tanda (B1 7, B2 7, PAU 21, C1 20): sin empezar. C1 20 = el banco llega a 20 exámenes de C1.
+- Vuelta 11 (23:00): B1 7 TERMINADO y dentro de la app (commit 2215386; en el generador 43b23dd). Nota 9,8,
+  8 consultas, 57 de 57 a ciegas (revisor aparte con subagente: barato para el contexto y de verdad a ciegas).
+  Arreglos con salida\arreglo-b1-7.py; ficha docs\loop-banco-40\revision\b1-7.txt.
+  CÓMO SE HACE CADA EXAMEN (receta probada esta noche):
+    1. cd C:\dev\examenes-lab; node src/generar.mjs <nivel> <n> --speaking --max-llamadas 11 > salida/<nivel>-<n>-registro.txt
+       (la PAU sin --speaking), en segundo plano. Mirar nota y llamadas al final del registro.
+    2. python scripts/audios.py banco/<nivel>/examen-<nivel>-<n>.json (segundo plano).
+    3. node scripts/exportar.mjs <nivel> <n> --destino C:/dev/english-lab-t-banco-40
+    4. En la app: node scripts/aplicar-explicaciones.mjs --faltan <nivel> <n>; añadir a EXIGIDOS en
+       src/banco/explica.test.ts; revisor a ciegas (subagente) con revision-ciega.mjs (la destreza de lectura es
+       reading-use, o prueba en PAU); aplicar arreglos con un script en salida\; regrabar audios tocados
+       (exportar-guiones.mjs + audios.py --solo <id> --forzar); npm test, auditar-banco.mjs (restaurar
+       docs\loop-mejora-total\calidad-auditoria.txt), 3 compilaciones, test:producto; ficha; commit en la app y
+       «<NIVEL> <n> en el banco» en el generador (con -c user.name="Adam Bursey" -c user.email=…, el del log).
+- SIGUIENTE: B2 7, luego PAU 21, luego C1 20 (hito: 20 C1, ponerlo arriba y en el informe).
+- Quinta tanda: B1 7 HECHO; faltan B2 7, PAU 21 y C1 20. C1 20 = el banco llega a 20 exámenes de C1.
 
 LISTA (ordenada por lo que más nota un alumno; [x] = hecho)
 1. [x] La corrección no dice si el intento ha llegado a Adam. Se manda solo, pero el alumno no lo sabe. En Writing
@@ -59,6 +68,7 @@ LISTA (ordenada por lo que más nota un alumno; [x] = hecho)
 14. [ ] Quinta tanda: B1 7, B2 7, PAU 21, C1 20 (11 consultas como mucho cada uno, de uno en uno).
 
 HECHO (con su commit)
+- 2215386 B1 7 nuevo, revisado uno a uno, con sus cuatro audios (generador: 43b23dd).
 - 95fddee Exámenes: «Maria» → «Greta» (7 exámenes, 3 audios regrabados) y preguntas de Listening con nombres que
   no se oyen → su papel (6 exámenes), con sus explicaciones. Fichas de revisión al día.
 - examenes-lab 12523a5 Generador: nombres de alumnos vetados, raíz ≠ respuesta, nombres de las preguntas del
