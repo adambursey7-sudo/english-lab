@@ -3,8 +3,10 @@ import { AvisoConexion } from '../componentes/AvisoConexion';
 import { useEffect, useRef, useState } from 'react';
 import type { Destreza, Ejercicio, Respuestas } from '../banco/tipos';
 import { apuntarResultado, intentosDe, leerHistorial, respuestasCorregibles } from '../motor/historial';
-import { encolarIntento, montarIntento, subirPendientes } from '../motor/intentos';
+import { encolarIntento, montarIntento } from '../motor/intentos';
 import { Diccionario } from '../componentes/Diccionario';
+import { EstadoEnvio } from '../componentes/EstadoEnvio';
+import { URL_SERVIDOR } from '../config';
 import { InsigniaVez } from '../componentes/InsigniaVez';
 import { NOMBRES_EXAMEN, etiquetaParte } from '../banco/tipos';
 import { TextoHuecos } from '../componentes/TextoHuecos';
@@ -38,6 +40,8 @@ interface Props {
 export function Resultado({ lista, respuestas, onRepetir, onInicio, onEmpezar, onConsejos, visto, revision, deQuien, tiempos }: Props) {
   // Lo que había apuntado antes de esta corrección (se lee una vez, antes de apuntar la de ahora).
   const apuntado = useRef(false);
+  /** El intento de esta corrección, si se ha mandado al profesor (para decir si ha llegado). */
+  const [intentoId, setIntentoId] = useState<string>();
   const [antes] = useState(() => (revision ? [] : leerHistorial()));
   const corregidos = lista.map((e) => corrigeEjercicio(e, respuestas[e.id] ?? {}));
   const fallos = fallosDe(corregidos);
@@ -67,7 +71,7 @@ export function Resultado({ lista, respuestas, onRepetir, onInicio, onEmpezar, o
     apuntarResultado(corregidos.map((c, k) => ({ id: c.ejercicio.id, aciertos: c.aciertos, total: c.total, respuestas: respuestasCorregibles(c.ejercicio, respuestas[c.ejercicio.id] ?? {}), intento: intento.id, segundos: intento.partes[k].segundos, vacias: intento.partes[k].vacias })));
     if (perfilActivo()) {
       encolarIntento(intento);
-      void subirPendientes();
+      if (URL_SERVIDOR) setIntentoId(intento.id);
     }
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
@@ -97,7 +101,7 @@ export function Resultado({ lista, respuestas, onRepetir, onInicio, onEmpezar, o
               {todoVacio
                 ? 'No has escrito ni hecho nada en esta parte. Abajo tienes el modelo, y puedes repetirla cuando quieras.'
                 : pendientes > 0
-                ? 'Esta parte no se corrige sola: mándasela a ' + PROFE + ' con el botón y, mientras, compárala con el modelo.'
+                ? 'Esta parte no se corrige sola. Para que ' + PROFE + ' te la corrija y te ponga nota, pulsa «Enviar a ' + PROFE + '» debajo de tu texto. Mientras, compárala con el modelo.'
                 : 'Esta parte no se corrige sola. Lee «Cómo hacerlo bien» y repítela cuando quieras.'}
             </p>
           </div>
@@ -118,6 +122,8 @@ export function Resultado({ lista, respuestas, onRepetir, onInicio, onEmpezar, o
             {pendientes > 0 && <p className="silencio pequeno">Además hay {pendientes} {pendientes === 1 ? 'texto' : 'textos'} para que corrija {PROFE}.</p>}
           </div>
         )}
+
+        {intentoId && <EstadoEnvio intentoId={intentoId} />}
 
         {corregidos.map((c) => (
           <section key={c.ejercicio.id} style={{ display: 'grid', gap: 12 }}>

@@ -126,6 +126,9 @@ export function trasSubir(estado: number): 'hecho' | 'descartar' | 'parar' | 'sa
 let subiendo = false;
 let otraVuelta = false;
 
+/** Hay una subida en marcha (para esperar a que acabe antes de mirar la cola). */
+export const estaSubiendo = (): boolean => subiendo;
+
 /** Sube lo que esté esperando, del más viejo al más nuevo. Devuelve cuántos quedan en la cola. */
 export async function subirPendientes(enviar: typeof fetch = fetch): Promise<number> {
   const c = credencialesActivas();

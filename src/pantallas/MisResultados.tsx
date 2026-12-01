@@ -4,6 +4,7 @@ import { DESTREZAS_DE as DESTREZAS, NOMBRES_DESTREZA, NOMBRES_EXAMEN, etiquetaPa
 import { bandaDe } from '../motor/corregir';
 import { practicarParte } from '../motor/examen';
 import { MisPalabras } from '../componentes/MisPalabras';
+import { PendientesEnvio } from '../componentes/EstadoEnvio';
 import { codigoEjercicio, codigoExamen } from '../motor/codigos';
 import { claseDeNota, estadoExamen, indexar, marcaEjercicio, numerosDe, textoIntentos } from '../motor/marcas';
 import { FilasParte, Punto, Tira, claseEstado, textoGrupo } from '../componentes/EstadoExamen';
@@ -74,6 +75,7 @@ export function MisResultados({ perfil, onInicio, onEmpezar, onRevisar }: Props)
       </header>
 
       <main className="contenido resultados">
+        <PendientesEnvio />
         {vacio ? (
           <div className="hoja vacio">
             <h3>Aún no hay nada apuntado, {perfil.nombre}</h3>
