@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
+import { sonar } from '../motor/sonidos';
 import { buscarPalabra, fraseDe, hayDiccionario, limpiarPalabra, type FichaPalabra, type ResultadoBusqueda } from '../motor/diccionario';
 
 /** La palabra seleccionada ahora mismo en la pantalla y la frase donde está. */
@@ -70,6 +71,7 @@ function PanelDiccionario({ inicial, onCerrar }: { inicial: { palabra: string; c
     if (mia !== peticion.current) return;
     setBuscando(false);
     setResultado(r);
+    if (r.estado === 'ok') sonar('guardar');
   };
 
   // Si se abrió con una palabra seleccionada, se busca sola.

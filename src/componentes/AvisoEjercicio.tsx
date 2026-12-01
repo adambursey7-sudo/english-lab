@@ -1,3 +1,4 @@
+import { sonar } from '../motor/sonidos';
 import { useState } from 'react';
 import type { Ejercicio } from '../banco/tipos';
 import { MOTIVOS, enviarAviso, estadoAviso, type MotivoAviso } from '../motor/avisos';
@@ -17,7 +18,9 @@ export function AvisoEjercicio({ ejercicio, n, respuesta }: Props) {
 
   const enviar = async () => {
     setEstado('enviando');
-    setEstado((await enviarAviso(ejercicio, n, motivo, comentario, respuesta)) ? 'llegado' : 'pendiente');
+    const llegado = await enviarAviso(ejercicio, n, motivo, comentario, respuesta);
+    setEstado(llegado ? 'llegado' : 'pendiente');
+    if (llegado) sonar('enviado');
     setAbierto(false);
   };
   const avisado = estado === 'llegado' || estado === 'pendiente';

@@ -1,4 +1,5 @@
 import { ES_PRODUCTO, leerMarca, urlLogo } from '../marca';
+import { InterruptorSonido } from '../componentes/InterruptorSonido';
 import { useEffect, useMemo, useState, type FormEvent } from 'react';
 import { destrezasDe, partesDe } from '../banco';
 import { DESTREZAS_DE as DESTREZAS, NOMBRES_DESTREZA, NOMBRES_EXAMEN, etiquetaParte, nombreDestreza, type Destreza, type Ejercicio, type Examen } from '../banco/tipos';
@@ -123,9 +124,12 @@ export function Inicio({ perfil, onEmpezar, onResultados, onCambiarPerfil, onCon
                 </button>
               </div>
             </div>
-            <button type="button" className="btn chico sec claro cambiar-perfil mini" onClick={onCambiarPerfil} aria-label={`Salir del perfil de ${perfil.nombre}`}>
-              Salir
-            </button>
+            <div className="cabecera-botones">
+              <button type="button" className="btn chico sec claro cambiar-perfil mini" onClick={onCambiarPerfil} aria-label={`Salir del perfil de ${perfil.nombre}`}>
+                Salir
+              </button>
+              <InterruptorSonido />
+            </div>
           </div>
         </header>
       ) : (
@@ -139,9 +143,12 @@ export function Inicio({ perfil, onEmpezar, onResultados, onCambiarPerfil, onCon
                 {!ES_PRODUCTO && <div className="racha">Lo que hagas aquí no se guarda</div>}
               </div>
             </div>
-            {!ES_PRODUCTO && <button type="button" className="btn chico sec claro cambiar-perfil mini" onClick={onCambiarPerfil}>
-              Entrar
-            </button>}
+            <div className="cabecera-botones">
+              {!ES_PRODUCTO && <button type="button" className="btn chico sec claro cambiar-perfil mini" onClick={onCambiarPerfil}>
+                Entrar
+              </button>}
+              <InterruptorSonido />
+            </div>
           </div>
         </header>
       )}

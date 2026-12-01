@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { createPortal } from 'react-dom';
 import { apuntarRepaso, borrarPalabra, buscarPalabra, hayDiccionario, leerPalabras, paraRepasar, type PalabraGuardada } from '../motor/diccionario';
 import { perfilActivo } from '../motor/perfiles';
+import { sonar } from '../motor/sonidos';
 import { FichaDiccionario } from './Diccionario';
 
 const clave = (p: PalabraGuardada) => `${p.palabra.toLowerCase()}|${p.contexto}`;
@@ -131,7 +132,7 @@ function RepasoPalabras({ palabras, onFin }: { palabras: PalabraGuardada[]; onFi
   const p = palabras[i];
   const contestar = (sabida: boolean) => {
     apuntarRepaso(p.palabra, p.contexto, sabida);
-    if (sabida) setSabidas((n) => n + 1);
+    if (sabida) { setSabidas((n) => n + 1); sonar('guardar'); }
     setVisto(false);
     setI((n) => n + 1);
   };

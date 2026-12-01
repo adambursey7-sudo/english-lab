@@ -809,3 +809,8 @@ a.tarjeta { color: inherit; text-decoration: none; }
 .estado-envio, .palabra-guardada-aviso, .guardar-palabra.hecho, .aviso-nota { animation: aparecer 0.25s ease-out; }
 /* Abrir un plegable (modelo, por qué, exámenes sin empezar): el contenido aparece. */
 details[open] > :not(summary) { animation: aparecer 0.2s ease-out; }
+
+/* Sonidos: interruptor a la vista en la cabecera del inicio, debajo de «Salir». */
+.cabecera.aula .cabecera-botones { flex: none; align-self: flex-start; display: grid; gap: 6px; justify-items: end; position: relative; z-index: 1; }
+.cabecera.aula .interruptor-sonido { min-height: 40px; padding: 6px 12px; font-size: 14px; white-space: nowrap; }
+.cabecera.aula .interruptor-sonido[aria-pressed='false'] { opacity: 0.85; }

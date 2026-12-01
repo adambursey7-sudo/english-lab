@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { sonar } from '../motor/sonidos';
 import type { Ejercicio, ItemRedaccion } from '../banco/tipos';
 import { palabrasRedaccion } from '../motor/corregir';
 import { avisoPalabras, bandaPalabras, compartir, textoParaCompartir } from '../motor/entregas';
@@ -149,6 +150,7 @@ export function ResultadoRedaccion({ ejercicio, item, texto }: PropsResultado) {
       const r = await enviarTexto(ejercicio, item.n, texto, `${ejercicio.nombreParte} (${item.tipoTexto})`);
       if (r === 'enviado') {
         setAviso(`Enviado a ${PROFE}. Te pondrá la nota en «Mi progreso».`);
+        sonar('enviado');
         return;
       }
       // Sin enviar: se dice qué pasó y qué hacer, y el alumno elige (no se abre WhatsApp solo).

@@ -6,6 +6,7 @@ import { apuntarResultado, intentosDe, leerHistorial, respuestasCorregibles } fr
 import { encolarIntento, montarIntento } from '../motor/intentos';
 import { Diccionario } from '../componentes/Diccionario';
 import { EstadoEnvio } from '../componentes/EstadoEnvio';
+import { sonar } from '../motor/sonidos';
 import { estaGuardada, fraseConSolucion, guardarPalabra, limpiarPalabra } from '../motor/diccionario';
 import { URL_SERVIDOR } from '../config';
 import { InsigniaVez } from '../componentes/InsigniaVez';
@@ -72,6 +73,7 @@ export function Resultado({ lista, respuestas, onRepetir, onInicio, onEmpezar, o
     // PC del profesor; si ahora no hay conexión, sube solo más tarde.
     const intento = montarIntento(corregidos, respuestas, tiempos);
     apuntarResultado(corregidos.map((c, k) => ({ id: c.ejercicio.id, aciertos: c.aciertos, total: c.total, respuestas: respuestasCorregibles(c.ejercicio, respuestas[c.ejercicio.id] ?? {}), intento: intento.id, segundos: intento.partes[k].segundos, vacias: intento.partes[k].vacias })));
+    sonar(total > 0 && aciertos === total ? 'perfecto' : 'terminar');
     if (perfilActivo()) {
       encolarIntento(intento);
       if (URL_SERVIDOR) setIntentoId(intento.id);
@@ -352,7 +354,7 @@ function GuardarPalabra({ p }: { p: { palabra: string; contexto: string; nota: s
   const [hecho, setHecho] = useState(() => estaGuardada(p.palabra, p.contexto));
   if (hecho) return <span className="guardar-palabra hecho" role="status">✓ «{p.palabra}» está en Mis palabras</span>;
   return (
-    <button type="button" className="btn chico sec guardar-palabra" onClick={() => { guardarPalabra({ palabra: p.palabra, contexto: p.contexto, nota: p.nota }); setHecho(true); }}>
+    <button type="button" className="btn chico sec guardar-palabra" onClick={() => { guardarPalabra({ palabra: p.palabra, contexto: p.contexto, nota: p.nota }); setHecho(true); sonar('guardar'); }}>
       + Guardar «{p.palabra}» en Mis palabras
     </button>
   );
