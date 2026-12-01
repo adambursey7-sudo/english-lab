@@ -5,8 +5,10 @@ POR DÓNDE VOY
   Recorrido: salida\recorridos\repaso.mjs (servidor de prueba 4392, app 5292). Capturas en salida\repaso\antes\.
 - Vuelta 1 también: punto 1 hecho (estado de envío). Página de bocetos creada.
 - Vuelta 2 (20:25): puntos 2 y 3 en parte (diccionario en el pie, aviso de guardada, Mis palabras visible).
-- Siguiente vuelta: punto 11 (Mis palabras para estudiar: «ya me la sé» y repaso rápido) y guardar palabra
-  desde los fallos de la corrección con la explicación del examen (sin gastar consultas a Claude).
+- Vuelta 3 (20:45): zona de vocabulario cerrada (guardar desde fallos, «ya me la sé», repaso) + revisión de código
+  en nivel bajo hecha: encontró un fallo (intento rechazado salía como «llegado»), arreglado.
+- Siguiente vuelta: puntos 5 y 6 (botones pequeños y letra pequeña) y 7 (Kate repetida en el pop-up). Luego 8 (Mi
+  progreso más corto), 9 animaciones, 10 sonidos.
 - Página de bocetos: https://claude.ai/artifact/X6og82dQ9495k9Xt46tKj8
   Se publica desde el scratchpad de la sesión (bocetos-noche); copia en docs\loop-repaso-noche\bocetos\.
   Si el scratchpad se borra, copiar la carpeta bocetos allí y publicar con url = el enlace de arriba.
@@ -19,7 +21,7 @@ LISTA (ordenada por lo que más nota un alumno; [x] = hecho)
        Mi progreso cuántos esperan.
 2. [x] El botón flotante «Diccionario» tapa el texto del ejercicio y se monta sobre «Corregir» (a 390 px). Mejor
        en el pie, al lado de Corregir, o más pequeño y sin tapar.
-3. [ ] Diccionario: con una palabra seleccionada no se pudo probar en el recorrido (seleccionar en móvil es
+3. [x] Diccionario: con una palabra seleccionada no se pudo probar en el recorrido (seleccionar en móvil es
        difícil). Guardar una palabra debería ser un toque desde donde aparece. Revisar «Mis palabras»: en Mi progreso
        no aparece la sección si está vacía y nadie sabe que existe.
 4. [ ] Pantalla de PIN: el recorrido no encontró cómo elegir a la alumna (hay que escribir el nombre). Revisar
@@ -34,12 +36,16 @@ LISTA (ordenada por lo que más nota un alumno; [x] = hecho)
        Con prefers-reduced-motion apagadas.
 10. [ ] Sonidos: no hay. Generados con Web Audio: terminar ejercicio, parte perfecta, palabra guardada, aviso
        enviado. Interruptor visible y recordado. Nunca con Listening sonando ni grabando.
-11. [ ] Repaso rápido de «Mis palabras» (tarjetas: palabra → significado → «me la sé»).
+11. [x] Repaso rápido de «Mis palabras» (tarjetas: palabra → significado → «me la sé»).
 12. [ ] Crear examen propio: solo existe en la versión de venta (#/crear). Repasarlo en modo producto.
 13. [ ] Generador del PC: leer fichas de revisión, arreglar defectos repetidos, nombres de alumnos prohibidos.
 14. [ ] Quinta tanda: B1 7, B2 7, PAU 21, C1 20 (11 consultas como mucho cada uno, de uno en uno).
 
 HECHO (con su commit)
+- b5e903b Mis palabras para estudiar: «+ Guardar» en los fallos de palabras sueltas (frase del texto + explicación
+  del examen, sin diccionario), «Ya me la sé», repaso con tarjetas, velos que no tapaban toda la pantalla.
+  Probado con salida\recorridos\palabras.mjs.
+- fc80b80 Intento rechazado por el servidor: ya no sale como «llegado» (lo encontró la revisión de código).
 - f4b23fd Diccionario en el pie del ejercicio, aviso «Guardada en Mis palabras», Mis palabras visible vacía y sin
   historial (era un fallo: no salía si no habías corregido nada). Probado con salida\recorridos\dicc.mjs.
 - 62c1d96 La corrección dice si el intento ya le ha llegado a Adam o espera en el móvil (y Mi progreso cuántos esperan).
@@ -49,6 +55,8 @@ DECIDIDO POR TI
 - (nada aún)
 
 IDEAS QUE NO HICE
+- Guardar palabras de Reading/Listening (las respuestas son frases, no palabras): haría falta el diccionario.
+- Mis palabras en el servidor para no perderlas al cambiar de móvil (toca el servidor y datos de alumnos).
 - Writing con un solo envío: hoy el intento sube solo y además está «Enviar a Adam» (lo que va al panel de notas).
   Unificarlo toca el servidor que se cerró ayer; se deja.
 

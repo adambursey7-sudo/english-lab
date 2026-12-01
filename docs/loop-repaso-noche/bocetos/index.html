@@ -104,6 +104,41 @@ section { display: grid; gap: 14px; }
     <h2>Diario</h2>
 
     <article class="entrada">
+      <span class="sobre">Vuelta 3 · 20:45</span>
+      <h3>«Mis palabras» ya sirve para estudiar</h3>
+      <p>Hasta hoy, «Mis palabras» era solo una lista de lo buscado en el diccionario. Ahora el alumno guarda palabras con un toque desde sus fallos, ve su significado, marca las que ya se sabe y las repasa con tarjetas. Nada de esto gasta consultas a Claude: el significado de las palabras guardadas desde un fallo es la explicación del propio examen.</p>
+      <div class="capturas">
+        <figure class="captura">
+          <img src="img/pal-fallo.jpg" alt="Corrección: debajo de cada fallo, la explicación y un botón Guardar reveal en Mis palabras; en otro ya guardado, una marca verde" loading="lazy">
+          <figcaption>En la corrección, cada fallo de una palabra suelta tiene «+ Guardar». Se guarda con su frase del texto.</figcaption>
+        </figure>
+        <figure class="captura">
+          <img src="img/pal-lista.jpg" alt="Mis palabras: cada palabra con su frase y la palabra en negrita, y los botones Significado, Ya me la sé y Quitar" loading="lazy">
+          <figcaption>En Mis palabras, la frase con la palabra en negrita, «Significado», «Ya me la sé» y «Quitar». Las sabidas se pliegan abajo.</figcaption>
+        </figure>
+        <figure class="captura">
+          <img src="img/pal-repaso.jpg" alt="Tarjeta de repaso: la palabra warming en grande, su frase y el significado, con los botones Aún no y Me la sé" loading="lazy">
+          <figcaption>«Repasar»: hasta 10 tarjetas. Palabra y frase, «Ver significado» y luego «Me la sé» o «Aún no».</figcaption>
+        </figure>
+        <figure class="captura">
+          <img src="img/pal-fin.jpg" alt="Final del repaso: 2 de 4 te las sabes; las demás volverán a salir" loading="lazy">
+          <figcaption>Al final dice cuántas se sabe. Las demás vuelven a salir en el próximo repaso.</figcaption>
+        </figure>
+      </div>
+      <span class="etiqueta hecho">Hecho</span>
+      <ul>
+        <li>Arreglado: el fondo oscuro del diccionario y del repaso no tapaba toda la pantalla.</li>
+        <li>La revisión de código encontró un fallo de la vuelta 1: si tu PC rechazaba un intento, la corrección decía «Adam ya tiene este intento». Ahora dice que no se ha podido enviar (en rojo, con palabras).</li>
+        <li>Pruebas nuevas del repaso y de la frase con la palabra. Todo en verde.</li>
+      </ul>
+      <span class="etiqueta mejorable">Mejorable</span>
+      <ul>
+        <li>Solo se guardan palabras de huecos (Use of English). En Reading y Listening las respuestas son frases enteras; ahí sigue haciendo falta el diccionario.</li>
+        <li>Las palabras viven en el móvil: si el alumno cambia de móvil, no se las lleva.</li>
+      </ul>
+    </article>
+
+    <article class="entrada">
       <span class="sobre">Vuelta 2 · 20:25</span>
       <h3>El diccionario ya no tapa el texto</h3>
       <p>El botón «Diccionario» flotaba encima del texto del ejercicio y se montaba sobre «Corregir». Ahora va abajo, al lado de «Salir del ejercicio». Cuando el alumno selecciona una palabra, el botón se pone amarillo y dice «Buscar «history»». Buscar una palabra ya la guardaba en «Mis palabras», pero nadie lo sabía: ahora la ficha lo dice.</p>
