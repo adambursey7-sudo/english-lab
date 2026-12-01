@@ -12,8 +12,14 @@ POR DÓNDE VOY
 - Vuelta 6 (21:20): punto 9 hecho (animaciones). Probado normal y con «menos movimiento» (salida\recorridos\anim.mjs).
 - Vuelta 7 (21:35): punto 10 hecho (sonidos) + revisión de código en nivel bajo de animaciones y sonidos
   (un detalle arreglado). Probado con salida\recorridos\sonidos.mjs.
-- Siguiente vuelta: punto 12 (crear examen propio y su editor, en modo producto: npm run dev:producto, puerto
-  5273). Luego 13 (generador del PC: fichas de revisión, defectos repetidos, nombres de alumnos) y 14 (quinta tanda).
+- Vuelta 8 (21:45): punto 12 revisado SIN cambios (salida\recorridos\crear.mjs, modo producto en el 5293): crear
+  examen y editor se entienden, guardan bien, sin errores ni scroll lateral; el único control bajo es un enlace
+  dentro de una frase. No hay nada que merezca tocarse.
+- Siguiente vuelta: punto 13, el generador del PC (C:\dev\examenes-lab, leer su CLAUDE.md): leer las 21 fichas de
+  docs\loop-banco-40\revision\, sacar los defectos que se repiten y arreglar de raíz los evitables; vetar los
+  nombres de pila de los alumnos (src\motor\perfiles.ts) para los personajes. Luego 14: quinta tanda, en este
+  orden B1 7 (de cero), B2 7, PAU 21, C1 20; 11 consultas como mucho cada uno, de uno en uno; cada examen en su
+  commit; receta en docs\loop-banco-40\como-revisar.txt (revisión a ciegas + explicaciones en tres partes).
 - Página de bocetos: https://claude.ai/artifact/X6og82dQ9495k9Xt46tKj8
   Se publica desde el scratchpad de la sesión (bocetos-noche); copia en docs\loop-repaso-noche\bocetos\.
   Si el scratchpad se borra, copiar la carpeta bocetos allí y publicar con url = el enlace de arriba.
@@ -42,7 +48,7 @@ LISTA (ordenada por lo que más nota un alumno; [x] = hecho)
 10. [x] Sonidos: no hay. Generados con Web Audio: terminar ejercicio, parte perfecta, palabra guardada, aviso
        enviado. Interruptor visible y recordado. Nunca con Listening sonando ni grabando.
 11. [x] Repaso rápido de «Mis palabras» (tarjetas: palabra → significado → «me la sé»).
-12. [ ] Crear examen propio: solo existe en la versión de venta (#/crear). Repasarlo en modo producto.
+12. [x] Crear examen propio: solo existe en la versión de venta (#/crear). Repasarlo en modo producto.
 13. [ ] Generador del PC: leer fichas de revisión, arreglar defectos repetidos, nombres de alumnos prohibidos.
 14. [ ] Quinta tanda: B1 7, B2 7, PAU 21, C1 20 (11 consultas como mucho cada uno, de uno en uno).
 
