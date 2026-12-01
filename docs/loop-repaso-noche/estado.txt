@@ -1,0 +1,53 @@
+ESTADO DEL REPASO DE NOCHE (rama loop/repaso-noche, sale de loop/banco-40)
+
+POR DÓNDE VOY
+- Vuelta 1 (1/12, 20:00): recorrido entero hecho con datos de mentira (alumna Lucía, invitado y profesor).
+  Recorrido: salida\recorridos\repaso.mjs (servidor de prueba 4392, app 5292). Capturas en salida\repaso\antes\.
+- Vuelta 1 también: punto 1 hecho (estado de envío). Página de bocetos creada.
+- Siguiente vuelta: punto 2 (botón Diccionario que tapa el texto) y punto 3 (guardar palabra en un toque).
+- Página de bocetos: https://claude.ai/artifact/X6og82dQ9495k9Xt46tKj8
+  Se publica desde el scratchpad de la sesión (bocetos-noche); copia en docs\loop-repaso-nocheocetos\.
+  Si el scratchpad se borra, copiar la carpeta bocetos allí y publicar con url = el enlace de arriba.
+- Quinta tanda (B1 7, B2 7, PAU 21, C1 20): sin empezar. C1 20 = el banco llega a 20 exámenes de C1.
+
+LISTA (ordenada por lo que más nota un alumno; [x] = hecho)
+1. [x] La corrección no dice si el intento ha llegado a Adam. Se manda solo, pero el alumno no lo sabe. En Writing
+       pone «mándasela a Adam con el botón» aunque el texto ya ha subido con el intento: dos envíos y ninguno claro.
+       Hacer: una línea fija en la corrección («Ha llegado a Adam» / «Esperando en el móvil: se enviará solo») y en
+       Mi progreso cuántos esperan.
+2. [ ] El botón flotante «Diccionario» tapa el texto del ejercicio y se monta sobre «Corregir» (a 390 px). Mejor
+       en el pie, al lado de Corregir, o más pequeño y sin tapar.
+3. [ ] Diccionario: con una palabra seleccionada no se pudo probar en el recorrido (seleccionar en móvil es
+       difícil). Guardar una palabra debería ser un toque desde donde aparece. Revisar «Mis palabras»: en Mi progreso
+       no aparece la sección si está vacía y nadie sabe que existe.
+4. [ ] Pantalla de PIN: el recorrido no encontró cómo elegir a la alumna (hay que escribir el nombre). Revisar
+       que se entienda y que el PIN mal diga algo claro.
+5. [ ] Botones pequeños para el dedo: «Salir» de la cabecera (53×34), «Entrar» del invitado (64×34),
+       «Practicar» del listening (67×32), casillas de Writing (18×18), enlace «Mi progreso ›» (28 alto).
+6. [ ] Letra muy pequeña: «HOY TE TOCA» (11,5 px), «EXAMINER» en Speaking (12 px).
+7. [ ] Pop-up de la nota: la Kate pequeña se monta encima de la viñeta grande de detrás y parece repetida.
+8. [ ] Mi progreso es muy largo: 19 exámenes en «Mis exámenes» uno debajo de otro antes de «Para mejorar».
+       Mejor lo útil arriba (Para mejorar, Mis palabras) y los exámenes plegados o solo los empezados.
+9. [ ] Animaciones: casi no hay. Candidatas: abrir pantalla (aclarar), nota que sube, guardar palabra.
+       Con prefers-reduced-motion apagadas.
+10. [ ] Sonidos: no hay. Generados con Web Audio: terminar ejercicio, parte perfecta, palabra guardada, aviso
+       enviado. Interruptor visible y recordado. Nunca con Listening sonando ni grabando.
+11. [ ] Repaso rápido de «Mis palabras» (tarjetas: palabra → significado → «me la sé»).
+12. [ ] Crear examen propio: solo existe en la versión de venta (#/crear). Repasarlo en modo producto.
+13. [ ] Generador del PC: leer fichas de revisión, arreglar defectos repetidos, nombres de alumnos prohibidos.
+14. [ ] Quinta tanda: B1 7, B2 7, PAU 21, C1 20 (11 consultas como mucho cada uno, de uno en uno).
+
+HECHO (con su commit)
+- 62c1d96 La corrección dice si el intento ya le ha llegado a Adam o espera en el móvil (y Mi progreso cuántos esperan).
+  Probado con salidaecorridos\envio.mjs (PC encendido / apagado / vuelve).
+
+DECIDIDO POR TI
+- (nada aún)
+
+IDEAS QUE NO HICE
+- Writing con un solo envío: hoy el intento sube solo y además está «Enviar a Adam» (lo que va al panel de notas).
+  Unificarlo toca el servidor que se cerró ayer; se deja.
+
+NOTAS DEL RECORRIDO
+- Sin errores de página ni de consola en todo el recorrido. Sin desplazamiento lateral a 390 px.
+- En C1 «Use of English» va dentro de Reading & Use of English (no es una destreza aparte): correcto.

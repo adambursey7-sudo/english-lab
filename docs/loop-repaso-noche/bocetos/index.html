@@ -1,0 +1,155 @@
+<title>Repaso de noche</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@500;700&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* Cuaderno de la noche: una columna, lo último arriba, capturas reales de antes y después a tamaño de móvil. */
+:root {
+  --papel: #f5f6fa; --hoja: #ffffff; --tinta: #18203a; --tinta2: #55607c; --raya: #d9dded;
+  --navy: #24356b; --navy-tinta: #ffffff; --rotulador: #ffe27a; --rotulador-tinta: #3d3000;
+  --bien: #2c7a4b; --bien-fondo: #e2f2e7; --mal: #b3261e; --mal-fondo: #fbe6e3; --regla-fondo: #e8ecfb;
+  --titulo: "Zilla Slab", Georgia, serif; --texto: Inter, system-ui, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --papel: #12172a; --hoja: #1b2238; --tinta: #eef0f8; --tinta2: #a5adc6; --raya: #323b59;
+  --navy: #33488f; --navy-tinta: #ffffff; --rotulador: #5a4a0c; --rotulador-tinta: #ffeaa0;
+  --bien: #7fd3a0; --bien-fondo: #17352a; --mal: #ff9d94; --mal-fondo: #40201e; --regla-fondo: #232d52; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --papel: #12172a; --hoja: #1b2238; --tinta: #eef0f8; --tinta2: #a5adc6; --raya: #323b59;
+  --navy: #33488f; --navy-tinta: #ffffff; --rotulador: #5a4a0c; --rotulador-tinta: #ffeaa0;
+  --bien: #7fd3a0; --bien-fondo: #17352a; --mal: #ff9d94; --mal-fondo: #40201e; --regla-fondo: #232d52; color-scheme: dark }
+body { background: var(--papel); color: var(--tinta); font-family: var(--texto); font-size: 16px; line-height: 1.55; }
+.pagina { max-width: 760px; margin: 0 auto; padding-block: 28px 56px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); display: grid; gap: 36px; }
+h1, h2, h3 { font-family: var(--titulo); text-wrap: balance; margin: 0; line-height: 1.15; }
+h1 { font-size: 2.1rem; } h2 { font-size: 1.45rem; } h3 { font-size: 1.1rem; }
+p { margin: 0; }
+.sobre { color: var(--tinta2); font-size: .82rem; letter-spacing: .08em; text-transform: uppercase; font-weight: 600; }
+.cabeza { display: grid; gap: 8px; }
+.cabeza p { color: var(--tinta2); max-width: 60ch; }
+section { display: grid; gap: 14px; }
+.nota { color: var(--tinta2); font-size: .92rem; }
+
+.avance { display: grid; gap: 12px; }
+.fila { display: grid; grid-template-columns: 3.2rem 1fr auto; gap: 12px; align-items: center; }
+.fila b { font-family: var(--titulo); font-size: 1.15rem; }
+.barra { height: 14px; border-radius: 7px; background: var(--raya); overflow: hidden; }
+.barra i { display: block; height: 100%; background: var(--navy); border-radius: 7px; }
+.fila span { font-variant-numeric: tabular-nums; font-size: .92rem; color: var(--tinta2); white-space: nowrap; }
+
+.bocetos { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 20px; align-items: start; }
+.movil { background: var(--hoja); border: 1px solid var(--raya); border-radius: 18px; padding: 14px; display: grid; gap: 10px; font-size: .9rem; min-width: 0; }
+.movil header { background: var(--navy); color: var(--navy-tinta); border-radius: 10px; padding: 8px 12px; font-weight: 600; font-size: .85rem; }
+.pregunta { font-style: italic; }
+.tuya { background: var(--mal-fondo); color: var(--mal); border-radius: 8px; padding: 6px 10px; font-weight: 600; }
+.parte { border-radius: 8px; padding: 8px 10px; display: grid; gap: 2px; }
+.parte small { font-weight: 600; letter-spacing: .06em; text-transform: uppercase; font-size: .7rem; }
+.parte.error { background: var(--mal-fondo); } .parte.error small { color: var(--mal); }
+.parte.regla { background: var(--regla-fondo); } .parte.regla small { color: var(--tinta2); }
+.parte.correcto { background: var(--bien-fondo); } .parte.correcto small { color: var(--bien); }
+.correo-linea { display: flex; justify-content: space-between; gap: 8px; border-bottom: 1px solid var(--raya); padding-bottom: 6px; }
+.correo-linea b { font-variant-numeric: tabular-nums; }
+.pie { color: var(--tinta2); font-size: .85rem; }
+.boton { display: inline-block; background: var(--rotulador); color: var(--rotulador-tinta); border-radius: 8px; padding: 6px 12px; font-weight: 600; justify-self: start; }
+
+.entrada { background: var(--hoja); border: 1px solid var(--raya); border-radius: 12px; padding: 18px; display: grid; gap: 12px; }
+.entrada ul { margin: 0; padding-left: 1.2em; display: grid; gap: 6px; }
+.dos { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px; }
+.dos > div { display: grid; gap: 8px; align-content: start; min-width: 0; }
+.etiqueta { display: inline-block; justify-self: start; border-radius: 999px; padding: 2px 12px; font-size: .8rem; font-weight: 600; }
+.etiqueta.hecho { background: var(--bien-fondo); color: var(--bien); }
+.etiqueta.mejorable { background: var(--rotulador); color: var(--rotulador-tinta); }
+.pendiente { border-left: 4px solid var(--navy); padding-left: 14px; display: grid; gap: 8px; }
+.pendiente ol { margin: 0; padding-left: 1.2em; display: grid; gap: 6px; }
+
+/* Colores por resultado: capturas reales y las tres decisiones. */
+.elige { display: grid; gap: 22px; }
+.elige ul { margin: 0; padding-left: 1.2em; display: grid; gap: 6px; }
+.capturas { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 18px; align-items: start; }
+.captura { margin: 0; display: grid; gap: 8px; min-width: 0; }
+.captura img { display: block; width: 100%; height: auto; border: 1px solid var(--raya); border-radius: 12px; background: #fcfaf5; }
+.captura figcaption { color: var(--tinta2); font-size: .9rem; }
+.decision { background: var(--hoja); border: 1px solid var(--raya); border-radius: 12px; padding: 18px; display: grid; gap: 14px; }
+.decision > p { color: var(--tinta2); }
+.opciones { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; align-items: start; }
+.opcion { display: grid; gap: 8px; align-content: start; min-width: 0; border-top: 3px solid var(--raya); padding-top: 10px; }
+.opcion.mia { border-top-color: var(--navy); }
+.opcion h4 { margin: 0; font-family: var(--titulo); font-size: 1.05rem; line-height: 1.2; }
+.opcion img { display: block; width: 100%; height: auto; border: 1px solid var(--raya); border-radius: 10px; background: #fcfaf5; }
+.opcion ul { font-size: .9rem; list-style: none; padding: 0; }
+.opcion li { padding-left: 1.3em; position: relative; }
+.opcion li::before { position: absolute; left: 0; font-weight: 700; }
+.opcion li.mas::before { content: "+"; color: var(--bien); }
+.opcion li.menos::before { content: "−"; color: var(--mal); }
+.recomiendo { display: inline-block; justify-self: start; border-radius: 999px; padding: 1px 10px; font-size: .78rem; font-weight: 600; background: var(--regla-fondo); color: var(--tinta); }
+</style>
+<div class="pagina">
+  <div class="cabeza">
+    <span class="sobre">English Lab · repaso de noche · 1 al 2 de diciembre</span>
+    <h1>Repaso de noche</h1>
+    <p>La app entera, de arriba abajo, como la usa un alumno en el móvil: que se entienda sola, que responda al tocarla y que dé gusto abrirla. Todo en tu PC, en una rama aparte, sin publicar. Lo último, arriba.</p>
+  </div>
+
+  <section class="pendiente">
+    <h2>Lo que queda esta noche</h2>
+    <ol>
+      <li>El botón «Diccionario» tapa el texto y se monta sobre «Corregir».</li>
+      <li>Guardar una palabra en un toque y repasar «Mis palabras».</li>
+      <li>Botones pequeños para el dedo y letra demasiado pequeña.</li>
+      <li>Mi progreso: lo útil arriba, los 19 exámenes plegados.</li>
+      <li>Animaciones cortas y sonidos discretos con interruptor.</li>
+      <li>El generador de exámenes y la quinta tanda (B1 7, B2 7, PAU 21 y C1 20).</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>Diario</h2>
+
+    <article class="entrada">
+      <span class="sobre">Vuelta 1 · 20:10</span>
+      <h3>¿Le ha llegado a Adam? Ahora la app lo dice</h3>
+      <p>Al corregir, cada intento se manda solo a tu PC, o se queda esperando en el móvil si no hay internet. Pero el alumno no lo sabía: la pantalla no decía nada. Y en Writing ponía «mándasela a Adam con el botón», así que parecía que sin el botón no te llegaba nada.</p>
+      <div class="capturas">
+        <figure class="captura">
+          <img src="img/envio-antes.jpg" alt="Corrección de antes: la nota y el texto, sin ninguna línea sobre el envío" loading="lazy">
+          <figcaption>Antes: la nota, y nada sobre si te ha llegado.</figcaption>
+        </figure>
+        <figure class="captura">
+          <img src="img/envio-llegado.jpg" alt="Corrección con una línea verde: Adam ya tiene este intento" loading="lazy">
+          <figcaption>Con internet: línea verde, «Adam ya tiene este intento».</figcaption>
+        </figure>
+        <figure class="captura">
+          <img src="img/envio-esperando.jpg" alt="Corrección con una línea amarilla: aún no le ha llegado a Adam, está guardado en este móvil, y un botón Probar ahora" loading="lazy">
+          <figcaption>Sin internet: línea amarilla, «está guardado en este móvil y se enviará solo», con «Probar ahora». Cuando vuelve la red, prueba sola.</figcaption>
+        </figure>
+        <figure class="captura">
+          <img src="img/envio-mi-progreso.jpg" alt="Mi progreso con el aviso: un intento tuyo aún no le ha llegado a Adam" loading="lazy">
+          <figcaption>Mi progreso avisa de cuántos esperan. Si ya han subido, el aviso no sale.</figcaption>
+        </figure>
+      </div>
+      <div class="dos">
+        <figure class="captura">
+          <img src="img/writing-antes.jpg" alt="Writing de antes: mándasela a Adam con el botón" loading="lazy">
+          <figcaption>Writing, antes: «mándasela a Adam con el botón».</figcaption>
+        </figure>
+        <figure class="captura">
+          <img src="img/writing-despues.jpg" alt="Writing ahora: para que Adam te la corrija y te ponga nota, pulsa Enviar a Adam" loading="lazy">
+          <figcaption>Ahora explica para qué es el botón: que se la corrijas y le pongas nota.</figcaption>
+        </figure>
+      </div>
+      <span class="etiqueta hecho">Hecho</span>
+      <ul>
+        <li>Probado con un servidor de mentira: con el PC encendido sale verde; con el PC «apagado», amarillo; al volver, Mi progreso ya no avisa.</li>
+        <li>Pruebas, las tres compilaciones y la comprobación de la versión de venta, en verde.</li>
+      </ul>
+      <span class="etiqueta mejorable">Mejorable</span>
+      <ul>
+        <li>El Writing tiene dos envíos: el intento (que te llega solo) y «Enviar a Adam» (el que corriges en el panel). Lo ideal sería uno solo, pero eso toca el servidor que se cerró ayer: lo dejo apuntado como idea.</li>
+      </ul>
+    </article>
+
+    <article class="entrada">
+      <span class="sobre">Vuelta 1 · 20:00</span>
+      <h3>Recorrido entero antes de tocar nada</h3>
+      <p>Entré como una alumna inventada, como invitado y como profesor, a 390 px de ancho y en pantalla grande. Hice una parte de cada destreza, la corregí, miré Mi progreso, los consejos y el cuadernillo. Ningún error de página y nada que obligue a deslizar de lado. Lo que vi está en «Lo que queda esta noche».</p>
+    </article>
+  </section>
+</div>
