@@ -23,7 +23,10 @@ POR DÓNDE VOY
   preguntas con nombres que no se oyen → su papel en 6 Listening. Reglas nuevas sobre la app: 0 avisos. Fichas al día.
   Scripts: salida\arreglo-nombres.py, salida\fichas-nombres.py. La copia del generador (examenes-lab\banco) NO se
   ha tocado: es una versión anterior a la revisión y solo sirve para no repetir temas y textos.
-- SIGUIENTE VUELTA: punto 14, quinta tanda, empezando por el B1 7 (se lanza de cero). Ver en
+- Vuelta 11 (22:30): B1 7 LANZADO en segundo plano (node src/generar.mjs b1 7 --speaking --max-llamadas 11, registro
+  en C:/dev/examenes-lab/salida/b1-7-registro.txt; al final escribe «salida: N»). Si la sesión se cortó y no hay
+  «salida:», relanzar el mismo comando: sigue donde iba. Al terminar: pasos de como-revisar.txt.
+- (antes) SIGUIENTE VUELTA: punto 14, quinta tanda, empezando por el B1 7 (se lanza de cero). Ver en
   C:\dev\examenes-lab\CLAUDE.md y docs\loop-examenes.txt cómo se lanza (nuevo-examen.ps1 o node src\generar.mjs) y
   en docs\loop-banco-40\como-revisar.txt la revisión. 11 consultas como mucho; si sale mal, no repetir: apuntar.
 - Quinta tanda (B1 7, B2 7, PAU 21, C1 20): sin empezar. C1 20 = el banco llega a 20 exámenes de C1.
