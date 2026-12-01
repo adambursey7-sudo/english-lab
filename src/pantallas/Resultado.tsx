@@ -6,6 +6,7 @@ import { apuntarResultado, intentosDe, leerHistorial, respuestasCorregibles } fr
 import { encolarIntento, montarIntento } from '../motor/intentos';
 import { Diccionario } from '../componentes/Diccionario';
 import { EstadoEnvio } from '../componentes/EstadoEnvio';
+import { estaGuardada, fraseConSolucion, guardarPalabra, limpiarPalabra } from '../motor/diccionario';
 import { URL_SERVIDOR } from '../config';
 import { InsigniaVez } from '../componentes/InsigniaVez';
 import { NOMBRES_EXAMEN, etiquetaParte } from '../banco/tipos';
@@ -216,7 +217,7 @@ export function Resultado({ lista, respuestas, onRepetir, onInicio, onEmpezar, o
                     </div>
                   );
                 }
-                return <ResultadoItem key={ic.item.n} ic={ic} comunes={comunesDe(c.ejercicio, ic.item)} ancla={anclaFallo(c.ejercicio.id, ic.item.n)} />;
+                return <ResultadoItem key={ic.item.n} ic={ic} comunes={comunesDe(c.ejercicio, ic.item)} ancla={anclaFallo(c.ejercicio.id, ic.item.n)} texto={deQuien ? undefined : c.ejercicio.texto} />;
               })}
             </div>
           </section>
@@ -331,7 +332,32 @@ function EnviarDialogo({ ejercicio, respuestas }: { ejercicio: Ejercicio; respue
   );
 }
 
-function ResultadoItem({ ic, comunes = [], ancla }: { ic: ItemCorregido; comunes?: string[]; ancla?: string }) {
+/**
+ * La palabra buena de un fallo que se puede guardar en «Mis palabras» (con su frase del texto y la explicación del
+ * examen como significado; no gasta diccionario). Solo palabras sueltas de huecos, no frases de Reading o Listening.
+ */
+function palabraGuardable(ic: ItemCorregido, texto?: string): { palabra: string; contexto: string; nota: string } | null {
+  if (ic.correcto || !ic.evaluable || !perfilActivo()) return null;
+  if (ic.item.tipo !== 'opciones' && ic.item.tipo !== 'palabra') return null;
+  const palabra = limpiarPalabra(ic.solucion);
+  if (!palabra || palabra !== ic.solucion.trim() || palabra.length < 4) return null;
+  const origen = ic.item.tipo === 'palabra' && ic.item.frase ? ic.item.frase : texto;
+  if (!origen || !origen.includes(`{{${ic.item.n}}}`)) return null;
+  return { palabra, contexto: fraseConSolucion(origen, ic.item.n, palabra), nota: 'explicacion' in ic.item ? ic.item.explicacion ?? '' : '' };
+}
+
+function GuardarPalabra({ p }: { p: { palabra: string; contexto: string; nota: string } }) {
+  const [hecho, setHecho] = useState(() => estaGuardada(p.palabra, p.contexto));
+  if (hecho) return <span className="guardar-palabra hecho" role="status">✓ «{p.palabra}» está en Mis palabras</span>;
+  return (
+    <button type="button" className="btn chico sec guardar-palabra" onClick={() => { guardarPalabra({ palabra: p.palabra, contexto: p.contexto, nota: p.nota }); setHecho(true); }}>
+      + Guardar «{p.palabra}» en Mis palabras
+    </button>
+  );
+}
+
+function ResultadoItem({ ic, comunes = [], ancla, texto }: { ic: ItemCorregido; comunes?: string[]; ancla?: string; texto?: string }) {
+  const guardable = palabraGuardable(ic, texto);
   const tuya = textoRespuesta(ic, comunes);
   const buena = ic.item.tipo === 'opciones' ? `${letra(ic.item.correcta)} ${ic.solucion}` : ic.solucion;
   const alternativas = alternativasDe(ic.item);
@@ -368,6 +394,7 @@ function ResultadoItem({ ic, comunes = [], ancla }: { ic: ItemCorregido; comunes
           <p className="explica">{ic.item.explicacion}</p>
         )
       )}
+      {guardable && <GuardarPalabra p={guardable} />}
     </div>
   );
 }

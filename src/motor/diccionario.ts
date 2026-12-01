@@ -16,12 +16,19 @@ export interface FichaPalabra {
   ojo: string;
 }
 
-/** Una palabra guardada: con ficha si ya se buscó, sin ella si se está esperando al PC. */
+/**
+ * Una palabra guardada: con ficha si ya se buscó, sin ella si se está esperando al PC. `nota` = la explicación del
+ * examen cuando se guardó desde un fallo de la corrección (no hace falta el diccionario). `sabida` = el alumno ha dicho
+ * que ya se la sabe; `repasada` = la última vez que salió en el repaso.
+ */
 export interface PalabraGuardada {
   palabra: string;
   contexto: string;
   fecha: string;
   ficha?: FichaPalabra;
+  nota?: string;
+  sabida?: boolean;
+  repasada?: string;
 }
 
 export type ResultadoBusqueda =
@@ -68,10 +75,33 @@ function escribirPalabras(lista: PalabraGuardada[]): void {
   }
 }
 
-/** Guarda (o actualiza) una palabra en «Mis palabras». */
+/** Guarda (o actualiza) una palabra en «Mis palabras». Lo que ya tenía (la nota del examen, la ficha) se conserva. */
 export function guardarPalabra(p: Omit<PalabraGuardada, 'fecha'>): void {
-  const resto = leerPalabras().filter((x) => !mismaPalabra(x, p.palabra, p.contexto));
-  escribirPalabras([...resto, { ...p, fecha: new Date().toISOString() }]);
+  const todas = leerPalabras();
+  const previa = todas.find((x) => mismaPalabra(x, p.palabra, p.contexto));
+  const resto = todas.filter((x) => x !== previa);
+  escribirPalabras([...resto, { ...previa, ...p, fecha: new Date().toISOString() }]);
+}
+
+/** ¿Está ya guardada esta palabra con esta frase? */
+export function estaGuardada(palabra: string, contexto: string): boolean {
+  return leerPalabras().some((x) => mismaPalabra(x, palabra, contexto));
+}
+
+/** El alumno dice si ya se la sabe (desde la lista o desde el repaso). No cambia su sitio en la lista. */
+export function apuntarRepaso(palabra: string, contexto: string, sabida: boolean, ahora = new Date()): void {
+  escribirPalabras(leerPalabras().map((x) => (mismaPalabra(x, palabra, contexto) ? { ...x, sabida, repasada: ahora.toISOString() } : x)));
+}
+
+/** Las que entran en el repaso: las que tienen significado y aún no se sabe, primero las que hace más que no repasa. */
+export function paraRepasar(lista: PalabraGuardada[]): PalabraGuardada[] {
+  return lista.filter((x) => !x.sabida && (x.ficha || x.nota)).sort((a, b) => (a.repasada ?? '').localeCompare(b.repasada ?? ''));
+}
+
+/** La frase del texto de un examen con el hueco `n` relleno con la respuesta buena (los demás huecos, en blanco). */
+export function fraseConSolucion(texto: string, n: number, solucion: string): string {
+  const relleno = texto.replace(/\{\{(\d+)\}\}/g, (_, k: string) => (Number(k) === n ? solucion : '____'));
+  return fraseDe(relleno, solucion);
 }
 
 export function borrarPalabra(palabra: string, contexto: string): void {

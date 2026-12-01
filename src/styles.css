@@ -762,3 +762,14 @@ a.tarjeta { color: inherit; text-decoration: none; }
 .diccionario.en-pie { display: contents; }
 .diccionario-boton.en-pie { position: static; box-shadow: none; min-height: 40px; max-width: 62%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .palabra-guardada-aviso { padding: 8px 12px; border-radius: var(--radio); background: var(--ok-soft); color: var(--ok); font-size: 14px; font-weight: 600; }
+
+/* Mis palabras para estudiar: guardar desde un fallo, las ya sabidas plegadas y el repaso con tarjetas. */
+.guardar-palabra { justify-self: start; }
+.guardar-palabra.hecho { font-size: 14px; font-weight: 600; color: var(--ok); }
+.palabra-guardada.sabida { opacity: 0.8; }
+.mis-palabras > .btn { justify-self: start; }
+.repaso-tarjeta { display: grid; gap: 14px; animation: tarjeta-entra 0.22s ease-out; }
+.repaso-palabra { font-family: var(--display); font-size: 32px; font-weight: 700; line-height: 1.1; margin: 4px 0 0; overflow-wrap: anywhere; }
+.repaso-palabras .diccionario-cabeza h2 { margin-right: auto; }
+@keyframes tarjeta-entra { from { opacity: 0; transform: translateY(8px); } }
+@media (prefers-reduced-motion: reduce) { .repaso-tarjeta { animation: none; } }

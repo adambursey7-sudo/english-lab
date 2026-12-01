@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
+import { createPortal } from 'react-dom';
 import { buscarPalabra, fraseDe, hayDiccionario, limpiarPalabra, type FichaPalabra, type ResultadoBusqueda } from '../motor/diccionario';
 
 /** La palabra seleccionada ahora mismo en la pantalla y la frase donde está. */
@@ -48,7 +49,8 @@ export function Diccionario({ enPie = false }: { enPie?: boolean }) {
           <span>{sel ? `Buscar «${sel.palabra.length > 18 ? sel.palabra.slice(0, 17) + '…' : sel.palabra}»` : 'Diccionario'}</span>
         </button>
       )}
-      {abierto && <PanelDiccionario inicial={sel} onCerrar={() => setAbierto(false)} />}
+      {/* En el cuerpo de la página: así el velo tapa toda la pantalla aunque el botón esté en el pie fijo. */}
+      {abierto && createPortal(<PanelDiccionario inicial={sel} onCerrar={() => setAbierto(false)} />, document.body)}
     </div>
   );
 }
