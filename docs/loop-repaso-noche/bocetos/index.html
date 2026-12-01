@@ -104,6 +104,33 @@ section { display: grid; gap: 14px; }
     <h2>Diario</h2>
 
     <article class="entrada">
+      <span class="sobre">Vuelta 7 · 21:35</span>
+      <h3>Sonidos discretos, con interruptor</h3>
+      <p>La app ya tiene sonidos propios. Los genera el navegador: no hay archivos que descargar ni licencias. Son notas suaves y cortas, siempre hacia arriba, y muy bajitas.</p>
+      <ul>
+        <li><b>Terminar un ejercicio:</b> dos notas, «tin-tin», al salir la corrección. Suena igual con aciertos que con fallos: nunca se anuncia un fallo en voz alta.</li>
+        <li><b>Parte perfecta:</b> cuatro notas que suben, al salir la corrección con todo bien.</li>
+        <li><b>Guardar una palabra:</b> una nota aguda, al tocar «+ Guardar», al buscarla en el diccionario y al decir «Me la sé» en el repaso.</li>
+        <li><b>Le ha llegado a Adam:</b> dos notas rápidas, cuando un writing o un aviso de bandera llegan a tu PC.</li>
+      </ul>
+      <p>Nunca suenan sin que el alumno haya tocado algo, ni con un audio de Listening sonando, ni mientras graba un Speaking.</p>
+      <figure class="captura">
+        <img src="img/sonido-interruptor.jpg" alt="Cabecera del inicio: debajo de Salir, un botón con un altavoz que dice Sonido" loading="lazy">
+        <figcaption>El interruptor, a la vista en el inicio, debajo de «Salir». Al tocarlo pasa a «Sin sonido», y la app lo recuerda aunque se cierre.</figcaption>
+      </figure>
+      <span class="etiqueta hecho">Hecho</span>
+      <ul>
+        <li>Comprobado en el navegador: suena al corregir y al guardar, se calla con el interruptor apagado, sigue apagado al volver a abrir y, al encenderlo, suena una nota de muestra.</li>
+        <li>La revisión de código encontró un caso raro: con dos Speaking en pantalla, uno podía quitar el silencio mientras el otro grababa. Arreglado.</li>
+        <li>Decidido por ti: vienen encendidos. Si prefieres que vengan apagados, es una línea.</li>
+      </ul>
+      <span class="etiqueta mejorable">Mejorable</span>
+      <ul>
+        <li><b>Pruébalo en tu iPhone:</b> si el interruptor lateral del móvil está en silencio, iOS no deja sonar nada (es normal). Comprueba también que el volumen no moleste en clase.</li>
+      </ul>
+    </article>
+
+    <article class="entrada">
       <span class="sobre">Vuelta 6 · 21:20</span>
       <h3>Animaciones que contestan a lo que hace el alumno</h3>
       <p>Pocas, cortas (menos de un segundo) y ligeras: solo mueven y aclaran, nada pesado para móviles baratos. Ninguna se mueve por adorno ni retrasa llegar a un botón. Si el móvil tiene activado «reducir movimiento», no sale ninguna (comprobado).</p>

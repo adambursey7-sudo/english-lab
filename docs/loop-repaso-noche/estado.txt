@@ -10,8 +10,10 @@ POR DÓNDE VOY
 - Vuelta 4 (21:00): puntos 4, 5, 6 y 7 hechos (PIN revisado sin cambios, tamaños, letra, Kate del pop-up).
 - Vuelta 5 (21:10): punto 8 hecho (Mi progreso reordenado). Cierra la zona de interfaz.
 - Vuelta 6 (21:20): punto 9 hecho (animaciones). Probado normal y con «menos movimiento» (salida\recorridos\anim.mjs).
-- Siguiente vuelta: punto 10 (sonidos con Web Audio, interruptor visible y recordado). Después revisión de código
-  en nivel bajo (animaciones + sonidos). Luego 12 crear examen (modo producto), 13-14 generador y quinta tanda.
+- Vuelta 7 (21:35): punto 10 hecho (sonidos) + revisión de código en nivel bajo de animaciones y sonidos
+  (un detalle arreglado). Probado con salida\recorridos\sonidos.mjs.
+- Siguiente vuelta: punto 12 (crear examen propio y su editor, en modo producto: npm run dev:producto, puerto
+  5273). Luego 13 (generador del PC: fichas de revisión, defectos repetidos, nombres de alumnos) y 14 (quinta tanda).
 - Página de bocetos: https://claude.ai/artifact/X6og82dQ9495k9Xt46tKj8
   Se publica desde el scratchpad de la sesión (bocetos-noche); copia en docs\loop-repaso-noche\bocetos\.
   Si el scratchpad se borra, copiar la carpeta bocetos allí y publicar con url = el enlace de arriba.
@@ -37,7 +39,7 @@ LISTA (ordenada por lo que más nota un alumno; [x] = hecho)
        Mejor lo útil arriba (Para mejorar, Mis palabras) y los exámenes plegados o solo los empezados.
 9. [x] Animaciones: casi no hay. Candidatas: abrir pantalla (aclarar), nota que sube, guardar palabra.
        Con prefers-reduced-motion apagadas.
-10. [ ] Sonidos: no hay. Generados con Web Audio: terminar ejercicio, parte perfecta, palabra guardada, aviso
+10. [x] Sonidos: no hay. Generados con Web Audio: terminar ejercicio, parte perfecta, palabra guardada, aviso
        enviado. Interruptor visible y recordado. Nunca con Listening sonando ni grabando.
 11. [x] Repaso rápido de «Mis palabras» (tarjetas: palabra → significado → «me la sé»).
 12. [ ] Crear examen propio: solo existe en la versión de venta (#/crear). Repasarlo en modo producto.
@@ -45,6 +47,9 @@ LISTA (ordenada por lo que más nota un alumno; [x] = hecho)
 14. [ ] Quinta tanda: B1 7, B2 7, PAU 21, C1 20 (11 consultas como mucho cada uno, de uno en uno).
 
 HECHO (con su commit)
+- cb63a73 Sonidos con Web Audio: terminar, perfecto, guardar palabra, enviado. Interruptor «Sonido / Sin sonido» en la
+  cabecera del inicio (recordado en english-lab.sonidos). Callados con audio sonando o grabando.
+- a91d72d Contador de grabaciones en vez de sí/no (revisión de código).
 - 7b48afb Animaciones: pantalla que aparece, botones que se hunden, opción elegida, nota y barra que crece (y
   vuelve a crecer al cerrar la ventana de la nota), avisos que aparecen. Todo con prefers-reduced-motion apagado.
 - 541056e Mi progreso: resumen, Para mejorar, Notas, Mis palabras y después Mis exámenes (empezados a la vista,
@@ -63,6 +68,8 @@ HECHO (con su commit)
   Probado con salida\recorridos\envio.mjs (PC encendido / apagado / vuelve).
 
 DECIDIDO POR TI
+- Los sonidos vienen encendidos. Para que vengan apagados: en src/motor/sonidos.ts, sonidosActivos() devuelve
+  true solo si lo guardado es 'si' (cambiar «!== 'no'» por «=== 'si'»).
 - Pop-up de la nota con fallos sin la Kate pequeña (caía encima de la viñeta grande y parecía repetida). La tarjeta
   va abajo y arriba se ve la viñeta grande. Deshacer: git revert 294698c.
 
