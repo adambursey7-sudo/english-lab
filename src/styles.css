@@ -775,3 +775,11 @@ a.tarjeta { color: inherit; text-decoration: none; }
 .repaso-palabras .diccionario-cabeza h2 { margin-right: auto; }
 @keyframes tarjeta-entra { from { opacity: 0; transform: translateY(8px); } }
 @media (prefers-reduced-motion: reduce) { .repaso-tarjeta { animation: none; } }
+
+/* Repaso de noche: tamaños para el dedo (mínimo 40 px de alto) y letra legible (nada por debajo de 12,5 px). */
+.cabecera.aula .cambiar-perfil { min-height: 40px; padding: 6px 14px; }
+.reproductor-saltos .btn.enlace { min-height: 40px; padding: 4px 10px; }
+.hoy-toca small, .nota-reciente small, .retomar small { font-size: 12.5px; }
+.eyebrow, .cabecera .sub { font-size: 12.5px; }
+.letra-btn small { font-size: 12px; }
+.aviso-nota { font-size: 13px; }
