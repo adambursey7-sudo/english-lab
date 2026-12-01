@@ -1,0 +1,487 @@
+[
+ {
+  "destreza": "prueba",
+  "parte": 1,
+  "titulo": "An astronaut visits a school",
+  "texto": "Nearly 400 students filled the sports hall of Northfield High School last Thursday to listen to a woman who has seen the Earth from 400 kilometres above it. Anika Prasad, a retired astronaut, spent 187 days on an orbiting station and has now come back to talk to young people about her work.\n\nPrasad began her talk with a surprise. 'People think the hardest part is the launch,' she said. 'In fact, it is the routine. Every day you must exercise for two hours, because in space your bones and muscles become weaker very quickly.' She added that the crew also had to repair equipment, grow lettuce and answer messages from schools around the world.\n\nThe students were most interested in daily life on the station. Prasad explained that astronauts sleep in small bags fixed to the wall, and that water is so valuable that the crew cleans and drinks even the sweat from their exercise. Some students laughed, but she said the system was safer than many city taps.\n\nNot everything was easy. Prasad said the worst moment was a three-week period when she could not speak to her family because of a communication problem. 'I felt very far from home,' she admitted. 'Looking at the Earth through the window helped me to stay calm.'\n\nFelix Kovacs, the physics teacher who invited her, said the visit had a big effect on his classes. 'Some students who never asked questions were suddenly raising their hands,' he said. 'A real astronaut makes science feel possible.' Sixteen-year-old Amara Fontaine agreed. 'I used to think space jobs were only for geniuses,' she said. 'Now I know you need patience and teamwork more than perfect marks.'\n\nAt the end, Prasad gave the school a small piece of material that travelled with her on the station, and announced that she will return in March to help students build a model rocket. The school has already received more than sixty names for the new space club.",
+  "items": [
+   {
+    "n": 1,
+    "tipo": "verdaderoFalso",
+    "afirmacion": "a) The astronaut believes that taking off is the most difficult part of her job.",
+    "correcta": false,
+    "pruebas": [
+     "it is the routine",
+     "In fact, it is the routine."
+    ],
+    "explica": {
+     "error": {
+      "en": "Students may choose true because the text mentions 'the launch' first and many people think it is the hardest part.",
+      "es": "Algunos marcarán verdadero porque el texto menciona 'the launch' primero y mucha gente cree que el despegue es lo más duro."
+     },
+     "regla": {
+      "en": "When a speaker says 'People think… In fact…', her own opinion comes after 'In fact'.",
+      "es": "Cuando alguien dice 'People think… In fact…', su propia opinión viene después de 'In fact'."
+     },
+     "correcto": {
+      "en": "False. She says 'In fact, it is the routine', so daily life is harder than the launch.",
+      "es": "Falso. Dice 'In fact, it is the routine': lo más duro es la rutina diaria, no el despegue."
+     }
+    },
+    "pregunta": "1. Say whether the following sentences are TRUE or FALSE according to the text. COPY the evidence from the text. No marks will be given without the evidence. (1.5 points)",
+    "explicacion": "When a speaker says 'People think… In fact…', her own opinion comes after 'In fact'. False. She says 'In fact, it is the routine', so daily life is harder than the launch."
+   },
+   {
+    "n": 2,
+    "tipo": "verdaderoFalso",
+    "afirmacion": "b) For some weeks Prasad was not able to talk to her relatives while she was in space.",
+    "correcta": true,
+    "pruebas": [
+     "she could not speak to her family",
+     "Prasad said the worst moment was a three-week period when she could not speak to her family because of a communication problem."
+    ],
+    "explica": {
+     "error": {
+      "en": "Students may say false because the text says 'three-week period' and not 'some weeks', or 'family' and not 'relatives'.",
+      "es": "Algunos dirán falso porque el texto dice 'three-week period' y no 'some weeks', o 'family' y no 'relatives'."
+     },
+     "regla": {
+      "en": "A paraphrase changes the words but keeps the meaning: 'some weeks' can be 'a three-week period'.",
+      "es": "Una paráfrasis cambia las palabras pero mantiene el significado: 'some weeks' puede ser 'a three-week period'."
+     },
+     "correcto": {
+      "en": "True. The text says 'she could not speak to her family' for three weeks.",
+      "es": "Verdadero. El texto dice 'she could not speak to her family' durante tres semanas."
+     }
+    },
+    "explicacion": "A paraphrase changes the words but keeps the meaning: 'some weeks' can be 'a three-week period'. True. The text says 'she could not speak to her family' for three weeks."
+   },
+   {
+    "n": 3,
+    "tipo": "verdaderoFalso",
+    "afirmacion": "c) Amara Fontaine now thinks that only very clever people can work in space.",
+    "correcta": false,
+    "pruebas": [
+     "you need patience and teamwork more than perfect marks",
+     "Now I know you need patience and teamwork more than perfect marks."
+    ],
+    "explica": {
+     "error": {
+      "en": "Students may choose true because Amara says 'I used to think space jobs were only for geniuses', but that was her old opinion.",
+      "es": "Algunos marcarán verdadero porque Amara dice 'I used to think space jobs were only for geniuses', pero esa era su opinión anterior."
+     },
+     "regla": {
+      "en": "'Used to think… Now I know…' shows that an opinion has changed, and the new opinion is the one that counts.",
+      "es": "'Used to think… Now I know…' indica que la opinión ha cambiado, y la que cuenta es la nueva."
+     },
+     "correcto": {
+      "en": "False. She now knows 'you need patience and teamwork more than perfect marks'.",
+      "es": "Falso. Ahora sabe que 'you need patience and teamwork more than perfect marks'."
+     }
+    },
+    "explicacion": "'Used to think… Now I know…' shows that an opinion has changed, and the new opinion is the one that counts. False. She now knows 'you need patience and teamwork more than perfect marks'."
+   },
+   {
+    "n": 4,
+    "tipo": "palabra",
+    "pregunta": "2. ANSWER the questions below. COPY no more than 10 words and/or a number from the text to answer each question. (1.5 points)\na) How long did Anika Prasad live on the space station?",
+    "correctas": [
+     "187 days",
+     "spent 187 days on an orbiting station",
+     "187 days on an orbiting station"
+    ],
+    "maxPalabras": 10,
+    "explica": {
+     "error": {
+      "en": "Students often write '400 kilometres', but that is how high the Earth is from the station, not the time.",
+      "es": "Muchos escriben '400 kilometres', pero eso es la distancia a la Tierra, no el tiempo."
+     },
+     "regla": {
+      "en": "For 'How long…?' look for a number with a time word such as days, weeks or hours.",
+      "es": "Para 'How long…?' busca un número con una palabra de tiempo como days, weeks u hours."
+     },
+     "correcto": {
+      "en": "She 'spent 187 days on an orbiting station', so the answer is '187 days'.",
+      "es": "Ella 'spent 187 days on an orbiting station', así que la respuesta es '187 days'."
+     }
+    },
+    "explicacion": "For 'How long…?' look for a number with a time word such as days, weeks or hours. She 'spent 187 days on an orbiting station', so the answer is '187 days'."
+   },
+   {
+    "n": 5,
+    "tipo": "palabra",
+    "pregunta": "b) Why do astronauts have to exercise every day?",
+    "correctas": [
+     "bones and muscles become weaker",
+     "your bones and muscles become weaker very quickly",
+     "in space your bones and muscles become weaker"
+    ],
+    "maxPalabras": 10,
+    "explica": {
+     "error": {
+      "en": "Students may answer 'for two hours', but that says how long they exercise, not why.",
+      "es": "Algunos responden 'for two hours', pero eso dice cuánto tiempo hacen ejercicio, no por qué."
+     },
+     "regla": {
+      "en": "A 'Why' question is usually answered by the part of the sentence after 'because'.",
+      "es": "Una pregunta con 'Why' suele responderse con la parte de la frase que viene después de 'because'."
+     },
+     "correcto": {
+      "en": "The reason comes after 'because': 'in space your bones and muscles become weaker very quickly'.",
+      "es": "El motivo viene después de 'because': 'in space your bones and muscles become weaker very quickly'."
+     }
+    },
+    "explicacion": "A 'Why' question is usually answered by the part of the sentence after 'because'. The reason comes after 'because': 'in space your bones and muscles become weaker very quickly'."
+   },
+   {
+    "n": 6,
+    "tipo": "palabra",
+    "pregunta": "c) What did Prasad give to the school at the end of her visit?",
+    "correctas": [
+     "a small piece of material",
+     "a small piece of material that travelled with her"
+    ],
+    "maxPalabras": 10,
+    "explica": {
+     "error": {
+      "en": "Students may answer 'a model rocket', but she only promised to help build one in March.",
+      "es": "Algunos responden 'a model rocket', pero solo prometió ayudar a construir uno en marzo."
+     },
+     "regla": {
+      "en": "With 'gave', look for the object after the verb; a future plan such as 'will return' is not something she gave.",
+      "es": "Con 'gave', busca el objeto que va después del verbo; un plan futuro como 'will return' no es algo que ha dado."
+     },
+     "correcto": {
+      "en": "The last paragraph says she 'gave the school a small piece of material'.",
+      "es": "El último párrafo dice que 'gave the school a small piece of material'."
+     }
+    },
+    "explicacion": "With 'gave', look for the object after the verb; a future plan such as 'will return' is not something she gave. The last paragraph says she 'gave the school a small piece of material'."
+   },
+   {
+    "n": 7,
+    "tipo": "palabra",
+    "pregunta": "3. FIND a word or expression in the text that means… (1 point)\nd) having stopped working after a long career (paragraph 1)",
+    "correctas": [
+     "retired"
+    ],
+    "explica": {
+     "error": {
+      "en": "Students may write 'orbiting', because it is also next to 'astronaut', but that word describes the station.",
+      "es": "Algunos escriben 'orbiting' porque también está cerca de 'astronaut', pero esa palabra describe la estación."
+     },
+     "regla": {
+      "en": "Match the definition to a word that describes a person; 'retired' is an adjective for someone who no longer has a job.",
+      "es": "Relaciona la definición con una palabra que describa a una persona; 'retired' es el adjetivo de quien ya no trabaja."
+     },
+     "correcto": {
+      "en": "'Anika Prasad, a retired astronaut' means she no longer works as an astronaut.",
+      "es": "'Anika Prasad, a retired astronaut' significa que ya no trabaja como astronauta."
+     }
+    },
+    "explicacion": "Match the definition to a word that describes a person; 'retired' is an adjective for someone who no longer has a job. 'Anika Prasad, a retired astronaut' means she no longer works as an astronaut."
+   },
+   {
+    "n": 8,
+    "tipo": "palabra",
+    "pregunta": "e) the tools and machines needed to do a job (paragraph 2)",
+    "correctas": [
+     "equipment"
+    ],
+    "explica": {
+     "error": {
+      "en": "Students may choose 'messages' or 'lettuce', because they are things the crew work with in the same sentence.",
+      "es": "Algunos eligen 'messages' o 'lettuce', porque son cosas con las que trabaja la tripulación en la misma frase."
+     },
+     "regla": {
+      "en": "'Equipment' is an uncountable noun for the tools and machines used for an activity.",
+      "es": "'Equipment' es un nombre incontable para las herramientas y máquinas que se usan en una actividad."
+     },
+     "correcto": {
+      "en": "The crew 'had to repair equipment', which means the tools and machines of the station.",
+      "es": "La tripulación 'had to repair equipment', es decir, las herramientas y máquinas de la estación."
+     }
+    },
+    "explicacion": "'Equipment' is an uncountable noun for the tools and machines used for an activity. The crew 'had to repair equipment', which means the tools and machines of the station."
+   },
+   {
+    "n": 9,
+    "tipo": "palabra",
+    "pregunta": "f) worth a lot and important to keep (paragraph 3)",
+    "correctas": [
+     "valuable"
+    ],
+    "explica": {
+     "error": {
+      "en": "Students may write 'safer', because the same paragraph talks about the water system being safe.",
+      "es": "Algunos escriben 'safer', porque el mismo párrafo habla de que el sistema de agua es seguro."
+     },
+     "regla": {
+      "en": "The pattern 'so + adjective + that' gives a reason, and the adjective here tells how important the water is.",
+      "es": "El patrón 'so + adjetivo + that' da una razón, y el adjetivo aquí indica lo importante que es el agua."
+     },
+     "correcto": {
+      "en": "'water is so valuable that the crew cleans and drinks even the sweat' shows that water is very important.",
+      "es": "'water is so valuable that the crew cleans and drinks even the sweat' muestra que el agua es muy importante."
+     }
+    },
+    "explicacion": "The pattern 'so + adjective + that' gives a reason, and the adjective here tells how important the water is. 'water is so valuable that the crew cleans and drinks even the sweat' shows that water is very important."
+   },
+   {
+    "n": 10,
+    "tipo": "palabra",
+    "pregunta": "g) said, often unwillingly, that something is true (paragraph 4)",
+    "correctas": [
+     "admitted"
+    ],
+    "explica": {
+     "error": {
+      "en": "Students may write 'said', because it is the most common verb and appears in the same paragraph.",
+      "es": "Algunos escriben 'said', porque es el verbo más común y aparece en el mismo párrafo."
+     },
+     "regla": {
+      "en": "'Admit' is a reporting verb used when someone says something personal or difficult, such as a feeling.",
+      "es": "'Admit' es un verbo de habla que se usa cuando alguien dice algo personal o difícil, como un sentimiento."
+     },
+     "correcto": {
+      "en": "'I felt very far from home,' she admitted: she accepted a difficult feeling.",
+      "es": "'I felt very far from home,' she admitted: reconoció un sentimiento difícil."
+     }
+    },
+    "explicacion": "'Admit' is a reporting verb used when someone says something personal or difficult, such as a feeling. 'I felt very far from home,' she admitted: she accepted a difficult feeling."
+   }
+  ],
+  "examen": "pau",
+  "nombreParte": "Comprensión del texto",
+  "minutos": 25,
+  "examenNumero": 21,
+  "id": "g-pau-prueba-1-x21",
+  "instrucciones": "Read the text and answer questions 1, 2 and 3. In question 1, copy the exact words from the text as evidence; in question 2, copy no more than 10 words; in question 3, find the word in the text that matches each definition."
+ },
+ {
+  "destreza": "prueba",
+  "parte": 4,
+  "titulo": "Telling a friend about the astronaut talk",
+  "texto": "Your friend: Hi! I could not go to the astronaut talk yesterday. What was it like?\nYou: {{1}}\nYour friend: Lucky you! What did she talk about?\nYou: {{2}}\nYour friend: Sleeping on a wall sounds crazy! Was there anything she did not like?\nYou: {{3}}\nYour friend: Poor her! Three weeks without her family must be hard.\nYou: Yes, it must. By the way, {{4}}?\nYour friend: Yes, please! Can you send them tonight?\nYou: {{5}}\nYour friend: Thanks! The school is starting a club to build a model rocket. I am going to join.\nYou: Great. {{6}}?\nYour friend: On Fridays at four, in room twelve. See you there!",
+  "items": [
+   {
+    "n": 1,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 1",
+    "minPalabras": 2,
+    "maxPalabras": 25,
+    "modelo": "It was really interesting  /  It was great, I enjoyed it a lot",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   },
+   {
+    "n": 2,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 2",
+    "minPalabras": 2,
+    "maxPalabras": 25,
+    "modelo": "She talked about life on the station. Astronauts sleep in bags on the wall  /  She told us that astronauts sleep in small bags fixed to the wall",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   },
+   {
+    "n": 3,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 3",
+    "minPalabras": 2,
+    "maxPalabras": 25,
+    "modelo": "Yes, for three weeks she could not speak to her family  /  Yes, she could not call her family for three weeks",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   },
+   {
+    "n": 4,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 4 (acaba en «?»: tiene que ser una pregunta)",
+    "minPalabras": 2,
+    "maxPalabras": 25,
+    "modelo": "do you want to see my photos of the talk  /  would you like to see the photos I took",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   },
+   {
+    "n": 5,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 5",
+    "minPalabras": 2,
+    "maxPalabras": 25,
+    "modelo": "Of course, I will send them after dinner  /  Sure, I will send you all of them tonight",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   },
+   {
+    "n": 6,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 6 (acaba en «?»: tiene que ser una pregunta)",
+    "minPalabras": 2,
+    "maxPalabras": 25,
+    "modelo": "when does the club meet  /  what time is the first meeting",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   }
+  ],
+  "examen": "pau",
+  "nombreParte": "Complete a conversation",
+  "minutos": 10,
+  "examenNumero": 21,
+  "id": "g-pau-prueba-4-x21",
+  "instrucciones": "4. READ this conversation and COMPLETE your part. Write the numbers (1-6) and complete each sentence on your exam paper. (1.5 points) If a gap ends with a question mark, you must write a question."
+ },
+ {
+  "destreza": "prueba",
+  "parte": 5,
+  "elegir": 3,
+  "items": [
+   {
+    "n": 1,
+    "tipo": "redaccion",
+    "tipoTexto": "situation",
+    "enunciado": "a) Your class wants to invite an astronaut to school, but it will cost a lot of money. Give your opinion.",
+    "minPalabras": 10,
+    "maxPalabras": 25,
+    "modelo": "I think it is a good idea because students will learn a lot, but the school should pay part of the cost.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   },
+   {
+    "n": 2,
+    "tipo": "redaccion",
+    "tipoTexto": "situation",
+    "enunciado": "b) You arrive twenty minutes late to a space talk and the speaker has already started. Apologise.",
+    "minPalabras": 10,
+    "maxPalabras": 25,
+    "modelo": "I am very sorry for being late. The bus broke down. I will sit quietly at the back.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   },
+   {
+    "n": 3,
+    "tipo": "redaccion",
+    "tipoTexto": "situation",
+    "enunciado": "c) A classmate asks to borrow your notes from the astronaut talk, but you need them tonight. Refuse politely.",
+    "minPalabras": 10,
+    "maxPalabras": 25,
+    "modelo": "Sorry, I need them tonight to finish my homework. Could I give them to you tomorrow morning?",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   },
+   {
+    "n": 4,
+    "tipo": "redaccion",
+    "tipoTexto": "situation",
+    "enunciado": "d) Your younger cousin wants to become an astronaut but says he hates maths. Advise him.",
+    "minPalabras": 10,
+    "maxPalabras": 25,
+    "modelo": "You should try to enjoy maths, because astronauts use it every day. Ask your teacher for extra help and practise a little each day.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   },
+   {
+    "n": 5,
+    "tipo": "redaccion",
+    "tipoTexto": "situation",
+    "enunciado": "e) You want to join a space club at a science museum. Ask for information.",
+    "minPalabras": 10,
+    "maxPalabras": 25,
+    "modelo": "Excuse me, how old do I have to be to join the club? Also, how much does it cost and when does it meet?",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   }
+  ],
+  "examen": "pau",
+  "nombreParte": "Comment on a situation",
+  "minutos": 10,
+  "examenNumero": 21,
+  "id": "g-pau-prueba-5-x21",
+  "instrucciones": "5. Choose ONLY 3 of the following situations and WRITE what you would say in each one to show that you understand the context of the situation. Write between 10 and 25 words. (1.5 points) Only the first three you answer will be marked."
+ },
+ {
+  "destreza": "prueba",
+  "parte": 6,
+  "elegir": 1,
+  "items": [
+   {
+    "n": 1,
+    "tipo": "redaccion",
+    "tipoTexto": "composition",
+    "enunciado": "a) Some people think schools should invite astronauts and scientists to talk to students because it makes them want to study. Others think school time is better used for normal lessons. Write a composition giving your opinion.",
+    "minPalabras": 140,
+    "maxPalabras": 180,
+    "modelo": "Should schools invite astronauts to talk to students? In my opinion, they should, although there are some points against it.\n\nOn the one hand, a visit like this can make science feel real. Students often hear about space only in books, but a person who has lived on a station can answer their questions and show photos. This may help young people to feel more interested in subjects such as physics and maths. Moreover, the talk is usually shorter than a normal lesson, so nobody loses much time.\n\nOn the other hand, these visits are not cheap, and not every school can pay for them. Also, a big group of students in one hall may not be able to ask all their questions, so some of them may feel left out.\n\nIn conclusion, I believe the advantages are greater than the problems. If schools share the cost and prepare questions in advance, an astronaut's visit can be a lesson that students remember for many years.",
+    "criterios": [
+     "Presentación: párrafos claros, puntuación correcta.",
+     "Organización: estructura del tipo de texto (email; for & against; opinion essay), registro adecuado, ideas enlazadas con conectores.",
+     "Contenido: me ciño al tema, ideas suficientes y variadas, sin repeticiones.",
+     "Corrección gramatical: frases bien construidas, variedad de estructuras, sin traducir del español.",
+     "Vocabulario: rico y no copiado del texto; menos de 4 faltas de ortografía (más de 3 restan)."
+    ]
+   },
+   {
+    "n": 2,
+    "tipo": "redaccion",
+    "tipoTexto": "email",
+    "enunciado": "b) Your friend Arvid could not go to a talk by an astronaut at your school. Write him an email telling him about the talk, saying what you liked most and inviting him to a space club meeting.",
+    "minPalabras": 140,
+    "maxPalabras": 180,
+    "modelo": "Hi Arvid,\n\nHow are you? I am writing because I wanted to tell you about the astronaut talk at school last week. You missed a great afternoon!\n\nThe speaker showed us a video of her life on a space station. What I liked most was her story about sleeping in a bag fixed to the wall. She also told us that astronauts must exercise for hours every day, which I did not know. At the end, she answered many questions, and I asked her if she was ever afraid. She said she was, but that her team always helped her.\n\nThere is some good news for you. The school is starting a space club, and the first meeting is next Friday at four o'clock. We are going to build a small model rocket. Would you like to come with me? I am sure you will enjoy it, and you can bring a friend too.\n\nWrite back soon and tell me if you can make it.\n\nBest wishes",
+    "criterios": [
+     "Presentación: párrafos claros, puntuación correcta.",
+     "Organización: estructura del tipo de texto (email; for & against; opinion essay), registro adecuado, ideas enlazadas con conectores.",
+     "Contenido: me ciño al tema, ideas suficientes y variadas, sin repeticiones.",
+     "Corrección gramatical: frases bien construidas, variedad de estructuras, sin traducir del español.",
+     "Vocabulario: rico y no copiado del texto; menos de 4 faltas de ortografía (más de 3 restan)."
+    ]
+   }
+  ],
+  "examen": "pau",
+  "nombreParte": "Composition",
+  "minutos": 30,
+  "examenNumero": 21,
+  "id": "g-pau-prueba-6-x21",
+  "instrucciones": "6. Choose ONE of the following topics and WRITE a composition of about 140-180 words. If you choose the email, DO NOT SIGN it. (3 points)"
+ }
+]
