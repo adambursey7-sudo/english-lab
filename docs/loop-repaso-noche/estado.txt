@@ -19,20 +19,13 @@ POR DÓNDE VOY
   rechaza nombres de alumnos (NOMBRES_ALUMNOS en src\validar.mjs), raíz = respuesta en formar palabras, y nombres
   de preguntas/opciones del Listening que ni se oyen ni están en la hoja («Speaker 1 (Farah)» es etiqueta y vale).
   salida\probar-reglas-nuevas.mjs del generador: sobre el banco revisado salen 12 avisos, todos reales.
-- SIGUIENTE VUELTA (punto 13b): arreglar esos fallos en los exámenes que ya usa la app
-  (C:\dev\english-lab-t-banco-40\src\banco\generados) y en la copia del generador (C:\dev\examenes-lab\banco):
-    · «Maria» en examen-b1-1, b1-2, b2-1, b2-2, b2-3, c1-11 y pau-17 (en la app; en el generador también
-      b1-1 listening 3, b2-2 listening 1, b2-3 reading 1, pau-17 prueba 1). Cambiar a otro nombre que no se
-      repita en ese examen; si sale en un guion de audio, regrabar ese audio (exportar-guiones.mjs + audios.py
-      --solo <id> --forzar). En el generador, b2-6 reading 4 aún dice «Alba» (en la app ya es «Nora»).
-    · Listening con nombres que no se oyen: c1-16 L1 (Julia), c1-18 L1 (Nadia), c1-19 L1 (Dario, Idris, Tessa),
-      b1-1 L2 (Jake), b1-3 L1 (Sean) y L2 (Lucy), b2-2 L1 (Colin, Maisie, Natasha, Jess). Arreglo preferido sin
-      regrabar: en la pregunta y sus explicaciones, «Julia» → «the woman» (como el examen real) o poner el nombre
-      en la frase de situación de la hoja. Comprobar con salida\probar-reglas-nuevas.mjs del generador (copiar
-      los .json arreglados también allí) y npm test de la app.
-    · Apuntar cada cambio en su ficha docs\loop-banco-40\revision\<tipo>-<n>.txt (las que no tengan ficha:
-      crear una corta). Commit aparte de los de la app.
-  Después, punto 14: quinta tanda.
+- Vuelta 10 (22:20): punto 13b hecho (commit 95fddee): «Maria» → «Greta» en 7 exámenes (3 audios regrabados) y
+  preguntas con nombres que no se oyen → su papel en 6 Listening. Reglas nuevas sobre la app: 0 avisos. Fichas al día.
+  Scripts: salida\arreglo-nombres.py, salida\fichas-nombres.py. La copia del generador (examenes-lab\banco) NO se
+  ha tocado: es una versión anterior a la revisión y solo sirve para no repetir temas y textos.
+- SIGUIENTE VUELTA: punto 14, quinta tanda, empezando por el B1 7 (se lanza de cero). Ver en
+  C:\dev\examenes-lab\CLAUDE.md y docs\loop-examenes.txt cómo se lanza (nuevo-examen.ps1 o node src\generar.mjs) y
+  en docs\loop-banco-40\como-revisar.txt la revisión. 11 consultas como mucho; si sale mal, no repetir: apuntar.
 - Quinta tanda (B1 7, B2 7, PAU 21, C1 20): sin empezar. C1 20 = el banco llega a 20 exámenes de C1.
 
 LISTA (ordenada por lo que más nota un alumno; [x] = hecho)
@@ -63,6 +56,8 @@ LISTA (ordenada por lo que más nota un alumno; [x] = hecho)
 14. [ ] Quinta tanda: B1 7, B2 7, PAU 21, C1 20 (11 consultas como mucho cada uno, de uno en uno).
 
 HECHO (con su commit)
+- 95fddee Exámenes: «Maria» → «Greta» (7 exámenes, 3 audios regrabados) y preguntas de Listening con nombres que
+  no se oyen → su papel (6 exámenes), con sus explicaciones. Fichas de revisión al día.
 - examenes-lab 12523a5 Generador: nombres de alumnos vetados, raíz ≠ respuesta, nombres de las preguntas del
   Listening que se tienen que oír. 52 pruebas del generador en verde.
 - cb63a73 Sonidos con Web Audio: terminar, perfecto, guardar palabra, enviado. Interruptor «Sonido / Sin sonido» en la
