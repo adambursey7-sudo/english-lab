@@ -3,14 +3,14 @@ Plan: docs\loop-banco-40.txt
 
 AVANCE DE EXÁMENES (meta: 40 de cada tipo)
 Tipo   Hechos   Revisados uno a uno   Faltan
-C1       18            4                22
+C1       19            5                21
 B2        6            6                34
 B1        6            4                34
 PAU      20            6                20
 
-CUPO GASTADO EN EXÁMENES NUEVOS: 129 llamadas (B2 2: 8; PAU 15: 4; C1 15: 9; B1 3: 8; PAU 16: 2; B2 3: 8; PAU 17:
+CUPO GASTADO EN EXÁMENES NUEVOS: 139 llamadas (B2 2: 8; PAU 15: 4; C1 15: 9; B1 3: 8; PAU 16: 2; B2 3: 8; PAU 17:
 3; C1 16: 10; B1 4: 9; B2 4: 8; PAU 18: 3; C1 17: 10; B1 5: 8; B2 5: 8; PAU 19: 3; C1 18: 9;
-B1 6: 8; B2 6: 8; PAU 20: 3). Faltan 110 exámenes, unas 798 llamadas.
+B1 6: 8; B2 6: 8; PAU 20: 3; C1 19: 10). Faltan 109 exámenes, unas 788 llamadas.
 
 REPARTO EN SESIONES PARALELAS (30/11, lo pidió Adam: «terminar lo antes posible, si quieres más sesiones me lo
 pides»). Instrucciones para él: docs\loop-banco-40\sesiones\LEEME-para-Adam.txt. Receta común: como-revisar.txt.
@@ -51,6 +51,11 @@ B2 NÚMERO 6 (nuevo): TERMINADO el 1/12 y dentro de la app. Nota 9,9, 8 llamadas
 PAU NÚMERO 20 (nueva): TERMINADA el 1/12 y dentro de la app. Nota 9,7, 3 llamadas, 10 de 10 a ciegas, 10
 explicaciones. Una frase del texto y más formas válidas (ficha en revision/pau-20.txt). Commit local, sin subir.
 HITO: YA HAY 20 PAU (la mitad de las 40). Avisado a Adam en el chat.
+C1 NÚMERO 19 (nuevo): TERMINADO el 1/12 y dentro de la app. Nota 10, 10 llamadas, 56 de 56 y 30 de 30 a ciegas,
+86 explicaciones, 4 audios. Retoques pequeños (ficha en revision/c1-19.txt).
+CUARTA TANDA CERRADA (1/12 por la tarde): cuatro exámenes nuevos, guardados con commit local y SIN SUBIR a
+GitHub (Adam no lo ha pedido en esta tanda). Loop parado a la espera de Adam. Siguientes: B1 7, B2 7, PAU 21,
+C1 20. Al llegar al C1 20 se cumple el hito de 20 de ese tipo: parar y avisar.
 
 SEGUNDA TANDA (30/11 noche): Adam dijo «sigue generando exámenes» y después se fue de casa (avisar por Telegram
 al terminar cada examen, sin rutas ni códigos). Lo nuevo se guarda con commit local; no se sube a GitHub ni se une
@@ -116,7 +121,7 @@ SIGUIENTES PASOS DE ESTA SESIÓN (por orden)
    B1 4 TERMINADO el 30/11 a las 19:10 y dentro de la app (9 llamadas, nota 10, 32 de 32 y 25 de 25 a ciegas;
    ficha en revision/b1-4.txt). Lo siguiente, después alternar: B2 4, PAU 18, C1 17…
    Lanzar: cd C:\dev\examenes-lab; node src\generar.mjs <nivel> <n> --speaking --max-llamadas 11
-   (número siguiente: C1 19, PAU 21, B1 7, B2 7; la PAU va sin --speaking). Si falla la grabación de audios
+   (número siguiente: C1 20, PAU 21, B1 7, B2 7; la PAU va sin --speaking). Si falla la grabación de audios
    («edge-tts no devolvió audio»), repetir python scripts/audios.py: guarda los trozos ya grabados.. Después: ver-ciego, revisar, python scriptsudios.py,
    node scripts\exportar.mjs <nivel> <n>, añadir a EXIGIDOS en src\banco\explica.test.ts, npm test, auditoría
    (node scriptsuditar-banco.mjs y restaurar docs\loop-mejora-total\calidad-auditoria.txt), ficha y commit.

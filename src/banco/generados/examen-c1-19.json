@@ -1,0 +1,3169 @@
+[
+ {
+  "destreza": "reading-use",
+  "parte": 1,
+  "titulo": "The invisible craft",
+  "instrucciones": "Read the text below and decide which answer (A, B, C or D) best fits each gap.",
+  "texto": "Anyone who has watched a film in a foreign language knows the quiet miracle of subtitles, but few people think about the person behind them. Kamala Pereira has spent twelve years squeezing dialogue into two lines of text that viewers can {{1}} in a few seconds. 'The problem is never the words,' she says. 'It is the clock.' A fast-talking character may say forty words in the time it takes an audience to read twenty, so she has to decide what to {{2}} and what to leave out. Jokes are the hardest part. A pun that works in one language usually {{3}} flat in another, and she has to invent a new one that lands at exactly the same moment. Regional accents, slang and half-finished sentences add yet another {{4}} of difficulty. Pereira admits that she sometimes loses sleep over a single line. 'You are never completely satisfied,' she says. 'You just reach a point where you {{5}} it good enough and hand it in.' Even so, viewers rarely {{6}} any notice of the work unless something goes wrong. A good subtitle is invisible, and that is the {{7}} of a job well done. Yet the profession is slowly changing, since software now offers rough drafts that she must then {{8}} into shape.",
+  "items": [
+   {
+    "n": 1,
+    "tipo": "opciones",
+    "opciones": [
+     "swallow",
+     "chew",
+     "digest",
+     "sip"
+    ],
+    "correcta": 2,
+    "explica": {
+     "regla": {
+      "en": "You 'digest' information when you take it in and understand it. The other verbs only describe eating or drinking.",
+      "es": "Se 'digest' la información cuando se asimila y se entiende. Los otros verbos solo describen comer o beber."
+     },
+     "correcto": {
+      "en": "'Viewers can digest' the two lines 'in a few seconds': they read and understand them quickly.",
+      "es": "'Viewers can digest' las dos líneas 'in a few seconds': las leen y las entienden rápido."
+     },
+     "porOpcion": [
+      {
+       "en": "'Swallow' is tempting because of the food idea, but we do not swallow text.",
+       "es": "'Swallow' tienta por la idea de comida, pero el texto no se 'swallow'."
+      },
+      {
+       "en": "'Chew' needs food; it does not mean to take in information quickly.",
+       "es": "'Chew' pide comida; no significa asimilar información rápido."
+      },
+      null,
+      {
+       "en": "'Sip' means to drink in small amounts, not to read text.",
+       "es": "'Sip' es beber a sorbos, no leer un texto."
+      }
+     ]
+    },
+    "explicacion": "You 'digest' information when you take it in and understand it. The other verbs only describe eating or drinking. 'Viewers can digest' the two lines 'in a few seconds': they read and understand them quickly."
+   },
+   {
+    "n": 2,
+    "tipo": "opciones",
+    "opciones": [
+     "retain",
+     "restore",
+     "reserve",
+     "resume"
+    ],
+    "correcta": 0,
+    "explica": {
+     "regla": {
+      "en": "'Retain' means to keep something; it is the natural opposite of 'leave out' in this sentence.",
+      "es": "'Retain' significa conservar; es el contrario natural de 'leave out' en esta frase."
+     },
+     "correcto": {
+      "en": "She must decide 'what to retain and what to leave out': what to keep in the line and what to cut.",
+      "es": "Debe decidir 'what to retain and what to leave out': qué conservar en la línea y qué quitar."
+     },
+     "porOpcion": [
+      null,
+      {
+       "en": "'Restore' means to bring back something lost, but she is cutting words, not bringing them back.",
+       "es": "'Restore' es devolver algo perdido, pero ella recorta palabras, no las recupera."
+      },
+      {
+       "en": "'Reserve' means to book or keep for later, so it does not fit the idea of choosing words.",
+       "es": "'Reserve' es reservar o guardar para luego, y no encaja con elegir palabras."
+      },
+      {
+       "en": "'Resume' means to start again after a stop, which makes no sense here.",
+       "es": "'Resume' es reanudar tras una pausa, y aquí no tiene sentido."
+      }
+     ]
+    },
+    "explicacion": "'Retain' means to keep something; it is the natural opposite of 'leave out' in this sentence. She must decide 'what to retain and what to leave out': what to keep in the line and what to cut."
+   },
+   {
+    "n": 3,
+    "tipo": "opciones",
+    "opciones": [
+     "lies",
+     "falls",
+     "drops",
+     "sits"
+    ],
+    "correcta": 1,
+    "explica": {
+     "regla": {
+      "en": "A joke that fails 'falls flat'. This is a fixed expression, so no other verb works.",
+      "es": "Un chiste que no funciona 'falls flat'. Es una expresión fija, así que ningún otro verbo vale."
+     },
+     "correcto": {
+      "en": "A pun that works in one language 'usually falls flat in another': it does not make people laugh.",
+      "es": "Un juego de palabras que funciona en un idioma 'usually falls flat in another': no hace reír."
+     },
+     "porOpcion": [
+      {
+       "en": "'Lies flat' describes a position of an object, not a failed joke.",
+       "es": "'Lies flat' describe la posición de un objeto, no un chiste fallido."
+      },
+      null,
+      {
+       "en": "'Drops flat' is not an English expression.",
+       "es": "'Drops flat' no es una expresión inglesa."
+      },
+      {
+       "en": "'Sits flat' is not used for jokes; it sounds wrong to a native speaker.",
+       "es": "'Sits flat' no se usa con chistes; suena mal a un nativo."
+      }
+     ]
+    },
+    "explicacion": "A joke that fails 'falls flat'. This is a fixed expression, so no other verb works. A pun that works in one language 'usually falls flat in another': it does not make people laugh."
+   },
+   {
+    "n": 4,
+    "tipo": "opciones",
+    "opciones": [
+     "slice",
+     "sheet",
+     "strip",
+     "layer"
+    ],
+    "correcta": 3,
+    "explica": {
+     "regla": {
+      "en": "We talk about 'a layer of difficulty' when problems are added one on top of another.",
+      "es": "Se dice 'a layer of difficulty' cuando los problemas se van sumando uno encima de otro."
+     },
+     "correcto": {
+      "en": "Accents and slang 'add yet another layer of difficulty' to a task that is already hard.",
+      "es": "Los acentos y la jerga 'add yet another layer of difficulty' a una tarea ya difícil."
+     },
+     "porOpcion": [
+      {
+       "en": "A 'slice' is a piece cut from food, and we do not say 'a slice of difficulty'.",
+       "es": "Un 'slice' es una porción de comida, y no se dice 'a slice of difficulty'."
+      },
+      {
+       "en": "A 'sheet' is a flat piece of paper or cloth; it is not used with 'difficulty'.",
+       "es": "Un 'sheet' es una hoja de papel o tela; no se usa con 'difficulty'."
+      },
+      {
+       "en": "A 'strip' is a long thin piece and does not collocate with 'difficulty'.",
+       "es": "Un 'strip' es una tira larga y fina y no combina con 'difficulty'."
+      },
+      null
+     ]
+    },
+    "explicacion": "We talk about 'a layer of difficulty' when problems are added one on top of another. Accents and slang 'add yet another layer of difficulty' to a task that is already hard."
+   },
+   {
+    "n": 5,
+    "tipo": "opciones",
+    "opciones": [
+     "judge",
+     "tell",
+     "say",
+     "suggest"
+    ],
+    "correcta": 0,
+    "explica": {
+     "regla": {
+      "en": "'Judge' + object + adjective means 'decide that something is of a certain quality'.",
+      "es": "'Judge' + objeto + adjetivo significa 'considerar que algo tiene cierta calidad'."
+     },
+     "correcto": {
+      "en": "'You judge it good enough and hand it in': you decide the line is acceptable.",
+      "es": "'You judge it good enough and hand it in': decides que la línea es aceptable."
+     },
+     "porOpcion": [
+      null,
+      {
+       "en": "'Tell it good enough' is not possible; 'tell' needs a person to tell.",
+       "es": "'Tell it good enough' no es posible; 'tell' necesita a quién se le dice."
+      },
+      {
+       "en": "'Say it good enough' does not work with an adjective after 'it'.",
+       "es": "'Say it good enough' no funciona con un adjetivo detrás de 'it'."
+      },
+      {
+       "en": "'Suggest it good enough' is wrong; 'suggest' needs 'that' or an -ing form.",
+       "es": "'Suggest it good enough' es incorrecto; 'suggest' pide 'that' o una forma en -ing."
+      }
+     ]
+    },
+    "explicacion": "'Judge' + object + adjective means 'decide that something is of a certain quality'. 'You judge it good enough and hand it in': you decide the line is acceptable."
+   },
+   {
+    "n": 6,
+    "tipo": "opciones",
+    "opciones": [
+     "hold",
+     "keep",
+     "take",
+     "put"
+    ],
+    "correcta": 2,
+    "explica": {
+     "regla": {
+      "en": "The collocation is 'take notice of' something. 'Pay attention' is similar, but 'pay notice' is not natural.",
+      "es": "La colocación es 'take notice of' algo. 'Pay attention' es parecido, pero 'pay notice' no es natural."
+     },
+     "correcto": {
+      "en": "Viewers 'rarely take any notice of the work': they hardly ever pay attention to it.",
+      "es": "Los espectadores 'rarely take any notice of the work': casi nunca le prestan atención."
+     },
+     "porOpcion": [
+      {
+       "en": "'Hold notice' is not an English collocation.",
+       "es": "'Hold notice' no es una colocación inglesa."
+      },
+      {
+       "en": "'Keep notice' is not used; you 'keep an eye on' something instead.",
+       "es": "'Keep notice' no se usa; se dice 'keep an eye on' algo."
+      },
+      null,
+      {
+       "en": "'Put notice' is not used in this meaning.",
+       "es": "'Put notice' no se usa con este sentido."
+      }
+     ]
+    },
+    "explicacion": "The collocation is 'take notice of' something. 'Pay attention' is similar, but 'pay notice' is not natural. Viewers 'rarely take any notice of the work': they hardly ever pay attention to it."
+   },
+   {
+    "n": 7,
+    "tipo": "opciones",
+    "opciones": [
+     "landmark",
+     "hallmark",
+     "watermark",
+     "benchmark"
+    ],
+    "correcta": 1,
+    "explica": {
+     "regla": {
+      "en": "'The hallmark of' something is the typical sign of its quality.",
+      "es": "'The hallmark of' algo es la señal típica de su calidad."
+     },
+     "correcto": {
+      "en": "An invisible subtitle is 'the hallmark of a job well done': the sign of good work.",
+      "es": "Un subtítulo invisible es 'the hallmark of a job well done': la señal de un buen trabajo."
+     },
+     "porOpcion": [
+      {
+       "en": "A 'landmark' is a famous building or an important event, not a sign of quality.",
+       "es": "Un 'landmark' es un edificio famoso o un hecho importante, no una señal de calidad."
+      },
+      null,
+      {
+       "en": "A 'watermark' is a faint design in paper or on an image.",
+       "es": "Un 'watermark' es una marca tenue en el papel o en una imagen."
+      },
+      {
+       "en": "A 'benchmark' is a standard to compare with; it is not 'of a job well done'.",
+       "es": "Un 'benchmark' es un estándar de comparación; no se dice 'of a job well done'."
+      }
+     ]
+    },
+    "explicacion": "'The hallmark of' something is the typical sign of its quality. An invisible subtitle is 'the hallmark of a job well done': the sign of good work."
+   },
+   {
+    "n": 8,
+    "tipo": "opciones",
+    "opciones": [
+     "drag",
+     "spill",
+     "grind",
+     "whip"
+    ],
+    "correcta": 3,
+    "explica": {
+     "regla": {
+      "en": "'Whip something into shape' is a fixed expression meaning to improve something quickly and make it ready.",
+      "es": "'Whip something into shape' es una expresión fija: mejorar algo rápido y dejarlo listo."
+     },
+     "correcto": {
+      "en": "She must 'whip' the rough drafts 'into shape': she improves them until they are good.",
+      "es": "Debe 'whip' los borradores 'into shape': los mejora hasta que quedan bien."
+     },
+     "porOpcion": [
+      {
+       "en": "'Drag into shape' is not an expression; 'drag' means to pull with effort.",
+       "es": "'Drag into shape' no existe; 'drag' es arrastrar con esfuerzo."
+      },
+      {
+       "en": "'Spill into shape' makes no sense; 'spill' means to let liquid fall out.",
+       "es": "'Spill into shape' no tiene sentido; 'spill' es derramar un líquido."
+      },
+      {
+       "en": "'Grind into shape' is not used; we 'grind' coffee or teeth, not drafts.",
+       "es": "'Grind into shape' no se usa; se 'grind' café o dientes, no borradores."
+      },
+      null
+     ]
+    },
+    "explicacion": "'Whip something into shape' is a fixed expression meaning to improve something quickly and make it ready. She must 'whip' the rough drafts 'into shape': she improves them until they are good."
+   }
+  ],
+  "examen": "c1",
+  "nombreParte": "Multiple-choice cloze",
+  "minutos": 8,
+  "examenNumero": 19,
+  "id": "g-c1-reading-1-x19"
+ },
+ {
+  "destreza": "reading-use",
+  "parte": 2,
+  "titulo": "Nine days for forty characters",
+  "instrucciones": "Read the text below and think of the word which best fits each gap. Use only ONE word in each gap.",
+  "texto": "When Felix Aaltonen agreed to subtitle a short comedy for a small film festival, he assumed the job would take a weekend. {{1}} the contrary, it took nine days. The characters talked over one another, swapped languages halfway through a sentence and made jokes {{2}} relied on a local football rivalry. 'Not only did I have to translate the words,' he recalls, 'I also had to explain {{3}} the audience was laughing.' The festival rules allowed no more than two lines per subtitle, with a limit of forty characters on each. Had he known how little space he would have, he {{4}} have refused the job. In the end he cut {{5}} much that some scenes lost almost half of their dialogue, and he worried that nobody would understand what the characters were feeling. Yet at the screening the audience laughed in all the right places. Afterwards, a woman came up to him and said she had forgotten she was reading anything at all. Felix says that remark was worth {{6}} the sleepless nights put together. 'I used to think a subtitle was a window,' he says. 'Now I know it is more {{7}} a translator standing quietly in the corner, hoping {{8}} to get in the way.'",
+  "items": [
+   {
+    "n": 1,
+    "tipo": "palabra",
+    "correctas": [
+     "On"
+    ],
+    "maxPalabras": 1,
+    "explica": {
+     "error": {
+      "en": "Many students write 'In' or 'At', but the expression with 'contrary' always takes another preposition.",
+      "es": "Muchos escriben 'In' o 'At', pero la expresión con 'contrary' lleva otra preposición."
+     },
+     "regla": {
+      "en": "'On the contrary' is a fixed phrase used to say the opposite of what was just said.",
+      "es": "'On the contrary' es una expresión fija para decir lo opuesto de lo anterior."
+     },
+     "correcto": {
+      "en": "'On the contrary, it took nine days': the job did not take a weekend, it took much longer.",
+      "es": "'On the contrary, it took nine days': el trabajo no llevó un fin de semana, llevó mucho más."
+     }
+    },
+    "explicacion": "'On the contrary' is a fixed phrase used to say the opposite of what was just said. 'On the contrary, it took nine days': the job did not take a weekend, it took much longer."
+   },
+   {
+    "n": 2,
+    "tipo": "palabra",
+    "correctas": [
+     "that",
+     "which"
+    ],
+    "maxPalabras": 1,
+    "explica": {
+     "error": {
+      "en": "Some students leave a 'who' here, but jokes are things, not people.",
+      "es": "Algunos ponen 'who', pero los chistes son cosas, no personas."
+     },
+     "regla": {
+      "en": "A relative pronoun for things ('that' or 'which') joins a noun to the clause that describes it.",
+      "es": "Un pronombre relativo para cosas ('that' o 'which') une un nombre con la oración que lo describe."
+     },
+     "correcto": {
+      "en": "'Jokes that relied on a local football rivalry': the clause describes the jokes.",
+      "es": "'Jokes that relied on a local football rivalry': la oración describe los chistes."
+     }
+    },
+    "explicacion": "A relative pronoun for things ('that' or 'which') joins a noun to the clause that describes it. 'Jokes that relied on a local football rivalry': the clause describes the jokes."
+   },
+   {
+    "n": 3,
+    "tipo": "palabra",
+    "correctas": [
+     "why"
+    ],
+    "maxPalabras": 1,
+    "explica": {
+     "error": {
+      "en": "Students often write 'what' or 'because', but the sentence needs a word for a reason.",
+      "es": "Se suele poner 'what' o 'because', pero la frase necesita una palabra que introduzca un motivo."
+     },
+     "regla": {
+      "en": "After 'explain', 'why' introduces the reason for something.",
+      "es": "Después de 'explain', 'why' introduce el motivo de algo."
+     },
+     "correcto": {
+      "en": "'I had to explain why the audience was laughing': he gave the reason for the laughter.",
+      "es": "'I had to explain why the audience was laughing': daba el motivo de las risas."
+     }
+    },
+    "explicacion": "After 'explain', 'why' introduces the reason for something. 'I had to explain why the audience was laughing': he gave the reason for the laughter."
+   },
+   {
+    "n": 4,
+    "tipo": "palabra",
+    "correctas": [
+     "would",
+     "might",
+     "could"
+    ],
+    "maxPalabras": 1,
+    "explica": {
+     "error": {
+      "en": "Students sometimes write 'will' or 'had', but the sentence is about an unreal past situation.",
+      "es": "A veces se escribe 'will' o 'had', pero la frase habla de una situación pasada irreal."
+     },
+     "regla": {
+      "en": "In a third conditional with inversion, 'Had he known…' is followed by 'would have' + past participle.",
+      "es": "En un tercer condicional con inversión, 'Had he known…' va seguido de 'would have' + participio."
+     },
+     "correcto": {
+      "en": "'Had he known… he would have refused the job': he did not know, so he accepted.",
+      "es": "'Had he known… he would have refused the job': no lo sabía, así que aceptó."
+     }
+    },
+    "explicacion": "In a third conditional with inversion, 'Had he known…' is followed by 'would have' + past participle. 'Had he known… he would have refused the job': he did not know, so he accepted."
+   },
+   {
+    "n": 5,
+    "tipo": "palabra",
+    "correctas": [
+     "so"
+    ],
+    "maxPalabras": 1,
+    "explica": {
+     "error": {
+      "en": "Some students write 'too' or 'very', but these do not fit with 'that some scenes lost' later.",
+      "es": "Algunos ponen 'too' o 'very', pero no encajan con 'that some scenes lost' más adelante."
+     },
+     "regla": {
+      "en": "'So much that…' joins a cause and its result.",
+      "es": "'So much that…' une una causa y su resultado."
+     },
+     "correcto": {
+      "en": "'He cut so much that some scenes lost almost half of their dialogue': the result of cutting a lot.",
+      "es": "'He cut so much that some scenes lost almost half of their dialogue': el resultado de recortar mucho."
+     }
+    },
+    "explicacion": "'So much that…' joins a cause and its result. 'He cut so much that some scenes lost almost half of their dialogue': the result of cutting a lot."
+   },
+   {
+    "n": 6,
+    "tipo": "palabra",
+    "correctas": [
+     "all"
+    ],
+    "maxPalabras": 1,
+    "explica": {
+     "error": {
+      "en": "Students may write 'every' or 'many', but neither goes before 'the sleepless nights put together'.",
+      "es": "Se puede poner 'every' o 'many', pero ninguno va antes de 'the sleepless nights put together'."
+     },
+     "regla": {
+      "en": "'All the' + plural noun means the whole group, and it fits with 'put together'.",
+      "es": "'All the' + plural significa el grupo entero, y encaja con 'put together'."
+     },
+     "correcto": {
+      "en": "'Worth all the sleepless nights put together': the remark was worth more than every bad night combined.",
+      "es": "'Worth all the sleepless nights put together': el comentario valía más que todas las noches en vela juntas."
+     }
+    },
+    "explicacion": "'All the' + plural noun means the whole group, and it fits with 'put together'. 'Worth all the sleepless nights put together': the remark was worth more than every bad night combined."
+   },
+   {
+    "n": 7,
+    "tipo": "palabra",
+    "correctas": [
+     "like",
+     "of"
+    ],
+    "maxPalabras": 1,
+    "explica": {
+     "error": {
+      "en": "Some students write 'as' here, but 'as' does not make a comparison with 'more' in this way.",
+      "es": "Algunos escriben 'as', pero 'as' no hace esta comparación con 'more'."
+     },
+     "regla": {
+      "en": "'More like' + noun means 'closer to'. 'More of a' + noun also works.",
+      "es": "'More like' + nombre significa 'más parecido a'. 'More of a' + nombre también vale."
+     },
+     "correcto": {
+      "en": "'It is more like a translator standing quietly in the corner': a subtitle is closer to a quiet translator than to a window.",
+      "es": "'It is more like a translator standing quietly in the corner': un subtítulo se parece más a un traductor callado que a una ventana."
+     }
+    },
+    "explicacion": "'More like' + noun means 'closer to'. 'More of a' + noun also works. 'It is more like a translator standing quietly in the corner': a subtitle is closer to a quiet translator than to a window."
+   },
+   {
+    "n": 8,
+    "tipo": "palabra",
+    "correctas": [
+     "not"
+    ],
+    "maxPalabras": 1,
+    "explica": {
+     "error": {
+      "en": "Students often write 'never', but 'hoping never to…' does not make sense here.",
+      "es": "Se suele escribir 'never', pero 'hoping never to…' no tiene sentido aquí."
+     },
+     "regla": {
+      "en": "The negative of a 'to' infinitive is 'not to' + verb.",
+      "es": "La negación de un infinitivo con 'to' es 'not to' + verbo."
+     },
+     "correcto": {
+      "en": "'Hoping not to get in the way': the translator wants to stay out of the way.",
+      "es": "'Hoping not to get in the way': el traductor quiere no estorbar."
+     }
+    },
+    "explicacion": "The negative of a 'to' infinitive is 'not to' + verb. 'Hoping not to get in the way': the translator wants to stay out of the way."
+   }
+  ],
+  "examen": "c1",
+  "nombreParte": "Open cloze",
+  "minutos": 8,
+  "examenNumero": 19,
+  "id": "g-c1-reading-2-x19"
+ },
+ {
+  "destreza": "reading-use",
+  "parte": 3,
+  "titulo": "Inside a subtitling studio",
+  "instrucciones": "Read the text below. Use the word given in capitals at the end of some lines to form a word that fits in the gap in the same line.",
+  "texto": "Anwar Papadakis runs a small studio that produces subtitles for streaming platforms. He admits that the demand for his services has grown {{1}} in recent years, although the fees have not risen at the same speed. Clients now expect a film to be ready in twenty languages on the day it opens, and the schedule is often {{2}}. Each translator receives a script, but the actors rarely say exactly what is written there, which makes the work {{3}}. 'We have to listen, not just read,' Papadakis says. Another thing viewers will not forgive is {{4}}: if one character is called 'darling' in the first episode and 'my dear' in the third, they notice at once. To avoid this, his team keeps a shared list of {{5}} terms. He also worries about the {{6}} of experienced staff, because many young translators leave for better paid jobs. Even so, he remains {{7}} about the future. 'A good subtitle shows {{8}} as well as skill,' he says, 'and no machine has learned that yet.'",
+  "items": [
+   {
+    "n": 1,
+    "tipo": "palabra",
+    "correctas": [
+     "dramatically"
+    ],
+    "raiz": "DRAMA",
+    "explica": {
+     "error": {
+      "en": "Students write the noun 'drama' or the adjective 'dramatic', but the word describes how the demand 'has grown'.",
+      "es": "Se escribe el nombre 'drama' o el adjetivo 'dramatic', pero la palabra describe cómo 'has grown' la demanda."
+     },
+     "regla": {
+      "en": "A word that describes a verb is an adverb; here DRAMA becomes 'dramatic' + -ally.",
+      "es": "Una palabra que describe un verbo es un adverbio; aquí DRAMA pasa a 'dramatic' + -ally."
+     },
+     "correcto": {
+      "en": "'Has grown dramatically': the demand increased very much.",
+      "es": "'Has grown dramatically': la demanda aumentó muchísimo."
+     }
+    },
+    "explicacion": "A word that describes a verb is an adverb; here DRAMA becomes 'dramatic' + -ally. 'Has grown dramatically': the demand increased very much."
+   },
+   {
+    "n": 2,
+    "tipo": "palabra",
+    "correctas": [
+     "unrealistic"
+    ],
+    "raiz": "REAL",
+    "explica": {
+     "error": {
+      "en": "Students write 'realistic', but the studio complains: the schedule is too tight to be possible.",
+      "es": "Se escribe 'realistic', pero el estudio se queja: el plazo es demasiado justo para ser posible."
+     },
+     "regla": {
+      "en": "REAL gives 'realistic', and the prefix un- makes it negative: 'unrealistic'.",
+      "es": "REAL da 'realistic', y el prefijo un- lo hace negativo: 'unrealistic'."
+     },
+     "correcto": {
+      "en": "'The schedule is often unrealistic': twenty languages on opening day is too much to ask.",
+      "es": "'The schedule is often unrealistic': veinte idiomas el día del estreno es pedir demasiado."
+     }
+    },
+    "explicacion": "REAL gives 'realistic', and the prefix un- makes it negative: 'unrealistic'. 'The schedule is often unrealistic': twenty languages on opening day is too much to ask."
+   },
+   {
+    "n": 3,
+    "tipo": "palabra",
+    "correctas": [
+     "unpredictable"
+    ],
+    "raiz": "PREDICT",
+    "explica": {
+     "error": {
+      "en": "Students write 'predictable', but the actors 'rarely say exactly what is written', so the work cannot be foreseen.",
+      "es": "Se escribe 'predictable', pero los actores 'rarely say exactly what is written', así que el trabajo no se puede prever."
+     },
+     "regla": {
+      "en": "PREDICT + -able gives 'predictable', and un- gives the opposite: 'unpredictable'.",
+      "es": "PREDICT + -able da 'predictable', y un- da lo contrario: 'unpredictable'."
+     },
+     "correcto": {
+      "en": "'Which makes the work unpredictable': nobody knows what the actors will say.",
+      "es": "'Which makes the work unpredictable': nadie sabe lo que dirán los actores."
+     }
+    },
+    "explicacion": "PREDICT + -able gives 'predictable', and un- gives the opposite: 'unpredictable'. 'Which makes the work unpredictable': nobody knows what the actors will say."
+   },
+   {
+    "n": 4,
+    "tipo": "palabra",
+    "correctas": [
+     "inconsistency"
+    ],
+    "raiz": "CONSISTENT",
+    "explica": {
+     "error": {
+      "en": "Students write 'consistency' or 'inconsistent', but what viewers 'will not forgive' is the mistake, and a noun is needed after 'is'.",
+      "es": "Se escribe 'consistency' o 'inconsistent', pero lo que el público 'will not forgive' es el fallo, y hace falta un nombre tras 'is'."
+     },
+     "regla": {
+      "en": "CONSISTENT ends in -ent; the noun ends in -ency, and in- makes it negative: 'inconsistency'.",
+      "es": "CONSISTENT acaba en -ent; el nombre acaba en -ency, y in- lo hace negativo: 'inconsistency'."
+     },
+     "correcto": {
+      "en": "'Another thing viewers will not forgive is inconsistency': calling a character 'darling' and later 'my dear'.",
+      "es": "'Another thing viewers will not forgive is inconsistency': llamar a un personaje 'darling' y luego 'my dear'."
+     }
+    },
+    "explicacion": "CONSISTENT ends in -ent; the noun ends in -ency, and in- makes it negative: 'inconsistency'. 'Another thing viewers will not forgive is inconsistency': calling a character 'darling' and later 'my dear'."
+   },
+   {
+    "n": 5,
+    "tipo": "palabra",
+    "correctas": [
+     "preferred"
+    ],
+    "raiz": "PREFER",
+    "explica": {
+     "error": {
+      "en": "Students write 'preferable' or 'preference', but the word must describe 'terms' that the team has chosen.",
+      "es": "Se escribe 'preferable' o 'preference', pero la palabra debe describir los 'terms' que el equipo ha elegido."
+     },
+     "regla": {
+      "en": "The past participle of PREFER, with the final r doubled, works as an adjective: 'preferred'.",
+      "es": "El participio de PREFER, con la r final doblada, funciona como adjetivo: 'preferred'."
+     },
+     "correcto": {
+      "en": "'A shared list of preferred terms': the words the team has chosen to use.",
+      "es": "'A shared list of preferred terms': las palabras que el equipo ha decidido usar."
+     }
+    },
+    "explicacion": "The past participle of PREFER, with the final r doubled, works as an adjective: 'preferred'. 'A shared list of preferred terms': the words the team has chosen to use."
+   },
+   {
+    "n": 6,
+    "tipo": "palabra",
+    "correctas": [
+     "shortage"
+    ],
+    "raiz": "SHORT",
+    "explica": {
+     "error": {
+      "en": "Students write 'shortness', but that word is about length, not about too few people.",
+      "es": "Se escribe 'shortness', pero esa palabra habla de longitud, no de falta de personal."
+     },
+     "regla": {
+      "en": "SHORT + -age gives the noun 'shortage', meaning 'not enough of something'.",
+      "es": "SHORT + -age da el nombre 'shortage', que significa 'no hay suficiente de algo'."
+     },
+     "correcto": {
+      "en": "'The shortage of experienced staff': there are too few experienced translators.",
+      "es": "'The shortage of experienced staff': hay pocos traductores con experiencia."
+     }
+    },
+    "explicacion": "SHORT + -age gives the noun 'shortage', meaning 'not enough of something'. 'The shortage of experienced staff': there are too few experienced translators."
+   },
+   {
+    "n": 7,
+    "tipo": "palabra",
+    "correctas": [
+     "optimistic"
+    ],
+    "raiz": "OPTIMIST",
+    "explica": {
+     "error": {
+      "en": "Students leave the noun 'optimist', but 'remains' needs an adjective that describes him.",
+      "es": "Se deja el nombre 'optimist', pero 'remains' necesita un adjetivo que lo describa."
+     },
+     "regla": {
+      "en": "OPTIMIST + -ic gives the adjective 'optimistic'.",
+      "es": "OPTIMIST + -ic da el adjetivo 'optimistic'."
+     },
+     "correcto": {
+      "en": "'He remains optimistic about the future': he still feels hopeful.",
+      "es": "'He remains optimistic about the future': sigue sintiéndose esperanzado."
+     }
+    },
+    "explicacion": "OPTIMIST + -ic gives the adjective 'optimistic'. 'He remains optimistic about the future': he still feels hopeful."
+   },
+   {
+    "n": 8,
+    "tipo": "palabra",
+    "correctas": [
+     "sensitivity"
+    ],
+    "raiz": "SENSITIVE",
+    "explica": {
+     "error": {
+      "en": "Students write 'sensitiveness' or 'sensibility', but the common noun next to 'skill' is another word.",
+      "es": "Se escribe 'sensitiveness' o 'sensibility', pero el nombre habitual junto a 'skill' es otro."
+     },
+     "regla": {
+      "en": "Adjectives in -ive often form nouns in -ivity: SENSITIVE becomes 'sensitivity'.",
+      "es": "Los adjetivos en -ive suelen formar nombres en -ivity: SENSITIVE pasa a 'sensitivity'."
+     },
+     "correcto": {
+      "en": "'A good subtitle shows sensitivity as well as skill': care for feelings, not only technique.",
+      "es": "'A good subtitle shows sensitivity as well as skill': cuidado con los sentimientos, no solo técnica."
+     }
+    },
+    "explicacion": "Adjectives in -ive often form nouns in -ivity: SENSITIVE becomes 'sensitivity'. 'A good subtitle shows sensitivity as well as skill': care for feelings, not only technique."
+   }
+  ],
+  "examen": "c1",
+  "nombreParte": "Word formation",
+  "minutos": 8,
+  "examenNumero": 19,
+  "id": "g-c1-reading-3-x19"
+ },
+ {
+  "destreza": "reading-use",
+  "parte": 4,
+  "titulo": "Key word transformations",
+  "instrucciones": "Complete the second sentence so that it has a similar meaning to the first sentence, using the word given. Do not change the word given. You must use between three and six words, including the word given.",
+  "items": [
+   {
+    "n": 1,
+    "tipo": "transformacion",
+    "frase": "Adaeze only understood how hard subtitling was when she tried it herself.",
+    "clave": "UNTIL",
+    "inicio": "It was not",
+    "fin": "that Adaeze understood how hard subtitling was.",
+    "correctas": [
+     "until she tried it herself",
+     "until she had tried it herself",
+     "until she tried it for herself",
+     "until she tried subtitling herself",
+     "until she had tried subtitling herself",
+     "until she herself tried it"
+    ],
+    "explica": {
+     "error": {
+      "en": "Students write 'when she tried it' and forget that the cleft sentence 'It was not…' needs the key word before the time.",
+      "es": "Se escribe 'when she tried it' y se olvida que la frase hendida 'It was not…' necesita la palabra clave antes del momento."
+     },
+     "regla": {
+      "en": "'It was not until + time + that + clause' stresses the moment when something first happened.",
+      "es": "'It was not until + momento + that + oración' destaca el momento en que algo ocurrió por primera vez."
+     },
+     "correcto": {
+      "en": "'It was not until she tried it herself that Adaeze understood…': she learned only by trying.",
+      "es": "'It was not until she tried it herself that Adaeze understood…': solo lo aprendió al probarlo."
+     }
+    },
+    "explicacion": "'It was not until + time + that + clause' stresses the moment when something first happened. 'It was not until she tried it herself that Adaeze understood…': she learned only by trying."
+   },
+   {
+    "n": 2,
+    "tipo": "transformacion",
+    "frase": "Frida's team simply cannot finish the translation by Friday.",
+    "clave": "QUESTION",
+    "inicio": "Finishing the translation by Friday is",
+    "fin": "for Frida's team.",
+    "correctas": [
+     "out of the question",
+     "completely out of the question",
+     "quite out of the question",
+     "totally out of the question",
+     "simply out of the question",
+     "absolutely out of the question"
+    ],
+    "explica": {
+     "error": {
+      "en": "Students write 'not in question' or 'impossible question', which change the meaning of the idiom.",
+      "es": "Se escribe 'not in question' o 'impossible question', que cambian el significado de la expresión."
+     },
+     "regla": {
+      "en": "'Out of the question' is a fixed phrase meaning 'impossible' or 'not allowed'.",
+      "es": "'Out of the question' es una expresión fija que significa 'imposible' o 'no permitido'."
+     },
+     "correcto": {
+      "en": "'Is out of the question for Frida's team': they cannot do it by Friday.",
+      "es": "'Is out of the question for Frida's team': no pueden hacerlo para el viernes."
+     }
+    },
+    "explicacion": "'Out of the question' is a fixed phrase meaning 'impossible' or 'not allowed'. 'Is out of the question for Frida's team': they cannot do it by Friday."
+   },
+   {
+    "n": 3,
+    "tipo": "transformacion",
+    "frase": "Kasper is sorry that he agreed to translate the poems.",
+    "clave": "REGRETS",
+    "inicio": "Kasper",
+    "fin": "the poems.",
+    "correctas": [
+     "regrets having agreed to translate",
+     "regrets agreeing to translate",
+     "regrets that he agreed to translate"
+    ],
+    "explica": {
+     "error": {
+      "en": "Students write 'regrets to agree', but that form is used for giving bad news, not for a past action.",
+      "es": "Se escribe 'regrets to agree', pero esa forma se usa para dar malas noticias, no para una acción pasada."
+     },
+     "regla": {
+      "en": "'Regret' + -ing or 'having' + past participle talks about something done earlier that you wish you had not done.",
+      "es": "'Regret' + -ing o 'having' + participio habla de algo hecho antes que uno desearía no haber hecho."
+     },
+     "correcto": {
+      "en": "'Kasper regrets having agreed to translate the poems': he is sorry about his earlier decision.",
+      "es": "'Kasper regrets having agreed to translate the poems': lamenta su decisión anterior."
+     }
+    },
+    "explicacion": "'Regret' + -ing or 'having' + past participle talks about something done earlier that you wish you had not done. 'Kasper regrets having agreed to translate the poems': he is sorry about his earlier decision."
+   },
+   {
+    "n": 4,
+    "tipo": "transformacion",
+    "frase": "The audience is confused now because the dialogue was not clear.",
+    "clave": "HAD",
+    "inicio": "The audience would not be confused now if",
+    "fin": ".",
+    "correctas": [
+     "the dialogue had been clear",
+     "the dialogue had been clearer",
+     "the dialogue had been clear enough",
+     "the dialogue had not been unclear"
+    ],
+    "explica": {
+     "error": {
+      "en": "Students write 'the dialogue was clear', but the sentence is a mixed conditional about an unreal past cause.",
+      "es": "Se escribe 'the dialogue was clear', pero la frase es un condicional mixto sobre una causa pasada irreal."
+     },
+     "regla": {
+      "en": "In a mixed conditional, the 'if' clause uses the past perfect ('had been') and the result uses 'would' + base verb.",
+      "es": "En un condicional mixto, la cláusula con 'if' usa pasado perfecto ('had been') y el resultado 'would' + infinitivo."
+     },
+     "correcto": {
+      "en": "'…if the dialogue had been clear': it was not clear, so they are confused.",
+      "es": "'…if the dialogue had been clear': no estaba claro, y por eso están confundidos."
+     }
+    },
+    "explicacion": "In a mixed conditional, the 'if' clause uses the past perfect ('had been') and the result uses 'would' + base verb. '…if the dialogue had been clear': it was not clear, so they are confused."
+   },
+   {
+    "n": 5,
+    "tipo": "transformacion",
+    "frase": "Pilar tried very hard, but she could not shorten the line.",
+    "clave": "MATTER",
+    "inicio": "She could not shorten the line,",
+    "fin": "she tried.",
+    "correctas": [
+     "no matter how hard",
+     "no matter how much"
+    ],
+    "explica": {
+     "error": {
+      "en": "Students write 'no matter how hardly' or 'no matter hard', which break the pattern.",
+      "es": "Se escribe 'no matter how hardly' o 'no matter hard', que rompen la estructura."
+     },
+     "regla": {
+      "en": "'No matter how' + adjective or adverb + subject + verb means 'however much'.",
+      "es": "'No matter how' + adjetivo o adverbio + sujeto + verbo significa 'por mucho que'."
+     },
+     "correcto": {
+      "en": "'No matter how hard she tried': she failed even with great effort.",
+      "es": "'No matter how hard she tried': fracasó pese a su gran esfuerzo."
+     }
+    },
+    "explicacion": "'No matter how' + adjective or adverb + subject + verb means 'however much'. 'No matter how hard she tried': she failed even with great effort."
+   },
+   {
+    "n": 6,
+    "tipo": "transformacion",
+    "frase": "Nobody had expected the film to become so popular abroad.",
+    "clave": "SURPRISE",
+    "inicio": "The film's popularity abroad",
+    "fin": "everyone.",
+    "correctas": [
+     "came as a surprise to",
+     "came as a complete surprise to",
+     "came as a big surprise to",
+     "was a surprise to",
+     "came as a great surprise to",
+     "came as a total surprise to",
+     "came as a real surprise to",
+     "was a complete surprise to",
+     "was a big surprise to",
+     "was a great surprise to"
+    ],
+    "explica": {
+     "error": {
+      "en": "Students write 'was a surprise to' without 'came as', or 'surprised to', which does not fit with 'everyone'.",
+      "es": "Se escribe 'was a surprise to' sin 'came as', o 'surprised to', que no encaja con 'everyone'."
+     },
+     "regla": {
+      "en": "'Come as a surprise to someone' means something was not expected by that person.",
+      "es": "'Come as a surprise to someone' significa que esa persona no lo esperaba."
+     },
+     "correcto": {
+      "en": "'Came as a surprise to everyone': nobody had expected the film's success.",
+      "es": "'Came as a surprise to everyone': nadie esperaba el éxito de la película."
+     }
+    },
+    "explicacion": "'Come as a surprise to someone' means something was not expected by that person. 'Came as a surprise to everyone': nobody had expected the film's success."
+   }
+  ],
+  "examen": "c1",
+  "nombreParte": "Key word transformation",
+  "minutos": 12,
+  "examenNumero": 19,
+  "id": "g-c1-reading-4-x19"
+ },
+ {
+  "destreza": "reading-use",
+  "parte": 5,
+  "titulo": "The Month I Lost My Playlist",
+  "instrucciones": "Read the article, in which a music journalist describes his month without recommendations, and choose the correct answer (A, B, C or D) for each question.",
+  "texto": "For years I believed that my taste was something I owned, like a bicycle or a good coat. Then, one grey Friday, a playlist called 'Your Week' arrived on my phone, and I realised that I had not chosen a single song on it. I had not needed to. The service had watched what I skipped, what I replayed and what I played at two in the morning, and it had put together a portrait so accurate that I felt faintly flattered, the way you do when a stranger guesses your job. I listened to all two hours of it. I enjoyed every minute. That, it slowly occurred to me, was exactly the problem.\n\nMy work is writing about music, and I could not remember when a song had last surprised me. Everything I heard was agreeable, and nothing was strange. So in January I made a rule: for one month I would switch off every recommendation I could find. No suggested playlists, no 'Because you listened to…', no automatic queue when an album ended. I told my editor, Lucía Bianchi, who laughed and said I would last four days. She was almost right. On the fifth evening I sat in a silent kitchen with nothing to play and felt something close to panic, as if someone had taken away the menu in a restaurant and told me to guess.\n\nThe first week was tiresome. I had forgotten how much effort it takes to choose. I scrolled through my own library, which turned out to be a museum of my past self, and kept playing the same eleven albums. It was a revealing failure: without the machine's gentle pushing, I did not wander further, I wandered less. Researchers who study these systems say this is common. People who think they are exploring are often walking in circles around the same few streets. I had imagined that the algorithm was the thing keeping me in my small neighbourhood. In fact, I seemed perfectly capable of staying there on my own.\n\nIn the second week I tried older methods. I went to a record shop near the station, where the owner, a gruff man named Bruno Lamberti, refused to tell me what was 'similar' to anything. 'Similar is a lazy word,' he said, and handed me a record by a Georgian choir I had never heard of, with a cover that looked like a tax form. I hated the first track. By the third I was sitting on the floor. I also rang a cousin I rarely speak to and asked what she was listening to; she sent me forty minutes of voice messages and a recording of her neighbour's accordion. None of this was efficient. All of it felt like being alive.\n\nI do not want to make the machine into a villain. The recommendations were never cruel, and they were frequently right; that is precisely what makes them so comfortable. A system built to keep me listening has no reason to care whether I grow, only whether I stay. It rewards the familiar because the familiar is safe, and a safe song is a song I will not skip. Nobody designed this to make my life narrower, any more than a river designs a valley. But the result is the same: I follow the easiest path, and the path gets deeper.\n\nBy the final week my habits had changed in small ways. I kept a paper notebook of songs I had met by accident, and it had grown to sixty-three entries, many of them dreadful. I noticed that I now disliked things more strongly, and that this was oddly healthy; it meant I had an opinion rather than a reaction. When the month ended, I turned the recommendations back on, mostly out of curiosity. The new playlist arrived on Friday as usual. It was good, of course. But for the first time I could hear what it was doing, the way you can hear a waiter steering you towards the most expensive dish.\n\nI still use the service; I am not a hero. But I have set aside one evening a week for what I call 'bad decisions': I close my eyes, pick a record shelf or a stranger's playlist, and press play on whatever comes. Most of it is forgettable. Last Thursday, though, a thin, odd recording of a woman singing over a washing machine made me stop chopping onions. No algorithm would have sent it to me. I have not stopped thinking about it since.",
+  "items": [
+   {
+    "n": 1,
+    "tipo": "opciones",
+    "pregunta": "In the first paragraph, what does 'That' refer to in 'That, it slowly occurred to me, was exactly the problem'?",
+    "opciones": [
+     "The fact that the playlist lasted two hours",
+     "His enjoyment of songs he had not chosen himself",
+     "The service's habit of recording late-night listening",
+     "The way strangers can guess what people do"
+    ],
+    "correcta": 1,
+    "explica": {
+     "regla": {
+      "en": "A word like 'That' points back to the idea in the sentences just before it.",
+      "es": "Una palabra como «That» remite a la idea de las frases inmediatamente anteriores."
+     },
+     "correcto": {
+      "en": "He had 'not chosen a single song' but 'enjoyed every minute', so the problem is enjoying music chosen for him.",
+      "es": "No había elegido «a single song» pero «enjoyed every minute»: el problema es disfrutar de música elegida por otros."
+     },
+     "porOpcion": [
+      {
+       "en": "The two hours are only a detail of how long he listened; the writer does not call the length a problem.",
+       "es": "Las dos horas son solo un detalle de cuánto escuchó; el autor no dice que la duración sea el problema."
+      },
+      null,
+      {
+       "en": "The two-in-the-morning listening explains how the service learned about him, not what he finds wrong.",
+       "es": "Escuchar a las dos de la mañana explica cómo le conoció el servicio, no lo que él ve mal."
+      },
+      {
+       "en": "The stranger guessing a job is only a comparison for feeling flattered.",
+       "es": "El desconocido que adivina un trabajo es solo una comparación para sentirse halagado."
+      }
+     ]
+    },
+    "explicacion": "A word like 'That' points back to the idea in the sentences just before it. He had 'not chosen a single song' but 'enjoyed every minute', so the problem is enjoying music chosen for him."
+   },
+   {
+    "n": 2,
+    "tipo": "opciones",
+    "pregunta": "What does the comparison with a restaurant menu in the second paragraph suggest about the writer on the fifth evening?",
+    "opciones": [
+     "He was frustrated by the silence in his kitchen",
+     "He thought his rule had been a foolish idea",
+     "He was afraid his editor would be proved right",
+     "He felt unable to choose without any guidance"
+    ],
+    "correcta": 3,
+    "explica": {
+     "regla": {
+      "en": "A comparison explains a feeling with a similar situation: ask what the two situations share.",
+      "es": "Una comparación explica un sentimiento con una situación parecida: pregúntate qué tienen en común."
+     },
+     "correcto": {
+      "en": "Without a menu you must 'guess' what to order, just as he had 'nothing to play' and no help to choose.",
+      "es": "Sin carta hay que adivinar qué pedir, igual que él tenía «nothing to play» y ninguna ayuda para elegir."
+     },
+     "porOpcion": [
+      {
+       "en": "He sat in 'a silent kitchen', but the panic comes from having nothing to choose from, not from the silence itself.",
+       "es": "Estaba en «a silent kitchen», pero el pánico viene de no tener nada entre lo que elegir, no del silencio."
+      },
+      {
+       "en": "He feels panic, but he never says the rule was foolish, and he keeps it for the whole month.",
+       "es": "Siente pánico, pero nunca dice que la regla fuera una tontería, y la mantiene todo el mes."
+      },
+      {
+       "en": "His editor 'said I would last four days', but the menu image is about choosing, not about her prediction.",
+       "es": "La editora dijo «I would last four days», pero la imagen de la carta trata de elegir, no de su predicción."
+      },
+      null
+     ]
+    },
+    "explicacion": "A comparison explains a feeling with a similar situation: ask what the two situations share. Without a menu you must 'guess' what to order, just as he had 'nothing to play' and no help to choose."
+   },
+   {
+    "n": 3,
+    "tipo": "opciones",
+    "pregunta": "What did the writer discover during the first week without recommendations?",
+    "opciones": [
+     "He explored less music rather than more.",
+     "His library was too small to give him any real choice.",
+     "The algorithm had been the cause of his narrow tastes.",
+     "Researchers had been wrong about how people explore music."
+    ],
+    "correcta": 0,
+    "explica": {
+     "regla": {
+      "en": "Look for the result the writer calls 'a revealing failure': it is the surprise of the paragraph.",
+      "es": "Busca el resultado que el autor llama «a revealing failure»: es la sorpresa del párrafo."
+     },
+     "correcto": {
+      "en": "He says 'I did not wander further, I wandered less' and kept playing 'the same eleven albums'.",
+      "es": "Dice «I did not wander further, I wandered less» y siguió con «the same eleven albums»."
+     },
+     "porOpcion": [
+      null,
+      {
+       "en": "He calls his library 'a museum of my past self', not a small one; the problem was his own habits.",
+       "es": "Llama a su biblioteca «a museum of my past self», no pequeña; el problema eran sus hábitos."
+      },
+      {
+       "en": "He says the opposite: 'I seemed perfectly capable of staying there on my own'.",
+       "es": "Dice lo contrario: «I seemed perfectly capable of staying there on my own»."
+      },
+      {
+       "en": "The researchers say walking in circles is 'common', and his own experience agrees with them.",
+       "es": "Los investigadores dicen que dar vueltas en círculo es «common», y su experiencia coincide."
+      }
+     ]
+    },
+    "explicacion": "Look for the result the writer calls 'a revealing failure': it is the surprise of the paragraph. He says 'I did not wander further, I wandered less' and kept playing 'the same eleven albums'."
+   },
+   {
+    "n": 4,
+    "tipo": "opciones",
+    "pregunta": "What is the purpose of the fourth paragraph?",
+    "opciones": [
+     "To criticise the record shop owner for being rude",
+     "To explain why he disliked the Georgian choir",
+     "To show that slow, human ways of finding music gave him real pleasure",
+     "To prove that his cousin had better taste than he did"
+    ],
+    "correcta": 2,
+    "explica": {
+     "regla": {
+      "en": "For purpose questions, look at how the paragraph ends: its last lines usually give the point.",
+      "es": "En las preguntas de propósito, mira cómo acaba el párrafo: las últimas líneas suelen dar la idea."
+     },
+     "correcto": {
+      "en": "'None of this was efficient. All of it felt like being alive' shows he valued these human, slow methods.",
+      "es": "«None of this was efficient. All of it felt like being alive» muestra que valoraba esos métodos lentos y humanos."
+     },
+     "porOpcion": [
+      {
+       "en": "Bruno is 'gruff', but the writer takes his advice and ends up 'sitting on the floor'; it is not a criticism.",
+       "es": "Bruno es «gruff», pero el autor sigue su consejo y acaba «sitting on the floor»; no es una crítica."
+      },
+      {
+       "en": "He hated the first track, but 'by the third' he was sitting on the floor: the point is the change.",
+       "es": "Odió la primera pista, pero «by the third» estaba sentado en el suelo: lo importante es el cambio."
+      },
+      null,
+      {
+       "en": "He does not compare tastes; he values the contact and the surprise of her voice messages.",
+       "es": "No compara gustos; valora el contacto y la sorpresa de sus mensajes de voz."
+      }
+     ]
+    },
+    "explicacion": "For purpose questions, look at how the paragraph ends: its last lines usually give the point. 'None of this was efficient. All of it felt like being alive' shows he valued these human, slow methods."
+   },
+   {
+    "n": 5,
+    "tipo": "opciones",
+    "pregunta": "What is the writer's attitude to recommendation systems in the fifth paragraph?",
+    "opciones": [
+     "They were created to make listeners' lives narrower.",
+     "They are not cruel, but their design works against listeners' growth.",
+     "They are useful because they make new music feel safe.",
+     "They are harmless because listeners can ignore them."
+    ],
+    "correcta": 1,
+    "explica": {
+     "regla": {
+      "en": "An attitude is often balanced: look for 'not X, but Y' patterns that show both sides.",
+      "es": "Una actitud suele ser matizada: busca estructuras «not X, but Y» que muestren los dos lados."
+     },
+     "correcto": {
+      "en": "He says they were 'never cruel', yet the system 'has no reason to care whether I grow, only whether I stay'.",
+      "es": "Dice que «never cruel», pero el sistema «has no reason to care whether I grow, only whether I stay»."
+     },
+     "porOpcion": [
+      {
+       "en": "He says 'Nobody designed this to make my life narrower'; the effect is not intended.",
+       "es": "Dice «Nobody designed this to make my life narrower»; el efecto no es intencionado."
+      },
+      null,
+      {
+       "en": "The system 'rewards the familiar', so it does not bring new music; it only feels safe.",
+       "es": "El sistema «rewards the familiar», así que no trae música nueva; solo resulta seguro."
+      },
+      {
+       "en": "He says 'the path gets deeper', so the effect is real and not harmless.",
+       "es": "Dice «the path gets deeper», así que el efecto es real y no inofensivo."
+      }
+     ]
+    },
+    "explicacion": "An attitude is often balanced: look for 'not X, but Y' patterns that show both sides. He says they were 'never cruel', yet the system 'has no reason to care whether I grow, only whether I stay'."
+   },
+   {
+    "n": 6,
+    "tipo": "opciones",
+    "pregunta": "What is the tone of the final paragraph?",
+    "opciones": [
+     "Angry that he cannot escape the service",
+     "Proud of how completely his habits have changed",
+     "Sad that his month without recommendations has ended",
+     "Gently amused at himself, yet pleased with a discovery"
+    ],
+    "correcta": 3,
+    "explica": {
+     "regla": {
+      "en": "Tone comes from small phrases: a joke at one's own expense and a happy ending point to gentle humour.",
+      "es": "El tono se nota en pequeñas frases: una broma sobre uno mismo y un final feliz indican humor suave."
+     },
+     "correcto": {
+      "en": "'I am not a hero' is self-mocking, and the odd recording that 'made me stop chopping onions' pleases him.",
+      "es": "«I am not a hero» es una autoironía, y la extraña grabación que «made me stop chopping onions» le encanta."
+     },
+     "porOpcion": [
+      {
+       "en": "He says calmly 'I still use the service'; there is no anger.",
+       "es": "Dice con calma «I still use the service»; no hay enfado."
+      },
+      {
+       "en": "He says 'I am not a hero' and only sets aside one evening a week, so he is not proud.",
+       "es": "Dice «I am not a hero» y solo reserva una tarde a la semana, así que no está orgulloso."
+      },
+      {
+       "en": "He turned the recommendations on again 'mostly out of curiosity'; he shows no sadness.",
+       "es": "Volvió a activar las recomendaciones «mostly out of curiosity»; no muestra tristeza."
+      },
+      null
+     ]
+    },
+    "explicacion": "Tone comes from small phrases: a joke at one's own expense and a happy ending point to gentle humour. 'I am not a hero' is self-mocking, and the odd recording that 'made me stop chopping onions' pleases him."
+   }
+  ],
+  "examen": "c1",
+  "nombreParte": "Long text",
+  "minutos": 15,
+  "examenNumero": 19,
+  "id": "g-c1-reading-5-x19"
+ },
+ {
+  "destreza": "reading-use",
+  "parte": 6,
+  "titulo": "Does the machine know best?",
+  "instrucciones": "Read the four texts, in which four writers give their views on recommendation systems. For questions 1–4, choose from the writers A–D. The writers may be chosen more than once.",
+  "secciones": [
+   {
+    "letra": "A",
+    "titulo": "Rosalind Bakshi, bookshop owner",
+    "texto": "Customers often tell me that the website 'knows them'. I believe it. That is the trouble. A system that studies what you bought can only offer more of the same, wrapped in a friendly message. When someone comes in and asks for 'something like the last thing I loved', I ask why they loved it, and the answer usually leads somewhere the website would never go: a poet, a translated novel, a book with an ugly cover. This takes five minutes, and five minutes is the whole point. I do not think the companies are wicked; the software simply has no interest in surprise, because surprise is risky and people who are surprised sometimes leave. Readers cannot fix this by changing a setting. They need to talk to someone who has read something they have not."
+   },
+   {
+    "letra": "B",
+    "titulo": "Gareth Lund, software developer",
+    "texto": "I build these systems for a living, and I am tired of being told that they trap people. Nothing in my code forbids a listener from trying something new; it just notices what they do. Last year we added a button called 'Surprise me'. Fewer than three per cent of users pressed it, and most of those pressed it only once. The systems are a mirror, and people do not always like what they see. I would rather give people the controls than decide for them what they should enjoy, which seems to me a much more arrogant way to behave. If a service started pushing unfamiliar material on everybody for their own good, there would be an outcry, and, honestly, I would sympathise with the customers."
+   },
+   {
+    "letra": "C",
+    "titulo": "Benedikt Rojas, media lecturer",
+    "texto": "My students rarely argue about films any more. When I was their age, a whole town watched the same three channels, and on Monday morning everyone had an opinion about last night's programme. That was not freedom, I admit, but it gave us something to disagree about. Today each of my students lives in a private cinema, arranged for one person, and I find that more worrying than any single person's narrow taste. A person with a narrow taste can still be curious; what disappears is the common ground. I do not blame the engineers, who are doing what they were asked to do, and I do not think clever settings will repair it. Only a decision to read, watch and listen to some things together can do that."
+   },
+   {
+    "letra": "D",
+    "titulo": "Lena Gbadamosi, retired nurse",
+    "texto": "I am seventy-one, and the recommendations on my tablet have been a gift. After years of night shifts I have little energy for browsing, and a list of suggestions that fits my mood is a kindness. I have found Icelandic crime dramas, a Brazilian cooking show and three cheerful documentaries about bees, all because the machine noticed what I enjoyed. People say it keeps us in a bubble. Frankly, my bubble was far smaller before: I read the same author for twenty years and thought that was loyalty. Taste has always been lazy; the machine just makes the laziness visible. My granddaughter, who recommends things to me over Sunday lunch, is better at stretching me than any software, but I would not want to lose either."
+   }
+  ],
+  "opcionesComunes": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "items": [
+   {
+    "n": 1,
+    "tipo": "emparejar",
+    "pregunta": "Which writer shares writer A's opinion that personal advice from another person is better than software at leading people to new things?",
+    "correcta": 3,
+    "explica": {
+     "error": {
+      "en": "Students may choose C because he talks about doing things together, but Benedikt never says that advice from a person works better than software.",
+      "es": "Se puede elegir C porque habla de hacer cosas juntos, pero Benedikt nunca dice que el consejo de una persona sea mejor que el software."
+     },
+     "regla": {
+      "en": "Look for a writer who names a real person giving suggestions and compares that person with the machine.",
+      "es": "Busca al autor que nombra a una persona real que da sugerencias y la compara con la máquina."
+     },
+     "correcto": {
+      "en": "Writer D says her granddaughter 'is better at stretching me than any software'.",
+      "es": "La autora D dice que su nieta «is better at stretching me than any software»."
+     }
+    },
+    "explicacion": "Look for a writer who names a real person giving suggestions and compares that person with the machine. Writer D says her granddaughter 'is better at stretching me than any software'."
+   },
+   {
+    "n": 2,
+    "tipo": "emparejar",
+    "pregunta": "Which writer believes that the commercial interests of the companies discourage surprising suggestions?",
+    "correcta": 0,
+    "explica": {
+     "error": {
+      "en": "Students may choose B because of the 'Surprise me' button, but Gareth says nothing about the companies' business reasons.",
+      "es": "Se puede elegir B por el botón «Surprise me», pero Gareth no dice nada de los motivos comerciales de las empresas."
+     },
+     "regla": {
+      "en": "The reason must be about business risk, not about what users do or want.",
+      "es": "La razón debe ser un riesgo comercial, no lo que hacen o quieren los usuarios."
+     },
+     "correcto": {
+      "en": "Writer A says 'surprise is risky and people who are surprised sometimes leave'.",
+      "es": "La autora A dice que «surprise is risky and people who are surprised sometimes leave»."
+     }
+    },
+    "explicacion": "The reason must be about business risk, not about what users do or want. Writer A says 'surprise is risky and people who are surprised sometimes leave'."
+   },
+   {
+    "n": 3,
+    "tipo": "emparejar",
+    "pregunta": "Which writer is more worried about the effect on society than about the tastes of individual people?",
+    "correcta": 2,
+    "explica": {
+     "error": {
+      "en": "Students may choose A because she worries about narrow reading, but her examples are about individual customers, not society.",
+      "es": "Se puede elegir A porque le preocupa la lectura estrecha, pero sus ejemplos son clientes individuales, no la sociedad."
+     },
+     "regla": {
+      "en": "Look for words about a group or shared life, such as 'common ground', not about one person's habits.",
+      "es": "Busca palabras sobre un grupo o la vida compartida, como «common ground», y no sobre los hábitos de una persona."
+     },
+     "correcto": {
+      "en": "Writer C finds the loss 'more worrying than any single person's narrow taste' and says 'what disappears is the common ground'.",
+      "es": "El autor C lo encuentra «more worrying than any single person's narrow taste» y dice «what disappears is the common ground»."
+     }
+    },
+    "explicacion": "Look for words about a group or shared life, such as 'common ground', not about one person's habits. Writer C finds the loss 'more worrying than any single person's narrow taste' and says 'what disappears is the common ground'."
+   },
+   {
+    "n": 4,
+    "tipo": "emparejar",
+    "pregunta": "Which writer thinks that the decision about how varied recommendations are should be left to the users?",
+    "correcta": 1,
+    "explica": {
+     "error": {
+      "en": "Students may choose A because she mentions settings, but she says readers 'cannot fix this by changing a setting'.",
+      "es": "Se puede elegir A porque menciona los ajustes, pero dice que los lectores «cannot fix this by changing a setting»."
+     },
+     "regla": {
+      "en": "The writer must favour giving people control, not just describe how they behave.",
+      "es": "El autor debe defender dar el control a la gente, no solo describir cómo se comporta."
+     },
+     "correcto": {
+      "en": "Writer B says 'I would rather give people the controls than decide for them what they should enjoy'.",
+      "es": "El autor B dice «I would rather give people the controls than decide for them what they should enjoy»."
+     }
+    },
+    "explicacion": "The writer must favour giving people control, not just describe how they behave. Writer B says 'I would rather give people the controls than decide for them what they should enjoy'."
+   }
+  ],
+  "examen": "c1",
+  "nombreParte": "Cross-text matching",
+  "minutos": 12,
+  "examenNumero": 19,
+  "id": "g-c1-reading-6-x19"
+ },
+ {
+  "destreza": "reading-use",
+  "parte": 7,
+  "titulo": "Beans on Toast and Burrata",
+  "instrucciones": "You are going to read an article in which six paragraphs have been removed. Choose from the paragraphs A–G the one which fits each gap (1–6). There is one extra paragraph which you do not need to use.",
+  "texto": "When I was nine, my parents took me to a proper restaurant for the first time. It was not a café or a carvery but a place with cloth napkins and a waiter who called my father “sir”. My father, a bus driver, spent the entire evening sitting rigidly upright, as though the furniture might report him to somebody. I remember almost nothing about the food. I remember the napkins, and his silence, far more clearly.\n\n{{1}}\n\nThose regulations have always concerned more than flavour. Sociologists have long argued that good taste is acquired early, at home, and afterwards worn like a uniform. A child who grows up with olives and sourdough on the table learns to enjoy them effortlessly; one raised on fish fingers learns that such things are “not for people like us”.\n\n{{2}}\n\nYet fashion has lately turned in the opposite direction. Prosperous diners now queue for a bowl of plain soup or a plate of beans, dishes that earlier generations ate because they had no alternative.\n\n{{3}}\n\nI am not suggesting that the pleasure is fraudulent. I have eaten that soup, and it was marvellous. But I notice that my enjoyment arrives wrapped in a feeling of belonging to the sort of person who enjoys it.\n\n{{4}}\n\nThat test was generous, and I have come to think it was also fairer. It asks of a meal only that it should nourish and please, and it demands nothing of the person eating it.\n\n{{5}}\n\nThe secret, I suspect, is to separate quality from performance. A well-made loaf is better than a poor one for everybody, whatever their income. What is unjust is the expectation that we should also know the correct way of discussing it.\n\n{{6}}",
+  "opcionesComunes": [
+   "What they are buying, of course, is not poverty but the story. A hill farmer’s wife has no choice about eating soup; a banker who orders identical soup at triple the price is making a statement about how relaxed and cultivated he is.",
+   "Fairer, but not flawless. If we abandon the idea of good food altogether, we lose the reason to respect the farmer, the cook and everything that ends up on the plate. Standards matter, and some craftsmanship really is better than none.",
+   "It took me twenty years to understand that silence. He was not displeased with the food; he was terrified of choosing wrongly. Eating well, it turned out, involved unwritten regulations, and he suspected, quite correctly, that everybody else had been taught them in childhood.",
+   "Critics are not blameless either. Cormac Sheridan, who reviews restaurants for a weekly magazine, admits that he once praised a dish mainly because the chef had trained abroad. “I wanted the meal to deserve its price,” he says.",
+   "My grandmother would have found all this bewildering. She cooked for forty factory workers daily, and she assessed a meal by one criterion only: whether people returned for a second helping. Whether the potatoes had a name never crossed her mind.",
+   "Restaurants understand this perfectly, and they price accordingly. On numerous menus, cheese on toast has become “aged farmhouse cheddar on sourdough”, and the additional adjectives, rather than the cheese, explain most of the additional cost.",
+   "My father, for the record, eventually found his own way through. These days he eats out on his birthday, orders whatever he fancies and, when the waiter offers the wine list, requests the second cheapest and says he likes it. He sits back comfortably, and nobody reports him to anybody."
+  ],
+  "items": [
+   {
+    "n": 1,
+    "tipo": "emparejar",
+    "pregunta": "Gap 1",
+    "correcta": 2,
+    "explica": {
+     "error": {
+      "en": "Choosing F because it also deals with restaurants. But F begins “Restaurants understand this perfectly” and says nothing about the father’s silence, which the gap must explain.",
+      "es": "Elegir F porque también trata de restaurantes. Pero F empieza «Restaurants understand this perfectly» y no dice nada del silencio del padre, que es lo que el hueco debe explicar."
+     },
+     "regla": {
+      "en": "A missing paragraph must answer the end of the paragraph before it and prepare the start of the one after it. Look for repeated ideas such as “silence” and “regulations”.",
+      "es": "Un párrafo que falta debe responder al final del anterior y preparar el inicio del siguiente. Busca ideas repetidas como «silence» y «regulations»."
+     },
+     "correcto": {
+      "en": "C: “It took me twenty years to understand that silence” follows “his silence”, and “unwritten regulations” leads to “Those regulations”.",
+      "es": "C: «It took me twenty years to understand that silence» continúa «his silence», y «unwritten regulations» enlaza con «Those regulations»."
+     }
+    },
+    "explicacion": "A missing paragraph must answer the end of the paragraph before it and prepare the start of the one after it. Look for repeated ideas such as “silence” and “regulations”. C: “It took me twenty years to understand that silence” follows “his silence”, and “unwritten regulations” leads to “Those regulations”."
+   },
+   {
+    "n": 2,
+    "tipo": "emparejar",
+    "pregunta": "Gap 2",
+    "correcta": 5,
+    "explica": {
+     "error": {
+      "en": "Choosing A because it is about expensive food. But A starts “What they are buying” and needs a group of buyers, such as diners, named just before it.",
+      "es": "Elegir A porque trata de comida cara. Pero A empieza «What they are buying» y necesita antes un grupo de compradores, como los comensales."
+     },
+     "regla": {
+      "en": "Words like “this” and “they” point back to something already said. Check that the thing they point to is really in the paragraph before.",
+      "es": "Palabras como «this» y «they» remiten a algo ya dicho. Comprueba que lo que señalan está de verdad en el párrafo anterior."
+     },
+     "correcto": {
+      "en": "F: “Restaurants understand this perfectly” refers to taste learnt early, and the higher prices lead to “Yet fashion has lately turned in the opposite direction”.",
+      "es": "F: «Restaurants understand this perfectly» remite a que el gusto se aprende pronto, y los precios más altos llevan a «Yet fashion has lately turned in the opposite direction»."
+     }
+    },
+    "explicacion": "Words like “this” and “they” point back to something already said. Check that the thing they point to is really in the paragraph before. F: “Restaurants understand this perfectly” refers to taste learnt early, and the higher prices lead to “Yet fashion has lately turned in the opposite direction”."
+   },
+   {
+    "n": 3,
+    "tipo": "emparejar",
+    "pregunta": "Gap 3",
+    "correcta": 0,
+    "explica": {
+     "error": {
+      "en": "Choosing D because critics also judge food by status. But then “the pleasure” in the next paragraph would have no link to the diners queuing for soup.",
+      "es": "Elegir D porque los críticos también juzgan la comida por su estatus. Pero entonces «the pleasure» del párrafo siguiente no enlazaría con los comensales que hacen cola por la sopa."
+     },
+     "regla": {
+      "en": "A pronoun like “they” needs a clear group before it, and a repeated noun such as “soup” confirms the link.",
+      "es": "Un pronombre como «they» necesita un grupo claro delante, y un sustantivo repetido como «soup» confirma el enlace."
+     },
+     "correcto": {
+      "en": "A: “What they are buying” refers to the “Prosperous diners” who “queue for a bowl of plain soup”, and “the story” leads to “I am not suggesting that the pleasure is fraudulent”.",
+      "es": "A: «What they are buying» remite a los «Prosperous diners» que «queue for a bowl of plain soup», y «the story» lleva a «I am not suggesting that the pleasure is fraudulent»."
+     }
+    },
+    "explicacion": "A pronoun like “they” needs a clear group before it, and a repeated noun such as “soup” confirms the link. A: “What they are buying” refers to the “Prosperous diners” who “queue for a bowl of plain soup”, and “the story” leads to “I am not suggesting that the pleasure is fraudulent”."
+   },
+   {
+    "n": 4,
+    "tipo": "emparejar",
+    "pregunta": "Gap 4",
+    "correcta": 4,
+    "explica": {
+     "error": {
+      "en": "Choosing D because it continues the criticism of people who judge food by status. But the next paragraph starts “That test”, so a test must be described in the gap.",
+      "es": "Elegir D porque continúa la crítica a quienes juzgan la comida por su estatus. Pero el párrafo siguiente empieza «That test», así que en el hueco debe describirse una prueba."
+     },
+     "regla": {
+      "en": "A phrase such as “That test” needs a clear antecedent in the paragraph before it. Look for the exact noun.",
+      "es": "Una expresión como «That test» necesita un antecedente claro en el párrafo anterior. Busca el sustantivo exacto."
+     },
+     "correcto": {
+      "en": "E: “she assessed a meal by one criterion only: whether people returned for a second helping” is the test that “That test was generous” refers to.",
+      "es": "E: «she assessed a meal by one criterion only: whether people returned for a second helping» es la prueba a la que se refiere «That test was generous»."
+     }
+    },
+    "explicacion": "A phrase such as “That test” needs a clear antecedent in the paragraph before it. Look for the exact noun. E: “she assessed a meal by one criterion only: whether people returned for a second helping” is the test that “That test was generous” refers to."
+   },
+   {
+    "n": 5,
+    "tipo": "emparejar",
+    "pregunta": "Gap 5",
+    "correcta": 1,
+    "explica": {
+     "error": {
+      "en": "Choosing G because it is about the father. But G closes the whole story and could not lead into “The secret, I suspect, is to separate quality from performance”.",
+      "es": "Elegir G porque trata del padre. Pero G cierra toda la historia y no podría llevar a «The secret, I suspect, is to separate quality from performance»."
+     },
+     "regla": {
+      "en": "Watch for contrast words at the start of a paragraph. “Fairer, but…” answers a claim of fairness and adds a limit.",
+      "es": "Fíjate en las palabras de contraste al inicio de un párrafo. «Fairer, but…» responde a una afirmación de justicia y añade un límite."
+     },
+     "correcto": {
+      "en": "B: “Fairer, but not flawless” echoes “also fairer”, and the call for “Standards” prepares the search for “the secret”.",
+      "es": "B: «Fairer, but not flawless» hace eco de «also fairer», y la defensa de «Standards» prepara la búsqueda de «the secret»."
+     }
+    },
+    "explicacion": "Watch for contrast words at the start of a paragraph. “Fairer, but…” answers a claim of fairness and adds a limit. B: “Fairer, but not flawless” echoes “also fairer”, and the call for “Standards” prepares the search for “the secret”."
+   },
+   {
+    "n": 6,
+    "tipo": "emparejar",
+    "pregunta": "Gap 6",
+    "correcta": 6,
+    "explica": {
+     "error": {
+      "en": "Choosing D because it names a person and gives a quotation. But D is about critics and would not close the story begun with the father at the restaurant.",
+      "es": "Elegir D porque nombra a una persona y da una cita. Pero D trata de los críticos y no cerraría la historia que empezó con el padre en el restaurante."
+     },
+     "regla": {
+      "en": "The last paragraph of an article often returns to its opening image. Look for echoes of the first paragraph.",
+      "es": "El último párrafo de un artículo suele volver a la imagen inicial. Busca ecos del primer párrafo."
+     },
+     "correcto": {
+      "en": "G: “nobody reports him to anybody” answers the opening, where the furniture “might report him to somebody”.",
+      "es": "G: «nobody reports him to anybody» responde al inicio, donde el mobiliario «might report him to somebody»."
+     }
+    },
+    "explicacion": "The last paragraph of an article often returns to its opening image. Look for echoes of the first paragraph. G: “nobody reports him to anybody” answers the opening, where the furniture “might report him to somebody”."
+   }
+  ],
+  "examen": "c1",
+  "nombreParte": "Gapped text",
+  "minutos": 15,
+  "examenNumero": 19,
+  "id": "g-c1-reading-7-x19"
+ },
+ {
+  "destreza": "reading-use",
+  "parte": 8,
+  "titulo": "Who decides what good food is?",
+  "instrucciones": "You are going to read six short texts in which people talk about food and class. For questions 1–10, choose from the people A–F. The people may be chosen more than once.",
+  "secciones": [
+   {
+    "letra": "A",
+    "titulo": "Celeste Marlow, school cook",
+    "texto": "I cook lunch for three hundred children, and the first thing I learnt is that nobody is born hating spinach. Children come to like a food after tasting it ten or twelve times, so we put a small spoonful on every plate and say nothing. What surprised me was the reaction of the adults. Several colleagues were sure that pupils from poorer homes would only eat chips and pizza, so why bother? Within a term, those same pupils were asking for lentil stew. We had simply expected too little of them."
+   },
+   {
+    "letra": "B",
+    "titulo": "Hamid Sorensen, restaurant owner",
+    "texto": "People assume that a dish costing thirty pounds must be mostly show. I do not think that is fair. The price covers the cook’s wages, the rent, and a farmer who is paid properly, and none of that is cheap. I will admit, however, that I was stung when a customer called my menu snobbish. I read it again and saw that she had a point: words like “jus” and “emulsion” were keeping people out. We rewrote it in plain English, and the dining room filled up."
+   },
+   {
+    "letra": "C",
+    "titulo": "Mercy Chikwanha, student",
+    "texto": "My mother sold fish and spices from a market stall, and the smell followed her home, and then followed me to school in a plastic lunchbox. By fourteen I was throwing her cooking in a bin behind the bike sheds rather than risk another comment from the other girls. At university I cooked it for friends as a joke, and they asked for the recipe. Now I run a supper club, and strangers pay to eat what I once hid. I have not forgiven myself for those lunches, but I cook the dishes with real pride."
+   },
+   {
+    "letra": "D",
+    "titulo": "Simon Cartwright, food historian",
+    "texto": "Ask what good food is and you will get a different answer every century. Sugar, pepper and even white bread were once the marks of a rich table; today they are the cheapest things in the shop. Meanwhile, the dishes that poor families lived on, such as stews, offal and dried beans, now appear on the menus of the best-known restaurants. The pattern is always the same. When a food becomes easy to buy, the wealthy move on, and the label “good” moves with them."
+   },
+   {
+    "letra": "E",
+    "titulo": "Carlota Hidalgo, supermarket buyer",
+    "texto": "Last spring we put two boxes of tomatoes side by side. They came from the same grower, but one box said “heritage” on the lid. We charged a third more for it, and it sold out by Friday. Shoppers say they care about taste, yet most of them respond to a story and a nice-looking label. I do not think we are cheating anyone, exactly, and the tomatoes are perfectly good. Still, it makes me wonder how much of what people call taste is simply what they have been told to expect."
+   },
+   {
+    "letra": "F",
+    "titulo": "Mateo Hartley, food blogger",
+    "texto": "I eat in a motorway café on Monday and a restaurant with three waiters on Saturday, and I have stopped believing that the bill tells me anything. The best meal of my year cost four pounds and was cooked by a man who tasted every pot before serving it. What I look for is care. I do get annoyed, though, by writers who say that anyone can eat well by cooking from scratch. A nurse working night shifts with two children does not have the hours, and telling her otherwise is just another way of looking down on her."
+   }
+  ],
+  "opcionesComunes": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E",
+   "F"
+  ],
+  "items": [
+   {
+    "n": 1,
+    "tipo": "emparejar",
+    "pregunta": "Which person was once so embarrassed by a family food that they secretly got rid of it?",
+    "correcta": 2,
+    "explica": {
+     "error": {
+      "en": "Choosing A because it also talks about children’s lunches. But Celeste never hides any food; she only serves it.",
+      "es": "Elegir A porque también habla de comidas de niños. Pero Celeste no esconde ninguna comida; solo la sirve."
+     },
+     "regla": {
+      "en": "Match the action, not just the topic: look for someone who did something in secret with their own food.",
+      "es": "Relaciona la acción, no solo el tema: busca a alguien que hizo algo a escondidas con su propia comida."
+     },
+     "correcto": {
+      "en": "The answer is C: “I was throwing her cooking in a bin behind the bike sheds rather than risk another comment”.",
+      "es": "La respuesta es C: «I was throwing her cooking in a bin behind the bike sheds rather than risk another comment» (tiraba la comida de su madre a un contenedor)."
+     }
+    },
+    "explicacion": "Match the action, not just the topic: look for someone who did something in secret with their own food. The answer is C: “I was throwing her cooking in a bin behind the bike sheds rather than risk another comment”."
+   },
+   {
+    "n": 2,
+    "tipo": "emparejar",
+    "pregunta": "Which person has seen shoppers pay more for a name that changes nothing about the product?",
+    "correcta": 4,
+    "explica": {
+     "error": {
+      "en": "Choosing B because it is also about what people pay. But Hamid talks about the costs behind a dish, not about a label.",
+      "es": "Elegir B porque también habla de lo que paga la gente. Pero Hamid habla de los costes de un plato, no de una etiqueta."
+     },
+     "regla": {
+      "en": "Look for the same situation in other words: “a name that changes nothing” is a label on an identical product.",
+      "es": "Busca la misma situación con otras palabras: «a name that changes nothing» es una etiqueta en un producto idéntico."
+     },
+     "correcto": {
+      "en": "The answer is E: both boxes “came from the same grower”, but “heritage” on the lid meant “We charged a third more for it”.",
+      "es": "La respuesta es E: las dos cajas «came from the same grower», pero «heritage» en la tapa supuso «We charged a third more for it»."
+     }
+    },
+    "explicacion": "Look for the same situation in other words: “a name that changes nothing” is a label on an identical product. The answer is E: both boxes “came from the same grower”, but “heritage” on the lid meant “We charged a third more for it”."
+   },
+   {
+    "n": 3,
+    "tipo": "emparejar",
+    "pregunta": "Which person says that a liking for a food can grow through repeated tasting?",
+    "correcta": 0,
+    "explica": {
+     "error": {
+      "en": "Choosing C because Mercy’s friends liked her cooking once they tried it. But that happened once, not through repetition.",
+      "es": "Elegir C porque a los amigos de Mercy les gustó su cocina al probarla. Pero pasó una vez, no por repetición."
+     },
+     "regla": {
+      "en": "“Repeated tasting” paraphrases a number of tries, so look for numbers or words about frequency.",
+      "es": "«Repeated tasting» parafrasea un número de pruebas, así que busca números o palabras de frecuencia."
+     },
+     "correcto": {
+      "en": "The answer is A: “Children come to like a food after tasting it ten or twelve times”.",
+      "es": "La respuesta es A: «Children come to like a food after tasting it ten or twelve times» (a los niños les acaba gustando un alimento tras probarlo diez o doce veces)."
+     }
+    },
+    "explicacion": "“Repeated tasting” paraphrases a number of tries, so look for numbers or words about frequency. The answer is A: “Children come to like a food after tasting it ten or twelve times”."
+   },
+   {
+    "n": 4,
+    "tipo": "emparejar",
+    "pregunta": "Which person accepts that a criticism of their own business was justified?",
+    "correcta": 1,
+    "explica": {
+     "error": {
+      "en": "Choosing E because Carlota also feels uneasy. But she only wonders about shoppers; nobody has criticised her.",
+      "es": "Elegir E porque Carlota también se siente incómoda. Pero solo se pregunta cosas sobre los clientes; nadie la ha criticado."
+     },
+     "regla": {
+      "en": "“Accepts a criticism was justified” often appears as someone saying the other person “had a point”.",
+      "es": "«Accepts a criticism was justified» suele aparecer como alguien que reconoce que la otra persona «had a point»."
+     },
+     "correcto": {
+      "en": "The answer is B: a customer called the menu snobbish and Hamid says “I read it again and saw that she had a point”.",
+      "es": "La respuesta es B: una clienta llamó pretenciosa a la carta y Hamid dice «I read it again and saw that she had a point» (volví a leerla y vi que tenía razón)."
+     }
+    },
+    "explicacion": "“Accepts a criticism was justified” often appears as someone saying the other person “had a point”. The answer is B: a customer called the menu snobbish and Hamid says “I read it again and saw that she had a point”."
+   },
+   {
+    "n": 5,
+    "tipo": "emparejar",
+    "pregunta": "Which person points out that foods once seen as luxuries are now among the least expensive?",
+    "correcta": 3,
+    "explica": {
+     "error": {
+      "en": "Choosing B because it talks about expensive dishes. But Hamid defends prices today; he does not compare past and present.",
+      "es": "Elegir B porque habla de platos caros. Pero Hamid defiende los precios de hoy; no compara pasado y presente."
+     },
+     "regla": {
+      "en": "“Once … now” in the question points to a change over time, so look for a text that compares periods.",
+      "es": "«Once … now» en la pregunta indica un cambio con el tiempo, así que busca un texto que compare épocas."
+     },
+     "correcto": {
+      "en": "The answer is D: “Sugar, pepper and even white bread were once the marks of a rich table; today they are the cheapest things in the shop”.",
+      "es": "La respuesta es D: «Sugar, pepper and even white bread were once the marks of a rich table; today they are the cheapest things in the shop» (antes eran señal de mesa rica; hoy son lo más barato)."
+     }
+    },
+    "explicacion": "“Once … now” in the question points to a change over time, so look for a text that compares periods. The answer is D: “Sugar, pepper and even white bread were once the marks of a rich table; today they are the cheapest things in the shop”."
+   },
+   {
+    "n": 6,
+    "tipo": "emparejar",
+    "pregunta": "Which person objects to advice that ignores how little time some people have?",
+    "correcta": 5,
+    "explica": {
+     "error": {
+      "en": "Choosing A because Celeste also mentions poorer families. But she talks about what children will eat, not about time.",
+      "es": "Elegir A porque Celeste también menciona familias con menos recursos. Pero habla de lo que comen los niños, no del tiempo."
+     },
+     "regla": {
+      "en": "“Ignores how little time” is a paraphrase of someone who “does not have the hours”.",
+      "es": "«Ignores how little time» parafrasea a alguien que «does not have the hours» (no tiene horas)."
+     },
+     "correcto": {
+      "en": "The answer is F: Mateo is annoyed by writers who say anyone can cook from scratch, because a night-shift nurse “does not have the hours”.",
+      "es": "La respuesta es F: a Mateo le molestan quienes dicen que cualquiera puede cocinar desde cero, porque una enfermera de turno de noche «does not have the hours»."
+     }
+    },
+    "explicacion": "“Ignores how little time” is a paraphrase of someone who “does not have the hours”. The answer is F: Mateo is annoyed by writers who say anyone can cook from scratch, because a night-shift nurse “does not have the hours”."
+   },
+   {
+    "n": 7,
+    "tipo": "emparejar",
+    "pregunta": "Which person discovered that colleagues had wrongly doubted what children from poorer homes would eat?",
+    "correcta": 0,
+    "explica": {
+     "error": {
+      "en": "Choosing F because Mateo also defends a woman with little money. But his example is about lack of time, not about what people will eat.",
+      "es": "Elegir F porque Mateo también defiende a una mujer con pocos recursos. Pero su ejemplo trata de la falta de tiempo, no de lo que la gente comerá."
+     },
+     "regla": {
+      "en": "Look for a doubt that turned out to be wrong: an expectation first, then a result that contradicts it.",
+      "es": "Busca una duda que resultó equivocada: primero una expectativa y luego un resultado que la contradice."
+     },
+     "correcto": {
+      "en": "The answer is A: colleagues were sure the pupils “would only eat chips and pizza”, but “those same pupils were asking for lentil stew”.",
+      "es": "La respuesta es A: los compañeros estaban seguros de que los alumnos «would only eat chips and pizza», pero «those same pupils were asking for lentil stew»."
+     }
+    },
+    "explicacion": "Look for a doubt that turned out to be wrong: an expectation first, then a result that contradicts it. The answer is A: colleagues were sure the pupils “would only eat chips and pizza”, but “those same pupils were asking for lentil stew”."
+   },
+   {
+    "n": 8,
+    "tipo": "emparejar",
+    "pregunta": "Which person defends high prices by listing what they pay for?",
+    "correcta": 1,
+    "explica": {
+     "error": {
+      "en": "Choosing F because Mateo also talks about bills. But he says the bill tells him nothing, rather than defending it.",
+      "es": "Elegir F porque Mateo también habla de cuentas. Pero dice que la cuenta no le dice nada, no la defiende."
+     },
+     "regla": {
+      "en": "A defence of prices names the costs behind them, such as wages, rent or suppliers.",
+      "es": "Una defensa de los precios nombra los costes que hay detrás, como sueldos, alquiler o proveedores."
+     },
+     "correcto": {
+      "en": "The answer is B: “The price covers the cook’s wages, the rent, and a farmer who is paid properly”.",
+      "es": "La respuesta es B: «The price covers the cook’s wages, the rent, and a farmer who is paid properly» (el precio cubre el sueldo del cocinero, el alquiler y a un agricultor bien pagado)."
+     }
+    },
+    "explicacion": "A defence of prices names the costs behind them, such as wages, rent or suppliers. The answer is B: “The price covers the cook’s wages, the rent, and a farmer who is paid properly”."
+   },
+   {
+    "n": 9,
+    "tipo": "emparejar",
+    "pregunta": "Which person suspects that people’s taste may largely come from what they have been led to expect?",
+    "correcta": 4,
+    "explica": {
+     "error": {
+      "en": "Choosing D because Simon also says ideas of good food change. But he links this to cost and wealth, not to what people are told.",
+      "es": "Elegir D porque Simon también dice que las ideas sobre la buena comida cambian. Pero lo une al coste y a la riqueza, no a lo que se les dice a las personas."
+     },
+     "regla": {
+      "en": "“Suspects” matches a doubtful tone, such as “it makes me wonder”, not a firm statement.",
+      "es": "«Suspects» corresponde a un tono de duda, como «it makes me wonder», no a una afirmación firme."
+     },
+     "correcto": {
+      "en": "The answer is E: “it makes me wonder how much of what people call taste is simply what they have been told to expect”.",
+      "es": "La respuesta es E: «it makes me wonder how much of what people call taste is simply what they have been told to expect» (me hace dudar de cuánto de lo que llaman gusto es lo que les han dicho que esperen)."
+     }
+    },
+    "explicacion": "“Suspects” matches a doubtful tone, such as “it makes me wonder”, not a firm statement. The answer is E: “it makes me wonder how much of what people call taste is simply what they have been told to expect”."
+   },
+   {
+    "n": 10,
+    "tipo": "emparejar",
+    "pregunta": "Which person no longer treats the cost of a meal as a sign of its quality?",
+    "correcta": 5,
+    "explica": {
+     "error": {
+      "en": "Choosing B because Hamid also discusses what a dish costs. But he argues that a high price is fair, not that price means nothing.",
+      "es": "Elegir B porque Hamid también habla de lo que cuesta un plato. Pero defiende que un precio alto es justo, no que el precio no signifique nada."
+     },
+     "regla": {
+      "en": "“Cost of a meal” is “the bill”; “no longer” matches “I have stopped believing”.",
+      "es": "«Cost of a meal» es «the bill»; «no longer» corresponde a «I have stopped believing»."
+     },
+     "correcto": {
+      "en": "The answer is F: “I have stopped believing that the bill tells me anything”, and his best meal “cost four pounds”.",
+      "es": "La respuesta es F: «I have stopped believing that the bill tells me anything» (he dejado de creer que la cuenta me diga algo), y su mejor comida «cost four pounds»."
+     }
+    },
+    "explicacion": "“Cost of a meal” is “the bill”; “no longer” matches “I have stopped believing”. The answer is F: “I have stopped believing that the bill tells me anything”, and his best meal “cost four pounds”."
+   }
+  ],
+  "examen": "c1",
+  "nombreParte": "Multiple matching",
+  "minutos": 12,
+  "examenNumero": 19,
+  "id": "g-c1-reading-8-x19"
+ },
+ {
+  "destreza": "writing",
+  "parte": 1,
+  "titulo": "Essay",
+  "instrucciones": "Write an essay of 220–260 words. Use the three points and the opinions as a starting point, but you may use your own ideas.",
+  "items": [
+   {
+    "n": 1,
+    "tipo": "redaccion",
+    "tipoTexto": "essay",
+    "enunciado": "Your class has been discussing why scientists put so much effort into studying glaciers and the information locked inside them. Your teacher has asked you to write an essay for the school magazine.\n\nWrite an essay discussing TWO of the following points. You should explain which point you think is more important, giving reasons for your opinion.\n\n1. the value of old ice as a record of past climate\n2. the cost of expeditions to remote places\n3. the role of local communities in protecting glaciers\n\nOpinions from your classmates:\n\"Ice cores tell us more than any computer model.\"\n\"Money for polar trips would be better spent at home.\"\n\"Villagers who live below a glacier know it better than visiting experts.\"\n\nWrite your essay in 220–260 words.",
+    "minPalabras": 220,
+    "maxPalabras": 260,
+    "modelo": "Glaciers are often described as frozen libraries, and the comparison is fairer than it sounds. Every layer of snow that turns to ice preserves a little of the air, dust and chemistry of its year, so a deep core can be read like a book written over hundreds of thousands of years. In this essay I will discuss the value of that record and the role of local communities, and argue that the first matters more.\n\nScientists can only judge present warming if they know what normal looked like. Ice cores supply that baseline, showing how carbon dioxide and temperature moved together long before factories existed. Computer models are useful, but they must be tested against something real, and old ice is exactly that. Without it, predictions would rest on assumption rather than evidence, and arguments about the future would be much harder to settle.\n\nLocal communities, by contrast, offer a different kind of memory. People who live below a glacier notice when a stream runs dry or a path becomes dangerous, and their stories can warn researchers about changes the instruments have missed. Some villages even keep written records of floods. Nevertheless, this knowledge, however valuable, covers only a few generations and cannot explain why the changes are happening.\n\nOn balance, I believe the scientific record is more important, because it gives everyone a shared set of facts. Even so, the best results come when experts listen to residents, since each side remembers something the other cannot.",
+    "criterios": [
+     "Discusses exactly two of the three points and says which one is more important, with reasons",
+     "Has a clear introduction, separate paragraphs for each point and a conclusion",
+     "Uses a formal register with linkers such as 'by contrast', 'nevertheless' and 'on balance'",
+     "Refers to at least one of the classmates' opinions or answers it with an argument",
+     "Stays within 220–260 words with accurate grammar and varied vocabulary"
+    ]
+   }
+  ],
+  "examen": "c1",
+  "nombreParte": "Essay",
+  "minutos": 45,
+  "examenNumero": 19,
+  "id": "g-c1-writing-1-x19"
+ },
+ {
+  "destreza": "writing",
+  "parte": 2,
+  "titulo": "Choose one task",
+  "instrucciones": "Choose ONE of the following tasks. Write 220–260 words.",
+  "elegir": 1,
+  "items": [
+   {
+    "n": 1,
+    "tipo": "redaccion",
+    "tipoTexto": "email",
+    "enunciado": "Task 1\n\nYou recently visited a weekend exhibition called Ice Memory at a science centre in your area. The organiser, Dr Nilufar Dalgaard, has asked visitors for feedback. Write an email to her saying what impressed you, what disappointed you, and suggesting improvements for next year's exhibition.\n\nWrite your email in 220–260 words.",
+    "minPalabras": 220,
+    "maxPalabras": 260,
+    "modelo": "Dear Dr Dalgaard,\n\nI am writing to thank you for the Ice Memory exhibition, which I visited last Saturday with my younger brother, and to offer some feedback you asked visitors for.\n\nThe display I found most impressive was the room where visitors could handle small samples of old glacier ice and listen to the bubbles crackle as they melted. It made an abstract idea tangible, and my brother, who is usually bored by museums, talked about it all the way home. The timeline showing how the nearby glacier has shrunk since the 1930s was equally striking, mainly because it relied on local photographs rather than statistics.\n\nUnfortunately, there were a few drawbacks. The guided talks were scheduled so close together that the queues spilled into the main hall, and several people, myself included, missed the beginning. In addition, much of the text on the panels was printed in very small letters, which made it hard to read in such dim light.\n\nFor next year, I would suggest staggering the talks and adding a quiet corner where visitors could sit and watch the short films without being disturbed. That would make the visit calmer for families too. Larger print, or perhaps a free audio guide, would also be welcome, particularly for older visitors.\n\nOverall, the exhibition was thought-provoking, and I would gladly recommend it to friends. I hope these comments prove useful.\n\nYours sincerely,\nAlex Moreno",
+    "criterios": [
+     "Opens and closes in a polite, semi-formal way suited to a named reader",
+     "Says what impressed the writer, with concrete examples",
+     "Explains what disappointed the writer and why",
+     "Makes clear, realistic suggestions for next year",
+     "Stays within 220–260 words with accurate grammar and linkers"
+    ]
+   },
+   {
+    "n": 2,
+    "tipo": "redaccion",
+    "tipoTexto": "proposal",
+    "enunciado": "Task 2\n\nThe parish council of your village, chaired by Mr Tiberiu Ionescu, has received a small grant to help residents understand how the nearby glacier has changed. The council has asked young people for proposals.\n\nWrite a proposal describing a project, explaining why it would suit the village and how it could be carried out, and saying what it would cost in time or money.\n\nWrite your proposal in 220–260 words.",
+    "minPalabras": 220,
+    "maxPalabras": 260,
+    "modelo": "Proposal: The Village Ice Archive\n\nIntroduction\nThis proposal outlines a project that would collect and display the memories residents hold of the glacier above our village, using the council's grant. Its purpose is to turn scattered recollections into a lasting record that visitors and schoolchildren can enjoy.\n\nThe project\nOver the winter, a small team of young volunteers would interview older residents about how the ice has changed during their lifetimes, and ask to borrow family photographs showing the glacier from the village. Each interview would be recorded and, with permission, written up in a few paragraphs. In spring, the best stories and pictures would be displayed on weatherproof boards along the path leading to the viewpoint, so that walkers could compare the old views with the present one.\n\nWhy it would suit the village\nMany of those who remember the glacier at its largest are now elderly, and their knowledge is in danger of being lost. The boards would also encourage walkers to stay and spend time in the village, which should help local businesses.\n\nCosts and organisation\nThe main expense would be the boards, which I estimate at about two thousand euros, while recorders could be borrowed from the school. Volunteers would give roughly three hours a week, supervised by a teacher.\n\nConclusion\nI am convinced that the project would be inexpensive, worthwhile and enjoyable, and I would be glad to discuss the details at the next council meeting.",
+    "criterios": [
+     "Uses a proposal layout with a title and clear headings",
+     "Describes one specific project and how it would work",
+     "Explains why it suits the village, with reasons",
+     "Gives realistic costs in money and time",
+     "Uses a formal, persuasive tone within 220–260 words"
+    ]
+   },
+   {
+    "n": 3,
+    "tipo": "redaccion",
+    "tipoTexto": "review",
+    "enunciado": "Task 3\n\nYour school's online magazine is collecting reviews of nature documentaries. You have watched a film called The Patient Ice, which follows a team of researchers who spend a year beside a shrinking glacier.\n\nWrite a review for the magazine's readers. Say what the film is about, evaluate its strengths and weaknesses, and say whether you would recommend it.\n\nWrite your review in 220–260 words.",
+    "minPalabras": 220,
+    "maxPalabras": 260,
+    "modelo": "The Patient Ice: a film worth the wait\n\nThe Patient Ice follows a small team of researchers who spend a year beside a shrinking glacier, taking samples, measuring its edge and listening to the people who live downstream. It is not a loud film, yet it holds the attention in a way that many noisier documentaries fail to do.\n\nThe greatest strength is the photography. Long, silent shots of blue cracks and slow meltwater streams give the glacier a presence, almost a personality, and the sound of ice shifting at night is oddly haunting. I also admired the decision to let the scientists speak plainly. One of them describes a core sample as 'a letter from the past that nobody has opened', and that image stayed with me long after the credits.\n\nOn the other hand, the film is rather slow in its middle section, where several scenes of equipment being repaired add little. The narrator's voice, moreover, is so solemn that it occasionally turns a fascinating story into a lecture.\n\nEven so, these are minor flaws. The ending, in which the team returns the following summer and finds the edge has moved far further than predicted, is genuinely shocking, and it makes the film's quiet tone feel deliberate rather than dull.\n\nI would recommend the film to anyone who enjoys nature programmes, provided they are prepared to be patient. Those who want fast action should look elsewhere.",
+    "criterios": [
+     "Gives a short summary of what the film is about without retelling everything",
+     "Evaluates strengths and weaknesses with concrete details",
+     "Uses a lively, personal voice suited to a magazine review",
+     "Ends with a clear recommendation for a particular kind of viewer",
+     "Stays within 220–260 words with varied, accurate language"
+    ]
+   }
+  ],
+  "examen": "c1",
+  "nombreParte": "Choose one task",
+  "minutos": 45,
+  "examenNumero": 19,
+  "id": "g-c1-writing-2-x19"
+ },
+ {
+  "destreza": "listening",
+  "parte": 1,
+  "titulo": "Three extracts",
+  "instrucciones": "You will hear three different extracts. For questions 1–6, choose the answer (A, B or C) which fits best according to what you hear. There are two questions for each extract.",
+  "texto": "Extract One\nYou hear two friends talking about a place one of them visited at the weekend.\n\nExtract Two\nYou hear a radio interviewer talking to a photographer about a long-term project.\n\nExtract Three\nYou hear two students planning a presentation about a mountain village.",
+  "audio": {
+   "hablantes": [
+    {
+     "id": "Dario",
+     "descripcion": "Dario Nilsen, a young man",
+     "voz": "en-GB-RyanNeural"
+    },
+    {
+     "id": "Imogen",
+     "descripcion": "Imogen Dunmore, a young woman",
+     "voz": "en-GB-SoniaNeural"
+    },
+    {
+     "id": "Nadia",
+     "descripcion": "Nadia Tembo, a radio interviewer",
+     "voz": "en-GB-LibbyNeural"
+    },
+    {
+     "id": "Tobias",
+     "descripcion": "Tobias Idowu, a photographer",
+     "voz": "en-GB-ThomasNeural"
+    },
+    {
+     "id": "Tessa",
+     "descripcion": "Tessa Dostal, a student",
+     "voz": "en-GB-MaisieNeural"
+    },
+    {
+     "id": "Idris",
+     "descripcion": "Idris Naidoo, a student",
+     "voz": "en-IE-ConnorNeural"
+    }
+   ],
+   "guion": [
+    {
+     "quien": "Dario",
+     "texto": "I finally went to the ice-core store on the edge of town last weekend, and I'm still thinking about it. They keep long tubes of ice drilled from a glacier, in a freezer colder than anywhere I've ever stood."
+    },
+    {
+     "quien": "Imogen",
+     "texto": "Wasn't it just boring rows of frozen tubes? I can't see how that's more interesting than an ordinary museum."
+    },
+    {
+     "quien": "Dario",
+     "texto": "I expected that too, but the guide held one up to the light, and you could see thin dark lines. Each line was a summer, and one thick black band was ash from a volcano that erupted long before anyone wrote anything down."
+    },
+    {
+     "quien": "Imogen",
+     "texto": "So the ice is more like a diary than a block of water."
+    },
+    {
+     "quien": "Dario",
+     "texto": "Exactly, though the part that really got me was the air. Tiny bubbles trapped centuries ago are still sealed inside, and scientists can measure what the atmosphere was like back then."
+    },
+    {
+     "quien": "Imogen",
+     "texto": "I'd have been tempted to touch it."
+    },
+    {
+     "quien": "Dario",
+     "texto": "They gave us gloves, but only so we wouldn't spoil the samples. Apparently one fingerprint is enough to ruin a measurement."
+    },
+    {
+     "pausa": 4000
+    },
+    {
+     "quien": "Nadia",
+     "texto": "Tobias, your project means standing in the exact spots where photographers stood a century ago. How difficult is that?"
+    },
+    {
+     "quien": "Tobias",
+     "texto": "Finding the spots is the hard part, far more than the climbing. The old pictures rarely say where they were taken, so I spend days comparing rock shapes on the skyline with a faded print in my hand."
+    },
+    {
+     "quien": "Nadia",
+     "texto": "And when you find the spot, how does it feel?"
+    },
+    {
+     "quien": "Tobias",
+     "texto": "Disappointing, at first. I thought my pictures would shock people into caring, but visitors admired them like holiday views. Now I show the old and new images side by side, and that's when people go quiet."
+    },
+    {
+     "quien": "Nadia",
+     "texto": "So the comparison does the work."
+    },
+    {
+     "quien": "Tobias",
+     "texto": "Yes. One photograph of a retreating glacier is just a pretty scene, but two pictures a hundred years apart tell a story nobody can argue with. I used to think my job was to capture beauty, and now I think it's to keep a record."
+    },
+    {
+     "pausa": 4000
+    },
+    {
+     "quien": "Tessa",
+     "texto": "For the presentation, I'd like to use those parish records from the village below the glacier. The priest noted every year how far the ice had reached into the fields."
+    },
+    {
+     "quien": "Idris",
+     "texto": "I looked at them yesterday. Most entries are about harvests and weather, so I can't see how we'd build a whole talk out of them."
+    },
+    {
+     "quien": "Tessa",
+     "texto": "That's the point, though. In the 1700s the ice pushed forward for decades, and the entries get gloomier, with whole barns lost. Then the tone changes when the ice slowly pulls back."
+    },
+    {
+     "quien": "Idris",
+     "texto": "Fair enough. I suppose it's the human side that makes it interesting, rather than the dates."
+    },
+    {
+     "quien": "Tessa",
+     "texto": "Right. I'd start with a slide of the handwriting itself, because it makes people curious. For the ending, though, I wouldn't use any graphs. I'd just read out the last entry, where the priest wonders whether the valley will ever look the same again."
+    },
+    {
+     "quien": "Idris",
+     "texto": "I like that. Graphs can wait until the questions, in case anyone wants figures."
+    }
+   ],
+   "veces": 2,
+   "archivo": "audio/g-c1-listening-1-x19.mp3"
+  },
+  "items": [
+   {
+    "n": 1,
+    "tipo": "opciones",
+    "pregunta": "What surprised Dario most about his visit?",
+    "opciones": [
+     "The ash layer left by an old eruption",
+     "The air bubbles sealed in the ice",
+     "The low temperature inside the store"
+    ],
+    "correcta": 1,
+    "explica": {
+     "regla": {
+      "en": "A phrase like 'the part that really got me' points to the main surprise; other details are only background.",
+      "es": "Una expresión como «the part that really got me» señala la mayor sorpresa; los demás datos son solo contexto."
+     },
+     "correcto": {
+      "en": "Dario says 'the part that really got me was the air', so the answer is the bubbles trapped inside the ice.",
+      "es": "Dario dice «the part that really got me was the air», así que la respuesta son las burbujas atrapadas en el hielo."
+     },
+     "porOpcion": [
+      {
+       "en": "He mentions 'one thick black band was ash', but only as something the guide explained, not as what surprised him most.",
+       "es": "Menciona «one thick black band was ash», pero solo como explicación de la guía, no como lo que más le sorprendió."
+      },
+      null,
+      {
+       "en": "The freezer is 'colder than anywhere I've ever stood', but this is just the setting at the start, not his main surprise.",
+       "es": "El congelador está «colder than anywhere I've ever stood», pero es solo el escenario del principio, no su mayor sorpresa."
+      }
+     ]
+    },
+    "explicacion": "A phrase like 'the part that really got me' points to the main surprise; other details are only background. Dario says 'the part that really got me was the air', so the answer is the bubbles trapped inside the ice."
+   },
+   {
+    "n": 2,
+    "tipo": "opciones",
+    "pregunta": "Why were visitors given gloves?",
+    "opciones": [
+     "To protect their hands from the cold",
+     "To stop the ice from melting",
+     "To keep the samples uncontaminated"
+    ],
+    "correcta": 2,
+    "explica": {
+     "regla": {
+      "en": "Listen for words like 'only so' or 'but', which give the real reason after an obvious one.",
+      "es": "Fíjate en palabras como «only so» o «but», que dan la razón real tras la que parece obvia."
+     },
+     "correcto": {
+      "en": "Dario says they got gloves 'only so we wouldn't spoil the samples', because 'one fingerprint is enough to ruin a measurement'.",
+      "es": "Dario dice que les dieron guantes «only so we wouldn't spoil the samples», porque «one fingerprint is enough to ruin a measurement»."
+     },
+     "porOpcion": [
+      {
+       "en": "The store is very cold, so this seems logical, but he says the gloves were 'only' for the samples.",
+       "es": "El almacén es muy frío y parece lógico, pero él dice que los guantes eran «only» por las muestras."
+      },
+      {
+       "en": "Nobody says melting is a problem; the worry is a fingerprint spoiling a measurement.",
+       "es": "Nadie habla de que el hielo se derrita; la preocupación es que una huella estropee una medición."
+      },
+      null
+     ]
+    },
+    "explicacion": "Listen for words like 'only so' or 'but', which give the real reason after an obvious one. Dario says they got gloves 'only so we wouldn't spoil the samples', because 'one fingerprint is enough to ruin a measurement'."
+   },
+   {
+    "n": 3,
+    "tipo": "opciones",
+    "pregunta": "What does Tobias find most difficult about his project?",
+    "opciones": [
+     "Working out where the old photographs were taken",
+     "Reaching the viewpoints on foot",
+     "Finding enough time between other jobs"
+    ],
+    "correcta": 0,
+    "explica": {
+     "regla": {
+      "en": "When a speaker says 'the hard part, far more than X', X is the wrong answer and the thing before it is the right one.",
+      "es": "Cuando alguien dice «the hard part, far more than X», X es la respuesta falsa y lo anterior es la correcta."
+     },
+     "correcto": {
+      "en": "He says 'Finding the spots is the hard part' because the old pictures 'rarely say where they were taken'.",
+      "es": "Dice «Finding the spots is the hard part» porque las fotos antiguas «rarely say where they were taken»."
+     },
+     "porOpcion": [
+      null,
+      {
+       "en": "Climbing is tempting, but he says finding the spots is harder, 'far more than the climbing'.",
+       "es": "Escalar es tentador, pero dice que encontrar los lugares es más difícil, «far more than the climbing»."
+      },
+      {
+       "en": "He never mentions lack of time; his only difficulty is the days spent comparing rock shapes with a print.",
+       "es": "Nunca habla de falta de tiempo; su única dificultad son los días comparando formas de roca con una copia."
+      }
+     ]
+    },
+    "explicacion": "When a speaker says 'the hard part, far more than X', X is the wrong answer and the thing before it is the right one. He says 'Finding the spots is the hard part' because the old pictures 'rarely say where they were taken'."
+   },
+   {
+    "n": 4,
+    "tipo": "opciones",
+    "pregunta": "How does Tobias now see his work?",
+    "opciones": [
+     "As a way of calming public worries",
+     "As a search for the most beautiful views",
+     "As a way of keeping a record of change"
+    ],
+    "correcta": 2,
+    "explica": {
+     "regla": {
+      "en": "When a speaker says 'I used to think… and now I think…', the answer is what comes after 'now'.",
+      "es": "Cuando alguien dice «I used to think… and now I think…», la respuesta es lo que viene después de «now»."
+     },
+     "correcto": {
+      "en": "He says 'I used to think my job was to capture beauty, and now I think it's to keep a record'.",
+      "es": "Dice «I used to think my job was to capture beauty, and now I think it's to keep a record»."
+     },
+     "porOpcion": [
+      {
+       "en": "Nothing in the extract says he wants to calm anyone; he wants people to 'go quiet' and see the change.",
+       "es": "Nada indica que quiera tranquilizar a nadie; quiere que la gente «go quiet» y vea el cambio."
+      },
+      {
+       "en": "'Capture beauty' is his old idea, which he has replaced with 'keep a record'.",
+       "es": "«Capture beauty» es su idea antigua, que ha sustituido por «keep a record»."
+      },
+      null
+     ]
+    },
+    "explicacion": "When a speaker says 'I used to think… and now I think…', the answer is what comes after 'now'. He says 'I used to think my job was to capture beauty, and now I think it's to keep a record'."
+   },
+   {
+    "n": 5,
+    "tipo": "opciones",
+    "pregunta": "What does Idris say about the parish records at first?",
+    "opciones": [
+     "Their handwriting is too hard to read",
+     "Few of the entries deal directly with the ice",
+     "The dates in them cannot be trusted"
+    ],
+    "correcta": 1,
+    "explica": {
+     "regla": {
+      "en": "The first objection in a conversation is often answered later, so note what the speaker says before the other person replies.",
+      "es": "La primera objeción de una conversación suele rebatirse después, así que anota lo que dice antes de la respuesta del otro."
+     },
+     "correcto": {
+      "en": "Idris says 'Most entries are about harvests and weather', so he doubts they can fill a talk about the glacier.",
+      "es": "Idris dice «Most entries are about harvests and weather», así que duda de que den para una charla sobre el glaciar."
+     },
+     "porOpcion": [
+      {
+       "en": "Handwriting is mentioned later, but only as an idea for the first slide, not as a problem.",
+       "es": "La letra se menciona después, pero solo como idea para la primera diapositiva, no como problema."
+      },
+      null,
+      {
+       "en": "The dates are mentioned, but he says only that the human side is more interesting 'rather than the dates', not that they are unreliable.",
+       "es": "Las fechas se mencionan, pero solo dice que lo humano es más interesante «rather than the dates», no que sean poco fiables."
+      }
+     ]
+    },
+    "explicacion": "The first objection in a conversation is often answered later, so note what the speaker says before the other person replies. Idris says 'Most entries are about harvests and weather', so he doubts they can fill a talk about the glacier."
+   },
+   {
+    "n": 6,
+    "tipo": "opciones",
+    "pregunta": "How does Tessa want the presentation to end?",
+    "opciones": [
+     "With a reading of the priest's last entry",
+     "With a graph of how far the ice advanced",
+     "With a slide of the old handwriting"
+    ],
+    "correcta": 0,
+    "explica": {
+     "regla": {
+      "en": "Words like 'For the ending, though' show a change of topic: the plan for the end is what follows them.",
+      "es": "Expresiones como «For the ending, though» marcan un cambio: el plan para el final es lo que sigue."
+     },
+     "correcto": {
+      "en": "She says 'I'd just read out the last entry, where the priest wonders whether the valley will ever look the same again'.",
+      "es": "Dice «I'd just read out the last entry, where the priest wonders whether the valley will ever look the same again»."
+     },
+     "porOpcion": [
+      null,
+      {
+       "en": "She says 'I wouldn't use any graphs'; Idris adds they can wait until the questions.",
+       "es": "Dice «I wouldn't use any graphs»; Idris añade que pueden esperar a las preguntas."
+      },
+      {
+       "en": "The handwriting slide is for the start ('I'd start with a slide of the handwriting'), not the ending.",
+       "es": "La diapositiva de la letra es para el inicio («I'd start with a slide of the handwriting»), no para el final."
+      }
+     ]
+    },
+    "explicacion": "Words like 'For the ending, though' show a change of topic: the plan for the end is what follows them. She says 'I'd just read out the last entry, where the priest wonders whether the valley will ever look the same again'."
+   }
+  ],
+  "examen": "c1",
+  "nombreParte": "Three extracts",
+  "minutos": 10,
+  "examenNumero": 19,
+  "id": "g-c1-listening-1-x19"
+ },
+ {
+  "destreza": "listening",
+  "parte": 2,
+  "titulo": "The engineer nobody remembers",
+  "instrucciones": "You will hear a museum curator giving a talk about a forgotten engineer. For questions 1–8, complete the sentences with ONE word (or a number). You will hear the recording twice.",
+  "texto": "Talk notes: the forgotten engineer\n\nOve Jessop's bridge design was cheaper than his rival's by almost a {{1}}.\n\nThe judges grew {{2}} about the new type of iron he wanted to use, so they chose the safe option.\n\nA bridge built on Jessop's principles opened {{3}} years later in the north of the country.\n\nMost of his drawings were lost when his {{4}} burned down in 1874.\n\nA local newspaper described him as {{5}} in nearly every article.\n\nHis daughter spent {{6}} years trying to put things right.\n\nThe plaque she paid for was found again in a builder's {{7}}.\n\nToday the plaque hangs in the entrance {{8}} of the museum.",
+  "audio": {
+   "hablantes": [
+    {
+     "id": "E",
+     "descripcion": "Eliska Orlov, a museum curator giving a talk (woman)",
+     "voz": "en-GB-SoniaNeural"
+    }
+   ],
+   "guion": [
+    {
+     "quien": "E",
+     "texto": "Good evening, everyone. Tonight I want to talk about a man whose name you almost certainly don't know, and about why that should be the case, because his story says a good deal about how we remember those who lose. In the spring of 1871, two engineers entered a competition to design a bridge across the Marrow Estuary: one was Edmund Vane, and the other was Ove Jessop. Vane won, and for a hundred and fifty years his name has been carved into the stone arch of the bridge, whereas Jessop's has appeared nowhere at all."
+    },
+    {
+     "pausa": 800
+    },
+    {
+     "quien": "E",
+     "texto": "Here is the odd part. Jessop's design was cheaper than his rival's by almost a third, and it was lighter as well, as the judges themselves admitted in their notes. However, he had proposed a new kind of iron that had never been tested on such a long span, and the committee grew nervous about it, so they chose the safe option instead. Vane's bridge was built, and it still carries traffic today."
+    },
+    {
+     "pausa": 800
+    },
+    {
+     "quien": "E",
+     "texto": "So was Jessop simply wrong? Not exactly. Twelve years later, a bridge built on his principles opened in the north of the country, and it is still standing too; engineers who visit it sometimes call it the most elegant bridge in the land. But by then Jessop had been dead for three years, and nobody thought to connect the two stories."
+    },
+    {
+     "pausa": 800
+    },
+    {
+     "quien": "E",
+     "texto": "What interests me is how the memory of a loser gets shaped. First, Jessop left very few papers, because his workshop burned down in 1874 and most of his drawings went up with it. A historian can only write about what survives, and what survives usually belongs to the winners. Second, the local newspaper, which was owned by a supporter of Vane, described Jessop as stubborn in nearly every article it printed, and that word stuck. When later writers needed a quick description, they borrowed it without checking whether it was fair."
+    },
+    {
+     "pausa": 800
+    },
+    {
+     "quien": "E",
+     "texto": "Third, and this is the part I find most moving, Jessop's daughter, Judith, spent forty years trying to put things right, writing letters to museums and councils until she could afford to pay for a small plaque, which was fixed to a wall near the river in 1923. Sadly, that wall was demolished during road works in the 1960s, and the plaque disappeared with it. It was only found again in 2009, lying in a builder's yard, covered in mud."
+    },
+    {
+     "pausa": 800
+    },
+    {
+     "quien": "E",
+     "texto": "Today the plaque hangs just behind me, in the entrance hall of our own museum, and I would encourage you to look at it afterwards. It reads simply: 'He designed what others feared to build.' I think that is a far fairer verdict than the one the newspaper gave him, which is why I wanted to tell you his story tonight."
+    },
+    {
+     "pausa": 800
+    },
+    {
+     "quien": "E",
+     "texto": "Before I finish, let me suggest a small experiment. Next time you walk past a statue, ask yourself who isn't in the picture: who lost the argument, the election or the race? Their absence is also a kind of record, if you know how to read it. Thank you very much for listening, and please do come and have a look at the plaque."
+    }
+   ],
+   "veces": 2,
+   "archivo": "audio/g-c1-listening-2-x19.mp3"
+  },
+  "items": [
+   {
+    "n": 1,
+    "tipo": "palabra",
+    "correctas": [
+     "third"
+    ],
+    "maxPalabras": 1,
+    "explica": {
+     "error": {
+      "en": "Students write 'half' or 'quarter' because they only remember that the design was cheaper.",
+      "es": "Se escribe 'half' o 'quarter' por recordar solo que el diseño era más barato."
+     },
+     "regla": {
+      "en": "Listen for the fraction after 'cheaper than his rival's by almost a'. Fractions are easy to mix up, so note the exact word.",
+      "es": "Atiende a la fracción tras 'cheaper than his rival's by almost a'. Las fracciones se confunden fácilmente, así que anota la palabra exacta."
+     },
+     "correcto": {
+      "en": "The speaker says 'Jessop's design was cheaper than his rival's by almost a third', so the answer is 'third'.",
+      "es": "La oradora dice 'Jessop's design was cheaper than his rival's by almost a third', así que la respuesta es 'third'."
+     }
+    },
+    "explicacion": "Listen for the fraction after 'cheaper than his rival's by almost a'. Fractions are easy to mix up, so note the exact word. The speaker says 'Jessop's design was cheaper than his rival's by almost a third', so the answer is 'third'."
+   },
+   {
+    "n": 2,
+    "tipo": "palabra",
+    "correctas": [
+     "nervous",
+     "worried",
+     "anxious"
+    ],
+    "maxPalabras": 1,
+    "explica": {
+     "error": {
+      "en": "Some write 'angry' or 'confused', but the committee was afraid of the untested iron, not upset.",
+      "es": "Algunos escriben 'angry' o 'confused', pero el comité tenía miedo del hierro sin probar, no estaba enfadado."
+     },
+     "regla": {
+      "en": "The gap needs an adjective after 'grew'. The reason comes just before: the iron 'had never been tested'.",
+      "es": "El hueco pide un adjetivo tras 'grew'. La razón viene justo antes: el hierro 'had never been tested'."
+     },
+     "correcto": {
+      "en": "She says 'the committee grew nervous about it, so they chose the safe option instead', so the word is 'nervous'.",
+      "es": "Dice 'the committee grew nervous about it, so they chose the safe option instead', así que la palabra es 'nervous'."
+     }
+    },
+    "explicacion": "The gap needs an adjective after 'grew'. The reason comes just before: the iron 'had never been tested'. She says 'the committee grew nervous about it, so they chose the safe option instead', so the word is 'nervous'."
+   },
+   {
+    "n": 3,
+    "tipo": "palabra",
+    "correctas": [
+     "twelve",
+     "12"
+    ],
+    "maxPalabras": 1,
+    "explica": {
+     "error": {
+      "en": "Students write 'three' because they hear 'dead for three years' just after the right number.",
+      "es": "Se escribe 'three' porque se oye 'dead for three years' justo después del número correcto."
+     },
+     "regla": {
+      "en": "When two numbers of years are close together, check which one the sentence in your notes asks about: here, the time until the new bridge opened.",
+      "es": "Cuando hay dos cifras de años seguidas, mira cuál pide tu frase: aquí, el tiempo hasta que se abrió el nuevo puente."
+     },
+     "correcto": {
+      "en": "She says 'Twelve years later, a bridge built on his principles opened in the north of the country', so the answer is 'twelve'.",
+      "es": "Dice 'Twelve years later, a bridge built on his principles opened in the north of the country', así que la respuesta es 'twelve'."
+     }
+    },
+    "explicacion": "When two numbers of years are close together, check which one the sentence in your notes asks about: here, the time until the new bridge opened. She says 'Twelve years later, a bridge built on his principles opened in the north of the country', so the answer is 'twelve'."
+   },
+   {
+    "n": 4,
+    "tipo": "palabra",
+    "correctas": [
+     "workshop"
+    ],
+    "maxPalabras": 1,
+    "explica": {
+     "error": {
+      "en": "Some write 'house' or 'studio' because they guess what an engineer's building might be called.",
+      "es": "Algunos escriben 'house' o 'studio' porque adivinan cómo se llamaría el edificio de un ingeniero."
+     },
+     "regla": {
+      "en": "The gap is a noun after 'his', and it is the place that burned. Listen for 'burned down' and the word before it.",
+      "es": "El hueco es un sustantivo tras 'his', y es el lugar que se quemó. Atiende a 'burned down' y a la palabra anterior."
+     },
+     "correcto": {
+      "en": "She says 'his workshop burned down in 1874 and most of his drawings went up with it', so the word is 'workshop'.",
+      "es": "Dice 'his workshop burned down in 1874 and most of his drawings went up with it', así que la palabra es 'workshop'."
+     }
+    },
+    "explicacion": "The gap is a noun after 'his', and it is the place that burned. Listen for 'burned down' and the word before it. She says 'his workshop burned down in 1874 and most of his drawings went up with it', so the word is 'workshop'."
+   },
+   {
+    "n": 5,
+    "tipo": "palabra",
+    "correctas": [
+     "stubborn",
+     "obstinate"
+    ],
+    "maxPalabras": 1,
+    "explica": {
+     "error": {
+      "en": "Some write 'wrong' because the speaker asks 'was Jessop simply wrong?', but that is a question, not the newspaper's word.",
+      "es": "Algunos escriben 'wrong' porque la oradora pregunta 'was Jessop simply wrong?', pero eso es una pregunta, no la palabra del periódico."
+     },
+     "regla": {
+      "en": "Listen for who says each word: the notes ask for the word the newspaper used, and the speaker adds 'and that word stuck'.",
+      "es": "Fíjate en quién dice cada palabra: las notas piden la que usó el periódico, y la oradora añade 'and that word stuck'."
+     },
+     "correcto": {
+      "en": "She says the newspaper 'described Jessop as stubborn in nearly every article it printed', so the answer is 'stubborn'.",
+      "es": "Dice que el periódico 'described Jessop as stubborn in nearly every article it printed', así que la respuesta es 'stubborn'."
+     }
+    },
+    "explicacion": "Listen for who says each word: the notes ask for the word the newspaper used, and the speaker adds 'and that word stuck'. She says the newspaper 'described Jessop as stubborn in nearly every article it printed', so the answer is 'stubborn'."
+   },
+   {
+    "n": 6,
+    "tipo": "palabra",
+    "correctas": [
+     "forty",
+     "40"
+    ],
+    "maxPalabras": 1,
+    "explica": {
+     "error": {
+      "en": "Students write '1923' or 'fifty' by mixing up the dates and numbers that come in the same part of the talk.",
+      "es": "Se escribe '1923' o 'fifty' al mezclar las fechas y cifras que aparecen en el mismo fragmento."
+     },
+     "regla": {
+      "en": "The gap is a number of years, not a date. Ignore years such as 1923 and the 1960s and listen for 'spent … years'.",
+      "es": "El hueco es una cantidad de años, no una fecha. Ignora años como 1923 y los años 60 y atiende a 'spent … years'."
+     },
+     "correcto": {
+      "en": "She says Judith 'spent forty years trying to put things right', so the answer is 'forty'.",
+      "es": "Dice que Judith 'spent forty years trying to put things right', así que la respuesta es 'forty'."
+     }
+    },
+    "explicacion": "The gap is a number of years, not a date. Ignore years such as 1923 and the 1960s and listen for 'spent … years'. She says Judith 'spent forty years trying to put things right', so the answer is 'forty'."
+   },
+   {
+    "n": 7,
+    "tipo": "palabra",
+    "correctas": [
+     "yard"
+    ],
+    "maxPalabras": 1,
+    "explica": {
+     "error": {
+      "en": "Some write 'wall' because they hear 'wall' just before, but the wall was demolished; the plaque was found somewhere else.",
+      "es": "Algunos escriben 'wall' porque lo oyen justo antes, pero el muro fue derribado; la placa apareció en otro sitio."
+     },
+     "regla": {
+      "en": "Follow the story step by step: it was fixed to a wall, the wall fell, and then the plaque was 'found again'. The place comes after 'lying in a builder's'.",
+      "es": "Sigue la historia paso a paso: estaba en un muro, el muro cayó y luego la placa 'was found again'. El lugar viene tras 'lying in a builder's'."
+     },
+     "correcto": {
+      "en": "She says the plaque 'was only found again in 2009, lying in a builder's yard, covered in mud', so the word is 'yard'.",
+      "es": "Dice que la placa 'was only found again in 2009, lying in a builder's yard, covered in mud', así que la palabra es 'yard'."
+     }
+    },
+    "explicacion": "Follow the story step by step: it was fixed to a wall, the wall fell, and then the plaque was 'found again'. The place comes after 'lying in a builder's'. She says the plaque 'was only found again in 2009, lying in a builder's yard, covered in mud', so the word is 'yard'."
+   },
+   {
+    "n": 8,
+    "tipo": "palabra",
+    "correctas": [
+     "hall"
+    ],
+    "maxPalabras": 1,
+    "explica": {
+     "error": {
+      "en": "Some write 'room' because they expect a room inside a museum, but the speaker names a different part of the building.",
+      "es": "Algunos escriben 'room' porque esperan una sala dentro de un museo, pero la oradora nombra otra parte del edificio."
+     },
+     "regla": {
+      "en": "'Entrance hall' is a fixed phrase. If the word before the gap is 'entrance', listen for the noun that follows it.",
+      "es": "'Entrance hall' es una expresión fija. Si la palabra anterior al hueco es 'entrance', atiende al sustantivo que la sigue."
+     },
+     "correcto": {
+      "en": "She says 'Today the plaque hangs just behind me, in the entrance hall of our own museum', so the answer is 'hall'.",
+      "es": "Dice 'Today the plaque hangs just behind me, in the entrance hall of our own museum', así que la respuesta es 'hall'."
+     }
+    },
+    "explicacion": "'Entrance hall' is a fixed phrase. If the word before the gap is 'entrance', listen for the noun that follows it. She says 'Today the plaque hangs just behind me, in the entrance hall of our own museum', so the answer is 'hall'."
+   }
+  ],
+  "examen": "c1",
+  "nombreParte": "Monologue",
+  "minutos": 10,
+  "examenNumero": 19,
+  "id": "g-c1-listening-2-x19"
+ },
+ {
+  "destreza": "listening",
+  "parte": 3,
+  "titulo": "The people who came second",
+  "instrucciones": "You will hear a radio interview with a historian about people who came second in scientific discoveries. For questions 1–6, choose the best answer (A, B, C or D). You will hear the recording twice.",
+  "audio": {
+   "hablantes": [
+    {
+     "id": "J",
+     "descripcion": "Jonah Eze, a radio presenter (man)",
+     "voz": "en-GB-RyanNeural"
+    },
+    {
+     "id": "V",
+     "descripcion": "Vesna Ojala, a historian (woman)",
+     "voz": "en-GB-LibbyNeural"
+    }
+   ],
+   "guion": [
+    {
+     "quien": "J",
+     "texto": "Today my guest is Vesna Ojala, a historian whose new book, The Also-Rans, looks at people who came second in the great scientific races of the nineteenth century. Vesna, welcome."
+    },
+    {
+     "quien": "V",
+     "texto": "Thank you, Jonah. I'm glad to be here."
+    },
+    {
+     "quien": "J",
+     "texto": "Let me start with the title. Is 'also-ran' an insult?"
+    },
+    {
+     "quien": "V",
+     "texto": "It is, rather, and that's why I chose it. Nobody wants to be one. I wanted readers to feel a little uncomfortable, because we usually treat second place as failure, when in science it often just means that someone else's letter arrived at the journal a few days earlier."
+    },
+    {
+     "quien": "J",
+     "texto": "A few days. That's quite cruel."
+    },
+    {
+     "quien": "V",
+     "texto": "It is. One of my chapters is about a botanist, Enrique Jover. He described a mountain orchid in 1858 and sent his paper to the journal by sea. A rival posted his overland, a route that turned out to be quicker, so the rival's paper reached the journal first, and the orchid carries the rival's name to this day."
+    },
+    {
+     "quien": "J",
+     "texto": "And Jover?"
+    },
+    {
+     "quien": "V",
+     "texto": "Jover gets a footnote. But what I found in his notebooks is that he never complained. He simply began again with a new plant, and over the next thirty years he described more than two hundred species. I think we forget that losing is often followed by a perfectly productive life."
+    },
+    {
+     "pausa": 600
+    },
+    {
+     "quien": "J",
+     "texto": "Yet history is rarely generous. Why do we remember the winner so fiercely?"
+    },
+    {
+     "quien": "V",
+     "texto": "Partly it's a matter of tidiness. A story with one hero is far easier to tell than a story with six people who all nearly got there. Teachers like it, museums like it, and so do journalists. Disputes about who was first are messy, and messy stories tend to get cut."
+    },
+    {
+     "quien": "J",
+     "texto": "Is it fair to say that the winners also wrote the history?"
+    },
+    {
+     "quien": "V",
+     "texto": "Often quite literally. The winners had the time and the money to write memoirs. The ones who lost sometimes spent their savings on lawsuits, so there was nothing left for an autobiography. I don't want to suggest they were all saints, though. Some were bitter, and one man frankly altered the dates in his laboratory notebook after the event."
+    },
+    {
+     "pausa": 600
+    },
+    {
+     "quien": "J",
+     "texto": "So you aren't simply saying we should feel sorry for them."
+    },
+    {
+     "quien": "V",
+     "texto": "No, and I'd resist that. Pity is another way of looking down on someone. What I'd like is accuracy. If three people were working on the same problem, all three should be named, and the dull truth is usually more interesting than the legend anyway."
+    },
+    {
+     "quien": "J",
+     "texto": "Do you think the modern world is any better?"
+    },
+    {
+     "quien": "V",
+     "texto": "In some ways, the opposite. Today a result is announced within hours, and the person who was second by a day is forgotten before lunch. But there's one small positive: researchers now put early drafts online, and that leaves a timestamp for everybody, which makes it much harder to rewrite the story afterwards."
+    },
+    {
+     "pausa": 600
+    },
+    {
+     "quien": "J",
+     "texto": "Final question. What did writing the book change in you?"
+    },
+    {
+     "quien": "V",
+     "texto": "I used to think of my own failed projects with shame. Now I see them as part of a crowd of people who were close and still learnt something. It's oddly comforting, and it has made me a much more generous reader of other people's work."
+    },
+    {
+     "quien": "J",
+     "texto": "Vesna Ojala, thank you."
+    },
+    {
+     "quien": "V",
+     "texto": "My pleasure."
+    }
+   ],
+   "veces": 2,
+   "archivo": "audio/g-c1-listening-3-x19.mp3"
+  },
+  "items": [
+   {
+    "n": 1,
+    "tipo": "opciones",
+    "pregunta": "Why did Vesna choose the title 'The Also-Rans'?",
+    "opciones": [
+     "She wanted to make fun of the scientists in her book.",
+     "She wanted readers to feel uneasy about how second place is judged.",
+     "The scientists in her book used the word about themselves.",
+     "Her publisher suggested a short and simple title."
+    ],
+    "correcta": 1,
+    "explica": {
+     "regla": {
+      "en": "Listen for the reason after 'that's why I chose it'. The speaker explains the effect she wants on readers.",
+      "es": "Escucha la razón tras 'that's why I chose it'. La historiadora explica el efecto que quiere en los lectores."
+     },
+     "correcto": {
+      "en": "She says 'I wanted readers to feel a little uncomfortable, because we usually treat second place as failure'.",
+      "es": "Dice 'I wanted readers to feel a little uncomfortable, because we usually treat second place as failure'."
+     },
+     "porOpcion": [
+      {
+       "en": "She calls the word an insult but never says she wants to laugh at anyone.",
+       "es": "Dice que la palabra es un insulto, pero no que quiera reírse de nadie."
+      },
+      null,
+      {
+       "en": "She never says the scientists used this word; she chose it herself.",
+       "es": "No dice que los científicos usaran esa palabra; la eligió ella."
+      },
+      {
+       "en": "The publisher is never mentioned.",
+       "es": "No se menciona a la editorial."
+      }
+     ]
+    },
+    "explicacion": "Listen for the reason after 'that's why I chose it'. The speaker explains the effect she wants on readers. She says 'I wanted readers to feel a little uncomfortable, because we usually treat second place as failure'."
+   },
+   {
+    "n": 2,
+    "tipo": "opciones",
+    "pregunta": "What happened to Enrique Jover's paper about the orchid?",
+    "opciones": [
+     "A journal refused it because of mistakes in it.",
+     "It was lost during the journey by sea.",
+     "It was sent to a journal that had closed.",
+     "It reached the journal later than a rival's paper."
+    ],
+    "correcta": 3,
+    "explica": {
+     "regla": {
+      "en": "Follow the two routes: Jover's was by sea, the rival's overland and 'quicker'. The result is about arrival time.",
+      "es": "Sigue las dos rutas: la de Jover por mar, la del rival por tierra y 'quicker'. El resultado es el momento de llegada."
+     },
+     "correcto": {
+      "en": "The rival's route 'turned out to be quicker, so the rival's paper reached the journal first'.",
+      "es": "La ruta del rival 'turned out to be quicker, so the rival's paper reached the journal first'."
+     },
+     "porOpcion": [
+      {
+       "en": "No one says the paper contained mistakes.",
+       "es": "Nadie dice que el artículo tuviera errores."
+      },
+      {
+       "en": "The paper was sent 'by sea' but it did arrive; it was only later than the rival's.",
+       "es": "El artículo se envió 'by sea', pero sí llegó; solo que más tarde que el del rival."
+      },
+      {
+       "en": "No journal closing is mentioned; the problem was timing.",
+       "es": "No se menciona ninguna revista que cerrara; el problema fue el momento."
+      },
+      null
+     ]
+    },
+    "explicacion": "Follow the two routes: Jover's was by sea, the rival's overland and 'quicker'. The result is about arrival time. The rival's route 'turned out to be quicker, so the rival's paper reached the journal first'."
+   },
+   {
+    "n": 3,
+    "tipo": "opciones",
+    "pregunta": "Why does Vesna think winners are remembered so strongly?",
+    "opciones": [
+     "A story with a single hero is simpler to tell.",
+     "Teachers and journalists are paid to praise them.",
+     "The losers themselves asked not to be remembered.",
+     "Disputes about who came first are easy to explain."
+    ],
+    "correcta": 0,
+    "explica": {
+     "regla": {
+      "en": "Listen for the speaker's own reason, introduced by 'Partly it's a matter of…'.",
+      "es": "Escucha la razón de la oradora, introducida por 'Partly it's a matter of…'."
+     },
+     "correcto": {
+      "en": "She says 'A story with one hero is far easier to tell than a story with six people who all nearly got there'.",
+      "es": "Dice 'A story with one hero is far easier to tell than a story with six people who all nearly got there'."
+     },
+     "porOpcion": [
+      null,
+      {
+       "en": "She says teachers and journalists 'like' the simple story; nobody pays them.",
+       "es": "Dice que a profesores y periodistas les 'like' la historia sencilla; nadie les paga."
+      },
+      {
+       "en": "Nothing suggests the losers asked to be forgotten.",
+       "es": "Nada indica que los perdedores pidieran ser olvidados."
+      },
+      {
+       "en": "She says the opposite: such disputes are 'messy', and messy stories get cut.",
+       "es": "Dice lo contrario: esas disputas son 'messy', y las historias desordenadas se recortan."
+      }
+     ]
+    },
+    "explicacion": "Listen for the speaker's own reason, introduced by 'Partly it's a matter of…'. She says 'A story with one hero is far easier to tell than a story with six people who all nearly got there'."
+   },
+   {
+    "n": 4,
+    "tipo": "opciones",
+    "pregunta": "What does Vesna say about the people who lost?",
+    "opciones": [
+     "They were all honest and were treated unfairly.",
+     "They preferred writing about science to writing about themselves.",
+     "Some spent money on legal disputes instead of writing memoirs.",
+     "Most of them altered their notes to look better."
+    ],
+    "correcta": 2,
+    "explica": {
+     "regla": {
+      "en": "Beware of absolute words such as 'all' and 'most': the speaker uses 'sometimes' and 'one man'.",
+      "es": "Cuidado con palabras absolutas como 'all' y 'most': la oradora usa 'sometimes' y 'one man'."
+     },
+     "correcto": {
+      "en": "She says 'The ones who lost sometimes spent their savings on lawsuits, so there was nothing left for an autobiography'.",
+      "es": "Dice 'The ones who lost sometimes spent their savings on lawsuits, so there was nothing left for an autobiography'."
+     },
+     "porOpcion": [
+      {
+       "en": "She says 'I don't want to suggest they were all saints'.",
+       "es": "Dice 'I don't want to suggest they were all saints'."
+      },
+      {
+       "en": "She never mentions a preference; money, not choice, stopped the memoirs.",
+       "es": "No menciona ninguna preferencia; fue el dinero, no la elección, lo que impidió las memorias."
+      },
+      null,
+      {
+       "en": "Only 'one man' altered his dates, not most of them.",
+       "es": "Solo 'one man' alteró sus fechas, no la mayoría."
+      }
+     ]
+    },
+    "explicacion": "Beware of absolute words such as 'all' and 'most': the speaker uses 'sometimes' and 'one man'. She says 'The ones who lost sometimes spent their savings on lawsuits, so there was nothing left for an autobiography'."
+   },
+   {
+    "n": 5,
+    "tipo": "opciones",
+    "pregunta": "What does Vesna say about publishing results today?",
+    "opciones": [
+     "Second place is remembered better than before.",
+     "Early online drafts help to show who got there first.",
+     "Results take longer to announce than in the past.",
+     "Journalists check disputes more carefully."
+    ],
+    "correcta": 1,
+    "explica": {
+     "regla": {
+      "en": "Look for her 'one small positive': it comes after the word 'But'.",
+      "es": "Busca su 'one small positive': viene después de la palabra 'But'."
+     },
+     "correcto": {
+      "en": "She says 'researchers now put early drafts online, and that leaves a timestamp for everybody'.",
+      "es": "Dice 'researchers now put early drafts online, and that leaves a timestamp for everybody'."
+     },
+     "porOpcion": [
+      {
+       "en": "She says the person second by a day 'is forgotten before lunch'.",
+       "es": "Dice que quien fue segundo por un día 'is forgotten before lunch'."
+      },
+      null,
+      {
+       "en": "She says results are 'announced within hours', which is faster.",
+       "es": "Dice que los resultados se 'announced within hours', es decir, más rápido."
+      },
+      {
+       "en": "Journalists are mentioned only as liking simple stories, not checking disputes.",
+       "es": "Los periodistas solo se mencionan porque les gustan las historias simples, no por comprobar disputas."
+      }
+     ]
+    },
+    "explicacion": "Look for her 'one small positive': it comes after the word 'But'. She says 'researchers now put early drafts online, and that leaves a timestamp for everybody'."
+   },
+   {
+    "n": 6,
+    "tipo": "opciones",
+    "pregunta": "How does Vesna now feel about her own failed projects?",
+    "opciones": [
+     "Ashamed, although she hides it.",
+     "Annoyed that other people succeeded.",
+     "Pleased that she gave them up.",
+     "Comforted that many others have shared the experience."
+    ],
+    "correcta": 3,
+    "explica": {
+     "regla": {
+      "en": "Compare 'used to' with 'now': the answer is the present feeling, not the old one.",
+      "es": "Compara 'used to' con 'now': la respuesta es el sentimiento actual, no el antiguo."
+     },
+     "correcto": {
+      "en": "She says 'Now I see them as part of a crowd of people who were close and still learnt something. It's oddly comforting'.",
+      "es": "Dice 'Now I see them as part of a crowd of people who were close and still learnt something. It's oddly comforting'."
+     },
+     "porOpcion": [
+      {
+       "en": "Shame is what she felt before: 'I used to think of my own failed projects with shame'.",
+       "es": "La vergüenza es lo que sentía antes: 'I used to think of my own failed projects with shame'."
+      },
+      {
+       "en": "She never says she resents the winners.",
+       "es": "Nunca dice que sienta resentimiento hacia los ganadores."
+      },
+      {
+       "en": "She never says she gave the projects up, or that she is pleased about it.",
+       "es": "Nunca dice que abandonara los proyectos ni que se alegre de ello."
+      },
+      null
+     ]
+    },
+    "explicacion": "Compare 'used to' with 'now': the answer is the present feeling, not the old one. She says 'Now I see them as part of a crowd of people who were close and still learnt something. It's oddly comforting'."
+   }
+  ],
+  "examen": "c1",
+  "nombreParte": "Interview or discussion",
+  "minutos": 10,
+  "examenNumero": 19,
+  "id": "g-c1-listening-3-x19"
+ },
+ {
+  "destreza": "listening",
+  "parte": 4,
+  "titulo": "Songs, hinges and a mural",
+  "instrucciones": "You will hear five people talking about someone or something that did not win. For questions 1–5, choose from the list (A–H) what each speaker is remembering. For questions 6–10, choose from the list (A–H) what each speaker concludes. Use each letter only once in each task. There are three extra letters in each task. You will hear the recording twice.",
+  "listas": [
+   {
+    "titulo": "Task One: What is each speaker remembering?",
+    "opciones": [
+     "a grandmother's unsuccessful shop",
+     "a school band from a rival town",
+     "a football team that lost every final",
+     "a family inventor nobody took seriously",
+     "a chess player who lost a famous game",
+     "a plan for a park that was turned down",
+     "a candidate who lost a village election",
+     "a runner who finished second"
+    ]
+   },
+   {
+    "titulo": "Task Two: What does each speaker conclude?",
+    "opciones": [
+     "The person who came second is remembered more warmly than the winner.",
+     "A failed project can leave something useful behind.",
+     "Official records hide how much the losing side contributed.",
+     "People remember the same failure in different ways.",
+     "Remembering defeats helps people accept their own disappointments.",
+     "The result was mostly a matter of bad luck.",
+     "Nobody really wants to hear stories about failure.",
+     "The loser should have stopped trying much earlier."
+    ]
+   }
+  ],
+  "audio": {
+   "hablantes": [
+    {
+     "id": "Eero",
+     "descripcion": "Eero Valtonen, a football supporter (man)",
+     "voz": "en-GB-ThomasNeural"
+    },
+    {
+     "id": "Jolanta",
+     "descripcion": "Jolanta Ekström, a student (woman)",
+     "voz": "en-GB-SoniaNeural"
+    },
+    {
+     "id": "Olumide",
+     "descripcion": "Olumide Jegede, an archive worker (man)",
+     "voz": "en-IE-ConnorNeural"
+    },
+    {
+     "id": "Vikram",
+     "descripcion": "Vikram Oduya, a local resident (man)",
+     "voz": "en-GB-RyanNeural"
+    },
+    {
+     "id": "Esme",
+     "descripcion": "Esmé Vickers, an office worker (woman)",
+     "voz": "en-AU-NatashaNeural"
+    }
+   ],
+   "guion": [
+    {
+     "quien": "Eero",
+     "texto": "I've supported Ashbrook Town since I was seven, and we've reached five cup finals and lost every single one. People laugh, but I wouldn't swap it. After the fifth defeat, thousands of us stayed in the stadium and sang for twenty minutes, and the players came back out to listen. There's a song about it now. Strangers sing it in pubs. I used to think the songs were just a way of coping, but a friend pointed out that coping is the whole idea. Every one of us has lost something, a job, a match, an argument, and a crowd that can sing about losing makes our own disappointments easier to accept. A trophy would be nice, of course. But I'd miss the singing."
+    },
+    {
+     "pausa": 1500
+    },
+    {
+     "quien": "Jolanta",
+     "texto": "My great-grandfather designed a folding bicycle in 1924. Nobody bought it, the workshop closed, and for years the family saw him as a dreamer who wasted the savings. The prototype just sat in the attic. When I was a student, I took it to a university lab out of curiosity, and an engineer there spotted a hinge my great-grandfather had invented. It's a clever little joint, and a version of it is now used in a number of folding chairs. He never earned a penny from it, obviously. Still, the hinge is real, and it's in homes all over the place. I think that matters more than whether the business succeeded."
+    },
+    {
+     "pausa": 1500
+    },
+    {
+     "quien": "Olumide",
+     "texto": "I work in a city archive, and last year I opened a folder marked 'Rejected'. Inside was a plan for a riverside park, drawn in 1936 by a young landscape designer. The council had picked a cheaper plan, so that one is in all the guidebooks and on the town website. Hers appears in no official history at all. Yet when I laid her drawings beside the park as it is today, I found her curved paths, her pond, even the position of the benches. Someone had quietly borrowed the best ideas. The record tells you which plan won, but it hides how much of the other one was used."
+    },
+    {
+     "pausa": 1500
+    },
+    {
+     "quien": "Vikram",
+     "texto": "Every spring our town holds a ten-kilometre race. The record holder is a name nobody can tell me. But ask anyone about the 1957 race and they'll tell you about the man who came second, a baker who stopped to help a child who had fallen, lost by a second, and still crossed the line smiling. There's a mural of him on the market wall. Winners come and go; I'm not even sure who beat him. People tell his story to their children, which is more than most champions can say. To me, he got the better result."
+    },
+    {
+     "pausa": 1500
+    },
+    {
+     "quien": "Esme",
+     "texto": "My grandmother's bakery closed after only three years. Ask my mother, and she'll say it was a disaster that nearly ruined the family. Ask my aunt, and she'll say it was the happiest time of their childhood, with warm bread at six every morning. My uncle says he can hardly remember it. I used to want to know which of them was right. Now I think the interesting thing is that each version tells you about the person speaking. When a business fails, nobody keeps the accounts. What survives is memory, and memory keeps changing depending on who is holding it."
+    }
+   ],
+   "veces": 2,
+   "archivo": "audio/g-c1-listening-4-x19.mp3"
+  },
+  "items": [
+   {
+    "n": 1,
+    "tipo": "emparejar",
+    "lista": 0,
+    "correcta": 2,
+    "explica": {
+     "error": {
+      "en": "Choosing 'a school band from a rival town' because the speaker mentions songs. But the songs are only about the defeats of a football team.",
+      "es": "Elegir 'a school band from a rival town' porque se mencionan canciones. Pero las canciones solo tratan de las derrotas de un equipo de fútbol."
+     },
+     "regla": {
+      "en": "Ask what the whole talk is about, not one word. Here the facts are a team, cup finals and defeats.",
+      "es": "Pregúntate de qué trata todo el texto, no una palabra. Aquí son un equipo, finales de copa y derrotas."
+     },
+     "correcto": {
+      "en": "'We've reached five cup finals and lost every single one' shows a football team that lost every final.",
+      "es": "'We've reached five cup finals and lost every single one' indica un equipo de fútbol que perdió todas las finales."
+     }
+    },
+    "explicacion": "Ask what the whole talk is about, not one word. Here the facts are a team, cup finals and defeats. 'We've reached five cup finals and lost every single one' shows a football team that lost every final."
+   },
+   {
+    "n": 2,
+    "tipo": "emparejar",
+    "lista": 0,
+    "correcta": 3,
+    "explica": {
+     "error": {
+      "en": "Choosing 'a grandmother's unsuccessful shop' because the speaker says 'the workshop closed'. But the speaker is talking about her great-grandfather and his bicycle.",
+      "es": "Elegir 'a grandmother's unsuccessful shop' porque dice 'the workshop closed'. Pero habla de su bisabuelo y su bicicleta."
+     },
+     "regla": {
+      "en": "A closed business is not the subject here. Look for the person the speaker keeps describing.",
+      "es": "Un negocio cerrado no es el tema aquí. Busca a la persona que describe todo el tiempo."
+     },
+     "correcto": {
+      "en": "'My great-grandfather designed a folding bicycle… a dreamer who wasted the savings' means a family inventor nobody took seriously.",
+      "es": "'My great-grandfather designed a folding bicycle… a dreamer who wasted the savings' es un inventor de la familia al que nadie tomó en serio."
+     }
+    },
+    "explicacion": "A closed business is not the subject here. Look for the person the speaker keeps describing. 'My great-grandfather designed a folding bicycle… a dreamer who wasted the savings' means a family inventor nobody took seriously."
+   },
+   {
+    "n": 3,
+    "tipo": "emparejar",
+    "lista": 0,
+    "correcta": 5,
+    "explica": {
+     "error": {
+      "en": "Choosing 'a candidate who lost a village election' because the speaker mentions that 'the council had picked' another plan. But nobody stands for election; a plan is rejected.",
+      "es": "Elegir 'a candidate who lost a village election' porque se menciona que 'the council had picked' otro plan. Pero nadie se presenta a elecciones; se rechaza un plan."
+     },
+     "regla": {
+      "en": "Decisions by a council do not mean an election. Check what exactly was rejected.",
+      "es": "Las decisiones de un ayuntamiento no implican unas elecciones. Comprueba qué se rechazó exactamente."
+     },
+     "correcto": {
+      "en": "'A folder marked Rejected… a plan for a riverside park' is a plan for a park that was turned down.",
+      "es": "'A folder marked Rejected… a plan for a riverside park' es un plan para un parque que fue rechazado."
+     }
+    },
+    "explicacion": "Decisions by a council do not mean an election. Check what exactly was rejected. 'A folder marked Rejected… a plan for a riverside park' is a plan for a park that was turned down."
+   },
+   {
+    "n": 4,
+    "tipo": "emparejar",
+    "lista": 0,
+    "correcta": 7,
+    "explica": {
+     "error": {
+      "en": "Choosing 'a candidate who lost a village election' because the speaker says the man 'lost' and that winners 'come and go'. But the contest is a ten-kilometre race.",
+      "es": "Elegir 'a candidate who lost a village election' porque dice que el hombre 'lost' y que los ganadores 'come and go'. Pero la competición es una carrera de diez kilómetros."
+     },
+     "regla": {
+      "en": "The word 'lost' is not enough. Identify the kind of competition: here a 'race' and a 'line'.",
+      "es": "La palabra 'lost' no basta. Identifica el tipo de competición: aquí una 'race' y una 'line'."
+     },
+     "correcto": {
+      "en": "'The man who came second, a baker… lost by a second, and still crossed the line smiling' is a runner who finished second.",
+      "es": "'The man who came second, a baker… lost by a second, and still crossed the line smiling' es un corredor que quedó segundo."
+     }
+    },
+    "explicacion": "The word 'lost' is not enough. Identify the kind of competition: here a 'race' and a 'line'. 'The man who came second, a baker… lost by a second, and still crossed the line smiling' is a runner who finished second."
+   },
+   {
+    "n": 5,
+    "tipo": "emparejar",
+    "lista": 0,
+    "correcta": 0,
+    "explica": {
+     "error": {
+      "en": "Choosing 'a family inventor nobody took seriously' because the speaker talks about her family and their opinions. But nobody here invents anything.",
+      "es": "Elegir 'a family inventor nobody took seriously' porque habla de su familia y sus opiniones. Pero aquí nadie inventa nada."
+     },
+     "regla": {
+      "en": "Look for the object of the memory, not the people giving opinions. The family is only the audience.",
+      "es": "Busca el objeto del recuerdo, no a quienes opinan. La familia es solo el público."
+     },
+     "correcto": {
+      "en": "'My grandmother's bakery closed after only three years' is a grandmother's unsuccessful shop.",
+      "es": "'My grandmother's bakery closed after only three years' es la tienda fracasada de una abuela."
+     }
+    },
+    "explicacion": "Look for the object of the memory, not the people giving opinions. The family is only the audience. 'My grandmother's bakery closed after only three years' is a grandmother's unsuccessful shop."
+   },
+   {
+    "n": 6,
+    "tipo": "emparejar",
+    "lista": 1,
+    "correcta": 4,
+    "explica": {
+     "error": {
+      "en": "Choosing 'Nobody really wants to hear stories about failure' because the speaker says 'People laugh'. But the same speaker says strangers sing about the defeats in pubs.",
+      "es": "Elegir 'Nobody really wants to hear stories about failure' porque dice 'People laugh'. Pero el mismo hablante dice que desconocidos cantan las derrotas en los pubs."
+     },
+     "regla": {
+      "en": "The conclusion usually comes near the end of the talk. Look for the idea after 'but' or 'whole idea'.",
+      "es": "La conclusión suele estar cerca del final. Busca la idea tras 'but' o 'whole idea'."
+     },
+     "correcto": {
+      "en": "'A crowd that can sing about losing makes our own disappointments easier to accept' means remembering defeats helps people accept their own disappointments.",
+      "es": "'A crowd that can sing about losing makes our own disappointments easier to accept' significa que recordar derrotas ayuda a aceptar las propias decepciones."
+     }
+    },
+    "explicacion": "The conclusion usually comes near the end of the talk. Look for the idea after 'but' or 'whole idea'. 'A crowd that can sing about losing makes our own disappointments easier to accept' means remembering defeats helps people accept their own disappointments."
+   },
+   {
+    "n": 7,
+    "tipo": "emparejar",
+    "lista": 1,
+    "correcta": 1,
+    "explica": {
+     "error": {
+      "en": "Choosing 'The loser should have stopped trying much earlier' because the family saw him as 'a dreamer who wasted the savings'. But that was the family's opinion, not the speaker's conclusion.",
+      "es": "Elegir 'The loser should have stopped trying much earlier' porque la familia lo veía como 'a dreamer who wasted the savings'. Pero esa era la opinión de la familia, no la conclusión de la hablante."
+     },
+     "regla": {
+      "en": "Separate other people's opinions from the speaker's own conclusion, which often comes with 'I think'.",
+      "es": "Separa las opiniones de otros de la conclusión propia de la hablante, que suele venir con 'I think'."
+     },
+     "correcto": {
+      "en": "'Still, the hinge is real, and it's in homes all over the place' shows that a failed project can leave something useful behind.",
+      "es": "'Still, the hinge is real, and it's in homes all over the place' muestra que un proyecto fracasado puede dejar algo útil."
+     }
+    },
+    "explicacion": "Separate other people's opinions from the speaker's own conclusion, which often comes with 'I think'. 'Still, the hinge is real, and it's in homes all over the place' shows that a failed project can leave something useful behind."
+   },
+   {
+    "n": 8,
+    "tipo": "emparejar",
+    "lista": 1,
+    "correcta": 2,
+    "explica": {
+     "error": {
+      "en": "Choosing 'A failed project can leave something useful behind' because the park's best ideas were borrowed. But the speaker's point is what the official record hides.",
+      "es": "Elegir 'A failed project can leave something useful behind' porque se tomaron prestadas las mejores ideas del parque. Pero lo que concluye es lo que oculta el registro oficial."
+     },
+     "regla": {
+      "en": "Look at the final sentence of the talk: it usually states the conclusion in general terms.",
+      "es": "Fíjate en la última frase de la intervención: suele expresar la conclusión en términos generales."
+     },
+     "correcto": {
+      "en": "'The record tells you which plan won, but it hides how much of the other one was used' means official records hide the losing side's contribution.",
+      "es": "'The record tells you which plan won, but it hides how much of the other one was used' significa que los registros oficiales ocultan la aportación del bando perdedor."
+     }
+    },
+    "explicacion": "Look at the final sentence of the talk: it usually states the conclusion in general terms. 'The record tells you which plan won, but it hides how much of the other one was used' means official records hide the losing side's contribution."
+   },
+   {
+    "n": 9,
+    "tipo": "emparejar",
+    "lista": 1,
+    "correcta": 0,
+    "explica": {
+     "error": {
+      "en": "Choosing 'Remembering defeats helps people accept their own disappointments' because people tell the baker's story to their children. But the speaker compares him with the winner, not with their own feelings.",
+      "es": "Elegir 'Remembering defeats helps people accept their own disappointments' porque la gente cuenta la historia del panadero a sus hijos. Pero el hablante lo compara con el ganador, no con sus propios sentimientos."
+     },
+     "regla": {
+      "en": "Notice comparisons. 'More than most champions can say' compares the loser with the winner.",
+      "es": "Fíjate en las comparaciones. 'More than most champions can say' compara al perdedor con el ganador."
+     },
+     "correcto": {
+      "en": "'Winners come and go… To me, he got the better result' means the runner-up is remembered more warmly than the winner.",
+      "es": "'Winners come and go… To me, he got the better result' significa que el segundo se recuerda con más cariño que el ganador."
+     }
+    },
+    "explicacion": "Notice comparisons. 'More than most champions can say' compares the loser with the winner. 'Winners come and go… To me, he got the better result' means the runner-up is remembered more warmly than the winner."
+   },
+   {
+    "n": 10,
+    "tipo": "emparejar",
+    "lista": 1,
+    "correcta": 3,
+    "explica": {
+     "error": {
+      "en": "Choosing 'Official records hide how much the losing side contributed' because the speaker says 'nobody keeps the accounts'. But the point is that memories differ, not that records are unfair.",
+      "es": "Elegir 'Official records hide how much the losing side contributed' porque dice 'nobody keeps the accounts'. Pero lo que concluye es que los recuerdos difieren, no que los registros sean injustos."
+     },
+     "regla": {
+      "en": "Collect the examples before deciding: three relatives give three different versions of the same event.",
+      "es": "Reúne los ejemplos antes de decidir: tres familiares dan tres versiones distintas del mismo hecho."
+     },
+     "correcto": {
+      "en": "'Each version tells you about the person speaking… memory keeps changing depending on who is holding it' means people remember the same failure in different ways.",
+      "es": "'Each version tells you about the person speaking… memory keeps changing depending on who is holding it' significa que la gente recuerda el mismo fracaso de maneras distintas."
+     }
+    },
+    "explicacion": "Collect the examples before deciding: three relatives give three different versions of the same event. 'Each version tells you about the person speaking… memory keeps changing depending on who is holding it' means people remember the same failure in different ways."
+   }
+  ],
+  "examen": "c1",
+  "nombreParte": "Five speakers, two tasks",
+  "minutos": 10,
+  "examenNumero": 19,
+  "id": "g-c1-listening-4-x19"
+ },
+ {
+  "destreza": "speaking",
+  "parte": 1,
+  "titulo": "Interview",
+  "instrucciones": "The examiner asks you some questions about yourself. Answer each one in a few clear sentences, giving reasons and examples. You have about two minutes.",
+  "items": [
+   {
+    "n": 1,
+    "tipo": "hablar",
+    "interlocutor": "Good morning. My name is Ms Wexford, and I'll be listening to you today. Could you each tell me your name, please? Thank you. Now, I'd like to ask you some questions about yourselves.",
+    "preguntas": [
+     "Where do you live, and what do you like most about your neighbourhood?",
+     "How do you usually spend your free time during the week?",
+     "What are you studying or working on at the moment, and what do you enjoy about it?",
+     "Do you do any sport or exercise regularly? Tell us about it.",
+     "Some people wear a watch or band that counts their steps and heartbeats. Would you ever use one?",
+     "What would you like to be doing in five years' time?"
+    ],
+    "segundos": 120,
+    "modelo": "A good candidate answers each question in two or three connected sentences, gives a reason or a short example, avoids one-word replies, uses a range of tenses (present habits, a past experience, future plans) and reacts naturally, for instance by weighing the pros and cons of wearing a heart-rate band."
+   }
+  ],
+  "examen": "c1",
+  "nombreParte": "Interview",
+  "minutos": 2,
+  "examenNumero": 19,
+  "id": "g-c1-speaking-1-x19"
+ },
+ {
+  "destreza": "speaking",
+  "parte": 2,
+  "titulo": "Long turn",
+  "instrucciones": "Each candidate in turn receives three photos and compares two of them, answering the two questions printed above the photos. Then the partner answers a short question. You have about one minute for your own turn.",
+  "items": [
+   {
+    "n": 1,
+    "tipo": "hablar",
+    "interlocutor": "Now, Candidate A, here are your photos. They show people keeping an eye on their health in different ways. I'd like you to compare two of the photos and say why these people might want to keep track of their bodies, and how useful it could be for each of them. Remember, you have about one minute. Candidate B, afterwards I'll ask you a short question.",
+    "imagenes": [
+     "A runner stops on a muddy hillside path at dawn and squints at a small screen on her wrist, her breath steaming in the cold air.",
+     "An elderly man sits at a kitchen table with a blood pressure cuff on his arm, a notebook full of handwritten numbers and a cup of tea beside him.",
+     "A teenager lies asleep in a messy bedroom with a thin ring on one finger, while a phone on the bedside table glows with a colourful chart."
+    ],
+    "preguntas": [
+     "Why might these people want to keep track of their bodies?",
+     "How useful could it be for each of them?",
+     "Would you like to have a device like this yourself?"
+    ],
+    "segundos": 60,
+    "modelo": "A good answer compares two photos (for example the runner and the elderly man). It explains different motives: training and performance versus health worries and doctor's advice. It judges usefulness with reasons and some balance, such as motivation and early warnings against anxiety and obsession with numbers. It uses comparing language (whereas, unlike, in contrast) and speculates with may, might and probably."
+   },
+   {
+    "n": 2,
+    "tipo": "hablar",
+    "interlocutor": "Now, Candidate B, here are your photos. They show people in situations where their hearts may be beating faster than usual. I'd like you to compare two of the photos and say why their hearts might be racing, and how each person would feel about seeing their heart rate on a screen at that moment. Remember, you have about one minute. Candidate A, afterwards I'll ask you a short question.",
+    "imagenes": [
+     "A young woman stands on a sunny balcony with her eyes closed, breathing slowly, a phone in her hand showing a smooth, calm line.",
+     "A line of laughing friends waits in a fairground queue below a huge looping rollercoaster, one boy gripping the rail with both hands.",
+     "A nervous student sits in a silent exam hall, staring at a blank page while the clock on the wall ticks towards the start."
+    ],
+    "preguntas": [
+     "Why might their hearts be racing in these situations?",
+     "How would each person feel about seeing their heart rate on a screen at that moment?",
+     "Do you stay calm when you are under pressure?"
+    ],
+    "segundos": 60,
+    "modelo": "A good answer compares two photos (for example the fairground queue and the exam hall). It explains that excitement and fear or stress both speed up the heart, but the feelings are very different. It imagines reactions: the boy might laugh at the number, whereas the student might panic or perhaps feel reassured. It uses speculation (could, may, must be) and comparing language, and gives reasons."
+   }
+  ],
+  "examen": "c1",
+  "nombreParte": "Long turn",
+  "minutos": 4,
+  "examenNumero": 19,
+  "id": "g-c1-speaking-2-x19"
+ },
+ {
+  "destreza": "speaking",
+  "parte": 3,
+  "titulo": "Collaborative task",
+  "instrucciones": "Talk to your partner about the question in the middle of the sheet and the five ideas around it. Discuss for about two minutes. Then you will have about one minute to decide together. You have 15 seconds to read the task first.",
+  "items": [
+   {
+    "n": 1,
+    "tipo": "hablar",
+    "interlocutor": "Now, I'd like you to talk about something together for about two minutes. Here is a task for you. Please look at it for a moment. Some schools are worried about their students' health. Talk to each other about how a school could encourage students to look after their hearts and which ideas might work. You have about two minutes for this discussion. After that, you will have about one minute to decide which idea would work best.",
+    "preguntaCentral": "How could a school encourage students to look after their hearts?",
+    "ideas": [
+     "a heart-rate challenge between classes",
+     "longer outdoor breaks",
+     "lessons on how the body works",
+     "free fitness bands for every student",
+     "a quiet room for relaxing"
+    ],
+    "preguntas": [
+     "Which idea would work best in a school like yours, and why?"
+    ],
+    "segundos": 180,
+    "segundosLectura": 15,
+    "modelo": "Good candidates discuss each idea in turn, giving advantages and drawbacks: the challenge could be fun and competitive but might embarrass less fit students; outdoor breaks are cheap and simple; lessons give knowledge; fitness bands are costly and may cause worry about numbers; a quiet room helps with stress. They invite their partner, agree and disagree politely, build on each other's points, and in the final minute reach a reasoned decision."
+   }
+  ],
+  "examen": "c1",
+  "nombreParte": "Collaborative task",
+  "minutos": 4,
+  "examenNumero": 19,
+  "id": "g-c1-speaking-3-x19"
+ },
+ {
+  "destreza": "speaking",
+  "parte": 4,
+  "titulo": "Discussion",
+  "instrucciones": "The examiner asks you and your partner some more questions related to the topic of the collaborative task. Answer in turn and react to what your partner says. You have about five minutes.",
+  "items": [
+   {
+    "n": 1,
+    "tipo": "hablar",
+    "interlocutor": "Thank you. Now we're going to talk about some more general questions related to what you have just discussed.",
+    "preguntas": [
+     "Do you know anyone who regularly checks their steps, sleep or heartbeat? What do they say about it?",
+     "What are the benefits of having so much information about our own bodies?",
+     "Can counting every heartbeat ever be bad for our wellbeing? Why, or why not?",
+     "Who should be allowed to see this kind of personal health data: doctors, employers, insurance companies, families?",
+     "Do you think that in the future we will rely on machines more than on our own feelings to know how we are?",
+     "To what extent is a healthy life a personal responsibility, and to what extent is it the job of society?"
+    ],
+    "segundos": 300,
+    "modelo": "Good candidates give opinions with reasons and examples, move from personal experience to wider social issues (privacy, fairness, trust in technology), consider both sides, use hedging and linkers (however, on the other hand, to some extent), and respond to their partner's views instead of only waiting for their own turn."
+   }
+  ],
+  "examen": "c1",
+  "nombreParte": "Discussion",
+  "minutos": 5,
+  "examenNumero": 19,
+  "id": "g-c1-speaking-4-x19"
+ }
+]
