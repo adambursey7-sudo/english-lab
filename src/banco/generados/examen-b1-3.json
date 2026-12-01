@@ -1366,7 +1366,7 @@
    {
     "n": 3,
     "tipo": "opciones",
-    "pregunta": "What did Sean bring to the language club?",
+    "pregunta": "What did the boy bring to the language club?",
     "opciones": [
      "A board game with words",
      "A bag of cakes",
@@ -1379,8 +1379,8 @@
       "es": "Los hablantes nombran cosas que se quedaron en casa. Elige lo que realmente se llevó."
      },
      "correcto": {
-      "en": "Sean says \"I brought a board game with words\", so he brought the board game.",
-      "es": "Sean dice \"I brought a board game with words\", así que trajo el juego de mesa."
+      "en": "The boy says \"I brought a board game with words\", so he brought the board game.",
+      "es": "El chico dice \"I brought a board game with words\", así que trajo el juego de mesa."
      },
      "porOpcion": [
       null,
@@ -1389,12 +1389,12 @@
        "es": "Chloe quería traer pasteles, pero los dejó en casa."
       },
       {
-       "en": "Sean says \"the cards are at home\", so he did not bring them.",
-       "es": "Sean dice \"the cards are at home\", así que no las trajo."
+       "en": "The boy says \"the cards are at home\", so he did not bring them.",
+       "es": "El chico dice \"the cards are at home\", así que no las trajo."
       }
      ]
     },
-    "explicacion": "The speakers mention things that were left at home. Choose the thing that was really brought. Sean says \"I brought a board game with words\", so he brought the board game."
+    "explicacion": "The speakers mention things that were left at home. Choose the thing that was really brought. The boy says \"I brought a board game with words\", so he brought the board game."
    },
    {
     "n": 4,
@@ -1691,7 +1691,7 @@
    {
     "n": 1,
     "tipo": "opciones",
-    "pregunta": "What is Lucy's problem?",
+    "pregunta": "What is the girl's problem?",
     "opciones": [
      "She can't choose between two languages.",
      "She doesn't like her new teacher.",
@@ -1704,8 +1704,8 @@
       "es": "Para la idea general, fíjate en la primera frase en la que alguien dice lo que tiene que hacer."
      },
      "correcto": {
-      "en": "Lucy says \"I have to choose Chinese or Italian for next year, and I can't decide\", so she cannot choose between two languages.",
-      "es": "Lucy dice \"I have to choose Chinese or Italian for next year, and I can't decide\", así que no puede elegir entre dos idiomas."
+      "en": "The girl says \"I have to choose Chinese or Italian for next year, and I can't decide\", so she cannot choose between two languages.",
+      "es": "La chica dice \"I have to choose Chinese or Italian for next year, and I can't decide\", así que no puede elegir entre dos idiomas."
      },
      "porOpcion": [
       null,
@@ -1719,7 +1719,7 @@
       }
      ]
     },
-    "explicacion": "For the general idea, look at the first sentence where a speaker says what she needs to do. Lucy says \"I have to choose Chinese or Italian for next year, and I can't decide\", so she cannot choose between two languages."
+    "explicacion": "For the general idea, look at the first sentence where a speaker says what she needs to do. The girl says \"I have to choose Chinese or Italian for next year, and I can't decide\", so she cannot choose between two languages."
    },
    {
     "n": 2,
