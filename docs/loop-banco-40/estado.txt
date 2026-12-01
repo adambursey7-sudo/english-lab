@@ -8,9 +8,9 @@ B2        6            6                34
 B1        6            4                34
 PAU      20            6                20
 
-CUPO GASTADO EN EXÁMENES NUEVOS: 139 llamadas (B2 2: 8; PAU 15: 4; C1 15: 9; B1 3: 8; PAU 16: 2; B2 3: 8; PAU 17:
+CUPO GASTADO EN EXÁMENES NUEVOS: 140 llamadas (B2 2: 8; PAU 15: 4; C1 15: 9; B1 3: 8; PAU 16: 2; B2 3: 8; PAU 17:
 3; C1 16: 10; B1 4: 9; B2 4: 8; PAU 18: 3; C1 17: 10; B1 5: 8; B2 5: 8; PAU 19: 3; C1 18: 9;
-B1 6: 8; B2 6: 8; PAU 20: 3; C1 19: 10). Faltan 109 exámenes, unas 788 llamadas.
+B1 6: 8; B2 6: 8; PAU 20: 3; C1 19: 10; B1 7 parado en la primera llamada: 1). Faltan 109 exámenes, unas 788 llamadas.
 
 REPARTO EN SESIONES PARALELAS (30/11, lo pidió Adam: «terminar lo antes posible, si quieres más sesiones me lo
 pides»). Instrucciones para él: docs\loop-banco-40\sesiones\LEEME-para-Adam.txt. Receta común: como-revisar.txt.
@@ -58,6 +58,17 @@ GitHub (Adam no lo ha pedido en esta tanda). Loop parado a la espera de Adam. Si
 C1 20. Al llegar al C1 20 se cumple el hito de 20 de ese tipo: parar y avisar.
 ADAM PIDIÓ «súbelo a GitHub» (1/12 por la tarde): la cuarta tanda (B1 6, B2 6, PAU 20 y C1 19) ya está subida a
 la rama aparte. Sigue sin unir a la principal; cada subida nueva necesita que la pida.
+PETICIONES NUEVAS DE ADAM (1/12 por la noche). Pidió seguir en otra sesión; el prompt está en
+sesiones/seguir-otra-sesion.txt. Orden:
+ 1) Que el alumno vea qué exámenes y partes ha hecho y cuáles no, los intentos que lleva y un color según el
+    resultado: verde si perfecto, amarillo si a medias, rojo si mal o sin hacer. HOY NO ES ASÍ: el color sale del
+    número de veces (src/motor/historial.ts, función semaforo: primera vez verde, segunda amarillo, tercera
+    rojo). Falta decidir con Adam, con boceto: corte entre amarillo y rojo, si cuenta el mejor intento o el
+    último, y el color de Writing y Speaking.
+ 2) Preguntó «¿se están mandando los correos?». Respuesta dada: NO; esa parte no está hecha (tramos 2 y 3 del
+    plan) y no existe correo-clave.txt ni correo.json en la carpeta de entregas.
+ 3) Quinta tanda (pidió «sigue con otra tanda»): B1 7, B2 7, PAU 21, C1 20 (hito). El B1 7 se lanzó y se paró en
+    la primera llamada al cambiar de sesión: nada guardado en el generador, hay que lanzarlo de nuevo.
 
 SEGUNDA TANDA (30/11 noche): Adam dijo «sigue generando exámenes» y después se fue de casa (avisar por Telegram
 al terminar cada examen, sin rutas ni códigos). Lo nuevo se guarda con commit local; no se sube a GitHub ni se une

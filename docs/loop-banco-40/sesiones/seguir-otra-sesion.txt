@@ -1,0 +1,51 @@
+Sigue con English Lab, la app de exámenes de inglés de mis alumnos. Carpeta de trabajo:
+C:\dev\english-lab-t-banco-40 (rama loop/banco-40). Antes de tocar nada lee:
+- docs\loop-banco-40.txt (plan y reglas del encargo «Banco de 40»)
+- docs\loop-banco-40\estado.txt (por dónde va; el bloque «PETICIONES NUEVAS DE ADAM (1/12 por la noche)»)
+- docs\loop-banco-40\como-revisar.txt (receta para revisar un examen)
+- tu memoria «english-lab-banco-40»
+
+Hay tres cosas, en este orden. Para al terminar cada una y cuéntame cómo ha quedado antes de seguir.
+
+1) QUE EL ALUMNO VEA LO QUE HA HECHO Y CÓMO LE HA IDO
+   Quiero que cada alumno vea de un vistazo qué exámenes y qué partes ha hecho y cuáles no, cuántos intentos
+   lleva en cada uno, y un color según el resultado:
+   - verde: lo ha hecho perfecto
+   - amarillo: lo ha hecho a medias
+   - rojo: lo ha hecho mal o no lo ha hecho
+   Hoy no funciona así. El color sale del número de veces que se ha hecho el ejercicio (la primera vez verde,
+   la segunda amarillo, la tercera rojo), no de la nota: está en src\motor\historial.ts (función «semaforo») y
+   lo usan Inicio, Mis resultados, la pantalla del ejercicio y la insignia de «vez». Además la app solo guarda
+   las respuestas del último intento de cada ejercicio.
+   Qué hay que hacer:
+   - Revisar primero, con la app abierta, qué ve hoy un alumno al terminar un ejercicio y al terminar un examen
+     entero: si queda marcado como hecho, si se cuenta el intento y si se ve en la lista de exámenes.
+   - Cambiar el color para que dependa del resultado. Yo no he dicho dónde está el corte entre amarillo y
+     rojo, ni si cuenta el mejor intento o el último, ni qué color llevan el Writing y el Speaking (no tienen
+     nota automática). Enséñame dos o tres formas con boceto, con ventajas e inconvenientes, y elijo yo.
+   - Que el color no sea lo único: que también se lea con palabras («Sin hacer», «3 intentos», «18 de 20»).
+   - Que se vea en el examen entero y en cada parte.
+   Comprueba ejecutando la app, no solo con las pruebas. Al acabar, revisión de código en nivel bajo.
+
+2) LOS CORREOS
+   Hoy NO se manda ningún correo: esa parte no está hecha. En el plan son los tramos 2 (guardar todos los
+   intentos de cada alumno, también en el servidor del PC) y 3 (avisos y un correo corto por intento).
+   Hazlos siguiendo el plan y pruébalos con un servidor de correo de mentira y una carpeta de mentira.
+   - No toques los datos reales de C:\dev\english-lab-entregas ni reinicies el servidor abierto sin avisarme.
+   - La contraseña de la cuenta la dejo yo en C:\dev\english-lab-entregas\correo-clave.txt. Hoy ese archivo no
+     existe. No me pidas nunca que la pegue en el chat; dime solo los pasos para crearla si me hacen falta.
+   - El repositorio es público: ni correos, ni contraseñas, ni apellidos de alumnos dentro.
+   Como toca red y datos de alumnos: revisión de código en nivel medio y revisión de seguridad al final.
+
+3) LA QUINTA TANDA DE EXÁMENES
+   Tocan un B1 (número 7), un B2 (número 7), una PAU (número 21) y el C1 número 20. Al meter el C1 número 20 se
+   llega a 20 exámenes de C1: para y avísame. Uno a uno, resolviendo cada uno sin mirar la clave, con su ficha
+   de revisión, igual que las tandas anteriores. El generador está en C:\dev\examenes-lab.
+   El B1 número 7 se empezó a generar y lo paré en la primera llamada: no hay nada guardado, hay que lanzarlo
+   de nuevo desde cero. Un solo examen generándose a la vez (el portátil va justo de memoria).
+
+REGLAS DE SIEMPRE
+- Guarda en mi PC con commit. No subas nada a GitHub ni lo unas a la rama principal hasta que yo lo pida.
+- Háblame en español sencillo, con frases cortas y sin códigos ni nombres internos.
+- Actualiza estado.txt y la página de bocetos (https://claude.ai/artifact/XuVPhxWCk4inFX75GfJgaf) cuando
+  cierres cada cosa.
