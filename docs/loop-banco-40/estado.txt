@@ -3,10 +3,10 @@ Plan: docs\loop-banco-40.txt
 
 AVANCE DE EXÁMENES (meta: 40 de cada tipo)
 Tipo   Hechos   Revisados uno a uno   Faltan
-C1       19            5                21
-B2        6            6                34
-B1        6            4                34
-PAU      20            6                20
+C1       20            6                20
+B2        7            7                33
+B1        7            5                33
+PAU      21            7                19
 
 CUPO GASTADO EN EXÁMENES NUEVOS: 140 llamadas (B2 2: 8; PAU 15: 4; C1 15: 9; B1 3: 8; PAU 16: 2; B2 3: 8; PAU 17:
 3; C1 16: 10; B1 4: 9; B2 4: 8; PAU 18: 3; C1 17: 10; B1 5: 8; B2 5: 8; PAU 19: 3; C1 18: 9;
@@ -58,6 +58,12 @@ GitHub (Adam no lo ha pedido en esta tanda). Loop parado a la espera de Adam. Si
 C1 20. Al llegar al C1 20 se cumple el hito de 20 de ese tipo: parar y avisar.
 ADAM PIDIÓ «súbelo a GitHub» (1/12 por la tarde): la cuarta tanda (B1 6, B2 6, PAU 20 y C1 19) ya está subida a
 la rama aparte. Sigue sin unir a la principal; cada subida nueva necesita que la pida.
+QUINTA TANDA CERRADA (1/12, 22:30, en el repaso de noche, rama loop/repaso-noche; commits locales, sin subir):
+B1 7 (nota 9,8, 8 llamadas, 57/57 a ciegas), B2 7 (9,8, 8, 81/82), PAU 21 (10, 3, 10/10, sin cambios) y C1 20
+(9,9, 9, 86/86). HITO: 20 EXÁMENES DE C1. Fichas en revision/. Revisión a ciegas hecha por un revisor aparte
+(subagente) con revision-ciega.mjs. El generador ya veta nombres de alumnos, raíz = respuesta y nombres de las
+preguntas del Listening que no se oyen; «Maria» → «Greta» en 7 exámenes antiguos. Siguientes: B1 8, B2 8, PAU 22, C1 21.
+
 PETICIONES NUEVAS DE ADAM (1/12 por la noche). Pidió seguir en otra sesión; el prompt está en
 sesiones/seguir-otra-sesion.txt. Orden:
  1) Que el alumno vea qué exámenes y partes ha hecho y cuáles no, los intentos que lleva y un color según el

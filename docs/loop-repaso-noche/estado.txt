@@ -1,5 +1,11 @@
 ESTADO DEL REPASO DE NOCHE (rama loop/repaso-noche, sale de loop/banco-40)
 
+>>> LOOP CERRADO el 1/12 a las 22:30: la lista se quedó sin nada que hacer sin Adam. <<<
+>>> HITO: EL BANCO LLEGA A 20 EXÁMENES DE C1 (C1 20, commit f32cfed). <<<
+Informe: docs\loop-repaso-noche\informe-para-Adam.txt · Bocetos: https://claude.ai/artifact/X6og82dQ9495k9Xt46tKj8
+Quinta tanda completa: B1 7 (2215386), B2 7 (e0e7cd7), PAU 21 (653ece7), C1 20 (f32cfed). Generador: 43b23dd,
+26fe97e, 1ca2888, db99d5f (y 12523a5, reglas nuevas). Nada subido a GitHub ni unido a la principal.
+
 POR DÓNDE VOY
 - Vuelta 1 (1/12, 20:00): recorrido entero hecho con datos de mentira (alumna Lucía, invitado y profesor).
   Recorrido: salida\recorridos\repaso.mjs (servidor de prueba 4392, app 5292). Capturas en salida\repaso\antes\.
@@ -69,9 +75,11 @@ LISTA (ordenada por lo que más nota un alumno; [x] = hecho)
 11. [x] Repaso rápido de «Mis palabras» (tarjetas: palabra → significado → «me la sé»).
 12. [x] Crear examen propio: solo existe en la versión de venta (#/crear). Repasarlo en modo producto.
 13. [x] Generador del PC: leer fichas de revisión, arreglar defectos repetidos, nombres de alumnos prohibidos.
-14. [ ] Quinta tanda: B1 7, B2 7, PAU 21, C1 20 (11 consultas como mucho cada uno, de uno en uno).
+14. [x] Quinta tanda: B1 7, B2 7, PAU 21, C1 20 (11 consultas como mucho cada uno, de uno en uno).
 
 HECHO (con su commit)
+- f32cfed C1 20 nuevo, revisado uno a uno, con sus cuatro audios (HITO: 20 C1; generador db99d5f).
+- Última vuelta: recorrido completo repetido sin errores; informe y boceto final.
 - 653ece7 PAU 21 nueva, revisada una a una, sin cambios (generador: 1ca2888).
 - e0e7cd7 B2 7 nuevo, revisado uno a uno, con sus cuatro audios (generador: 26fe97e).
 - 2215386 B1 7 nuevo, revisado uno a uno, con sus cuatro audios (generador: 43b23dd).
