@@ -290,7 +290,7 @@ function ResumenPopup({ vineta, fallos, onVerTodo }: { vineta?: 1 | 2 | 3 | 4 | 
           <img src={`${import.meta.env.BASE_URL}img/vineta-${vineta}.png`} alt={FRASES_VINETA[vineta]} />
         </button>
       )}
-      {vineta && conFallos && <img className="kate-mini" src={`${import.meta.env.BASE_URL}img/vineta-${vineta}.png`} alt={FRASES_VINETA[vineta]} />}
+      {/* Con fallos no va la Kate pequeña: la viñeta grande de la corrección ya se ve arriba, detrás del velo. */}
       {conFallos && (
         <div className="resumen-fallos" role="dialog" aria-label="Por qué fallaste" onClick={(e) => e.stopPropagation()}>
           <h2>{fallos.length === 1 ? 'Un fallo' : `${fallos.length} fallos`}: esto es lo que pasó</h2>
