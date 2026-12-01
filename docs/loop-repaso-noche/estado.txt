@@ -9,8 +9,9 @@ POR DÓNDE VOY
   en nivel bajo hecha: encontró un fallo (intento rechazado salía como «llegado»), arreglado.
 - Vuelta 4 (21:00): puntos 4, 5, 6 y 7 hechos (PIN revisado sin cambios, tamaños, letra, Kate del pop-up).
 - Vuelta 5 (21:10): punto 8 hecho (Mi progreso reordenado). Cierra la zona de interfaz.
-- Siguiente vuelta: punto 9 (animaciones). Luego 10 sonidos, 12 crear examen (modo producto), 13-14 generador y
-  quinta tanda. Revisión de código en nivel bajo al cerrar animaciones+sonidos.
+- Vuelta 6 (21:20): punto 9 hecho (animaciones). Probado normal y con «menos movimiento» (salida\recorridos\anim.mjs).
+- Siguiente vuelta: punto 10 (sonidos con Web Audio, interruptor visible y recordado). Después revisión de código
+  en nivel bajo (animaciones + sonidos). Luego 12 crear examen (modo producto), 13-14 generador y quinta tanda.
 - Página de bocetos: https://claude.ai/artifact/X6og82dQ9495k9Xt46tKj8
   Se publica desde el scratchpad de la sesión (bocetos-noche); copia en docs\loop-repaso-noche\bocetos\.
   Si el scratchpad se borra, copiar la carpeta bocetos allí y publicar con url = el enlace de arriba.
@@ -34,7 +35,7 @@ LISTA (ordenada por lo que más nota un alumno; [x] = hecho)
 7. [x] Pop-up de la nota: la Kate pequeña se monta encima de la viñeta grande de detrás y parece repetida.
 8. [x] Mi progreso es muy largo: 19 exámenes en «Mis exámenes» uno debajo de otro antes de «Para mejorar».
        Mejor lo útil arriba (Para mejorar, Mis palabras) y los exámenes plegados o solo los empezados.
-9. [ ] Animaciones: casi no hay. Candidatas: abrir pantalla (aclarar), nota que sube, guardar palabra.
+9. [x] Animaciones: casi no hay. Candidatas: abrir pantalla (aclarar), nota que sube, guardar palabra.
        Con prefers-reduced-motion apagadas.
 10. [ ] Sonidos: no hay. Generados con Web Audio: terminar ejercicio, parte perfecta, palabra guardada, aviso
        enviado. Interruptor visible y recordado. Nunca con Listening sonando ni grabando.
@@ -44,6 +45,8 @@ LISTA (ordenada por lo que más nota un alumno; [x] = hecho)
 14. [ ] Quinta tanda: B1 7, B2 7, PAU 21, C1 20 (11 consultas como mucho cada uno, de uno en uno).
 
 HECHO (con su commit)
+- 7b48afb Animaciones: pantalla que aparece, botones que se hunden, opción elegida, nota y barra que crece (y
+  vuelve a crecer al cerrar la ventana de la nota), avisos que aparecen. Todo con prefers-reduced-motion apagado.
 - 541056e Mi progreso: resumen, Para mejorar, Notas, Mis palabras y después Mis exámenes (empezados a la vista,
   sin empezar plegados). 7710 → 6274 px de alto con la misma alumna.
 - 860571e «Salir» y «Practicar» a 40 px; etiquetas pequeñas a 12,5 px. Recorrido completo repetido: solo quedan
