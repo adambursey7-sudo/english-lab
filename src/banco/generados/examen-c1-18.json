@@ -1,0 +1,3140 @@
+[
+ {
+  "destreza": "reading-use",
+  "parte": 1,
+  "titulo": "A new script for saying goodbye",
+  "instrucciones": "Read the text below and choose the best word (A, B, C or D) for each gap.",
+  "texto": "For generations, the funeral followed a script that hardly anyone dared to {{1}}: black clothes, a hushed church and a formal speech about the person who had died. Today that script is being quietly rewritten, and many families now arrange a gathering that feels more like a reunion, with bright colours, favourite songs and stories {{2}} around a long table. Funeral director Fiona Kapoor says the change is {{3}} by a wish for honesty. \"People no longer want to hide their sadness behind ritual,\" she explains. \"They want a farewell that reflects the person, not just the occasion.\"\n\nTechnology has played its part, too. Relatives who live abroad can now {{4}} part in the service online, and some families keep a shared page where memories are posted for years afterwards. Not everyone is comfortable with this, however, and older mourners sometimes feel that a screen {{5}} the ceremony. Even so, most agree that the old customs have not vanished; they have simply been {{6}} to fit lives that are scattered across several countries. What matters, Kapoor believes, is not the form but the sense of {{7}} that it creates. \"A ritual works when it brings people together and gives them something to hold on to,\" she says, \"and that is as true now as it ever was, {{8}} of how it looks.\"",
+  "items": [
+   {
+    "n": 1,
+    "tipo": "opciones",
+    "opciones": [
+     "suspect",
+     "argue",
+     "question",
+     "examine"
+    ],
+    "correcta": 2,
+    "explica": {
+     "regla": {
+      "en": "To question something is to doubt or challenge an accepted idea. \"Dare to question\" is a natural pattern.",
+      "es": "Question significa cuestionar o poner en duda algo aceptado. «Dare to question» es una combinación natural."
+     },
+     "correcto": {
+      "en": "Nobody dared to question the script of \"black clothes\" and \"a formal speech\", because it was simply accepted.",
+      "es": "Nadie se atrevía a cuestionar el guion de «black clothes» y «a formal speech», porque se aceptaba sin más."
+     },
+     "porOpcion": [
+      {
+       "en": "You suspect a hidden fact or a person, not a tradition that everyone can see.",
+       "es": "Se sospecha un hecho oculto o a una persona, no una tradición que todos ven."
+      },
+      {
+       "en": "You argue with someone or argue that something is true; you do not \"argue a script\" in this sense.",
+       "es": "Se discute con alguien o se sostiene que algo es verdad; no se «argue a script» con este sentido."
+      },
+      null,
+      {
+       "en": "Examine means look at closely, but the idea here is doubting the tradition, not studying it.",
+       "es": "Examine es mirar de cerca, pero aquí la idea es dudar de la tradición, no estudiarla."
+      }
+     ]
+    },
+    "explicacion": "To question something is to doubt or challenge an accepted idea. \"Dare to question\" is a natural pattern. Nobody dared to question the script of \"black clothes\" and \"a formal speech\", because it was simply accepted."
+   },
+   {
+    "n": 2,
+    "tipo": "opciones",
+    "opciones": [
+     "told",
+     "said",
+     "spoken",
+     "talked"
+    ],
+    "correcta": 0,
+    "explica": {
+     "regla": {
+      "en": "We tell stories, jokes and lies. The passive participle \"told\" follows \"stories\".",
+      "es": "Se cuentan historias, chistes y mentiras: «tell». El participio «told» sigue a «stories»."
+     },
+     "correcto": {
+      "en": "The gathering has \"stories told around a long table\".",
+      "es": "El encuentro tiene «stories told around a long table»."
+     },
+     "porOpcion": [
+      null,
+      {
+       "en": "We say words or sentences, but we do not \"say\" a story.",
+       "es": "Se dicen palabras o frases, pero una historia no se «say»."
+      },
+      {
+       "en": "\"Spoken\" goes with languages or words, as in \"spoken English\", not with stories.",
+       "es": "«Spoken» va con idiomas o palabras, como «spoken English», no con historias."
+      },
+      {
+       "en": "\"Talk\" does not take a direct object, so \"stories talked\" is impossible.",
+       "es": "«Talk» no lleva complemento directo, así que «stories talked» es imposible."
+      }
+     ]
+    },
+    "explicacion": "We tell stories, jokes and lies. The passive participle \"told\" follows \"stories\". The gathering has \"stories told around a long table\"."
+   },
+   {
+    "n": 3,
+    "tipo": "opciones",
+    "opciones": [
+     "steered",
+     "driven",
+     "directed",
+     "governed"
+    ],
+    "correcta": 1,
+    "explica": {
+     "regla": {
+      "en": "\"Be driven by\" a feeling or wish means the feeling is the reason for the change.",
+      "es": "«Be driven by» un deseo o sentimiento indica que ese sentimiento es la causa del cambio."
+     },
+     "correcto": {
+      "en": "The change is \"driven by a wish for honesty\", which is its cause.",
+      "es": "El cambio está «driven by a wish for honesty», que es su causa."
+     },
+     "porOpcion": [
+      {
+       "en": "Steer means guide a vehicle or a conversation; it does not describe a motive.",
+       "es": "Steer es guiar un vehículo o una conversación; no describe un motivo."
+      },
+      null,
+      {
+       "en": "We direct a film, a message or a person; a wish does not \"direct\" a change.",
+       "es": "Se dirige una película, un mensaje o a una persona; un deseo no «dirige» un cambio."
+      },
+      {
+       "en": "\"Governed by\" goes with rules or laws, not with a feeling like a wish.",
+       "es": "«Governed by» va con reglas o leyes, no con un sentimiento como un deseo."
+      }
+     ]
+    },
+    "explicacion": "\"Be driven by\" a feeling or wish means the feeling is the reason for the change. The change is \"driven by a wish for honesty\", which is its cause."
+   },
+   {
+    "n": 4,
+    "tipo": "opciones",
+    "opciones": [
+     "make",
+     "give",
+     "play",
+     "take"
+    ],
+    "correcta": 3,
+    "explica": {
+     "regla": {
+      "en": "\"Take part in\" is the fixed phrase for joining an event.",
+      "es": "«Take part in» es la expresión fija para participar en un acto."
+     },
+     "correcto": {
+      "en": "Relatives abroad can \"take part in the service online\".",
+      "es": "Los familiares en el extranjero pueden «take part in the service online»."
+     },
+     "porOpcion": [
+      {
+       "en": "\"Make part\" is not a phrase in English.",
+       "es": "«Make part» no existe como expresión en inglés."
+      },
+      {
+       "en": "\"Give part\" is not a phrase either, and it would need an object.",
+       "es": "«Give part» tampoco existe y necesitaría complemento."
+      },
+      {
+       "en": "\"Play a part in\" is real, but it needs \"a\"; the text has \"part in\" directly after the gap.",
+       "es": "«Play a part in» existe, pero lleva «a»; el texto tiene «part in» justo después del hueco."
+      },
+      null
+     ]
+    },
+    "explicacion": "\"Take part in\" is the fixed phrase for joining an event. Relatives abroad can \"take part in the service online\"."
+   },
+   {
+    "n": 5,
+    "tipo": "opciones",
+    "opciones": [
+     "cheapens",
+     "lowers",
+     "shortens",
+     "thins"
+    ],
+    "correcta": 0,
+    "explica": {
+     "regla": {
+      "en": "\"Cheapen\" means make something seem less valuable or respectful, so it fits a serious moment.",
+      "es": "«Cheapen» es hacer que algo parezca menos valioso o respetuoso, y encaja con un momento solemne."
+     },
+     "correcto": {
+      "en": "Older mourners feel a screen \"cheapens the ceremony\": it makes a serious occasion seem less worthy of respect.",
+      "es": "Los asistentes mayores sienten que una pantalla «cheapens the ceremony»: hace que un acto serio parezca menos digno de respeto."
+     },
+     "porOpcion": [
+      null,
+      {
+       "en": "We lower a level, a price or a voice, not a ceremony.",
+       "es": "Se baja un nivel, un precio o la voz, no una ceremonia."
+      },
+      {
+       "en": "Shorten is about length. The complaint here is about respect, not about how long the service lasts.",
+       "es": "Shorten se refiere a la duración. Aquí la queja es de respeto, no de cuánto dura el acto."
+      },
+      {
+       "en": "Thin is used for hair, liquids or crowds, not for a ceremony.",
+       "es": "Thin se usa con pelo, líquidos o multitudes, no con una ceremonia."
+      }
+     ]
+    },
+    "explicacion": "\"Cheapen\" means make something seem less valuable or respectful, so it fits a serious moment. Older mourners feel a screen \"cheapens the ceremony\": it makes a serious occasion seem less worthy of respect."
+   },
+   {
+    "n": 6,
+    "tipo": "opciones",
+    "opciones": [
+     "adopted",
+     "adhered",
+     "adapted",
+     "addressed"
+    ],
+    "correcta": 2,
+    "explica": {
+     "regla": {
+      "en": "\"Adapt something to fit\" means change it so it suits new conditions.",
+      "es": "«Adapt something to fit» es cambiarlo para que se ajuste a nuevas condiciones."
+     },
+     "correcto": {
+      "en": "The customs \"have not vanished\" but have been \"adapted to fit\" scattered families.",
+      "es": "Las costumbres no han desaparecido, sino que han sido «adapted to fit» familias dispersas."
+     },
+     "porOpcion": [
+      {
+       "en": "Adopt means take on something new; here the old customs are changed, not taken on.",
+       "es": "Adopt es asumir algo nuevo; aquí las viejas costumbres se cambian, no se adoptan."
+      },
+      {
+       "en": "\"Adhere\" needs \"to\" and goes with people following rules; customs do not \"adhere to fit\".",
+       "es": "«Adhere» lleva «to» y va con personas que siguen reglas; las costumbres no «adhere to fit»."
+      },
+      null,
+      {
+       "en": "We address a problem or an audience; it makes no sense before \"to fit\".",
+       "es": "Se aborda un problema o se habla a un público; no tiene sentido antes de «to fit»."
+      }
+     ]
+    },
+    "explicacion": "\"Adapt something to fit\" means change it so it suits new conditions. The customs \"have not vanished\" but have been \"adapted to fit\" scattered families."
+   },
+   {
+    "n": 7,
+    "tipo": "opciones",
+    "opciones": [
+     "membership",
+     "belonging",
+     "ownership",
+     "partnership"
+    ],
+    "correcta": 1,
+    "explica": {
+     "regla": {
+      "en": "\"A sense of belonging\" is the fixed phrase for feeling part of a group.",
+      "es": "«A sense of belonging» es la expresión fija para sentirse parte de un grupo."
+     },
+     "correcto": {
+      "en": "A good ritual \"brings people together\", so it creates \"a sense of belonging\".",
+      "es": "Un buen ritual «brings people together», así que crea «a sense of belonging»."
+     },
+     "porOpcion": [
+      {
+       "en": "Membership is formal, as in a club card; it is not a feeling.",
+       "es": "Membership es formal, como el carné de un club; no es un sentimiento."
+      },
+      null,
+      {
+       "en": "\"A sense of ownership\" is a real phrase, but it means feeling something is yours, not feeling united with others.",
+       "es": "«A sense of ownership» existe, pero significa sentir algo como propio, no sentirse unido a otros."
+      },
+      {
+       "en": "Partnership is a business or working relationship, not a feeling created by a ritual.",
+       "es": "Partnership es una relación empresarial o de trabajo, no un sentimiento que crea un ritual."
+      }
+     ]
+    },
+    "explicacion": "\"A sense of belonging\" is the fixed phrase for feeling part of a group. A good ritual \"brings people together\", so it creates \"a sense of belonging\"."
+   },
+   {
+    "n": 8,
+    "tipo": "opciones",
+    "opciones": [
+     "apart",
+     "owing",
+     "due",
+     "regardless"
+    ],
+    "correcta": 3,
+    "explica": {
+     "regla": {
+      "en": "\"Regardless of\" means without being affected by something; the gap is followed by \"of\".",
+      "es": "«Regardless of» significa sin que influya algo; tras el hueco va «of»."
+     },
+     "correcto": {
+      "en": "The ritual is as true as ever, \"regardless of how it looks\".",
+      "es": "El ritual es tan cierto como siempre, «regardless of how it looks»."
+     },
+     "porOpcion": [
+      {
+       "en": "It is \"apart from\", not \"apart of\".",
+       "es": "Se dice «apart from», no «apart of»."
+      },
+      {
+       "en": "\"Owing to\" gives a reason; it is not followed by \"of\".",
+       "es": "«Owing to» da una causa; no va seguido de «of»."
+      },
+      {
+       "en": "\"Due to\" gives a reason and does not take \"of\".",
+       "es": "«Due to» da una causa y no lleva «of»."
+      },
+      null
+     ]
+    },
+    "explicacion": "\"Regardless of\" means without being affected by something; the gap is followed by \"of\". The ritual is as true as ever, \"regardless of how it looks\"."
+   }
+  ],
+  "examen": "c1",
+  "nombreParte": "Multiple-choice cloze",
+  "minutos": 8,
+  "examenNumero": 18,
+  "id": "g-c1-reading-1-x18"
+ },
+ {
+  "destreza": "reading-use",
+  "parte": 2,
+  "titulo": "A forest instead of a stone",
+  "instrucciones": "Read the text below and think of the word which best fits each gap. Use only ONE word in each gap.",
+  "texto": "A few years ago, the idea of being remembered by a tree would have struck most people {{1}} odd. Yet in a small woodland near the coast, hundreds of families have chosen exactly that. Instead of a stone with a name carved on it, each family plants a young oak, {{2}} slow growth is meant to echo the memory of the person it honours. Visitors are encouraged to walk freely, sit under the branches and even bring a picnic, {{3}} would have been unthinkable in an old-fashioned graveyard.\n\nPedro Ashworth, who manages the site, admits that not everybody welcomes the change. \"Some of our older neighbours think we show no respect {{4}} all,\" he says. \"But once they have spent an afternoon here, they tend to change their minds.\" Had it not been {{5}} the support of local volunteers, he adds, the project would never have got off the ground. Every spring they gather to clear paths, repair fences and, {{6}} all, welcome newcomers who are visiting for the first time. \"There is no single right way to remember someone,\" Pedro says. \"The woodland simply offers people room to find their own way, {{7}} it is a quiet moment or a noisy family lunch. And I think that is {{8}} makes it special.\"",
+  "items": [
+   {
+    "n": 1,
+    "tipo": "palabra",
+    "correctas": [
+     "as"
+    ],
+    "maxPalabras": 1,
+    "explica": {
+     "error": {
+      "en": "Writing \"like\" or \"to\" (\"struck most people like odd\"), because Spanish says \"les parecería raro\".",
+      "es": "Escribir «like» o «to» («struck most people like odd»), por influencia de «les parecería raro»."
+     },
+     "regla": {
+      "en": "\"Strike someone as + adjective\" means seem to someone.",
+      "es": "«Strike someone as + adjetivo» significa parecerle algo a alguien."
+     },
+     "correcto": {
+      "en": "\"would have struck most people as odd\": the idea seemed odd to most people.",
+      "es": "«would have struck most people as odd»: la idea les habría parecido rara a la mayoría."
+     }
+    },
+    "explicacion": "\"Strike someone as + adjective\" means seem to someone. \"would have struck most people as odd\": the idea seemed odd to most people."
+   },
+   {
+    "n": 2,
+    "tipo": "palabra",
+    "correctas": [
+     "whose"
+    ],
+    "maxPalabras": 1,
+    "explica": {
+     "error": {
+      "en": "Writing \"which\" (\"an oak, which slow growth\"), which cannot come before a noun that belongs to the oak.",
+      "es": "Escribir «which» («an oak, which slow growth»), que no puede ir delante de un nombre que pertenece al roble."
+     },
+     "regla": {
+      "en": "\"Whose\" + noun shows that something belongs to the noun before it.",
+      "es": "«Whose» + nombre indica que algo pertenece al nombre anterior."
+     },
+     "correcto": {
+      "en": "\"a young oak, whose slow growth\": the growth belongs to the oak.",
+      "es": "«a young oak, whose slow growth»: el crecimiento es del roble."
+     }
+    },
+    "explicacion": "\"Whose\" + noun shows that something belongs to the noun before it. \"a young oak, whose slow growth\": the growth belongs to the oak."
+   },
+   {
+    "n": 3,
+    "tipo": "palabra",
+    "correctas": [
+     "which"
+    ],
+    "maxPalabras": 1,
+    "explica": {
+     "error": {
+      "en": "Writing \"that\" or \"what\"; \"that\" cannot follow a comma in this kind of clause.",
+      "es": "Escribir «that» o «what»; «that» no puede ir tras coma en esta clase de oración."
+     },
+     "regla": {
+      "en": "After a comma, \"which\" can comment on the whole idea before it.",
+      "es": "Tras una coma, «which» puede comentar toda la idea anterior."
+     },
+     "correcto": {
+      "en": "\"bring a picnic, which would have been unthinkable\": the comment is about bringing a picnic.",
+      "es": "«bring a picnic, which would have been unthinkable»: el comentario es sobre llevar un picnic."
+     }
+    },
+    "explicacion": "After a comma, \"which\" can comment on the whole idea before it. \"bring a picnic, which would have been unthinkable\": the comment is about bringing a picnic."
+   },
+   {
+    "n": 4,
+    "tipo": "palabra",
+    "correctas": [
+     "at"
+    ],
+    "maxPalabras": 1,
+    "explica": {
+     "error": {
+      "en": "Writing \"in\" or \"of\" (\"no respect in all\"), by translating \"en absoluto\".",
+      "es": "Escribir «in» o «of» («no respect in all»), traduciendo «en absoluto»."
+     },
+     "regla": {
+      "en": "\"At all\" is a fixed phrase that adds emphasis after \"no\" or \"not\".",
+      "es": "«At all» es una expresión fija que da énfasis tras «no» o «not»."
+     },
+     "correcto": {
+      "en": "\"we show no respect at all\" means they think there is no respect whatsoever.",
+      "es": "«we show no respect at all» significa que creen que no hay respeto alguno."
+     }
+    },
+    "explicacion": "\"At all\" is a fixed phrase that adds emphasis after \"no\" or \"not\". \"we show no respect at all\" means they think there is no respect whatsoever."
+   },
+   {
+    "n": 5,
+    "tipo": "palabra",
+    "correctas": [
+     "for"
+    ],
+    "maxPalabras": 1,
+    "explica": {
+     "error": {
+      "en": "Writing \"of\" or \"without\" (\"Had it not been without\").",
+      "es": "Escribir «of» o «without» («Had it not been without»)."
+     },
+     "regla": {
+      "en": "\"Had it not been for + noun\" means \"if it hadn't been for\", a formal third conditional.",
+      "es": "«Had it not been for + nombre» equivale a «if it hadn't been for», un tercer condicional formal."
+     },
+     "correcto": {
+      "en": "\"Had it not been for the support of local volunteers\": without them the project would have failed.",
+      "es": "«Had it not been for the support of local volunteers»: sin ellos el proyecto habría fracasado."
+     }
+    },
+    "explicacion": "\"Had it not been for + noun\" means \"if it hadn't been for\", a formal third conditional. \"Had it not been for the support of local volunteers\": without them the project would have failed."
+   },
+   {
+    "n": 6,
+    "tipo": "palabra",
+    "correctas": [
+     "above"
+    ],
+    "maxPalabras": 1,
+    "explica": {
+     "error": {
+      "en": "Writing \"most\" or \"first\", because the next words \"most importantly\" are gone and you must replace the idea.",
+      "es": "Escribir «most» o «first», porque hay que sustituir la idea de «most importantly»."
+     },
+     "regla": {
+      "en": "\"Above all\" means most importantly.",
+      "es": "«Above all» significa sobre todo, lo más importante."
+     },
+     "correcto": {
+      "en": "\"and, above all, welcome newcomers\": welcoming them is the most important job.",
+      "es": "«and, above all, welcome newcomers»: recibir a los nuevos es la tarea más importante."
+     }
+    },
+    "explicacion": "\"Above all\" means most importantly. \"and, above all, welcome newcomers\": welcoming them is the most important job."
+   },
+   {
+    "n": 7,
+    "tipo": "palabra",
+    "correctas": [
+     "whether"
+    ],
+    "maxPalabras": 1,
+    "explica": {
+     "error": {
+      "en": "Writing \"if\", which is common in speech but does not fit \"whether it is X or Y\" in this meaning.",
+      "es": "Escribir «if», habitual al hablar, pero que no encaja en «whether it is X or Y» con este sentido."
+     },
+     "regla": {
+      "en": "\"Whether ... or ...\" introduces two alternatives that make no difference.",
+      "es": "«Whether ... or ...» presenta dos alternativas que dan igual."
+     },
+     "correcto": {
+      "en": "\"whether it is a quiet moment or a noisy family lunch\": either way, people find their own way.",
+      "es": "«whether it is a quiet moment or a noisy family lunch»: de un modo u otro cada uno encuentra su camino."
+     }
+    },
+    "explicacion": "\"Whether ... or ...\" introduces two alternatives that make no difference. \"whether it is a quiet moment or a noisy family lunch\": either way, people find their own way."
+   },
+   {
+    "n": 8,
+    "tipo": "palabra",
+    "correctas": [
+     "what"
+    ],
+    "maxPalabras": 1,
+    "explica": {
+     "error": {
+      "en": "Writing \"that\" (\"that is that makes it special\"), because \"that\" cannot mean \"the thing which\".",
+      "es": "Escribir «that» («that is that makes it special»), porque «that» no equivale a «lo que»."
+     },
+     "regla": {
+      "en": "\"What\" means \"the thing that\" and starts the clause after \"is\".",
+      "es": "«What» significa «la cosa que» y abre la oración tras «is»."
+     },
+     "correcto": {
+      "en": "\"that is what makes it special\": the freedom to remember in your own way is the thing that makes it special.",
+      "es": "«that is what makes it special»: la libertad de recordar a tu manera es lo que lo hace especial."
+     }
+    },
+    "explicacion": "\"What\" means \"the thing that\" and starts the clause after \"is\". \"that is what makes it special\": the freedom to remember in your own way is the thing that makes it special."
+   }
+  ],
+  "examen": "c1",
+  "nombreParte": "Open cloze",
+  "minutos": 8,
+  "examenNumero": 18,
+  "id": "g-c1-reading-2-x18"
+ },
+ {
+  "destreza": "reading-use",
+  "parte": 3,
+  "titulo": "Condolences on a screen",
+  "instrucciones": "Read the text below. Use the word given in capitals at the end of some lines to form a word that fits in the gap in the same line.",
+  "texto": "When her grandmother died, Katya Abara did something her own mother would have found {{1}}: she posted a photograph of the funeral online. {{2}} arrived within minutes, mostly from friends she had not seen for years, and the messages were {{3}} warm. Over the following week, relatives from three continents added memories, recipes and old songs, until the page became a kind of living scrapbook. Her mother, however, remained {{4}} about the whole idea. \"A funeral belongs to the people in the room,\" she insisted. Katya understands that view, yet she notes a growing {{5}} among her generation to share loss openly. Printed cards, she argues, can feel cold and {{6}}, whereas a shared page lets everybody take part, wherever they live. Such tributes are {{7}} to anyone with a phone, which matters when families are scattered. Specialists do offer one word of warning: pages disappear when the companies that run them close, so the {{8}} of digital memorials should never be taken for granted. For that reason, Katya has also printed the best messages and put them in a box.",
+  "items": [
+   {
+    "n": 1,
+    "tipo": "palabra",
+    "raiz": "THINK",
+    "correctas": [
+     "unthinkable"
+    ],
+    "explica": {
+     "error": {
+      "en": "Writing \"thinkable\" or \"thoughtful\", which loses the idea that her mother would reject the whole thing.",
+      "es": "Escribir «thinkable» o «thoughtful», que pierde la idea de que la madre lo rechazaría por completo."
+     },
+     "regla": {
+      "en": "\"Un-\" + verb + \"-able\" gives an adjective meaning \"too shocking to imagine\".",
+      "es": "«Un-» + verbo + «-able» da un adjetivo que significa «inimaginable»."
+     },
+     "correcto": {
+      "en": "The answer is \"unthinkable\", because posting a funeral photograph online was beyond what her own mother could imagine.",
+      "es": "La respuesta es «unthinkable», porque publicar una foto del funeral en internet era algo que su propia madre no podía imaginar."
+     }
+    },
+    "explicacion": "\"Un-\" + verb + \"-able\" gives an adjective meaning \"too shocking to imagine\". The answer is \"unthinkable\", because posting a funeral photograph online was beyond what her own mother could imagine."
+   },
+   {
+    "n": 2,
+    "tipo": "palabra",
+    "raiz": "CONDOLE",
+    "correctas": [
+     "condolences"
+    ],
+    "explica": {
+     "error": {
+      "en": "Writing \"condolence\" in the singular, which does not fit with \"arrived\" and many messages.",
+      "es": "Escribir «condolence» en singular, que no encaja con «arrived» ni con varios mensajes."
+     },
+     "regla": {
+      "en": "The noun from \"condole\" is \"condolence\", and it is usually plural: \"condolences\".",
+      "es": "El nombre de «condole» es «condolence» y suele ir en plural: «condolences»."
+     },
+     "correcto": {
+      "en": "The answer is \"Condolences\", because the sentence says they arrived within minutes from friends she had not seen for years.",
+      "es": "La respuesta es «Condolences», porque la frase dice que llegaron en pocos minutos de amigos que no veía desde hacía años."
+     }
+    },
+    "explicacion": "The noun from \"condole\" is \"condolence\", and it is usually plural: \"condolences\". The answer is \"Condolences\", because the sentence says they arrived within minutes from friends she had not seen for years."
+   },
+   {
+    "n": 3,
+    "tipo": "palabra",
+    "raiz": "SURPRISE",
+    "correctas": [
+     "surprisingly"
+    ],
+    "explica": {
+     "error": {
+      "en": "Writing \"surprising\" or \"surprised\", which are adjectives and cannot describe the adjective \"warm\".",
+      "es": "Escribir «surprising» o «surprised», que son adjetivos y no pueden modificar al adjetivo «warm»."
+     },
+     "regla": {
+      "en": "An adverb ending in -ly goes before an adjective to modify it.",
+      "es": "Un adverbio en -ly va delante de un adjetivo para modificarlo."
+     },
+     "correcto": {
+      "en": "The answer is \"surprisingly\", so the messages were warmer than she had expected.",
+      "es": "La respuesta es «surprisingly»: los mensajes eran más cálidos de lo que esperaba."
+     }
+    },
+    "explicacion": "An adverb ending in -ly goes before an adjective to modify it. The answer is \"surprisingly\", so the messages were warmer than she had expected."
+   },
+   {
+    "n": 4,
+    "tipo": "palabra",
+    "raiz": "SCEPTIC",
+    "correctas": [
+     "sceptical",
+     "skeptical"
+    ],
+    "explica": {
+     "error": {
+      "en": "Writing \"sceptic\", which is the person, not the adjective needed after \"remained\".",
+      "es": "Escribir «sceptic», que es la persona y no el adjetivo que hace falta tras «remained»."
+     },
+     "regla": {
+      "en": "Add -al to \"sceptic\" to make the adjective \"sceptical\".",
+      "es": "Se añade -al a «sceptic» para formar el adjetivo «sceptical»."
+     },
+     "correcto": {
+      "en": "The answer is \"sceptical\", because her mother says \"A funeral belongs to the people in the room\" and so doubts the idea.",
+      "es": "La respuesta es «sceptical», porque la madre dice «A funeral belongs to the people in the room» y por tanto duda de la idea."
+     }
+    },
+    "explicacion": "Add -al to \"sceptic\" to make the adjective \"sceptical\". The answer is \"sceptical\", because her mother says \"A funeral belongs to the people in the room\" and so doubts the idea."
+   },
+   {
+    "n": 5,
+    "tipo": "palabra",
+    "raiz": "WILL",
+    "correctas": [
+     "willingness"
+    ],
+    "explica": {
+     "error": {
+      "en": "Writing \"willing\", which is an adjective and does not fit after \"a growing\".",
+      "es": "Escribir «willing», que es un adjetivo y no encaja tras «a growing»."
+     },
+     "regla": {
+      "en": "Adjective + -ness makes a noun, so \"willing\" becomes \"willingness\".",
+      "es": "Adjetivo + -ness forma un nombre, así que «willing» pasa a «willingness»."
+     },
+     "correcto": {
+      "en": "The answer is \"willingness\", because the text speaks of a growing willingness among her generation to share loss openly.",
+      "es": "La respuesta es «willingness», porque el texto habla de una creciente disposición de su generación a compartir la pérdida abiertamente."
+     }
+    },
+    "explicacion": "Adjective + -ness makes a noun, so \"willing\" becomes \"willingness\". The answer is \"willingness\", because the text speaks of a growing willingness among her generation to share loss openly."
+   },
+   {
+    "n": 6,
+    "tipo": "palabra",
+    "raiz": "PERSON",
+    "correctas": [
+     "impersonal"
+    ],
+    "explica": {
+     "error": {
+      "en": "Writing \"personal\", which has the opposite meaning to the idea of \"cold\".",
+      "es": "Escribir «personal», que tiene el sentido contrario a la idea de «cold»."
+     },
+     "regla": {
+      "en": "\"Im-\" before p gives the opposite, so \"personal\" becomes \"impersonal\".",
+      "es": "«Im-» ante p da el contrario, así que «personal» pasa a «impersonal»."
+     },
+     "correcto": {
+      "en": "The answer is \"impersonal\", because printed cards feel cold and distant compared with a shared page.",
+      "es": "La respuesta es «impersonal», porque las tarjetas impresas resultan frías y distantes frente a una página compartida."
+     }
+    },
+    "explicacion": "\"Im-\" before p gives the opposite, so \"personal\" becomes \"impersonal\". The answer is \"impersonal\", because printed cards feel cold and distant compared with a shared page."
+   },
+   {
+    "n": 7,
+    "tipo": "palabra",
+    "raiz": "ACCESS",
+    "correctas": [
+     "accessible"
+    ],
+    "explica": {
+     "error": {
+      "en": "Writing \"access\" or \"accessed\", which do not work as adjectives after \"are\".",
+      "es": "Escribir «access» o «accessed», que no funcionan como adjetivos tras «are»."
+     },
+     "regla": {
+      "en": "Noun or verb + -ible/-able makes an adjective, and we say \"accessible to\" someone.",
+      "es": "Nombre o verbo + -ible/-able forma un adjetivo, y se dice «accessible to» alguien."
+     },
+     "correcto": {
+      "en": "The answer is \"accessible\", because such tributes can be reached by anyone with a phone.",
+      "es": "La respuesta es «accessible», porque cualquiera con un teléfono puede acceder a esos homenajes."
+     }
+    },
+    "explicacion": "Noun or verb + -ible/-able makes an adjective, and we say \"accessible to\" someone. The answer is \"accessible\", because such tributes can be reached by anyone with a phone."
+   },
+   {
+    "n": 8,
+    "tipo": "palabra",
+    "raiz": "DURABLE",
+    "correctas": [
+     "durability"
+    ],
+    "explica": {
+     "error": {
+      "en": "Writing \"durable\", an adjective, between \"the\" and \"of\", where a noun is needed.",
+      "es": "Escribir «durable», un adjetivo, entre «the» y «of», donde hace falta un nombre."
+     },
+     "regla": {
+      "en": "Adjectives ending in -able often change to -ability to make the noun: \"durable\" becomes \"durability\".",
+      "es": "Los adjetivos en -able suelen cambiar a -ability para formar el nombre: «durable» pasa a «durability»."
+     },
+     "correcto": {
+      "en": "The answer is \"durability\", because the warning is that pages disappear, so nobody should take for granted how long digital memorials last.",
+      "es": "La respuesta es «durability», porque la advertencia es que las páginas desaparecen, así que no se debe dar por hecho cuánto duran los homenajes digitales."
+     }
+    },
+    "explicacion": "Adjectives ending in -able often change to -ability to make the noun: \"durable\" becomes \"durability\". The answer is \"durability\", because the warning is that pages disappear, so nobody should take for granted how long digital memorials last."
+   }
+  ],
+  "examen": "c1",
+  "nombreParte": "Word formation",
+  "minutos": 8,
+  "examenNumero": 18,
+  "id": "g-c1-reading-3-x18"
+ },
+ {
+  "destreza": "reading-use",
+  "parte": 4,
+  "titulo": "Key word transformation",
+  "instrucciones": "Complete the second sentence so that it has a similar meaning to the first sentence, using the word given. Do not change the word given. You must use between three and six words, including the word given.",
+  "items": [
+   {
+    "n": 1,
+    "tipo": "transformacion",
+    "frase": "The speeches had only just ended when the guests began to chat.",
+    "clave": "SOONER",
+    "inicio": "No",
+    "fin": "the guests began to chat.",
+    "correctas": [
+     "sooner had the speeches ended than",
+     "sooner had the speeches finished than"
+    ],
+    "explica": {
+     "error": {
+      "en": "Keeping normal word order (\"No sooner the speeches had ended\") or forgetting \"than\".",
+      "es": "Mantener el orden normal («No sooner the speeches had ended») u olvidar «than»."
+     },
+     "regla": {
+      "en": "After \"No sooner\" the auxiliary comes before the subject, and \"than\" introduces the second event.",
+      "es": "Tras «No sooner» el auxiliar va antes del sujeto y «than» introduce el segundo hecho."
+     },
+     "correcto": {
+      "en": "The gap needs \"sooner had the speeches ended than\", so the full sentence is \"No sooner had the speeches ended than the guests began to chat.\"",
+      "es": "El hueco necesita «sooner had the speeches ended than», y la frase completa es «No sooner had the speeches ended than the guests began to chat.»"
+     }
+    },
+    "explicacion": "After \"No sooner\" the auxiliary comes before the subject, and \"than\" introduces the second event. The gap needs \"sooner had the speeches ended than\", so the full sentence is \"No sooner had the speeches ended than the guests began to chat.\""
+   },
+   {
+    "n": 2,
+    "tipo": "transformacion",
+    "frase": "Ulrich didn't attend the memorial, so he doesn't know what was said.",
+    "clave": "HAD",
+    "inicio": "If Ulrich",
+    "fin": "he would know what was said.",
+    "correctas": [
+     "had attended the memorial",
+     "had been at the memorial",
+     "had been to the memorial",
+     "had gone to the memorial",
+     "had been present at the memorial"
+    ],
+    "explica": {
+     "error": {
+      "en": "Writing \"attended\" or \"had attend\" in the if-clause, so the past does not point to an earlier, unreal event.",
+      "es": "Escribir «attended» o «had attend» en la condicional, de modo que el pasado no señala un hecho anterior e irreal."
+     },
+     "regla": {
+      "en": "A mixed conditional uses \"if + past perfect\" for the past cause and \"would + verb\" for the present result.",
+      "es": "Un condicional mixto usa «if + past perfect» para la causa pasada y «would + verbo» para el resultado presente."
+     },
+     "correcto": {
+      "en": "The gap needs \"had attended the memorial\", which gives \"If Ulrich had attended the memorial, he would know what was said.\"",
+      "es": "El hueco necesita «had attended the memorial», y resulta «If Ulrich had attended the memorial, he would know what was said.»"
+     }
+    },
+    "explicacion": "A mixed conditional uses \"if + past perfect\" for the past cause and \"would + verb\" for the present result. The gap needs \"had attended the memorial\", which gives \"If Ulrich had attended the memorial, he would know what was said.\""
+   },
+   {
+    "n": 3,
+    "tipo": "transformacion",
+    "frase": "People say that the custom of the memory jar began in a small port town.",
+    "clave": "SAID",
+    "inicio": "The custom of the memory jar",
+    "fin": "in a small port town.",
+    "correctas": [
+     "is said to have begun",
+     "is said to have started",
+     "is said to have originated"
+    ],
+    "explica": {
+     "error": {
+      "en": "Writing \"is said to begin\", which describes a present habit, not an event in the past.",
+      "es": "Escribir «is said to begin», que describe un hábito presente y no un hecho pasado."
+     },
+     "regla": {
+      "en": "For an earlier event use \"is said to + have + past participle\".",
+      "es": "Para un hecho anterior se usa «is said to + have + participio»."
+     },
+     "correcto": {
+      "en": "The gap needs \"is said to have begun\", so the sentence reads \"The custom of the memory jar is said to have begun in a small port town.\"",
+      "es": "El hueco necesita «is said to have begun», y la frase queda «The custom of the memory jar is said to have begun in a small port town.»"
+     }
+    },
+    "explicacion": "For an earlier event use \"is said to + have + past participle\". The gap needs \"is said to have begun\", so the sentence reads \"The custom of the memory jar is said to have begun in a small port town.\""
+   },
+   {
+    "n": 4,
+    "tipo": "transformacion",
+    "frase": "Following funerals on a screen no longer feels strange to many people.",
+    "clave": "USED",
+    "inicio": "Many people",
+    "fin": "funerals on a screen.",
+    "correctas": [
+     "have got used to following",
+     "have become used to following",
+     "have grown used to following",
+     "have gotten used to following",
+     "are used to following",
+     "are now used to following",
+     "have now got used to following"
+    ],
+    "explica": {
+     "error": {
+      "en": "Writing \"have used to follow\" or \"are used to follow\", forgetting that \"to\" is followed by -ing.",
+      "es": "Escribir «have used to follow» o «are used to follow», olvidando que tras «to» va -ing."
+     },
+     "regla": {
+      "en": "\"Get/become/grow used to + -ing\" means to become accustomed to something.",
+      "es": "«Get/become/grow used to + -ing» significa acostumbrarse a algo."
+     },
+     "correcto": {
+      "en": "The gap needs \"have got used to following\", which gives \"Many people have got used to following funerals on a screen.\"",
+      "es": "El hueco necesita «have got used to following», y resulta «Many people have got used to following funerals on a screen.»"
+     }
+    },
+    "explicacion": "\"Get/become/grow used to + -ing\" means to become accustomed to something. The gap needs \"have got used to following\", which gives \"Many people have got used to following funerals on a screen.\""
+   },
+   {
+    "n": 5,
+    "tipo": "transformacion",
+    "frase": "I regret that the village no longer rings the church bell for the dead.",
+    "clave": "WISH",
+    "inicio": "I",
+    "fin": "the church bell for the dead.",
+    "correctas": [
+     "wish the village still rang",
+     "wish the village rang",
+     "wish the village would ring",
+     "wish the village would still ring",
+     "wish the village had kept ringing",
+     "wish the village still used to ring"
+    ],
+    "explica": {
+     "error": {
+      "en": "Writing \"wish the village still rings\", with the present tense after \"wish\".",
+      "es": "Escribir «wish the village still rings», con presente tras «wish»."
+     },
+     "regla": {
+      "en": "\"Wish + past simple\" expresses regret about a present situation.",
+      "es": "«Wish + pasado simple» expresa pesar por una situación presente."
+     },
+     "correcto": {
+      "en": "The gap needs \"wish the village still rang\", so the sentence reads \"I wish the village still rang the church bell for the dead.\"",
+      "es": "El hueco necesita «wish the village still rang», y la frase queda «I wish the village still rang the church bell for the dead.»"
+     }
+    },
+    "explicacion": "\"Wish + past simple\" expresses regret about a present situation. The gap needs \"wish the village still rang\", so the sentence reads \"I wish the village still rang the church bell for the dead.\""
+   },
+   {
+    "n": 6,
+    "tipo": "transformacion",
+    "frase": "Whether the weather is good or bad, the mourners walk to the cemetery together.",
+    "clave": "MATTER",
+    "inicio": "No",
+    "fin": "the mourners walk to the cemetery together.",
+    "correctas": [
+     "matter what the weather is like",
+     "matter what the weather's like",
+     "matter what the weather is",
+     "matter how the weather is",
+     "matter what the weather may be"
+    ],
+    "explica": {
+     "error": {
+      "en": "Writing \"No matter the weather is\" without a question word after \"matter\".",
+      "es": "Escribir «No matter the weather is» sin palabra interrogativa tras «matter»."
+     },
+     "regla": {
+      "en": "\"No matter + what/how/where/who + clause\" means it makes no difference.",
+      "es": "«No matter + what/how/where/who + oración» significa que da igual."
+     },
+     "correcto": {
+      "en": "The gap needs \"matter what the weather is like\", which gives \"No matter what the weather is like, the mourners walk to the cemetery together.\"",
+      "es": "El hueco necesita «matter what the weather is like», y resulta «No matter what the weather is like, the mourners walk to the cemetery together.»"
+     }
+    },
+    "explicacion": "\"No matter + what/how/where/who + clause\" means it makes no difference. The gap needs \"matter what the weather is like\", which gives \"No matter what the weather is like, the mourners walk to the cemetery together.\""
+   }
+  ],
+  "examen": "c1",
+  "nombreParte": "Key word transformation",
+  "minutos": 12,
+  "examenNumero": 18,
+  "id": "g-c1-reading-4-x18"
+ },
+ {
+  "destreza": "reading-use",
+  "parte": 5,
+  "titulo": "The Middle Child Problem",
+  "instrucciones": "You are going to read a magazine article in which a journalist looks at birth order and at her own family. For questions 1–6, choose the answer (A, B, C or D) which fits best according to the text.",
+  "texto": "When I told my brothers I was writing about birth order, Gabriel, the eldest, laughed down the phone. 'You'll say I'm bossy,' he said. 'Everyone does.' He has a point. I am the middle one of three, and for most of my adult life I have been quietly sure that the whole theory was invented by someone with a grudge against families. Yet the idea refuses to go away. Ask almost anyone and they will describe the responsible first-born, the charming baby of the family and the overlooked child in the middle, with an ease that suggests they have been rehearsing the speech for years.\n\nDr Giulia Barbieri has heard all of this before. She works in a small office stacked with box files, and she is not a fan of neat stories. 'People enjoy the theory because it feels like an explanation,' she told me. 'It gives them a reason for the way they are, and it costs nothing.' Her team spent nearly ten years comparing the personalities of thousands of adults who had grown up in different positions in their families. The differences they found were so small that, in her words, you would need a very good microscope to see them.\n\nThere is one result, however, that has survived careful testing. First-borns, on average, do slightly better in school tests. Barbieri does not put this down to character. A first child has the full attention of the adults for a while, and that early, uninterrupted talk seems to give a small push to language and confidence. 'By the time the third baby arrives,' she said, 'nobody has the time to name every object in the kitchen.' The gap is real, but it is too narrow to tell you anything about a single person, still less about what sort of friend or colleague they will be.\n\nRuben Vandermeer would disagree, politely. A carpenter in his late fifties, he is the eldest of five and speaks about his childhood as if it were a long shift he never clocked off from. 'I was the one who checked the doors at night,' he said, 'and I was nine.' He has run his own workshop for thirty years, and he still arrives first and leaves last. Is that the legacy of being the oldest? Barbieri smiled when I put the question to her. 'Perhaps. But ask yourself what he would have been like as the youngest, with the same parents, the same house and the same worries about money. We can't run that experiment.'\n\nWhat worries researchers most is that the theory may be feeding itself. Once we know the stereotype, we begin to notice the evidence for it and to ignore anything that does not fit. A first-born who has been called 'the sensible one' since the age of six may well start to act the part, not because of her place in the family but because everybody expects it. In studies where people are asked to describe themselves, the birth-order effects grow noticeably; when friends or teachers describe them instead, they almost vanish. Barbieri finds this difference telling. 'It suggests that the stories live mostly in our heads,' she said.\n\nReal families also refuse to behave like diagrams. Children are born three years apart or thirteen; some are step-siblings, some twins, some brought up by grandparents. A second-born who is the only boy among sisters may be treated as the eldest of his sex, and a first child who loses a parent early may take on a role that has nothing to do with the calendar. Bronwen Lloyd, who has four children, laughed when I described the theory to her. 'I was far stricter with my first,' she admitted. 'By the fourth I was simply glad when everyone had shoes on. If they turned out differently, I would credit my tiredness before their birthdays.'\n\nNone of this has made me feel better about the middle-child label. If anything, I miss the old certainty. For years I explained my habit of keeping the peace, and my dislike of being the centre of attention, by pointing at my place in the family tree. It was a comfortable excuse. Last week I rang Gabriel again and told him what Barbieri had said. There was a long pause. 'So I'm not bossy because I'm the oldest,' he said slowly. 'I'm just bossy.' I decided it was wiser not to argue.",
+  "items": [
+   {
+    "n": 1,
+    "tipo": "opciones",
+    "pregunta": "What is the writer's attitude to birth-order theory at the start of the article?",
+    "opciones": [
+     "She respects it because it has survived for so long.",
+     "She doubts it but accepts that many people believe it.",
+     "She considers it harmless and rarely discussed.",
+     "She hopes to prove it right for her eldest brother."
+    ],
+    "correcta": 1,
+    "explica": {
+     "regla": {
+      "en": "When a writer says an idea 'refuses to go away', she is describing how popular it is, not agreeing with it.",
+      "es": "Cuando la autora dice que una idea 'refuses to go away' (no desaparece), habla de lo extendida que está, no de que esté de acuerdo."
+     },
+     "correcto": {
+      "en": "B is right: she has been 'quietly sure' the theory was invented by 'someone with a grudge', yet 'almost anyone' can describe the types.",
+      "es": "B es correcta: lleva años 'quietly sure' de que la teoría la inventó 'someone with a grudge', pero reconoce que 'almost anyone' describe los tipos."
+     },
+     "porOpcion": [
+      {
+       "en": "'Refuses to go away' shows the idea lasts, but she says it was invented by someone with a grudge, so she does not respect it.",
+       "es": "'Refuses to go away' muestra que la idea perdura, pero ella dice que la inventó alguien con rencor, así que no la respeta."
+      },
+      null,
+      {
+       "en": "She says 'Ask almost anyone' can describe the types, so many people discuss it.",
+       "es": "Dice 'Ask almost anyone' puede describir los tipos, así que mucha gente habla de ello."
+      },
+      {
+       "en": "She laughs at the idea; it is Gabriel who expects to be called bossy, and she never tries to prove anything for him.",
+       "es": "Ella duda de la idea; es Gabriel quien espera que le llamen mandón, y ella no intenta demostrar nada por él."
+      }
+     ]
+    },
+    "explicacion": "When a writer says an idea 'refuses to go away', she is describing how popular it is, not agreeing with it. B is right: she has been 'quietly sure' the theory was invented by 'someone with a grudge', yet 'almost anyone' can describe the types."
+   },
+   {
+    "n": 2,
+    "tipo": "opciones",
+    "pregunta": "What did Barbieri's long study discover?",
+    "opciones": [
+     "Personality differences were strongest between first and last children.",
+     "Adults raised in large families had the weakest differences.",
+     "People's personalities changed noticeably as they grew older.",
+     "Any differences between birth positions were extremely slight."
+    ],
+    "correcta": 3,
+    "explica": {
+     "regla": {
+      "en": "Match the figure of speech to its meaning: needing 'a very good microscope' to see something means it is tiny.",
+      "es": "Interpreta la imagen: necesitar 'a very good microscope' para ver algo significa que es diminuto."
+     },
+     "correcto": {
+      "en": "D is right: 'The differences they found were so small that... you would need a very good microscope to see them.'",
+      "es": "D es correcta: 'The differences they found were so small that... you would need a very good microscope to see them.'"
+     },
+     "porOpcion": [
+      {
+       "en": "The text never compares first and last children; it only says the differences were tiny.",
+       "es": "El texto nunca compara primeros y últimos hijos; solo dice que las diferencias eran minúsculas."
+      },
+      {
+       "en": "Family size is not mentioned in the study; it appears only later as one reason real families differ.",
+       "es": "El tamaño de la familia no aparece en el estudio; solo se menciona después como una razón por la que las familias reales difieren."
+      },
+      {
+       "en": "The team compared adults from different family positions; nothing is said about people changing with age.",
+       "es": "El equipo comparó adultos de distintas posiciones familiares; no se habla de cambios con la edad."
+      },
+      null
+     ]
+    },
+    "explicacion": "Match the figure of speech to its meaning: needing 'a very good microscope' to see something means it is tiny. D is right: 'The differences they found were so small that... you would need a very good microscope to see them.'"
+   },
+   {
+    "n": 3,
+    "tipo": "opciones",
+    "pregunta": "Why does Barbieri mention naming objects in the kitchen?",
+    "opciones": [
+     "To show why first children may receive more early attention from adults.",
+     "To prove that younger children are generally less intelligent.",
+     "To criticise parents who ignore their younger children.",
+     "To explain why family kitchens are important places for learning."
+    ],
+    "correcta": 0,
+    "explica": {
+     "regla": {
+      "en": "Ask what a detail is an example of: here it illustrates the point just made about early, uninterrupted talk.",
+      "es": "Pregúntate de qué es ejemplo un detalle: aquí ilustra lo dicho justo antes sobre la conversación temprana e ininterrumpida."
+     },
+     "correcto": {
+      "en": "A is right: 'nobody has the time to name every object in the kitchen' explains why the first child gets 'early, uninterrupted talk'.",
+      "es": "A es correcta: 'nobody has the time to name every object in the kitchen' explica por qué el primer hijo recibe 'early, uninterrupted talk'."
+     },
+     "porOpcion": [
+      null,
+      {
+       "en": "Barbieri says the gap is 'too narrow to tell you anything about a single person', so she does not claim younger children are less intelligent.",
+       "es": "Barbieri dice que la diferencia es 'too narrow to tell you anything about a single person', así que no afirma que los menores sean menos inteligentes."
+      },
+      {
+       "en": "She is describing a lack of time, not blaming anyone; her tone is understanding.",
+       "es": "Describe una falta de tiempo, no culpa a nadie; su tono es comprensivo."
+      },
+      {
+       "en": "The kitchen is only an example of everyday objects; the point is about attention, not the room.",
+       "es": "La cocina es solo un ejemplo de objetos cotidianos; lo importante es la atención, no la habitación."
+      }
+     ]
+    },
+    "explicacion": "Ask what a detail is an example of: here it illustrates the point just made about early, uninterrupted talk. A is right: 'nobody has the time to name every object in the kitchen' explains why the first child gets 'early, uninterrupted talk'."
+   },
+   {
+    "n": 4,
+    "tipo": "opciones",
+    "pregunta": "What does Barbieri imply when she says 'We can't run that experiment'?",
+    "opciones": [
+     "Ruben's habits clearly come from being the eldest child.",
+     "Ruben has misunderstood the way he was brought up.",
+     "It cannot be known whether his position caused his habits.",
+     "Researchers have too little money to study people like him."
+    ],
+    "correcta": 2,
+    "explica": {
+     "regla": {
+      "en": "An implication is what the speaker suggests without saying it: she asks us to imagine him as the youngest, which nobody can test.",
+      "es": "Una implicación es lo que se sugiere sin decirlo: ella pide imaginarlo como el menor, algo que nadie puede comprobar."
+     },
+     "correcto": {
+      "en": "C is right: she says 'Perhaps' and asks what he would have been like 'as the youngest', then 'We can't run that experiment'.",
+      "es": "C es correcta: dice 'Perhaps' y pregunta cómo habría sido 'as the youngest', y luego 'We can't run that experiment'."
+     },
+     "porOpcion": [
+      {
+       "en": "She only says 'Perhaps', so she does not agree that his habits clearly come from being eldest.",
+       "es": "Solo dice 'Perhaps', así que no acepta que sus hábitos vengan claramente de ser el mayor."
+      },
+      {
+       "en": "She never says his memories are wrong; she accepts his story and questions the cause.",
+       "es": "Nunca dice que sus recuerdos sean erróneos; acepta su historia y cuestiona la causa."
+      },
+      null,
+      {
+       "en": "The problem is that one person cannot grow up twice, not a shortage of money.",
+       "es": "El problema es que una persona no puede crecer dos veces, no la falta de dinero."
+      }
+     ]
+    },
+    "explicacion": "An implication is what the speaker suggests without saying it: she asks us to imagine him as the youngest, which nobody can test. C is right: she says 'Perhaps' and asks what he would have been like 'as the youngest', then 'We can't run that experiment'."
+   },
+   {
+    "n": 5,
+    "tipo": "opciones",
+    "pregunta": "What does 'this difference' in the fifth paragraph refer to?",
+    "opciones": [
+     "the gap between first-borns and the rest in school tests",
+     "the contrast between self-descriptions and descriptions by others",
+     "the change in behaviour of a child who is called sensible",
+     "the distance in age between brothers and sisters"
+    ],
+    "correcta": 1,
+    "explica": {
+     "regla": {
+      "en": "A reference word like 'this' usually points to the idea in the sentence just before it.",
+      "es": "Una palabra de referencia como 'this' suele señalar la idea de la frase inmediatamente anterior."
+     },
+     "correcto": {
+      "en": "B is right: the sentence before says effects grow when people describe themselves but 'almost vanish' when friends or teachers describe them.",
+      "es": "B es correcta: la frase anterior dice que los efectos crecen cuando se describen a sí mismos pero 'almost vanish' cuando los describen amigos o profesores."
+     },
+     "porOpcion": [
+      {
+       "en": "The school-test gap comes in the third paragraph and is a separate result.",
+       "es": "La diferencia en los exámenes aparece en el tercer párrafo y es un resultado distinto."
+      },
+      null,
+      {
+       "en": "The 'sensible one' example only explains why the stereotype may feed itself; it is not what is compared in the studies.",
+       "es": "El ejemplo de 'the sensible one' solo explica cómo el estereotipo se alimenta; no es lo que se compara en los estudios."
+      },
+      {
+       "en": "Age gaps are discussed in the next paragraph and have nothing to do with the studies of self-description.",
+       "es": "Las diferencias de edad se tratan en el párrafo siguiente y no tienen que ver con los estudios de autodescripción."
+      }
+     ]
+    },
+    "explicacion": "A reference word like 'this' usually points to the idea in the sentence just before it. B is right: the sentence before says effects grow when people describe themselves but 'almost vanish' when friends or teachers describe them."
+   },
+   {
+    "n": 6,
+    "tipo": "opciones",
+    "pregunta": "How would you describe the writer's tone in the final paragraph?",
+    "opciones": [
+     "angry and defensive",
+     "solemn and nostalgic",
+     "cold and detached",
+     "wry and affectionate"
+    ],
+    "correcta": 3,
+    "explica": {
+     "regla": {
+      "en": "Tone comes from word choice and small jokes: a funny punchline and a gentle ending show a wry, warm voice.",
+      "es": "El tono sale de las palabras y los chistes pequeños: un remate gracioso y un final suave muestran una voz irónica y cariñosa."
+     },
+     "correcto": {
+      "en": "D is right: Gabriel's joke 'I'm just bossy' and her decision that 'it was wiser not to argue' are funny and warm.",
+      "es": "D es correcta: el chiste de Gabriel 'I'm just bossy' y que ella decida que 'it was wiser not to argue' son graciosos y cariñosos."
+     },
+     "porOpcion": [
+      {
+       "en": "She feels no anger; she simply chooses 'not to argue' with her brother.",
+       "es": "No siente enfado; simplemente elige 'not to argue' con su hermano."
+      },
+      {
+       "en": "'I miss the old certainty' sounds a little sad, but she calls her old view 'a comfortable excuse' and ends with a joke.",
+       "es": "'I miss the old certainty' suena algo triste, pero llama a su antigua idea 'a comfortable excuse' y acaba con un chiste."
+      },
+      {
+       "en": "She rings her brother to share what she learned, which is a warm act, not a cold one.",
+       "es": "Llama a su hermano para contarle lo aprendido, un gesto cálido, no frío."
+      },
+      null
+     ]
+    },
+    "explicacion": "Tone comes from word choice and small jokes: a funny punchline and a gentle ending show a wry, warm voice. D is right: Gabriel's joke 'I'm just bossy' and her decision that 'it was wiser not to argue' are funny and warm."
+   }
+  ],
+  "examen": "c1",
+  "nombreParte": "Long text",
+  "minutos": 15,
+  "examenNumero": 18,
+  "id": "g-c1-reading-5-x18"
+ },
+ {
+  "destreza": "reading-use",
+  "parte": 6,
+  "titulo": "Does Birth Order Matter?",
+  "instrucciones": "You are going to read four texts in which writers give their views on birth order. For questions 1–4, choose from the writers A–D. The writers may be chosen more than once.",
+  "secciones": [
+   {
+    "letra": "A",
+    "titulo": "Basil Rangel, primary school teacher",
+    "texto": "After twenty-two years in the classroom, I would be lying if I said I had never noticed a pattern. The eldest in a family often arrives on the first day with a tidy pencil case and a worried look, while the youngest comes in swinging a coat and chatting to everyone. I used to put this down to nature. Now I am not so sure. Listen to parents at the school gate and you hear the labels being handed out: 'Our oldest is so sensible,' 'Our baby is the joker.' Children are quick to learn what is expected of them, and most are happy to oblige. That is why I try never to repeat such labels in my reports. A child who has been told she is the shy one will go on being shy long after she has stopped feeling it."
+   },
+   {
+    "letra": "B",
+    "titulo": "Lena Voss, psychologist",
+    "texto": "I am sometimes asked why my profession has so little patience with birth-order theory, since everybody seems to have a story that proves it. That is exactly the difficulty. When a friend tells you her sister is a typical middle child, you nod and store the fact away; when the sister turns out to be loud and confident, you quietly forget it. Large studies, which do not forget, show effects too small to be of any practical use. What does seem to last is temperament. Anyone who has looked after a newborn knows that babies arrive with their own style, some calm and some restless, long before parents or brothers have had the chance to shape them. Position in the family may add a little colour, but the outline is already there."
+   },
+   {
+    "letra": "C",
+    "titulo": "Gideon Bakare, father of five",
+    "texto": "Every parent I know has been told that their children will behave according to their place in the line. I have five, and they do not stand in order of anything. My eldest is the careless one, my third is the planner and my youngest has been sensible since she could walk. If there is a pattern, I made it. I expected a lot from one and excused another, and each child gradually became what I seemed to expect. The gaps matter too: two children born four years apart almost belong to different families. And what the household was going through at the time, a move, a lost job, a new baby, shaped each child more than their number ever did."
+   },
+   {
+    "letra": "D",
+    "titulo": "Rosa Lombardi, novelist",
+    "texto": "I confess that I love birth-order theory, which is not at all the same as believing it. When I invent a family for a novel, the three-sibling shortcut saves me pages: the dutiful eldest, the rebel in the middle and the spoilt youngest are known to every reader on sight. That is its great value. Readers recognise the types because they have heard them a hundred times, not because they are true. People keep the examples that fit and quietly drop the rest, and I do exactly the same when I describe my own cousins. Of course the scientists object, and I find their explanation convincing and also rather beside the point. Nobody is harmed by a good story about siblings, and I would no more give it up than give up a good detective story."
+   }
+  ],
+  "opcionesComunes": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "items": [
+   {
+    "n": 1,
+    "tipo": "emparejar",
+    "pregunta": "Which writer shares Basil's view that what adults expect of children helps to create differences between them?",
+    "correcta": 2,
+    "explica": {
+     "error": {
+      "en": "Many students choose B because she mentions 'parents' shaping children, but she says this happens only after babies arrive with their own temperament.",
+      "es": "Muchos eligen B porque menciona que los padres 'shape' a los niños, pero dice que eso ocurre solo después de que el bebé llega con su propio temperamento."
+     },
+     "regla": {
+      "en": "Look for the same idea in different words: Basil says children 'learn what is expected of them', so look for someone who says children become what is expected.",
+      "es": "Busca la misma idea con otras palabras: Basil dice que los niños aprenden 'what is expected of them', así que busca a quien diga que los niños se convierten en lo que se espera."
+     },
+     "correcto": {
+      "en": "C is right: 'each child gradually became what I seemed to expect' matches Basil's 'Children are quick to learn what is expected of them'.",
+      "es": "C es correcta: 'each child gradually became what I seemed to expect' coincide con el 'Children are quick to learn what is expected of them' de Basil."
+     }
+    },
+    "explicacion": "Look for the same idea in different words: Basil says children 'learn what is expected of them', so look for someone who says children become what is expected. C is right: 'each child gradually became what I seemed to expect' matches Basil's 'Children are quick to learn what is expected of them'."
+   },
+   {
+    "n": 2,
+    "tipo": "emparejar",
+    "pregunta": "Which writer shares Lena's view that people remember the examples that fit the theory and forget the others?",
+    "correcta": 3,
+    "explica": {
+     "error": {
+      "en": "Students may choose A because he also talks about patterns, but Basil never says that people forget cases that do not fit.",
+      "es": "Algunos eligen A porque también habla de patrones, pero Basil nunca dice que la gente olvide los casos que no encajan."
+     },
+     "regla": {
+      "en": "Compare the exact point, not the topic: Lena says people store what fits and forget what does not.",
+      "es": "Compara el punto exacto, no el tema: Lena dice que la gente guarda lo que encaja y olvida lo que no."
+     },
+     "correcto": {
+      "en": "D is right: 'People keep the examples that fit and quietly drop the rest' matches Lena's 'you quietly forget it'.",
+      "es": "D es correcta: 'People keep the examples that fit and quietly drop the rest' coincide con el 'you quietly forget it' de Lena."
+     }
+    },
+    "explicacion": "Compare the exact point, not the topic: Lena says people store what fits and forget what does not. D is right: 'People keep the examples that fit and quietly drop the rest' matches Lena's 'you quietly forget it'."
+   },
+   {
+    "n": 3,
+    "tipo": "emparejar",
+    "pregunta": "Which writer, unlike the other three, says that his or her own work has shown clear differences between children in different family positions?",
+    "correcta": 0,
+    "explica": {
+     "error": {
+      "en": "Gideon is tempting because he has five children, but he says 'they do not stand in order of anything', so he sees no such pattern.",
+      "es": "Gideon tienta porque tiene cinco hijos, pero dice 'they do not stand in order of anything', así que no ve ese patrón."
+     },
+     "regla": {
+      "en": "Check who speaks from professional experience and who actually reports a pattern; the others deny it or ignore it.",
+      "es": "Fíjate en quién habla desde su experiencia profesional y quién cuenta de verdad un patrón; los demás lo niegan o lo ignoran."
+     },
+     "correcto": {
+      "en": "A is right: 'I would be lying if I said I had never noticed a pattern' after 'twenty-two years in the classroom'.",
+      "es": "A es correcta: 'I would be lying if I said I had never noticed a pattern' tras 'twenty-two years in the classroom'."
+     }
+    },
+    "explicacion": "Check who speaks from professional experience and who actually reports a pattern; the others deny it or ignore it. A is right: 'I would be lying if I said I had never noticed a pattern' after 'twenty-two years in the classroom'."
+   },
+   {
+    "n": 4,
+    "tipo": "emparejar",
+    "pregunta": "Which writer believes that children are born with a style of their own that family position does little to change?",
+    "correcta": 1,
+    "explica": {
+     "error": {
+      "en": "Students may pick A because Basil says 'I used to put this down to nature', but he adds 'Now I am not so sure', so he rejects the idea.",
+      "es": "Algunos eligen A porque Basil dice 'I used to put this down to nature', pero añade 'Now I am not so sure', así que rechaza la idea."
+     },
+     "regla": {
+      "en": "Watch for a change of opinion: a writer who used to think something and no longer does is not the one who holds that view.",
+      "es": "Atento a los cambios de opinión: quien antes pensaba algo y ya no lo piensa no es quien defiende esa idea."
+     },
+     "correcto": {
+      "en": "B is right: babies 'arrive with their own style' and position 'may add a little colour, but the outline is already there'.",
+      "es": "B es correcta: los bebés 'arrive with their own style' y la posición 'may add a little colour, but the outline is already there'."
+     }
+    },
+    "explicacion": "Watch for a change of opinion: a writer who used to think something and no longer does is not the one who holds that view. B is right: babies 'arrive with their own style' and position 'may add a little colour, but the outline is already there'."
+   }
+  ],
+  "examen": "c1",
+  "nombreParte": "Cross-text matching",
+  "minutos": 12,
+  "examenNumero": 18,
+  "id": "g-c1-reading-6-x18"
+ },
+ {
+  "destreza": "reading-use",
+  "parte": 7,
+  "titulo": "Counting petals, finding patterns",
+  "instrucciones": "Six paragraphs have been removed from the article. Choose from paragraphs A–G the one which fits each gap (1–6). There is one extra paragraph which you do not need to use.",
+  "texto": "Every summer, Dr Catriona Mbeki spends her mornings in a field of sunflowers, armed with a clipboard, a magnifying glass and a great deal of patience. She is not interested in the flowers' colour or their height. She wants to know how the seeds are packed into the centre of each head, and why the pattern looks so neat to the human eye.\n\n{{1}}\n\nThey belong to a sequence in which each number is the sum of the two before it: 1, 1, 2, 3, 5, 8, 13, and so on. Mathematicians have known about it for centuries, but it was the plants that held Mbeki's attention, because the sequence turns up in them so often.\n\n{{2}}\n\nThat angle turns out to be everything. If it is exactly a half or a third of a full turn, the seeds line up in straight rays with ugly gaps between them. Wasted space is a real problem for a plant, which has only a limited amount of energy to spend.\n\n{{3}}\n\nTo check the theory, Mbeki wrote a small program that draws seeds one at a time. When she changed the angle by even a single degree, the neat spirals vanished and rays or empty patches appeared instead.\n\n{{4}}\n\nIt doesn't, of course. Chemical signals inside the growing tip simply keep each new seed as far from its neighbours as possible, and the golden angle appears as a natural result. The mathematics describes the outcome rather than the method.\n\n{{5}}\n\nNot every example is so clean, however. Mbeki is quick to warn visitors that a surprising number of flowers have petals that do not fit the sequence, and that the pattern is a tendency rather than a law.\n\n{{6}}\n\nStill, she admits that the sunflower never fails to move her. On the last day of every season she takes a single head home, sits at her kitchen table and counts the spirals one more time, just to be sure the numbers still behave.",
+  "opcionesComunes": [
+   "Her explanation begins with a very simple rule. Each new seed appears at the centre of the head and pushes the older ones outwards, and each is placed at a slightly different angle from the one before.",
+   "This warning matters to her because the sequence has gathered a good deal of folklore. Books and websites claim to find it in shells, faces and even the stock market, and she has seen most of these claims fall apart once they are measured.",
+   "The results left her students astonished, and one of them asked the obvious question: how could a plant possibly work out such a precise angle?",
+   "The first thing she does is count. On a large head she can usually trace thirty-four spirals curving one way and fifty-five curving the other. These are not random figures, as she explains to the visitors who sometimes wander over to watch her.",
+   "Some of her students have grown sunflowers of their own at home, and they send her photographs of heads that are lopsided, tiny or enormous. She keeps the best ones pinned to the wall of her office.",
+   "The angle that avoids this problem is about 137.5 degrees, often called the golden angle. It cannot be written as a simple fraction, so no two seeds ever sit exactly in line, and the head stays full and even all the way to the edge.",
+   "Other plants follow the same logic. Pine cones, pineapples and the scales of some cacti all show paired spirals, usually counted in the same sequence of numbers, and the leaves of many trees wind around the stem in a similar way."
+  ],
+  "items": [
+   {
+    "n": 1,
+    "tipo": "emparejar",
+    "pregunta": "Gap 1",
+    "correcta": 3,
+    "explica": {
+     "error": {
+      "en": "You may choose A because it explains the pattern, but the next paragraph begins 'They belong to a sequence', so the gap must contain numbers for 'They' to point to.",
+      "es": "Quizá elijas A porque explica el patrón, pero el párrafo siguiente empieza con 'They belong to a sequence', así que el hueco debe contener números a los que 'They' se refiera."
+     },
+     "regla": {
+      "en": "A pronoun at the start of a paragraph points back to a plural noun at the end of the gap.",
+      "es": "Un pronombre al inicio de un párrafo remite a un sustantivo plural al final del hueco."
+     },
+     "correcto": {
+      "en": "D ends with 'These are not random figures' after 'thirty-four spirals' and 'fifty-five', and 'They belong to a sequence' then refers to those numbers.",
+      "es": "D termina con 'These are not random figures' tras 'thirty-four spirals' y 'fifty-five', y 'They belong to a sequence' se refiere a esos números."
+     }
+    },
+    "explicacion": "A pronoun at the start of a paragraph points back to a plural noun at the end of the gap. D ends with 'These are not random figures' after 'thirty-four spirals' and 'fifty-five', and 'They belong to a sequence' then refers to those numbers."
+   },
+   {
+    "n": 2,
+    "tipo": "emparejar",
+    "pregunta": "Gap 2",
+    "correcta": 0,
+    "explica": {
+     "error": {
+      "en": "F also talks about an angle, so it looks tempting, but it already says 'the golden angle' and 'this problem', which have not been mentioned yet.",
+      "es": "F también habla de un ángulo y tienta, pero ya dice 'the golden angle' y 'this problem', que aún no se han mencionado."
+     },
+     "regla": {
+      "en": "'That' + noun at the start of a paragraph repeats an idea that was introduced for the first time just before.",
+      "es": "'That' + sustantivo al inicio de un párrafo repite una idea presentada por primera vez justo antes."
+     },
+     "correcto": {
+      "en": "A introduces 'a slightly different angle from the one before', so 'That angle turns out to be everything' follows naturally.",
+      "es": "A introduce 'a slightly different angle from the one before', así que 'That angle turns out to be everything' encaja de forma natural."
+     }
+    },
+    "explicacion": "'That' + noun at the start of a paragraph repeats an idea that was introduced for the first time just before. A introduces 'a slightly different angle from the one before', so 'That angle turns out to be everything' follows naturally."
+   },
+   {
+    "n": 3,
+    "tipo": "emparejar",
+    "pregunta": "Gap 3",
+    "correcta": 5,
+    "explica": {
+     "error": {
+      "en": "G seems possible because it widens the topic, but the paragraph before the gap ends with 'a real problem for a plant' and asks for a solution.",
+      "es": "G parece posible porque amplía el tema, pero el párrafo previo termina con 'a real problem for a plant' y pide una solución."
+     },
+     "regla": {
+      "en": "When a paragraph describes a problem, look for the next paragraph that solves it, often with 'this problem'.",
+      "es": "Cuando un párrafo describe un problema, busca el siguiente que lo resuelve, a menudo con 'this problem'."
+     },
+     "correcto": {
+      "en": "F says 'The angle that avoids this problem is about 137.5 degrees', and the next paragraph tests this with 'To check the theory'.",
+      "es": "F dice 'The angle that avoids this problem is about 137.5 degrees', y el siguiente párrafo lo comprueba con 'To check the theory'."
+     }
+    },
+    "explicacion": "When a paragraph describes a problem, look for the next paragraph that solves it, often with 'this problem'. F says 'The angle that avoids this problem is about 137.5 degrees', and the next paragraph tests this with 'To check the theory'."
+   },
+   {
+    "n": 4,
+    "tipo": "emparejar",
+    "pregunta": "Gap 4",
+    "correcta": 2,
+    "explica": {
+     "error": {
+      "en": "E mentions students, so it is tempting, but nothing in E can be answered by 'It doesn't, of course'.",
+      "es": "E menciona a los estudiantes y tienta, pero nada en E puede responderse con 'It doesn't, of course'."
+     },
+     "regla": {
+      "en": "A short answer such as 'It doesn't, of course' needs a question just before it, and the verb must match the question.",
+      "es": "Una respuesta corta como 'It doesn't, of course' necesita una pregunta justo antes, con el verbo que concuerde."
+     },
+     "correcto": {
+      "en": "C ends with 'how could a plant possibly work out such a precise angle?', and the answer is 'It doesn't, of course'.",
+      "es": "C termina con 'how could a plant possibly work out such a precise angle?', y la respuesta es 'It doesn't, of course'."
+     }
+    },
+    "explicacion": "A short answer such as 'It doesn't, of course' needs a question just before it, and the verb must match the question. C ends with 'how could a plant possibly work out such a precise angle?', and the answer is 'It doesn't, of course'."
+   },
+   {
+    "n": 5,
+    "tipo": "emparejar",
+    "pregunta": "Gap 5",
+    "correcta": 6,
+    "explica": {
+     "error": {
+      "en": "B also discusses where the pattern appears, but it starts with 'This warning', and no warning comes before the gap.",
+      "es": "B también trata de dónde aparece el patrón, pero empieza con 'This warning', y antes del hueco no hay ninguna advertencia."
+     },
+     "regla": {
+      "en": "A paragraph beginning 'Not every example…' needs a paragraph of examples before it.",
+      "es": "Un párrafo que empieza con 'Not every example…' necesita antes un párrafo con ejemplos."
+     },
+     "correcto": {
+      "en": "G lists 'Pine cones, pineapples and the scales of some cacti', and 'Not every example is so clean, however' then limits the idea.",
+      "es": "G enumera 'Pine cones, pineapples and the scales of some cacti', y 'Not every example is so clean, however' matiza después la idea."
+     }
+    },
+    "explicacion": "A paragraph beginning 'Not every example…' needs a paragraph of examples before it. G lists 'Pine cones, pineapples and the scales of some cacti', and 'Not every example is so clean, however' then limits the idea."
+   },
+   {
+    "n": 6,
+    "tipo": "emparejar",
+    "pregunta": "Gap 6",
+    "correcta": 1,
+    "explica": {
+     "error": {
+      "en": "G is also about further examples, but the gap follows Mbeki's warning that the pattern is 'a tendency rather than a law', not a list of plants.",
+      "es": "G también trata de más ejemplos, pero el hueco sigue a la advertencia de Mbeki de que el patrón es 'a tendency rather than a law', no a una lista de plantas."
+     },
+     "regla": {
+      "en": "'This' + noun (this warning) refers to something just mentioned at the end of the previous paragraph.",
+      "es": "'This' + sustantivo (this warning) se refiere a algo mencionado justo al final del párrafo anterior."
+     },
+     "correcto": {
+      "en": "B begins 'This warning matters to her' and the last paragraph's 'Still, she admits' contrasts with her doubts about the folklore.",
+      "es": "B empieza 'This warning matters to her' y el 'Still, she admits' del último párrafo contrasta con sus dudas sobre el folclore."
+     }
+    },
+    "explicacion": "'This' + noun (this warning) refers to something just mentioned at the end of the previous paragraph. B begins 'This warning matters to her' and the last paragraph's 'Still, she admits' contrasts with her doubts about the folklore."
+   }
+  ],
+  "examen": "c1",
+  "nombreParte": "Gapped text",
+  "minutos": 15,
+  "examenNumero": 18,
+  "id": "g-c1-reading-7-x18"
+ },
+ {
+  "destreza": "reading-use",
+  "parte": 8,
+  "titulo": "Five researchers on the maths of the natural world",
+  "instrucciones": "You are going to read an article in which five researchers describe a pattern they study in nature. For questions 1–10, choose from the researchers (A–E). The researchers may be chosen more than once.",
+  "secciones": [
+   {
+    "letra": "A",
+    "titulo": "Siobhan Wolcott, bee researcher",
+    "texto": "People love to say that bees are brilliant engineers, and I believed it myself when I began studying them. I pictured each worker measuring angles and planning the rows. Then I filmed a hive with a heat-sensitive camera and saw that the bees build round cells first. The warm wax softens and flows, and the walls pull themselves into six-sided shapes where the circles meet, rather like bubbles pressed together. The result is still remarkable. Hexagons leave no gaps and use less wax than any other shape that holds the same amount of honey, which matters because a colony needs a great deal of honey to make a small amount of wax."
+   },
+   {
+    "letra": "B",
+    "titulo": "Mateo Hargreaves, river scientist",
+    "texto": "A river that starts out almost straight will not stay that way. Water moves faster around the outside of a gentle bend and wears the bank away, while on the inside it slows down and leaves sand behind. So the bend grows sharper, which speeds up the water even more. Nobody plans it; the curve simply feeds itself. In time the river doubles back so far that it cuts through the neck of a loop and leaves a small lake behind. Over many rivers, the winding length divided by the straight distance often comes out at about three. I should stress that this is a loose average, and plenty of rivers ignore it completely."
+   },
+   {
+    "letra": "C",
+    "titulo": "Haruka Cartwright, ice physicist",
+    "texto": "The six arms of a snowflake look so alike that people assume they communicate. They do not. As a crystal falls through the cloud, all six arms meet the same temperature and the same moisture at the same moment, so they grow in the same way. If conditions change, the whole shape changes together. In my laboratory I hold a single crystal on a thread inside a small cold chamber and alter the air a little at a time. A slight rise in humidity gives me long, thin needles in place of delicate flat stars. It feels less like science than like conducting an orchestra."
+   },
+   {
+    "letra": "D",
+    "titulo": "Cheng Mwangi, forest biologist",
+    "texto": "In the forests I study, one kind of cicada spends thirteen or seventeen years underground before it appears all at once. Both are prime numbers, and that may be no accident. A predator that appears every two, three or four years would only meet a seventeen-year cycle at very long intervals, because the numbers hardly ever line up. Computer models support this idea, yet I am not convinced it is the whole story. Nobody has found a way to test it in the real forest, and several colleagues suspect the numbers are partly a coincidence. Honestly, I enjoy the argument more than I would enjoy an answer."
+   },
+   {
+    "letra": "E",
+    "titulo": "Callum Sandoval, design teacher",
+    "texto": "Look closely at a fern leaf and you will see that each small branch is a miniature copy of the whole. Mathematicians call this a fractal. A computer can draw a convincing fern from a very short instruction repeated again and again, which I find astonishing every time. Our own lungs and blood vessels branch in much the same way. I teach design to first-year students, and I always begin by handing each of them a piece of broccoli. They laugh, but by the end of the lesson most can explain the idea better than they could after reading a chapter."
+   }
+  ],
+  "opcionesComunes": [
+   "A: Siobhan Wolcott",
+   "B: Mateo Hargreaves",
+   "C: Haruka Cartwright",
+   "D: Cheng Mwangi",
+   "E: Callum Sandoval"
+  ],
+  "items": [
+   {
+    "n": 1,
+    "tipo": "emparejar",
+    "pregunta": "Which researcher says that a very brief set of rules, used over and over, can produce a complex natural shape?",
+    "correcta": 4,
+    "explica": {
+     "error": {
+      "en": "You may choose B because a river bend also repeats and grows, but there the repeating is erosion, not a short instruction.",
+      "es": "Quizá elijas B porque la curva de un río también se repite y crece, pero ahí lo que se repite es la erosión, no una instrucción breve."
+     },
+     "regla": {
+      "en": "Match the idea, not the topic: look for 'rules/instruction' plus 'repeated'.",
+      "es": "Relaciona la idea, no el tema: busca 'reglas/instrucción' más 'repetida'."
+     },
+     "correcto": {
+      "en": "E says a computer can draw a fern 'from a very short instruction repeated again and again'.",
+      "es": "E dice que un ordenador puede dibujar un helecho 'from a very short instruction repeated again and again'."
+     }
+    },
+    "explicacion": "Match the idea, not the topic: look for 'rules/instruction' plus 'repeated'. E says a computer can draw a fern 'from a very short instruction repeated again and again'."
+   },
+   {
+    "n": 2,
+    "tipo": "emparejar",
+    "pregunta": "Which researcher explains how a small feature of the landscape becomes more extreme because of a process that reinforces itself?",
+    "correcta": 1,
+    "explica": {
+     "error": {
+      "en": "C also describes growth, but a snowflake's arms grow alike because of shared conditions, not because the shape feeds on itself.",
+      "es": "C también describe crecimiento, pero los brazos del copo crecen igual por condiciones compartidas, no porque la forma se alimente a sí misma."
+     },
+     "regla": {
+      "en": "'Reinforces itself' is a paraphrase of a loop where cause and effect feed each other.",
+      "es": "'Reinforces itself' parafrasea un círculo en el que causa y efecto se alimentan mutuamente."
+     },
+     "correcto": {
+      "en": "B says 'the bend grows sharper, which speeds up the water even more' and 'the curve simply feeds itself'.",
+      "es": "B dice 'the bend grows sharper, which speeds up the water even more' y 'the curve simply feeds itself'."
+     }
+    },
+    "explicacion": "'Reinforces itself' is a paraphrase of a loop where cause and effect feed each other. B says 'the bend grows sharper, which speeds up the water even more' and 'the curve simply feeds itself'."
+   },
+   {
+    "n": 3,
+    "tipo": "emparejar",
+    "pregunta": "Which researcher had to give up an idea once held about how animals plan their work?",
+    "correcta": 0,
+    "explica": {
+     "error": {
+      "en": "D also doubts an idea, but Cheng is unsure about a theory he has not tested, and he never says he once believed something different.",
+      "es": "D también duda de una idea, pero Cheng no está seguro de una teoría que no ha comprobado y no dice que antes creyera otra cosa."
+     },
+     "regla": {
+      "en": "Look for a change of mind: 'I believed… Then I saw…'.",
+      "es": "Busca un cambio de opinión: 'I believed… Then I saw…'."
+     },
+     "correcto": {
+      "en": "A says 'I believed it myself' about bees as brilliant engineers, then found that 'the bees build round cells first'.",
+      "es": "A dice 'I believed it myself' sobre las abejas como ingenieras, y luego descubre que 'the bees build round cells first'."
+     }
+    },
+    "explicacion": "Look for a change of mind: 'I believed… Then I saw…'. A says 'I believed it myself' about bees as brilliant engineers, then found that 'the bees build round cells first'."
+   },
+   {
+    "n": 4,
+    "tipo": "emparejar",
+    "pregunta": "Which researcher says a continuing disagreement is more enjoyable than a settled answer?",
+    "correcta": 3,
+    "explica": {
+     "error": {
+      "en": "B also admits a weakness ('a loose average'), but he is warning readers, not saying he likes a debate.",
+      "es": "B también admite una debilidad ('a loose average'), pero advierte a los lectores, no dice que le guste un debate."
+     },
+     "regla": {
+      "en": "'Prefers X to Y' can be said with 'I enjoy X more than I would enjoy Y'.",
+      "es": "'Prefiere X a Y' puede expresarse con 'I enjoy X more than I would enjoy Y'."
+     },
+     "correcto": {
+      "en": "D finishes with 'I enjoy the argument more than I would enjoy an answer'.",
+      "es": "D termina con 'I enjoy the argument more than I would enjoy an answer'."
+     }
+    },
+    "explicacion": "'Prefers X to Y' can be said with 'I enjoy X more than I would enjoy Y'. D finishes with 'I enjoy the argument more than I would enjoy an answer'."
+   },
+   {
+    "n": 5,
+    "tipo": "emparejar",
+    "pregunta": "Which researcher says the parts of a natural shape match each other because they meet identical surroundings, not because they coordinate?",
+    "correcta": 2,
+    "explica": {
+     "error": {
+      "en": "A also says the bees do not plan, but there the wax shapes the cells, not shared surroundings acting on separate parts.",
+      "es": "A también dice que las abejas no planifican, pero ahí es la cera la que da forma a las celdas, no un entorno común actuando sobre varias partes."
+     },
+     "regla": {
+      "en": "'Identical surroundings' paraphrases 'the same temperature and the same moisture'.",
+      "es": "'Identical surroundings' parafrasea 'the same temperature and the same moisture'."
+     },
+     "correcto": {
+      "en": "C says people 'assume they communicate. They do not' and that all six arms 'meet the same temperature and the same moisture'.",
+      "es": "C dice que la gente 'assume they communicate. They do not' y que los seis brazos 'meet the same temperature and the same moisture'."
+     }
+    },
+    "explicacion": "'Identical surroundings' paraphrases 'the same temperature and the same moisture'. C says people 'assume they communicate. They do not' and that all six arms 'meet the same temperature and the same moisture'."
+   },
+   {
+    "n": 6,
+    "tipo": "emparejar",
+    "pregunta": "Which researcher says the shape being studied needs less material than any alternative for the same capacity?",
+    "correcta": 0,
+    "explica": {
+     "error": {
+      "en": "E mentions lungs and a fern, but never compares how much material different shapes need.",
+      "es": "E menciona los pulmones y un helecho, pero nunca compara cuánto material necesitan distintas formas."
+     },
+     "regla": {
+      "en": "'Less than any other' is a comparison; find the sentence that compares options.",
+      "es": "'Less than any other' es una comparación; busca la frase que compara opciones."
+     },
+     "correcto": {
+      "en": "A says hexagons 'use less wax than any other shape that holds the same amount of honey'.",
+      "es": "A dice que los hexágonos 'use less wax than any other shape that holds the same amount of honey'."
+     }
+    },
+    "explicacion": "'Less than any other' is a comparison; find the sentence that compares options. A says hexagons 'use less wax than any other shape that holds the same amount of honey'."
+   },
+   {
+    "n": 7,
+    "tipo": "emparejar",
+    "pregunta": "Which researcher points out that a figure given does not apply to every example?",
+    "correcta": 1,
+    "explica": {
+     "error": {
+      "en": "D also shows doubt, but it concerns whether the explanation is true, not a number that many cases ignore.",
+      "es": "D también muestra dudas, pero sobre si la explicación es cierta, no sobre una cifra que muchos casos ignoran."
+     },
+     "regla": {
+      "en": "'Does not apply to every example' paraphrases 'plenty ... ignore it'.",
+      "es": "'Does not apply to every example' parafrasea 'plenty ... ignore it'."
+     },
+     "correcto": {
+      "en": "B gives 'about three' and adds 'this is a loose average, and plenty of rivers ignore it completely'.",
+      "es": "B da 'about three' y añade 'this is a loose average, and plenty of rivers ignore it completely'."
+     }
+    },
+    "explicacion": "'Does not apply to every example' paraphrases 'plenty ... ignore it'. B gives 'about three' and adds 'this is a loose average, and plenty of rivers ignore it completely'."
+   },
+   {
+    "n": 8,
+    "tipo": "emparejar",
+    "pregunta": "Which researcher suggests that a property of numbers may help an animal avoid its enemies?",
+    "correcta": 3,
+    "explica": {
+     "error": {
+      "en": "A also mentions a mathematical benefit, but hexagons save wax and have nothing to do with enemies.",
+      "es": "A también menciona un beneficio matemático, pero los hexágonos ahorran cera y nada tienen que ver con los enemigos."
+     },
+     "regla": {
+      "en": "'Enemies' is a paraphrase of 'predator'; 'property of numbers' of 'prime numbers'.",
+      "es": "'Enemies' parafrasea 'predator'; 'property of numbers' parafrasea 'prime numbers'."
+     },
+     "correcto": {
+      "en": "D says the years are 'prime numbers' and that a predator 'would only meet a seventeen-year cycle at very long intervals'.",
+      "es": "D dice que los años son 'prime numbers' y que un depredador 'would only meet a seventeen-year cycle at very long intervals'."
+     }
+    },
+    "explicacion": "'Enemies' is a paraphrase of 'predator'; 'property of numbers' of 'prime numbers'. D says the years are 'prime numbers' and that a predator 'would only meet a seventeen-year cycle at very long intervals'."
+   },
+   {
+    "n": 9,
+    "tipo": "emparejar",
+    "pregunta": "Which researcher gets students to handle something ordinary before introducing a concept?",
+    "correcta": 4,
+    "explica": {
+     "error": {
+      "en": "C also does hands-on work, but in a laboratory with a crystal, not with students or an everyday object.",
+      "es": "C también trabaja con las manos, pero en un laboratorio con un cristal, no con estudiantes ni con un objeto cotidiano."
+     },
+     "regla": {
+      "en": "'Something ordinary' stands for a common object; look for who the writer teaches.",
+      "es": "'Something ordinary' equivale a un objeto común; busca a quién enseña el autor."
+     },
+     "correcto": {
+      "en": "E says 'I always begin by handing each of them a piece of broccoli'.",
+      "es": "E dice 'I always begin by handing each of them a piece of broccoli'."
+     }
+    },
+    "explicacion": "'Something ordinary' stands for a common object; look for who the writer teaches. E says 'I always begin by handing each of them a piece of broccoli'."
+   },
+   {
+    "n": 10,
+    "tipo": "emparejar",
+    "pregunta": "Which researcher adjusts the conditions around a natural object a little at a time to see how it changes?",
+    "correcta": 2,
+    "explica": {
+     "error": {
+      "en": "D works with computer models, which may tempt you, but he says nobody can test the idea in the real forest, so he changes nothing.",
+      "es": "D trabaja con modelos informáticos y puede tentar, pero dice que nadie puede comprobar la idea en el bosque real, así que no modifica nada."
+     },
+     "regla": {
+      "en": "'A little at a time' paraphrases 'alter ... a little at a time'.",
+      "es": "'A little at a time' parafrasea 'alter ... a little at a time'."
+     },
+     "correcto": {
+      "en": "C says 'I hold a single crystal on a thread inside a small cold chamber and alter the air a little at a time'.",
+      "es": "C dice 'I hold a single crystal on a thread inside a small cold chamber and alter the air a little at a time'."
+     }
+    },
+    "explicacion": "'A little at a time' paraphrases 'alter ... a little at a time'. C says 'I hold a single crystal on a thread inside a small cold chamber and alter the air a little at a time'."
+   }
+  ],
+  "examen": "c1",
+  "nombreParte": "Multiple matching",
+  "minutos": 12,
+  "examenNumero": 18,
+  "id": "g-c1-reading-8-x18"
+ },
+ {
+  "destreza": "writing",
+  "parte": 1,
+  "titulo": "Essay",
+  "instrucciones": "Write an essay of 220–260 words. Discuss TWO of the three points below. Give reasons for your opinions. You may use the ideas in the opinions, but you should use your own words.",
+  "texto": "Many schools are being encouraged to find room in the timetable for practical crafts such as sewing, woodwork and pottery, even though pupils already have a full programme of academic subjects. Your class has been discussing whether handwork should be taught alongside academic subjects.\n\nWrite an essay discussing TWO of the following points:\n• the effect of handwork on academic results\n• the skills students need later in life\n• the cost and the time needed\n\nHere are some opinions expressed in the class discussion.\n\nInes: 'Hands-on lessons help pupils who find it hard to sit still and read.'\n\nDorian: 'Every hour in a workshop is an hour taken away from subjects that are examined.'\n\nYusuf: 'Employers want people who can solve real problems, not just answer questions on paper.'",
+  "items": [
+   {
+    "n": 1,
+    "tipo": "redaccion",
+    "tipoTexto": "essay",
+    "enunciado": "Write an essay discussing TWO of the three points: the effect of handwork on academic results; the skills students need later in life; the cost and the time needed. Decide whether handwork deserves a place in an academic curriculum, and give reasons for your opinion. You may refer to the opinions of Ines, Dorian and Yusuf.",
+    "minPalabras": 220,
+    "maxPalabras": 260,
+    "modelo": "Few people would deny that exams matter, yet a school that teaches only what can be tested produces students who know a great deal and can do very little. For that reason I believe handwork deserves a real place in the curriculum, and I will look at its effect on academic results and on the skills students need later in life.\n\nIt is often claimed that every hour spent sewing or sanding wood is an hour taken from mathematics. However, the evidence from my own school suggests the opposite. Measuring a shelf, adjusting a pattern or mixing glaze forces pupils to use fractions and ratios in a setting where mistakes are immediately visible. Ines is right that such lessons help restless pupils, and I would add that they give struggling students a chance to succeed, which in turn improves their confidence in other subjects.\n\nAs far as later life is concerned, practical work teaches patience and the habit of finishing what one has started. Nobody can rush a piece of pottery without ruining it. Employers repeatedly say that they struggle to find young people who can solve problems with their hands as well as on a screen, and even a basic ability to repair a zip or fix a loose hinge saves money and builds independence.\n\nHandwork should therefore not be seen as a luxury. It is a way of making academic learning more meaningful, and every school should find room for it.",
+    "criterios": [
+     "Discusses exactly two of the three points, with reasons and examples for each",
+     "States a clear opinion on whether handwork belongs in an academic curriculum, and refers to at least one of the opinions given",
+     "Has a clear introduction, separate paragraphs and a conclusion, with a formal register and a good range of linkers"
+    ]
+   }
+  ],
+  "examen": "c1",
+  "nombreParte": "Essay",
+  "minutos": 45,
+  "examenNumero": 18,
+  "id": "g-c1-writing-1-x18"
+ },
+ {
+  "destreza": "writing",
+  "parte": 2,
+  "titulo": "Choose one task",
+  "instrucciones": "Choose ONE of the three tasks below and write 220–260 words. Write the task number at the top of your answer.",
+  "elegir": 1,
+  "items": [
+   {
+    "n": 1,
+    "tipo": "redaccion",
+    "tipoTexto": "letter",
+    "enunciado": "Task 1. Your school plans to drop its weekly woodwork and textiles lessons to make room for extra exam preparation. Write a letter to the head teacher. Explain why you think the lessons should be kept, and suggest a compromise that would satisfy both sides.",
+    "minPalabras": 220,
+    "maxPalabras": 260,
+    "modelo": "Dear Head Teacher,\n\nI am writing to express my concern about the plan to replace our woodwork and textiles lessons with extra exam preparation, and to suggest a compromise that might satisfy everyone.\n\nI fully understand that results matter to the school, and I do not doubt that the timetable is under pressure. Nevertheless, I believe the proposal overlooks what these lessons actually give us. In my class, several students who rarely speak in history or English become confident and talkative once they are holding a chisel or threading a sewing machine. Last term, my own group built bird boxes for the primary school next door, and the project taught us more about teamwork, measuring and meeting deadlines than any worksheet could have done.\n\nMoreover, students concentrate better in academic subjects when they have a practical outlet during the week. Removing it altogether may well backfire, leaving us tired and less motivated just when revision begins.\n\nWith this in mind, may I propose a middle path? The two weekly lessons could be reduced to one, taught as a double session, while revision classes take over the slot that is freed on Friday afternoons. Alternatively, handwork could continue as an after-school club for those taking exams, so that nobody is forced to choose.\n\nI would be glad to discuss these ideas in person, or to gather the opinions of other students if that would help.\n\nYours faithfully,",
+    "criterios": [
+     "Opens and closes in a suitable formal letter style and states the purpose clearly",
+     "Gives at least two reasons why the lessons are valuable, with concrete examples",
+     "Suggests a realistic compromise and keeps a polite, persuasive tone"
+    ]
+   },
+   {
+    "n": 2,
+    "tipo": "redaccion",
+    "tipoTexto": "proposal",
+    "enunciado": "Task 2. The town library has some money to run a short course for teenagers. Write a proposal for the library manager recommending a handwork course (for example bookbinding, weaving or leatherwork) that would support what students learn at school. Describe what the course would involve, explain the benefits and deal with costs.",
+    "minPalabras": 220,
+    "maxPalabras": 260,
+    "modelo": "Proposal: A Bookbinding Course for Teenagers\n\nIntroduction\nThe aim of this proposal is to recommend a six-week bookbinding course for teenagers, held in the library's community room on Saturday mornings. It is based on conversations with local students and two teachers who feel that school offers too little practical work.\n\nContent\nEach session would last two hours. Participants would begin by folding and sewing simple notebooks and would finish by making a hardback journal with a decorated cover. A local craftsperson, who has already offered to help for expenses only, would lead a group of twelve.\n\nBenefits\nFirst, the course would fit naturally with the library's mission, since students would handle paper, learn how books are made and see reading from a new angle. Second, it would develop fine motor skills, patience and attention to detail, all of which support schoolwork. Third, it would attract young people who do not normally visit the library, and some might become regular users.\n\nCosts and practicalities\nMaterials such as thread, card and glue would cost about fifteen pounds per participant. Tools could be borrowed from the craftsperson. I suggest asking students for a small deposit, returned when they attend five of the six sessions, in order to keep attendance high.\n\nRecommendation\nI strongly recommend starting with one pilot course in spring. If it is successful, the library could expand the programme to include other crafts, such as weaving or basic leatherwork, and perhaps invite schools to take part.",
+    "criterios": [
+     "Uses a proposal layout with headings and a formal, impersonal tone",
+     "Describes the course clearly and explains its benefits for teenagers and for school learning",
+     "Deals with costs or practical details and ends with a firm recommendation"
+    ]
+   },
+   {
+    "n": 3,
+    "tipo": "redaccion",
+    "tipoTexto": "review",
+    "enunciado": "Task 3. A magazine for teachers has asked for reviews of a handwork workshop day that a school held for students and their parents. Write a review for the magazine. Say what happened, explain what worked well and what worked less well, and say whether other schools should copy the idea.",
+    "minPalabras": 220,
+    "maxPalabras": 260,
+    "modelo": "Mending, Making and Learning: a day in the school workshops\n\nLast month my school opened its workshops to students and parents for a Saturday of repair and craft, and I attended as one of the volunteer helpers. Having watched the day unfold, I can say that other schools would do well to copy it, though not without a few changes.\n\nThe idea was simple. Families chose between four stations: furniture repair, sewing, bicycle maintenance and pottery. Each was run by a teacher with a local expert, and everyone left with something they had mended or made. I joined a mother and her son at the sewing table, where they spent almost an hour persuading a stubborn zip to move again. The delight on their faces when it finally worked was worth the whole day.\n\nWhat impressed me most was the atmosphere. Because parents were as inexperienced as their children, nobody felt judged, and teenagers who usually avoid conversation were happily explaining techniques to adults. Several teachers admitted they had seen sides of their students they had never noticed in class.\n\nThere were weaknesses. The pottery area was overcrowded, and the sessions were too short for anyone to finish anything properly. Instructions were also sometimes unclear, which caused unnecessary frustration.\n\nEven so, I would recommend the event warmly. With longer sessions, more space and clearer guidance, it could become a regular fixture that shows families that practical skills deserve a place beside academic ones.",
+    "criterios": [
+     "Describes the event with concrete detail and gives a personal impression",
+     "Balances strengths and weaknesses with clear examples",
+     "Ends with a clear recommendation and keeps an engaging, evaluative review style"
+    ]
+   }
+  ],
+  "examen": "c1",
+  "nombreParte": "Choose one task",
+  "minutos": 45,
+  "examenNumero": 18,
+  "id": "g-c1-writing-2-x18"
+ },
+ {
+  "destreza": "listening",
+  "parte": 1,
+  "titulo": "Three extracts",
+  "instrucciones": "You will hear three different extracts. For questions 1–6, choose the answer (A, B or C) which fits best according to what you hear. There are two questions for each extract.",
+  "texto": "Extract One\nYou hear two friends talking about an evening class.\n\nExtract Two\nYou hear two teachers discussing an idea for a project.\n\nExtract Three\nYou hear a retired teacher talking about a school visit.",
+  "audio": {
+   "hablantes": [
+    {
+     "id": "D",
+     "descripcion": "Dalia, a young woman",
+     "voz": "en-GB-SoniaNeural"
+    },
+    {
+     "id": "I",
+     "descripcion": "Idris, a young man",
+     "voz": "en-GB-RyanNeural"
+    },
+    {
+     "id": "N",
+     "descripcion": "Nadia, a maths teacher",
+     "voz": "en-AU-NatashaNeural"
+    },
+    {
+     "id": "T",
+     "descripcion": "Tobias, a deputy head",
+     "voz": "en-IE-ConnorNeural"
+    },
+    {
+     "id": "Y",
+     "descripcion": "Yolanda, a retired teacher",
+     "voz": "en-GB-LibbyNeural"
+    }
+   ],
+   "guion": [
+    {
+     "quien": "D",
+     "texto": "Idris, you look different. Is that sawdust in your hair?"
+    },
+    {
+     "quien": "I",
+     "texto": "Probably. I've just come from my woodwork class. Six weeks in, and I still can't walk past the workshop without going in."
+    },
+    {
+     "quien": "D",
+     "texto": "I thought you hated anything practical. Wasn't it your sister who talked you into it?"
+    },
+    {
+     "quien": "I",
+     "texto": "She mentioned it, yes, but that's not why I went. I spend nine hours a day staring at spreadsheets, and by the evening my head just won't switch off. I needed something where I could actually see what I'd done."
+    },
+    {
+     "quien": "D",
+     "texto": "And have you? What are you making?"
+    },
+    {
+     "quien": "I",
+     "texto": "A stool. Well, it's meant to be a stool. It wobbles, and the tutor says that's because I rushed the legs. I was annoyed at first, but he made me take one leg off and do it again, and honestly, that was the best bit of the evening."
+    },
+    {
+     "quien": "D",
+     "texto": "Doing it again sounds like a punishment."
+    },
+    {
+     "quien": "I",
+     "texto": "It isn't. At work a mistake is just a message on a screen. Here it's a stool that falls over, so you learn quickly."
+    },
+    {
+     "pausa": 3000
+    },
+    {
+     "quien": "N",
+     "texto": "Tobias, have you got a minute? I wanted to try an idea out on you before the staff meeting."
+    },
+    {
+     "quien": "T",
+     "texto": "Go on. If it's about money, I'll tell you now that there isn't any."
+    },
+    {
+     "quien": "N",
+     "texto": "It costs almost nothing. My Year Nine group can't grasp scale and proportion, however many diagrams I draw. So I'd like them to design and sew a cushion cover, with each pupil enlarging a pattern by a fixed ratio."
+    },
+    {
+     "quien": "T",
+     "texto": "Won't the textiles department mind? They're stretched already."
+    },
+    {
+     "quien": "N",
+     "texto": "I thought so too, but I've spoken to them and they're delighted. They'd teach the sewing and I'd teach the calculations."
+    },
+    {
+     "quien": "T",
+     "texto": "And will parents see it as proper maths? Some already complain that school is all crafts now."
+    },
+    {
+     "quien": "N",
+     "texto": "That's why I'd use the same tests as the other classes. Then we can show whether there's any difference. If there isn't, I'll drop it."
+    },
+    {
+     "quien": "T",
+     "texto": "Fair enough. Write a one-page note and I'll take it to the meeting."
+    },
+    {
+     "pausa": 3000
+    },
+    {
+     "quien": "Y",
+     "texto": "When I started teaching textiles, thirty years ago, every pupil had two lessons a week and nobody questioned it. Then the results tables arrived, and handwork slipped down the timetable, because it didn't appear in them. I used to be angry about that. Now I'm more curious about what we lost. Last year I visited a school where fourteen-year-olds had spent a term restoring an old rowing boat. What struck me wasn't the quality of the work, which was good but not perfect. It was the way they argued. They argued about the best way to fix the planks, and nobody gave way just because the teacher spoke, or because someone was louder. A pupil would try a method, it failed or it held, and that settled the matter. I've heard people say we should teach critical thinking, as if it were a subject you could add to the timetable. In that boatyard, nobody mentioned it. They just did it. So when I'm asked whether handwork belongs in an academic curriculum, I say it already is academic. We've just forgotten to call it that."
+    }
+   ],
+   "veces": 2,
+   "archivo": "audio/g-c1-listening-1-x18.mp3"
+  },
+  "items": [
+   {
+    "n": 1,
+    "tipo": "opciones",
+    "pregunta": "Idris says he joined the class because",
+    "opciones": [
+     "his sister had persuaded him to try it.",
+     "he wanted a way to switch off from his working day.",
+     "his employer had suggested a practical hobby."
+    ],
+    "correcta": 1,
+    "explica": {
+     "regla": {
+      "en": "When a speaker rejects a reason ('that's not why I went'), listen for the reason he gives next.",
+      "es": "Cuando el hablante descarta un motivo («that's not why I went»), hay que fijarse en el motivo que da después."
+     },
+     "correcto": {
+      "en": "He says 'by the evening my head just won't switch off. I needed something where I could actually see what I'd done.'",
+      "es": "Dice «by the evening my head just won't switch off. I needed something where I could actually see what I'd done»."
+     },
+     "porOpcion": [
+      {
+       "en": "His sister did mention it, but he says 'that's not why I went'.",
+       "es": "Su hermana lo mencionó, pero él dice «that's not why I went»."
+      },
+      null,
+      {
+       "en": "His employer is never mentioned; only his long days at spreadsheets.",
+       "es": "Nunca se menciona a su jefe; solo sus largas jornadas con hojas de cálculo."
+      }
+     ]
+    },
+    "explicacion": "When a speaker rejects a reason ('that's not why I went'), listen for the reason he gives next. He says 'by the evening my head just won't switch off. I needed something where I could actually see what I'd done.'"
+   },
+   {
+    "n": 2,
+    "tipo": "opciones",
+    "pregunta": "What did Idris enjoy most about the evening he describes?",
+    "opciones": [
+     "Finishing the legs of the stool quickly.",
+     "Hearing the tutor admire his work.",
+     "Making again a part that had gone wrong."
+    ],
+    "correcta": 2,
+    "explica": {
+     "regla": {
+      "en": "'The best bit' points to the part he enjoyed most, even if it started as a problem.",
+      "es": "«The best bit» señala lo que más disfrutó, aunque empezara como un problema."
+     },
+     "correcto": {
+      "en": "The tutor 'made me take one leg off and do it again, and honestly, that was the best bit of the evening.'",
+      "es": "El profesor «made me take one leg off and do it again, and honestly, that was the best bit of the evening»."
+     },
+     "porOpcion": [
+      {
+       "en": "He rushed the legs, and that is exactly why the stool wobbles.",
+       "es": "Hizo las patas deprisa y por eso el taburete cojea."
+      },
+      {
+       "en": "The tutor criticises the wobble; he never admires the work.",
+       "es": "El profesor critica que cojee; nunca admira el trabajo."
+      },
+      null
+     ]
+    },
+    "explicacion": "'The best bit' points to the part he enjoyed most, even if it started as a problem. The tutor 'made me take one leg off and do it again, and honestly, that was the best bit of the evening.'"
+   },
+   {
+    "n": 3,
+    "tipo": "opciones",
+    "pregunta": "Why does Nadia want her pupils to sew a cushion cover?",
+    "opciones": [
+     "They have trouble understanding a mathematical idea.",
+     "The textiles department needs more pupils.",
+     "She wants to spend less on teaching materials."
+    ],
+    "correcta": 0,
+    "explica": {
+     "regla": {
+      "en": "Look for the problem a speaker describes before she presents her solution.",
+      "es": "Fíjate en el problema que describe el hablante antes de presentar su solución."
+     },
+     "correcto": {
+      "en": "She says her pupils 'can't grasp scale and proportion, however many diagrams I draw', so they will enlarge a pattern by a fixed ratio.",
+      "es": "Dice que sus alumnos «can't grasp scale and proportion, however many diagrams I draw», así que ampliarán un patrón con una razón fija."
+     },
+     "porOpcion": [
+      null,
+      {
+       "en": "The textiles teachers are 'delighted', but nobody says they lack pupils.",
+       "es": "Los de textiles están «delighted», pero nadie dice que les falten alumnos."
+      },
+      {
+       "en": "She says 'it costs almost nothing', but that is a point in its favour, not her reason.",
+       "es": "Dice «it costs almost nothing», pero eso es una ventaja, no su motivo."
+      }
+     ]
+    },
+    "explicacion": "Look for the problem a speaker describes before she presents her solution. She says her pupils 'can't grasp scale and proportion, however many diagrams I draw', so they will enlarge a pattern by a fixed ratio."
+   },
+   {
+    "n": 4,
+    "tipo": "opciones",
+    "pregunta": "How will Nadia answer people who doubt the project?",
+    "opciones": [
+     "By asking the textiles teachers to supervise the lessons.",
+     "By inviting parents to watch the pupils at work.",
+     "By comparing the results with those of other classes."
+    ],
+    "correcta": 2,
+    "explica": {
+     "regla": {
+      "en": "Separate what is planned for the lessons from what is planned as a reply to criticism.",
+      "es": "Separa lo que se planea para las clases de lo que se planea como respuesta a las críticas."
+     },
+     "correcto": {
+      "en": "She says 'I'd use the same tests as the other classes. Then we can show whether there's any difference.'",
+      "es": "Dice «I'd use the same tests as the other classes. Then we can show whether there's any difference»."
+     },
+     "porOpcion": [
+      {
+       "en": "The textiles teachers will 'teach the sewing', but that is about the lessons, not about answering doubters.",
+       "es": "Los de textiles «teach the sewing», pero eso es sobre las clases, no sobre responder a los escépticos."
+      },
+      {
+       "en": "Parents 'complain', but no one mentions inviting them in.",
+       "es": "Los padres «complain», pero nadie habla de invitarlos."
+      },
+      null
+     ]
+    },
+    "explicacion": "Separate what is planned for the lessons from what is planned as a reply to criticism. She says 'I'd use the same tests as the other classes. Then we can show whether there's any difference.'"
+   },
+   {
+    "n": 5,
+    "tipo": "opciones",
+    "pregunta": "What impressed the speaker most about the boat project?",
+    "opciones": [
+     "The high standard of the finished boat.",
+     "The way pupils settled arguments by testing ideas.",
+     "The pupils' readiness to follow the teacher's advice."
+    ],
+    "correcta": 1,
+    "explica": {
+     "regla": {
+      "en": "When a speaker says 'what struck me wasn't X, it was Y', the answer is Y.",
+      "es": "Cuando el hablante dice «what struck me wasn't X, it was Y», la respuesta es Y."
+     },
+     "correcto": {
+      "en": "She says 'A pupil would try a method, it failed or it held, and that settled the matter.'",
+      "es": "Dice «A pupil would try a method, it failed or it held, and that settled the matter»."
+     },
+     "porOpcion": [
+      {
+       "en": "She says 'what struck me wasn't the quality of the work, which was good but not perfect'.",
+       "es": "Dice «what struck me wasn't the quality of the work, which was good but not perfect»."
+      },
+      null,
+      {
+       "en": "The opposite: 'nobody gave way just because the teacher spoke'.",
+       "es": "Lo contrario: «nobody gave way just because the teacher spoke»."
+      }
+     ]
+    },
+    "explicacion": "When a speaker says 'what struck me wasn't X, it was Y', the answer is Y. She says 'A pupil would try a method, it failed or it held, and that settled the matter.'"
+   },
+   {
+    "n": 6,
+    "tipo": "opciones",
+    "pregunta": "What point does the speaker make at the end?",
+    "opciones": [
+     "Handwork already involves academic thinking.",
+     "Critical thinking should become a separate subject.",
+     "Schools ought to replace exams with practical tasks."
+    ],
+    "correcta": 0,
+    "explica": {
+     "regla": {
+      "en": "The final sentence of a talk usually states the main message; check it against each option.",
+      "es": "La última frase de una charla suele dar el mensaje principal; contrástala con cada opción."
+     },
+     "correcto": {
+      "en": "She concludes 'it already is academic. We've just forgotten to call it that.'",
+      "es": "Concluye «it already is academic. We've just forgotten to call it that»."
+     },
+     "porOpcion": [
+      null,
+      {
+       "en": "She mocks the idea of critical thinking as 'a subject you could add to the timetable'.",
+       "es": "Se burla de la idea del pensamiento crítico como «a subject you could add to the timetable»."
+      },
+      {
+       "en": "She never suggests getting rid of exams; she only says handwork slipped down the timetable.",
+       "es": "Nunca propone eliminar los exámenes; solo dice que el trabajo manual perdió peso en el horario."
+      }
+     ]
+    },
+    "explicacion": "The final sentence of a talk usually states the main message; check it against each option. She concludes 'it already is academic. We've just forgotten to call it that.'"
+   }
+  ],
+  "examen": "c1",
+  "nombreParte": "Three extracts",
+  "minutos": 10,
+  "examenNumero": 18,
+  "id": "g-c1-listening-1-x18"
+ },
+ {
+  "destreza": "listening",
+  "parte": 2,
+  "titulo": "How far can the body go?",
+  "instrucciones": "You will hear a sports scientist giving a talk about endurance. For questions 1–8, complete the sentences with ONE word or a number.",
+  "texto": "Volunteers who cycled until they could not go on still had plenty of {{1}} left in their muscles.\nThe speaker compares the brain to a cautious {{2}}.\nJonas Zielinski walked {{3}} kilometres in a single day.\nHe rewarded himself with a {{4}} at the end of each stage of his route.\nIn hot conditions, athletes can lose up to {{5}} litres of sweat an hour.\nDrinking too much can dilute the {{6}} in the blood.\nThe hallucinations disappeared after a nap of about {{7}} minutes.\nMost injuries appear during the first {{8}} of training.",
+  "audio": {
+   "hablantes": [
+    {
+     "id": "E",
+     "descripcion": "Edith Ozols, a woman who studies the limits of the human body",
+     "voz": "en-GB-SoniaNeural"
+    }
+   ],
+   "guion": [
+    {
+     "quien": "E",
+     "texto": "Good evening, everyone, and thank you for coming. My name is Edith Ozols, and for the last twelve years I have studied people who run, swim and cycle for far longer than most of us would think sensible, so tonight I want to ask a simple question: where does the body actually stop?"
+    },
+    {
+     "pausa": 800
+    },
+    {
+     "quien": "E",
+     "texto": "Let me begin with a mistake I made myself. When I started this work, I assumed that tired legs meant empty muscles, which seemed obvious at the time, but the evidence suggests something much stranger. In one study we asked volunteers to cycle until they could not continue, and when we tested their muscles directly, most of them still had plenty of strength left. What had run out was not fuel but willingness, because the brain acts like a cautious manager and raises the feeling of effort long before the body is in any real danger. Some researchers call this the central governor, though I prefer to think of it as a safety switch."
+    },
+    {
+     "pausa": 800
+    },
+    {
+     "quien": "E",
+     "texto": "That idea explains a lot about one of our volunteers, a retired postman called Jonas Zielinski. At the age of sixty-four he took up long-distance walking, and last spring he covered ninety kilometres in a single day. When I asked how he managed it, he said he never looked at the total; instead, he broke the route into stages of about five kilometres and rewarded himself with a biscuit at the end of each one. It sounds silly, but his heart rate stayed lower than we expected, which suggests the trick really worked."
+    },
+    {
+     "pausa": 800
+    },
+    {
+     "quien": "E",
+     "texto": "Heat is another matter altogether. In hot conditions the body must lose warmth, and it does so mainly by sweating, yet sweat is never free: athletes can lose up to two litres an hour, and if they do not replace it, their blood becomes thicker and the heart has to work harder. Interestingly, drinking too much is also dangerous, because it can dilute the salt in the blood, so the best advice is not to drink as much as possible but to drink when you are thirsty."
+    },
+    {
+     "pausa": 800
+    },
+    {
+     "quien": "E",
+     "texto": "Now, what about sleep? In our most demanding experiment, runners took part in a race lasting three days, and by the second night several of them had begun to see things that were not there. One saw a row of tiny houses along the path, while another was convinced that a bush was following him. Nobody was frightened, and the hallucinations vanished after a short nap of around twenty minutes, which is a good reminder that the mind fails before the legs do."
+    },
+    {
+     "pausa": 800
+    },
+    {
+     "quien": "E",
+     "texto": "Finally, a word about training. People often ask me whether anyone can reach this level, and my answer is a cautious yes, provided they have patience. The body adapts slowly, and the tendons and bones take much longer than the muscles, which is why most injuries appear in the first year, when enthusiasm races ahead of the skeleton. The athletes who last are those who increase their weekly distance by no more than ten per cent."
+    },
+    {
+     "pausa": 800
+    },
+    {
+     "quien": "E",
+     "texto": "So, are there real limits? Of course there are, but they are further away than the brain would have us believe, and learning to read the warning signals rather than obey them blindly is where the science is heading. Thank you, and I would be happy to take your questions."
+    }
+   ],
+   "veces": 2,
+   "archivo": "audio/g-c1-listening-2-x18.mp3"
+  },
+  "items": [
+   {
+    "n": 1,
+    "tipo": "palabra",
+    "correctas": [
+     "strength"
+    ],
+    "maxPalabras": 1,
+    "explica": {
+     "error": {
+      "en": "Writing \"fuel\", which you hear just after the answer, although the speaker says fuel had NOT run out.",
+      "es": "Escribir «fuel», que se oye justo después, aunque la oradora dice que el combustible NO se había agotado."
+     },
+     "regla": {
+      "en": "Listen for the word between \"plenty of\" and \"left\"; the speaker then corrects the wrong idea with \"not fuel but willingness\".",
+      "es": "Fíjate en la palabra entre «plenty of» y «left»; después la oradora corrige la idea errónea con «not fuel but willingness»."
+     },
+     "correcto": {
+      "en": "The answer is \"strength\", because the speaker says most volunteers \"still had plenty of strength left\".",
+      "es": "La respuesta es «strength», porque la oradora dice que la mayoría «still had plenty of strength left»."
+     }
+    },
+    "explicacion": "Listen for the word between \"plenty of\" and \"left\"; the speaker then corrects the wrong idea with \"not fuel but willingness\". The answer is \"strength\", because the speaker says most volunteers \"still had plenty of strength left\"."
+   },
+   {
+    "n": 2,
+    "tipo": "palabra",
+    "correctas": [
+     "manager"
+    ],
+    "maxPalabras": 1,
+    "explica": {
+     "error": {
+      "en": "Writing \"governor\" or \"switch\", the other names the speaker mentions, instead of the comparison she actually makes.",
+      "es": "Escribir «governor» o «switch», los otros nombres que menciona, en lugar de la comparación que realmente hace."
+     },
+     "regla": {
+      "en": "When a speaker says \"acts like a…\", the noun that follows is the comparison.",
+      "es": "Cuando alguien dice «acts like a…», el sustantivo que sigue es la comparación."
+     },
+     "correcto": {
+      "en": "The answer is \"manager\", because the speaker says \"the brain acts like a cautious manager\".",
+      "es": "La respuesta es «manager», porque la oradora dice «the brain acts like a cautious manager»."
+     }
+    },
+    "explicacion": "When a speaker says \"acts like a…\", the noun that follows is the comparison. The answer is \"manager\", because the speaker says \"the brain acts like a cautious manager\"."
+   },
+   {
+    "n": 3,
+    "tipo": "palabra",
+    "correctas": [
+     "ninety",
+     "90"
+    ],
+    "maxPalabras": 1,
+    "explica": {
+     "error": {
+      "en": "Writing \"sixty-four\" or \"five\", which are the man's age and the length of each stage, not the daily distance.",
+      "es": "Escribir «sixty-four» o «five», que son la edad del hombre y la longitud de cada etapa, no la distancia diaria."
+     },
+     "regla": {
+      "en": "With several numbers in one passage, link each to the noun after it: years, stages or a single day.",
+      "es": "Si hay varios números en un pasaje, une cada uno con el sustantivo que le sigue: años, etapas o un solo día."
+     },
+     "correcto": {
+      "en": "The answer is \"ninety\", because last spring he \"covered ninety kilometres in a single day\".",
+      "es": "La respuesta es «ninety», porque la pasada primavera «covered ninety kilometres in a single day»."
+     }
+    },
+    "explicacion": "With several numbers in one passage, link each to the noun after it: years, stages or a single day. The answer is \"ninety\", because last spring he \"covered ninety kilometres in a single day\"."
+   },
+   {
+    "n": 4,
+    "tipo": "palabra",
+    "correctas": [
+     "biscuit"
+    ],
+    "maxPalabras": 1,
+    "explica": {
+     "error": {
+      "en": "Writing \"trick\", which is the word she uses for the whole method, not the reward he gave himself.",
+      "es": "Escribir «trick», la palabra que usa para todo el método, no la recompensa que se daba."
+     },
+     "regla": {
+      "en": "The gap follows \"rewarded himself with a\", so listen for the thing he received.",
+      "es": "El hueco sigue a «rewarded himself with a», así que escucha qué recibía."
+     },
+     "correcto": {
+      "en": "The answer is \"biscuit\", because he \"rewarded himself with a biscuit at the end of each one\".",
+      "es": "La respuesta es «biscuit», porque «rewarded himself with a biscuit at the end of each one»."
+     }
+    },
+    "explicacion": "The gap follows \"rewarded himself with a\", so listen for the thing he received. The answer is \"biscuit\", because he \"rewarded himself with a biscuit at the end of each one\"."
+   },
+   {
+    "n": 5,
+    "tipo": "palabra",
+    "correctas": [
+     "two",
+     "2"
+    ],
+    "maxPalabras": 1,
+    "explica": {
+     "error": {
+      "en": "Writing \"twelve\", which is the number of years she has studied athletes, heard at the start of the talk.",
+      "es": "Escribir «twelve», los años que lleva estudiando a deportistas, que se oyen al principio de la charla."
+     },
+     "regla": {
+      "en": "Match the number to the unit in the sentence: litres an hour, not years.",
+      "es": "Relaciona el número con la unidad de la frase: litros por hora, no años."
+     },
+     "correcto": {
+      "en": "The answer is \"two\", because athletes \"can lose up to two litres an hour\".",
+      "es": "La respuesta es «two», porque los atletas «can lose up to two litres an hour»."
+     }
+    },
+    "explicacion": "Match the number to the unit in the sentence: litres an hour, not years. The answer is \"two\", because athletes \"can lose up to two litres an hour\"."
+   },
+   {
+    "n": 6,
+    "tipo": "palabra",
+    "correctas": [
+     "salt"
+    ],
+    "maxPalabras": 1,
+    "explica": {
+     "error": {
+      "en": "Writing \"water\" or \"blood\", since the talk is about drinking, but the thing that gets diluted is something else.",
+      "es": "Escribir «water» o «blood», porque la charla trata de beber, pero lo que se diluye es otra cosa."
+     },
+     "regla": {
+      "en": "The gap comes after \"dilute the\", so listen for what is being made weaker.",
+      "es": "El hueco va tras «dilute the», así que escucha qué se debilita."
+     },
+     "correcto": {
+      "en": "The answer is \"salt\", because drinking too much \"can dilute the salt in the blood\".",
+      "es": "La respuesta es «salt», porque beber demasiado «can dilute the salt in the blood»."
+     }
+    },
+    "explicacion": "The gap comes after \"dilute the\", so listen for what is being made weaker. The answer is \"salt\", because drinking too much \"can dilute the salt in the blood\"."
+   },
+   {
+    "n": 7,
+    "tipo": "palabra",
+    "correctas": [
+     "twenty",
+     "20"
+    ],
+    "maxPalabras": 1,
+    "explica": {
+     "error": {
+      "en": "Writing \"three\", the number of days of the race, which is mentioned a few seconds earlier.",
+      "es": "Escribir «three», los días de la carrera, que se menciona unos segundos antes."
+     },
+     "regla": {
+      "en": "The sentence asks for minutes, so ignore numbers linked to days or nights.",
+      "es": "La frase pide minutos, así que ignora los números ligados a días o noches."
+     },
+     "correcto": {
+      "en": "The answer is \"twenty\", because the hallucinations vanished \"after a short nap of around twenty minutes\".",
+      "es": "La respuesta es «twenty», porque las alucinaciones desaparecieron «after a short nap of around twenty minutes»."
+     }
+    },
+    "explicacion": "The sentence asks for minutes, so ignore numbers linked to days or nights. The answer is \"twenty\", because the hallucinations vanished \"after a short nap of around twenty minutes\"."
+   },
+   {
+    "n": 8,
+    "tipo": "palabra",
+    "correctas": [
+     "year"
+    ],
+    "maxPalabras": 1,
+    "explica": {
+     "error": {
+      "en": "Writing \"week\" or \"month\", which are tempting because the speaker also mentions \"weekly distance\".",
+      "es": "Escribir «week» o «month», que tienta porque la oradora también menciona «weekly distance»."
+     },
+     "regla": {
+      "en": "Listen for the time period after \"in the first\" and before the explanation about enthusiasm.",
+      "es": "Escucha el periodo de tiempo tras «in the first» y antes de la explicación sobre el entusiasmo."
+     },
+     "correcto": {
+      "en": "The answer is \"year\", because most injuries appear \"in the first year, when enthusiasm races ahead of the skeleton\".",
+      "es": "La respuesta es «year», porque la mayoría de lesiones aparecen «in the first year, when enthusiasm races ahead of the skeleton»."
+     }
+    },
+    "explicacion": "Listen for the time period after \"in the first\" and before the explanation about enthusiasm. The answer is \"year\", because most injuries appear \"in the first year, when enthusiasm races ahead of the skeleton\"."
+   }
+  ],
+  "examen": "c1",
+  "nombreParte": "Monologue",
+  "minutos": 10,
+  "examenNumero": 18,
+  "id": "g-c1-listening-2-x18"
+ },
+ {
+  "destreza": "listening",
+  "parte": 3,
+  "titulo": "Holding your breath",
+  "instrucciones": "You will hear an interview with a man who coaches people to hold their breath underwater. For questions 1–6, choose the answer (A, B, C or D) which fits best according to what you hear.",
+  "audio": {
+   "hablantes": [
+    {
+     "id": "J",
+     "descripcion": "Jess Ormond, a radio presenter (woman)",
+     "voz": "en-GB-LibbyNeural"
+    },
+    {
+     "id": "E",
+     "descripcion": "Emeka Jovanovic, a freediving coach (man)",
+     "voz": "en-GB-ThomasNeural"
+    }
+   ],
+   "guion": [
+    {
+     "quien": "J",
+     "texto": "Today I'm joined by Emeka Jovanovic, who coaches people to hold their breath underwater, sometimes for more than six minutes. Emeka, welcome."
+    },
+    {
+     "quien": "E",
+     "texto": "Thanks, Jess. Good to be here."
+    },
+    {
+     "quien": "J",
+     "texto": "Let's start with the obvious thing. Most of us start to panic after thirty seconds. What actually forces us to breathe?"
+    },
+    {
+     "quien": "E",
+     "texto": "People assume it's a lack of oxygen, but it isn't. It's the build-up of carbon dioxide. That's what triggers the urge, and the urge is very uncomfortable, even though there's still plenty of oxygen in your blood. So the first thing I teach is that the alarm goes off long before there's any real danger."
+    },
+    {
+     "quien": "J",
+     "texto": "So it's a kind of false alarm?"
+    },
+    {
+     "quien": "E",
+     "texto": "In a way, yes. The contractions in your diaphragm feel dreadful, but they're a signal, not a limit. Once beginners understand that, their times improve quickly, sometimes doubling within a couple of weeks."
+    },
+    {
+     "quien": "J",
+     "texto": "Doubling? That sounds almost too good to be true."
+    },
+    {
+     "quien": "E",
+     "texto": "It's mostly relaxation. When you tense up, you use oxygen faster. My students spend far more time learning to soften their shoulders and slow their thoughts than they do on any fitness exercise."
+    },
+    {
+     "pausa": 600
+    },
+    {
+     "quien": "J",
+     "texto": "You yourself nearly gave up the sport after an accident, didn't you?"
+    },
+    {
+     "quien": "E",
+     "texto": "Yes. A few years ago, during a competition dive, I blacked out just below the surface. My safety diver brought me up at once, and I was fine, but it shook me badly. For almost a year I couldn't go near deep water without my heart racing."
+    },
+    {
+     "quien": "J",
+     "texto": "What brought you back?"
+    },
+    {
+     "quien": "E",
+     "texto": "Ironically, it wasn't courage. It was understanding. I studied what had happened, and I realised I'd been pushing for a personal record on a day when I was tired and had slept badly. The body had warned me, and I'd ignored it. So I came back with a rule: the dive is cancelled if I feel anything below average in the morning."
+    },
+    {
+     "quien": "J",
+     "texto": "Is that the rule you give your students too?"
+    },
+    {
+     "quien": "E",
+     "texto": "Absolutely. Nobody dives alone, ever. People talk about the mental toughness of this sport, but I think the real skill is honesty. You have to be honest about how you feel that day."
+    },
+    {
+     "pausa": 600
+    },
+    {
+     "quien": "J",
+     "texto": "Is there a physical limit, though? Is there a depth where the body simply says no?"
+    },
+    {
+     "quien": "E",
+     "texto": "There is, and nobody knows exactly where. The lungs get squeezed by the pressure, and in theory they could be damaged below a certain depth. Yet divers keep going deeper than scientists predicted a few decades ago. What I've noticed is that the chest becomes more flexible with training, a bit like a bellows."
+    },
+    {
+     "quien": "J",
+     "texto": "Do you ever think about stopping the competition side of things?"
+    },
+    {
+     "quien": "E",
+     "texto": "Sometimes. I'm in my forties now, and the young divers are remarkable. But what keeps me in the water is not the records. It's the silence. Down there, everything is so quiet that you hear your own heartbeat slowing, and for a few seconds you feel completely at peace."
+    },
+    {
+     "quien": "J",
+     "texto": "That sounds lovely. And finally, what would you say to someone who wants to try?"
+    },
+    {
+     "quien": "E",
+     "texto": "Take a course, find a patient instructor, and be happy with small steps. Don't compare yourself with the videos online."
+    },
+    {
+     "quien": "J",
+     "texto": "Emeka Jovanovic, thank you very much."
+    },
+    {
+     "quien": "E",
+     "texto": "My pleasure."
+    }
+   ],
+   "veces": 2,
+   "archivo": "audio/g-c1-listening-3-x18.mp3"
+  },
+  "items": [
+   {
+    "n": 1,
+    "tipo": "opciones",
+    "pregunta": "According to Emeka, what makes people feel they must breathe?",
+    "opciones": [
+     "a shortage of oxygen in the blood",
+     "a rise in carbon dioxide in the body",
+     "tension in the muscles of the shoulders",
+     "the pressure of the surrounding water"
+    ],
+    "correcta": 1,
+    "explica": {
+     "regla": {
+      "en": "When a speaker says \"People assume X, but it isn't\", the real answer comes next.",
+      "es": "Cuando alguien dice «People assume X, but it isn't», la respuesta real viene después."
+     },
+     "correcto": {
+      "en": "He says \"It's the build-up of carbon dioxide. That's what triggers the urge.\"",
+      "es": "Dice «It's the build-up of carbon dioxide. That's what triggers the urge.»"
+     },
+     "porOpcion": [
+      {
+       "en": "This is the common belief, but Emeka says \"it isn't\" a lack of oxygen and there is \"still plenty of oxygen\".",
+       "es": "Es la creencia común, pero Emeka dice «it isn't» falta de oxígeno y que hay «still plenty of oxygen»."
+      },
+      null,
+      {
+       "en": "Shoulder tension is mentioned only as something to relax, not as the cause of the urge.",
+       "es": "La tensión de hombros solo se menciona como algo que relajar, no como causa del impulso."
+      },
+      {
+       "en": "Pressure is mentioned later, about the lungs at depth, not about the urge to breathe.",
+       "es": "La presión se menciona después, sobre los pulmones a profundidad, no sobre el impulso de respirar."
+      }
+     ]
+    },
+    "explicacion": "When a speaker says \"People assume X, but it isn't\", the real answer comes next. He says \"It's the build-up of carbon dioxide. That's what triggers the urge.\""
+   },
+   {
+    "n": 2,
+    "tipo": "opciones",
+    "pregunta": "What is the main reason beginners improve so quickly?",
+    "opciones": [
+     "They train their lungs with fitness exercises.",
+     "They compete against more experienced divers.",
+     "They spend longer in deeper water each week.",
+     "They learn to keep their bodies relaxed."
+    ],
+    "correcta": 3,
+    "explica": {
+     "regla": {
+      "en": "Listen for comparisons like \"far more time … than\": the thing that gets more time is the main reason.",
+      "es": "Atiende a comparaciones como «far more time … than»: lo que recibe más tiempo es la razón principal."
+     },
+     "correcto": {
+      "en": "He says \"It's mostly relaxation\" and students learn \"to soften their shoulders and slow their thoughts\".",
+      "es": "Dice «It's mostly relaxation» y que aprenden «to soften their shoulders and slow their thoughts»."
+     },
+     "porOpcion": [
+      {
+       "en": "Students spend \"far more time\" on relaxing \"than they do on any fitness exercise\".",
+       "es": "Dedican «far more time» a relajarse «than they do on any fitness exercise»."
+      },
+      {
+       "en": "Competing against others is never mentioned as a reason for improvement.",
+       "es": "Competir contra otros no se menciona como razón de mejora."
+      },
+      {
+       "en": "Deeper water is not mentioned in connection with beginners' progress.",
+       "es": "No se menciona aguas más profundas en relación con el progreso de los principiantes."
+      },
+      null
+     ]
+    },
+    "explicacion": "Listen for comparisons like \"far more time … than\": the thing that gets more time is the main reason. He says \"It's mostly relaxation\" and students learn \"to soften their shoulders and slow their thoughts\"."
+   },
+   {
+    "n": 3,
+    "tipo": "opciones",
+    "pregunta": "What did Emeka realise after his accident?",
+    "opciones": [
+     "He had ignored warning signs from his own body.",
+     "His safety diver had reacted too slowly.",
+     "He had dived without a partner to help him.",
+     "His training had been far too gentle."
+    ],
+    "correcta": 0,
+    "explica": {
+     "regla": {
+      "en": "A speaker's own explanation of a past event usually comes after phrases like \"I realised\".",
+      "es": "La explicación del propio hablante suele venir tras frases como «I realised»."
+     },
+     "correcto": {
+      "en": "He says he was tired and had slept badly: \"The body had warned me, and I'd ignored it.\"",
+      "es": "Dice que estaba cansado y había dormido mal: «The body had warned me, and I'd ignored it.»"
+     },
+     "porOpcion": [
+      null,
+      {
+       "en": "The diver \"brought me up at once\", so he was not slow.",
+       "es": "El buceador «brought me up at once», así que no fue lento."
+      },
+      {
+       "en": "He had a \"safety diver\" with him, so he was not alone.",
+       "es": "Tenía un «safety diver» con él, así que no estaba solo."
+      },
+      {
+       "en": "Nothing suggests his training was gentle; the problem was a tired day, not the training.",
+       "es": "Nada indica que su entrenamiento fuese suave; el problema fue un día de cansancio."
+      }
+     ]
+    },
+    "explicacion": "A speaker's own explanation of a past event usually comes after phrases like \"I realised\". He says he was tired and had slept badly: \"The body had warned me, and I'd ignored it.\""
+   },
+   {
+    "n": 4,
+    "tipo": "opciones",
+    "pregunta": "In Emeka's opinion, what is the most important skill in the sport?",
+    "opciones": [
+     "Mental toughness",
+     "Physical flexibility",
+     "Honesty about one's condition",
+     "Careful breathing technique"
+    ],
+    "correcta": 2,
+    "explica": {
+     "regla": {
+      "en": "\"People talk about X, but I think Y\" means the speaker prefers Y.",
+      "es": "«People talk about X, but I think Y» significa que el hablante prefiere Y."
+     },
+     "correcto": {
+      "en": "He says \"the real skill is honesty. You have to be honest about how you feel that day.\"",
+      "es": "Dice «the real skill is honesty. You have to be honest about how you feel that day.»"
+     },
+     "porOpcion": [
+      {
+       "en": "This is what \"people talk about\", but Emeka says the real skill is something else.",
+       "es": "Es de lo que «people talk about», pero Emeka dice que la verdadera habilidad es otra."
+      },
+      {
+       "en": "Flexibility of the chest is mentioned only as an effect of training.",
+       "es": "La flexibilidad del pecho se menciona solo como efecto del entrenamiento."
+      },
+      null,
+      {
+       "en": "Breathing technique is not given as the key skill; he stresses honesty.",
+       "es": "La técnica de respiración no se da como habilidad clave; él insiste en la honestidad."
+      }
+     ]
+    },
+    "explicacion": "\"People talk about X, but I think Y\" means the speaker prefers Y. He says \"the real skill is honesty. You have to be honest about how you feel that day.\""
+   },
+   {
+    "n": 5,
+    "tipo": "opciones",
+    "pregunta": "What does Emeka say about the depth a human can reach?",
+    "opciones": [
+     "Scientists agree on the exact limit.",
+     "Divers have already passed earlier predictions.",
+     "The lungs are certain to be damaged at a fixed point.",
+     "Training makes no difference to the chest."
+    ],
+    "correcta": 1,
+    "explica": {
+     "regla": {
+      "en": "Words like \"in theory\" and \"nobody knows exactly\" show that a claim is uncertain.",
+      "es": "Expresiones como «in theory» y «nobody knows exactly» muestran que algo no es seguro."
+     },
+     "correcto": {
+      "en": "He says \"divers keep going deeper than scientists predicted a few decades ago.\"",
+      "es": "Dice «divers keep going deeper than scientists predicted a few decades ago.»"
+     },
+     "porOpcion": [
+      {
+       "en": "He says \"nobody knows exactly where\" the limit is.",
+       "es": "Dice «nobody knows exactly where» está el límite."
+      },
+      null,
+      {
+       "en": "Lungs \"in theory could be damaged\", which is not a certainty.",
+       "es": "Los pulmones «in theory could be damaged», lo que no es una certeza."
+      },
+      {
+       "en": "He says \"the chest becomes more flexible with training\".",
+       "es": "Dice «the chest becomes more flexible with training»."
+      }
+     ]
+    },
+    "explicacion": "Words like \"in theory\" and \"nobody knows exactly\" show that a claim is uncertain. He says \"divers keep going deeper than scientists predicted a few decades ago.\""
+   },
+   {
+    "n": 6,
+    "tipo": "opciones",
+    "pregunta": "What keeps Emeka diving?",
+    "opciones": [
+     "the chance to set new records",
+     "the wish to teach young divers",
+     "the calm he feels underwater",
+     "the challenge of beating younger rivals"
+    ],
+    "correcta": 2,
+    "explica": {
+     "regla": {
+      "en": "\"What keeps me … is not X. It's Y\" gives the answer after \"It's\".",
+      "es": "«What keeps me … is not X. It's Y» da la respuesta tras «It's»."
+     },
+     "correcto": {
+      "en": "He says \"It's the silence\" and that he feels \"completely at peace\".",
+      "es": "Dice «It's the silence» y que se siente «completely at peace»."
+     },
+     "porOpcion": [
+      {
+       "en": "He says directly \"not the records\".",
+       "es": "Dice directamente «not the records»."
+      },
+      {
+       "en": "He coaches, but he does not say teaching is what keeps him in the water.",
+       "es": "Entrena a gente, pero no dice que enseñar sea lo que lo mantiene en el agua."
+      },
+      null,
+      {
+       "en": "He admires the young divers; he never says he wants to beat them.",
+       "es": "Admira a los jóvenes; nunca dice que quiera vencerlos."
+      }
+     ]
+    },
+    "explicacion": "\"What keeps me … is not X. It's Y\" gives the answer after \"It's\". He says \"It's the silence\" and that he feels \"completely at peace\"."
+   }
+  ],
+  "examen": "c1",
+  "nombreParte": "Interview or discussion",
+  "minutos": 10,
+  "examenNumero": 18,
+  "id": "g-c1-listening-3-x18"
+ },
+ {
+  "destreza": "listening",
+  "parte": 4,
+  "titulo": "Pushing my limits",
+  "instrucciones": "You will hear five people talking about a challenge that tested their endurance. For Task One, choose from the list (A–H) what each speaker did. For Task Two, choose from the list (A–H) what each speaker says they learned or felt. Use each letter only once in each task. There are three extra letters in each task.",
+  "listas": [
+   {
+    "titulo": "Task One: What did each speaker do?",
+    "opciones": [
+     "walked a long pilgrimage route",
+     "swam across a bay in cold water",
+     "ran a race in the hills",
+     "rowed across a wide lake",
+     "cycled round the coast of an island",
+     "played music for a whole day",
+     "danced non-stop for charity",
+     "explored a deep cave system"
+    ]
+   },
+   {
+    "titulo": "Task Two: What does each speaker say about the experience?",
+    "opciones": [
+     "The mind gave up before the body did.",
+     "Accepting help was not a weakness.",
+     "Rest is part of the work, not a reward for it.",
+     "The result was a disappointment.",
+     "The speaker felt calmer than expected.",
+     "Preparation became much more careful afterwards.",
+     "The challenge turned out to be boring.",
+     "Recovery was surprisingly quick."
+    ]
+   }
+  ],
+  "audio": {
+   "hablantes": [
+    {
+     "id": "Elif",
+     "descripcion": "Elif Jankowski, a woman",
+     "voz": "en-GB-SoniaNeural"
+    },
+    {
+     "id": "Jules",
+     "descripcion": "Jules Ouellet, a man",
+     "voz": "en-IE-ConnorNeural"
+    },
+    {
+     "id": "Oksana",
+     "descripcion": "Oksana Zeller, a woman",
+     "voz": "en-AU-NatashaNeural"
+    },
+    {
+     "id": "Zane",
+     "descripcion": "Zane Oyelaran, a man",
+     "voz": "en-GB-RyanNeural"
+    },
+    {
+     "id": "Esme",
+     "descripcion": "Esme Jiang, a woman",
+     "voz": "en-US-AriaNeural"
+    }
+   ],
+   "guion": [
+    {
+     "quien": "Elif",
+     "texto": "Last June I swam across a bay in water that was only twelve degrees. I'd trained in a swimming pool, which turned out to be a mistake, because nothing prepares you for the cold hitting your chest. For the first ten minutes I was panicking, and I even thought about waving to the boat. Then something shifted. I started counting my strokes, and the fear simply drained away. By the time I reached the far beach I felt calmer than I had in months. Honestly, I'd expected to be a wreck, so that surprised me more than the distance did."
+    },
+    {
+     "pausa": 1500
+    },
+    {
+     "quien": "Jules",
+     "texto": "I decided to cycle all the way round the coast of my island in six days. By day three my knees were screaming, and on the fourth it rained all afternoon. Then I ran out of water on a lonely stretch of road. A farmer I'd never met filled my bottles and drove me to a village shop. Normally I'm stubborn about these things, and I like doing everything alone. But that afternoon taught me that asking for help is nothing to be ashamed of. I've told that story so many times since that my friends roll their eyes."
+    },
+    {
+     "pausa": 1500
+    },
+    {
+     "quien": "Oksana",
+     "texto": "The race was fifty kilometres through the hills, and I'd trained for it for almost a year. I finished, but in a time nearly an hour slower than my target. Everybody told me I should be proud, and I suppose I am, but I couldn't shake the feeling that I'd let myself down. My legs were fine, to be honest. It was my pacing that went wrong, because I set off far too fast and paid for it on the last climb. I still haven't decided whether to enter again next year, or just forget about it."
+    },
+    {
+     "pausa": 1500
+    },
+    {
+     "quien": "Zane",
+     "texto": "A friend and I played music for twenty-four hours, taking turns, to raise money for a local school. Around three in the morning my fingers stopped doing what I told them, and I started making silly mistakes. So we took a twenty-minute break, I lay on the floor of the hall, and I woke up playing better than before. That was when it clicked: stopping isn't failing. Until then I'd always thought rest was something you did after the work, not a part of it. I try to remember that whenever I'm tempted to carry on regardless."
+    },
+    {
+     "pausa": 1500
+    },
+    {
+     "quien": "Esme",
+     "texto": "I walked a pilgrimage route of nearly eight hundred kilometres, and the first week was a disaster. My boots were new, my rucksack was far too heavy, and I had blisters the size of coins. In the end I posted half of my things home. Now, before any long trip, I make lists, I test my gear on shorter walks, and I check the weather. It took me ages to recover, too, and my feet hurt for weeks afterwards. But the walk itself was wonderful, and I'd do it again, probably with a much lighter bag."
+    }
+   ],
+   "veces": 2,
+   "archivo": "audio/g-c1-listening-4-x18.mp3"
+  },
+  "items": [
+   {
+    "n": 1,
+    "tipo": "emparejar",
+    "lista": 0,
+    "correcta": 1,
+    "explica": {
+     "error": {
+      "en": "Choosing \"ran a race\" or \"rowed across a wide lake\" because Elif mentions \"the boat\", which is only a support boat nearby.",
+      "es": "Elegir «ran a race» o «rowed across a wide lake» porque Elif menciona «the boat», que es solo una barca de apoyo."
+     },
+     "regla": {
+      "en": "Choose the main activity of the story, not an object mentioned in passing.",
+      "es": "Elige la actividad principal del relato, no un objeto mencionado de pasada."
+     },
+     "correcto": {
+      "en": "The answer is \"swam across a bay in cold water\", because Elif says \"I swam across a bay in water that was only twelve degrees\".",
+      "es": "La respuesta es «swam across a bay in cold water», porque Elif dice «I swam across a bay in water that was only twelve degrees»."
+     }
+    },
+    "explicacion": "Choose the main activity of the story, not an object mentioned in passing. The answer is \"swam across a bay in cold water\", because Elif says \"I swam across a bay in water that was only twelve degrees\"."
+   },
+   {
+    "n": 2,
+    "tipo": "emparejar",
+    "lista": 0,
+    "correcta": 4,
+    "explica": {
+     "error": {
+      "en": "Choosing \"swam across a bay\" because Jules talks about water, although he only ran out of drinking water.",
+      "es": "Elegir «swam across a bay» porque Jules habla de agua, aunque solo se quedó sin agua para beber."
+     },
+     "regla": {
+      "en": "Look for the verb that describes the whole journey, here \"cycle all the way round the coast\".",
+      "es": "Busca el verbo que describe todo el recorrido, aquí «cycle all the way round the coast»."
+     },
+     "correcto": {
+      "en": "The answer is \"cycled round the coast of an island\", because Jules says \"I decided to cycle all the way round the coast of my island in six days\".",
+      "es": "La respuesta es «cycled round the coast of an island», porque Jules dice «I decided to cycle all the way round the coast of my island in six days»."
+     }
+    },
+    "explicacion": "Look for the verb that describes the whole journey, here \"cycle all the way round the coast\". The answer is \"cycled round the coast of an island\", because Jules says \"I decided to cycle all the way round the coast of my island in six days\"."
+   },
+   {
+    "n": 3,
+    "tipo": "emparejar",
+    "lista": 0,
+    "correcta": 2,
+    "explica": {
+     "error": {
+      "en": "Choosing \"walked a long pilgrimage route\", because Oksana mentions a long climb, but the event is a race.",
+      "es": "Elegir «walked a long pilgrimage route», porque Oksana menciona una subida larga, pero el evento es una carrera."
+     },
+     "regla": {
+      "en": "The noun that names the event, \"race\", decides the activity, not the landscape around it.",
+      "es": "El sustantivo que nombra el evento, «race», decide la actividad, no el paisaje."
+     },
+     "correcto": {
+      "en": "The answer is \"ran a race in the hills\", because Oksana says \"The race was fifty kilometres through the hills\".",
+      "es": "La respuesta es «ran a race in the hills», porque Oksana dice «The race was fifty kilometres through the hills»."
+     }
+    },
+    "explicacion": "The noun that names the event, \"race\", decides the activity, not the landscape around it. The answer is \"ran a race in the hills\", because Oksana says \"The race was fifty kilometres through the hills\"."
+   },
+   {
+    "n": 4,
+    "tipo": "emparejar",
+    "lista": 0,
+    "correcta": 5,
+    "explica": {
+     "error": {
+      "en": "Choosing \"danced non-stop for charity\", because Zane raises money for a school, but he never mentions dancing.",
+      "es": "Elegir «danced non-stop for charity», porque Zane recauda dinero para un colegio, pero nunca menciona bailar."
+     },
+     "regla": {
+      "en": "Match the verb that the speaker really uses, not the reason behind the event.",
+      "es": "Relaciona el verbo que el hablante realmente usa, no el motivo del evento."
+     },
+     "correcto": {
+      "en": "The answer is \"played music for a whole day\", because Zane says \"A friend and I played music for twenty-four hours\".",
+      "es": "La respuesta es «played music for a whole day», porque Zane dice «A friend and I played music for twenty-four hours»."
+     }
+    },
+    "explicacion": "Match the verb that the speaker really uses, not the reason behind the event. The answer is \"played music for a whole day\", because Zane says \"A friend and I played music for twenty-four hours\"."
+   },
+   {
+    "n": 5,
+    "tipo": "emparejar",
+    "lista": 0,
+    "correcta": 0,
+    "explica": {
+     "error": {
+      "en": "Choosing \"cycled round the coast of an island\" or another long-distance option, because the distance is large.",
+      "es": "Elegir «cycled round the coast of an island» u otra opción de larga distancia, porque la distancia es grande."
+     },
+     "regla": {
+      "en": "The word \"pilgrimage\" and the verb \"walked\" together identify this option.",
+      "es": "La palabra «pilgrimage» y el verbo «walked» juntos identifican esta opción."
+     },
+     "correcto": {
+      "en": "The answer is \"walked a long pilgrimage route\", because Esme says \"I walked a pilgrimage route of nearly eight hundred kilometres\".",
+      "es": "La respuesta es «walked a long pilgrimage route», porque Esme dice «I walked a pilgrimage route of nearly eight hundred kilometres»."
+     }
+    },
+    "explicacion": "The word \"pilgrimage\" and the verb \"walked\" together identify this option. The answer is \"walked a long pilgrimage route\", because Esme says \"I walked a pilgrimage route of nearly eight hundred kilometres\"."
+   },
+   {
+    "n": 6,
+    "tipo": "emparejar",
+    "lista": 1,
+    "correcta": 4,
+    "explica": {
+     "error": {
+      "en": "Choosing \"The mind gave up before the body did\", because Elif panics at first, but that feeling disappears.",
+      "es": "Elegir «The mind gave up before the body did», porque Elif entra en pánico al principio, pero esa sensación desaparece."
+     },
+     "regla": {
+      "en": "Listen to the final feeling, which usually comes after words like \"then\" or \"by the time\".",
+      "es": "Escucha el sentimiento final, que suele venir tras palabras como «then» o «by the time»."
+     },
+     "correcto": {
+      "en": "The answer is \"The speaker felt calmer than expected\", because Elif says \"I felt calmer than I had in months\" and \"I'd expected to be a wreck\".",
+      "es": "La respuesta es «The speaker felt calmer than expected», porque Elif dice «I felt calmer than I had in months» y «I'd expected to be a wreck»."
+     }
+    },
+    "explicacion": "Listen to the final feeling, which usually comes after words like \"then\" or \"by the time\". The answer is \"The speaker felt calmer than expected\", because Elif says \"I felt calmer than I had in months\" and \"I'd expected to be a wreck\"."
+   },
+   {
+    "n": 7,
+    "tipo": "emparejar",
+    "lista": 1,
+    "correcta": 1,
+    "explica": {
+     "error": {
+      "en": "Choosing \"Preparation became much more careful afterwards\", because Jules had problems on the road, but he never says he changed how he prepares.",
+      "es": "Elegir «Preparation became much more careful afterwards», porque Jules tuvo problemas en la ruta, pero nunca dice que cambiara su preparación."
+     },
+     "regla": {
+      "en": "Look for the lesson the speaker states directly, usually after \"taught me\".",
+      "es": "Busca la lección que el hablante expresa directamente, normalmente tras «taught me»."
+     },
+     "correcto": {
+      "en": "The answer is \"Accepting help was not a weakness\", because Jules says the afternoon \"taught me that asking for help is nothing to be ashamed of\".",
+      "es": "La respuesta es «Accepting help was not a weakness», porque Jules dice que esa tarde «taught me that asking for help is nothing to be ashamed of»."
+     }
+    },
+    "explicacion": "Look for the lesson the speaker states directly, usually after \"taught me\". The answer is \"Accepting help was not a weakness\", because Jules says the afternoon \"taught me that asking for help is nothing to be ashamed of\"."
+   },
+   {
+    "n": 8,
+    "tipo": "emparejar",
+    "lista": 1,
+    "correcta": 3,
+    "explica": {
+     "error": {
+      "en": "Choosing \"Recovery was surprisingly quick\" or a positive option, because Oksana says people told her to be proud.",
+      "es": "Elegir «Recovery was surprisingly quick» o una opción positiva, porque Oksana dice que le decían que debía sentirse orgullosa."
+     },
+     "regla": {
+      "en": "Compare what other people say with what the speaker herself feels; the speaker's own feeling counts.",
+      "es": "Compara lo que dicen los demás con lo que siente la propia hablante; cuenta su sentimiento."
+     },
+     "correcto": {
+      "en": "The answer is \"The result was a disappointment\", because Oksana says \"I couldn't shake the feeling that I'd let myself down\".",
+      "es": "La respuesta es «The result was a disappointment», porque Oksana dice «I couldn't shake the feeling that I'd let myself down»."
+     }
+    },
+    "explicacion": "Compare what other people say with what the speaker herself feels; the speaker's own feeling counts. The answer is \"The result was a disappointment\", because Oksana says \"I couldn't shake the feeling that I'd let myself down\"."
+   },
+   {
+    "n": 9,
+    "tipo": "emparejar",
+    "lista": 1,
+    "correcta": 2,
+    "explica": {
+     "error": {
+      "en": "Choosing \"The mind gave up before the body did\", because Zane's fingers stopped working, but the cause was tiredness, not the mind.",
+      "es": "Elegir «The mind gave up before the body did», porque a Zane se le pararon los dedos, pero la causa fue el cansancio, no la mente."
+     },
+     "regla": {
+      "en": "Notice the contrast the speaker draws: \"after the work\" against \"a part of it\".",
+      "es": "Fíjate en el contraste que establece el hablante: «after the work» frente a «a part of it»."
+     },
+     "correcto": {
+      "en": "The answer is \"Rest is part of the work, not a reward for it\", because Zane says he thought rest \"was something you did after the work, not a part of it\" until the break.",
+      "es": "La respuesta es «Rest is part of the work, not a reward for it», porque Zane dice que pensaba que el descanso «was something you did after the work, not a part of it» hasta esa pausa."
+     }
+    },
+    "explicacion": "Notice the contrast the speaker draws: \"after the work\" against \"a part of it\". The answer is \"Rest is part of the work, not a reward for it\", because Zane says he thought rest \"was something you did after the work, not a part of it\" until the break."
+   },
+   {
+    "n": 10,
+    "tipo": "emparejar",
+    "lista": 1,
+    "correcta": 5,
+    "explica": {
+     "error": {
+      "en": "Choosing \"Recovery was surprisingly quick\", because Esme mentions recovery, but she says it took ages.",
+      "es": "Elegir «Recovery was surprisingly quick», porque Esme menciona la recuperación, pero dice que tardó mucho."
+     },
+     "regla": {
+      "en": "A mention of a topic is not enough; check what the speaker says about it.",
+      "es": "Que se mencione un tema no basta; comprueba qué dice el hablante sobre él."
+     },
+     "correcto": {
+      "en": "The answer is \"Preparation became much more careful afterwards\", because Esme says \"before any long trip, I make lists, I test my gear on shorter walks, and I check the weather\".",
+      "es": "La respuesta es «Preparation became much more careful afterwards», porque Esme dice «before any long trip, I make lists, I test my gear on shorter walks, and I check the weather»."
+     }
+    },
+    "explicacion": "A mention of a topic is not enough; check what the speaker says about it. The answer is \"Preparation became much more careful afterwards\", because Esme says \"before any long trip, I make lists, I test my gear on shorter walks, and I check the weather\"."
+   }
+  ],
+  "examen": "c1",
+  "nombreParte": "Five speakers, two tasks",
+  "minutos": 10,
+  "examenNumero": 18,
+  "id": "g-c1-listening-4-x18"
+ },
+ {
+  "destreza": "speaking",
+  "parte": 1,
+  "titulo": "Interview",
+  "instrucciones": "The examiner asks you some questions about yourself. Answer naturally and give reasons and examples.",
+  "items": [
+   {
+    "n": 1,
+    "tipo": "hablar",
+    "interlocutor": "Good morning. My name is Ms Fenwick, and this is my colleague, who will just listen. First, I'd like to know a little about each of you. Please answer in turn, and give some detail.",
+    "preguntas": [
+     "Could you tell me about the place where you live and what you like most about your neighbourhood?",
+     "How do you usually spend your free time, and has that changed in the last few years?",
+     "What are you studying or working on at the moment, and what do you enjoy most about it?",
+     "Tell me about something you own that you could never give away, and why it matters to you.",
+     "When you no longer need clothes, books or gadgets, what do you normally do with them?",
+     "What would you like to be doing in five years' time, and what do you need to do to get there?"
+    ],
+    "segundos": 120,
+    "modelo": "A good answer gives a clear reply to each question and adds reasons and one concrete example, such as a particular street, hobby or object. It uses a range of tenses and linking phrases, and it sounds natural rather than rehearsed."
+   }
+  ],
+  "examen": "c1",
+  "nombreParte": "Interview",
+  "minutos": 2,
+  "examenNumero": 18,
+  "id": "g-c1-speaking-1-x18"
+ },
+ {
+  "destreza": "speaking",
+  "parte": 2,
+  "titulo": "Long turn",
+  "instrucciones": "Each candidate compares two of the three photos for about one minute and answers the two questions printed above them. Then the partner answers a short question.",
+  "items": [
+   {
+    "n": 1,
+    "tipo": "hablar",
+    "interlocutor": "Here are your photographs. They show people dealing with second-hand goods in different places. I'd like you to compare two of the photographs and say why people might choose to buy things in these places, and what the people working there might find difficult. All right? Please begin.",
+    "preguntas": [
+     "Why might people choose to buy things in these places?",
+     "What might the people working there find difficult?",
+     "Which of these places would you most enjoy visiting? (for the partner)"
+    ],
+    "imagenes": [
+     "A volunteer in a stuffy back room, kneeling among enormous black bags and sorting crumpled jumpers into piles on a concrete floor.",
+     "A bright, tidy shop with a long rail of colourful second-hand coats, a handwritten sign reading 'Everything under ten pounds' and a boy trying on a hat in the mirror.",
+     "A woman at an outdoor market stall holding up an old brass lamp to the light, while the seller leans on a table covered with mismatched teacups and records."
+    ],
+    "segundos": 60,
+    "modelo": "A good answer compares two photos directly, using phrases such as \"whereas\" or \"in contrast\", and gives reasons for buying second-hand, such as low prices, unique items and reducing waste. It then speculates about the workers' difficulties, for example sorting huge amounts of poor-quality donations or keeping the stock attractive. The partner gives a short, justified choice."
+   },
+   {
+    "n": 2,
+    "tipo": "hablar",
+    "interlocutor": "Here are your photographs. They show people giving, mending or passing on things they no longer use. I'd like you to compare two of the photographs and say why people might want to pass things on in these situations, and how they might feel about it. All right? Please begin.",
+    "preguntas": [
+     "Why might people want to pass things on in these situations?",
+     "How might they feel about it?",
+     "Do you prefer giving things away or selling them? (for the partner)"
+    ],
+    "imagenes": [
+     "A busy repair workshop in a community hall, where an elderly man with thick glasses bends over a broken toaster while a teenager holds the screwdriver.",
+     "A tall metal container on a street corner, half open, with a girl pushing in a bulging bag of outgrown school uniforms while her father waits behind her.",
+     "A school hall full of tables piled with old toys and books, parents chatting in small groups and a child proudly counting coins into a biscuit tin."
+    ],
+    "segundos": 60,
+    "modelo": "A good answer compares two photos and explains motives for passing things on, such as saving money, helping others, clearing space or avoiding waste. It then speculates about feelings, for example pride, relief or mild sadness, and supports each idea with details from the pictures. The partner states a clear preference and gives a reason."
+   }
+  ],
+  "examen": "c1",
+  "nombreParte": "Long turn",
+  "minutos": 4,
+  "examenNumero": 18,
+  "id": "g-c1-speaking-2-x18"
+ },
+ {
+  "destreza": "speaking",
+  "parte": 3,
+  "titulo": "Collaborative task",
+  "instrucciones": "Talk to your partner about the question in the middle of the sheet for about two minutes, using the ideas around it if you wish. Then you will have about one minute to decide together.",
+  "items": [
+   {
+    "n": 1,
+    "tipo": "hablar",
+    "interlocutor": "Now, I'd like you to talk about something together for about two minutes. A town council wants to make sure that the things people donate to charity are really put to good use. Here are some ideas they have thought of, and a question for you to discuss. First you have some time to look at the task. Talk to each other about how useful each idea could be. You will have about two minutes for this. After that, I'll ask you to decide something together, and you will have about one minute for that.",
+    "preguntaCentral": "How could the town make sure that donated things are put to good use?",
+    "ideas": [
+     "a repair workshop run by volunteers",
+     "clear lists of what charities need",
+     "collection points in every street",
+     "a website for swapping items",
+     "lessons in schools about reuse"
+    ],
+    "preguntas": [
+     "Which two ideas would help the town most? Please decide together."
+    ],
+    "segundos": 180,
+    "segundosLectura": 15,
+    "modelo": "A good answer discusses several ideas in turn, weighing advantages and drawbacks, and invites the partner's views with phrases such as \"What do you think?\". In the final minute the candidates negotiate, give reasons and agree on two ideas together."
+   }
+  ],
+  "examen": "c1",
+  "nombreParte": "Collaborative task",
+  "minutos": 4,
+  "examenNumero": 18,
+  "id": "g-c1-speaking-3-x18"
+ },
+ {
+  "destreza": "speaking",
+  "parte": 4,
+  "titulo": "Discussion",
+  "instrucciones": "The examiner asks you and your partner some questions that widen the topic. Give your opinions, react to your partner and explain your reasons.",
+  "items": [
+   {
+    "n": 1,
+    "tipo": "hablar",
+    "interlocutor": "Thank you. Now I'd like to ask each of you some more general questions about donating and reusing things. Please feel free to react to each other's answers.",
+    "preguntas": [
+     "Do you think people always give away things that are really useful, or do they sometimes just get rid of rubbish?",
+     "Is it better to give money to a charity or to give them your old belongings? Why?",
+     "What do you think happens to clothes that nobody wants to buy, and should that worry us?",
+     "Some people say shops should be responsible for taking back the products they sell once they wear out. How far do you agree?",
+     "Will young people be more or less inclined to keep things for a long time in the future?",
+     "Does giving something away make us better people, or can it also be a way of feeling less guilty about buying too much?"
+    ],
+    "segundos": 300,
+    "modelo": "A good answer states a clear opinion on each question, supports it with reasons and examples, and moves from concrete experience to wider social issues. Candidates react to each other with agreement or polite disagreement and use hedging and linking language to sound natural at this level."
+   }
+  ],
+  "examen": "c1",
+  "nombreParte": "Discussion",
+  "minutos": 5,
+  "examenNumero": 18,
+  "id": "g-c1-speaking-4-x18"
+ }
+]
