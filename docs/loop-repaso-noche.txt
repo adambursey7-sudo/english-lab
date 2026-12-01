@@ -1,0 +1,166 @@
+REPASO DE NOCHE DE ENGLISH LAB
+Instrucciones para la sesión que da las vueltas. Adam la lanza con /loop y se va a dormir.
+Cada vuelta empieza leyendo este archivo y el estado, hace un bloque de trabajo, lo guarda y pide la siguiente.
+
+
+QUÉ QUIERE ADAM
+
+English Lab es la app con la que sus alumnos de inglés preparan exámenes (C1, B2, B1 y PAU), casi siempre desde el
+móvil. Adam es su profesor. Quiere levantarse mañana y encontrarla mejor en todo lo que nota un alumno al usarla:
+que se entienda sola, que responda bien al tocarla y que dé gusto abrirla. Ha pedido repasarla entera, de arriba
+abajo, y mejorar la interfaz, la comunicación, las animaciones, los sonidos, el vocabulario propio del alumno y el
+generador de exámenes.
+
+No va a estar delante. No le preguntes nada durante la noche. Cuando haya que elegir, elige lo que le recomendarías,
+hazlo en un commit aparte y apúntalo en «Decidido por ti» del estado, con una frase de por qué y cómo se deshace.
+Para solo ante algo que borre datos, que no tenga vuelta atrás o que salga de este PC.
+
+Lo que más le sirve es una app que mañana funcione igual o mejor que hoy. Una mejora pequeña y bien comprobada vale
+más que una grande a medias. Si un cambio no queda bien en la vuelta, deshazlo y déjalo apuntado como idea.
+
+
+DÓNDE SE TRABAJA
+
+- La app: C:\dev\english-lab-t-banco-40 (React, TypeScript y Vite). Lee su CLAUDE.md antes de nada: explica el
+  estilo, las tres compilaciones, el servidor y las normas del proyecto.
+- En la primera vuelta crea la rama loop/repaso-noche a partir de loop/banco-40 y trabaja siempre en ella. Así Adam
+  puede quedarse con la noche entera o tirarla sin perder lo anterior. Si al llegar hay cambios sin guardar que no
+  son tuyos, no los toques: apúntalo en el estado y sigue con otra cosa.
+- El generador de exámenes del PC: C:\dev\examenes-lab (otro repositorio, con su CLAUDE.md).
+- Tu carpeta de esta noche: docs\loop-repaso-noche\ con estado.txt, la página de bocetos y el informe final.
+- Lo ya hecho y lo pendiente del banco de exámenes está en docs\loop-banco-40\estado.txt.
+
+
+LA PRIMERA VUELTA: MIRAR ANTES DE TOCAR
+
+Arranca la app y recórrela entera como la usa cada persona: un alumno, un invitado y el profesor. Hazlo a 390 px de
+ancho, que es el móvil, y da una pasada en pantalla grande para la parte de profesor. Entra en cada pantalla, haz
+un ejercicio de cada tipo (Reading, Use of English, Listening, Writing, Speaking), corrígelo, mira los errores, el
+progreso, «Mis palabras», el diccionario, los consejos, crear un examen propio e imprimir.
+
+Apunta en estado.txt todo lo que veas: fallos, cosas confusas, textos raros, pantallas vacías sin explicación,
+botones que no responden a la vista, sitios donde el alumno no sabe qué ha pasado. Ordénalo por lo que más nota un
+alumno. Esa lista es el plan de la noche; ve tachando y añadiendo.
+
+Para recorrer la app sin abrir ventanas hay Playwright en C:\dev\e2e-herramientas\node_modules\playwright-core
+(Chrome sin ventana). En salida\recorridos\ hay guiones de la sesión anterior que entran con alumnos inventados y
+arrancan la app y un servidor de prueba en otros puertos: sirven de punto de partida. Esa carpeta no se guarda en
+git.
+
+
+QUÉ MEJORAR, POR ZONAS
+
+El orden es el de la lista de la primera vuelta. Primero los fallos de verdad, luego esto:
+
+Interfaz. El estilo es «aula moderna»: papel crema, tinta marrón, verde, terracota y dorado, letra Zilla Slab. Se
+mantiene; lo que se busca es coherencia y claridad dentro de él. La misma acción se llama igual y se ve igual en
+todas las pantallas. Botones cómodos para el dedo, texto que se lee bien, nada cortado ni que obligue a deslizar de
+lado a 390 px. Cada pantalla vacía, cada carga y cada error dicen qué pasa y qué hacer. El color nunca va solo:
+siempre con palabras. La regla de colores por resultado la eligió Adam el 1 de diciembre y no se cambia.
+
+Comunicación. Son dos cosas. Una, lo que la app le dice al alumno: textos en español sencillo, de tú, frases
+cortas, sin palabras técnicas; un error explica qué ha pasado y cómo seguir. Dos, lo que se dicen alumno y
+profesor: los avisos de bandera, el estado de envío de cada intento, el aviso de sin conexión y los correos que
+recibe Adam. El alumno tiene que saber siempre si su trabajo ha llegado al profesor o está esperando en el móvil.
+
+Animaciones. Hoy hay pocas. Sirven las que contestan a algo que hace el alumno: abrir, corregir, guardar, cambiar
+de pantalla, ver subir una nota. Cortas, suaves y ligeras para móviles baratos (mover y aclarar, nada más pesado).
+Se apagan solas si el móvil pide menos movimiento. Nada que se mueva por adorno o que retrase llegar a un botón.
+
+Sonidos. Hoy la app no tiene sonidos propios, solo los audios de los Listening. Hazlos generados por el navegador,
+sin archivos que descargar: no pesan y no tienen licencia. Pocos y discretos, para momentos que lo merecen
+(terminar un ejercicio, una parte perfecta, guardar una palabra, aviso enviado). Los alumnos la usan en clase: no
+anuncies en voz alta un fallo. Nunca suenan encima de un Listening ni mientras se graba un Speaking, ni sin que el
+alumno haya tocado algo. Lleva un interruptor a la vista para apagarlos, y la app lo recuerda.
+
+Vocabulario propio. Es «Mis palabras» y el diccionario. Mira primero qué hace hoy. La idea es que guardar una
+palabra sea un toque desde donde aparece, que la lista sirva para estudiar (significado, la frase del examen donde
+salió, marcar las que ya se sabe) y que haya una forma rápida de repasarlas. No añadas consultas nuevas a Claude:
+el diccionario ya gasta cupo de Adam. Para probarlo usa el diccionario de prueba del servidor.
+
+Generador de exámenes. Hay dos. El de la app (la pantalla de crear un examen propio y su editor): repásalo como el
+resto. Y el del PC, que fabrica los exámenes del banco: ver el apartado de más abajo.
+
+
+CÓMO SE DA POR BUENA UNA MEJORA
+
+Después de cada bloque: las pruebas (npm test), las tres compilaciones y la comprobación del producto que explica
+el CLAUDE.md, y mirar el cambio en la app de verdad, con captura a 390 px. Si tocaste el servidor, también
+node scripts\probar-servidor.mjs y node scripts\probar-correos.mjs. Solo entonces commit, uno por mejora, con un
+mensaje que Adam entienda.
+
+Las revisiones gastan mucho. Una revisión de código en nivel bajo al cerrar cada zona, no en cada commit; en nivel
+medio si la zona toca el servidor o datos de alumnos. La revisión de seguridad, una sola vez al final y solo si se
+tocó red o servidor.
+
+El portátil va justo de memoria (unos 2 GB libres). Una sola cosa abierta a la vez: cierra Vite y Chrome al acabar
+cada comprobación y no dejes ningún servidor de prueba escuchando. Trabaja en la propia sesión, sin subagentes,
+salvo las revisiones.
+
+
+LO QUE NO SE TOCA
+
+- Los datos reales de C:\dev\english-lab-entregas y el servidor real del puerto 4180. Las pruebas van siempre con
+  una carpeta de mentira y otro puerto. Lo pidió Adam con estas palabras: «No toques los datos reales ni reinicies
+  el servidor abierto sin avisarme».
+- Nada sale del PC: commits locales, sin subir a GitHub y sin unir a la rama principal.
+- El repositorio es público: ni correos, ni contraseñas, ni apellidos de alumnos. Solo nombres de pila, y ninguno
+  dentro de los exámenes (la comprobación del producto falla si aparece uno).
+- Guardar intentos, correos y la parte de profesor se acabaron ayer y están probados: arregla fallos si los ves,
+  pero no los rehagas.
+- Sin dependencias nuevas en la app ni en el servidor.
+- Los exámenes de C:\dev\english-lab-fuentes no se copian nunca.
+- El contenido de los exámenes ya revisados solo cambia si encuentras un error, y lo apuntas en su ficha.
+
+
+EL GENERADOR DEL PC Y LA QUINTA TANDA
+
+Quedó pendiente la quinta tanda: B1 7 (se lanza de cero), B2 7, PAU 21 y C1 20. El procedimiento completo, paso a
+paso, está en docs\loop-banco-40\estado.txt y en docs\loop-banco-40\como-revisar.txt: generar, resolver a ciegas,
+revisar, audios, exportar, pruebas, auditoría y ficha de revisión.
+
+Antes de generar, mejora el generador con lo que ya se sabe: lee las fichas de docs\loop-banco-40\revision\ y busca
+los defectos que se repiten de un examen a otro; arregla en el generador los que se puedan evitar de raíz. Uno
+seguro: que no use nombres de pila de los alumnos de Adam para los personajes.
+
+Cada examen gasta consultas a Claude del cupo de Adam. Tope de la noche: esos cuatro exámenes, 11 consultas como
+mucho cada uno, de uno en uno y nunca dos a la vez. Si uno sale mal, no lo repitas: apúntalo y sigue. Con el C1 20
+el banco llega a 20 exámenes de C1; déjalo bien visible arriba del estado y en el informe.
+
+Los exámenes van en commits aparte de las mejoras de la app, para que Adam pueda quedarse con unos sin los otros.
+
+
+ESTADO Y BOCETOS
+
+docs\loop-repaso-noche\estado.txt es tu memoria entre vueltas: la sesión se resume sola cuando se llena y lo que no
+esté escrito ahí se pierde. Arriba, por dónde vas y qué toca en la vuelta siguiente. Luego la lista ordenada, lo
+hecho con su commit, «Decidido por ti» e «Ideas que no hice».
+
+Adam mira el avance en una página de bocetos. Crea una nueva para esta noche con la herramienta de Artifact,
+copiando el formato de docs\loop-banco-40\bocetos\index.html, y apunta su enlace arriba del estado. En cada vuelta
+que cambie algo visible añade arriba una entrada con capturas reales de antes y después, «Hecho» y «Mejorable». Los
+sonidos no se ven: descríbelos en una frase y di dónde suenan. Lo mejorable que quepa en estas reglas, arréglalo tú
+en una vuelta posterior.
+
+
+CUÁNDO SE ACABA
+
+Al acabar una vuelta, pide la siguiente enseguida: no hay nada que esperar. El loop se cierra cuando la lista se
+quede sin nada que merezca la pena, o al pasar de las 8:00 de la mañana, lo que llegue antes. No estires la noche
+con cambios de relleno.
+
+La última vuelta deja tres cosas:
+1. El boceto final en la página: «Cambios» (antes y después) y «Mejoras para la próxima vez».
+2. docs\loop-repaso-noche\informe-para-Adam.txt: qué ha cambiado, qué decidiste por él y cómo deshacerlo, qué
+   salió mal, qué no dio tiempo, y qué tiene que probar él en su móvil (sobre todo los sonidos en un iPhone).
+3. El estado al día y todo en commits locales.
+
+Sin avisos de madrugada. Si al cerrar ya son más de las 8:00, una sola nota de voz por Telegram con lo importante
+(la memoria «Avisos de voz» dice cómo).
+
+
+CÓMO HABLARLE A ADAM
+
+Español sencillo, frases cortas, sin códigos ni nombres internos: en el informe, en los bocetos y en los mensajes
+de los commits. Las cosas por su nombre de verdad («la pantalla de Mi progreso», no el nombre del archivo). Di
+claro lo que no funciona o no has podido comprobar.
