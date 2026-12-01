@@ -6,7 +6,7 @@ POR DÓNDE VOY
 - Vuelta 1 también: punto 1 hecho (estado de envío). Página de bocetos creada.
 - Siguiente vuelta: punto 2 (botón Diccionario que tapa el texto) y punto 3 (guardar palabra en un toque).
 - Página de bocetos: https://claude.ai/artifact/X6og82dQ9495k9Xt46tKj8
-  Se publica desde el scratchpad de la sesión (bocetos-noche); copia en docs\loop-repaso-nocheocetos\.
+  Se publica desde el scratchpad de la sesión (bocetos-noche); copia en docs\loop-repaso-noche\bocetos\.
   Si el scratchpad se borra, copiar la carpeta bocetos allí y publicar con url = el enlace de arriba.
 - Quinta tanda (B1 7, B2 7, PAU 21, C1 20): sin empezar. C1 20 = el banco llega a 20 exámenes de C1.
 
@@ -39,7 +39,7 @@ LISTA (ordenada por lo que más nota un alumno; [x] = hecho)
 
 HECHO (con su commit)
 - 62c1d96 La corrección dice si el intento ya le ha llegado a Adam o espera en el móvil (y Mi progreso cuántos esperan).
-  Probado con salidaecorridos\envio.mjs (PC encendido / apagado / vuelve).
+  Probado con salida\recorridos\envio.mjs (PC encendido / apagado / vuelve).
 
 DECIDIDO POR TI
 - (nada aún)
