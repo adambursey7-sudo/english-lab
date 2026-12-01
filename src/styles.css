@@ -753,6 +753,8 @@ a.tarjeta { color: inherit; text-decoration: none; }
 .estado-envio.llegado .icono-envio { background: var(--ok); color: var(--paper2); }
 .estado-envio.esperando { border-color: var(--marker); background: color-mix(in srgb, var(--marker) 25%, var(--paper2)); }
 .estado-envio.esperando .icono-envio { background: var(--marker); color: var(--marker-ink); }
+.estado-envio.rechazado { border-color: var(--pen); background: var(--pen-soft); }
+.estado-envio.rechazado .icono-envio { background: var(--pen); color: var(--paper2); }
 .estado-envio.enviando .icono-envio { animation: envio-late 1.2s ease-in-out infinite; }
 @keyframes envio-late { 50% { opacity: 0.45; } }
 @media (prefers-reduced-motion: reduce) { .estado-envio.enviando .icono-envio { animation: none; } }

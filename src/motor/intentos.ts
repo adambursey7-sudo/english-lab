@@ -129,6 +129,10 @@ let otraVuelta = false;
 /** Hay una subida en marcha (para esperar a que acabe antes de mirar la cola). */
 export const estaSubiendo = (): boolean => subiendo;
 
+/** Intentos que el servidor no ha querido (salen de la cola sin haber llegado): la pantalla no debe decir «llegado». */
+const descartados = new Set<string>();
+export const fueDescartado = (id: string): boolean => descartados.has(id);
+
 /** Sube lo que esté esperando, del más viejo al más nuevo. Devuelve cuántos quedan en la cola. */
 export async function subirPendientes(enviar: typeof fetch = fetch): Promise<number> {
   const c = credencialesActivas();
@@ -174,6 +178,7 @@ async function darVuelta(c: { id: string; pin: string }, enviar: typeof fetch): 
       if (que === 'parar') break;
       // El servidor ha fallado con este intento: se queda en la cola y se sigue con los demás.
       if (que === 'saltar') continue;
+      if (que === 'descartar') descartados.add(intento.id);
       guardarCola(c.id, leerCola(c.id).filter((i) => i.id !== intento.id));
     }
   }
