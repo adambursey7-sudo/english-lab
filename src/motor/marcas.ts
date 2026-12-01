@@ -11,7 +11,7 @@ import { sobreDiez, textoNota, type NotaProfe } from './notas';
  */
 export type Color = 'verde' | 'amarillo' | 'rojo' | 'gris';
 
-/** La regla de los colores, en un solo sitio. Lo que Adam elija se cambia aquí y en ningún otro lado. */
+/** La regla de los colores, en un solo sitio. Si Adam la cambia, se cambia aquí y en ningún otro lado. */
 export interface Regla {
   /** Por debajo de este % de aciertos es rojo. 'aprobado' = el aprobado de cada examen (60 % en Cambridge, 50 % en la PAU y Canarias). */
   corte: number | 'aprobado';
@@ -21,6 +21,7 @@ export interface Regla {
   libre: 'amarillo' | 'verde' | 'gris';
 }
 
+/** Elegida por Adam el 1/12/2026: rojo por debajo del aprobado, manda el mejor intento y Writing/Speaking en amarillo hasta su nota. */
 export const REGLA: Regla = { corte: 'aprobado', cuenta: 'mejor', libre: 'amarillo' };
 
 /** A partir de qué nota del profe (sobre 10) un Writing o un Speaking cuenta como «perfecto». */
