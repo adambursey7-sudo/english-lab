@@ -1,0 +1,513 @@
+[
+ {
+  "destreza": "prueba",
+  "parte": 1,
+  "titulo": "Teenagers behind the ice-cream counter",
+  "texto": "Every summer, the seaside town of Port Alder fills with visitors, and the ice-cream shops fill with young workers. This year, five shops on the main street have hired 46 teenagers, almost twice as many as three years ago. For most of them, it is their first real job.\n\nThe work is harder than it looks. Staff start at nine in the morning, clean the counters and prepare fourteen flavours before the doors open. At midday the queue often reaches the street, and workers must serve customers quickly without making mistakes. Many teenagers say their feet hurt for the first week.\n\nFatou Kamara, 17, began at a shop near the harbour in June. “I was afraid of talking to strangers,” she says. “Now I can calm down an angry customer in a few seconds. I have also saved 600 euros for a language course.”\n\nHer manager, Anselm Pakulski, has run the shop for twelve years. He admits that he was nervous about hiring teenagers at first. “They arrive late sometimes during the first days,” he says, “but most of them learn fast. What I look for is a friendly smile, not experience.” He pays his staff 9 euros an hour, a little above the minimum wage for young workers.\n\nNot everyone agrees that the system is perfect. Ulla Pereira, a teacher at the local secondary school, worries that some students work too many hours. “A few of them fall asleep in class in September because they worked six days a week,” she says. She thinks that employers should limit teenagers to thirty hours a week during the holidays.\n\nThe town council is now preparing a short training course for new workers. It will cover hygiene, safety and basic customer service, and it will start next May. Organisers hope that at least eighty young people will join it. Places are free, and the first lessons will take place in the library.",
+  "items": [
+   {
+    "n": 1,
+    "tipo": "verdaderoFalso",
+    "afirmacion": "a) The ice-cream shops in Port Alder employ many more young people now than they did a few years ago.",
+    "correcta": true,
+    "pruebas": [
+     "almost twice as many as three years ago",
+     "This year, five shops on the main street have hired 46 teenagers, almost twice as many as three years ago.",
+     "five shops on the main street have hired 46 teenagers, almost twice as many as three years ago",
+     "have hired 46 teenagers, almost twice as many as three years ago",
+     "46 teenagers, almost twice as many as three years ago"
+    ],
+    "explica": {
+     "error": {
+      "en": "Some students think the text only gives the number 46 and does not compare it with the past, so they choose False.",
+      "es": "Algunos alumnos creen que el texto solo da la cifra 46 y no la compara con el pasado, y eligen Falso."
+     },
+     "regla": {
+      "en": "A phrase like 'twice as many as' compares two amounts and shows that a number has grown.",
+      "es": "Una expresión como 'twice as many as' compara dos cantidades e indica que una cifra ha aumentado."
+     },
+     "correcto": {
+      "en": "True: the shops hired 46 teenagers, 'almost twice as many as three years ago'.",
+      "es": "Verdadero: las tiendas contrataron a 46 jóvenes, 'almost twice as many as three years ago'."
+     }
+    },
+    "pregunta": "1. Say whether the following sentences are TRUE or FALSE according to the text. COPY the evidence from the text. No marks will be given without the evidence. (1.5 points)",
+    "explicacion": "A phrase like 'twice as many as' compares two amounts and shows that a number has grown. True: the shops hired 46 teenagers, 'almost twice as many as three years ago'."
+   },
+   {
+    "n": 2,
+    "tipo": "verdaderoFalso",
+    "afirmacion": "b) Workers begin their day by serving customers straight away.",
+    "correcta": false,
+    "pruebas": [
+     "clean the counters and prepare fourteen flavours before the doors open",
+     "Staff start at nine in the morning, clean the counters and prepare fourteen flavours before the doors open.",
+     "Staff start at nine in the morning, clean the counters and prepare fourteen flavours",
+     "clean the counters and prepare fourteen flavours",
+     "prepare fourteen flavours before the doors open"
+    ],
+    "explica": {
+     "error": {
+      "en": "Students see the queue in the same paragraph and think the work starts with customers.",
+      "es": "Los alumnos ven la cola en el mismo párrafo y creen que el trabajo empieza con los clientes."
+     },
+     "regla": {
+      "en": "Check the order of actions: 'before the doors open' tells you what happens first.",
+      "es": "Fíjate en el orden de las acciones: 'before the doors open' indica qué ocurre primero."
+     },
+     "correcto": {
+      "en": "False: first they 'clean the counters and prepare fourteen flavours before the doors open'. The queue comes at midday.",
+      "es": "Falso: primero 'clean the counters and prepare fourteen flavours before the doors open'. La cola llega al mediodía."
+     }
+    },
+    "explicacion": "Check the order of actions: 'before the doors open' tells you what happens first. False: first they 'clean the counters and prepare fourteen flavours before the doors open'. The queue comes at midday."
+   },
+   {
+    "n": 3,
+    "tipo": "verdaderoFalso",
+    "afirmacion": "c) The shop manager says he prefers to hire workers who already have experience.",
+    "correcta": false,
+    "pruebas": [
+     "a friendly smile, not experience",
+     "What I look for is a friendly smile, not experience.",
+     "What I look for is a friendly smile",
+     "I look for is a friendly smile, not experience",
+     "not experience"
+    ],
+    "explica": {
+     "error": {
+      "en": "Students notice that he was nervous about teenagers and think he wants experienced workers.",
+      "es": "Los alumnos ven que estaba nervioso por contratar adolescentes y creen que quiere gente con experiencia."
+     },
+     "regla": {
+      "en": "'X, not Y' means X is wanted and Y is not wanted.",
+      "es": "'X, not Y' significa que se quiere X y no se quiere Y."
+     },
+     "correcto": {
+      "en": "False: Anselm Pakulski looks for 'a friendly smile, not experience'.",
+      "es": "Falso: Anselm Pakulski busca 'a friendly smile, not experience'."
+     }
+    },
+    "explicacion": "'X, not Y' means X is wanted and Y is not wanted. False: Anselm Pakulski looks for 'a friendly smile, not experience'."
+   },
+   {
+    "n": 4,
+    "tipo": "palabra",
+    "pregunta": "2. ANSWER the questions below. COPY no more than 10 words and/or a number from the text to answer each question. (1.5 points)\na) What will the training course for new workers cover?",
+    "correctas": [
+     "hygiene, safety and basic customer service",
+     "It will cover hygiene, safety and basic customer service",
+     "cover hygiene, safety and basic customer service",
+     "hygiene, safety and basic customer service, and it will start next May"
+    ],
+    "maxPalabras": 10,
+    "explica": {
+     "error": {
+      "en": "Students often answer 'next May' or 'a short training course', which tell us about the course but not its content.",
+      "es": "Muchos responden 'next May' o 'a short training course', que hablan del curso pero no de su contenido."
+     },
+     "regla": {
+      "en": "'What will it cover?' asks for the topics, so look for the verb 'cover' in the text.",
+      "es": "'What will it cover?' pide los temas, así que busca el verbo 'cover' en el texto."
+     },
+     "correcto": {
+      "en": "The course will cover 'hygiene, safety and basic customer service'.",
+      "es": "El curso tratará 'hygiene, safety and basic customer service' (higiene, seguridad y atención básica al cliente)."
+     }
+    },
+    "explicacion": "'What will it cover?' asks for the topics, so look for the verb 'cover' in the text. The course will cover 'hygiene, safety and basic customer service'."
+   },
+   {
+    "n": 5,
+    "tipo": "palabra",
+    "pregunta": "b) How much money has Fatou Kamara saved?",
+    "correctas": [
+     "600 euros",
+     "600 euros for a language course",
+     "I have also saved 600 euros for a language course",
+     "600",
+     "600 €",
+     "€600",
+     "saved 600 euros",
+     "I have also saved 600 euros",
+     "She has saved 600 euros",
+     "have also saved 600 euros for a language course"
+    ],
+    "maxPalabras": 10,
+    "explica": {
+     "error": {
+      "en": "Students may copy '9 euros an hour', which is the pay in paragraph 4, not Fatou's savings.",
+      "es": "Algunos copian '9 euros an hour', que es el sueldo del párrafo 4 y no los ahorros de Fatou."
+     },
+     "regla": {
+      "en": "'How much' asks for an amount. Find the verb 'saved' next to the right person.",
+      "es": "'How much' pide una cantidad. Busca el verbo 'saved' junto a la persona correcta."
+     },
+     "correcto": {
+      "en": "Fatou says, 'I have also saved 600 euros for a language course.'",
+      "es": "Fatou dice: 'I have also saved 600 euros for a language course' (ha ahorrado 600 euros)."
+     }
+    },
+    "explicacion": "'How much' asks for an amount. Find the verb 'saved' next to the right person. Fatou says, 'I have also saved 600 euros for a language course.'"
+   },
+   {
+    "n": 6,
+    "tipo": "palabra",
+    "pregunta": "c) How long has Anselm Pakulski managed the shop?",
+    "correctas": [
+     "for twelve years",
+     "twelve years",
+     "run the shop for twelve years",
+     "12 years",
+     "for 12 years",
+     "twelve",
+     "12",
+     "has run the shop for twelve years",
+     "He has run the shop for twelve years",
+     "Anselm Pakulski, has run the shop for twelve years"
+    ],
+    "maxPalabras": 10,
+    "explica": {
+     "error": {
+      "en": "Students sometimes answer 'first days' or 'since June', which are about other people or other times.",
+      "es": "A veces responden 'first days' o 'in June', que se refieren a otras personas u otros momentos."
+     },
+     "regla": {
+      "en": "'How long' asks for a period of time; look for 'for + time' with the present perfect.",
+      "es": "'How long' pide un periodo de tiempo; busca 'for + tiempo' con el present perfect."
+     },
+     "correcto": {
+      "en": "The text says he 'has run the shop for twelve years'.",
+      "es": "El texto dice que 'has run the shop for twelve years' (lleva doce años al frente de la tienda)."
+     }
+    },
+    "explicacion": "'How long' asks for a period of time; look for 'for + time' with the present perfect. The text says he 'has run the shop for twelve years'."
+   },
+   {
+    "n": 7,
+    "tipo": "palabra",
+    "pregunta": "3. FIND a word or expression in the text that means… (1 point)\nd) in a short time, with high speed (paragraph 2)",
+    "correctas": [
+     "quickly"
+    ],
+    "explica": {
+     "error": {
+      "en": "Students may write 'fast', which is in paragraph 4 and not in paragraph 2.",
+      "es": "Algunos escriben 'fast', que está en el párrafo 4 y no en el 2."
+     },
+     "regla": {
+      "en": "Look only in the paragraph given and find the word with the same meaning as the definition.",
+      "es": "Busca solo en el párrafo indicado la palabra con el mismo significado que la definición."
+     },
+     "correcto": {
+      "en": "'quickly': workers 'must serve customers quickly without making mistakes'.",
+      "es": "'quickly': los trabajadores 'must serve customers quickly without making mistakes' (rápidamente)."
+     }
+    },
+    "explicacion": "Look only in the paragraph given and find the word with the same meaning as the definition. 'quickly': workers 'must serve customers quickly without making mistakes'."
+   },
+   {
+    "n": 8,
+    "tipo": "palabra",
+    "pregunta": "e) a place where boats stay near the land (paragraph 3)",
+    "correctas": [
+     "harbour",
+     "the harbour"
+    ],
+    "explica": {
+     "error": {
+      "en": "Students may write 'seaside', but that word describes the town, not a place for boats.",
+      "es": "Algunos escriben 'seaside', pero esa palabra describe la ciudad, no un lugar para barcos."
+     },
+     "regla": {
+      "en": "Use the clue 'boats' and the place word near 'a shop near the …'.",
+      "es": "Usa la pista 'boats' y la palabra de lugar que sigue a 'a shop near the …'."
+     },
+     "correcto": {
+      "en": "'harbour': Fatou began 'at a shop near the harbour in June'.",
+      "es": "'harbour': Fatou empezó 'at a shop near the harbour in June' (puerto)."
+     }
+    },
+    "explicacion": "Use the clue 'boats' and the place word near 'a shop near the …'. 'harbour': Fatou began 'at a shop near the harbour in June'."
+   },
+   {
+    "n": 9,
+    "tipo": "palabra",
+    "pregunta": "f) slightly worried or afraid about something (paragraph 4)",
+    "correctas": [
+     "nervous"
+    ],
+    "explica": {
+     "error": {
+      "en": "Students may choose 'afraid', but it is in paragraph 3 and belongs to Fatou, not to the manager.",
+      "es": "Algunos eligen 'afraid', pero está en el párrafo 3 y es de Fatou, no del encargado."
+     },
+     "regla": {
+      "en": "Check the paragraph number first, then look for an adjective that describes a feeling.",
+      "es": "Mira primero el número de párrafo y luego busca un adjetivo que describa un sentimiento."
+     },
+     "correcto": {
+      "en": "'nervous': he 'was nervous about hiring teenagers at first'.",
+      "es": "'nervous': él 'was nervous about hiring teenagers at first' (estaba nervioso)."
+     }
+    },
+    "explicacion": "Check the paragraph number first, then look for an adjective that describes a feeling. 'nervous': he 'was nervous about hiring teenagers at first'."
+   },
+   {
+    "n": 10,
+    "tipo": "palabra",
+    "pregunta": "g) to stop something from going above a certain number (paragraph 5)",
+    "correctas": [
+     "limit"
+    ],
+    "explica": {
+     "error": {
+      "en": "Students may write 'worries', which is also in paragraph 5 but means to feel anxious, not to set a maximum.",
+      "es": "Algunos escriben 'worries', que también está en el párrafo 5 pero significa preocuparse, no poner un máximo."
+     },
+     "regla": {
+      "en": "A verb followed by 'to + number' often shows a maximum, as in 'limit … to thirty'.",
+      "es": "Un verbo seguido de 'to + número' suele indicar un máximo, como en 'limit … to thirty'."
+     },
+     "correcto": {
+      "en": "'limit': employers 'should limit teenagers to thirty hours a week'.",
+      "es": "'limit': los empresarios 'should limit teenagers to thirty hours a week' (limitar)."
+     }
+    },
+    "explicacion": "A verb followed by 'to + number' often shows a maximum, as in 'limit … to thirty'. 'limit': employers 'should limit teenagers to thirty hours a week'."
+   }
+  ],
+  "examen": "pau",
+  "nombreParte": "Comprensión del texto",
+  "minutos": 25,
+  "examenNumero": 19,
+  "id": "g-pau-prueba-1-x19",
+  "instrucciones": "Read the text and answer questions 1, 2 and 3. In question 1, copy the exact words from the text as evidence; in question 2, copy no more than 10 words; in question 3, find the word in the text that matches each definition."
+ },
+ {
+  "destreza": "prueba",
+  "parte": 4,
+  "titulo": "Talking to a friend about a summer job at an ice-cream shop",
+  "texto": "Your friend: Hi! I heard you have a job at an ice-cream shop. How is it going?\nYou: {{1}}\nYour friend: I'm glad you like it. What do you do there every day?\nYou: {{2}}\nYour friend: That sounds tiring! How many hours do you work each week?\nYou: {{3}}\nYour friend: That is quite a lot. I want a summer job too, but I have no experience.\nYou: Don't worry. {{4}}\nYour friend: Thanks, that makes me feel better. I am free in July and August.\nYou: Great. {{5}}?\nYour friend: I can start on the first of July. I'll go to the shop tomorrow.\nYou: Good idea. {{6}}?\nYour friend: Yes, I wrote one last weekend.",
+  "items": [
+   {
+    "n": 1,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 1",
+    "minPalabras": 2,
+    "maxPalabras": 25,
+    "modelo": "It is going really well. I love the job  /  Very well, thanks. I am enjoying it a lot.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   },
+   {
+    "n": 2,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 2",
+    "minPalabras": 2,
+    "maxPalabras": 25,
+    "modelo": "I serve customers and clean the counters.  /  I prepare the flavours in the morning and make the ice creams.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   },
+   {
+    "n": 3,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 3",
+    "minPalabras": 2,
+    "maxPalabras": 25,
+    "modelo": "I work about twenty-five hours a week.  /  Around thirty hours, from Monday to Friday.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   },
+   {
+    "n": 4,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 4",
+    "minPalabras": 2,
+    "maxPalabras": 25,
+    "modelo": "Nobody knows everything at first, and you will learn quickly.  /  The manager teaches you everything you need.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   },
+   {
+    "n": 5,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 5 (acaba en «?»: tiene que ser una pregunta)",
+    "minPalabras": 2,
+    "maxPalabras": 25,
+    "modelo": "when can you start  /  when do you want to start",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   },
+   {
+    "n": 6,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 6 (acaba en «?»: tiene que ser una pregunta)",
+    "minPalabras": 2,
+    "maxPalabras": 25,
+    "modelo": "have you got a CV  /  do you have a CV ready",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   }
+  ],
+  "examen": "pau",
+  "nombreParte": "Complete a conversation",
+  "minutos": 10,
+  "examenNumero": 19,
+  "id": "g-pau-prueba-4-x19",
+  "instrucciones": "4. READ this conversation and COMPLETE your part. Write the numbers (1-6) and complete each sentence on your exam paper. (1.5 points) If a gap ends with a question mark, you must write a question."
+ },
+ {
+  "destreza": "prueba",
+  "parte": 5,
+  "elegir": 3,
+  "items": [
+   {
+    "n": 1,
+    "tipo": "redaccion",
+    "tipoTexto": "situation",
+    "enunciado": "a) Your friend has an interview at an ice-cream shop tomorrow and feels very nervous. Advise him.",
+    "minPalabras": 10,
+    "maxPalabras": 25,
+    "modelo": "Don't worry too much. Arrive ten minutes early, smile and be yourself. They only want someone friendly who is ready to learn.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   },
+   {
+    "n": 2,
+    "tipo": "redaccion",
+    "tipoTexto": "situation",
+    "enunciado": "b) You arrive twenty minutes late for your first day at work because your bus broke down. Apologise.",
+    "minPalabras": 10,
+    "maxPalabras": 25,
+    "modelo": "I am very sorry I am late. My bus broke down and I could not call you. It will not happen again.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   },
+   {
+    "n": 3,
+    "tipo": "redaccion",
+    "tipoTexto": "situation",
+    "enunciado": "c) Your manager asks you to work on Sunday, but you have a family lunch. Refuse politely.",
+    "minPalabras": 10,
+    "maxPalabras": 25,
+    "modelo": "Thank you for asking, but I am afraid I cannot work on Sunday. I have a family lunch. Could I work on Saturday instead?",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   },
+   {
+    "n": 4,
+    "tipo": "redaccion",
+    "tipoTexto": "situation",
+    "enunciado": "d) You want to apply for a summer job at a new ice-cream shop. Ask for information.",
+    "minPalabras": 10,
+    "maxPalabras": 25,
+    "modelo": "Hello, I would like to apply for a summer job. How many hours a week would I work, and when could I start?",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   },
+   {
+    "n": 5,
+    "tipo": "redaccion",
+    "tipoTexto": "situation",
+    "enunciado": "e) A friend says that teenagers should not work during the school year. Give your opinion.",
+    "minPalabras": 10,
+    "maxPalabras": 25,
+    "modelo": "I think a few hours are fine, because work teaches responsibility. But exams are more important, so students should not work too much.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   }
+  ],
+  "examen": "pau",
+  "nombreParte": "Comment on a situation",
+  "minutos": 10,
+  "examenNumero": 19,
+  "id": "g-pau-prueba-5-x19",
+  "instrucciones": "5. Choose ONLY 3 of the following situations and WRITE what you would say in each one to show that you understand the context of the situation. Write between 10 and 25 words. (1.5 points) Only the first three you answer will be marked."
+ },
+ {
+  "destreza": "prueba",
+  "parte": 6,
+  "elegir": 1,
+  "items": [
+   {
+    "n": 1,
+    "tipo": "redaccion",
+    "tipoTexto": "composition",
+    "enunciado": "a) Should teenagers have a part-time job during the summer holidays, for example in an ice-cream shop? Write a composition giving your opinion and your reasons.",
+    "minPalabras": 140,
+    "maxPalabras": 180,
+    "modelo": "Many teenagers look for a summer job, for example in an ice-cream shop or a café. In my opinion, this is a good idea, but it also has some problems.\n\nFirst of all, a job gives young people experience. They learn to arrive on time, to work in a team and to talk to different people. These skills will be useful when they look for a career later. In addition, they earn their own money, so they can pay for a trip or save for university.\n\nOn the other hand, some teenagers work too many hours. After a long day they are tired, and they have no time to see their friends or to rest. Holidays are also a time to relax after a difficult school year.\n\nTo sum up, I believe that a part-time job is a good choice if the hours are reasonable. Teenagers should work a few days a week and keep some free time for themselves. In this way, they can enjoy the summer and learn something important at the same time.",
+    "criterios": [
+     "Presentación: párrafos claros, puntuación correcta.",
+     "Organización: estructura del tipo de texto (email; for & against; opinion essay), registro adecuado, ideas enlazadas con conectores.",
+     "Contenido: me ciño al tema, ideas suficientes y variadas, sin repeticiones.",
+     "Corrección gramatical: frases bien construidas, variedad de estructuras, sin traducir del español.",
+     "Vocabulario: rico y no copiado del texto; menos de 4 faltas de ortografía (más de 3 restan)."
+    ]
+   },
+   {
+    "n": 2,
+    "tipo": "redaccion",
+    "tipoTexto": "email",
+    "enunciado": "b) A friend has written to you: “I have been offered a job in an ice-cream shop for the summer. I want to save money for a trip, but I am not sure if I should accept it. What do you think?” Write an email to your friend giving your advice.",
+    "minPalabras": 140,
+    "maxPalabras": 180,
+    "modelo": "Hi,\n\nThanks for your email, and congratulations on the offer! I think you should accept the job, and I will tell you why.\n\nFirst, you want to save money for a trip. An ice-cream shop is a perfect place to do it, because summer is the busiest season and the pay is usually good. Second, you will meet many new people and practise talking to customers. That is a great way to become more confident.\n\nOf course, the work can be tiring. You will stand for hours and clean a lot of things, so buy some comfortable shoes. Also, ask your manager for at least two free days a week. Then you will still have time to see your friends and go to the beach.\n\nIf you decide to take the job, I can help you get ready for your first day. We could practise some useful phrases for customers together this weekend. I am sure you will do very well!\n\nWrite soon and tell me what you decide.\n\nBest wishes,",
+    "criterios": [
+     "Presentación: párrafos claros, puntuación correcta.",
+     "Organización: estructura del tipo de texto (email; for & against; opinion essay), registro adecuado, ideas enlazadas con conectores.",
+     "Contenido: me ciño al tema, ideas suficientes y variadas, sin repeticiones.",
+     "Corrección gramatical: frases bien construidas, variedad de estructuras, sin traducir del español.",
+     "Vocabulario: rico y no copiado del texto; menos de 4 faltas de ortografía (más de 3 restan)."
+    ]
+   }
+  ],
+  "examen": "pau",
+  "nombreParte": "Composition",
+  "minutos": 30,
+  "examenNumero": 19,
+  "id": "g-pau-prueba-6-x19",
+  "instrucciones": "6. Choose ONE of the following topics and WRITE a composition of about 140-180 words. If you choose the email, DO NOT SIGN it. (3 points)"
+ }
+]

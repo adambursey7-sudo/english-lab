@@ -6,10 +6,10 @@ Tipo   Hechos   Revisados uno a uno   Faltan
 C1       17            3                23
 B2        5            5                35
 B1        5            3                35
-PAU      18            4                22
+PAU      19            5                21
 
 CUPO GASTADO EN EXÁMENES NUEVOS: 82 llamadas (B2 2: 8; PAU 15: 4; C1 15: 9; B1 3: 8; PAU 16: 2; B2 3: 8; PAU 17:
-3; C1 16: 10; B1 4: 9; B2 4: 8; PAU 18: 3; C1 17: 10; B1 5: 8; B2 5: 8). Faltan 115 exámenes, unas 829 llamadas.
+3; C1 16: 10; B1 4: 9; B2 4: 8; PAU 18: 3; C1 17: 10; B1 5: 8; B2 5: 8; PAU 19: 3). Faltan 114 exámenes, unas 826 llamadas.
 
 REPARTO EN SESIONES PARALELAS (30/11, lo pidió Adam: «terminar lo antes posible, si quieres más sesiones me lo
 pides»). Instrucciones para él: docs\loop-banco-40\sesiones\LEEME-para-Adam.txt. Receta común: como-revisar.txt.
@@ -34,6 +34,8 @@ Listening 2 que nombraba a alguien sin decirlo el audio (ficha en revision/b1-5.
 B2 NÚMERO 5 (nuevo): TERMINADO el 1/12 y dentro de la app. Nota 9,8, 8 llamadas, 52 de 52 y 30 de 30 a ciegas,
 82 explicaciones, 4 audios. Retoques pequeños (ficha en revision/b2-5.txt). En el generador: iniciales distintas
 por trozo para que no repita nombres dentro de un examen.
+PAU NÚMERO 19 (nueva): TERMINADA el 1/12 y dentro de la app. Nota 8,9, 3 llamadas, 10 de 10 a ciegas. Más formas
+válidas de respuesta y dos modelos retocados (ficha en revision/pau-19.txt).
 
 SEGUNDA TANDA (30/11 noche): Adam dijo «sigue generando exámenes» y después se fue de casa (avisar por Telegram
 al terminar cada examen, sin rutas ni códigos). Lo nuevo se guarda con commit local; no se sube a GitHub ni se une
@@ -99,7 +101,7 @@ SIGUIENTES PASOS DE ESTA SESIÓN (por orden)
    B1 4 TERMINADO el 30/11 a las 19:10 y dentro de la app (9 llamadas, nota 10, 32 de 32 y 25 de 25 a ciegas;
    ficha en revision/b1-4.txt). Lo siguiente, después alternar: B2 4, PAU 18, C1 17…
    Lanzar: cd C:\dev\examenes-lab; node src\generar.mjs <nivel> <n> --speaking --max-llamadas 11
-   (número siguiente: C1 18, PAU 19, B1 6, B2 6; la PAU va sin --speaking). Si falla la grabación de audios
+   (número siguiente: C1 18, PAU 20, B1 6, B2 6; la PAU va sin --speaking). Si falla la grabación de audios
    («edge-tts no devolvió audio»), repetir python scripts/audios.py: guarda los trozos ya grabados.. Después: ver-ciego, revisar, python scriptsudios.py,
    node scripts\exportar.mjs <nivel> <n>, añadir a EXIGIDOS en src\banco\explica.test.ts, npm test, auditoría
    (node scriptsuditar-banco.mjs y restaurar docs\loop-mejora-total\calidad-auditoria.txt), ficha y commit.
