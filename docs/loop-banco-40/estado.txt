@@ -5,11 +5,12 @@ AVANCE DE EXÁMENES (meta: 40 de cada tipo)
 Tipo   Hechos   Revisados uno a uno   Faltan
 C1       18            4                22
 B2        5            5                35
-B1        5            3                35
+B1        6            4                34
 PAU      19            5                21
 
-CUPO GASTADO EN EXÁMENES NUEVOS: 110 llamadas (B2 2: 8; PAU 15: 4; C1 15: 9; B1 3: 8; PAU 16: 2; B2 3: 8; PAU 17:
-3; C1 16: 10; B1 4: 9; B2 4: 8; PAU 18: 3; C1 17: 10; B1 5: 8; B2 5: 8; PAU 19: 3; C1 18: 9). Faltan 113 exámenes, unas 817 llamadas.
+CUPO GASTADO EN EXÁMENES NUEVOS: 118 llamadas (B2 2: 8; PAU 15: 4; C1 15: 9; B1 3: 8; PAU 16: 2; B2 3: 8; PAU 17:
+3; C1 16: 10; B1 4: 9; B2 4: 8; PAU 18: 3; C1 17: 10; B1 5: 8; B2 5: 8; PAU 19: 3; C1 18: 9;
+B1 6: 8). Faltan 112 exámenes, unas 809 llamadas.
 
 REPARTO EN SESIONES PARALELAS (30/11, lo pidió Adam: «terminar lo antes posible, si quieres más sesiones me lo
 pides»). Instrucciones para él: docs\loop-banco-40\sesiones\LEEME-para-Adam.txt. Receta común: como-revisar.txt.
@@ -42,6 +43,9 @@ TERCERA TANDA CERRADA (1/12, hacia las 2:45): cuatro exámenes nuevos. Loop para
 Siguientes: B1 6, B2 6, PAU 20, C1 19. Al llegar a la PAU 20 se cumple el hito de 20 de ese tipo: parar y avisar.
 ADAM VOLVIÓ A CASA (1/12) y pidió «súbelo a GitHub»: subidos el B1 5, el B2 5, la PAU 19 y el C1 18 a la rama
 loop/banco-40 (sin unir a master; los alumnos aún no ven lo nuevo). Ya no hace falta avisar por Telegram.
+CUARTA TANDA (1/12 por la tarde, Adam en casa: «sigue con otra tanda»). Orden: B1 6, B2 6, PAU 20, C1 19.
+B1 NÚMERO 6 (nuevo): TERMINADO el 1/12 y dentro de la app. Nota 9,9, 8 llamadas, 32 de 32 y 25 de 25 a ciegas,
+57 explicaciones, 4 audios. Retoques pequeños (ficha en revision/b1-6.txt). Commit local, sin subir.
 
 SEGUNDA TANDA (30/11 noche): Adam dijo «sigue generando exámenes» y después se fue de casa (avisar por Telegram
 al terminar cada examen, sin rutas ni códigos). Lo nuevo se guarda con commit local; no se sube a GitHub ni se une
@@ -107,7 +111,7 @@ SIGUIENTES PASOS DE ESTA SESIÓN (por orden)
    B1 4 TERMINADO el 30/11 a las 19:10 y dentro de la app (9 llamadas, nota 10, 32 de 32 y 25 de 25 a ciegas;
    ficha en revision/b1-4.txt). Lo siguiente, después alternar: B2 4, PAU 18, C1 17…
    Lanzar: cd C:\dev\examenes-lab; node src\generar.mjs <nivel> <n> --speaking --max-llamadas 11
-   (número siguiente: C1 19, PAU 20, B1 6, B2 6; la PAU va sin --speaking). Si falla la grabación de audios
+   (número siguiente: C1 19, PAU 20, B1 7, B2 6; la PAU va sin --speaking). Si falla la grabación de audios
    («edge-tts no devolvió audio»), repetir python scripts/audios.py: guarda los trozos ya grabados.. Después: ver-ciego, revisar, python scriptsudios.py,
    node scripts\exportar.mjs <nivel> <n>, añadir a EXIGIDOS en src\banco\explica.test.ts, npm test, auditoría
    (node scriptsuditar-banco.mjs y restaurar docs\loop-mejora-total\calidad-auditoria.txt), ficha y commit.
