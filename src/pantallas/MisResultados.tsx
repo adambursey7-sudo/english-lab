@@ -112,35 +112,6 @@ export function MisResultados({ perfil, onInicio, onEmpezar, onRevisar }: Props)
             ))}
 
             <section className="bloque">
-              <h2>Mis exámenes</h2>
-              <p className="silencio pequeno">Verde: perfecto. Amarillo: a medias. Rojo: mal o sin hacer. Cada cuadrito es una parte. Toca un examen para ver sus partes.</p>
-              {examenes.map((x) => (
-                <div key={x} className="examenes-tipo">
-                  {examenes.length > 1 && <h3>{NOMBRES_EXAMEN[x]}</h3>}
-                  {numerosDe(x).map((n) => {
-                    const est = estadoExamen(indice, x, n, misNotas);
-                    return (
-                      <details key={n} className={`examen-fila ${claseEstado(est.marca)}`}>
-                        <summary>
-                          <Punto />
-                          <span className="codigo">{codigoExamen(x, n)}</span>
-                          <span className="como">{textoGrupo(est.marca)}</span>
-                          <Tira estado={est} />
-                        </summary>
-                        {est.papeles.map((p) => (
-                          <div key={p.destreza} className="papel-detalle">
-                            {est.papeles.length > 1 && <p className={`papel-cabeza ${claseEstado(p.marca)}`}><Punto /><b>{nombreDestreza(x, p.destreza)}</b><span>{textoGrupo(p.marca)}</span></p>}
-                            <FilasParte papel={p} onEmpezar={onEmpezar} />
-                          </div>
-                        ))}
-                      </details>
-                    );
-                  })}
-                </div>
-              ))}
-            </section>
-
-            <section className="bloque">
               <h2>Para mejorar</h2>
               {pendientes.length === 0 ? (
                 <p className="silencio">Todas las partes que se corrigen solas van bien (70 % o más). ¡Sigue así!</p>
@@ -181,6 +152,49 @@ export function MisResultados({ perfil, onInicio, onEmpezar, onRevisar }: Props)
             </section>
 
             <MisPalabras />
+
+            <section className="bloque">
+              <h2>Mis exámenes</h2>
+              <p className="silencio pequeno">Verde: perfecto. Amarillo: a medias. Rojo: mal o sin hacer. Cada cuadrito es una parte. Toca un examen para ver sus partes.</p>
+              {examenes.map((x) => {
+                const fila = (n: number) => {
+                  const est = estadoExamen(indice, x, n, misNotas);
+                  return (
+                    <details key={n} className={`examen-fila ${claseEstado(est.marca)}`}>
+                      <summary>
+                        <Punto />
+                        <span className="codigo">{codigoExamen(x, n)}</span>
+                        <span className="como">{textoGrupo(est.marca)}</span>
+                        <Tira estado={est} />
+                      </summary>
+                      {est.papeles.map((pp) => (
+                        <div key={pp.destreza} className="papel-detalle">
+                          {est.papeles.length > 1 && <p className={`papel-cabeza ${claseEstado(pp.marca)}`}><Punto /><b>{nombreDestreza(x, pp.destreza)}</b><span>{textoGrupo(pp.marca)}</span></p>}
+                          <FilasParte papel={pp} onEmpezar={onEmpezar} />
+                        </div>
+                      ))}
+                    </details>
+                  );
+                };
+                // Los empezados a la vista; los que aún no ha tocado, plegados (si no, la lista se come la pantalla).
+                const numeros = numerosDe(x);
+                const empezados = numeros.filter((n) => estadoExamen(indice, x, n, misNotas).marca.hechas > 0);
+                const sinEmpezar = numeros.filter((n) => !empezados.includes(n));
+                return (
+                  <div key={x} className="examenes-tipo">
+                    {examenes.length > 1 && <h3>{NOMBRES_EXAMEN[x]}</h3>}
+                    {empezados.map(fila)}
+                    {sinEmpezar.length > 0 && (
+                      <details className="plegable sin-empezar">
+                        <summary>{empezados.length === 0 ? `Ver los ${sinEmpezar.length} exámenes` : `Sin empezar (${sinEmpezar.length === 1 ? '1 examen' : `${sinEmpezar.length} exámenes`})`}</summary>
+                        {sinEmpezar.map(fila)}
+                      </details>
+                    )}
+                  </div>
+                );
+              })}
+            </section>
+
 
             {fichas.length > 0 && (
               <section className="bloque">

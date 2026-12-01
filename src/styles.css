@@ -785,3 +785,7 @@ a.tarjeta { color: inherit; text-decoration: none; }
 .aviso-nota { font-size: 13px; }
 /* Pop-up con fallos: la tarjeta abajo y sin Kate pequeña; arriba se ve la viñeta grande de la corrección. */
 .kate-velo.con-fallos { justify-content: flex-end; padding-bottom: calc(16px + env(safe-area-inset-bottom, 0px)); }
+
+/* Mi progreso: los exámenes sin empezar, plegados debajo de los empezados. */
+.plegable.sin-empezar[open] { display: grid; gap: 6px; }
+.plegable.sin-empezar > summary { padding-block: 10px; }
