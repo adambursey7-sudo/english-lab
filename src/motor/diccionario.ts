@@ -104,9 +104,9 @@ export async function buscarPalabra(palabra: string, contexto: string): Promise<
       const d: { error?: string } = await r.json().catch(() => ({}));
       return { estado: 'ocupado', mensaje: d.error ?? 'El diccionario está ocupado, prueba en un momento.' };
     }
-    if (!r.ok) return { estado: 'error', mensaje: 'El diccionario no ha podido contestar ahora.' };
+    if (!r.ok) return { estado: 'error', mensaje: 'El diccionario no ha podido contestar ahora. Prueba otra vez en un rato.' };
     const d: { ficha?: FichaPalabra } = await r.json();
-    if (!d.ficha || typeof d.ficha.palabra !== 'string') return { estado: 'error', mensaje: 'El diccionario no ha podido contestar ahora.' };
+    if (!d.ficha || typeof d.ficha.palabra !== 'string') return { estado: 'error', mensaje: 'El diccionario no ha podido contestar ahora. Prueba otra vez en un rato.' };
     guardarPalabra({ palabra: limpia, contexto, ficha: d.ficha });
     return { estado: 'ok', ficha: d.ficha, desdeMovil: false };
   } catch {

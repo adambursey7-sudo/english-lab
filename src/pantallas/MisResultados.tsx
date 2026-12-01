@@ -82,7 +82,10 @@ export function MisResultados({ perfil, onInicio, onEmpezar, onRevisar }: Props)
             <p className="silencio">Cuando corrijas un ejercicio saldrá aquí con su nota, y verás en qué puedes mejorar. Las notas de Adam de tus speaking y writing también aparecerán aquí.</p>
             <button type="button" className="btn" onClick={onInicio}>Empezar a practicar</button>
           </div>
-        ) : (
+        ) : null}
+        {/* «Mis palabras» sale aunque no haya corregido nada: puede haber buscado palabras sin terminar un ejercicio. */}
+        {vacio && <MisPalabras />}
+        {vacio ? null : (
           <>
             {examenes.map((x) => (
               <section key={x} className="bloque">

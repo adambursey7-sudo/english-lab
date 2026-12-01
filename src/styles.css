@@ -706,7 +706,7 @@ a.tarjeta { color: inherit; text-decoration: none; }
 .tarjeta.intento-profe .mejor { grid-row: 1 / span 3; }
 
 /* Diccionario en contexto: botón flotante, panel y «Mis palabras». */
-.diccionario-boton { position: fixed; right: max(12px, env(safe-area-inset-right, 0px)); bottom: calc(92px + env(safe-area-inset-bottom, 0px)); z-index: 30; display: inline-flex; gap: 6px; align-items: center; padding: 10px 14px; border-radius: 999px; border: 1.5px solid var(--ink); background: var(--paper2); color: var(--ink); font-weight: 600; font-size: 14px; box-shadow: 0 3px 10px rgba(0,0,0,.25); }
+.diccionario-boton { position: fixed; right: max(12px, env(safe-area-inset-right, 0px)); bottom: calc(16px + env(safe-area-inset-bottom, 0px)); z-index: 30; display: inline-flex; gap: 6px; align-items: center; padding: 10px 14px; border-radius: 999px; border: 1.5px solid var(--ink); background: var(--paper2); color: var(--ink); font-weight: 600; font-size: 14px; box-shadow: 0 3px 10px rgba(0,0,0,.25); }
 .diccionario-boton.con-palabra { background: var(--marker); color: var(--marker-ink); }
 .diccionario-velo { position: fixed; inset: 0; z-index: 40; background: rgba(0,0,0,.45); display: flex; align-items: flex-end; justify-content: center; }
 .diccionario-panel { width: 100%; max-width: 680px; max-height: 82vh; overflow: auto; display: grid; gap: 12px; align-content: start; padding: 16px max(16px, env(safe-area-inset-left, 0px)) calc(20px + env(safe-area-inset-bottom, 0px)); background: var(--paper); border-radius: 16px 16px 0 0; border-top: 3px solid var(--tono-reading-use); }
@@ -756,3 +756,9 @@ a.tarjeta { color: inherit; text-decoration: none; }
 .estado-envio.enviando .icono-envio { animation: envio-late 1.2s ease-in-out infinite; }
 @keyframes envio-late { 50% { opacity: 0.45; } }
 @media (prefers-reduced-motion: reduce) { .estado-envio.enviando .icono-envio { animation: none; } }
+
+/* Repaso de noche: el diccionario del ejercicio va en el pie fijo, al lado de «Salir», sin tapar el texto. */
+.pie-fila { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; }
+.diccionario.en-pie { display: contents; }
+.diccionario-boton.en-pie { position: static; box-shadow: none; min-height: 40px; max-width: 62%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.palabra-guardada-aviso { padding: 8px 12px; border-radius: var(--radio); background: var(--ok-soft); color: var(--ok); font-size: 14px; font-weight: 600; }

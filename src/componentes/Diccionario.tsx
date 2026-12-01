@@ -16,10 +16,11 @@ function seleccionActual(): { palabra: string; contexto: string } | null {
 }
 
 /**
- * Botón flotante «Diccionario» (solo con cuenta y con servidor): si hay una palabra seleccionada, la busca con su frase;
- * si no, deja escribirla. El resultado sale en un panel sin salir de la app.
+ * Botón «Diccionario» (solo con cuenta y con servidor): si hay una palabra seleccionada, la busca con su frase;
+ * si no, deja escribirla. El resultado sale en un panel sin salir de la app. `enPie` = va dentro del pie fijo del
+ * ejercicio, al lado de «Salir», en vez de flotar encima del texto.
  */
-export function Diccionario() {
+export function Diccionario({ enPie = false }: { enPie?: boolean }) {
   const [sel, setSel] = useState<{ palabra: string; contexto: string } | null>(null);
   const [abierto, setAbierto] = useState(false);
   const activo = hayDiccionario();
@@ -33,11 +34,11 @@ export function Diccionario() {
 
   if (!activo) return null;
   return (
-    <div className="diccionario">
+    <div className={`diccionario${enPie ? ' en-pie' : ''}`}>
       {!abierto && (
         <button
           type="button"
-          className={`diccionario-boton${sel ? ' con-palabra' : ''}`}
+          className={`diccionario-boton${sel ? ' con-palabra' : ''}${enPie ? ' en-pie' : ''}`}
           // Al tocarlo, el móvil quita la selección antes del clic: se guarda la palabra en el panel, no se vuelve a leer.
           onPointerDown={(e) => e.preventDefault()}
           onClick={() => setAbierto(true)}
@@ -96,9 +97,14 @@ function PanelDiccionario({ inicial, onCerrar }: { inicial: { palabra: string; c
           <button type="submit" className="btn chico" disabled={buscando || limpiarPalabra(texto) === ''}>Buscar</button>
         </form>
         {contexto && <p className="diccionario-frase">En: «{contexto}»</p>}
-        {!inicial && !resultado && !buscando && <p className="silencio pequeno">Consejo: selecciona una palabra del texto y toca «Buscar»; así te la explico en su frase.</p>}
+        {!inicial && !resultado && !buscando && <p className="silencio pequeno">Consejo: mantén el dedo sobre una palabra del texto para seleccionarla y toca «Buscar». Así te la explico en su frase y se guarda en «Mis palabras».</p>}
         {buscando && <p className="silencio" role="status">Buscando…</p>}
-        {resultado?.estado === 'ok' && <FichaDiccionario ficha={resultado.ficha} />}
+        {resultado?.estado === 'ok' && (
+          <>
+            <FichaDiccionario ficha={resultado.ficha} />
+            <p className="palabra-guardada-aviso" role="status">✓ Guardada en «Mis palabras», con su frase. Las tienes en Mi progreso.</p>
+          </>
+        )}
         {resultado && resultado.estado !== 'ok' && <p className="diccionario-aviso" role="alert">{resultado.mensaje}</p>}
       </div>
     </div>

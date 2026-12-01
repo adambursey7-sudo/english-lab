@@ -11,7 +11,18 @@ export function MisPalabras() {
   const clave = (p: PalabraGuardada) => `${p.palabra.toLowerCase()}|${p.contexto}`;
   const refrescar = () => setLista(leerPalabras().reverse());
 
-  if (lista.length === 0) return null;
+  if (lista.length === 0) {
+    if (!hayDiccionario()) return null;
+    return (
+      <section className="bloque">
+        <h2>Mis palabras</h2>
+        <div className="hoja vacio">
+          <p>Aún no tienes palabras guardadas.</p>
+          <p className="silencio pequeno">En cualquier ejercicio, mantén el dedo sobre una palabra que no conozcas y toca «Buscar» abajo. Te la explico en su frase y se queda aquí para repasarla.</p>
+        </div>
+      </section>
+    );
+  }
 
   const buscar = async (p: PalabraGuardada) => {
     setBuscando(clave(p));

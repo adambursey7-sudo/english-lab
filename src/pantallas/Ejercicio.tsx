@@ -229,10 +229,12 @@ export function PantallaEjercicio({ ejercicio, posicion, respuestas, onCambia, o
           <button className="btn" onClick={terminar}>
             {ultimo ? (seCorrige ? 'Corregir' : 'Terminar') : 'Siguiente parte'} · {contestados}/{porContestar} {porContestar === 1 ? 'hecha' : 'hechas'}
           </button>
-          <button className="btn enlace" onClick={() => (contestados === 0 && sinEnviar.length === 0 ? onSalir() : setConfirmarSalida(true))}>Salir del ejercicio</button>
+          <div className="pie-fila">
+            <button className="btn enlace" onClick={() => (contestados === 0 && sinEnviar.length === 0 ? onSalir() : setConfirmarSalida(true))}>Salir del ejercicio</button>
+            <Diccionario enPie />
+          </div>
         </div>
       </main>
-      <Diccionario />
     </div>
   );
 }
