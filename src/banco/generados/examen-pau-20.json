@@ -1,0 +1,522 @@
+[
+ {
+  "destreza": "prueba",
+  "parte": 1,
+  "titulo": "A girl who wants to fly",
+  "texto": "Anika Kaplan is sixteen, and she has wanted to fly since she was seven. Every Saturday she takes two buses to a small airfield outside her town, where she learns the basics of flying in a club for young people. Last month she had her first lesson in a real light plane.\n\nGirls like Anika are still unusual in aviation. According to a recent survey of European airlines, only six per cent of pilots are women. The number has grown slowly from three per cent twenty years ago, but many girls still never think of flying as a job. Anika's club has forty members, and fourteen of them are girls. Last year there were only six.\n\nPablo Fenwick, who has been a pilot for twenty-two years, runs the club. 'Many girls tell me they like the idea, but they do not know anyone who does the job,' he says. 'When they see a woman in the pilot's seat, something changes.' The course is not cheap, so the club gives free places to four students every year.\n\nMoney is a big problem. A full training course for an airline pilot can cost more than 80,000 euros, and most families cannot pay that. Anika works at weekends in her uncle's bakery to save for her lessons. 'I have already saved 900 euros,' she says. 'It is not much, but it is a start.'\n\nFarida Pillai, a careers adviser at Anika's school, thinks schools should do more. 'We invite doctors and engineers to talk to students, but we hardly ever invite a pilot,' she explains. 'If students never hear about a job, they cannot dream about it.' Next spring the school will organise its first visit to an airport.\n\nAnika knows the road will be long. She must pass difficult medical tests and study maths and physics hard. Still, she is not worried. 'Some people say it is a man's job,' she says. 'I just look at the sky and think they are wrong.'",
+  "items": [
+   {
+    "n": 1,
+    "tipo": "verdaderoFalso",
+    "afirmacion": "a) Anika has been having lessons in a real plane for several years.",
+    "correcta": false,
+    "pruebas": [
+     "her first lesson in a real light plane",
+     "Last month she had her first lesson in a real light plane.",
+     "Last month she had her first lesson in a real light plane",
+     "she had her first lesson in a real light plane",
+     "Last month she had her first lesson",
+     "she had her first lesson in a real light plane."
+    ],
+    "explica": {
+     "error": {
+      "en": "You may think she has flown for years because she 'has wanted to fly since she was seven', but that is only a wish.",
+      "es": "Puedes pensar que lleva años volando porque 'has wanted to fly since she was seven', pero eso es solo un deseo."
+     },
+     "regla": {
+      "en": "Look at time words: 'Last month' and 'first' show when something started.",
+      "es": "Fíjate en las palabras de tiempo: 'Last month' y 'first' indican cuándo empezó algo."
+     },
+     "correcto": {
+      "en": "False: 'Last month she had her first lesson in a real light plane', so it is very recent.",
+      "es": "Falso: 'Last month she had her first lesson in a real light plane', así que es muy reciente."
+     }
+    },
+    "pregunta": "1. Say whether the following sentences are TRUE or FALSE according to the text. COPY the evidence from the text. No marks will be given without the evidence. (1.5 points)",
+    "explicacion": "Look at time words: 'Last month' and 'first' show when something started. False: 'Last month she had her first lesson in a real light plane', so it is very recent."
+   },
+   {
+    "n": 2,
+    "tipo": "verdaderoFalso",
+    "afirmacion": "b) There are more women pilots now than there were two decades ago.",
+    "correcta": true,
+    "pruebas": [
+     "The number has grown slowly",
+     "The number has grown slowly from three per cent twenty years ago, but many girls still never think of flying as a job.",
+     "The number has grown slowly from three per cent twenty years ago",
+     "The number has grown slowly from three per cent twenty years ago,",
+     "The number has grown slowly from three per cent",
+     "has grown slowly from three per cent twenty years ago",
+     "The number has grown slowly from three per cent twenty years ago, but many girls still never think of flying as a job"
+    ],
+    "explica": {
+     "error": {
+      "en": "You may say false because 'many girls still never think of flying as a job', but the number is small and still higher than before.",
+      "es": "Puedes decir falso porque 'many girls still never think of flying as a job', pero la cifra es pequeña y aun así mayor que antes."
+     },
+     "regla": {
+      "en": "A number can be small and still grow: look for 'has grown' and the dates.",
+      "es": "Una cifra puede ser pequeña y aun así crecer: busca 'has grown' y las fechas."
+     },
+     "correcto": {
+      "en": "True: 'The number has grown slowly from three per cent twenty years ago', and now it is six per cent.",
+      "es": "Verdadero: 'The number has grown slowly from three per cent twenty years ago', y ahora es el seis por ciento."
+     }
+    },
+    "explicacion": "A number can be small and still grow: look for 'has grown' and the dates. True: 'The number has grown slowly from three per cent twenty years ago', and now it is six per cent."
+   },
+   {
+    "n": 3,
+    "tipo": "verdaderoFalso",
+    "afirmacion": "c) Anika's family pays for all of her flying lessons.",
+    "correcta": false,
+    "pruebas": [
+     "works at weekends in her uncle's bakery",
+     "Anika works at weekends in her uncle's bakery to save for her lessons.",
+     "Anika works at weekends in her uncle's bakery to save for her lessons",
+     "Anika works at weekends in her uncle's bakery",
+     "works at weekends in her uncle's bakery to save for her lessons",
+     "works at weekends in her uncle's bakery to save for her lessons.",
+     "to save for her lessons"
+    ],
+    "explica": {
+     "error": {
+      "en": "You may think her family pays because the text says 'most families cannot pay that', but Anika herself saves money.",
+      "es": "Puedes pensar que paga su familia porque el texto dice 'most families cannot pay that', pero es Anika quien ahorra."
+     },
+     "regla": {
+      "en": "When someone works 'to save for' something, that person is paying for it.",
+      "es": "Cuando alguien trabaja 'to save for' algo, esa persona es quien lo paga."
+     },
+     "correcto": {
+      "en": "False: 'Anika works at weekends in her uncle's bakery to save for her lessons.'",
+      "es": "Falso: 'Anika works at weekends in her uncle's bakery to save for her lessons.'"
+     }
+    },
+    "explicacion": "When someone works 'to save for' something, that person is paying for it. False: 'Anika works at weekends in her uncle's bakery to save for her lessons.'"
+   },
+   {
+    "n": 4,
+    "tipo": "palabra",
+    "pregunta": "2. ANSWER the questions below. COPY no more than 10 words and/or a number from the text to answer each question. (1.5 points)\na) How many members of Anika's club are girls?",
+    "correctas": [
+     "fourteen",
+     "fourteen of them",
+     "fourteen of them are girls",
+     "14",
+     "fourteen girls",
+     "fourteen are girls",
+     "fourteen of them are girls."
+    ],
+    "maxPalabras": 10,
+    "explica": {
+     "error": {
+      "en": "Students often write 'forty', because 'Anika's club has forty members' is in the same sentence.",
+      "es": "Muchos escriben 'forty', porque 'Anika's club has forty members' está en la misma frase."
+     },
+     "regla": {
+      "en": "Check which number goes with the word in the question: here, 'girls'.",
+      "es": "Mira qué número va con la palabra de la pregunta: aquí, 'girls'."
+     },
+     "correcto": {
+      "en": "The answer is 'fourteen of them are girls', so the number is fourteen.",
+      "es": "La respuesta es 'fourteen of them are girls', así que el número es catorce."
+     }
+    },
+    "explicacion": "Check which number goes with the word in the question: here, 'girls'. The answer is 'fourteen of them are girls', so the number is fourteen."
+   },
+   {
+    "n": 5,
+    "tipo": "palabra",
+    "pregunta": "b) How many students receive a free place at the club every year?",
+    "correctas": [
+     "four",
+     "four students",
+     "four students every year",
+     "4",
+     "to four students every year",
+     "free places to four students every year",
+     "the club gives free places to four students every year",
+     "four students every year."
+    ],
+    "maxPalabras": 10,
+    "explica": {
+     "error": {
+      "en": "Students may write 'twenty-two', but that is how many years Pablo has been a pilot.",
+      "es": "Algunos escriben 'twenty-two', pero esos son los años que Pablo lleva como piloto."
+     },
+     "regla": {
+      "en": "Find the words 'free places' in the text and read the number next to them.",
+      "es": "Busca las palabras 'free places' en el texto y lee el número que va junto a ellas."
+     },
+     "correcto": {
+      "en": "The text says 'the club gives free places to four students every year', so the answer is four.",
+      "es": "El texto dice 'the club gives free places to four students every year', así que la respuesta es cuatro."
+     }
+    },
+    "explicacion": "Find the words 'free places' in the text and read the number next to them. The text says 'the club gives free places to four students every year', so the answer is four."
+   },
+   {
+    "n": 6,
+    "tipo": "palabra",
+    "pregunta": "c) What will the school organise next spring?",
+    "correctas": [
+     "its first visit to an airport",
+     "first visit to an airport",
+     "organise its first visit to an airport",
+     "the school will organise its first visit to an airport",
+     "a visit to an airport",
+     "visit to an airport",
+     "its first visit to an airport.",
+     "will organise its first visit to an airport"
+    ],
+    "maxPalabras": 10,
+    "explica": {
+     "error": {
+      "en": "Students may write 'invite a pilot', but that is what the school hardly ever does now, not its plan for spring.",
+      "es": "Algunos escriben 'invite a pilot', pero eso es lo que el colegio casi nunca hace ahora, no su plan para la primavera."
+     },
+     "regla": {
+      "en": "Look for the time words in the question: 'Next spring' and 'will' point to a future plan.",
+      "es": "Busca las palabras de tiempo de la pregunta: 'Next spring' y 'will' señalan un plan de futuro."
+     },
+     "correcto": {
+      "en": "The text says 'Next spring the school will organise its first visit to an airport'.",
+      "es": "El texto dice 'Next spring the school will organise its first visit to an airport'."
+     }
+    },
+    "explicacion": "Look for the time words in the question: 'Next spring' and 'will' point to a future plan. The text says 'Next spring the school will organise its first visit to an airport'."
+   },
+   {
+    "n": 7,
+    "tipo": "palabra",
+    "pregunta": "3. FIND a word or expression in the text that means… (1 point)\nd) a small area of land where light planes take off and land (paragraph 1)",
+    "correctas": [
+     "airfield",
+     "a small airfield",
+     "small airfield",
+     "an airfield"
+    ],
+    "explica": {
+     "error": {
+      "en": "Students may write 'club', but a club is a group of people, not a place where planes land.",
+      "es": "Algunos escriben 'club', pero un club es un grupo de personas, no un lugar donde aterrizan los aviones."
+     },
+     "regla": {
+      "en": "Match the definition to the noun that names a place: Anika goes 'to a small airfield outside her town'.",
+      "es": "Relaciona la definición con el sustantivo que nombra un lugar: Anika va 'to a small airfield outside her town'."
+     },
+     "correcto": {
+      "en": "'Airfield' is right: Anika takes two buses 'to a small airfield outside her town'.",
+      "es": "'Airfield' es correcto: Anika coge dos autobuses 'to a small airfield outside her town'."
+     }
+    },
+    "explicacion": "Match the definition to the noun that names a place: Anika goes 'to a small airfield outside her town'. 'Airfield' is right: Anika takes two buses 'to a small airfield outside her town'."
+   },
+   {
+    "n": 8,
+    "tipo": "palabra",
+    "pregunta": "e) a set of questions asked to many people to find out their opinions (paragraph 2)",
+    "correctas": [
+     "survey",
+     "a recent survey",
+     "recent survey",
+     "a survey"
+    ],
+    "explica": {
+     "error": {
+      "en": "Students may write 'airlines', but the airlines are the companies that were asked, not the set of questions.",
+      "es": "Algunos escriben 'airlines', pero las aerolíneas son las empresas a las que se pregunta, no el conjunto de preguntas."
+     },
+     "regla": {
+      "en": "After 'According to a recent...' look for the noun that names the study that gives the facts.",
+      "es": "Después de 'According to a recent...' busca el sustantivo que nombra el estudio que da los datos."
+     },
+     "correcto": {
+      "en": "'Survey' is right: 'According to a recent survey of European airlines, only six per cent of pilots are women'.",
+      "es": "'Survey' es correcto: 'According to a recent survey of European airlines, only six per cent of pilots are women'."
+     }
+    },
+    "explicacion": "After 'According to a recent...' look for the noun that names the study that gives the facts. 'Survey' is right: 'According to a recent survey of European airlines, only six per cent of pilots are women'."
+   },
+   {
+    "n": 9,
+    "tipo": "palabra",
+    "pregunta": "f) almost never (paragraph 5)",
+    "correctas": [
+     "hardly ever"
+    ],
+    "explica": {
+     "error": {
+      "en": "Students may write 'never' because it appears in the same paragraph, but the definition says 'almost never', and 'never' means not at any time.",
+      "es": "Algunos escriben 'never' porque aparece en el mismo párrafo, pero la definición dice 'almost never', y 'never' significa en ningún momento."
+     },
+     "regla": {
+      "en": "'Hardly ever' is a two-word expression that means 'almost never'; copy both words.",
+      "es": "'Hardly ever' es una expresión de dos palabras que significa 'casi nunca'; copia las dos."
+     },
+     "correcto": {
+      "en": "'Hardly ever' is right: 'we hardly ever invite a pilot' means the school almost never does it.",
+      "es": "'Hardly ever' es correcto: 'we hardly ever invite a pilot' significa que el colegio casi nunca lo hace."
+     }
+    },
+    "explicacion": "'Hardly ever' is a two-word expression that means 'almost never'; copy both words. 'Hardly ever' is right: 'we hardly ever invite a pilot' means the school almost never does it."
+   },
+   {
+    "n": 10,
+    "tipo": "palabra",
+    "pregunta": "g) feeling anxious that something bad may happen (paragraph 6)",
+    "correctas": [
+     "worried"
+    ],
+    "explica": {
+     "error": {
+      "en": "Students may write 'difficult', because it is near the medical tests, but it describes the tests and not a feeling.",
+      "es": "Algunos escriben 'difficult', porque está junto a las pruebas médicas, pero describe las pruebas y no un sentimiento."
+     },
+     "regla": {
+      "en": "The definition names a feeling, so look for an adjective that tells how a person feels.",
+      "es": "La definición nombra un sentimiento, así que busca un adjetivo que diga cómo se siente una persona."
+     },
+     "correcto": {
+      "en": "'Worried' is right: 'Still, she is not worried' shows how Anika feels about the long road.",
+      "es": "'Worried' es correcto: 'Still, she is not worried' muestra cómo se siente Anika ante el largo camino."
+     }
+    },
+    "explicacion": "The definition names a feeling, so look for an adjective that tells how a person feels. 'Worried' is right: 'Still, she is not worried' shows how Anika feels about the long road."
+   }
+  ],
+  "examen": "pau",
+  "nombreParte": "Comprensión del texto",
+  "minutos": 25,
+  "examenNumero": 20,
+  "id": "g-pau-prueba-1-x20",
+  "instrucciones": "Read the text and answer questions 1, 2 and 3. In question 1, copy the exact words from the text as evidence; in question 2, copy no more than 10 words; in question 3, find the word in the text that matches each definition."
+ },
+ {
+  "destreza": "prueba",
+  "parte": 4,
+  "titulo": "Talking about a flying club",
+  "texto": "Your friend: Hi! I heard you went to the flying club on Saturday. How was it?\nYou: {{1}}\nYour friend: I'm glad you enjoyed it. What exactly did you do there?\nYou: {{2}}\nYour friend: That sounds exciting! I know nothing about planes. Who teaches you?\nYou: {{3}}\nYour friend: He must be very good. I would like to try it one day.\nYou: Why not? {{4}}?\nYour friend: Yes, I would love to, but I have football on Saturday morning.\nYou: {{5}}\nYour friend: Sunday is perfect for me!\nYou: Great. {{6}}?\nYour friend: At two o'clock, outside the bus station. I can't wait!",
+  "items": [
+   {
+    "n": 1,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 1",
+    "minPalabras": 2,
+    "maxPalabras": 25,
+    "modelo": "It was great, I really enjoyed it  /  It was fantastic, the best day of my week",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   },
+   {
+    "n": 2,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 2",
+    "minPalabras": 2,
+    "maxPalabras": 25,
+    "modelo": "I learned how a small plane works and I sat in one  /  We studied maps and then I sat in a real plane",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   },
+   {
+    "n": 3,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 3",
+    "minPalabras": 2,
+    "maxPalabras": 25,
+    "modelo": "A pilot called Pablo teaches us  /  Our teacher is a very friendly pilot",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   },
+   {
+    "n": 4,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 4 (acaba en «?»: tiene que ser una pregunta)",
+    "minPalabras": 2,
+    "maxPalabras": 25,
+    "modelo": "do you want to come with me next Saturday  /  would you like to join me next Saturday",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   },
+   {
+    "n": 5,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 5",
+    "minPalabras": 2,
+    "maxPalabras": 25,
+    "modelo": "No problem, we can go on Sunday instead  /  Don't worry, the club is also open on Sunday",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   },
+   {
+    "n": 6,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 6 (acaba en «?»: tiene que ser una pregunta)",
+    "minPalabras": 2,
+    "maxPalabras": 25,
+    "modelo": "what time shall we meet  /  where do you want to meet",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   }
+  ],
+  "examen": "pau",
+  "nombreParte": "Complete a conversation",
+  "minutos": 10,
+  "examenNumero": 20,
+  "id": "g-pau-prueba-4-x20",
+  "instrucciones": "4. READ this conversation and COMPLETE your part. Write the numbers (1-6) and complete each sentence on your exam paper. (1.5 points) If a gap ends with a question mark, you must write a question."
+ },
+ {
+  "destreza": "prueba",
+  "parte": 5,
+  "elegir": 3,
+  "items": [
+   {
+    "n": 1,
+    "tipo": "redaccion",
+    "tipoTexto": "situation",
+    "enunciado": "a) Your cousin Paula says girls should not become pilots because it is a man's job. Give your opinion.",
+    "minPalabras": 10,
+    "maxPalabras": 25,
+    "modelo": "I disagree with you. Girls can be excellent pilots if they study hard, and today many women fly for big airlines.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   },
+   {
+    "n": 2,
+    "tipo": "redaccion",
+    "tipoTexto": "situation",
+    "enunciado": "b) You promised to go to an airport open day with a friend, but you forgot and stayed at home. Apologise.",
+    "minPalabras": 10,
+    "maxPalabras": 25,
+    "modelo": "I am really sorry I forgot about the open day. I stayed at home by mistake. Can we go together next time, please?",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   },
+   {
+    "n": 3,
+    "tipo": "redaccion",
+    "tipoTexto": "situation",
+    "enunciado": "c) A classmate asks you to lend him your savings so he can pay for flying lessons. Refuse politely.",
+    "minPalabras": 10,
+    "maxPalabras": 25,
+    "modelo": "Thanks for asking, but I am sorry, I cannot lend you my money because I need it for my own plans.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   },
+   {
+    "n": 4,
+    "tipo": "redaccion",
+    "tipoTexto": "situation",
+    "enunciado": "d) Your younger brother is afraid of flying but wants to be a pilot. Advise him.",
+    "minPalabras": 10,
+    "maxPalabras": 25,
+    "modelo": "You should talk to a pilot and try a short flight with an instructor. Fear often gets smaller when you know more.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   },
+   {
+    "n": 5,
+    "tipo": "redaccion",
+    "tipoTexto": "situation",
+    "enunciado": "e) You are at a flying club and you want to know the price of a first lesson. Ask for information.",
+    "minPalabras": 10,
+    "maxPalabras": 25,
+    "modelo": "Excuse me, how much does a first lesson cost? Also, do I need to bring anything with me?",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   }
+  ],
+  "examen": "pau",
+  "nombreParte": "Comment on a situation",
+  "minutos": 10,
+  "examenNumero": 20,
+  "id": "g-pau-prueba-5-x20",
+  "instrucciones": "5. Choose ONLY 3 of the following situations and WRITE what you would say in each one to show that you understand the context of the situation. Write between 10 and 25 words. (1.5 points) Only the first three you answer will be marked."
+ },
+ {
+  "destreza": "prueba",
+  "parte": 6,
+  "elegir": 1,
+  "items": [
+   {
+    "n": 1,
+    "tipo": "redaccion",
+    "tipoTexto": "composition",
+    "enunciado": "a) Write a composition (140–180 words): Why are there so few women pilots, and what can schools do to change this? Give your opinion and reasons.",
+    "minPalabras": 140,
+    "maxPalabras": 180,
+    "modelo": "Nowadays only a small number of pilots are women, and I think there are two main reasons for this.\n\nFirst, many girls never see a woman in the cockpit. If a job is always shown with men, young people may believe it is not for them. Second, training is very expensive, and families often prefer to spend money on other things.\n\nHowever, I believe schools can help a lot. They could invite women pilots to talk to the students and organise visits to airports. In this way, girls would learn that the job is possible and interesting. Companies could also pay for some students' lessons, as a few clubs already do.\n\nOn the other hand, some people say that most girls simply prefer other careers. This may be true for some of them, but a choice is only free when you know all the options.\n\nIn conclusion, I think the number of women pilots will grow if schools and companies give girls more information and more help. Everybody should have the chance to follow their dream.",
+    "criterios": [
+     "Presentación: párrafos claros, puntuación correcta.",
+     "Organización: estructura del tipo de texto (email; for & against; opinion essay), registro adecuado, ideas enlazadas con conectores.",
+     "Contenido: me ciño al tema, ideas suficientes y variadas, sin repeticiones.",
+     "Corrección gramatical: frases bien construidas, variedad de estructuras, sin traducir del español.",
+     "Vocabulario: rico y no copiado del texto; menos de 4 faltas de ortografía (más de 3 restan)."
+    ]
+   },
+   {
+    "n": 2,
+    "tipo": "redaccion",
+    "tipoTexto": "email",
+    "enunciado": "b) Write an email (140–180 words) to a friend. Tell your friend that you want to become a pilot, explain why, and ask for advice about how to start.",
+    "minPalabras": 140,
+    "maxPalabras": 180,
+    "modelo": "Hi,\n\nThanks for your message. You asked me about my plans after school, and I have some big news: I want to become a pilot!\n\nI have loved planes since I was a child. Last summer my aunt took me to an air show, and I could not stop looking at the sky. Since then I have read many books about flying and I have watched lots of videos about it. At the moment I am studying hard, because I know that maths and physics are very important for the job.\n\nThe problem is that I do not know how to start. Training costs a lot of money, and nobody in my family has worked in aviation. Do you know a club or a course for young people near your town? Also, do you think I should look for a part-time job to save some money?\n\nI would really like your opinion, because you always give good advice. Please write back soon and tell me what you think.\n\nBest wishes,",
+    "criterios": [
+     "Presentación: párrafos claros, puntuación correcta.",
+     "Organización: estructura del tipo de texto (email; for & against; opinion essay), registro adecuado, ideas enlazadas con conectores.",
+     "Contenido: me ciño al tema, ideas suficientes y variadas, sin repeticiones.",
+     "Corrección gramatical: frases bien construidas, variedad de estructuras, sin traducir del español.",
+     "Vocabulario: rico y no copiado del texto; menos de 4 faltas de ortografía (más de 3 restan)."
+    ]
+   }
+  ],
+  "examen": "pau",
+  "nombreParte": "Composition",
+  "minutos": 30,
+  "examenNumero": 20,
+  "id": "g-pau-prueba-6-x20",
+  "instrucciones": "6. Choose ONE of the following topics and WRITE a composition of about 140-180 words. If you choose the email, DO NOT SIGN it. (3 points)"
+ }
+]
