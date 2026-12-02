@@ -4,7 +4,7 @@ Plan: docs\loop-banco-40.txt
 AVANCE DE EXÁMENES (meta: 40 de cada tipo)
 Tipo   Hechos   Revisados uno a uno   Faltan
 C1       21            7                19
-B2        8            8                32
+B2        9            9                31
 B1        9            7                31
 PAU      22            8                18
 
@@ -12,7 +12,7 @@ CUPO GASTADO EN EXÁMENES NUEVOS: 140 llamadas (B2 2: 8; PAU 15: 4; C1 15: 9; B1
 3; C1 16: 10; B1 4: 9; B2 4: 8; PAU 18: 3; C1 17: 10; B1 5: 8; B2 5: 8; PAU 19: 3; C1 18: 9;
 B1 6: 8; B2 6: 8; PAU 20: 3; C1 19: 10; B1 7 parado en la primera llamada: 1). Faltan 109 exámenes, unas 788 llamadas.
 SEXTA TANDA: B1 8: 10; B2 8: 8; PAU 22: 2; C1 21: 10 (30 llamadas). Faltan 101 exámenes.
-SÉPTIMA TANDA: B1 9: 8. Faltan 100 exámenes.
+SÉPTIMA TANDA: B1 9: 8; B2 9: 9. Faltan 99 exámenes.
 
 REPARTO EN SESIONES PARALELAS (30/11, lo pidió Adam: «terminar lo antes posible, si quieres más sesiones me lo
 pides»). Instrucciones para él: docs\loop-banco-40\sesiones\LEEME-para-Adam.txt. Receta común: como-revisar.txt.
@@ -88,6 +88,11 @@ la rama loop/repaso-noche está en origin (sin unir a master). Orden: B1 9, B2 9
 B1 NÚMERO 9 (nuevo): TERMINADO el 2/12 (app a69d38b, generador 02c5ee0). Nota 9,9, 8 llamadas, 57/57 a ciegas.
 Opciones del Listening 2 que no se oían (audio regrabado; Imani → Megan), un hueco con dos respuestas, una opción
 que casi valía, formas válidas que faltaban y correo modelo sin firma (ficha en revision/b1-9.txt).
+B2 NÚMERO 9 (nuevo): TERMINADO el 2/12 (app 7d19744, generador c1d9eed). Nota 9,9, 9 llamadas, 82/82 a ciegas.
+Letras sobrantes del Listening 3 que no se nombraban (audio regrabado), opciones malas del Listening 1 y 4 que no se
+oían (cambiadas sin tocar audio), un hueco con tres respuestas, transformaciones con formas que faltaban, un
+enunciado que no cuadraba y dos preguntas del Speaking casi iguales (ficha en revision/b2-9.txt).
+PAU 23 ya generado (nota 10, 2 llamadas) y pasado a la app, sin revisar ni commit.
 
 PETICIONES NUEVAS DE ADAM (1/12 por la noche). Pidió seguir en otra sesión; el prompt está en
 sesiones/seguir-otra-sesion.txt. Orden:
