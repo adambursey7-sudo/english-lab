@@ -4,7 +4,7 @@ Plan: docs\loop-banco-40.txt
 AVANCE DE EXÁMENES (meta: 40 de cada tipo)
 Tipo   Hechos   Revisados uno a uno   Faltan
 C1       20            6                20
-B2        7            7                33
+B2        8            8                32
 B1        8            6                32
 PAU      21            7                19
 
@@ -69,6 +69,10 @@ C1 21. Revisor a ciegas aparte (subagente). Prompt de Adam: docs\loop-banco-40\p
 B1 NÚMERO 8 (nuevo): TERMINADO el 2/12 (app 97a8883, generador 2cd55a3). Nota 9,9, 10 llamadas, 57/57 a ciegas.
 Opciones del Listening 2 que no se oían (audio regrabado), dos historias que chocaban, más respuestas válidas,
 un nombre y una pregunta del Speaking (ficha en revision/b1-8.txt).
+B2 NÚMERO 8 (nuevo): TERMINADO el 2/12 (app 26f8abf, generador 676843e). Nota 9,7, 8 llamadas, 82/82 a ciegas.
+Un hueco con varias respuestas, formas válidas que faltaban, nombres repetidos y dos opciones del Listening 4
+que no se oían (audio regrabado). Ficha en revision/b2-8.txt.
+PAU 22 generada (nota 8,7, 2 llamadas), en revisión. C1 21 generándose.
 
 PETICIONES NUEVAS DE ADAM (1/12 por la noche). Pidió seguir en otra sesión; el prompt está en
 sesiones/seguir-otra-sesion.txt. Orden:
