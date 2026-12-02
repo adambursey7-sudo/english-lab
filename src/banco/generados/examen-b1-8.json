@@ -1,0 +1,2572 @@
+[
+ {
+  "destreza": "reading-use",
+  "parte": 1,
+  "titulo": "Short messages",
+  "instrucciones": "Read the five short texts. For each one, choose the correct answer: A, B or C.",
+  "secciones": [
+   {
+    "letra": "A",
+    "titulo": "Notice at the entrance",
+    "texto": "SPRING FAIR – THIS SATURDAY! The centre opens its doors at 9 a.m. The first 200 visitors will get a free bag, and children can paint pictures in the Fun Room until noon. Please note: the main road will be closed all weekend, so drivers should use the car park behind the library."
+   },
+   {
+    "letra": "B",
+    "titulo": "Text message",
+    "texto": "Hi Anton, I'm outside the new centre, but the queue at the cinema is huge! I'll buy tickets for the later film, the one at eight. Can you meet me at the food court at seven? I'm really hungry and I'd like to try the noodle bar. Paulo"
+   },
+   {
+    "letra": "C",
+    "titulo": "Shop window notice",
+    "texto": "WEEKEND HELPERS WANTED. Our bookshop on the first floor needs two part-time workers for Saturdays and Sundays. You should enjoy reading and be friendly with customers. No experience is necessary. If you are interested, send me a short email before Friday, and I will phone you. Kelvin Abara, Manager"
+   },
+   {
+    "letra": "D",
+    "titulo": "Email",
+    "texto": "Dear Mr Fofana, I bought a green jacket from your shop in the new centre on Tuesday. When I got home, I saw a small hole in one sleeve. I still have the receipt. Could I change it for a different one, or must I bring it back first? Yours sincerely, Agnes Pappas"
+   },
+   {
+    "letra": "E",
+    "titulo": "Sign in the main hall",
+    "texto": "FREE WI-FI. All visitors can use the internet for thirty minutes. After that, you need to spend at least ten euros in any shop and show your receipt at the information desk. Then you will get a code for two more hours. Wi-Fi does not work inside the cinema."
+   }
+  ],
+  "items": [
+   {
+    "n": 1,
+    "tipo": "opciones",
+    "pregunta": "Text A: What should drivers do on Saturday?",
+    "opciones": [
+     "Leave their cars on the main road",
+     "Park in the car park behind the library",
+     "Visit the centre after Sunday"
+    ],
+    "correcta": 1,
+    "explica": {
+     "regla": {
+      "en": "Notices tell people what to do with words like 'should' or 'please note'. Find that sentence.",
+      "es": "Los avisos dicen qué hacer con palabras como 'should' o 'please note'. Busca esa frase."
+     },
+     "correcto": {
+      "en": "The notice says drivers 'should use the car park behind the library', so they must park there.",
+      "es": "El aviso dice que los conductores 'should use the car park behind the library', así que deben aparcar allí."
+     },
+     "porOpcion": [
+      {
+       "en": "The main road 'will be closed all weekend', so cars cannot stay there.",
+       "es": "La carretera principal 'will be closed all weekend', así que no se puede dejar el coche allí."
+      },
+      null,
+      {
+       "en": "The centre opens on Saturday and the notice never asks people to wait until after Sunday.",
+       "es": "El centro abre el sábado y el aviso nunca pide esperar hasta después del domingo."
+      }
+     ]
+    },
+    "explicacion": "Notices tell people what to do with words like 'should' or 'please note'. Find that sentence. The notice says drivers 'should use the car park behind the library', so they must park there."
+   },
+   {
+    "n": 2,
+    "tipo": "opciones",
+    "pregunta": "Text B: What does Paulo want Anton to do?",
+    "opciones": [
+     "Wait for him in the cinema queue",
+     "Buy the tickets for the eight o'clock film",
+     "Meet him to eat before the film"
+    ],
+    "correcta": 2,
+    "explica": {
+     "regla": {
+      "en": "In messages, a question like 'Can you…?' shows what the writer asks the other person to do.",
+      "es": "En los mensajes, una pregunta como 'Can you…?' muestra lo que el autor le pide a la otra persona."
+     },
+     "correcto": {
+      "en": "Paulo asks 'Can you meet me at the food court at seven?' because he is hungry, and the film is at eight.",
+      "es": "Paulo pregunta 'Can you meet me at the food court at seven?' porque tiene hambre, y la película es a las ocho."
+     },
+     "porOpcion": [
+      {
+       "en": "Paulo says the queue is 'huge' but never asks Anton to stand in it.",
+       "es": "Paulo dice que la cola es 'huge' pero no le pide a Anton que haga cola."
+      },
+      {
+       "en": "Paulo says 'I'll buy tickets', so he will do that himself.",
+       "es": "Paulo dice 'I'll buy tickets', así que lo hará él mismo."
+      },
+      null
+     ]
+    },
+    "explicacion": "In messages, a question like 'Can you…?' shows what the writer asks the other person to do. Paulo asks 'Can you meet me at the food court at seven?' because he is hungry, and the film is at eight."
+   },
+   {
+    "n": 3,
+    "tipo": "opciones",
+    "pregunta": "Text C: What is the notice for?",
+    "opciones": [
+     "To find people to work at weekends",
+     "To tell readers about a book sale",
+     "To offer reading lessons to customers"
+    ],
+    "correcta": 0,
+    "explica": {
+     "regla": {
+      "en": "The title of a notice often gives the main idea. Here the first words say what the shop wants.",
+      "es": "El título de un aviso suele dar la idea principal. Aquí las primeras palabras dicen lo que quiere la tienda."
+     },
+     "correcto": {
+      "en": "'WEEKEND HELPERS WANTED' and 'needs two part-time workers for Saturdays and Sundays' show the shop wants staff.",
+      "es": "'WEEKEND HELPERS WANTED' y 'needs two part-time workers for Saturdays and Sundays' muestran que la tienda busca personal."
+     },
+     "porOpcion": [
+      null,
+      {
+       "en": "Nothing is said about selling books cheaply; 'Friday' is only the last day to send an email.",
+       "es": "No se habla de vender libros baratos; 'Friday' es solo el último día para mandar un correo."
+      },
+      {
+       "en": "Reading is only something helpers should enjoy; the shop is not offering lessons.",
+       "es": "Leer es solo algo que deben disfrutar los ayudantes; la tienda no ofrece clases."
+      }
+     ]
+    },
+    "explicacion": "The title of a notice often gives the main idea. Here the first words say what the shop wants. 'WEEKEND HELPERS WANTED' and 'needs two part-time workers for Saturdays and Sundays' show the shop wants staff."
+   },
+   {
+    "n": 4,
+    "tipo": "opciones",
+    "pregunta": "Text D: Why is Agnes writing?",
+    "opciones": [
+     "She would like to thank the shop for its help",
+     "She wants to know how to exchange a damaged jacket",
+     "She needs a larger size of the same jacket"
+    ],
+    "correcta": 1,
+    "explica": {
+     "regla": {
+      "en": "In an email, look for the problem and the question. They show the reason for writing.",
+      "es": "En un correo, busca el problema y la pregunta. Muestran el motivo de escribir."
+     },
+     "correcto": {
+      "en": "She found 'a small hole in one sleeve' and asks 'Could I change it for a different one, or must I bring it back first?'",
+      "es": "Encontró 'a small hole in one sleeve' y pregunta 'Could I change it…, or must I bring it back first?'"
+     },
+     "porOpcion": [
+      {
+       "en": "She does not thank anyone; she writes about a problem with the jacket.",
+       "es": "No da las gracias; escribe sobre un problema con la chaqueta."
+      },
+      null,
+      {
+       "en": "The problem is a hole, not the size of the jacket.",
+       "es": "El problema es un agujero, no la talla de la chaqueta."
+      }
+     ]
+    },
+    "explicacion": "In an email, look for the problem and the question. They show the reason for writing. She found 'a small hole in one sleeve' and asks 'Could I change it for a different one, or must I bring it back first?'"
+   },
+   {
+    "n": 5,
+    "tipo": "opciones",
+    "pregunta": "Text E: How can visitors get more Wi-Fi time?",
+    "opciones": [
+     "By paying a small fee at the desk",
+     "By asking a shop assistant for a code",
+     "By buying something and showing the receipt"
+    ],
+    "correcta": 2,
+    "explica": {
+     "regla": {
+      "en": "When a sign says 'you need to…', that is the condition. Read what comes after 'After that'.",
+      "es": "Cuando un cartel dice 'you need to…', esa es la condición. Lee lo que viene después de 'After that'."
+     },
+     "correcto": {
+      "en": "After thirty minutes you must 'spend at least ten euros in any shop and show your receipt'.",
+      "es": "Después de treinta minutos debes 'spend at least ten euros in any shop and show your receipt'."
+     },
+     "porOpcion": [
+      {
+       "en": "The desk gives a code, but visitors do not pay a fee there; they show a receipt.",
+       "es": "En el mostrador dan un código, pero no se paga una tarifa; se enseña un recibo."
+      },
+      {
+       "en": "The code comes from the information desk, not from a shop assistant.",
+       "es": "El código lo da el mostrador de información, no un dependiente."
+      },
+      null
+     ]
+    },
+    "explicacion": "When a sign says 'you need to…', that is the condition. Read what comes after 'After that'. After thirty minutes you must 'spend at least ten euros in any shop and show your receipt'."
+   }
+  ],
+  "examen": "b1",
+  "nombreParte": "Short messages",
+  "minutos": 5,
+  "examenNumero": 8,
+  "id": "g-b1-reading-1-x8"
+ },
+ {
+  "destreza": "reading-use",
+  "parte": 2,
+  "titulo": "Matching people and texts",
+  "instrucciones": "Read the descriptions of five people and the eight texts about the new centre. Choose the best text (A–H) for each person. Some texts are not needed.",
+  "secciones": [
+   {
+    "letra": "A",
+    "titulo": "The Bread Corner",
+    "texto": "Our little bakery opens at seven every morning. Every day we bake fresh bread, rolls and cakes in our own kitchen. On Wednesdays and Saturdays we also make bread and cakes without wheat, so customers who cannot eat it can enjoy them too. Sit at one of our tables by the window, or take your coffee out to the garden."
+   },
+   {
+    "letra": "B",
+    "titulo": "Story Hour",
+    "texto": "Every Saturday at eleven, the children's bookshop on the first floor invites boys and girls aged four to seven to a story hour. A friendly storyteller reads funny tales and shows colourful pictures. The session lasts thirty minutes. Parents or grown-ups must stay with their children the whole time, and there are comfortable chairs for them at the back."
+   },
+   {
+    "letra": "C",
+    "titulo": "Play Zone",
+    "texto": "Is your family tired after a long walk round the shops? Leave children aged three to eight at the Play Zone, next to the escalators. Our trained staff will look after them while you shop. You can leave them for up to two hours, and they can climb, draw and play games. You must stay inside the centre and keep your phone switched on."
+   },
+   {
+    "letra": "D",
+    "titulo": "Fast Fix",
+    "texto": "Dropped your phone? Our repair stand on the ground floor can fix cracked screens in about two hours, so you can bring it in the morning and collect it before you go home. We also check batteries for free, and we sell cases, chargers and headphones at low prices. You do not need to book a time."
+   },
+   {
+    "letra": "E",
+    "titulo": "Saturday Market",
+    "texto": "Every Saturday morning, local farmers sell their fruit, vegetables, eggs and honey in the square in front of the main entrance. Prices are lower than in the supermarket because the farmers sell directly to you. Please bring your own bags, as we try to use less plastic. The market closes at one o'clock, or earlier if everything is sold."
+   },
+   {
+    "letra": "F",
+    "titulo": "Move Gym",
+    "texto": "Our new gym has modern machines, a swimming pool and classes for all levels. We open at six in the morning, and our first class, a fast cycling session, starts at half past six, so you can exercise before work. Join this month and your first week is free. Our evening classes are very popular, so book early."
+   },
+   {
+    "letra": "G",
+    "titulo": "Career Corner",
+    "texto": "Looking for your first job? Come to the Career Corner, on the second floor, any Tuesday or Thursday between three and seven. Advisers will help young people aged sixteen to twenty-five to write a CV, practise for interviews and find jobs in the area. The service is free, and you do not need to book. Just come after school."
+   },
+   {
+    "letra": "H",
+    "titulo": "Screen Seven Cinema",
+    "texto": "Our eight screens show the newest films in comfortable seats. Students pay half price on Mondays and Tuesdays if they show a school card. Come early and enjoy a drink in the cinema bar. Late shows finish after midnight on Fridays, so check the time of the last bus before you decide to stay."
+   }
+  ],
+  "opcionesComunes": [
+   "The Bread Corner",
+   "Story Hour",
+   "Play Zone",
+   "Fast Fix",
+   "Saturday Market",
+   "Move Gym",
+   "Career Corner",
+   "Screen Seven Cinema"
+  ],
+  "items": [
+   {
+    "n": 1,
+    "tipo": "emparejar",
+    "pregunta": "Kwame Aziz dropped his phone this morning and cracked the screen. He is in the centre at ten o'clock and wants it working again before he goes home in the evening.",
+    "correcta": 3,
+    "explica": {
+     "error": {
+      "en": "Some students choose Play Zone because it says 'keep your phone switched on', but it is not a repair service.",
+      "es": "Algunos eligen Play Zone porque dice 'keep your phone switched on', pero no es un servicio de reparación."
+     },
+     "regla": {
+      "en": "Match the need, not just a word. Kwame needs a repair, so look for a text that fixes things.",
+      "es": "Relaciona la necesidad, no solo una palabra. Kwame necesita una reparación, así que busca un texto que arregle cosas."
+     },
+     "correcto": {
+      "en": "Fast Fix 'can fix cracked screens in about two hours' and you can 'collect it before you go home'.",
+      "es": "Fast Fix 'can fix cracked screens in about two hours' y puedes 'collect it before you go home'."
+     }
+    },
+    "explicacion": "Match the need, not just a word. Kwame needs a repair, so look for a text that fixes things. Fast Fix 'can fix cracked screens in about two hours' and you can 'collect it before you go home'."
+   },
+   {
+    "n": 2,
+    "tipo": "emparejar",
+    "pregunta": "Aiko Kimura is seventeen and has never had a job. She wants someone to help her prepare a CV, but she can only go out after her classes finish at half past two.",
+    "correcta": 6,
+    "explica": {
+     "error": {
+      "en": "Some students choose Screen Seven Cinema because it mentions students, but it says nothing about jobs or help with a CV.",
+      "es": "Algunos eligen Screen Seven Cinema porque menciona a estudiantes, pero no dice nada de trabajo ni de ayuda con el currículum."
+     },
+     "regla": {
+      "en": "Check every detail of the need: the help (a CV) and the time (after school).",
+      "es": "Comprueba cada detalle de la necesidad: la ayuda (un CV) y el horario (después de clase)."
+     },
+     "correcto": {
+      "en": "Career Corner helps 'young people aged sixteen to twenty-five to write a CV' from three o'clock.",
+      "es": "Career Corner ayuda a 'young people aged sixteen to twenty-five to write a CV' a partir de las tres."
+     }
+    },
+    "explicacion": "Check every detail of the need: the help (a CV) and the time (after school). Career Corner helps 'young people aged sixteen to twenty-five to write a CV' from three o'clock."
+   },
+   {
+    "n": 3,
+    "tipo": "emparejar",
+    "pregunta": "Arjun Petrov cannot eat wheat. He likes sweet things and wants a place where he can have a cake with his coffee on a Saturday.",
+    "correcta": 0,
+    "explica": {
+     "error": {
+      "en": "Some students choose Saturday Market because it opens on Saturday, but it sells only fruit, vegetables, eggs and honey, not cakes.",
+      "es": "Algunos eligen Saturday Market porque abre el sábado, pero solo vende fruta, verdura, huevos y miel, no pasteles."
+     },
+     "regla": {
+      "en": "Link 'cannot eat wheat' with the phrase 'without wheat' in the text, and check the day.",
+      "es": "Relaciona 'cannot eat wheat' con 'without wheat' en el texto y comprueba el día."
+     },
+     "correcto": {
+      "en": "The Bread Corner makes cakes 'without wheat' on 'Wednesdays and Saturdays' and serves coffee.",
+      "es": "The Bread Corner hace pasteles 'without wheat' los 'Wednesdays and Saturdays' y sirve café."
+     }
+    },
+    "explicacion": "Link 'cannot eat wheat' with the phrase 'without wheat' in the text, and check the day. The Bread Corner makes cakes 'without wheat' on 'Wednesdays and Saturdays' and serves coffee."
+   },
+   {
+    "n": 4,
+    "tipo": "emparejar",
+    "pregunta": "Farid Fontaine has two children, aged five and seven. He wants to buy a pair of shoes in peace, so he needs a place where staff will look after them for an hour or so.",
+    "correcta": 2,
+    "explica": {
+     "error": {
+      "en": "Some students choose Story Hour because it is for children of that age, but parents 'must stay with their children'.",
+      "es": "Algunos eligen Story Hour porque es para niños de esa edad, pero los padres 'must stay with their children'."
+     },
+     "regla": {
+      "en": "Look for what the parent can do. Farid must be free to shop, so the staff must care for the children alone.",
+      "es": "Fíjate en lo que puede hacer el padre. Farid debe estar libre para comprar, así que el personal debe cuidar a los niños solo."
+     },
+     "correcto": {
+      "en": "At Play Zone, 'trained staff will look after them while you shop' for up to two hours.",
+      "es": "En Play Zone, 'trained staff will look after them while you shop' hasta dos horas."
+     }
+    },
+    "explicacion": "Look for what the parent can do. Farid must be free to shop, so the staff must care for the children alone. At Play Zone, 'trained staff will look after them while you shop' for up to two hours."
+   },
+   {
+    "n": 5,
+    "tipo": "emparejar",
+    "pregunta": "Fiona Andersen starts work at nine and usually feels too tired to exercise in the evening. She would like to do a class before her working day begins.",
+    "correcta": 5,
+    "explica": {
+     "error": {
+      "en": "Some students choose The Bread Corner because it also opens at seven, but it has no exercise or classes.",
+      "es": "Algunos eligen The Bread Corner porque también abre a las siete, pero no tiene ejercicio ni clases."
+     },
+     "regla": {
+      "en": "Match the time and the activity: a class early in the morning, not in the evening.",
+      "es": "Relaciona la hora y la actividad: una clase por la mañana temprano, no por la tarde."
+     },
+     "correcto": {
+      "en": "Move Gym has a class that 'starts at half past six, so you can exercise before work'.",
+      "es": "Move Gym tiene una clase que 'starts at half past six, so you can exercise before work'."
+     }
+    },
+    "explicacion": "Match the time and the activity: a class early in the morning, not in the evening. Move Gym has a class that 'starts at half past six, so you can exercise before work'."
+   }
+  ],
+  "examen": "b1",
+  "nombreParte": "Matching people and texts",
+  "minutos": 10,
+  "examenNumero": 8,
+  "id": "g-b1-reading-2-x8"
+ },
+ {
+  "destreza": "reading-use",
+  "parte": 3,
+  "titulo": "A longer text",
+  "instrucciones": "Read the article. For each question, choose the correct answer: A, B, C or D.",
+  "texto": "Old street, new centre\n\nWhen the new shopping centre opened in our town last month, I was not happy. I grew up on Mill Street, where small family shops sell everything from bread to buttons. I was sure nobody would visit them any more. So I decided to spend a week finding out what people really thought.\n\nOn Monday I met Mr Kovac, who has repaired shoes in his tiny shop for forty years. He looked tired. \"Last week I had six customers a day,\" he told me. \"Before the centre opened, I had fifteen.\" He said he might have to close in the spring unless something changed.\n\nOn Wednesday, however, I went to the new centre myself. I expected a cold, noisy place, but I found a bright building with trees inside and a lot of free seats. A young woman at the information desk told me that the centre wanted to help small businesses, not harm them. She gave me a leaflet about a Saturday market where local shopkeepers could rent a stall for very little money.\n\nI took the leaflet to Mr Kovac on Thursday. At first he laughed. \"Who will want old shoes in a place like that?\" he said. But his daughter was listening, and she thought it was a clever idea. She promised to help him prepare a stall with a sign and some photographs of his work.\n\nLast Saturday I went back to the centre. Mr Kovac's stall was busy from the first minute, and he was smiling more than I had ever seen. I still love Mill Street and I hope people will keep walking there. But now I think that the two places do not have to be enemies. Perhaps they can help each other, if people are ready to try. Pilar Keane",
+  "items": [
+   {
+    "n": 1,
+    "tipo": "opciones",
+    "pregunta": "Why was the writer unhappy about the new centre at first?",
+    "opciones": [
+     "She did not like how the building looked.",
+     "She was afraid she would lose her job.",
+     "She feared shoppers would stop using small local shops.",
+     "She thought the prices in the centre would be high."
+    ],
+    "correcta": 2,
+    "explica": {
+     "regla": {
+      "en": "A reason is often in the first lines of a text. Look for the writer's worry before she gives her plan.",
+      "es": "Un motivo suele estar en las primeras líneas. Busca la preocupación de la autora antes de su plan."
+     },
+     "correcto": {
+      "en": "She says she grew up on Mill Street and was 'sure nobody would visit them any more', meaning the small shops.",
+      "es": "Dice que creció en Mill Street y estaba 'sure nobody would visit them any more', es decir, las tiendas pequeñas."
+     },
+     "porOpcion": [
+      {
+       "en": "She had not seen the building yet; she only says she 'expected a cold, noisy place' before visiting.",
+       "es": "Todavía no había visto el edificio; solo dice que 'expected a cold, noisy place' antes de visitarlo."
+      },
+      {
+       "en": "Her own job is never mentioned; her worry is about the shops on Mill Street.",
+       "es": "Nunca se menciona su trabajo; le preocupan las tiendas de Mill Street."
+      },
+      null,
+      {
+       "en": "Prices are not discussed anywhere in the article.",
+       "es": "Los precios no se mencionan en ningún lugar del artículo."
+      }
+     ]
+    },
+    "explicacion": "A reason is often in the first lines of a text. Look for the writer's worry before she gives her plan. She says she grew up on Mill Street and was 'sure nobody would visit them any more', meaning the small shops."
+   },
+   {
+    "n": 2,
+    "tipo": "opciones",
+    "pregunta": "What did the writer think of the centre on Wednesday?",
+    "opciones": [
+     "It was as cold and noisy as she had expected.",
+     "It was crowded and had no free seats.",
+     "It was full of shops like the ones on Mill Street.",
+     "It was more pleasant than she had expected."
+    ],
+    "correcta": 3,
+    "explica": {
+     "regla": {
+      "en": "Words like 'I expected… but I found…' show that the opinion changed. The answer is after 'but'.",
+      "es": "Frases como 'I expected… but I found…' muestran que la opinión cambió. La respuesta está después de 'but'."
+     },
+     "correcto": {
+      "en": "She 'expected a cold, noisy place, but' found 'a bright building with trees inside'.",
+      "es": "Ella 'expected a cold, noisy place, but' encontró 'a bright building with trees inside'."
+     },
+     "porOpcion": [
+      {
+       "en": "This is what she expected before going, but she found something different.",
+       "es": "Eso es lo que esperaba antes de ir, pero encontró algo distinto."
+      },
+      {
+       "en": "She saw 'a lot of free seats', so it was not full.",
+       "es": "Vio 'a lot of free seats', así que no estaba lleno."
+      },
+      {
+       "en": "The article does not say the shops were similar to Mill Street's.",
+       "es": "El artículo no dice que las tiendas fueran parecidas a las de Mill Street."
+      },
+      null
+     ]
+    },
+    "explicacion": "Words like 'I expected… but I found…' show that the opinion changed. The answer is after 'but'. She 'expected a cold, noisy place, but' found 'a bright building with trees inside'."
+   },
+   {
+    "n": 3,
+    "tipo": "opciones",
+    "pregunta": "How did Mr Kovac react when he first heard about the market?",
+    "opciones": [
+     "He was angry with the writer.",
+     "He did not think the idea would work.",
+     "He asked his daughter to decide for him.",
+     "He wanted to close his shop at once."
+    ],
+    "correcta": 1,
+    "explica": {
+     "regla": {
+      "en": "Pay attention to what a person says and does at first, because it can change later in the story.",
+      "es": "Fíjate en lo que una persona dice y hace al principio, porque puede cambiar más tarde."
+     },
+     "correcto": {
+      "en": "He laughed and asked 'Who will want old shoes in a place like that?', so he doubted the idea.",
+      "es": "Se rió y preguntó 'Who will want old shoes in a place like that?', así que dudaba de la idea."
+     },
+     "porOpcion": [
+      {
+       "en": "He laughed; the article never says he was angry.",
+       "es": "Se rió; el artículo nunca dice que estuviera enfadado."
+      },
+      null,
+      {
+       "en": "His daughter gave her own opinion, but he did not ask her to decide.",
+       "es": "Su hija dio su opinión, pero él no le pidió que decidiera."
+      },
+      {
+       "en": "He only said he 'might have to close in the spring', and that was before the leaflet.",
+       "es": "Solo dijo que 'might have to close in the spring', y eso fue antes del folleto."
+      }
+     ]
+    },
+    "explicacion": "Pay attention to what a person says and does at first, because it can change later in the story. He laughed and asked 'Who will want old shoes in a place like that?', so he doubted the idea."
+   },
+   {
+    "n": 4,
+    "tipo": "opciones",
+    "pregunta": "How does the writer feel about Mill Street at the end of the article?",
+    "opciones": [
+     "She still values it, but accepts the centre too.",
+     "She now thinks it is not very important.",
+     "She is sure it will close soon.",
+     "She wants people to stop visiting the centre."
+    ],
+    "correcta": 0,
+    "explica": {
+     "regla": {
+      "en": "The last paragraph usually shows the writer's final attitude. Look for 'still' and 'but now'.",
+      "es": "El último párrafo suele mostrar la actitud final de la autora. Busca 'still' y 'but now'."
+     },
+     "correcto": {
+      "en": "She writes 'I still love Mill Street' and then 'the two places do not have to be enemies'.",
+      "es": "Escribe 'I still love Mill Street' y luego 'the two places do not have to be enemies'."
+     },
+     "porOpcion": [
+      null,
+      {
+       "en": "She says she 'still' loves it, so it is important to her.",
+       "es": "Dice que 'still' lo quiere, así que es importante para ella."
+      },
+      {
+       "en": "Mr Kovac's stall is busy and she is hopeful, so she is not sure of this.",
+       "es": "El puesto del señor Kovac está lleno y ella es optimista, así que no está segura de eso."
+      },
+      {
+       "en": "She says the two places can 'help each other', not that people should avoid the centre.",
+       "es": "Dice que los dos lugares pueden 'help each other', no que la gente evite el centro."
+      }
+     ]
+    },
+    "explicacion": "The last paragraph usually shows the writer's final attitude. Look for 'still' and 'but now'. She writes 'I still love Mill Street' and then 'the two places do not have to be enemies'."
+   },
+   {
+    "n": 5,
+    "tipo": "opciones",
+    "pregunta": "What is the article mainly about?",
+    "opciones": [
+     "The history of Mill Street and its family shops",
+     "A shoe repairer who closes his shop and moves away",
+     "A writer who learns that old and new shops can work together",
+     "A review of the best places to eat in the new centre"
+    ],
+    "correcta": 2,
+    "explica": {
+     "regla": {
+      "en": "The main idea covers the whole text: the beginning, the change in the middle and the end.",
+      "es": "La idea principal abarca todo el texto: el principio, el cambio en el medio y el final."
+     },
+     "correcto": {
+      "en": "She starts worried, then finds a market idea that helps Mr Kovac, and ends with 'they can help each other'.",
+      "es": "Empieza preocupada, luego encuentra una idea de mercado que ayuda al señor Kovac y termina con 'they can help each other'."
+     },
+     "porOpcion": [
+      {
+       "en": "Mill Street is only the place where the story happens; its past is not told.",
+       "es": "Mill Street es solo el lugar de la historia; no se cuenta su pasado."
+      },
+      {
+       "en": "Mr Kovac does not close; he gets a stall in the centre and smiles.",
+       "es": "El señor Kovac no cierra; consigue un puesto en el centro y sonríe."
+      },
+      null,
+      {
+       "en": "Food is never discussed in the article.",
+       "es": "La comida no se menciona en el artículo."
+      }
+     ]
+    },
+    "explicacion": "The main idea covers the whole text: the beginning, the change in the middle and the end. She starts worried, then finds a market idea that helps Mr Kovac, and ends with 'they can help each other'."
+   }
+  ],
+  "examen": "b1",
+  "nombreParte": "A longer text",
+  "minutos": 10,
+  "examenNumero": 8,
+  "id": "g-b1-reading-3-x8"
+ },
+ {
+  "destreza": "reading-use",
+  "parte": 4,
+  "titulo": "The nurse everyone trusts",
+  "instrucciones": "Five sentences have been removed from the text. Choose from the sentences A–F the one which fits each gap (1–5). There is one extra sentence which you do not need to use.",
+  "texto": "Every school has a place where students go when they feel ill, but few are as popular as ours. Mr Lebedev, our school nurse, has worked here for nine years, and nobody remembers a time before him. {{1}} Last week I went to see him to find out why.\n\nHis small room is on the ground floor, next to the library. It does not smell like a hospital. {{2}} There is also a jar of sweets on the desk, although he says they are only for students who have been brave.\n\nWhen I arrived, a boy called Gil was sitting on the bed with a sore ankle. Mr Lebedev did not hurry him. {{3}} Only then did he look at the ankle and show him how to put ice on it.\n\nMany students say the best thing about the nurse is that he listens. {{4}} Some come with a headache that turns out to be worry about a test. In that case, he teaches them breathing exercises or simply lets them rest for ten minutes.\n\nHe also teaches first-aid classes after school. \"I want everyone to feel confident if a friend needs help,\" he told me. {{5}} Mr Lebedev smiled when I told him this and said it was the nicest thing he had heard all week.",
+  "opcionesComunes": [
+   "First he asked the boy about his day and let him talk about the match where he had fallen.",
+   "I think it works, because when he is in the room, nobody feels afraid.",
+   "Some teachers think the school should have a bigger medical room.",
+   "Everyone agrees that he is the person they trust most in the building.",
+   "He never says that a problem is too small to bring to him.",
+   "Instead, it smells of oranges, because he keeps a bowl of them on the shelf and shares them."
+  ],
+  "items": [
+   {
+    "n": 1,
+    "tipo": "emparejar",
+    "correcta": 3,
+    "explica": {
+     "error": {
+      "en": "Some students choose E, because it also talks about students and their feelings. But the next sentence needs a general opinion that the visit can explain.",
+      "es": "Algunos eligen E porque también habla de los alumnos y sus sentimientos. Pero la frase siguiente necesita una opinión general que la visita pueda explicar."
+     },
+     "regla": {
+      "en": "Look at the words after the gap. \"to find out why\" needs a sentence before it that states something to be explained.",
+      "es": "Fíjate en lo que viene después del hueco. «to find out why» necesita antes una frase que diga algo que se pueda explicar."
+     },
+     "correcto": {
+      "en": "D fits: \"Everyone agrees that he is the person they trust most in the building.\" Then the writer goes to find out why.",
+      "es": "Encaja D: «Everyone agrees that he is the person they trust most in the building». Después la autora va a averiguar por qué."
+     }
+    },
+    "explicacion": "Look at the words after the gap. \"to find out why\" needs a sentence before it that states something to be explained. D fits: \"Everyone agrees that he is the person they trust most in the building.\" Then the writer goes to find out why."
+   },
+   {
+    "n": 2,
+    "tipo": "emparejar",
+    "correcta": 5,
+    "explica": {
+     "error": {
+      "en": "Some students choose C, because it is also about the room. But C gives a teachers' opinion and does not continue \"It does not smell like a hospital\".",
+      "es": "Algunos eligen C porque también trata de la sala. Pero C da una opinión de profesores y no continúa «It does not smell like a hospital»."
+     },
+     "regla": {
+      "en": "A linker like \"Instead\" answers a negative sentence before it and says what is true in its place.",
+      "es": "Un conector como «Instead» responde a una frase negativa anterior y dice lo que ocurre en su lugar."
+     },
+     "correcto": {
+      "en": "F fits: the room does not smell like a hospital. \"Instead, it smells of oranges.\" The next sentence adds \"also\" another nice thing.",
+      "es": "Encaja F: la sala no huele a hospital. «Instead, it smells of oranges». La frase siguiente añade «also» otra cosa agradable."
+     }
+    },
+    "explicacion": "A linker like \"Instead\" answers a negative sentence before it and says what is true in its place. F fits: the room does not smell like a hospital. \"Instead, it smells of oranges.\" The next sentence adds \"also\" another nice thing."
+   },
+   {
+    "n": 3,
+    "tipo": "emparejar",
+    "correcta": 0,
+    "explica": {
+     "error": {
+      "en": "Some students choose E, because it is about listening. But \"Only then\" needs a first step that happens before the nurse looks at the ankle.",
+      "es": "Algunos eligen E porque trata de escuchar. Pero «Only then» necesita un primer paso que ocurra antes de mirar el tobillo."
+     },
+     "regla": {
+      "en": "\"Only then\" refers back to something that happened just before. Find the sentence that gives that earlier action.",
+      "es": "«Only then» se refiere a algo que pasó justo antes. Busca la frase que da esa acción anterior."
+     },
+     "correcto": {
+      "en": "A fits: \"First he asked the boy about his day…\" Only then did he look at the ankle. It also keeps the same boy, Gil, and \"the match where he had fallen\".",
+      "es": "Encaja A: «First he asked the boy about his day…». Solo entonces miró el tobillo. Además sigue el mismo chico, Gil, y «the match where he had fallen»."
+     }
+    },
+    "explicacion": "\"Only then\" refers back to something that happened just before. Find the sentence that gives that earlier action. A fits: \"First he asked the boy about his day…\" Only then did he look at the ankle. It also keeps the same boy, Gil, and \"the match where he had fallen\"."
+   },
+   {
+    "n": 4,
+    "tipo": "emparejar",
+    "correcta": 4,
+    "explica": {
+     "error": {
+      "en": "Some students choose A, because it also shows the nurse listening. But A is about Gil only, and the next sentence \"Some come with a headache…\" needs a general statement about all students.",
+      "es": "Algunos eligen A porque también muestra al enfermero escuchando. Pero A habla solo de Gil, y la frase siguiente «Some come with a headache…» necesita algo general sobre todos los alumnos."
+     },
+     "regla": {
+      "en": "\"Some\" needs a group before it. Look for a sentence that names the whole group (students and their problems).",
+      "es": "«Some» necesita un grupo antes. Busca una frase que nombre a todo el grupo (alumnos y sus problemas)."
+     },
+     "correcto": {
+      "en": "E fits: \"He never says that a problem is too small to bring to him.\" Then \"Some come with a headache that turns out to be worry\".",
+      "es": "Encaja E: «He never says that a problem is too small to bring to him». Luego «Some come with a headache that turns out to be worry»."
+     }
+    },
+    "explicacion": "\"Some\" needs a group before it. Look for a sentence that names the whole group (students and their problems). E fits: \"He never says that a problem is too small to bring to him.\" Then \"Some come with a headache that turns out to be worry\"."
+   },
+   {
+    "n": 5,
+    "tipo": "emparejar",
+    "correcta": 1,
+    "explica": {
+     "error": {
+      "en": "Some students choose D, because it also says the students like him. But the next sentence says \"when I told him this\", so the gap must be the writer's own opinion about his effect.",
+      "es": "Algunos eligen D porque también dice que a los alumnos les cae bien. Pero la frase siguiente dice «when I told him this», así que el hueco debe ser la opinión de la autora sobre su efecto."
+     },
+     "regla": {
+      "en": "\"this\" points back to an idea the writer said. The gap must hold something the writer could tell him, here an opinion.",
+      "es": "«this» señala una idea dicha antes por la autora. El hueco debe contener algo que ella pueda decirle, aquí una opinión."
+     },
+     "correcto": {
+      "en": "B fits: after his words about feeling confident, the writer says \"I think it works, because when he is in the room, nobody feels afraid.\" He smiles when she tells him this.",
+      "es": "Encaja B: tras sus palabras sobre sentirse seguro, la autora dice «I think it works, because when he is in the room, nobody feels afraid». Él sonríe cuando ella se lo cuenta."
+     }
+    },
+    "explicacion": "\"this\" points back to an idea the writer said. The gap must hold something the writer could tell him, here an opinion. B fits: after his words about feeling confident, the writer says \"I think it works, because when he is in the room, nobody feels afraid.\" He smiles when she tells him this."
+   }
+  ],
+  "examen": "b1",
+  "nombreParte": "Missing sentences",
+  "minutos": 8,
+  "examenNumero": 8,
+  "id": "g-b1-reading-4-x8"
+ },
+ {
+  "destreza": "reading-use",
+  "parte": 5,
+  "titulo": "A nurse who cares",
+  "instrucciones": "Read the text and choose the correct word for each gap. For each question, choose A, B, C or D.",
+  "texto": "Our school nurse has a very special way of helping students. When someone {{1}} a stomach ache, she does not just give them a tablet. She asks what they ate that morning and {{2}} them to drink some water first. If the pain does not go away, she calls their parents. Last month, a girl in my class felt dizzy, and the nurse noticed that she had not eaten any breakfast. Now the girl eats breakfast every morning, and she has not felt dizzy {{3}} then. The nurse also keeps a box of plasters in every corridor, {{4}} students do not have to walk far when they need one. I think she is popular because she really {{5}} about us and never makes us feel silly. We would be lost {{6}} her.",
+  "items": [
+   {
+    "n": 1,
+    "tipo": "opciones",
+    "opciones": [
+     "has",
+     "have",
+     "is",
+     "does"
+    ],
+    "correcta": 0,
+    "explica": {
+     "regla": {
+      "en": "We say \"have a stomach ache\". After \"someone\" the verb takes -s in the present simple: \"has\".",
+      "es": "Decimos «have a stomach ache». Tras «someone» el verbo lleva -s en presente simple: «has»."
+     },
+     "correcto": {
+      "en": "\"When someone has a stomach ache\" is correct: third person singular of \"have\".",
+      "es": "«When someone has a stomach ache» es correcto: tercera persona singular de «have»."
+     },
+     "porOpcion": [
+      null,
+      {
+       "en": "\"Have\" is for I, you, we and they, not for \"someone\".",
+       "es": "«Have» es para I, you, we y they, no para «someone»."
+      },
+      {
+       "en": "\"Is a stomach ache\" does not mean that someone feels pain.",
+       "es": "«Is a stomach ache» no significa que alguien sienta dolor."
+      },
+      {
+       "en": "\"Does\" cannot go before \"a stomach ache\"; we do not \"do\" an ache.",
+       "es": "«Does» no puede ir antes de «a stomach ache»; no se «hace» un dolor."
+      }
+     ]
+    },
+    "explicacion": "We say \"have a stomach ache\". After \"someone\" the verb takes -s in the present simple: \"has\". \"When someone has a stomach ache\" is correct: third person singular of \"have\"."
+   },
+   {
+    "n": 2,
+    "tipo": "opciones",
+    "opciones": [
+     "says",
+     "tells",
+     "lets",
+     "makes"
+    ],
+    "correcta": 1,
+    "explica": {
+     "regla": {
+      "en": "\"Tell someone to do something\" is the pattern with \"to\" and the infinitive.",
+      "es": "«Tell someone to do something» es el patrón con «to» + infinitivo."
+     },
+     "correcto": {
+      "en": "She \"tells them to drink some water first\" because she wants them to try that before anything else.",
+      "es": "Ella «tells them to drink some water first» porque quiere que prueben eso antes que nada."
+     },
+     "porOpcion": [
+      {
+       "en": "We say \"say something\", not \"say them to drink\".",
+       "es": "Se dice «say something», no «say them to drink»."
+      },
+      null,
+      {
+       "en": "\"Let\" is followed by the infinitive without \"to\", so \"lets them to drink\" is wrong.",
+       "es": "«Let» va seguido de infinitivo sin «to», así que «lets them to drink» es incorrecto."
+      },
+      {
+       "en": "\"Make\" is also followed by the infinitive without \"to\".",
+       "es": "«Make» también va seguido de infinitivo sin «to»."
+      }
+     ]
+    },
+    "explicacion": "\"Tell someone to do something\" is the pattern with \"to\" and the infinitive. She \"tells them to drink some water first\" because she wants them to try that before anything else."
+   },
+   {
+    "n": 3,
+    "tipo": "opciones",
+    "opciones": [
+     "from",
+     "since",
+     "for",
+     "until"
+    ],
+    "correcta": 1,
+    "explica": {
+     "regla": {
+      "en": "With the present perfect (\"has not felt\") we use \"since\" for a starting point: \"since then\".",
+      "es": "Con el present perfect («has not felt») usamos «since» para un punto de inicio: «since then»."
+     },
+     "correcto": {
+      "en": "\"She has not felt dizzy since then\": the problem stopped when she began to eat breakfast.",
+      "es": "«She has not felt dizzy since then»: el problema terminó cuando empezó a desayunar."
+     },
+     "porOpcion": [
+      {
+       "en": "\"From then\" needs a different structure, such as \"from then on\".",
+       "es": "«From then» necesita otra estructura, como «from then on»."
+      },
+      null,
+      {
+       "en": "\"For\" is used with a length of time, like \"for a week\", not with \"then\".",
+       "es": "«For» se usa con una duración, como «for a week», no con «then»."
+      },
+      {
+       "en": "\"Until then\" does not fit \"has not felt\", which looks from the past up to now.",
+       "es": "«Until then» no encaja con «has not felt», que mira del pasado hasta ahora."
+      }
+     ]
+    },
+    "explicacion": "With the present perfect (\"has not felt\") we use \"since\" for a starting point: \"since then\". \"She has not felt dizzy since then\": the problem stopped when she began to eat breakfast."
+   },
+   {
+    "n": 4,
+    "tipo": "opciones",
+    "opciones": [
+     "unless",
+     "although",
+     "so that",
+     "however"
+    ],
+    "correcta": 2,
+    "explica": {
+     "regla": {
+      "en": "\"So that\" gives the purpose of an action.",
+      "es": "«So that» expresa la finalidad de una acción."
+     },
+     "correcto": {
+      "en": "The nurse keeps plasters in every corridor so that students do not have to walk far.",
+      "es": "La enfermera tiene tiritas en cada pasillo para que los alumnos no tengan que andar lejos."
+     },
+     "porOpcion": [
+      {
+       "en": "\"Unless\" means \"if not\", which makes no sense here.",
+       "es": "«Unless» significa «si no», lo que no tiene sentido aquí."
+      },
+      {
+       "en": "\"Although\" shows contrast, but the two ideas do not contrast.",
+       "es": "«Although» indica contraste, pero las dos ideas no se contraponen."
+      },
+      null,
+      {
+       "en": "\"However\" starts a new sentence and cannot join two parts with a comma.",
+       "es": "«However» empieza una frase nueva y no une dos partes con una coma."
+      }
+     ]
+    },
+    "explicacion": "\"So that\" gives the purpose of an action. The nurse keeps plasters in every corridor so that students do not have to walk far."
+   },
+   {
+    "n": 5,
+    "tipo": "opciones",
+    "opciones": [
+     "looks",
+     "cares",
+     "takes",
+     "gets"
+    ],
+    "correcta": 1,
+    "explica": {
+     "regla": {
+      "en": "\"Care about someone\" means to think that they are important.",
+      "es": "«Care about someone» significa que esa persona te importa."
+     },
+     "correcto": {
+      "en": "\"She really cares about us\" fits with \"never makes us feel silly\".",
+      "es": "«She really cares about us» encaja con «never makes us feel silly»."
+     },
+     "porOpcion": [
+      {
+       "en": "\"Look about\" does not mean to care about people.",
+       "es": "«Look about» no significa que te importen las personas."
+      },
+      null,
+      {
+       "en": "\"Take about\" is not a phrase in English.",
+       "es": "«Take about» no existe en inglés."
+      },
+      {
+       "en": "\"Get about\" means to move around, not to care.",
+       "es": "«Get about» significa moverse, no preocuparse."
+      }
+     ]
+    },
+    "explicacion": "\"Care about someone\" means to think that they are important. \"She really cares about us\" fits with \"never makes us feel silly\"."
+   },
+   {
+    "n": 6,
+    "tipo": "opciones",
+    "opciones": [
+     "except",
+     "unless",
+     "without",
+     "against"
+    ],
+    "correcta": 2,
+    "explica": {
+     "regla": {
+      "en": "\"Without\" + a person means that the person is not there.",
+      "es": "«Without» + persona significa que esa persona no está."
+     },
+     "correcto": {
+      "en": "\"We would be lost without her\": the students need her.",
+      "es": "«We would be lost without her»: los alumnos la necesitan."
+     },
+     "porOpcion": [
+      {
+       "en": "\"Except her\" would mean that she is the only one who is not lost.",
+       "es": "«Except her» significaría que ella es la única que no está perdida."
+      },
+      {
+       "en": "\"Unless\" needs a clause (subject and verb), not just \"her\".",
+       "es": "«Unless» necesita una oración (sujeto y verbo), no solo «her»."
+      },
+      null,
+      {
+       "en": "\"Against her\" would mean that they are fighting her, not that they need her.",
+       "es": "«Against her» significaría que están en su contra, no que la necesiten."
+      }
+     ]
+    },
+    "explicacion": "\"Without\" + a person means that the person is not there. \"We would be lost without her\": the students need her."
+   }
+  ],
+  "examen": "b1",
+  "nombreParte": "Multiple-choice cloze",
+  "minutos": 6,
+  "examenNumero": 8,
+  "id": "g-b1-reading-5-x8"
+ },
+ {
+  "destreza": "reading-use",
+  "parte": 6,
+  "titulo": "An email about our school nurse",
+  "instrucciones": "Read the email and write ONE word in each gap. Write only the missing word.",
+  "texto": "Dear Bastien,\n\nI'm writing to tell you about Mrs Pellegrini, our school nurse. She has worked here {{1}} six years, and everybody loves her. Last Tuesday I fell off my bike on the way to school, and my hand was bleeding. She cleaned it, put a plaster on it and gave me a cup of tea. She is {{2}} kind that students often visit her just to talk. She is also much more patient {{3}} most adults I know. My friend Odalys says she {{4}} like to be a nurse one day. Mrs Pellegrini runs a first-aid club in the gym, {{5}} we learn how to help someone who is hurt. I look forward {{6}} seeing you in the summer.\n\nBest wishes,\nBethany",
+  "items": [
+   {
+    "n": 1,
+    "tipo": "palabra",
+    "correctas": [
+     "for",
+     "over",
+     "almost",
+     "nearly"
+    ],
+    "explica": {
+     "error": {
+      "en": "Students often write 'since' because of the present perfect 'has worked'. But 'since six years' is wrong.",
+      "es": "Muchos escriben 'since' por el present perfect 'has worked'. Pero 'since six years' es incorrecto."
+     },
+     "regla": {
+      "en": "Use 'for' with a length of time (for six years) and 'since' with a starting point (since 2019).",
+      "es": "Usa 'for' con una duración (for six years) y 'since' con un punto de inicio (since 2019)."
+     },
+     "correcto": {
+      "en": "'She has worked here for six years': 'six years' is a length of time.",
+      "es": "'She has worked here for six years': 'six years' es una duración."
+     }
+    },
+    "explicacion": "Use 'for' with a length of time (for six years) and 'since' with a starting point (since 2019). 'She has worked here for six years': 'six years' is a length of time."
+   },
+   {
+    "n": 2,
+    "tipo": "palabra",
+    "correctas": [
+     "so"
+    ],
+    "explica": {
+     "error": {
+      "en": "Students may write 'very' because it also goes before 'kind'. But 'very kind that' is wrong.",
+      "es": "Algunos escriben 'very' porque también va antes de 'kind'. Pero 'very kind that' es incorrecto."
+     },
+     "regla": {
+      "en": "'So' + adjective + 'that' shows a result: so kind that...",
+      "es": "'So' + adjetivo + 'that' muestra un resultado: so kind that..."
+     },
+     "correcto": {
+      "en": "'She is so kind that students often visit her just to talk': her kindness is the reason they visit.",
+      "es": "'She is so kind that students often visit her just to talk': su amabilidad es el motivo de las visitas."
+     }
+    },
+    "explicacion": "'So' + adjective + 'that' shows a result: so kind that... 'She is so kind that students often visit her just to talk': her kindness is the reason they visit."
+   },
+   {
+    "n": 3,
+    "tipo": "palabra",
+    "correctas": [
+     "than"
+    ],
+    "explica": {
+     "error": {
+      "en": "Students often write 'that' or 'as' after a comparative. 'More patient as most adults' is wrong.",
+      "es": "Muchos escriben 'that' o 'as' tras un comparativo. 'More patient as most adults' es incorrecto."
+     },
+     "regla": {
+      "en": "After a comparative ('more patient', 'friendlier') we use 'than' before the second thing.",
+      "es": "Tras un comparativo ('more patient', 'friendlier') usamos 'than' antes de lo segundo."
+     },
+     "correcto": {
+      "en": "'She is also much more patient than most adults I know' compares her with adults.",
+      "es": "'She is also much more patient than most adults I know' la compara con los adultos."
+     }
+    },
+    "explicacion": "After a comparative ('more patient', 'friendlier') we use 'than' before the second thing. 'She is also much more patient than most adults I know' compares her with adults."
+   },
+   {
+    "n": 4,
+    "tipo": "palabra",
+    "correctas": [
+     "would"
+    ],
+    "explica": {
+     "error": {
+      "en": "Students may write 'will' or 'wants' here. 'She will like to be' is wrong after 'says'.",
+      "es": "Algunos escriben 'will' o 'wants'. 'She will like to be' es incorrecto tras 'says'."
+     },
+     "regla": {
+      "en": "'Would like to' + verb is a polite way to say what someone wants.",
+      "es": "'Would like to' + verbo es una forma educada de decir lo que alguien quiere."
+     },
+     "correcto": {
+      "en": "'Odalys says she would like to be a nurse one day': she wants this in the future.",
+      "es": "'Odalys says she would like to be a nurse one day': lo quiere para el futuro."
+     }
+    },
+    "explicacion": "'Would like to' + verb is a polite way to say what someone wants. 'Odalys says she would like to be a nurse one day': she wants this in the future."
+   },
+   {
+    "n": 5,
+    "tipo": "palabra",
+    "correctas": [
+     "where",
+     "and"
+    ],
+    "explica": {
+     "error": {
+      "en": "Students may write 'which' because 'club' is a thing. But 'in the gym, which we learn' misses a preposition.",
+      "es": "Algunos escriben 'which' porque 'club' es una cosa. Pero 'in the gym, which we learn' no tiene preposición."
+     },
+     "regla": {
+      "en": "After a place (the gym) we use 'where' to say what happens there.",
+      "es": "Tras un lugar (the gym) usamos 'where' para decir qué ocurre allí."
+     },
+     "correcto": {
+      "en": "'In the gym, where we learn how to help someone': the gym is the place of the lessons.",
+      "es": "'In the gym, where we learn how to help someone': el gimnasio es el lugar de las clases."
+     }
+    },
+    "explicacion": "After a place (the gym) we use 'where' to say what happens there. 'In the gym, where we learn how to help someone': the gym is the place of the lessons."
+   },
+   {
+    "n": 6,
+    "tipo": "palabra",
+    "correctas": [
+     "to"
+    ],
+    "explica": {
+     "error": {
+      "en": "Students often write 'for' because in Spanish we say 'tengo ganas de'. But 'look forward for' is wrong.",
+      "es": "Muchos escriben 'for' por influencia del español. Pero 'look forward for' es incorrecto."
+     },
+     "regla": {
+      "en": "'Look forward to' is a fixed expression. After 'to' we use the -ing form.",
+      "es": "'Look forward to' es una expresión fija. Tras 'to' va la forma -ing."
+     },
+     "correcto": {
+      "en": "'I look forward to seeing you': 'seeing' is the -ing form after 'to'.",
+      "es": "'I look forward to seeing you': 'seeing' es la forma -ing tras 'to'."
+     }
+    },
+    "explicacion": "'Look forward to' is a fixed expression. After 'to' we use the -ing form. 'I look forward to seeing you': 'seeing' is the -ing form after 'to'."
+   }
+  ],
+  "examen": "b1",
+  "nombreParte": "Open cloze",
+  "minutos": 6,
+  "examenNumero": 8,
+  "id": "g-b1-reading-6-x8"
+ },
+ {
+  "destreza": "writing",
+  "parte": 1,
+  "titulo": "Reply to an email",
+  "instrucciones": "Read the email from your friend and the notes. Then write your reply in about 100 words. Answer all four points.",
+  "items": [
+   {
+    "n": 1,
+    "tipo": "redaccion",
+    "tipoTexto": "email",
+    "enunciado": "You have received this email from your friend Hana.\n\nHi,\nI've joined a beginners' dance class at the community centre, and the first lesson is on Saturday! There is a place for one more person, so I thought of you. Would you like to come with me? To be honest, I'm a bit nervous about going alone.\nPlease let me know what you think.\nHana\n\nWrite your email to Hana. In your email you should:\n- say yes and thank her\n- suggest where and when to meet before the class\n- ask what clothes or shoes to wear\n- ask how much the lesson costs.\n\nWrite about 100 words.",
+    "minPalabras": 90,
+    "maxPalabras": 130,
+    "modelo": "Hi Hana,\n\nThanks for your email! I'd love to come to the dance class with you. I have never danced in a class before, so I'm a little nervous too, but it sounds like fun.\n\nCould we meet at the bus stop outside the community centre at half past five? Then we can go in together and find a good place in the room.\n\nDo I need special clothes or shoes, or can I wear my normal trainers? Also, how much does the lesson cost? I'll bring some money just in case.\n\nWrite back soon!\n\nBest wishes,\nMateo",
+    "criterios": [
+     "The email says yes to the invitation and thanks Hana.",
+     "It suggests a place and a time to meet before the class.",
+     "It asks about clothes or shoes.",
+     "It asks about the price of the lesson.",
+     "It has a greeting, a closing and a friendly, informal style with clear paragraphs."
+    ]
+   }
+  ],
+  "examen": "b1",
+  "nombreParte": "Reply to an email",
+  "minutos": 20,
+  "examenNumero": 8,
+  "id": "g-b1-writing-1-x8"
+ },
+ {
+  "destreza": "writing",
+  "parte": 2,
+  "titulo": "Article or story",
+  "instrucciones": "Choose ONE of the two tasks. Write about 100 words.",
+  "elegir": 1,
+  "items": [
+   {
+    "n": 1,
+    "tipo": "redaccion",
+    "tipoTexto": "article",
+    "enunciado": "You see this announcement in an English-language magazine for young people.\n\nArticles wanted: \"Why not try a dance class?\"\nTell us why people of any age should try a beginners' dance class and what makes it enjoyable. The best articles will be published next month.\n\nWrite your article. Write about 100 words.",
+    "minPalabras": 90,
+    "maxPalabras": 130,
+    "modelo": "Why Not Try a Dance Class?\n\nMany people think dancing is only for the young, but that is not true. Last year I joined a beginners' class, and it changed my week.\n\nFirst, it is great exercise, and you don't notice you are working hard because the music is fun. Second, you meet new people. Everybody is learning, so nobody laughs if you make a mistake.\n\nAlso, you feel proud when you learn a new step. If you are thinking about it, don't wait. Find a class near you, wear comfortable shoes and enjoy yourself. You might be surprised how much you like it!",
+    "criterios": [
+     "The article has a title and a clear introduction.",
+     "It gives at least two reasons to try a dance class.",
+     "It says what makes a class enjoyable.",
+     "It speaks to the reader and ends with a recommendation.",
+     "It uses linkers (first, second, also) and a lively style."
+    ]
+   },
+   {
+    "n": 2,
+    "tipo": "redaccion",
+    "tipoTexto": "story",
+    "enunciado": "Your teacher has asked you to write a story for the school magazine. Your story must begin with this sentence:\n\nWhen Cyrus opened the door of the dance studio, the music stopped and everybody looked at him.\n\nWrite your story. Write about 100 words.",
+    "minPalabras": 90,
+    "maxPalabras": 130,
+    "modelo": "When Cyrus opened the door of the dance studio, the music stopped and everybody looked at him. He wanted to run away, but the teacher smiled and said, 'Come in! We were waiting for you.'\n\nCyrus put his bag on a chair and stood at the back. The first steps were difficult, and he stepped on his partner's foot twice. 'Sorry!' he said, red in the face. She laughed. 'Don't worry. I did the same last week.'\n\nAfter an hour, he could finally move to the music. When he left, he was tired but very happy, and he knew he would come back next Saturday.",
+    "criterios": [
+     "The story begins with the given sentence.",
+     "It has a clear beginning, middle and end.",
+     "It uses past tenses correctly (simple past and past continuous).",
+     "It includes some direct speech or feelings of the main character.",
+     "It uses linkers such as but, then, after and when."
+    ]
+   }
+  ],
+  "examen": "b1",
+  "nombreParte": "Article or story",
+  "minutos": 25,
+  "examenNumero": 8,
+  "id": "g-b1-writing-2-x8"
+ },
+ {
+  "destreza": "listening",
+  "parte": 1,
+  "titulo": "Seven short extracts",
+  "instrucciones": "You will hear seven short extracts. For each question, choose the correct answer, A, B or C.",
+  "audio": {
+   "hablantes": [
+    {
+     "id": "H1",
+     "descripcion": "a woman",
+     "voz": "en-GB-SoniaNeural"
+    },
+    {
+     "id": "C1",
+     "descripcion": "a man",
+     "voz": "en-GB-RyanNeural"
+    },
+    {
+     "id": "M1",
+     "descripcion": "a girl",
+     "voz": "en-GB-MaisieNeural"
+    },
+    {
+     "id": "S1",
+     "descripcion": "a man",
+     "voz": "en-GB-ThomasNeural"
+    },
+    {
+     "id": "C2",
+     "descripcion": "a woman",
+     "voz": "en-GB-LibbyNeural"
+    },
+    {
+     "id": "M2",
+     "descripcion": "a man",
+     "voz": "en-IE-ConnorNeural"
+    },
+    {
+     "id": "H2",
+     "descripcion": "a woman",
+     "voz": "en-AU-NatashaNeural"
+    },
+    {
+     "id": "S2",
+     "descripcion": "a woman",
+     "voz": "en-US-AriaNeural"
+    }
+   ],
+   "guion": [
+    {
+     "quien": "H1",
+     "texto": "Is the beginners' class still at six o'clock?"
+    },
+    {
+     "quien": "C1",
+     "texto": "No, it has changed. Seven is for the advanced group. Beginners start at half past seven now."
+    },
+    {
+     "quien": "H1",
+     "texto": "Great. That gives me time to have dinner."
+    },
+    {
+     "pausa": 3000
+    },
+    {
+     "quien": "M1",
+     "texto": "Do I need special dance shoes for Saturday?"
+    },
+    {
+     "quien": "S1",
+     "texto": "Not yet. Socks are fine. Just bring a bottle of water, because the room gets very hot."
+    },
+    {
+     "quien": "M1",
+     "texto": "And a towel?"
+    },
+    {
+     "quien": "S1",
+     "texto": "No, the studio has plenty of towels."
+    },
+    {
+     "pausa": 3000
+    },
+    {
+     "quien": "M2",
+     "texto": "Where is the class today? The main hall is closed."
+    },
+    {
+     "quien": "C2",
+     "texto": "They are cleaning the floor. We can't use the library, either, because of an exam. So we are in the small room next to the café."
+    },
+    {
+     "pausa": 3000
+    },
+    {
+     "quien": "H2",
+     "texto": "The teacher wants to practise in the park on Friday."
+    },
+    {
+     "quien": "S1",
+     "texto": "But it will rain all afternoon."
+    },
+    {
+     "quien": "H2",
+     "texto": "Then she will use the gym. The corridor is too narrow for twenty people."
+    },
+    {
+     "pausa": 3000
+    },
+    {
+     "quien": "S2",
+     "texto": "You look tired. Did you come by bus?"
+    },
+    {
+     "quien": "C1",
+     "texto": "It was full, and it's raining, so I couldn't use my bicycle. A neighbour gave me a lift in her car."
+    },
+    {
+     "pausa": 3000
+    },
+    {
+     "quien": "M2",
+     "texto": "Did you like the class?"
+    },
+    {
+     "quien": "H1",
+     "texto": "Yes! The music was a bit loud and the warm-up was too long, but the circle dance at the end was great fun."
+    },
+    {
+     "quien": "M2",
+     "texto": "I agree."
+    },
+    {
+     "pausa": 3000
+    },
+    {
+     "quien": "S1",
+     "texto": "We usually go for pizza after class. Do you want to come?"
+    },
+    {
+     "quien": "C2",
+     "texto": "I'd love to, but I have to study for a test. I'll go home and read."
+    },
+    {
+     "quien": "S1",
+     "texto": "OK. I'll just have a coffee at the café, then."
+    }
+   ],
+   "veces": 2,
+   "archivo": "audio/g-b1-listening-1-x8.mp3"
+  },
+  "items": [
+   {
+    "n": 1,
+    "tipo": "opciones",
+    "pregunta": "What time do the beginners start now?",
+    "opciones": [
+     "A clock showing six o'clock",
+     "A clock showing half past seven",
+     "A clock showing seven o'clock"
+    ],
+    "correcta": 1,
+    "explica": {
+     "regla": {
+      "en": "When a time changes, the new time comes after the change is announced: 'it has changed... now'.",
+      "es": "Cuando cambia una hora, la nueva llega después de avisar del cambio: 'it has changed... now'."
+     },
+     "correcto": {
+      "en": "The man says 'Beginners start at half past seven now.'",
+      "es": "El hombre dice 'Beginners start at half past seven now' (los principiantes empiezan ahora a las siete y media)."
+     },
+     "porOpcion": [
+      {
+       "en": "Six o'clock was the old time; the man says 'No, it has changed.'",
+       "es": "Las seis era la hora antigua; el hombre dice 'No, it has changed'."
+      },
+      null,
+      {
+       "en": "Seven is for the advanced group, not for beginners.",
+       "es": "Las siete es para el grupo avanzado, no para los principiantes."
+      }
+     ]
+    },
+    "explicacion": "When a time changes, the new time comes after the change is announced: 'it has changed... now'. The man says 'Beginners start at half past seven now.'"
+   },
+   {
+    "n": 2,
+    "tipo": "opciones",
+    "pregunta": "What does the man tell the girl to bring on Saturday?",
+    "opciones": [
+     "A pair of dance shoes",
+     "A big towel",
+     "A bottle of water"
+    ],
+    "correcta": 2,
+    "explica": {
+     "regla": {
+      "en": "Listen for what is refused ('Not yet', 'No') and for what is asked with 'just bring'.",
+      "es": "Fíjate en lo que se rechaza ('Not yet', 'No') y en lo que se pide con 'just bring'."
+     },
+     "correcto": {
+      "en": "He says 'Just bring a bottle of water, because the room gets very hot.'",
+      "es": "Dice 'Just bring a bottle of water, because the room gets very hot' (solo trae una botella de agua)."
+     },
+     "porOpcion": [
+      {
+       "en": "The girl asks about shoes, but he answers 'Not yet. Socks are fine.'",
+       "es": "La chica pregunta por los zapatos, pero él responde 'Not yet. Socks are fine'."
+      },
+      {
+       "en": "She asks about a towel, but he says 'the studio has plenty of towels.'",
+       "es": "Ella pregunta por la toalla, pero él dice 'the studio has plenty of towels'."
+      },
+      null
+     ]
+    },
+    "explicacion": "Listen for what is refused ('Not yet', 'No') and for what is asked with 'just bring'. He says 'Just bring a bottle of water, because the room gets very hot.'"
+   },
+   {
+    "n": 3,
+    "tipo": "opciones",
+    "pregunta": "Where is the class today?",
+    "opciones": [
+     "In the small room next to the café",
+     "In the main hall",
+     "In the library"
+    ],
+    "correcta": 0,
+    "explica": {
+     "regla": {
+      "en": "When two places are closed, the real place is the one after 'So we are...'.",
+      "es": "Cuando dos lugares están cerrados, el lugar real es el que viene después de 'So we are...'."
+     },
+     "correcto": {
+      "en": "The woman says 'So we are in the small room next to the café.'",
+      "es": "La mujer dice 'So we are in the small room next to the café' (estamos en la sala pequeña junto a la cafetería)."
+     },
+     "porOpcion": [
+      null,
+      {
+       "en": "The man asks about the main hall, but it is closed because they are cleaning the floor.",
+       "es": "El hombre pregunta por el salón principal, pero está cerrado porque limpian el suelo."
+      },
+      {
+       "en": "The library is not free either: 'We can't use the library, because of an exam.'",
+       "es": "La biblioteca tampoco está libre: 'We can't use the library, because of an exam'."
+      }
+     ]
+    },
+    "explicacion": "When two places are closed, the real place is the one after 'So we are...'. The woman says 'So we are in the small room next to the café.'"
+   },
+   {
+    "n": 4,
+    "tipo": "opciones",
+    "pregunta": "Where will the class practise on Friday?",
+    "opciones": [
+     "In the park",
+     "In the gym",
+     "In the corridor"
+    ],
+    "correcta": 1,
+    "explica": {
+     "regla": {
+      "en": "A first plan is often changed after 'but'. The final decision comes after 'Then'.",
+      "es": "El primer plan suele cambiar después de 'but'. La decisión final llega tras 'Then'."
+     },
+     "correcto": {
+      "en": "The woman says 'Then she will use the gym.'",
+      "es": "La mujer dice 'Then she will use the gym' (entonces usará el gimnasio)."
+     },
+     "porOpcion": [
+      {
+       "en": "The teacher wants the park, but the man says 'it will rain all afternoon.'",
+       "es": "La profesora quiere el parque, pero el hombre dice 'it will rain all afternoon'."
+      },
+      null,
+      {
+       "en": "The corridor is rejected: 'too narrow for twenty people.'",
+       "es": "El pasillo se descarta: 'too narrow for twenty people'."
+      }
+     ]
+    },
+    "explicacion": "A first plan is often changed after 'but'. The final decision comes after 'Then'. The woman says 'Then she will use the gym.'"
+   },
+   {
+    "n": 5,
+    "tipo": "opciones",
+    "pregunta": "How did the man get to the class?",
+    "opciones": [
+     "By bicycle",
+     "By bus",
+     "By car"
+    ],
+    "correcta": 2,
+    "explica": {
+     "regla": {
+      "en": "The speaker names the ways he could not use first. Listen for the one he actually used.",
+      "es": "El hablante nombra primero lo que no pudo usar. Escucha el medio que sí usó."
+     },
+     "correcto": {
+      "en": "He says 'A neighbour gave me a lift in her car.'",
+      "es": "Dice 'A neighbour gave me a lift in her car' (una vecina me trajo en su coche)."
+     },
+     "porOpcion": [
+      {
+       "en": "He could not use it: 'it's raining, so I couldn't use my bicycle.'",
+       "es": "No pudo usarla: 'it's raining, so I couldn't use my bicycle'."
+      },
+      {
+       "en": "The woman asks about the bus, but he says 'It was full.'",
+       "es": "La mujer pregunta por el autobús, pero él dice 'It was full'."
+      },
+      null
+     ]
+    },
+    "explicacion": "The speaker names the ways he could not use first. Listen for the one he actually used. He says 'A neighbour gave me a lift in her car.'"
+   },
+   {
+    "n": 6,
+    "tipo": "opciones",
+    "pregunta": "What did the woman enjoy most?",
+    "opciones": [
+     "The circle dance at the end",
+     "The loud music",
+     "The warm-up exercises"
+    ],
+    "correcta": 0,
+    "explica": {
+     "regla": {
+      "en": "After 'but', the speaker gives the main opinion. The things before 'but' are weaker.",
+      "es": "Después de 'but' el hablante da la opinión principal. Lo anterior es menos importante."
+     },
+     "correcto": {
+      "en": "She says 'but the circle dance at the end was great fun.'",
+      "es": "Dice 'but the circle dance at the end was great fun' (el baile en círculo del final fue muy divertido)."
+     },
+     "porOpcion": [
+      null,
+      {
+       "en": "She does not like it much: 'The music was a bit loud.'",
+       "es": "No le gusta mucho: 'The music was a bit loud'."
+      },
+      {
+       "en": "She complains about it: 'the warm-up was too long.'",
+       "es": "Se queja de él: 'the warm-up was too long'."
+      }
+     ]
+    },
+    "explicacion": "After 'but', the speaker gives the main opinion. The things before 'but' are weaker. She says 'but the circle dance at the end was great fun.'"
+   },
+   {
+    "n": 7,
+    "tipo": "opciones",
+    "pregunta": "What will the woman do after class?",
+    "opciones": [
+     "Eat pizza",
+     "Have a coffee",
+     "Study at home"
+    ],
+    "correcta": 2,
+    "explica": {
+     "regla": {
+      "en": "Check who does each thing. Here the man and the woman have different plans.",
+      "es": "Comprueba quién hace cada cosa. Aquí el hombre y la mujer tienen planes distintos."
+     },
+     "correcto": {
+      "en": "She says 'I have to study for a test. I'll go home and read.'",
+      "es": "Dice 'I have to study for a test. I'll go home and read' (tengo que estudiar; me iré a casa a leer)."
+     },
+     "porOpcion": [
+      {
+       "en": "The man invites her to eat pizza, but she says 'I'd love to, but...'.",
+       "es": "El hombre la invita a pizza, pero ella dice 'I'd love to, but...'."
+      },
+      {
+       "en": "The coffee is the man's plan: 'I'll just have a coffee at the café.'",
+       "es": "El café es el plan del hombre: 'I'll just have a coffee at the café'."
+      },
+      null
+     ]
+    },
+    "explicacion": "Check who does each thing. Here the man and the woman have different plans. She says 'I have to study for a test. I'll go home and read.'"
+   }
+  ],
+  "examen": "b1",
+  "nombreParte": "Seven short extracts",
+  "minutos": 9,
+  "examenNumero": 8,
+  "id": "g-b1-listening-1-x8"
+ },
+ {
+  "destreza": "listening",
+  "parte": 2,
+  "titulo": "Six short conversations",
+  "instrucciones": "You will hear six short conversations. For each question, choose the correct answer, A, B or C.",
+  "audio": {
+   "hablantes": [
+    {
+     "id": "C1",
+     "descripcion": "a man",
+     "voz": "en-GB-RyanNeural"
+    },
+    {
+     "id": "C2",
+     "descripcion": "a woman",
+     "voz": "en-GB-LibbyNeural"
+    },
+    {
+     "id": "M1",
+     "descripcion": "a girl",
+     "voz": "en-GB-MaisieNeural"
+    },
+    {
+     "id": "M2",
+     "descripcion": "a boy or a man",
+     "voz": "en-IE-ConnorNeural"
+    },
+    {
+     "id": "H1",
+     "descripcion": "a woman, a dance teacher",
+     "voz": "en-GB-SoniaNeural"
+    },
+    {
+     "id": "S1",
+     "descripcion": "a man",
+     "voz": "en-GB-ThomasNeural"
+    },
+    {
+     "id": "H2",
+     "descripcion": "a woman, a shop assistant",
+     "voz": "en-AU-NatashaNeural"
+    },
+    {
+     "id": "S2",
+     "descripcion": "a woman",
+     "voz": "en-US-AriaNeural"
+    }
+   ],
+   "guion": [
+    {
+     "quien": "C2",
+     "texto": "Hello, I booked the Monday class, but now I have to work late every Monday. Can I move to Wednesday? I don't want to cancel. I really like the teacher."
+    },
+    {
+     "quien": "C1",
+     "texto": "Let me look. Yes, there are two free places on Wednesday evening."
+    },
+    {
+     "quien": "C2",
+     "texto": "Lovely. Is the lesson at the same time?"
+    },
+    {
+     "quien": "C1",
+     "texto": "Yes, seven o'clock. I'll change your booking now."
+    },
+    {
+     "pausa": 3000
+    },
+    {
+     "quien": "M2",
+     "texto": "I think I'll stop going to the class. Everyone else is much better than me. Maybe I need a new partner, or extra help from the teacher."
+    },
+    {
+     "quien": "M1",
+     "texto": "That's not true. It was only your second lesson. I couldn't even turn around in mine."
+    },
+    {
+     "quien": "M2",
+     "texto": "Really?"
+    },
+    {
+     "quien": "M1",
+     "texto": "Yes! Forget about that. Just come to one more lesson and then decide."
+    },
+    {
+     "quien": "M2",
+     "texto": "All right. Just one more."
+    },
+    {
+     "pausa": 3000
+    },
+    {
+     "quien": "S1",
+     "texto": "Is it true we are going to dance in front of people at the end of term?"
+    },
+    {
+     "quien": "H1",
+     "texto": "Yes, but only your families. It's not a competition. It's just a happy evening."
+    },
+    {
+     "quien": "S1",
+     "texto": "How many chairs do we need?"
+    },
+    {
+     "quien": "H1",
+     "texto": "That's why I need to know by Friday who is coming."
+    },
+    {
+     "pausa": 3000
+    },
+    {
+     "quien": "C1",
+     "texto": "I'd like soft dance shoes for a beginner, please."
+    },
+    {
+     "quien": "H2",
+     "texto": "These leather ones are very comfortable. They cost forty pounds."
+    },
+    {
+     "quien": "C1",
+     "texto": "Oh, that's more than I wanted to spend. Do you have anything cheaper?"
+    },
+    {
+     "quien": "H2",
+     "texto": "These cloth ones are twenty-five. Or you can come back next week, when the leather ones are on sale."
+    },
+    {
+     "quien": "C1",
+     "texto": "No, I need them for Monday. Those are fine. I'll take them."
+    },
+    {
+     "pausa": 3000
+    },
+    {
+     "quien": "S2",
+     "texto": "I thought you joined the dance class to get fit."
+    },
+    {
+     "quien": "S1",
+     "texto": "I did, but that's not why I go now."
+    },
+    {
+     "quien": "S2",
+     "texto": "Really? Why do you go, then?"
+    },
+    {
+     "quien": "S2",
+     "texto": "For the competitions?"
+    },
+    {
+     "quien": "S1",
+     "texto": "No, I don't care about prizes. It's the people. Last week we all had dinner together after the lesson, and it was great fun."
+    },
+    {
+     "pausa": 3000
+    },
+    {
+     "quien": "C2",
+     "texto": "I tried a video lesson at home. It was cheaper, but my living room is too small."
+    },
+    {
+     "quien": "M2",
+     "texto": "And nobody tells you when you do something wrong."
+    },
+    {
+     "quien": "C2",
+     "texto": "Exactly. I think a real class is much better."
+    },
+    {
+     "quien": "M2",
+     "texto": "I agree. I learn more with a teacher."
+    }
+   ],
+   "veces": 2,
+   "archivo": "audio/g-b1-listening-2-x8.mp3"
+  },
+  "items": [
+   {
+    "n": 1,
+    "tipo": "opciones",
+    "pregunta": "Why does the woman phone the dance studio?",
+    "opciones": [
+     "To cancel her place",
+     "To change her class day",
+     "To ask about a new teacher"
+    ],
+    "correcta": 1,
+    "explica": {
+     "regla": {
+      "en": "The reason for a call is usually in the first sentence, often with 'Can I...?'.",
+      "es": "El motivo de una llamada suele estar en la primera frase, a menudo con 'Can I...?'."
+     },
+     "correcto": {
+      "en": "She asks 'Can I move to Wednesday?' because she works late on Mondays.",
+      "es": "Pregunta 'Can I move to Wednesday?' porque trabaja hasta tarde los lunes."
+     },
+     "porOpcion": [
+      {
+       "en": "She says 'I don't want to cancel'; she asks to move to Wednesday.",
+       "es": "Dice 'I don't want to cancel'; pide cambiarse al miércoles."
+      },
+      null,
+      {
+       "en": "She only says 'I really like the teacher'; she does not ask about a new one.",
+       "es": "Solo dice 'I really like the teacher'; no pregunta por uno nuevo."
+      }
+     ]
+    },
+    "explicacion": "The reason for a call is usually in the first sentence, often with 'Can I...?'. She asks 'Can I move to Wednesday?' because she works late on Mondays."
+   },
+   {
+    "n": 2,
+    "tipo": "opciones",
+    "pregunta": "What does the girl want the boy to do?",
+    "opciones": [
+     "Go to one more lesson",
+     "Ask the teacher for help",
+     "Find a new partner"
+    ],
+    "correcta": 0,
+    "explica": {
+     "regla": {
+      "en": "A suggestion often uses an order such as 'Come to...'. It gives the speaker's wish.",
+      "es": "Una sugerencia suele usar una orden como 'Come to...'. Indica lo que quiere el hablante."
+     },
+     "correcto": {
+      "en": "She says 'Come to one more lesson and then decide.'",
+      "es": "Dice 'Come to one more lesson and then decide' (ven a una clase más y luego decide)."
+     },
+     "porOpcion": [
+      null,
+      {
+       "en": "The boy talks about 'extra help from the teacher', but she answers 'Forget about that.'",
+       "es": "El chico habla de 'extra help from the teacher', pero ella contesta 'Forget about that'."
+      },
+      {
+       "en": "The boy says 'Maybe I need a new partner', but she tells him to forget about that.",
+       "es": "El chico dice 'Maybe I need a new partner', pero ella le dice que se olvide de eso."
+      }
+     ]
+    },
+    "explicacion": "A suggestion often uses an order such as 'Come to...'. It gives the speaker's wish. She says 'Come to one more lesson and then decide.'"
+   },
+   {
+    "n": 3,
+    "tipo": "opciones",
+    "pregunta": "What is the teacher talking about?",
+    "opciones": [
+     "A competition for the students",
+     "A request for money for chairs",
+     "A show for the students' families"
+    ],
+    "correcta": 2,
+    "explica": {
+     "regla": {
+      "en": "For the general idea, join the details: 'in front of people', 'your families', 'a happy evening'.",
+      "es": "Para la idea general, une los detalles: 'in front of people', 'your families', 'a happy evening'."
+     },
+     "correcto": {
+      "en": "She says 'Yes, but only your families. It's not a competition.'",
+      "es": "Dice 'Yes, but only your families. It's not a competition' (solo vuestras familias; no es un concurso)."
+     },
+     "porOpcion": [
+      {
+       "en": "She says clearly 'It's not a competition.'",
+       "es": "Dice claramente 'It's not a competition'."
+      },
+      {
+       "en": "Chairs are mentioned, but nobody talks about money.",
+       "es": "Se mencionan las sillas, pero nadie habla de dinero."
+      },
+      null
+     ]
+    },
+    "explicacion": "For the general idea, join the details: 'in front of people', 'your families', 'a happy evening'. She says 'Yes, but only your families. It's not a competition.'"
+   },
+   {
+    "n": 4,
+    "tipo": "opciones",
+    "pregunta": "What does the customer decide to do?",
+    "opciones": [
+     "Come back next week",
+     "Buy the cheaper shoes",
+     "Buy the leather shoes"
+    ],
+    "correcta": 1,
+    "explica": {
+     "regla": {
+      "en": "In shopping dialogues, the decision comes at the end: 'I'll take them.'",
+      "es": "En los diálogos de compras, la decisión llega al final: 'I'll take them'."
+     },
+     "correcto": {
+      "en": "After hearing 'twenty-five', he says 'Those are fine. I'll take them.'",
+      "es": "Tras oír 'twenty-five', dice 'Those are fine. I'll take them' (me llevo esos)."
+     },
+     "porOpcion": [
+      {
+       "en": "The assistant offers 'come back next week', but he says 'No, I need them for Monday.'",
+       "es": "La dependienta le ofrece volver la semana que viene, pero él dice 'No, I need them for Monday'."
+      },
+      null,
+      {
+       "en": "The leather ones cost forty pounds, which is 'more than I wanted to spend.'",
+       "es": "Los de cuero cuestan cuarenta libras, 'more than I wanted to spend'."
+      }
+     ]
+    },
+    "explicacion": "In shopping dialogues, the decision comes at the end: 'I'll take them.' After hearing 'twenty-five', he says 'Those are fine. I'll take them.'"
+   },
+   {
+    "n": 5,
+    "tipo": "opciones",
+    "pregunta": "Why does the man enjoy the dance class now?",
+    "opciones": [
+     "He is trying to get fit",
+     "He hopes to win a prize",
+     "He enjoys meeting people"
+    ],
+    "correcta": 2,
+    "explica": {
+     "regla": {
+      "en": "When a speaker says 'that's not why I go now', the first reason is old and the new reason follows.",
+      "es": "Cuando alguien dice 'that's not why I go now', el primer motivo es antiguo y el nuevo viene después."
+     },
+     "correcto": {
+      "en": "He says 'It's the people. Last week we all had dinner together.'",
+      "es": "Dice 'It's the people. Last week we all had dinner together' (la gente; cenamos todos juntos)."
+     },
+     "porOpcion": [
+      {
+       "en": "That was his first reason, but he says 'that's not why I go now.'",
+       "es": "Ese fue su primer motivo, pero dice 'that's not why I go now'."
+      },
+      {
+       "en": "She asks 'For the competitions?' and he says 'I don't care about prizes.'",
+       "es": "Ella pregunta 'For the competitions?' y él dice 'I don't care about prizes'."
+      },
+      null
+     ]
+    },
+    "explicacion": "When a speaker says 'that's not why I go now', the first reason is old and the new reason follows. He says 'It's the people. Last week we all had dinner together.'"
+   },
+   {
+    "n": 6,
+    "tipo": "opciones",
+    "pregunta": "What do the speakers agree about?",
+    "opciones": [
+     "A real class is better than a video lesson",
+     "Video lessons are cheaper than classes",
+     "Learning to dance is too difficult"
+    ],
+    "correcta": 0,
+    "explica": {
+     "regla": {
+      "en": "Words such as 'Exactly' and 'I agree' show the idea that both speakers share.",
+      "es": "Palabras como 'Exactly' y 'I agree' muestran la idea que comparten los dos hablantes."
+     },
+     "correcto": {
+      "en": "She says 'a real class is much better' and he answers 'I agree. I learn more with a teacher.'",
+      "es": "Ella dice 'a real class is much better' y él responde 'I agree. I learn more with a teacher'."
+     },
+     "porOpcion": [
+      null,
+      {
+       "en": "She says the video lesson 'was cheaper', but they agree about something else: a real class is better.",
+       "es": "Ella dice que la clase en vídeo 'was cheaper', pero en lo que coinciden es en otra cosa: la clase de verdad es mejor."
+      },
+      {
+       "en": "They say video lessons are hard to follow, not that dancing is too difficult.",
+       "es": "Dicen que las clases en vídeo son difíciles de seguir, no que bailar sea demasiado difícil."
+      }
+     ]
+    },
+    "explicacion": "Words such as 'Exactly' and 'I agree' show the idea that both speakers share. She says 'a real class is much better' and he answers 'I agree. I learn more with a teacher.'"
+   }
+  ],
+  "examen": "b1",
+  "nombreParte": "Six short conversations",
+  "minutos": 9,
+  "examenNumero": 8,
+  "id": "g-b1-listening-2-x8"
+ },
+ {
+  "destreza": "listening",
+  "parte": 3,
+  "titulo": "Notes from a talk",
+  "instrucciones": "You will hear a talk for parents and teenagers. Complete the notes with ONE word in each gap.",
+  "texto": "Family evening talk: sharing a bedroom\n\nSpeaker's job: family {{1}}\nWhat many teenagers like: with a brother in the room, they never feel {{2}}\nBiggest problem: {{3}}\nDylan could not change his {{4}} in peace\nIdea 1: divide the room with a bookcase or a {{5}}\nIdea 2: the older brother can use the room on {{6}} afternoons",
+  "audio": {
+   "hablantes": [
+    {
+     "id": "T",
+     "descripcion": "Tamsin Nowak, a family counsellor giving a talk",
+     "voz": "en-GB-SoniaNeural"
+    }
+   ],
+   "guion": [
+    {
+     "quien": "T",
+     "texto": "Good evening, everyone, and thank you for coming to our family evening. My name is Tamsin Nowak, and I work with families as a counsellor. Tonight I want to talk about something many of you know very well: sharing a bedroom with a younger brother."
+    },
+    {
+     "pausa": 800
+    },
+    {
+     "quien": "T",
+     "texto": "Let me start with the good news. Many teenagers say they like having a brother in the room. They talk about their day before they sleep, and they never feel alone. Some even say that they sleep better."
+    },
+    {
+     "pausa": 800
+    },
+    {
+     "quien": "T",
+     "texto": "But there are problems too. The biggest one, in my experience, is noise. A younger child often goes to bed at eight, while a teenager wants to study until ten. The second problem is privacy. Dylan, a boy I met some years ago, told me he could not even change his clothes in peace. And of course there is the mess. Toys on the floor, socks under the bed."
+    },
+    {
+     "pausa": 800
+    },
+    {
+     "quien": "T",
+     "texto": "So what can families do? I have three simple ideas. First, divide the room. A bookcase or a curtain can make two small areas, and each boy has his own corner. Second, make a timetable. For example, the younger brother can use the room for games on Saturday mornings, and the older one can have it on Sunday afternoons. Third, choose one quiet hour every evening, when nobody plays music or watches videos. Headphones help a lot here."
+    },
+    {
+     "pausa": 800
+    },
+    {
+     "quien": "T",
+     "texto": "Finally, remember that this time will not last for ever. Dylan is twenty now, and he told me that when his brother Niall grew older, they became best friends. So be patient, and talk about small problems before they become big ones. Thank you, and now I am happy to answer your questions."
+    }
+   ],
+   "veces": 2,
+   "archivo": "audio/g-b1-listening-3-x8.mp3"
+  },
+  "items": [
+   {
+    "n": 1,
+    "tipo": "palabra",
+    "pregunta": "Gap 1: the speaker's job",
+    "correctas": [
+     "counsellor",
+     "counselor"
+    ],
+    "explica": {
+     "error": {
+      "en": "Some students write 'teacher' or 'parent' because the talk is for families, but she says what her own job is.",
+      "es": "Algunos escriben «teacher» o «parent» porque la charla es para familias, pero ella dice cuál es su propio trabajo."
+     },
+     "regla": {
+      "en": "In a talk, the speaker often says their job near the start, after 'My name is…'.",
+      "es": "En una charla, quien habla suele decir su profesión al principio, después de «My name is…»."
+     },
+     "correcto": {
+      "en": "She says: 'I work with families as a counsellor.' So the answer is 'counsellor'.",
+      "es": "Dice: «I work with families as a counsellor». La respuesta es «counsellor»."
+     }
+    },
+    "explicacion": "In a talk, the speaker often says their job near the start, after 'My name is…'. She says: 'I work with families as a counsellor.' So the answer is 'counsellor'."
+   },
+   {
+    "n": 2,
+    "tipo": "palabra",
+    "pregunta": "Gap 2: what teenagers never feel",
+    "correctas": [
+     "alone",
+     "lonely"
+    ],
+    "explica": {
+     "error": {
+      "en": "Students may write 'tired' or 'angry' because the talk is about problems, but this is the good news.",
+      "es": "Algunos ponen «tired» o «angry» porque la charla trata de problemas, pero esto es la parte buena."
+     },
+     "regla": {
+      "en": "Listen for the words after 'Let me start with the good news': the notes use the same idea.",
+      "es": "Atiende a lo que viene después de «Let me start with the good news»: las notas usan la misma idea."
+     },
+     "correcto": {
+      "en": "She says: 'they never feel alone'. So the answer is 'alone'.",
+      "es": "Dice: «they never feel alone». La respuesta es «alone»."
+     }
+    },
+    "explicacion": "Listen for the words after 'Let me start with the good news': the notes use the same idea. She says: 'they never feel alone'. So the answer is 'alone'."
+   },
+   {
+    "n": 3,
+    "tipo": "palabra",
+    "pregunta": "Gap 3: the biggest problem",
+    "correctas": [
+     "noise"
+    ],
+    "explica": {
+     "error": {
+      "en": "Students write 'privacy' or 'mess' because they hear them too, but they are not the biggest problem.",
+      "es": "Algunos escriben «privacy» o «mess» porque también se oyen, pero no son el mayor problema."
+     },
+     "regla": {
+      "en": "When a note says 'biggest', listen for words like 'the biggest one' and write the word that comes right after.",
+      "es": "Cuando la nota dice «biggest», escucha «the biggest one» y escribe la palabra que viene justo después."
+     },
+     "correcto": {
+      "en": "She says: 'The biggest one, in my experience, is noise.' So the answer is 'noise'.",
+      "es": "Dice: «The biggest one, in my experience, is noise». La respuesta es «noise»."
+     }
+    },
+    "explicacion": "When a note says 'biggest', listen for words like 'the biggest one' and write the word that comes right after. She says: 'The biggest one, in my experience, is noise.' So the answer is 'noise'."
+   },
+   {
+    "n": 4,
+    "tipo": "palabra",
+    "pregunta": "Gap 4: what Dylan could not change in peace",
+    "correctas": [
+     "clothes",
+     "clothing"
+    ],
+    "explica": {
+     "error": {
+      "en": "Students may write 'room' or 'bed' because they hear 'room' and 'bed' nearby, but the sentence is about private things.",
+      "es": "Algunos ponen «room» o «bed» porque se oyen cerca, pero la frase habla de algo privado."
+     },
+     "regla": {
+      "en": "The note repeats the verb 'change', so listen for what comes after 'change his'.",
+      "es": "La nota repite el verbo «change», así que escucha lo que va después de «change his»."
+     },
+     "correcto": {
+      "en": "She says: 'he could not even change his clothes in peace'. So the answer is 'clothes'.",
+      "es": "Dice: «he could not even change his clothes in peace». La respuesta es «clothes»."
+     }
+    },
+    "explicacion": "The note repeats the verb 'change', so listen for what comes after 'change his'. She says: 'he could not even change his clothes in peace'. So the answer is 'clothes'."
+   },
+   {
+    "n": 5,
+    "tipo": "palabra",
+    "pregunta": "Gap 5: another way to divide the room",
+    "correctas": [
+     "curtain",
+     "curtains"
+    ],
+    "explica": {
+     "error": {
+      "en": "Students may write 'wall' or 'door' because they think of ways to divide a room, but she names something else.",
+      "es": "Algunos escriben «wall» o «door» porque piensan en formas de dividir una habitación, pero ella nombra otra cosa."
+     },
+     "regla": {
+      "en": "Listen for 'or': the note gives the first thing (bookcase) and you need the second.",
+      "es": "Atiende a «or»: la nota da la primera cosa (bookcase) y tú necesitas la segunda."
+     },
+     "correcto": {
+      "en": "She says: 'A bookcase or a curtain can make two small areas.' So the answer is 'curtain'.",
+      "es": "Dice: «A bookcase or a curtain can make two small areas». La respuesta es «curtain»."
+     }
+    },
+    "explicacion": "Listen for 'or': the note gives the first thing (bookcase) and you need the second. She says: 'A bookcase or a curtain can make two small areas.' So the answer is 'curtain'."
+   },
+   {
+    "n": 6,
+    "tipo": "palabra",
+    "pregunta": "Gap 6: the day for the older brother",
+    "correctas": [
+     "Sunday"
+    ],
+    "explica": {
+     "error": {
+      "en": "Students write 'Saturday' because it is the first day they hear, but that day is for the younger brother.",
+      "es": "Algunos escriben «Saturday» porque es el primer día que oyen, pero ese día es para el hermano pequeño."
+     },
+     "regla": {
+      "en": "When two days are mentioned, check who each day is for: the note asks about the older brother.",
+      "es": "Cuando se mencionan dos días, comprueba para quién es cada uno: la nota pregunta por el hermano mayor."
+     },
+     "correcto": {
+      "en": "She says: 'the older one can have it on Sunday afternoons'. So the answer is 'Sunday'.",
+      "es": "Dice: «the older one can have it on Sunday afternoons». La respuesta es «Sunday»."
+     }
+    },
+    "explicacion": "When two days are mentioned, check who each day is for: the note asks about the older brother. She says: 'the older one can have it on Sunday afternoons'. So the answer is 'Sunday'."
+   }
+  ],
+  "examen": "b1",
+  "nombreParte": "Notes from a talk",
+  "minutos": 8,
+  "examenNumero": 8,
+  "id": "g-b1-listening-3-x8"
+ },
+ {
+  "destreza": "listening",
+  "parte": 4,
+  "titulo": "An interview",
+  "instrucciones": "You will hear an interview with a teenager who writes a blog. For each question, choose the correct answer, A, B or C.",
+  "audio": {
+   "hablantes": [
+    {
+     "id": "N",
+     "descripcion": "Nora Imrie, a radio interviewer (a woman)",
+     "voz": "en-GB-LibbyNeural"
+    },
+    {
+     "id": "T",
+     "descripcion": "Teodor Ibarra, a seventeen-year-old boy who writes a blog",
+     "voz": "en-GB-RyanNeural"
+    }
+   ],
+   "guion": [
+    {
+     "quien": "N",
+     "texto": "Today I'm talking to Teodor Ibarra, who is seventeen and writes a blog about sharing a bedroom with his younger brother. Welcome, Teodor."
+    },
+    {
+     "quien": "T",
+     "texto": "Thanks, Nora. It's good to be here."
+    },
+    {
+     "quien": "N",
+     "texto": "Your blog is called Half a Room. Why did you start it?"
+    },
+    {
+     "quien": "T",
+     "texto": "At first I just wanted somewhere to complain. I was so angry about having no space. But after a few weeks, other teenagers began to write to me about the same problems. Now I feel less alone, and that's nice."
+    },
+    {
+     "pausa": 800
+    },
+    {
+     "quien": "N",
+     "texto": "What do you find hardest about sharing?"
+    },
+    {
+     "quien": "T",
+     "texto": "Honestly, it isn't the noise. I can sleep through almost anything. The hardest thing is that I can never be alone when I'm in a bad mood. Ivan is nine, and he always asks me what's wrong."
+    },
+    {
+     "quien": "N",
+     "texto": "That must be annoying."
+    },
+    {
+     "quien": "T",
+     "texto": "It was, at first. But now I think it's quite sweet. He just wants to help, and sometimes he really does."
+    },
+    {
+     "pausa": 800
+    },
+    {
+     "quien": "N",
+     "texto": "Did your parents think about moving one of you to another room?"
+    },
+    {
+     "quien": "T",
+     "texto": "There's a small room, but it's full of boxes and my dad's old tools. Mum said we could clear it out. But I said no. I like knowing that Ivan is right there if he feels ill at night. Last summer he was ill for a week, and I could help him straight away."
+    },
+    {
+     "pausa": 800
+    },
+    {
+     "quien": "N",
+     "texto": "So what has sharing taught you?"
+    },
+    {
+     "quien": "T",
+     "texto": "To be patient, I think. I used to get upset when he touched my things. Now we have a rule. He asks first, and I usually say yes."
+    },
+    {
+     "quien": "N",
+     "texto": "Many of your readers want advice. What would you tell a teenager who is about to share a room?"
+    },
+    {
+     "quien": "T",
+     "texto": "Don't wait for problems to appear. Sit down with your brother or sister and make the rules together. If the younger one helps to choose them, he'll follow them more easily."
+    },
+    {
+     "pausa": 800
+    },
+    {
+     "quien": "N",
+     "texto": "And do you ever imagine having a room of your own?"
+    },
+    {
+     "quien": "T",
+     "texto": "Of course! Next year I'm going to study in another city, so I'll finally have my own room. But I think I'll miss Ivan more than I expect."
+    },
+    {
+     "quien": "N",
+     "texto": "Well, thank you, Teodor, and good luck."
+    }
+   ],
+   "veces": 2,
+   "archivo": "audio/g-b1-listening-4-x8.mp3"
+  },
+  "items": [
+   {
+    "n": 1,
+    "tipo": "opciones",
+    "pregunta": "Why did Teodor start his blog?",
+    "opciones": [
+     "He wanted somewhere to complain.",
+     "He wanted to give advice.",
+     "He wanted to make friends online."
+    ],
+    "correcta": 0,
+    "explica": {
+     "regla": {
+      "en": "Listen to the reason at the start ('At first'), not to what happened later.",
+      "es": "Escucha el motivo del principio ('At first'), no lo que pasó después."
+     },
+     "correcto": {
+      "en": "He says: 'At first I just wanted somewhere to complain.'",
+      "es": "Dice: 'At first I just wanted somewhere to complain'."
+     },
+     "porOpcion": [
+      null,
+      {
+       "en": "He never says he wanted to give advice when he began.",
+       "es": "Nunca dice que quisiera dar consejos al empezar."
+      },
+      {
+       "en": "Other teenagers wrote to him later, but he did not start the blog to make friends.",
+       "es": "Otros adolescentes le escribieron más tarde, pero no empezó el blog para hacer amigos."
+      }
+     ]
+    },
+    "explicacion": "Listen to the reason at the start ('At first'), not to what happened later. He says: 'At first I just wanted somewhere to complain.'"
+   },
+   {
+    "n": 2,
+    "tipo": "opciones",
+    "pregunta": "What does Teodor find hardest about sharing a room?",
+    "opciones": [
+     "The noise Ivan makes at night.",
+     "Ivan touching his things.",
+     "Never being alone when he is upset."
+    ],
+    "correcta": 2,
+    "explica": {
+     "regla": {
+      "en": "Listen for negatives: when he says 'it isn't…', that is not the answer.",
+      "es": "Atiende a las negaciones: cuando dice 'it isn't…', eso no es la respuesta."
+     },
+     "correcto": {
+      "en": "He says: 'The hardest thing is that I can never be alone when I'm in a bad mood.'",
+      "es": "Dice: 'The hardest thing is that I can never be alone when I'm in a bad mood'."
+     },
+     "porOpcion": [
+      {
+       "en": "He says: 'it isn't the noise. I can sleep through almost anything.'",
+       "es": "Dice: 'it isn't the noise. I can sleep through almost anything'."
+      },
+      {
+       "en": "He used to get upset about this, but now they have a rule.",
+       "es": "Antes le molestaba, pero ahora tienen una norma."
+      },
+      null
+     ]
+    },
+    "explicacion": "Listen for negatives: when he says 'it isn't…', that is not the answer. He says: 'The hardest thing is that I can never be alone when I'm in a bad mood.'"
+   },
+   {
+    "n": 3,
+    "tipo": "opciones",
+    "pregunta": "How does Teodor feel now about Ivan's questions?",
+    "opciones": [
+     "They still annoy him.",
+     "They are a kind way to help.",
+     "He would like Ivan to ask fewer."
+    ],
+    "correcta": 1,
+    "explica": {
+     "regla": {
+      "en": "Notice time words: 'at first' is the past, 'now' is the answer.",
+      "es": "Fíjate en las palabras de tiempo: 'at first' es el pasado, 'now' es la respuesta."
+     },
+     "correcto": {
+      "en": "He says: 'Now I think it's quite sweet. He just wants to help.'",
+      "es": "Dice: 'Now I think it's quite sweet. He just wants to help'."
+     },
+     "porOpcion": [
+      {
+       "en": "Tempting because he says 'It was, at first', but he adds 'But now…'.",
+       "es": "Tienta porque dice 'It was, at first', pero añade 'But now…'."
+      },
+      null,
+      {
+       "en": "He never says he wants fewer questions.",
+       "es": "Nunca dice que quiera menos preguntas."
+      }
+     ]
+    },
+    "explicacion": "Notice time words: 'at first' is the past, 'now' is the answer. He says: 'Now I think it's quite sweet. He just wants to help.'"
+   },
+   {
+    "n": 4,
+    "tipo": "opciones",
+    "pregunta": "Why did Teodor decide to stay in the shared room?",
+    "opciones": [
+     "He likes being near Ivan at night.",
+     "The other room was full of boxes.",
+     "His parents wanted them to share."
+    ],
+    "correcta": 0,
+    "explica": {
+     "regla": {
+      "en": "Listen for the reason after 'But I said no': it is his own decision.",
+      "es": "Escucha el motivo tras 'But I said no': es su propia decisión."
+     },
+     "correcto": {
+      "en": "He says: 'I like knowing that Ivan is right there if he feels ill at night.'",
+      "es": "Dice: 'I like knowing that Ivan is right there if he feels ill at night'."
+     },
+     "porOpcion": [
+      null,
+      {
+       "en": "The boxes are mentioned, but Mum 'said we could clear it out', so they were not the reason.",
+       "es": "Se mencionan las cajas, pero su madre 'said we could clear it out', así que no fue el motivo."
+      },
+      {
+       "en": "His mum offered another room, so his parents did not insist on sharing.",
+       "es": "Su madre ofreció otra habitación, así que sus padres no insistían en que compartieran."
+      }
+     ]
+    },
+    "explicacion": "Listen for the reason after 'But I said no': it is his own decision. He says: 'I like knowing that Ivan is right there if he feels ill at night.'"
+   },
+   {
+    "n": 5,
+    "tipo": "opciones",
+    "pregunta": "What advice does Teodor give to a teenager who is about to share a room?",
+    "opciones": [
+     "Let the younger one make all the rules.",
+     "Wait to see which problems appear.",
+     "Make the rules together at the start."
+    ],
+    "correcta": 2,
+    "explica": {
+     "regla": {
+      "en": "Advice often comes with a command: 'Don't wait…' means the opposite of waiting.",
+      "es": "Los consejos suelen venir con una orden: 'Don't wait…' significa lo contrario de esperar."
+     },
+     "correcto": {
+      "en": "He says: 'Don't wait for problems to appear. Sit down… and make the rules together.'",
+      "es": "Dice: 'Don't wait for problems to appear. Sit down… and make the rules together'."
+     },
+     "porOpcion": [
+      {
+       "en": "He says the younger one 'helps to choose' the rules, not that he makes all of them.",
+       "es": "Dice que el menor 'helps to choose' las normas, no que las haga todas."
+      },
+      {
+       "en": "He says exactly the opposite: 'Don't wait for problems to appear.'",
+       "es": "Dice justo lo contrario: 'Don't wait for problems to appear'."
+      },
+      null
+     ]
+    },
+    "explicacion": "Advice often comes with a command: 'Don't wait…' means the opposite of waiting. He says: 'Don't wait for problems to appear. Sit down… and make the rules together.'"
+   },
+   {
+    "n": 6,
+    "tipo": "opciones",
+    "pregunta": "How will Teodor probably feel when he has his own room next year?",
+    "opciones": [
+     "He will have no more problems.",
+     "He will miss his younger brother.",
+     "He will worry about his studies."
+    ],
+    "correcta": 1,
+    "explica": {
+     "regla": {
+      "en": "Listen for 'But' at the end: it often gives the speaker's real feeling.",
+      "es": "Atiende al 'But' del final: suele dar el sentimiento real del hablante."
+     },
+     "correcto": {
+      "en": "He says: 'But I think I'll miss Ivan more than I expect.'",
+      "es": "Dice: 'But I think I'll miss Ivan more than I expect'."
+     },
+     "porOpcion": [
+      {
+       "en": "Tempting because he says 'Of course!' to having a room, but then he says he will miss Ivan.",
+       "es": "Tienta porque dice 'Of course!' a tener su cuarto, pero luego dice que echará de menos a Ivan."
+      },
+      null,
+      {
+       "en": "He says he will study in another city, but he never says he is worried.",
+       "es": "Dice que estudiará en otra ciudad, pero nunca dice que esté preocupado."
+      }
+     ]
+    },
+    "explicacion": "Listen for 'But' at the end: it often gives the speaker's real feeling. He says: 'But I think I'll miss Ivan more than I expect.'"
+   }
+  ],
+  "examen": "b1",
+  "nombreParte": "An interview",
+  "minutos": 9,
+  "examenNumero": 8,
+  "id": "g-b1-listening-4-x8"
+ },
+ {
+  "destreza": "speaking",
+  "parte": 1,
+  "titulo": "Interview",
+  "instrucciones": "Answer the examiner's questions about yourself. Give reasons and examples.",
+  "items": [
+   {
+    "n": 1,
+    "tipo": "hablar",
+    "interlocutor": "Good morning. My name is Ms Vasquez, and this is my colleague. Please sit down. I would like to ask you some questions about yourself. Let's begin.",
+    "preguntas": [
+     "Where do you live, and what do you like about your area?",
+     "What do you study, or what work do you do?",
+     "What do you like doing in your free time?",
+     "What is your favourite food, and can you cook it?",
+     "What are you going to do next weekend?",
+     "Where did you go on your last holiday, and what did you do there?"
+    ],
+    "segundos": 120,
+    "modelo": "A good answer gives full replies with reasons and examples: the student's home and area, school or work, free-time activities, a favourite dish, plans for the weekend and a past holiday. They use present, future (going to) and past tenses correctly and add extra detail."
+   }
+  ],
+  "examen": "b1",
+  "nombreParte": "Interview",
+  "minutos": 2,
+  "examenNumero": 8,
+  "id": "g-b1-speaking-1-x8"
+ },
+ {
+  "destreza": "speaking",
+  "parte": 2,
+  "titulo": "Describing a photo",
+  "instrucciones": "Each student talks about one photograph. Say what you can see, where it is and what the people are doing.",
+  "items": [
+   {
+    "n": 1,
+    "tipo": "hablar",
+    "interlocutor": "Candidate A, here is your photograph. Please tell us what you can see in your photograph.",
+    "preguntas": [
+     "Please tell us what you can see in your photograph."
+    ],
+    "imagenes": [
+     "A young man in a striped apron stands behind the counter of a small ice-cream shop. He is smiling and giving a pink ice cream in a cone to a little girl in a yellow raincoat. Behind him, there are many tubs of ice cream in different colours and a blackboard with prices."
+    ],
+    "segundos": 60,
+    "modelo": "A good answer says where the scene is (an ice-cream shop), who is there (a young worker and a little girl), what they are doing (he is giving her an ice cream) and describes details such as the apron, the colourful tubs and the blackboard. The student can also guess how the people feel."
+   },
+   {
+    "n": 2,
+    "tipo": "hablar",
+    "interlocutor": "Candidate B, here is your photograph. Please tell us what you can see in your photograph.",
+    "preguntas": [
+     "Please tell us what you can see in your photograph."
+    ],
+    "imagenes": [
+     "Three teenagers with backpacks are walking along a path through a green forest on a sunny day. One of them is pointing at a wooden sign, and another is drinking water from a bottle. There are tall trees around them and a small river on the left."
+    ],
+    "segundos": 60,
+    "modelo": "A good answer describes the place (a forest path), the three teenagers and what each one is doing (walking, pointing at a sign, drinking water). The student mentions the weather, the trees and the river, and may say what they think the group is going to do next."
+   }
+  ],
+  "examen": "b1",
+  "nombreParte": "Describing a photo",
+  "minutos": 3,
+  "examenNumero": 8,
+  "id": "g-b1-speaking-2-x8"
+ },
+ {
+  "destreza": "speaking",
+  "parte": 3,
+  "titulo": "Collaborative task",
+  "instrucciones": "Talk together about the situation. Discuss each idea and then decide together.",
+  "items": [
+   {
+    "n": 1,
+    "tipo": "hablar",
+    "interlocutor": "Now I'd like you to talk to each other. I will give you a card with a situation and some ideas. You have a few seconds to read it first.",
+    "preguntaCentral": "A friend called Jonas wants a summer job in an ice-cream shop but has never worked before. He is nervous. Talk together about what could help him do well in his first week. Then decide which one thing is the most important.",
+    "ideas": [
+     "Arriving on time every day",
+     "Being friendly with customers",
+     "Learning the names of all the flavours",
+     "Keeping the shop clean",
+     "Asking other workers for help"
+    ],
+    "preguntas": [
+     "Which one thing is the most important for Jonas in his first week?"
+    ],
+    "segundos": 120,
+    "segundosLectura": 10,
+    "modelo": "A good conversation discusses all five ideas, gives opinions and reasons (for example, friendly workers make customers come back), asks the partner questions, agrees or disagrees politely and reaches a clear decision together."
+   }
+  ],
+  "examen": "b1",
+  "nombreParte": "Collaborative task",
+  "minutos": 4,
+  "examenNumero": 8,
+  "id": "g-b1-speaking-3-x8"
+ },
+ {
+  "destreza": "speaking",
+  "parte": 4,
+  "titulo": "Discussion",
+  "instrucciones": "Answer the examiner's questions about the topic of the last task. Give your opinion and say why.",
+  "items": [
+   {
+    "n": 1,
+    "tipo": "hablar",
+    "interlocutor": "Now we are going to talk about jobs for young people. I would like each of you to answer some questions.",
+    "preguntas": [
+     "Would you like to have a job in a shop or a café? Why, or why not?",
+     "What is the best way for young people to earn some money?",
+     "Should teenagers work during the school year? Why, or why not?",
+     "Have you ever had a job, or would you like to have one soon?",
+     "What things do you think young people learn from their first job?"
+    ],
+    "segundos": 180,
+    "modelo": "A good answer gives clear opinions with reasons and examples from the student's own life. They answer every question with more than one sentence, use linkers such as because, although and so, and can talk about the past, the present and the future."
+   }
+  ],
+  "examen": "b1",
+  "nombreParte": "Discussion",
+  "minutos": 3,
+  "examenNumero": 8,
+  "id": "g-b1-speaking-4-x8"
+ }
+]
