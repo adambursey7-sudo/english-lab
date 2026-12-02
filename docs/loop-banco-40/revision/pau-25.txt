@@ -1,0 +1,35 @@
+REVISIÓN UNO A UNO · PAU examen 25 (nuevo, hecho con el generador de C:\dev\examenes-lab)
+Fecha: 2-3/12/2026, novena tanda. Resuelto sin ver la clave (por un revisor aparte) y comparado después.
+
+VEREDICTO: LISTO CON CAMBIOS (respuestas válidas que faltaban, nombres repetidos en el banco y un correo modelo
+con dos despedidas).
+
+CÓMO SE HIZO
+- Generador: nota 10 sobre 10, 3 llamadas a Claude (tope 11).
+- Tema: una enfermera escolar a la que todos quieren, en el texto, el diálogo, las situaciones y la redacción.
+
+RESULTADO A CIEGAS
+- Parte 1 (verdadero/falso, respuestas cortas y buscar la palabra): 10 de 10.
+
+LO QUE HE CAMBIADO
+- Respuestas cortas: la hora vale también con dos puntos («3:45», «at 3:45», «until 3:45»…) y la cifra con el punto
+  de miles español («1.400») o sin separador («1400»). Buscar la palabra: «skipped breakfast» y «the concern».
+- Verdadero/falso 1: vale también como prueba «she keeps the room open every day from 8.15 until 3.45».
+- Nombres: Fiona Kasprzak → Moira Pickering (era el mismo nombre completo que en el B2 6), Pavel Aranda → Graham
+  Pettit (Pavel ya estaba en la PAU 23), Kai Fontaine → Kai Tasker y Ms Abara → Ms Tremayne.
+- Correo modelo: tenía «Write soon,» y «Best wishes,» seguidos; queda solo «Best wishes,». «tell me what she is
+  like» → «tell me what your nurse is like».
+- Diálogo: «I will not be late» → «I won't be late».
+
+LO QUE ESTÁ BIEN
+- Claves correctas; cada verdadero/falso con una prueba clara.
+- Ningún nombre parecido a los alumnos. Explicaciones (10) en tres partes y dos lenguas.
+- Writing: situaciones de 21 a 24 palabras (pide 10-25), redacción de 156 y correo de 160 (pide 140-180); el correo
+  va sin firma porque así lo pide el enunciado.
+
+PENDIENTE
+- No tiene audios.
+
+NOTA DE LA APP: con este examen el paquete pasó de 6 MB y la compilación fallaba por el límite de la caché sin
+conexión. Subido a 10 MB en vite.config.ts (mismo arreglo que en b508272). Si el banco sigue creciendo, conviene
+cargar los exámenes por partes en vez de meterlos todos en el paquete.

@@ -1,0 +1,502 @@
+[
+ {
+  "destreza": "prueba",
+  "parte": 1,
+  "titulo": "The nurse who listens",
+  "texto": "When the bell rings at Westfield Secondary School, a short queue usually forms outside a small room on the ground floor. Some students have a headache or a sore knee. Others only want to talk. Behind the door is Moira Pickering, the school nurse, who has worked there for eleven years.\n\nLast term she saw about 1,400 students, more than any other member of staff. Most visits last less than ten minutes, and she keeps the room open every day from 8.15 until 3.45. 'I never close the door during break,' she says. 'That is when students need me most.'\n\nHer popularity began with a simple idea. Two years ago she noticed that many pupils skipped breakfast and felt tired in the morning. She started a free breakfast table with fruit, toast and milk, paid for by local shops. Today around sixty students use it each week, and teachers say that fewer pupils fall asleep in the first lesson.\n\nHead teacher Graham Pettit believes the nurse has changed the mood of the school. 'Students trust her because she listens before she gives advice,' he says. 'Since she arrived, absences caused by minor illnesses have fallen by almost a fifth.'\n\nFifteen-year-old Kai Tasker agrees. He visited the room last spring when he felt nervous before his exams. 'She did not tell me to relax,' he says. 'She showed me a breathing exercise and then asked me about my plans. I left feeling much calmer.'\n\nNot everybody has the same view. Some parents worry that a nurse should not spend so much time on feelings instead of medicine. Ms Pickering understands the concern, but she says both are connected. Next month she will start a weekly workshop on sleep, and more than eighty students have already signed up. She also plans to train ten older students as helpers, so that younger pupils always find a friendly face.",
+  "items": [
+   {
+    "n": 1,
+    "tipo": "verdaderoFalso",
+    "afirmacion": "a) The nurse keeps her room open while the students are on their break.",
+    "correcta": true,
+    "pruebas": [
+     "I never close the door during break",
+     "'I never close the door during break,' she says.",
+     "she keeps the room open every day from 8.15 until 3.45"
+    ],
+    "explica": {
+     "error": {
+      "en": "Students may think the room is closed at break because that is a busy time, but the nurse says the opposite.",
+      "es": "Se puede pensar que la sala cierra en el recreo por ser un momento ocupado, pero la enfermera dice lo contrario."
+     },
+     "regla": {
+      "en": "A negative word in a quote ('never close') can give a positive meaning: the door stays open.",
+      "es": "Una palabra negativa en una cita ('never close') puede dar un significado positivo: la puerta se queda abierta."
+     },
+     "correcto": {
+      "en": "True: she says 'I never close the door during break', so the room is open then.",
+      "es": "Verdadero: dice 'I never close the door during break', así que la sala está abierta entonces."
+     }
+    },
+    "pregunta": "1. Say whether the following sentences are TRUE or FALSE according to the text. COPY the evidence from the text. No marks will be given without the evidence. (1.5 points)",
+    "explicacion": "A negative word in a quote ('never close') can give a positive meaning: the door stays open. True: she says 'I never close the door during break', so the room is open then."
+   },
+   {
+    "n": 2,
+    "tipo": "verdaderoFalso",
+    "afirmacion": "b) The school itself pays for the food that students get at the breakfast table.",
+    "correcta": false,
+    "pruebas": [
+     "paid for by local shops",
+     "She started a free breakfast table with fruit, toast and milk, paid for by local shops."
+    ],
+    "explica": {
+     "error": {
+      "en": "Students may say it is true because the nurse started the table inside the school, but she did not get the money from the school.",
+      "es": "Se puede marcar verdadero porque la enfermera creó la mesa dentro del colegio, pero el dinero no viene del colegio."
+     },
+     "regla": {
+      "en": "Look for who pays: the words 'paid for by' tell you the source of the money.",
+      "es": "Busca quién paga: las palabras 'paid for by' indican de dónde sale el dinero."
+     },
+     "correcto": {
+      "en": "False: the food is 'paid for by local shops', not by the school.",
+      "es": "Falso: la comida está 'paid for by local shops', no la paga el colegio."
+     }
+    },
+    "explicacion": "Look for who pays: the words 'paid for by' tell you the source of the money. False: the food is 'paid for by local shops', not by the school."
+   },
+   {
+    "n": 3,
+    "tipo": "verdaderoFalso",
+    "afirmacion": "c) Kai went to see the nurse because he was worried about his exams.",
+    "correcta": true,
+    "pruebas": [
+     "felt nervous before his exams",
+     "He visited the room last spring when he felt nervous before his exams."
+    ],
+    "explica": {
+     "error": {
+      "en": "Students may say it is false because the text mentions 'a sore knee' in paragraph 1, but that is only an example of what other students bring.",
+      "es": "Se puede marcar falso porque el texto menciona 'a sore knee' en el párrafo 1, pero es solo un ejemplo de lo que llevan otros alumnos."
+     },
+     "regla": {
+      "en": "A paraphrase can change the words: 'worried' says the same as 'felt nervous'.",
+      "es": "Una paráfrasis cambia las palabras: 'worried' dice lo mismo que 'felt nervous'."
+     },
+     "correcto": {
+      "en": "True: Kai visited the room when he 'felt nervous before his exams'.",
+      "es": "Verdadero: Kai visitó la sala cuando 'felt nervous before his exams'."
+     }
+    },
+    "explicacion": "A paraphrase can change the words: 'worried' says the same as 'felt nervous'. True: Kai visited the room when he 'felt nervous before his exams'."
+   },
+   {
+    "n": 4,
+    "tipo": "palabra",
+    "pregunta": "2. ANSWER the questions below. COPY no more than 10 words and/or a number from the text to answer each question. (1.5 points)\na) How many students did the nurse see last term?",
+    "correctas": [
+     "1,400",
+     "about 1,400 students",
+     "she saw about 1,400 students",
+     "about 1,400",
+     "1400",
+     "about 1400 students",
+     "1.400",
+     "about 1.400 students"
+    ],
+    "maxPalabras": 10,
+    "explica": {
+     "error": {
+      "en": "Students may answer 'sixty', which is the number of students who use the breakfast table each week.",
+      "es": "Se puede contestar 'sixty', que es el número de alumnos que usan la mesa de desayunos cada semana."
+     },
+     "regla": {
+      "en": "For 'How many', find the number next to the time words of the question: 'last term'.",
+      "es": "En 'How many', busca el número junto a las palabras de tiempo de la pregunta: 'last term'."
+     },
+     "correcto": {
+      "en": "The answer is 'she saw about 1,400 students', because the text says this about last term.",
+      "es": "La respuesta es 'she saw about 1,400 students', porque el texto lo dice sobre el trimestre pasado."
+     }
+    },
+    "explicacion": "For 'How many', find the number next to the time words of the question: 'last term'. The answer is 'she saw about 1,400 students', because the text says this about last term."
+   },
+   {
+    "n": 5,
+    "tipo": "palabra",
+    "pregunta": "b) At what time does the nurse close her room every day?",
+    "correctas": [
+     "3.45",
+     "until 3.45",
+     "from 8.15 until 3.45",
+     "3:45",
+     "at 3.45",
+     "at 3:45",
+     "until 3:45",
+     "from 8:15 until 3:45",
+     "from 8.15 until 3:45"
+    ],
+    "maxPalabras": 10,
+    "explica": {
+     "error": {
+      "en": "Students may write '8.15', but that is the time when the room opens.",
+      "es": "Se puede escribir '8.15', pero esa es la hora a la que la sala abre."
+     },
+     "regla": {
+      "en": "The closing time comes after 'until'; the opening time comes after 'from'.",
+      "es": "La hora de cierre va tras 'until'; la de apertura, tras 'from'."
+     },
+     "correcto": {
+      "en": "The answer is '3.45', because the text says the room is open 'from 8.15 until 3.45'.",
+      "es": "La respuesta es '3.45', porque el texto dice que la sala está abierta 'from 8.15 until 3.45'."
+     }
+    },
+    "explicacion": "The closing time comes after 'until'; the opening time comes after 'from'. The answer is '3.45', because the text says the room is open 'from 8.15 until 3.45'."
+   },
+   {
+    "n": 6,
+    "tipo": "palabra",
+    "pregunta": "c) What does the nurse want the ten older students to become?",
+    "correctas": [
+     "helpers",
+     "as helpers",
+     "train ten older students as helpers"
+    ],
+    "maxPalabras": 10,
+    "explica": {
+     "error": {
+      "en": "Students may copy 'a friendly face', but that describes what younger pupils will find, not what the older students become.",
+      "es": "Se puede copiar 'a friendly face', pero eso describe lo que encontrarán los pequeños, no lo que serán los mayores."
+     },
+     "regla": {
+      "en": "Find the group in the question ('ten older students') and read the words that follow it.",
+      "es": "Localiza el grupo de la pregunta ('ten older students') y lee las palabras que vienen después."
+     },
+     "correcto": {
+      "en": "The answer is 'helpers': the nurse plans 'to train ten older students as helpers'.",
+      "es": "La respuesta es 'helpers': la enfermera planea 'to train ten older students as helpers'."
+     }
+    },
+    "explicacion": "Find the group in the question ('ten older students') and read the words that follow it. The answer is 'helpers': the nurse plans 'to train ten older students as helpers'."
+   },
+   {
+    "n": 7,
+    "tipo": "palabra",
+    "pregunta": "3. FIND a word or expression in the text that means… (1 point)\nd) a line of people waiting one behind another (paragraph 1)",
+    "correctas": [
+     "queue"
+    ],
+    "explica": {
+     "error": {
+      "en": "Students may write 'forms', the verb next to the noun, but it does not name a line of people.",
+      "es": "Se puede escribir 'forms', el verbo junto al sustantivo, pero no nombra una fila de personas."
+     },
+     "regla": {
+      "en": "A definition of a thing is usually a noun: look for the noun that matches 'a line of people'.",
+      "es": "La definición de una cosa suele ser un sustantivo: busca el sustantivo que encaja con 'a line of people'."
+     },
+     "correcto": {
+      "en": "'Queue' fits: 'a short queue usually forms outside a small room'.",
+      "es": "'Queue' encaja: 'a short queue usually forms outside a small room'."
+     }
+    },
+    "explicacion": "A definition of a thing is usually a noun: look for the noun that matches 'a line of people'. 'Queue' fits: 'a short queue usually forms outside a small room'."
+   },
+   {
+    "n": 8,
+    "tipo": "palabra",
+    "pregunta": "e) did not eat or do something that you normally do (paragraph 3)",
+    "correctas": [
+     "skipped",
+     "skipped breakfast"
+    ],
+    "explica": {
+     "error": {
+      "en": "Students may write 'felt', but that verb is about a feeling, not about missing a meal.",
+      "es": "Se puede escribir 'felt', pero ese verbo habla de una sensación, no de saltarse una comida."
+     },
+     "regla": {
+      "en": "The word must be a past verb that goes before 'breakfast' in the same sentence.",
+      "es": "La palabra debe ser un verbo en pasado que vaya delante de 'breakfast' en la misma frase."
+     },
+     "correcto": {
+      "en": "'Skipped' fits: 'many pupils skipped breakfast and felt tired in the morning'.",
+      "es": "'Skipped' encaja: 'many pupils skipped breakfast and felt tired in the morning'."
+     }
+    },
+    "explicacion": "The word must be a past verb that goes before 'breakfast' in the same sentence. 'Skipped' fits: 'many pupils skipped breakfast and felt tired in the morning'."
+   },
+   {
+    "n": 9,
+    "tipo": "palabra",
+    "pregunta": "f) not serious (paragraph 4)",
+    "correctas": [
+     "minor"
+    ],
+    "explica": {
+     "error": {
+      "en": "Students may write 'illnesses', the noun that follows, but the definition describes the kind of illness, not the illness itself.",
+      "es": "Se puede escribir 'illnesses', el sustantivo que sigue, pero la definición describe el tipo de enfermedad, no la enfermedad."
+     },
+     "regla": {
+      "en": "'Not serious' is an adjective, so look for a word that goes before a noun.",
+      "es": "'Not serious' es un adjetivo, así que busca una palabra que vaya delante de un sustantivo."
+     },
+     "correcto": {
+      "en": "'Minor' fits: 'absences caused by minor illnesses have fallen'.",
+      "es": "'Minor' encaja: 'absences caused by minor illnesses have fallen'."
+     }
+    },
+    "explicacion": "'Not serious' is an adjective, so look for a word that goes before a noun. 'Minor' fits: 'absences caused by minor illnesses have fallen'."
+   },
+   {
+    "n": 10,
+    "tipo": "palabra",
+    "pregunta": "g) a serious feeling that something may be wrong (paragraph 6)",
+    "correctas": [
+     "concern",
+     "the concern"
+    ],
+    "explica": {
+     "error": {
+      "en": "Students may write 'worry', which is in the same paragraph, but there it is a verb and the definition needs a noun.",
+      "es": "Se puede escribir 'worry', que está en el mismo párrafo, pero allí es un verbo y la definición pide un sustantivo."
+     },
+     "regla": {
+      "en": "Check the type of word: 'a feeling' is a noun, and it often follows 'the'.",
+      "es": "Comprueba el tipo de palabra: 'a feeling' es un sustantivo y suele ir tras 'the'."
+     },
+     "correcto": {
+      "en": "'Concern' fits: 'Ms Pickering understands the concern, but she says both are connected'.",
+      "es": "'Concern' encaja: 'Ms Pickering understands the concern, but she says both are connected'."
+     }
+    },
+    "explicacion": "Check the type of word: 'a feeling' is a noun, and it often follows 'the'. 'Concern' fits: 'Ms Pickering understands the concern, but she says both are connected'."
+   }
+  ],
+  "examen": "pau",
+  "nombreParte": "Comprensión del texto",
+  "minutos": 25,
+  "examenNumero": 25,
+  "id": "g-pau-prueba-1-x25",
+  "instrucciones": "Read the text and answer questions 1, 2 and 3. In question 1, copy the exact words from the text as evidence; in question 2, copy no more than 10 words; in question 3, find the word in the text that matches each definition."
+ },
+ {
+  "destreza": "prueba",
+  "parte": 4,
+  "titulo": "Talking about the new school nurse",
+  "texto": "Your friend: Hi! Have you met the new school nurse yet?\nYou: {{1}}\nYour friend: No? You should go and see her. Everybody likes her.\nYou: Really? {{2}}?\nYour friend: Because she listens and never rushes you. Last week I went to her with a headache.\nYou: Oh dear. {{3}}?\nYour friend: She gave me water and told me to rest for ten minutes. Then I felt fine.\nYou: That sounds good. {{4}}?\nYour friend: Yes, there is a free breakfast table every morning, with fruit and toast.\nYou: Great. {{5}}\nYour friend: Good idea! Let's meet at 8.00 outside her room.\nYou: OK. {{6}}\nYour friend: Don't worry, I won't be late. See you tomorrow!",
+  "items": [
+   {
+    "n": 1,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 1",
+    "minPalabras": 2,
+    "maxPalabras": 25,
+    "modelo": "No, not yet  /  No, I haven't met her",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   },
+   {
+    "n": 2,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 2 (acaba en «?»: tiene que ser una pregunta)",
+    "minPalabras": 2,
+    "maxPalabras": 25,
+    "modelo": "why does everybody like her  /  why do students like her so much",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   },
+   {
+    "n": 3,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 3 (acaba en «?»: tiene que ser una pregunta)",
+    "minPalabras": 2,
+    "maxPalabras": 25,
+    "modelo": "what did she do  /  what did she say to you",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   },
+   {
+    "n": 4,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 4 (acaba en «?»: tiene que ser una pregunta)",
+    "minPalabras": 2,
+    "maxPalabras": 25,
+    "modelo": "does she do anything else for students  /  is there anything else she does to help",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   },
+   {
+    "n": 5,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 5",
+    "minPalabras": 2,
+    "maxPalabras": 25,
+    "modelo": "Why don't we go together tomorrow?  /  Let's visit her together tomorrow morning.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   },
+   {
+    "n": 6,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 6",
+    "minPalabras": 2,
+    "maxPalabras": 25,
+    "modelo": "But please don't be late.  /  Remember to set your alarm clock.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   }
+  ],
+  "examen": "pau",
+  "nombreParte": "Complete a conversation",
+  "minutos": 10,
+  "examenNumero": 25,
+  "id": "g-pau-prueba-4-x25",
+  "instrucciones": "4. READ this conversation and COMPLETE your part. Write the numbers (1-6) and complete each sentence on your exam paper. (1.5 points) If a gap ends with a question mark, you must write a question."
+ },
+ {
+  "destreza": "prueba",
+  "parte": 5,
+  "instrucciones": "5. Choose ONLY 3 of the following situations and WRITE what you would say in each one to show that you understand the context of the situation. Write between 10 and 25 words. (1.5 points) Only the first three you answer will be marked.",
+  "elegir": 3,
+  "items": [
+   {
+    "n": 1,
+    "tipo": "redaccion",
+    "tipoTexto": "situation",
+    "enunciado": "a) Your school wants to close the nurse's room on Fridays to save money. Give your opinion.",
+    "minPalabras": 10,
+    "maxPalabras": 25,
+    "modelo": "I think it is a bad idea because students can get ill on any day, and many of them need someone to talk to.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   },
+   {
+    "n": 2,
+    "tipo": "redaccion",
+    "tipoTexto": "situation",
+    "enunciado": "b) You promised to help the nurse carry boxes of fruit, but you arrived twenty minutes late. Apologise.",
+    "minPalabras": 10,
+    "maxPalabras": 25,
+    "modelo": "I'm really sorry I'm late. My bus broke down, and I should have sent you a message. Can I carry the boxes now?",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   },
+   {
+    "n": 3,
+    "tipo": "redaccion",
+    "tipoTexto": "situation",
+    "enunciado": "c) A classmate asks you to say you are ill so that you can both leave the lesson. Refuse politely.",
+    "minPalabras": 10,
+    "maxPalabras": 25,
+    "modelo": "Thanks for asking, but I would rather not. It is not honest, and the nurse needs her time for students who really feel ill.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   },
+   {
+    "n": 4,
+    "tipo": "redaccion",
+    "tipoTexto": "situation",
+    "enunciado": "d) Your younger brother feels nervous before a test and sleeps badly. Advise him.",
+    "minPalabras": 10,
+    "maxPalabras": 25,
+    "modelo": "You should go to bed earlier and try a breathing exercise. If you still feel worried, talk to the school nurse.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   },
+   {
+    "n": 5,
+    "tipo": "redaccion",
+    "tipoTexto": "situation",
+    "enunciado": "e) You want to join a sleep workshop run by the school nurse, but you do not know the details. Ask for information.",
+    "minPalabras": 10,
+    "maxPalabras": 25,
+    "modelo": "Excuse me, could you tell me when the workshop starts and where it takes place? Do I need to sign up first?",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   }
+  ],
+  "examen": "pau",
+  "nombreParte": "Comment on a situation",
+  "minutos": 10,
+  "examenNumero": 25,
+  "id": "g-pau-prueba-5-x25"
+ },
+ {
+  "destreza": "prueba",
+  "parte": 6,
+  "instrucciones": "6. Choose ONE of the following topics and WRITE a composition of about 140-180 words. If you choose the email, DO NOT SIGN it. (3 points)",
+  "elegir": 1,
+  "items": [
+   {
+    "n": 1,
+    "tipo": "redaccion",
+    "tipoTexto": "composition",
+    "enunciado": "a) Some people think that every school should have a nurse. Do you agree? Write a composition giving your opinion, with reasons and examples.",
+    "minPalabras": 140,
+    "maxPalabras": 180,
+    "modelo": "Should every school have a nurse? In my opinion, the answer is yes, for three main reasons.\n\nFirst, accidents and illnesses happen every day in schools. A teacher is not trained to deal with a high temperature or a bad cut, but a nurse knows exactly what to do. This can save time and keep students safe.\n\nSecond, a nurse helps with problems that are not only physical. Many teenagers feel stressed about exams or have trouble sleeping, and they often find it easier to talk to an adult who is not their teacher.\n\nOn the other hand, some people say that a nurse is too expensive for small schools. That is true, but a small school could share one nurse with another school nearby, so each would pay less.\n\nTo sum up, I believe a school nurse is a good investment. Students who feel healthy and calm learn better, and parents feel more relaxed too.",
+    "criterios": [
+     "Presentación: párrafos claros, puntuación correcta.",
+     "Organización: estructura del tipo de texto (email; for & against; opinion essay), registro adecuado, ideas enlazadas con conectores.",
+     "Contenido: me ciño al tema, ideas suficientes y variadas, sin repeticiones.",
+     "Corrección gramatical: frases bien construidas, variedad de estructuras, sin traducir del español.",
+     "Vocabulario: rico y no copiado del texto; menos de 4 faltas de ortografía (más de 3 restan)."
+    ]
+   },
+   {
+    "n": 2,
+    "tipo": "redaccion",
+    "tipoTexto": "email",
+    "enunciado": "b) Your friend Anton has asked you what the nurse at your school is like. Write an email to Anton describing the nurse, saying how she helps students and telling him about a time she helped you.",
+    "minPalabras": 140,
+    "maxPalabras": 180,
+    "modelo": "Hi Anton,\n\nThanks for your message. You asked me about our school nurse, so here is the news! Her name is Ms Tremayne, and she is the most popular person in the building.\n\nShe is kind, funny and a very good listener. Students go to her when they have a headache or a small cut, but also when they feel worried. She never makes anyone feel silly. Every morning she also leaves a basket of apples and bread by her door, so nobody has to start the day hungry.\n\nLast month I felt dizzy during a long maths lesson. She checked my temperature, gave me a glass of water and asked if I had eaten breakfast. I had not, of course! Now I always have something before school.\n\nDoes your school have a nurse too? If it does, tell me what your nurse is like. Why don't you send me a photo of your school next time?\n\nBest wishes,",
+    "criterios": [
+     "Presentación: párrafos claros, puntuación correcta.",
+     "Organización: estructura del tipo de texto (email; for & against; opinion essay), registro adecuado, ideas enlazadas con conectores.",
+     "Contenido: me ciño al tema, ideas suficientes y variadas, sin repeticiones.",
+     "Corrección gramatical: frases bien construidas, variedad de estructuras, sin traducir del español.",
+     "Vocabulario: rico y no copiado del texto; menos de 4 faltas de ortografía (más de 3 restan)."
+    ]
+   }
+  ],
+  "examen": "pau",
+  "nombreParte": "Composition",
+  "minutos": 30,
+  "examenNumero": 25,
+  "id": "g-pau-prueba-6-x25"
+ }
+]

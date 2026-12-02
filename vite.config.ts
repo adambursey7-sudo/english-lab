@@ -17,8 +17,8 @@ export default defineConfig(({ mode }) => ({
       // sabe darlos enteros, así que en el iPhone fallaba o salía sin sonido. Va aparte, con soporte de trozos.
       workbox: {
         globPatterns: ['**/*.{js,css,html,svg,png,jpg,ico,woff2}'],
-        // El banco de ejercicios va dentro del paquete (>2 MiB): sin este límite mayor el build falla y no se precachea.
-        maximumFileSizeToCacheInBytes: 6 * 1024 * 1024,
+        // El banco de ejercicios va dentro del paquete (>6 MiB con el banco de 40): sin este límite mayor el build falla y no se precachea.
+        maximumFileSizeToCacheInBytes: 10 * 1024 * 1024,
         runtimeCaching: [
           {
             urlPattern: ({ url }) => url.pathname.endsWith('.mp4'),
