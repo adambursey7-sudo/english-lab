@@ -5,7 +5,7 @@ AVANCE DE EXÁMENES (meta: 40 de cada tipo)
 Tipo   Hechos   Revisados uno a uno   Faltan
 C1       22            8                18
 B2        9            9                31
-B1        9            7                31
+B1       10            8                30
 PAU      23            9                17
 
 CUPO GASTADO EN EXÁMENES NUEVOS: 140 llamadas (B2 2: 8; PAU 15: 4; C1 15: 9; B1 3: 8; PAU 16: 2; B2 3: 8; PAU 17:
@@ -13,6 +13,7 @@ CUPO GASTADO EN EXÁMENES NUEVOS: 140 llamadas (B2 2: 8; PAU 15: 4; C1 15: 9; B1
 B1 6: 8; B2 6: 8; PAU 20: 3; C1 19: 10; B1 7 parado en la primera llamada: 1). Faltan 109 exámenes, unas 788 llamadas.
 SEXTA TANDA: B1 8: 10; B2 8: 8; PAU 22: 2; C1 21: 10 (30 llamadas). Faltan 101 exámenes.
 SÉPTIMA TANDA: B1 9: 8; B2 9: 9; PAU 23: 2; C1 22: 10 (29 llamadas). Faltan 97 exámenes.
+OCTAVA TANDA: B1 10: 8. Faltan 96 exámenes.
 
 REPARTO EN SESIONES PARALELAS (30/11, lo pidió Adam: «terminar lo antes posible, si quieres más sesiones me lo
 pides»). Instrucciones para él: docs\loop-banco-40\sesiones\LEEME-para-Adam.txt. Receta común: como-revisar.txt.
@@ -102,6 +103,12 @@ y Calder → Ferriter (ficha en revision/c1-22.txt). Registro de temas del gener
 SÉPTIMA TANDA CERRADA (2/12 por la noche): cuatro exámenes nuevos, commits locales, SIN SUBIR la tanda a GitHub ni unir
 a la principal. Audios para que Adam los oiga: Listening 2 del B1 9 y Listening 3 del B2 9 (regrabados).
 Siguientes: B1 10, B2 10, PAU 24, C1 23.
+
+OCTAVA TANDA (2/12 por la noche, rama loop/repaso-noche, commits locales). Antes, Adam pidió «súbelo a GitHub»:
+la séptima está en origin (16f33c2, sin unir a master). Orden: B1 10, B2 10, PAU 24, C1 23.
+B1 NÚMERO 10 (nuevo): TERMINADO el 2/12 (app ff6210a, generador 72fe0a3). Nota 9,7, 8 llamadas, 57/57 a ciegas.
+Siete opciones malas del Listening 2 que no se oían (cambiadas sin tocar audio), un «he» para Kiran, apellidos
+Pryce → Merrow y Fenwick → Linwood, y la foto B del Speaking que repetía el ajedrez (ficha en revision/b1-10.txt).
 
 PETICIONES NUEVAS DE ADAM (1/12 por la noche). Pidió seguir en otra sesión; el prompt está en
 sesiones/seguir-otra-sesion.txt. Orden:
