@@ -1,0 +1,494 @@
+[
+ {
+  "destreza": "prueba",
+  "parte": 1,
+  "titulo": "Holidays at the lighthouse",
+  "texto": "Last summer, the old lighthouse at Cold Rock Point opened its doors to holidaymakers for the first time. The tower still guides ships, but the three stone cottages next to it were empty for thirty years. Now they have been repaired, and visitors can stay in them for most of the year.\n\nThe work took eighteen months and cost about £400,000. Most of the money came from a local charity, and the rest was paid by people who live in the village. Each cottage has two bedrooms, a small kitchen and a wood stove. There is no television, and the mobile signal is very weak. The cottages are open from March to November, and a week costs between £450 and £700.\n\nAnita Papadakis, who manages the project, says the lack of technology is part of the attraction. “People are tired of screens,” she says. “Here they can sit by the window, read a book and watch the sea. Many guests tell us they sleep better after two nights.” Last year, the cottages were fully booked for twenty-two weeks.\n\nNot everything is easy. The nearest supermarket is twelve miles away, and the road is often closed when the wind is strong. Guests have to bring their own food for the first days. Felix Kuznetsov, a teacher who stayed in July, says this was a problem. “We forgot the bread and ate rice for two days,” he laughs. “But I would go back tomorrow.”\n\nThe village also gains from the visitors. Petra Abara runs the only shop in the village, and her sales have grown by a third since the cottages opened. “Before, I closed at four o’clock in winter because nobody came in,” she explains. “Now I stay open until six, and I have employed a young assistant.”\n\nNext year the charity wants to open a small museum in the tower, with old photographs and stories about the sailors. Visitors will be able to climb the 112 steps to the top. “The lighthouse has stood here for 140 years,” Ms Papadakis says. “We want it to stay for another hundred.”",
+  "items": [
+   {
+    "n": 1,
+    "tipo": "verdaderoFalso",
+    "afirmacion": "a) For about three decades, nobody used the cottages beside the lighthouse.",
+    "correcta": true,
+    "pruebas": [
+     "empty for thirty years",
+     "The tower still guides ships, but the three stone cottages next to it were empty for thirty years."
+    ],
+    "explica": {
+     "error": {
+      "en": "You may think this is false because the lighthouse still works, but the text says the cottages, not the tower, were empty.",
+      "es": "Puedes pensar que es falso porque el faro sigue funcionando, pero el texto dice que las casas, no la torre, estaban vacías."
+     },
+     "regla": {
+      "en": "Check who or what each sentence is about: the tower and the cottages are different things.",
+      "es": "Fíjate en el sujeto de cada frase: la torre y las casas son cosas distintas."
+     },
+     "correcto": {
+      "en": "True: the cottages “were empty for thirty years”, which means about three decades.",
+      "es": "Verdadero: las casas “were empty for thirty years”, es decir, unas tres décadas."
+     }
+    },
+    "pregunta": "1. Say whether the following sentences are TRUE or FALSE according to the text. COPY the evidence from the text. No marks will be given without the evidence. (1.5 points)",
+    "explicacion": "Check who or what each sentence is about: the tower and the cottages are different things. True: the cottages “were empty for thirty years”, which means about three decades."
+   },
+   {
+    "n": 2,
+    "tipo": "verdaderoFalso",
+    "afirmacion": "b) Guests can watch television in the cottages in the evening.",
+    "correcta": false,
+    "pruebas": [
+     "There is no television",
+     "There is no television, and the mobile signal is very weak."
+    ],
+    "explica": {
+     "error": {
+      "en": "Students may say true because the cottages have a kitchen and a wood stove, so they seem comfortable and modern.",
+      "es": "Algunos dirán verdadero porque las casas tienen cocina y estufa de leña y parecen cómodas y modernas."
+     },
+     "regla": {
+      "en": "Look for negative words such as “no”: they often change the answer.",
+      "es": "Busca palabras negativas como “no”: suelen cambiar la respuesta."
+     },
+     "correcto": {
+      "en": "False: the text says “There is no television”.",
+      "es": "Falso: el texto dice “There is no television”."
+     }
+    },
+    "explicacion": "Look for negative words such as “no”: they often change the answer. False: the text says “There is no television”."
+   },
+   {
+    "n": 3,
+    "tipo": "verdaderoFalso",
+    "afirmacion": "c) The villagers paid for most of the repairs.",
+    "correcta": false,
+    "pruebas": [
+     "Most of the money came from a local charity",
+     "Most of the money came from a local charity, and the rest was paid by people who live in the village."
+    ],
+    "explica": {
+     "error": {
+      "en": "You may choose true because people from the village did pay, but they only paid “the rest”.",
+      "es": "Puedes elegir verdadero porque la gente del pueblo sí pagó, pero solo pagó “the rest”, el resto."
+     },
+     "regla": {
+      "en": "“Most” is the bigger part and “the rest” is the smaller part.",
+      "es": "“Most” es la parte mayor y “the rest” es la parte menor."
+     },
+     "correcto": {
+      "en": "False: “Most of the money came from a local charity”, not from the villagers.",
+      "es": "Falso: “Most of the money came from a local charity”, no de los vecinos."
+     }
+    },
+    "explicacion": "“Most” is the bigger part and “the rest” is the smaller part. False: “Most of the money came from a local charity”, not from the villagers."
+   },
+   {
+    "n": 4,
+    "tipo": "palabra",
+    "pregunta": "2. ANSWER the questions below. COPY no more than 10 words and/or a number from the text to answer each question. (1.5 points)\na) How long did the repair work take?",
+    "correctas": [
+     "eighteen months",
+     "The work took eighteen months",
+     "The work took eighteen months and cost about £400,000",
+     "18 months",
+     "took eighteen months",
+     "The work took 18 months"
+    ],
+    "explica": {
+     "error": {
+      "en": "Many students write “£400,000”, but that is the cost, not the time.",
+      "es": "Muchos escriben “£400,000”, pero eso es el coste, no el tiempo."
+     },
+     "regla": {
+      "en": "“How long” asks for a period of time, such as days, months or years.",
+      "es": "“How long” pregunta por un periodo de tiempo: días, meses o años."
+     },
+     "correcto": {
+      "en": "The text says “The work took eighteen months”.",
+      "es": "El texto dice “The work took eighteen months”."
+     }
+    },
+    "maxPalabras": 10,
+    "explicacion": "“How long” asks for a period of time, such as days, months or years. The text says “The work took eighteen months”."
+   },
+   {
+    "n": 5,
+    "tipo": "palabra",
+    "pregunta": "b) Why is the road to the supermarket sometimes closed?",
+    "correctas": [
+     "the wind is strong",
+     "when the wind is strong",
+     "the road is often closed when the wind is strong"
+    ],
+    "explica": {
+     "error": {
+      "en": "You may answer “because it is twelve miles away”, but that is the distance, not the reason for closing.",
+      "es": "Puedes responder “because it is twelve miles away”, pero eso es la distancia, no el motivo del cierre."
+     },
+     "regla": {
+      "en": "For “why” questions, look for a reason, often after words like “when” or “because”.",
+      "es": "En preguntas con “why” busca una razón, a menudo tras palabras como “when” o “because”."
+     },
+     "correcto": {
+      "en": "The road “is often closed when the wind is strong”.",
+      "es": "La carretera “is often closed when the wind is strong”."
+     }
+    },
+    "maxPalabras": 10,
+    "explicacion": "For “why” questions, look for a reason, often after words like “when” or “because”. The road “is often closed when the wind is strong”."
+   },
+   {
+    "n": 6,
+    "tipo": "palabra",
+    "pregunta": "c) What did Felix Kuznetsov forget to bring?",
+    "correctas": [
+     "the bread",
+     "We forgot the bread",
+     "We forgot the bread and ate rice for two days",
+     "bread"
+    ],
+    "explica": {
+     "error": {
+      "en": "Some students write “rice”, but the family ate rice because they had forgotten the bread.",
+      "es": "Algunos escriben “rice”, pero comieron arroz porque se les había olvidado el pan."
+     },
+     "regla": {
+      "en": "The thing that comes after “forgot” is the thing that was forgotten.",
+      "es": "Lo que va después de “forgot” es lo que se olvidó."
+     },
+     "correcto": {
+      "en": "He says “We forgot the bread”.",
+      "es": "Él dice “We forgot the bread”."
+     }
+    },
+    "maxPalabras": 10,
+    "explicacion": "The thing that comes after “forgot” is the thing that was forgotten. He says “We forgot the bread”."
+   },
+   {
+    "n": 7,
+    "tipo": "palabra",
+    "pregunta": "3. FIND a word or expression in the text that means… (1 point)\nd) mended or fixed after being old or broken (paragraph 1)",
+    "correctas": [
+     "repaired",
+     "have been repaired"
+    ],
+    "explica": {
+     "error": {
+      "en": "You may write “empty”, but that describes the cottages before the work, not the work itself.",
+      "es": "Puedes escribir “empty”, pero eso describe las casas antes de las obras, no el arreglo."
+     },
+     "regla": {
+      "en": "Look for the verb form that shows a change from bad condition to good condition.",
+      "es": "Busca el verbo que muestra un cambio de mal estado a buen estado."
+     },
+     "correcto": {
+      "en": "“Now they have been repaired” means they were fixed.",
+      "es": "“Now they have been repaired” significa que se arreglaron."
+     }
+    },
+    "explicacion": "Look for the verb form that shows a change from bad condition to good condition. “Now they have been repaired” means they were fixed."
+   },
+   {
+    "n": 8,
+    "tipo": "palabra",
+    "pregunta": "e) not strong (paragraph 2)",
+    "correctas": [
+     "weak"
+    ],
+    "explica": {
+     "error": {
+      "en": "Students may write “signal”, but that is the noun; the definition asks for an adjective.",
+      "es": "Algunos escriben “signal”, pero es el sustantivo; la definición pide un adjetivo."
+     },
+     "regla": {
+      "en": "A definition with “not + adjective” points to an adjective with the opposite meaning.",
+      "es": "Una definición con “not + adjetivo” apunta a un adjetivo de significado contrario."
+     },
+     "correcto": {
+      "en": "“the mobile signal is very weak” means it is not strong.",
+      "es": "“the mobile signal is very weak” significa que no es fuerte."
+     }
+    },
+    "explicacion": "A definition with “not + adjective” points to an adjective with the opposite meaning. “the mobile signal is very weak” means it is not strong."
+   },
+   {
+    "n": 9,
+    "tipo": "palabra",
+    "pregunta": "f) given someone a job (paragraph 5)",
+    "correctas": [
+     "employed",
+     "have employed"
+    ],
+    "explica": {
+     "error": {
+      "en": "You may write “runs”, but that means she manages the shop, not that she gives a job.",
+      "es": "Puedes escribir “runs”, pero eso es que dirige la tienda, no que da trabajo."
+     },
+     "regla": {
+      "en": "When a person gets a worker, the verb is “employ”.",
+      "es": "Cuando alguien contrata a un trabajador, el verbo es “employ”."
+     },
+     "correcto": {
+      "en": "“I have employed a young assistant” means she gave a young person a job.",
+      "es": "“I have employed a young assistant” significa que dio trabajo a un joven."
+     }
+    },
+    "explicacion": "When a person gets a worker, the verb is “employ”. “I have employed a young assistant” means she gave a young person a job."
+   },
+   {
+    "n": 10,
+    "tipo": "palabra",
+    "pregunta": "g) people who work on boats or ships (paragraph 6)",
+    "correctas": [
+     "sailors"
+    ],
+    "explica": {
+     "error": {
+      "en": "Some write “visitors”, but they come to the museum; they do not work on boats.",
+      "es": "Algunos escriben “visitors”, pero ellos van al museo; no trabajan en barcos."
+     },
+     "regla": {
+      "en": "The definition says “people who work”, so look for a plural noun for a job.",
+      "es": "La definición dice “people who work”, así que busca un sustantivo plural de una profesión."
+     },
+     "correcto": {
+      "en": "“stories about the sailors” are stories about people who work on ships.",
+      "es": "“stories about the sailors” son historias sobre personas que trabajan en barcos."
+     }
+    },
+    "explicacion": "The definition says “people who work”, so look for a plural noun for a job. “stories about the sailors” are stories about people who work on ships."
+   }
+  ],
+  "examen": "pau",
+  "nombreParte": "Comprensión del texto",
+  "minutos": 25,
+  "examenNumero": 22,
+  "id": "g-pau-prueba-1-x22",
+  "instrucciones": "Read the text and answer questions 1, 2 and 3. In question 1, copy the exact words from the text as evidence; in question 2, copy no more than 10 words; in question 3, find the word in the text that matches each definition."
+ },
+ {
+  "destreza": "prueba",
+  "parte": 4,
+  "titulo": "A talk about a holiday",
+  "texto": "Friend: Hi! Did you enjoy your week away?\nYou: {{1}}\nFriend: A lighthouse cottage? That sounds unusual. Did you go alone?\nYou: {{2}}\nFriend: Lucky you! Was it expensive?\nYou: {{3}}\nFriend: Sharing is a clever idea. I would like to go there with my family one day.\nYou: Then you should book early. And {{4}}?\nFriend: Me? I stayed at home and worked in my uncle’s shop. It was boring.\nYou: Poor you! Anyway, {{5}}?\nFriend: Yes, I would love to come! Which week are you going?\nYou: {{6}}\nFriend: Great, I will ask my parents tonight.",
+  "items": [
+   {
+    "n": 1,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 1",
+    "minPalabras": 2,
+    "maxPalabras": 25,
+    "modelo": "Yes, it was great. We stayed in a lighthouse cottage by the sea  /  Yes, I loved it. I stayed in an old lighthouse cottage",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   },
+   {
+    "n": 2,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 2",
+    "minPalabras": 2,
+    "maxPalabras": 25,
+    "modelo": "No, I went with my cousin and her two friends  /  No, I went with my brother and two other friends",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   },
+   {
+    "n": 3,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 3",
+    "minPalabras": 2,
+    "maxPalabras": 25,
+    "modelo": "It is not cheap, but we shared the cost between four people  /  A bit, but we were four, so everybody paid less",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   },
+   {
+    "n": 4,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 4 (acaba en «?»: tiene que ser una pregunta)",
+    "minPalabras": 2,
+    "maxPalabras": 25,
+    "modelo": "what did you do in your holidays  /  where did you spend your holidays",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   },
+   {
+    "n": 5,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 5 (acaba en «?»: tiene que ser una pregunta)",
+    "minPalabras": 2,
+    "maxPalabras": 25,
+    "modelo": "would you like to come with us next summer  /  why don’t you come with us next year",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   },
+   {
+    "n": 6,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 6",
+    "minPalabras": 2,
+    "maxPalabras": 25,
+    "modelo": "In the first week of August  /  The last week of July, I think",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   }
+  ],
+  "examen": "pau",
+  "nombreParte": "Complete a conversation",
+  "minutos": 10,
+  "examenNumero": 22,
+  "id": "g-pau-prueba-4-x22",
+  "instrucciones": "4. READ this conversation and COMPLETE your part. Write the numbers (1-6) and complete each sentence on your exam paper. (1.5 points) If a gap ends with a question mark, you must write a question."
+ },
+ {
+  "destreza": "prueba",
+  "parte": 5,
+  "instrucciones": "5. Choose ONLY 3 of the following situations and WRITE what you would say in each one to show that you understand the context of the situation. Write between 10 and 25 words. (1.5 points) Only the first three you answer will be marked.",
+  "elegir": 3,
+  "items": [
+   {
+    "n": 1,
+    "tipo": "redaccion",
+    "tipoTexto": "situation",
+    "enunciado": "a) Your friend wants to spend a week in a lighthouse cottage with no internet. Give your opinion.",
+    "minPalabras": 10,
+    "maxPalabras": 25,
+    "modelo": "I think it is a great idea. You can relax, read books and enjoy the sea without checking your phone all day.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   },
+   {
+    "n": 2,
+    "tipo": "redaccion",
+    "tipoTexto": "situation",
+    "enunciado": "b) You arrived two hours late at the cottage, and the owner was waiting for you. Apologise.",
+    "minPalabras": 10,
+    "maxPalabras": 25,
+    "modelo": "I am very sorry that I am late. The train was delayed, and I could not call you. Thank you for waiting.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   },
+   {
+    "n": 3,
+    "tipo": "redaccion",
+    "tipoTexto": "situation",
+    "enunciado": "c) A classmate invites you to a lighthouse holiday, but you have exams next week. Refuse politely.",
+    "minPalabras": 10,
+    "maxPalabras": 25,
+    "modelo": "Thank you for the invitation, but I cannot come because I have exams next week. Maybe we can go together after them.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   },
+   {
+    "n": 4,
+    "tipo": "redaccion",
+    "tipoTexto": "situation",
+    "enunciado": "d) Your cousin is going to a seaside cottage in January and wants to take only summer clothes. Advise him.",
+    "minPalabras": 10,
+    "maxPalabras": 25,
+    "modelo": "You should take warm clothes and a good coat. It is very windy by the sea in January, and summer clothes will not be enough.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   },
+   {
+    "n": 5,
+    "tipo": "redaccion",
+    "tipoTexto": "situation",
+    "enunciado": "e) The cottage you rented has a broken heater, and nobody answers the phone. Leave a message for the owner to complain.",
+    "minPalabras": 10,
+    "maxPalabras": 25,
+    "modelo": "The heater in our cottage is broken, and nobody answers the phone. We are very cold, so please send someone to repair it today.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   }
+  ],
+  "examen": "pau",
+  "nombreParte": "Comment on a situation",
+  "minutos": 10,
+  "examenNumero": 22,
+  "id": "g-pau-prueba-5-x22"
+ },
+ {
+  "destreza": "prueba",
+  "parte": 6,
+  "instrucciones": "6. Choose ONE of the following topics and WRITE a composition of about 140-180 words. If you choose the email, DO NOT SIGN it. (3 points)",
+  "elegir": 1,
+  "items": [
+   {
+    "n": 1,
+    "tipo": "redaccion",
+    "tipoTexto": "composition",
+    "enunciado": "a) Some people think that a holiday without phones and television is better than a normal holiday. Write a composition giving your opinion and the advantages and disadvantages.",
+    "minPalabras": 140,
+    "maxPalabras": 180,
+    "modelo": "Many people spend their holidays in noisy hotels with their phones in their hands. Recently, some tourists have chosen quiet cottages in remote places instead. Is this a good idea?\n\nOn the one hand, a holiday without screens has clear advantages. You can rest your eyes and your mind, and you talk more with your family. You also notice small things, such as the colour of the sky or the sound of the waves. In addition, this kind of holiday is often cheaper because there are no restaurants or shops nearby.\n\nOn the other hand, there are some problems. If there is an accident, it is difficult to ask for help without a phone. Moreover, teenagers may feel bored after a few days, and some of them become unhappy.\n\nIn my opinion, a quiet holiday is worth trying, but only for a short time. A weekend is enough to relax, and then you can go home and use your phone again.",
+    "criterios": [
+     "Presentación: párrafos claros, puntuación correcta.",
+     "Organización: estructura del tipo de texto (email; for & against; opinion essay), registro adecuado, ideas enlazadas con conectores.",
+     "Contenido: me ciño al tema, ideas suficientes y variadas, sin repeticiones.",
+     "Corrección gramatical: frases bien construidas, variedad de estructuras, sin traducir del español.",
+     "Vocabulario: rico y no copiado del texto; menos de 4 faltas de ortografía (más de 3 restan)."
+    ]
+   },
+   {
+    "n": 2,
+    "tipo": "redaccion",
+    "tipoTexto": "email",
+    "enunciado": "b) Your friend Kenji is planning a cheap summer holiday and asks about your stay in a lighthouse cottage. Write an email to your friend, describing your stay and giving advice.",
+    "minPalabras": 140,
+    "maxPalabras": 180,
+    "modelo": "Hi Kenji,\n\nThanks for your message. I am happy that you are thinking about a cheap holiday in summer. Last week I stayed in a lighthouse cottage by the sea with my cousins, so I can give you some advice.\n\nFirst, book early, because there are only a few cottages and they fill up quickly. Second, bring warm clothes. Even in July, the wind at night can be cold. Third, buy your food before you arrive, as the nearest shop is far away. I forgot to do that and we ate pasta every day!\n\nThe best thing was the view. In the evening we sat outside and watched the boats, and I have never felt so relaxed. There is no internet, but you will not miss it. I took some books and a pack of cards, and that was enough.\n\nIf you want, we can go together next year. Let me know what you think.\n\nHope to hear from you soon.",
+    "criterios": [
+     "Presentación: párrafos claros, puntuación correcta.",
+     "Organización: estructura del tipo de texto (email; for & against; opinion essay), registro adecuado, ideas enlazadas con conectores.",
+     "Contenido: me ciño al tema, ideas suficientes y variadas, sin repeticiones.",
+     "Corrección gramatical: frases bien construidas, variedad de estructuras, sin traducir del español.",
+     "Vocabulario: rico y no copiado del texto; menos de 4 faltas de ortografía (más de 3 restan)."
+    ]
+   }
+  ],
+  "examen": "pau",
+  "nombreParte": "Composition",
+  "minutos": 30,
+  "examenNumero": 22,
+  "id": "g-pau-prueba-6-x22"
+ }
+]
