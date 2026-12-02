@@ -1,0 +1,26 @@
+/loop Sexta tanda del banco de English Lab: B1 8, B2 8, PAU 22 y C1 21, en ese orden y de uno en uno.
+
+Dónde: C:\dev\english-lab-t-banco-40, en la rama loop/repaso-noche (ahí está todo lo de anoche; no crees otra).
+Antes de empezar lee el CLAUDE.md del proyecto, docs\loop-banco-40.txt (el plan), docs\loop-banco-40\estado.txt
+(lo hecho y la tabla de avance) y docs\loop-banco-40\como-revisar.txt (cómo se revisa cada examen).
+
+Cada examen, igual que en la quinta tanda:
+1. Generarlo con C:\dev\examenes-lab (máximo 11 llamadas a Claude por examen).
+2. Revisión a ciegas con scripts\revision-ciega.mjs, hecha por un revisor aparte (subagente), y su ficha en
+   docs\loop-banco-40\revision\.
+3. Arreglar lo que salga; si cambia algo que se dice en un audio, volver a grabarlo.
+4. Añadirlo a EXIGIDOS en src\banco\explica.test.ts, pasar las pruebas, las tres compilaciones y test:producto.
+5. Un commit por examen y apuntarlo en el estado.
+
+Normas:
+- Ni nombres de mis alumnos ni nada parecido dentro de los exámenes (el generador ya los veta; compruébalo igual).
+- El repositorio es público: ni correos, ni contraseñas, ni apellidos.
+- Los exámenes de C:\dev\english-lab-fuentes no se copian nunca.
+- No toques los datos reales ni el servidor abierto (C:\dev\english-lab-entregas, puerto 4180).
+- Commits locales: nada se sube a GitHub ni se une a la rama principal.
+- Para solo ante algo que borre datos, no tenga vuelta atrás o salga de este PC.
+- Mantén al día la página de bocetos con el avance del banco.
+
+Al terminar los cuatro (o si algo falla dos veces por lo mismo): para el loop, actualiza el estado y dime en
+pocas líneas, en español sencillo y sin códigos, qué exámenes entraron, cómo salieron a ciegas, qué arreglaste y
+qué audios tengo que oír.
