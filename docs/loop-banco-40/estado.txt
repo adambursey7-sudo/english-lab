@@ -5,7 +5,7 @@ AVANCE DE EXÁMENES (meta: 40 de cada tipo)
 Tipo   Hechos   Revisados uno a uno   Faltan
 C1       23            9                17
 B2       10           10                30
-B1       10            8                30
+B1       11            9                29
 PAU      24           10                16
 
 CUPO GASTADO EN EXÁMENES NUEVOS: 140 llamadas (B2 2: 8; PAU 15: 4; C1 15: 9; B1 3: 8; PAU 16: 2; B2 3: 8; PAU 17:
@@ -14,6 +14,7 @@ B1 6: 8; B2 6: 8; PAU 20: 3; C1 19: 10; B1 7 parado en la primera llamada: 1). F
 SEXTA TANDA: B1 8: 10; B2 8: 8; PAU 22: 2; C1 21: 10 (30 llamadas). Faltan 101 exámenes.
 SÉPTIMA TANDA: B1 9: 8; B2 9: 9; PAU 23: 2; C1 22: 10 (29 llamadas). Faltan 97 exámenes.
 OCTAVA TANDA: B1 10: 8; B2 10: 9; PAU 24: 3; C1 23: 10 (30 llamadas). Faltan 93 exámenes.
+NOVENA TANDA: B1 11: 10. Faltan 92 exámenes.
 
 REPARTO EN SESIONES PARALELAS (30/11, lo pidió Adam: «terminar lo antes posible, si quieres más sesiones me lo
 pides»). Instrucciones para él: docs\loop-banco-40\sesiones\LEEME-para-Adam.txt. Receta común: como-revisar.txt.
@@ -125,6 +126,13 @@ OCTAVA TANDA CERRADA (2/12 por la noche): cuatro exámenes nuevos, commits local
 principal. Audios para que Adam los oiga: Listening 1 del B2 10 (regrabado, voz nueva) y Listening 1 y 2 del B1 10
 (los chicos los pone una voz de hombre adulto).
 Siguientes: B1 11, B2 11, PAU 25, C1 24.
+
+NOVENA TANDA (2/12 por la noche, rama loop/repaso-noche, commits locales). Antes, Adam pidió «súbelo a GitHub»:
+la octava está en origin (83a87dd, sin unir a master). Orden: B1 11, B2 11, PAU 25, C1 24.
+B1 NÚMERO 11 (nuevo): TERMINADO el 2/12 (app 14c30b2, generador 18e0802). Nota 9,6, 10 llamadas, 57/57 a ciegas.
+«he/she» de quien escribe, correo sin firma, dos examinadores, foto que repetía la parte 3, opciones del Listening
+que no se oían, un niño con voz de adulto (Listening 2 regrabado con voz de niña) e Isla Dunne → Freya Holt (Listening
+4 regrabado) y otros nombres repetidos (ficha en revision/b1-11.txt).
 
 PETICIONES NUEVAS DE ADAM (1/12 por la noche). Pidió seguir en otra sesión; el prompt está en
 sesiones/seguir-otra-sesion.txt. Orden:
