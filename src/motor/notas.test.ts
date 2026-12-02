@@ -40,8 +40,8 @@ describe('notas de Adam', () => {
 
 describe('perfiles', () => {
   it('hay tres del C1 y cinco de la PAU, con ids únicos', () => {
-    expect(perfilesDe('c1').map((p) => p.nombre)).toEqual(['Eduardo', 'Gabriela', 'Adam']);
-    expect(perfilesDe('pau').map((p) => p.nombre)).toEqual(['Josito', 'Laurita', 'María', 'Aroa', 'Claudia']);
+    expect(perfilesDe('c1').map((p) => p.nombre)).toEqual(['Eduardo', 'Gabriela', 'Adam', 'Javi']);
+    expect(perfilesDe('pau').map((p) => p.nombre)).toEqual(['Josito', 'Laurita', 'María', 'Aroa', 'Claudia', 'Javi']);
     expect(new Set(PERFILES.map((p) => p.id)).size).toBe(PERFILES.length);
     expect(perfilDe('josito')?.examen).toBe('pau');
     expect(perfilDe('nadie')).toBeUndefined();

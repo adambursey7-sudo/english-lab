@@ -33,6 +33,7 @@ export const PERFILES: Perfil[] = import.meta.env.MODE === 'producto' ? [] : [
   { id: 'maria-l', nombre: 'María L', examen: 'b1', examenes: ['b1', 'b2'], pin: '5bb30d9380c08cd3566d431facd5ab60bc62950f3fb29df3c9f40a1fe53b802d' },
   { id: 'claudia', nombre: 'Claudia', examen: 'b1', examenes: ['b1', 'b2', 'pau'], pin: '657b7a1491e51a9b3459a4990a499123fb69ae2effab2a5b1451d67e51b98d32' },
   { id: 'sergio', nombre: 'Sergio', examen: 'b2', pin: '6ec60d8062bc57620033f630d348aaa97182d5b05ca3e0bc7a0c160e4097b9fa' },
+  { id: 'javi', nombre: 'Javi', examen: 'c1', examenes: ['c1', 'pau'], pin: '27bc8ab621b731289538d3283f763b6bfb82e31b200343631a3e0912f723314d' },
 ];
 
 // La sesión guarda `<id>:<PIN>` y se vuelve a comprobar al abrir: con solo el id cualquiera podía escribirlo a mano
