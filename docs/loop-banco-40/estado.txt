@@ -5,13 +5,14 @@ AVANCE DE EXÁMENES (meta: 40 de cada tipo)
 Tipo   Hechos   Revisados uno a uno   Faltan
 C1       21            7                19
 B2        8            8                32
-B1        8            6                32
+B1        9            7                31
 PAU      22            8                18
 
 CUPO GASTADO EN EXÁMENES NUEVOS: 140 llamadas (B2 2: 8; PAU 15: 4; C1 15: 9; B1 3: 8; PAU 16: 2; B2 3: 8; PAU 17:
 3; C1 16: 10; B1 4: 9; B2 4: 8; PAU 18: 3; C1 17: 10; B1 5: 8; B2 5: 8; PAU 19: 3; C1 18: 9;
 B1 6: 8; B2 6: 8; PAU 20: 3; C1 19: 10; B1 7 parado en la primera llamada: 1). Faltan 109 exámenes, unas 788 llamadas.
 SEXTA TANDA: B1 8: 10; B2 8: 8; PAU 22: 2; C1 21: 10 (30 llamadas). Faltan 101 exámenes.
+SÉPTIMA TANDA: B1 9: 8. Faltan 100 exámenes.
 
 REPARTO EN SESIONES PARALELAS (30/11, lo pidió Adam: «terminar lo antes posible, si quieres más sesiones me lo
 pides»). Instrucciones para él: docs\loop-banco-40\sesiones\LEEME-para-Adam.txt. Receta común: como-revisar.txt.
@@ -81,6 +82,12 @@ regrabados (ficha en revision/c1-21.txt). Registro de temas del generador: 41db2
 SEXTA TANDA CERRADA (2/12, hacia las 17:45): cuatro exámenes nuevos, commits locales, SIN SUBIR a GitHub ni unir a
 la principal. Audios para que Adam los oiga: Listening 2 del B1 8 y Listening 4 del B2 8 (regrabados).
 Siguientes: B1 9, B2 9, PAU 23, C1 22.
+
+SÉPTIMA TANDA (2/12 por la noche, rama loop/repaso-noche, commits locales). Antes, Adam pidió «súbelo a GitHub»:
+la rama loop/repaso-noche está en origin (sin unir a master). Orden: B1 9, B2 9, PAU 23, C1 22.
+B1 NÚMERO 9 (nuevo): TERMINADO el 2/12 (app a69d38b, generador 02c5ee0). Nota 9,9, 8 llamadas, 57/57 a ciegas.
+Opciones del Listening 2 que no se oían (audio regrabado; Imani → Megan), un hueco con dos respuestas, una opción
+que casi valía, formas válidas que faltaban y correo modelo sin firma (ficha en revision/b1-9.txt).
 
 PETICIONES NUEVAS DE ADAM (1/12 por la noche). Pidió seguir en otra sesión; el prompt está en
 sesiones/seguir-otra-sesion.txt. Orden:
