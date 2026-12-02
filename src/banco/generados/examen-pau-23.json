@@ -1,0 +1,490 @@
+[
+ {
+  "destreza": "prueba",
+  "parte": 1,
+  "titulo": "A study app for teenagers",
+  "texto": "A new study app is becoming popular among teenagers in many schools. It is called Study Spark, and more than 40,000 students have downloaded it since March. The app asks users to choose a subject, set a goal and study for twenty-five minutes. After that, it gives them a five-minute break.\n\nThe idea came from Fiona Pellegrini, a software designer who failed her own exams at university. \"I used to study for hours, but my phone was always next to me,\" she says. \"I wanted an app that keeps students away from other apps.\" While the timer is running, Study Spark blocks social media and games.\n\nThe app also makes short quizzes from the notes that users type in. Every evening, it sends three questions about the topics studied that week. According to the company, students who use it regularly remember about 30 per cent more than those who do not. However, the study included only 200 teenagers, so the results are not final.\n\nTeachers have mixed feelings. Pavel Aronsen, who teaches history at a school in the north, has recommended the app to his class. \"Some pupils are lazy about revision, and the quizzes force them to repeat information,\" he says. \"But a phone can never replace a good teacher, and students still need to read books.\"\n\nKeiko Tanabe, 16, has used Study Spark for two months. \"I used to leave everything until the night before a test,\" she explains. \"Now I study a little every day, and I feel much less nervous.\" She admits that the app has one problem: it sometimes closes by itself on her old phone.\n\nThe basic version is free. Last month, the company also added a night mode for students who work late. For 3 euros a month, users can have extra features, such as reports about their progress and group challenges. Pellegrini says that she wants to add a version for younger children next year, but only if parents agree.",
+  "items": [
+   {
+    "n": 1,
+    "tipo": "verdaderoFalso",
+    "afirmacion": "a) More than forty thousand students have installed the app.",
+    "correcta": true,
+    "pruebas": [
+     "more than 40,000 students have downloaded it",
+     "It is called Study Spark, and more than 40,000 students have downloaded it since March."
+    ],
+    "explica": {
+     "error": {
+      "en": "You may think the number is only a guess, but the text gives it as a fact.",
+      "es": "Puedes pensar que la cifra es solo una estimación, pero el texto la da como un hecho."
+     },
+     "regla": {
+      "en": "In true/false tasks, match numbers and key verbs: 'installed' means 'downloaded'.",
+      "es": "En verdadero/falso, relaciona las cifras y los verbos clave: «installed» significa «downloaded»."
+     },
+     "correcto": {
+      "en": "True: 'more than 40,000 students have downloaded it' is the same as more than forty thousand.",
+      "es": "Verdadero: «more than 40,000 students have downloaded it» es más de cuarenta mil."
+     }
+    },
+    "pregunta": "1. Say whether the following sentences are TRUE or FALSE according to the text. COPY the evidence from the text. No marks will be given without the evidence. (1.5 points)",
+    "explicacion": "In true/false tasks, match numbers and key verbs: 'installed' means 'downloaded'. True: 'more than 40,000 students have downloaded it' is the same as more than forty thousand."
+   },
+   {
+    "n": 2,
+    "tipo": "verdaderoFalso",
+    "afirmacion": "b) The company tested the app with thousands of teenagers.",
+    "correcta": false,
+    "pruebas": [
+     "the study included only 200 teenagers",
+     "However, the study included only 200 teenagers, so the results are not final."
+    ],
+    "explica": {
+     "error": {
+      "en": "You may say true because of the '30 per cent more' result, but the group was small.",
+      "es": "Puedes decir verdadero por el resultado del «30 per cent more», pero el grupo era pequeño."
+     },
+     "regla": {
+      "en": "Words like 'only' and 'however' often change the meaning of a sentence, so read them closely.",
+      "es": "Palabras como «only» y «however» suelen cambiar el sentido de la frase; fíjate en ellas."
+     },
+     "correcto": {
+      "en": "False: 'the study included only 200 teenagers', not thousands.",
+      "es": "Falso: «the study included only 200 teenagers», no miles."
+     }
+    },
+    "explicacion": "Words like 'only' and 'however' often change the meaning of a sentence, so read them closely. False: 'the study included only 200 teenagers', not thousands."
+   },
+   {
+    "n": 3,
+    "tipo": "verdaderoFalso",
+    "afirmacion": "c) Keiko Tanabe feels more worried about tests since she started using the app.",
+    "correcta": false,
+    "pruebas": [
+     "I feel much less nervous",
+     "Now I study a little every day, and I feel much less nervous."
+    ],
+    "explica": {
+     "error": {
+      "en": "You may choose true because Keiko talks about leaving everything until the night before a test.",
+      "es": "Puedes elegir verdadero porque Keiko habla de dejarlo todo para la noche antes del examen."
+     },
+     "regla": {
+      "en": "Notice the time words: 'used to' is the past, and 'Now' shows how things are today.",
+      "es": "Fíjate en las palabras de tiempo: «used to» es el pasado y «Now» indica cómo está hoy."
+     },
+     "correcto": {
+      "en": "False: she says 'I feel much less nervous', so she is calmer now.",
+      "es": "Falso: dice «I feel much less nervous», así que ahora está más tranquila."
+     }
+    },
+    "explicacion": "Notice the time words: 'used to' is the past, and 'Now' shows how things are today. False: she says 'I feel much less nervous', so she is calmer now."
+   },
+   {
+    "n": 4,
+    "tipo": "palabra",
+    "pregunta": "2. ANSWER the questions below. COPY no more than 10 words and/or a number from the text to answer each question. (1.5 points)\na) What does Study Spark stop users from using while the timer is on?",
+    "correctas": [
+     "social media and games",
+     "blocks social media and games",
+     "it blocks social media and games",
+     "Study Spark blocks social media and games"
+    ],
+    "maxPalabras": 10,
+    "explica": {
+     "error": {
+      "en": "You may write 'other apps', which is Fiona's general idea, but the text names the exact things.",
+      "es": "Puedes escribir «other apps», la idea general de Fiona, pero el texto nombra las cosas exactas."
+     },
+     "regla": {
+      "en": "For a 'what' question, look for the sentence with the same time clue: 'While the timer is running'.",
+      "es": "En una pregunta «what», busca la frase con la misma pista de tiempo: «While the timer is running»."
+     },
+     "correcto": {
+      "en": "The text says the app 'blocks social media and games'.",
+      "es": "El texto dice que la aplicación «blocks social media and games»."
+     }
+    },
+    "explicacion": "For a 'what' question, look for the sentence with the same time clue: 'While the timer is running'. The text says the app 'blocks social media and games'."
+   },
+   {
+    "n": 5,
+    "tipo": "palabra",
+    "pregunta": "b) How often does the app send questions to its users?",
+    "correctas": [
+     "Every evening",
+     "Every evening, it sends three questions"
+    ],
+    "maxPalabras": 10,
+    "explica": {
+     "error": {
+      "en": "You may answer 'every week' because of 'topics studied that week', but that is what the questions are about.",
+      "es": "Puedes responder «every week» por «topics studied that week», pero eso es el tema de las preguntas."
+     },
+     "regla": {
+      "en": "'How often' asks about frequency, so look for words like 'every', 'daily' or 'once a week'.",
+      "es": "«How often» pregunta por la frecuencia; busca palabras como «every», «daily» u «once a week»."
+     },
+     "correcto": {
+      "en": "'Every evening, it sends three questions' answers how often.",
+      "es": "«Every evening, it sends three questions» responde a la frecuencia."
+     }
+    },
+    "explicacion": "'How often' asks about frequency, so look for words like 'every', 'daily' or 'once a week'. 'Every evening, it sends three questions' answers how often."
+   },
+   {
+    "n": 6,
+    "tipo": "palabra",
+    "pregunta": "c) What problem does Keiko Tanabe mention about the app?",
+    "correctas": [
+     "it sometimes closes by itself",
+     "it sometimes closes by itself on her old phone",
+     "sometimes closes by itself",
+     "the app sometimes closes by itself"
+    ],
+    "maxPalabras": 10,
+    "explica": {
+     "error": {
+      "en": "You may write about the price, but the paid version is not Keiko's complaint.",
+      "es": "Puedes escribir sobre el precio, pero la versión de pago no es la queja de Keiko."
+     },
+     "regla": {
+      "en": "The word 'problem' in the question is repeated in the text, so the answer comes right after it.",
+      "es": "La palabra «problem» de la pregunta se repite en el texto y la respuesta va justo después."
+     },
+     "correcto": {
+      "en": "She says 'it sometimes closes by itself' on her old phone.",
+      "es": "Dice que «it sometimes closes by itself» en su móvil viejo."
+     }
+    },
+    "explicacion": "The word 'problem' in the question is repeated in the text, so the answer comes right after it. She says 'it sometimes closes by itself' on her old phone."
+   },
+   {
+    "n": 7,
+    "tipo": "palabra",
+    "pregunta": "3. FIND a word or expression in the text that means… (1 point)\nd) liked by a lot of people (paragraph 1)",
+    "correctas": [
+     "popular"
+    ],
+    "explica": {
+     "error": {
+      "en": "You may write 'new', because the same sentence says 'A new study app'.",
+      "es": "Puedes escribir «new», porque la misma frase dice «A new study app»."
+     },
+     "regla": {
+      "en": "Find the adjective that describes how people feel about something: 'becoming popular among teenagers'.",
+      "es": "Busca el adjetivo que dice lo que la gente piensa de algo: «becoming popular among teenagers»."
+     },
+     "correcto": {
+      "en": "'popular' means liked by many people, as in 'becoming popular among teenagers'.",
+      "es": "«popular» significa que gusta a mucha gente, como en «becoming popular among teenagers»."
+     }
+    },
+    "explicacion": "Find the adjective that describes how people feel about something: 'becoming popular among teenagers'. 'popular' means liked by many people, as in 'becoming popular among teenagers'."
+   },
+   {
+    "n": 8,
+    "tipo": "palabra",
+    "pregunta": "e) often and at fixed times, not just now and then (paragraph 3)",
+    "correctas": [
+     "regularly"
+    ],
+    "explica": {
+     "error": {
+      "en": "You may write 'every evening' from the line before, but the definition asks for one word.",
+      "es": "Puedes escribir «every evening» de la frase anterior, pero la definición pide una palabra."
+     },
+     "regla": {
+      "en": "An adverb ending in -ly after the subject often tells how often something is done.",
+      "es": "Un adverbio en -ly después del sujeto suele decir con qué frecuencia se hace algo."
+     },
+     "correcto": {
+      "en": "'students who use it regularly' means they use it often and in a fixed way.",
+      "es": "«students who use it regularly» significa que lo usan a menudo y de forma fija."
+     }
+    },
+    "explicacion": "An adverb ending in -ly after the subject often tells how often something is done. 'students who use it regularly' means they use it often and in a fixed way."
+   },
+   {
+    "n": 9,
+    "tipo": "palabra",
+    "pregunta": "f) not willing to work hard (paragraph 4)",
+    "correctas": [
+     "lazy"
+    ],
+    "explica": {
+     "error": {
+      "en": "You may write 'mixed', because it appears in the same paragraph, but it describes feelings.",
+      "es": "Puedes escribir «mixed», porque aparece en el mismo párrafo, pero describe sentimientos."
+     },
+     "regla": {
+      "en": "Look at the words that describe people: 'Some pupils are ... about revision'.",
+      "es": "Mira las palabras que describen a personas: «Some pupils are ... about revision»."
+     },
+     "correcto": {
+      "en": "'Some pupils are lazy about revision' means they do not want to work hard.",
+      "es": "«Some pupils are lazy about revision» significa que no quieren esforzarse."
+     }
+    },
+    "explicacion": "Look at the words that describe people: 'Some pupils are ... about revision'. 'Some pupils are lazy about revision' means they do not want to work hard."
+   },
+   {
+    "n": 10,
+    "tipo": "palabra",
+    "pregunta": "g) says that something is true, often when you do not want to (paragraph 5)",
+    "correctas": [
+     "admits"
+    ],
+    "explica": {
+     "error": {
+      "en": "You may choose 'explains', because it is in the same paragraph, but it has no idea of 'not wanting to'.",
+      "es": "Puedes elegir «explains», que está en el mismo párrafo, pero no tiene la idea de «no querer»."
+     },
+     "regla": {
+      "en": "A reporting verb before 'that' can show the speaker's attitude: she 'admits that' there is a problem.",
+      "es": "Un verbo de habla antes de «that» puede mostrar la actitud: ella «admits that» hay un problema."
+     },
+     "correcto": {
+      "en": "'She admits that the app has one problem' fits: she likes the app but says something negative.",
+      "es": "«She admits that the app has one problem» encaja: le gusta la aplicación pero reconoce algo negativo."
+     }
+    },
+    "explicacion": "A reporting verb before 'that' can show the speaker's attitude: she 'admits that' there is a problem. 'She admits that the app has one problem' fits: she likes the app but says something negative."
+   }
+  ],
+  "examen": "pau",
+  "nombreParte": "Comprensión del texto",
+  "minutos": 25,
+  "examenNumero": 23,
+  "id": "g-pau-prueba-1-x23",
+  "instrucciones": "Read the text and answer questions 1, 2 and 3. In question 1, copy the exact words from the text as evidence; in question 2, copy no more than 10 words; in question 3, find the word in the text that matches each definition."
+ },
+ {
+  "destreza": "prueba",
+  "parte": 4,
+  "titulo": "Talking to a friend about a study app",
+  "texto": "Your friend: Hi! Someone told me you have a new study app.\nYou: {{1}}\nYour friend: Study Spark? That sounds interesting. What does it do?\nYou: {{2}}\nYour friend: A timer that blocks games? I need that! Is it expensive?\nYou: {{3}}\nYour friend: Free is perfect for me. How often do you use it?\nYou: {{4}}\nYour friend: Every evening? You are very serious about exams now!\nYou: Well, {{5}}?\nYour friend: Yes, please send me the link. I want to try it tonight.\nYou: Of course. {{6}}?\nYour friend: Maybe on Saturday morning. Let's meet at the library.",
+  "items": [
+   {
+    "n": 1,
+    "tipo": "redaccion",
+    "tipoText": "dialogue",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 1",
+    "minPalabras": 2,
+    "maxPalabras": 25,
+    "modelo": "Yes, it is called Study Spark  /  I do. It's an app called Study Spark",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   },
+   {
+    "n": 2,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 2",
+    "minPalabras": 2,
+    "maxPalabras": 25,
+    "modelo": "It is a timer that blocks games and social media while you study  /  It has a timer, and it closes my games while I study",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   },
+   {
+    "n": 3,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 3",
+    "minPalabras": 2,
+    "maxPalabras": 25,
+    "modelo": "No, the basic version is free  /  Not at all. You can use it for free",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   },
+   {
+    "n": 4,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 4",
+    "minPalabras": 2,
+    "maxPalabras": 25,
+    "modelo": "I use it every evening for an hour  /  Every evening, after dinner",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   },
+   {
+    "n": 5,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 5 (acaba en «?»: tiene que ser una pregunta)",
+    "minPalabras": 2,
+    "maxPalabras": 25,
+    "modelo": "would you like me to send you the link  /  shall I send you the link",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   },
+   {
+    "n": 6,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 6 (acaba en «?»: tiene que ser una pregunta)",
+    "minPalabras": 2,
+    "maxPalabras": 25,
+    "modelo": "when can we study together  /  when do you want to use it with me",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   }
+  ],
+  "examen": "pau",
+  "nombreParte": "Complete a conversation",
+  "minutos": 10,
+  "examenNumero": 23,
+  "id": "g-pau-prueba-4-x23",
+  "instrucciones": "4. READ this conversation and COMPLETE your part. Write the numbers (1-6) and complete each sentence on your exam paper. (1.5 points) If a gap ends with a question mark, you must write a question."
+ },
+ {
+  "destreza": "prueba",
+  "parte": 5,
+  "elegir": 3,
+  "items": [
+   {
+    "n": 1,
+    "tipo": "redaccion",
+    "tipoTexto": "situation",
+    "enunciado": "a) Your classmate says that students should study only with apps and never with books. Give your opinion.",
+    "minPalabras": 10,
+    "maxPalabras": 25,
+    "modelo": "I don't agree completely. Apps are useful, but books help me understand difficult topics, so I think we need both.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   },
+   {
+    "n": 2,
+    "tipo": "redaccion",
+    "tipoTexto": "situation",
+    "enunciado": "b) You promised to share your study notes with a friend, but you forgot to bring them. Apologise.",
+    "minPalabras": 10,
+    "maxPalabras": 25,
+    "modelo": "I'm so sorry. I forgot to bring my notes today, but I will send you photos of them tonight.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   },
+   {
+    "n": 3,
+    "tipo": "redaccion",
+    "tipoTexto": "situation",
+    "enunciado": "c) A friend wants to borrow your phone during your study hour to play a game. Refuse politely.",
+    "minPalabras": 10,
+    "maxPalabras": 25,
+    "modelo": "Sorry, but I can't today. I'm studying with my app until nine, but we can play together tomorrow if you like.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   },
+   {
+    "n": 4,
+    "tipo": "redaccion",
+    "tipoTexto": "situation",
+    "enunciado": "d) Your cousin cannot stop looking at his phone while he studies for exams. Advise him.",
+    "minPalabras": 10,
+    "maxPalabras": 25,
+    "modelo": "You should turn off your notifications and put the phone in another room. Then you will study better and finish earlier.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   },
+   {
+    "n": 5,
+    "tipo": "redaccion",
+    "tipoTexto": "situation",
+    "enunciado": "e) Your classmate uses a study app that you do not know. Ask for information.",
+    "minPalabras": 10,
+    "maxPalabras": 25,
+    "modelo": "Which app are you using? Does it cost money, and can I download it on my phone?",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   }
+  ],
+  "examen": "pau",
+  "nombreParte": "Comment on a situation",
+  "minutos": 10,
+  "examenNumero": 23,
+  "id": "g-pau-prueba-5-x23",
+  "instrucciones": "5. Choose ONLY 3 of the following situations and WRITE what you would say in each one to show that you understand the context of the situation. Write between 10 and 25 words. (1.5 points) Only the first three you answer will be marked."
+ },
+ {
+  "destreza": "prueba",
+  "parte": 6,
+  "elegir": 1,
+  "items": [
+   {
+    "n": 1,
+    "tipo": "redaccion",
+    "tipoTexto": "composition",
+    "enunciado": "a) Some people think that study apps help students more than books and teachers. Write a composition giving your opinion.",
+    "minPalabras": 140,
+    "maxPalabras": 180,
+    "modelo": "Nowadays many students use apps to study, and I think this is mostly a good thing. However, apps also have some disadvantages.\n\nFirst of all, apps make studying easier. You can practise vocabulary on the bus, check your answers immediately and use a timer to organise your time. This is useful for people who find it difficult to start working.\n\nIn addition, many apps are cheap or free, so every student can use them. A good teacher is not always available at ten o'clock at night, but an app is.\n\nOn the other hand, a phone can be a big distraction. Some students open their app to study and end up watching videos. Also, an app cannot explain a difficult idea as well as a person can.\n\nIn my opinion, apps are a very good help, but they should not replace teachers and books. The best result comes when students use both and decide carefully when to put the phone away.",
+    "criterios": [
+     "Presentación: párrafos claros, puntuación correcta.",
+     "Organización: estructura del tipo de texto (email; for & against; opinion essay), registro adecuado, ideas enlazadas con conectores.",
+     "Contenido: me ciño al tema, ideas suficientes y variadas, sin repeticiones.",
+     "Corrección gramatical: frases bien construidas, variedad de estructuras, sin traducir del español.",
+     "Vocabulario: rico y no copiado del texto; menos de 4 faltas de ortografía (más de 3 restan)."
+    ]
+   },
+   {
+    "n": 2,
+    "tipo": "redaccion",
+    "tipoTexto": "email",
+    "enunciado": "b) An English friend has asked how your studies are going. Write an email to your friend about an app that you use to study. Say what you like about it and ask for advice.",
+    "minPalabras": 140,
+    "maxPalabras": 180,
+    "modelo": "Hi Oliver,\n\nThanks for your message. I'm glad that your exams are going well. I'm writing because I have found a new app for studying and I want to tell you about it.\n\nIt is called Focus Path. First you choose a subject, and then you work for twenty minutes without touching your phone. When the time ends, the app shows a small prize on the screen. It sounds silly, but I really like it. I have studied every afternoon this month, and my marks in maths are already better.\n\nThere is one thing I don't like. The free version has too many adverts, and they appear just when I'm concentrating. Do you use any app to study? If you do, which one would you recommend? I'd also like to know whether you prefer working alone or with friends.\n\nPerhaps we could try Focus Path together during the holidays. I'm sure we would have fun and learn a lot!\n\nWrite back soon,",
+    "criterios": [
+     "Presentación: párrafos claros, puntuación correcta.",
+     "Organización: estructura del tipo de texto (email; for & against; opinion essay), registro adecuado, ideas enlazadas con conectores.",
+     "Contenido: me ciño al tema, ideas suficientes y variadas, sin repeticiones.",
+     "Corrección gramatical: frases bien construidas, variedad de estructuras, sin traducir del español.",
+     "Vocabulario: rico y no copiado del texto; menos de 4 faltas de ortografía (más de 3 restan)."
+    ]
+   }
+  ],
+  "examen": "pau",
+  "nombreParte": "Composition",
+  "minutos": 30,
+  "examenNumero": 23,
+  "id": "g-pau-prueba-6-x23",
+  "instrucciones": "6. Choose ONE of the following topics and WRITE a composition of about 140-180 words. If you choose the email, DO NOT SIGN it. (3 points)"
+ }
+]
