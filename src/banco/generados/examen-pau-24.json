@@ -1,0 +1,500 @@
+[
+ {
+  "destreza": "prueba",
+  "parte": 1,
+  "titulo": "A town turned into a puzzle",
+  "texto": "More than 600 people took part in a treasure hunt through the old streets of Corwen last Saturday. Teams of up to five players had six hours to solve twelve clues. The clues were hidden on bridges, walls and shop windows, and each one led to the next place. The winners found a small wooden box in the garden of the old library.\n\nThe event was organised by Joanna Becker, a history teacher who invented the game two years ago. \"At first, only forty friends and students came,\" she said. \"This year the town council helped us, so we could print maps and open the museum for free all day.\" Each team paid four euros, and the money will go to a fund that repairs the town's old fountains.\n\nNot all the clues were easy. One of them was a poem written on the back of a bakery menu, and teams had to read it in a mirror. Another asked players to count the windows of the clock tower. Many teams went the wrong way at least once, and one group walked nearly eleven kilometres before it found the right street.\n\nOwen Haldon, a student of seventeen, came with three classmates and finished second. \"We used our phones only to take photos,\" he explained. \"The best part was talking to the shop owners. Some of them gave us extra tips, and one man told us the story of his street.\" His team has already decided to play again next year, but they want to train a little more.\n\nLocal businesses also enjoyed the day. A café near the main square sold three times more coffee than on a normal Saturday, and the museum received almost 900 visitors. Some neighbours complained about the noise in the narrow streets, and the organisers promised to ask teams to speak quietly next time.\n\nNext year Becker wants to make the hunt bigger, with a shorter game for younger children. \"A town is more interesting when you have to look at it slowly,\" she said.",
+  "items": [
+   {
+    "n": 1,
+    "tipo": "verdaderoFalso",
+    "afirmacion": "a) The town council planned the treasure hunt and ran it from the start.",
+    "correcta": false,
+    "pruebas": [
+     "organised by Joanna Becker",
+     "The event was organised by Joanna Becker, a history teacher who invented the game two years ago.",
+     "This year the town council helped us",
+     "who invented the game two years ago"
+    ],
+    "explica": {
+     "error": {
+      "en": "Students say true because the text says \"the town council helped us\". But helping with maps and the museum is not the same as organising the game.",
+      "es": "Algunos marcan verdadero porque el texto dice \"the town council helped us\". Pero ayudar con los mapas y el museo no es organizar el juego."
+     },
+     "regla": {
+      "en": "Check who did the action. A helper in the text is not always the person who started or planned something.",
+      "es": "Fíjate en quién hace la acción. Quien ayuda en el texto no siempre es quien empezó o planificó algo."
+     },
+     "correcto": {
+      "en": "False: the event was \"organised by Joanna Becker\", a history teacher who invented the game two years ago.",
+      "es": "Falso: el evento fue \"organised by Joanna Becker\", una profesora de historia que inventó el juego hace dos años."
+     }
+    },
+    "pregunta": "1. Say whether the following sentences are TRUE or FALSE according to the text. COPY the evidence from the text. No marks will be given without the evidence. (1.5 points)",
+    "explicacion": "Check who did the action. A helper in the text is not always the person who started or planned something. False: the event was \"organised by Joanna Becker\", a history teacher who invented the game two years ago."
+   },
+   {
+    "n": 2,
+    "tipo": "verdaderoFalso",
+    "afirmacion": "b) Owen liked meeting the local shopkeepers more than any other part of the game.",
+    "correcta": true,
+    "pruebas": [
+     "talking to the shop owners",
+     "The best part was talking to the shop owners."
+    ],
+    "explica": {
+     "error": {
+      "en": "Some students say false because Owen only finished second, or because he says his team used phones only for photos. But the statement is about what he liked most.",
+      "es": "Algunos marcan falso porque Owen quedó solo segundo, o porque dice que usaron los móviles solo para fotos. Pero la afirmación trata de lo que más le gustó."
+     },
+     "regla": {
+      "en": "\"The best part\" means the thing a person liked most, so it matches \"more than any other part\".",
+      "es": "\"The best part\" significa lo que más le gustó a la persona, así que equivale a \"más que cualquier otra parte\"."
+     },
+     "correcto": {
+      "en": "True: Owen says, \"The best part was talking to the shop owners.\"",
+      "es": "Verdadero: Owen dice: \"The best part was talking to the shop owners.\""
+     }
+    },
+    "explicacion": "\"The best part\" means the thing a person liked most, so it matches \"more than any other part\". True: Owen says, \"The best part was talking to the shop owners.\""
+   },
+   {
+    "n": 3,
+    "tipo": "verdaderoFalso",
+    "afirmacion": "c) The organiser plans to keep the hunt at the same size next year.",
+    "correcta": false,
+    "pruebas": [
+     "make the hunt bigger",
+     "Next year Becker wants to make the hunt bigger, with a shorter game for younger children.",
+     "Becker wants to make the hunt bigger"
+    ],
+    "explica": {
+     "error": {
+      "en": "Students say true because they see \"a shorter game\" and think the event will be smaller. But the shorter game is only an extra for younger children.",
+      "es": "Algunos marcan verdadero porque ven \"a shorter game\" y creen que el evento será más pequeño. Pero el juego más corto es solo un añadido para los niños."
+     },
+     "regla": {
+      "en": "When a statement says \"the same\", look for words of change such as \"bigger\" or \"more\" in the text.",
+      "es": "Cuando la afirmación dice \"lo mismo\", busca en el texto palabras de cambio como \"bigger\" o \"more\"."
+     },
+     "correcto": {
+      "en": "False: Becker \"wants to make the hunt bigger\", so it will not stay the same.",
+      "es": "Falso: Becker \"wants to make the hunt bigger\", así que no seguirá igual."
+     }
+    },
+    "explicacion": "When a statement says \"the same\", look for words of change such as \"bigger\" or \"more\" in the text. False: Becker \"wants to make the hunt bigger\", so it will not stay the same."
+   },
+   {
+    "n": 4,
+    "tipo": "palabra",
+    "pregunta": "2. ANSWER the questions below. COPY no more than 10 words and/or a number from the text to answer each question. (1.5 points)\na) How much did each team pay to take part?",
+    "correctas": [
+     "four euros",
+     "Each team paid four euros",
+     "4 euros",
+     "four",
+     "4",
+     "€4"
+    ],
+    "maxPalabras": 10,
+    "explica": {
+     "error": {
+      "en": "Students write \"forty\" or \"600\", which are other numbers in the text. They are about the first event and the number of people.",
+      "es": "Algunos escriben \"forty\" o \"600\", que son otros números del texto. Se refieren al primer evento y al número de participantes."
+     },
+     "regla": {
+      "en": "Find the key word of the question (\"pay\") or a similar word (\"paid\") and copy the number next to it.",
+      "es": "Busca la palabra clave de la pregunta (\"pay\") o una parecida (\"paid\") y copia el número que va junto a ella."
+     },
+     "correcto": {
+      "en": "\"Each team paid four euros\" answers the question directly.",
+      "es": "\"Each team paid four euros\" responde directamente a la pregunta."
+     }
+    },
+    "explicacion": "Find the key word of the question (\"pay\") or a similar word (\"paid\") and copy the number next to it. \"Each team paid four euros\" answers the question directly."
+   },
+   {
+    "n": 5,
+    "tipo": "palabra",
+    "pregunta": "b) What did the winning team find at the end of the hunt?",
+    "correctas": [
+     "a small wooden box",
+     "found a small wooden box",
+     "a small wooden box in the garden",
+     "a small wooden box in the garden of the old library",
+     "The winners found a small wooden box",
+     "wooden box"
+    ],
+    "maxPalabras": 10,
+    "explica": {
+     "error": {
+      "en": "Students write \"a golden key\" or \"a prize\" because treasure hunts often have them. The text does not say that.",
+      "es": "Algunos escriben \"a golden key\" o \"a prize\" porque en las búsquedas del tesoro suele haberlos. El texto no lo dice."
+     },
+     "regla": {
+      "en": "Answer only with words from the text. The winners are in the first paragraph, so look there for the verb \"found\".",
+      "es": "Responde solo con palabras del texto. Los ganadores están en el primer párrafo, así que busca ahí el verbo \"found\"."
+     },
+     "correcto": {
+      "en": "\"The winners found a small wooden box\", so the answer is \"a small wooden box\".",
+      "es": "\"The winners found a small wooden box\", así que la respuesta es \"a small wooden box\"."
+     }
+    },
+    "explicacion": "Answer only with words from the text. The winners are in the first paragraph, so look there for the verb \"found\". \"The winners found a small wooden box\", so the answer is \"a small wooden box\"."
+   },
+   {
+    "n": 6,
+    "tipo": "palabra",
+    "pregunta": "c) How did teams have to read the poem on the back of the bakery menu?",
+    "correctas": [
+     "in a mirror",
+     "read it in a mirror",
+     "teams had to read it in a mirror",
+     "had to read it in a mirror"
+    ],
+    "maxPalabras": 10,
+    "explica": {
+     "error": {
+      "en": "Students write \"on the back of a bakery menu\". That tells us where the poem was written, not how it was read.",
+      "es": "Algunos escriben \"on the back of a bakery menu\". Eso dice dónde estaba escrito el poema, no cómo se leía."
+     },
+     "regla": {
+      "en": "\"How\" asks for the way something is done. Look for the action verb (\"read\") and copy what comes after it.",
+      "es": "\"How\" pregunta por la manera de hacer algo. Busca el verbo de acción (\"read\") y copia lo que viene después."
+     },
+     "correcto": {
+      "en": "The text says teams \"had to read it in a mirror\", so the answer is \"in a mirror\".",
+      "es": "El texto dice que los equipos \"had to read it in a mirror\", así que la respuesta es \"in a mirror\"."
+     }
+    },
+    "explicacion": "\"How\" asks for the way something is done. Look for the action verb (\"read\") and copy what comes after it. The text says teams \"had to read it in a mirror\", so the answer is \"in a mirror\"."
+   },
+   {
+    "n": 7,
+    "tipo": "palabra",
+    "pregunta": "3. FIND a word or expression in the text that means… (1 point)\nd) put in a place where nobody can see it easily (paragraph 1)",
+    "correctas": [
+     "hidden"
+    ],
+    "explica": {
+     "error": {
+      "en": "Students write \"bridges\" or \"walls\", because these words are in the same sentence. They are places, not the meaning of the definition.",
+      "es": "Algunos escriben \"bridges\" o \"walls\", porque están en la misma frase. Son lugares, no el significado de la definición."
+     },
+     "regla": {
+      "en": "Read the definition, then look in the paragraph for a word of the same type. Here you need a past participle that says what happened to the clues.",
+      "es": "Lee la definición y busca en el párrafo una palabra del mismo tipo. Aquí hace falta un participio que diga qué les pasó a las pistas."
+     },
+     "correcto": {
+      "en": "\"The clues were hidden on bridges, walls and shop windows\": hidden means put where nobody can see it easily.",
+      "es": "\"The clues were hidden on bridges, walls and shop windows\": hidden significa puesto donde nadie lo ve fácilmente."
+     }
+    },
+    "explicacion": "Read the definition, then look in the paragraph for a word of the same type. Here you need a past participle that says what happened to the clues. \"The clues were hidden on bridges, walls and shop windows\": hidden means put where nobody can see it easily."
+   },
+   {
+    "n": 8,
+    "tipo": "palabra",
+    "pregunta": "e) planned and arranged so that something can happen (paragraph 2)",
+    "correctas": [
+     "organised",
+     "organized"
+    ],
+    "explica": {
+     "error": {
+      "en": "Students write \"invented\", because it is in the same sentence. But invented means made for the first time, not planned.",
+      "es": "Algunos escriben \"invented\", porque está en la misma frase. Pero invented significa crear por primera vez, no planificar."
+     },
+     "regla": {
+      "en": "Match the meaning, not only the place in the text: \"planned and arranged\" is what you do to an event.",
+      "es": "Busca el significado, no solo el lugar en el texto: \"planned and arranged\" es lo que se hace con un evento."
+     },
+     "correcto": {
+      "en": "\"The event was organised by Joanna Becker\": organised means planned and arranged.",
+      "es": "\"The event was organised by Joanna Becker\": organised significa planificado y preparado."
+     }
+    },
+    "explicacion": "Match the meaning, not only the place in the text: \"planned and arranged\" is what you do to an event. \"The event was organised by Joanna Becker\": organised means planned and arranged."
+   },
+   {
+    "n": 9,
+    "tipo": "palabra",
+    "pregunta": "f) small pieces of useful advice (paragraph 4)",
+    "correctas": [
+     "tips",
+     "extra tips"
+    ],
+    "explica": {
+     "error": {
+      "en": "Students write \"story\" or \"photos\", which are also in the paragraph. Neither of them is advice.",
+      "es": "Algunos escriben \"story\" o \"photos\", que también están en el párrafo. Ninguna de las dos es un consejo."
+     },
+     "regla": {
+      "en": "The definition says \"advice\", so look for a plural noun that people give you to help you.",
+      "es": "La definición dice \"advice\", así que busca un sustantivo en plural que la gente te da para ayudarte."
+     },
+     "correcto": {
+      "en": "\"Some of them gave us extra tips\": tips are small pieces of useful advice.",
+      "es": "\"Some of them gave us extra tips\": tips son pequeños consejos útiles."
+     }
+    },
+    "explicacion": "The definition says \"advice\", so look for a plural noun that people give you to help you. \"Some of them gave us extra tips\": tips are small pieces of useful advice."
+   },
+   {
+    "n": 10,
+    "tipo": "palabra",
+    "pregunta": "g) said that they were not happy about something (paragraph 5)",
+    "correctas": [
+     "complained"
+    ],
+    "explica": {
+     "error": {
+      "en": "Students write \"noise\", because it is the thing the neighbours did not like. But noise is the problem, not the action of saying it.",
+      "es": "Algunos escriben \"noise\", porque es lo que no les gustaba a los vecinos. Pero el ruido es el problema, no la acción de decirlo."
+     },
+     "regla": {
+      "en": "The definition begins with \"said\", so you need a past verb about speaking. Look for a verb followed by \"about\".",
+      "es": "La definición empieza con \"said\", así que hace falta un verbo en pasado sobre hablar. Busca un verbo seguido de \"about\"."
+     },
+     "correcto": {
+      "en": "\"Some neighbours complained about the noise\": complained means said they were not happy.",
+      "es": "\"Some neighbours complained about the noise\": complained significa que dijeron que no estaban contentos."
+     }
+    },
+    "explicacion": "The definition begins with \"said\", so you need a past verb about speaking. Look for a verb followed by \"about\". \"Some neighbours complained about the noise\": complained means said they were not happy."
+   }
+  ],
+  "examen": "pau",
+  "nombreParte": "Comprensión del texto",
+  "minutos": 25,
+  "examenNumero": 24,
+  "id": "g-pau-prueba-1-x24",
+  "instrucciones": "Read the text and answer questions 1, 2 and 3. In question 1, copy the exact words from the text as evidence; in question 2, copy no more than 10 words; in question 3, find the word in the text that matches each definition."
+ },
+ {
+  "destreza": "prueba",
+  "parte": 4,
+  "titulo": "Talking about a treasure hunt with a friend",
+  "texto": "Your friend: Hi! I heard you took part in the treasure hunt on Saturday. Did you enjoy it?\nYou: {{1}}\nYour friend: Great! Who did you play with?\nYou: {{2}}\nYour friend: Three classmates? That's a good team. I'd like to play next year. How long does the game last?\nYou: {{3}}\nYour friend: Six hours! That's a long time. I'm not sure I know the town well enough.\nYou: Don't worry. {{4}}?\nYour friend: Yes, please! Can we start this Sunday?\nYou: Sure. {{5}}?\nYour friend: At ten, in the main square. Shall I bring anything?\nYou: {{6}}\nYour friend: Good idea. Comfortable shoes and water, I'll remember that. See you on Sunday!",
+  "items": [
+   {
+    "n": 1,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 1",
+    "minPalabras": 2,
+    "maxPalabras": 25,
+    "modelo": "Yes, I did. It was really fun  /  Yes, it was great. I loved it",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   },
+   {
+    "n": 2,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 2",
+    "minPalabras": 2,
+    "maxPalabras": 25,
+    "modelo": "I played with three classmates  /  My team had three friends from school and me",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   },
+   {
+    "n": 3,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 3",
+    "minPalabras": 2,
+    "maxPalabras": 25,
+    "modelo": "It lasts six hours  /  The game takes about six hours",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   },
+   {
+    "n": 4,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 4 (acaba en «?»: tiene que ser una pregunta)",
+    "minPalabras": 2,
+    "maxPalabras": 25,
+    "modelo": "shall we practise together  /  shall I show you around the old town first",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   },
+   {
+    "n": 5,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 5 (acaba en «?»: tiene que ser una pregunta)",
+    "minPalabras": 2,
+    "maxPalabras": 25,
+    "modelo": "what time shall we meet  /  where and when shall we meet",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   },
+   {
+    "n": 6,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 6",
+    "minPalabras": 2,
+    "maxPalabras": 25,
+    "modelo": "Bring comfortable shoes and a bottle of water  /  Just bring some water and wear comfortable shoes",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   }
+  ],
+  "examen": "pau",
+  "nombreParte": "Complete a conversation",
+  "minutos": 10,
+  "examenNumero": 24,
+  "id": "g-pau-prueba-4-x24",
+  "instrucciones": "4. READ this conversation and COMPLETE your part. Write the numbers (1-6) and complete each sentence on your exam paper. (1.5 points) If a gap ends with a question mark, you must write a question."
+ },
+ {
+  "destreza": "prueba",
+  "parte": 5,
+  "elegir": 3,
+  "items": [
+   {
+    "n": 1,
+    "tipo": "redaccion",
+    "tipoTexto": "situation",
+    "enunciado": "a) Your friend wants to organise a treasure hunt for your class, but he thinks it will be boring. Give your opinion.",
+    "minPalabras": 10,
+    "maxPalabras": 25,
+    "modelo": "I think it would be great fun. Nobody gets bored when they have to solve clues and run around the town with friends.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   },
+   {
+    "n": 2,
+    "tipo": "redaccion",
+    "tipoTexto": "situation",
+    "enunciado": "b) You arrive half an hour late to meet your team before the hunt. Apologise.",
+    "minPalabras": 10,
+    "maxPalabras": 25,
+    "modelo": "I am really sorry I am late. My bus was delayed, but I am here now and ready to start.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   },
+   {
+    "n": 3,
+    "tipo": "redaccion",
+    "tipoTexto": "situation",
+    "enunciado": "c) A classmate asks you to join his team, but you already have one. Refuse politely.",
+    "minPalabras": 10,
+    "maxPalabras": 25,
+    "modelo": "Thank you for asking, but I already have a team. Maybe we can play together next year.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   },
+   {
+    "n": 4,
+    "tipo": "redaccion",
+    "tipoTexto": "situation",
+    "enunciado": "d) Your cousin wants to wear new sandals for a long treasure hunt. Advise him.",
+    "minPalabras": 10,
+    "maxPalabras": 25,
+    "modelo": "You should wear comfortable shoes instead. Sandals can hurt your feet after a few hours, and you will walk a long way.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   },
+   {
+    "n": 5,
+    "tipo": "redaccion",
+    "tipoTexto": "situation",
+    "enunciado": "e) You are at the tourist office and want to play the town treasure hunt. Ask for information.",
+    "minPalabras": 10,
+    "maxPalabras": 25,
+    "modelo": "Excuse me, could you tell me when the treasure hunt starts and how much it costs to join a team?",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   }
+  ],
+  "examen": "pau",
+  "nombreParte": "Comment on a situation",
+  "minutos": 10,
+  "examenNumero": 24,
+  "id": "g-pau-prueba-5-x24",
+  "instrucciones": "5. Choose ONLY 3 of the following situations and WRITE what you would say in each one to show that you understand the context of the situation. Write between 10 and 25 words. (1.5 points) Only the first three you answer will be marked."
+ },
+ {
+  "destreza": "prueba",
+  "parte": 6,
+  "elegir": 1,
+  "items": [
+   {
+    "n": 1,
+    "tipo": "redaccion",
+    "tipoTexto": "composition",
+    "enunciado": "a) Write a composition (140–180 words) about the advantages and disadvantages of treasure hunts around a town for young people. Give your opinion.",
+    "minPalabras": 140,
+    "maxPalabras": 180,
+    "modelo": "Nowadays many young people spend most of their free time at home with a screen. In my opinion, a town treasure hunt is a good way to change that, and I would like to explain why.\n\nFirst of all, a hunt makes people walk and breathe fresh air. Teams must move around the town for hours, so the activity is healthy and does not cost much money. Secondly, players learn things about the place where they live. They look at old buildings, read signs and talk to people they would never meet in a normal day.\n\nHowever, there are some problems. If hundreds of people take part, the streets can become noisy and crowded, and neighbours may get tired of it. Also, some teenagers may find the clues too difficult and give up.\n\nTo sum up, I think the advantages outweigh the disadvantages. If the organisers choose a quiet route and clues of different levels, a treasure hunt can be fun for everybody.",
+    "criterios": [
+     "Presentación: párrafos claros, puntuación correcta.",
+     "Organización: estructura del tipo de texto (email; for & against; opinion essay), registro adecuado, ideas enlazadas con conectores.",
+     "Contenido: me ciño al tema, ideas suficientes y variadas, sin repeticiones.",
+     "Corrección gramatical: frases bien construidas, variedad de estructuras, sin traducir del español.",
+     "Vocabulario: rico y no copiado del texto; menos de 4 faltas de ortografía (más de 3 restan)."
+    ]
+   },
+   {
+    "n": 2,
+    "tipo": "redaccion",
+    "tipoTexto": "email",
+    "enunciado": "b) A friend who lives in another town asks you about your free time. Write an email (140–180 words) inviting your friend to a treasure hunt in your town and giving details.",
+    "minPalabras": 140,
+    "maxPalabras": 180,
+    "modelo": "Hi Rory,\n\nHow are you? I have some great news. Next Saturday there is a treasure hunt in my town, and I would love you to come and play in my team.\n\nThe game starts at ten in the morning in the main square. We have to solve ten clues that are hidden around the old streets, and the first team to find the box wins a small prize. It lasts about five hours, so we will walk a lot. Bring comfortable shoes, a bottle of water and your phone for taking photos.\n\nMy two cousins are going to play too, so we will be four in total. After the game we can have lunch together at a café near the river, and you can sleep at my house if you want to stay for the night. My parents say it is no problem.\n\nPlease tell me before Thursday if you can come, because we must write your name on the list. I really hope you say yes!\n\nWrite soon,",
+    "criterios": [
+     "Presentación: párrafos claros, puntuación correcta.",
+     "Organización: estructura del tipo de texto (email; for & against; opinion essay), registro adecuado, ideas enlazadas con conectores.",
+     "Contenido: me ciño al tema, ideas suficientes y variadas, sin repeticiones.",
+     "Corrección gramatical: frases bien construidas, variedad de estructuras, sin traducir del español.",
+     "Vocabulario: rico y no copiado del texto; menos de 4 faltas de ortografía (más de 3 restan)."
+    ]
+   }
+  ],
+  "examen": "pau",
+  "nombreParte": "Composition",
+  "minutos": 30,
+  "examenNumero": 24,
+  "id": "g-pau-prueba-6-x24",
+  "instrucciones": "6. Choose ONE of the following topics and WRITE a composition of about 140-180 words. If you choose the email, DO NOT SIGN it. (3 points)"
+ }
+]
