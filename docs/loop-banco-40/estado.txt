@@ -5,7 +5,7 @@ AVANCE DE EXÁMENES (meta: 40 de cada tipo)
 Tipo   Hechos   Revisados uno a uno   Faltan
 C1       20            6                20
 B2        7            7                33
-B1        7            5                33
+B1        8            6                32
 PAU      21            7                19
 
 CUPO GASTADO EN EXÁMENES NUEVOS: 140 llamadas (B2 2: 8; PAU 15: 4; C1 15: 9; B1 3: 8; PAU 16: 2; B2 3: 8; PAU 17:
@@ -63,6 +63,12 @@ B1 7 (nota 9,8, 8 llamadas, 57/57 a ciegas), B2 7 (9,8, 8, 81/82), PAU 21 (10, 3
 (9,9, 9, 86/86). HITO: 20 EXÁMENES DE C1. Fichas en revision/. Revisión a ciegas hecha por un revisor aparte
 (subagente) con revision-ciega.mjs. El generador ya veta nombres de alumnos, raíz = respuesta y nombres de las
 preguntas del Listening que no se oyen; «Maria» → «Greta» en 7 exámenes antiguos. Siguientes: B1 8, B2 8, PAU 22, C1 21.
+
+SEXTA TANDA (2/12 por la tarde, rama loop/repaso-noche, commits locales, sin subir). Orden: B1 8, B2 8, PAU 22,
+C1 21. Revisor a ciegas aparte (subagente). Prompt de Adam: docs\loop-banco-40\prompt-sexta-tanda.txt.
+B1 NÚMERO 8 (nuevo): TERMINADO el 2/12 (app 97a8883, generador 2cd55a3). Nota 9,9, 10 llamadas, 57/57 a ciegas.
+Opciones del Listening 2 que no se oían (audio regrabado), dos historias que chocaban, más respuestas válidas,
+un nombre y una pregunta del Speaking (ficha en revision/b1-8.txt).
 
 PETICIONES NUEVAS DE ADAM (1/12 por la noche). Pidió seguir en otra sesión; el prompt está en
 sesiones/seguir-otra-sesion.txt. Orden:
