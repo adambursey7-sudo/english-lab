@@ -1,0 +1,494 @@
+[
+ {
+  "destreza": "prueba",
+  "parte": 1,
+  "titulo": "Rain does not stop the games",
+  "texto": "Heavy rain did not stop 420 students from taking part in the annual sports day at Westbrook Secondary School last Friday. The event, which usually takes place in warm sunshine, had been postponed only once in its twelve-year history. This time, the organisers chose to go ahead despite the dreadful weather.\n\n\"We checked the forecast every hour for three days,\" said Astrid Kaplan, the PE teacher who planned the day. \"In the end, we agreed that a little water was not a real danger. Our main worry was the slippery ground, so we laid wooden boards on the paths and covered the long jump pit.\"\n\nThe programme was shorter than usual. The relay races and the tug of war took place as planned, whereas the high jump was cancelled because the mats became too wet. Football matches lasted ten minutes instead of twenty, and every team had a break in the sports hall to drink hot tea.\n\nNot everybody was happy at first. Some parents arrived with umbrellas and stood under the roof of the bike shed, complaining about the cold. However, Paolo Fraser, who helps at the event every year, soon changed his mind. \"My daughter was soaked and she laughed the whole afternoon,\" he said. \"I think children remember a muddy day much longer than a perfect one.\"\n\nThe results were surprising. Teams from the youngest classes scored more points than usual, probably because they were less afraid of falling in the mud. The winning team, Class 3B, collected 86 points, while last year's champions finished fourth. Amir Penrose, a student who ran in the final relay, admitted that his shoes were completely ruined. \"It was the best race of my life, though,\" he added.\n\nBy five o'clock, the school had raised 1,350 euros from a stall selling soup and hot chocolate. The money will pay for new equipment for the sports hall. Teachers are already discussing whether to hold a \"rain day\" every year, even when the forecast is sunny.",
+  "items": [
+   {
+    "n": 1,
+    "tipo": "verdaderoFalso",
+    "afirmacion": "a) Before this year, the sports day had been delayed several times.",
+    "correcta": false,
+    "pruebas": [
+     "postponed only once",
+     "The event, which usually takes place in warm sunshine, had been postponed only once in its twelve-year history."
+    ],
+    "explica": {
+     "error": {
+      "en": "Some students think 'twelve-year history' means many changes of plan. But the text says the event was delayed one time only.",
+      "es": "Algunos piensan que 'twelve-year history' implica muchos cambios de plan. Pero el texto dice que se aplazó una sola vez."
+     },
+     "regla": {
+      "en": "'Only once' means one time and no more, so it cannot match 'several times'.",
+      "es": "'Only once' significa una sola vez y nada más, así que no encaja con 'several times'."
+     },
+     "correcto": {
+      "en": "False: the event 'had been postponed only once in its twelve-year history'.",
+      "es": "Falso: el evento 'had been postponed only once in its twelve-year history'."
+     }
+    },
+    "pregunta": "1. Say whether the following sentences are TRUE or FALSE according to the text. COPY the evidence from the text. No marks will be given without the evidence. (1.5 points)",
+    "explicacion": "'Only once' means one time and no more, so it cannot match 'several times'. False: the event 'had been postponed only once in its twelve-year history'."
+   },
+   {
+    "n": 2,
+    "tipo": "verdaderoFalso",
+    "afirmacion": "b) One event was cancelled because some of the equipment could not be used.",
+    "correcta": true,
+    "pruebas": [
+     "the high jump was cancelled because the mats became too wet",
+     "The relay races and the tug of war took place as planned, whereas the high jump was cancelled because the mats became too wet."
+    ],
+    "explica": {
+     "error": {
+      "en": "Some students read 'took place as planned' and think everything went ahead. But the same sentence says the high jump was cancelled.",
+      "es": "Algunos leen 'took place as planned' y creen que se hizo todo. Pero la misma frase dice que el salto de altura se canceló."
+     },
+     "regla": {
+      "en": "“Whereas” shows a contrast, so the second part of the sentence gives the different information. The mats are equipment, and “too wet” means they could not be used.",
+      "es": "«Whereas» marca contraste, así que la segunda parte de la frase da la información distinta. Las colchonetas son material, y «too wet» quiere decir que no se podían usar."
+     },
+     "correcto": {
+      "en": "True: 'the high jump was cancelled because the mats became too wet'.",
+      "es": "Verdadero: 'the high jump was cancelled because the mats became too wet'."
+     }
+    },
+    "explicacion": "“Whereas” shows a contrast, so the second part of the sentence gives the different information. The mats are equipment, and “too wet” means they could not be used. True: 'the high jump was cancelled because the mats became too wet'."
+   },
+   {
+    "n": 3,
+    "tipo": "verdaderoFalso",
+    "afirmacion": "c) A parent says that a rainy, muddy day stays in children's memories longer than a perfect one.",
+    "correcta": true,
+    "pruebas": [
+     "children remember a muddy day much longer than a perfect one",
+     "I think children remember a muddy day much longer than a perfect one."
+    ],
+    "explica": {
+     "error": {
+      "en": "It is tempting to say false because the parents were 'complaining about the cold'. But Paolo Fraser 'changed his mind' and gave the opposite opinion.",
+      "es": "Tienta decir falso porque los padres estaban 'complaining about the cold'. Pero Paolo Fraser 'changed his mind' y dio la opinión contraria."
+     },
+     "regla": {
+      "en": "Follow how an opinion changes: Paolo Fraser complained at first, but then he changed his mind.",
+      "es": "Sigue cómo cambia una opinión: Paolo Fraser se quejaba al principio, pero luego cambió de idea."
+     },
+     "correcto": {
+      "en": "True: he says children 'remember a muddy day much longer than a perfect one'.",
+      "es": "Verdadero: dice que los niños 'remember a muddy day much longer than a perfect one'."
+     }
+    },
+    "explicacion": "Follow how an opinion changes: Paolo Fraser complained at first, but then he changed his mind. True: he says children 'remember a muddy day much longer than a perfect one'."
+   },
+   {
+    "n": 4,
+    "tipo": "palabra",
+    "pregunta": "2. ANSWER the questions below. COPY no more than 10 words and/or a number from the text to answer each question. (1.5 points)\na) What did the teachers lay on the paths because the ground was slippery?",
+    "correctas": [
+     "wooden boards",
+     "laid wooden boards on the paths",
+     "we laid wooden boards on the paths"
+    ],
+    "explica": {
+     "error": {
+      "en": "Some students write 'the long jump pit', but that was covered, not put on the paths.",
+      "es": "Algunos escriben 'the long jump pit', pero eso se tapó, no se puso en los caminos."
+     },
+     "regla": {
+      "en": "Find the word “paths” in the text and look for what was put on them.",
+      "es": "Busca la palabra «paths» en el texto y mira qué se puso sobre ellos."
+     },
+     "correcto": {
+      "en": "The answer is 'wooden boards': 'we laid wooden boards on the paths'.",
+      "es": "La respuesta es 'wooden boards': 'we laid wooden boards on the paths'."
+     }
+    },
+    "maxPalabras": 10,
+    "explicacion": "Find the word “paths” in the text and look for what was put on them. The answer is 'wooden boards': 'we laid wooden boards on the paths'."
+   },
+   {
+    "n": 5,
+    "tipo": "palabra",
+    "pregunta": "b) Where did some parents stand while they complained about the cold?",
+    "correctas": [
+     "the bike shed",
+     "under the roof of the bike shed",
+     "stood under the roof of the bike shed",
+     "under the roof"
+    ],
+    "explica": {
+     "error": {
+      "en": "Some students copy 'with umbrellas', but that is how the parents arrived, not where they stood.",
+      "es": "Algunos copian 'with umbrellas', pero eso es cómo llegaron los padres, no dónde se pusieron."
+     },
+     "regla": {
+      "en": "A 'where' question needs a place: look for words like 'under', 'in' or 'on'.",
+      "es": "Una pregunta 'where' necesita un lugar: busca palabras como 'under', 'in' u 'on'."
+     },
+     "correcto": {
+      "en": "They 'stood under the roof of the bike shed'.",
+      "es": "Se pusieron 'under the roof of the bike shed'."
+     }
+    },
+    "maxPalabras": 10,
+    "explicacion": "A 'where' question needs a place: look for words like 'under', 'in' or 'on'. They 'stood under the roof of the bike shed'."
+   },
+   {
+    "n": 6,
+    "tipo": "palabra",
+    "pregunta": "c) How much money did the school raise by five o'clock?",
+    "correctas": [
+     "1,350 euros",
+     "raised 1,350 euros",
+     "the school had raised 1,350 euros",
+     "1350 euros",
+     "€1,350",
+     "1,350 €",
+     "1.350 euros",
+     "1,350"
+    ],
+    "explica": {
+     "error": {
+      "en": "Some students write '86 points', but those are the points of the winning team, not money.",
+      "es": "Algunos escriben '86 points', pero son los puntos del equipo ganador, no dinero."
+     },
+     "regla": {
+      "en": "'How much money' needs an amount with a currency, like euros.",
+      "es": "'How much money' necesita una cantidad con moneda, como euros."
+     },
+     "correcto": {
+      "en": "The school 'had raised 1,350 euros'.",
+      "es": "El colegio 'had raised 1,350 euros'."
+     }
+    },
+    "maxPalabras": 10,
+    "explicacion": "'How much money' needs an amount with a currency, like euros. The school 'had raised 1,350 euros'."
+   },
+   {
+    "n": 7,
+    "tipo": "palabra",
+    "pregunta": "3. FIND a word or expression in the text that means… (1 point)\nd) delayed until a later time (paragraph 1)",
+    "correctas": [
+     "postponed"
+    ],
+    "explica": {
+     "error": {
+      "en": "Some students choose 'go ahead', because it is also about the plans for the event. But it means the opposite: to continue.",
+      "es": "Algunos eligen 'go ahead', porque también habla de los planes del evento. Pero significa lo contrario: seguir adelante."
+     },
+     "regla": {
+      "en": "Look for a past participle that says an event was moved to another day.",
+      "es": "Busca un participio que diga que un evento se pasó a otro día."
+     },
+     "correcto": {
+      "en": "'Postponed' fits: the event 'had been postponed only once'.",
+      "es": "'Postponed' encaja: el evento 'had been postponed only once'."
+     }
+    },
+    "explicacion": "Look for a past participle that says an event was moved to another day. 'Postponed' fits: the event 'had been postponed only once'."
+   },
+   {
+    "n": 8,
+    "tipo": "palabra",
+    "pregunta": "e) likely to make you slide and fall (paragraph 2)",
+    "correctas": [
+     "slippery"
+    ],
+    "explica": {
+     "error": {
+      "en": "Some students write 'danger', because it is close in meaning to a risk. But a danger is not the same as something that makes you slide.",
+      "es": "Algunos escriben 'danger', porque se acerca a la idea de riesgo. Pero un peligro no es lo mismo que algo que hace resbalar."
+     },
+     "regla": {
+      "en": "The definition describes a surface, so look for an adjective that goes with 'ground'.",
+      "es": "La definición describe una superficie, así que busca un adjetivo que acompañe a 'ground'."
+     },
+     "correcto": {
+      "en": "'Slippery' fits: 'Our main worry was the slippery ground'.",
+      "es": "'Slippery' encaja: 'Our main worry was the slippery ground'."
+     }
+    },
+    "explicacion": "The definition describes a surface, so look for an adjective that goes with 'ground'. 'Slippery' fits: 'Our main worry was the slippery ground'."
+   },
+   {
+    "n": 9,
+    "tipo": "palabra",
+    "pregunta": "f) completely wet (paragraph 4)",
+    "correctas": [
+     "soaked"
+    ],
+    "explica": {
+     "error": {
+      "en": "Some students write 'cold', because the parents complain about it. But 'cold' is about temperature, not about being wet.",
+      "es": "Algunos escriben 'cold', porque los padres se quejan de eso. Pero 'cold' habla de temperatura, no de estar mojado."
+     },
+     "regla": {
+      "en": "The definition describes a person or thing after rain: find the adjective used with 'was'.",
+      "es": "La definición describe a una persona o cosa tras la lluvia: busca el adjetivo que va con 'was'."
+     },
+     "correcto": {
+      "en": "'Soaked' fits: 'My daughter was soaked'.",
+      "es": "'Soaked' encaja: 'My daughter was soaked'."
+     }
+    },
+    "explicacion": "The definition describes a person or thing after rain: find the adjective used with 'was'. 'Soaked' fits: 'My daughter was soaked'."
+   },
+   {
+    "n": 10,
+    "tipo": "palabra",
+    "pregunta": "g) damaged so badly that it cannot be used again (paragraph 5)",
+    "correctas": [
+     "ruined"
+    ],
+    "explica": {
+     "error": {
+      "en": "Some students copy 'completely', because it comes just before the answer. But it is an adverb and does not mean 'damaged'.",
+      "es": "Algunos copian 'completely', porque va justo antes de la respuesta. Pero es un adverbio y no significa 'estropeado'."
+     },
+     "regla": {
+      "en": "The definition describes something after the muddy race: look for a past participle that describes his shoes.",
+      "es": "La definición describe algo tras la carrera en el barro: busca el participio que describe sus zapatos."
+     },
+     "correcto": {
+      "en": "'Ruined' fits: 'his shoes were completely ruined'.",
+      "es": "'Ruined' encaja: 'his shoes were completely ruined'."
+     }
+    },
+    "explicacion": "The definition describes something after the muddy race: look for a past participle that describes his shoes. 'Ruined' fits: 'his shoes were completely ruined'."
+   }
+  ],
+  "examen": "pau",
+  "nombreParte": "Comprensión del texto",
+  "minutos": 25,
+  "examenNumero": 30,
+  "id": "g-pau-prueba-1-x30",
+  "instrucciones": "Read the text and answer questions 1, 2 and 3. In question 1, copy the exact words from the text as evidence; in question 2, copy no more than 10 words; in question 3, find the word in the text that matches each definition."
+ },
+ {
+  "destreza": "prueba",
+  "parte": 4,
+  "titulo": "Chatting about the sports day",
+  "texto": "Your friend: Hi! Did you go to the sports day on Friday?\nYou: Yes, {{1}}.\nYour friend: Wow, I stayed at home because of the rain. What did you do there?\nYou: {{2}}\nYour friend: Sounds fun! Was it difficult to run in the mud?\nYou: Yes, {{3}}.\nYour friend: Ha ha! I wish I had seen it. Who won in the end?\nYou: {{4}}.\nYour friend: Good for them! They must have been really happy.\nYou: By the way, {{5}}?\nYour friend: Of course, I'd love to! What should I wear if it rains again?\nYou: {{6}}\nYour friend: Great idea. Thanks for the advice!",
+  "items": [
+   {
+    "n": 1,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 1",
+    "modelo": "I went with my whole class and stayed until the end  /  my parents drove me there early in the morning",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en el diálogo, entre 2 y 25 palabras."
+    ],
+    "minPalabras": 2,
+    "maxPalabras": 25
+   },
+   {
+    "n": 2,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 2",
+    "modelo": "I ran in the relay race with my team and we came second  /  I played football with my class and we won two matches",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en el diálogo, entre 2 y 25 palabras."
+    ],
+    "minPalabras": 2,
+    "maxPalabras": 25
+   },
+   {
+    "n": 3,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 3",
+    "modelo": "it was very difficult because the ground was extremely slippery  /  it was hard because I kept falling in the mud",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en el diálogo, entre 2 y 25 palabras."
+    ],
+    "minPalabras": 2,
+    "maxPalabras": 25
+   },
+   {
+    "n": 4,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 4",
+    "modelo": "Class 3B won, but it was very close  /  my class came first and we got a small cup",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en el diálogo, entre 2 y 25 palabras."
+    ],
+    "minPalabras": 2,
+    "maxPalabras": 25
+   },
+   {
+    "n": 5,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 5 (acaba en «?»: tiene que ser una pregunta)",
+    "modelo": "will you come to the next sports day with me  /  would you like to join our team next year",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en el diálogo, entre 2 y 25 palabras."
+    ],
+    "minPalabras": 2,
+    "maxPalabras": 25
+   },
+   {
+    "n": 6,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 6",
+    "modelo": "Wear a waterproof coat and old shoes, because the mud can ruin them  /  You should bring a warm jacket and a spare pair of dry socks",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en el diálogo, entre 2 y 25 palabras."
+    ],
+    "minPalabras": 2,
+    "maxPalabras": 25
+   }
+  ],
+  "examen": "pau",
+  "nombreParte": "Complete a conversation",
+  "minutos": 10,
+  "examenNumero": 30,
+  "id": "g-pau-prueba-4-x30",
+  "instrucciones": "4. READ this conversation and COMPLETE your part. Write the numbers (1-6) and complete each sentence on your exam paper. (1.5 points) If a gap ends with a question mark, you must write a question."
+ },
+ {
+  "destreza": "prueba",
+  "parte": 5,
+  "elegir": 3,
+  "items": [
+   {
+    "n": 1,
+    "tipo": "redaccion",
+    "tipoTexto": "situation",
+    "enunciado": "a) Your team arrives twenty minutes late for the school relay race because of the heavy rain. Apologise.",
+    "modelo": "I'm really sorry we arrived late. The bus was slow because of the heavy rain, but we're ready to run now.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ],
+    "minPalabras": 10,
+    "maxPalabras": 25
+   },
+   {
+    "n": 2,
+    "tipo": "redaccion",
+    "tipoTexto": "situation",
+    "enunciado": "b) A classmate asks you to run in the mud race, but you have a bad cold. Refuse politely.",
+    "modelo": "Thanks for asking, but I can't run today because I have a bad cold. Maybe I can cheer for the team instead.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ],
+    "minPalabras": 10,
+    "maxPalabras": 25
+   },
+   {
+    "n": 3,
+    "tipo": "redaccion",
+    "tipoTexto": "situation",
+    "enunciado": "c) Your younger brother wants to play outside in the storm without a coat. Advise him.",
+    "modelo": "You shouldn't go out in the storm. Wait until it stops, and put your coat on when you go out, or you'll catch a cold.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ],
+    "minPalabras": 10,
+    "maxPalabras": 25
+   },
+   {
+    "n": 4,
+    "tipo": "redaccion",
+    "tipoTexto": "situation",
+    "enunciado": "d) The changing rooms at the sports centre had no hot water after a rainy match. Complain to the manager.",
+    "modelo": "Excuse me, there was no hot water in the changing rooms after the game. Could you please fix the problem soon?",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ],
+    "minPalabras": 10,
+    "maxPalabras": 25
+   },
+   {
+    "n": 5,
+    "tipo": "redaccion",
+    "tipoTexto": "situation",
+    "enunciado": "e) You want to join a rainy-day running club but you do not know when it meets. Ask for information.",
+    "modelo": "Hello, could you tell me when the running club meets and how much it costs to join?",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ],
+    "minPalabras": 10,
+    "maxPalabras": 25
+   }
+  ],
+  "examen": "pau",
+  "nombreParte": "Comment on a situation",
+  "minutos": 10,
+  "examenNumero": 30,
+  "id": "g-pau-prueba-5-x30",
+  "instrucciones": "5. Choose ONLY 3 of the following situations and WRITE what you would say in each one to show that you understand the context of the situation. Write between 10 and 25 words. (1.5 points) Only the first three you answer will be marked."
+ },
+ {
+  "destreza": "prueba",
+  "parte": 6,
+  "elegir": 1,
+  "items": [
+   {
+    "n": 1,
+    "tipo": "redaccion",
+    "tipoTexto": "composition",
+    "enunciado": "a) Some people say that a school sports day should be cancelled when the weather is bad. Do you agree? Write a composition giving your opinion.",
+    "minPalabras": 140,
+    "maxPalabras": 180,
+    "modelo": "Should a school sports day go ahead in bad weather? Some people say it should be cancelled, but I think it is usually better to continue.\n\nFirst of all, the day is planned weeks before, and many students and teachers have worked hard for it. If a little rain cancels everything, all that effort is wasted. Besides, students learn to enjoy themselves even when conditions are not perfect. Playing in the mud can also create memories that last for years.\n\nOn the other hand, there are real risks. A muddy field is dangerous for running, and some children may get ill or injured. However, a school can reduce these dangers by changing the programme, moving some activities indoors and asking families to bring spare clothes.\n\nTo sum up, I believe the best answer is not to cancel the event but to make it safer. A sports day in the rain can be great fun if everybody is careful.",
+    "criterios": [
+     "Presentación: párrafos claros, puntuación correcta.",
+     "Organización: estructura del tipo de texto (email; for & against; opinion essay), registro adecuado, ideas enlazadas con conectores.",
+     "Contenido: me ciño al tema, ideas suficientes y variadas, sin repeticiones.",
+     "Corrección gramatical: frases bien construidas, variedad de estructuras, sin traducir del español.",
+     "Vocabulario: rico y no copiado del texto; menos de 4 faltas de ortografía (más de 3 restan)."
+    ]
+   },
+   {
+    "n": 2,
+    "tipo": "redaccion",
+    "tipoTexto": "email",
+    "enunciado": "b) Your friend has written to you: \"My grandmother is turning seventy next week and I have no idea what to give her. Can you help?\" Write an email to your friend with some ideas and advice.",
+    "minPalabras": 140,
+    "maxPalabras": 180,
+    "modelo": "Hi!\n\nThanks for your message. What a nice idea to prepare something special for your grandmother! I have a few ideas that might help.\n\nFirst, you could make a photo album with pictures of your family. It doesn't cost much, and she will probably love looking at old memories with you. Another idea is to take her to a café for tea and cake, because many people prefer spending time together to receiving things. If she likes reading, a good book by her favourite writer is also a safe choice.\n\nMy advice is to choose something personal and to write a short card, too. Do you want me to help you find old photos this weekend? I can bring my printer, so we could finish the album in one afternoon. My sister is good at decorating pages, so she could help us too.\n\nLet me know what you think!\n\nBest wishes,",
+    "criterios": [
+     "Presentación: párrafos claros, puntuación correcta.",
+     "Organización: estructura del tipo de texto (email; for & against; opinion essay), registro adecuado, ideas enlazadas con conectores.",
+     "Contenido: me ciño al tema, ideas suficientes y variadas, sin repeticiones.",
+     "Corrección gramatical: frases bien construidas, variedad de estructuras, sin traducir del español.",
+     "Vocabulario: rico y no copiado del texto; menos de 4 faltas de ortografía (más de 3 restan)."
+    ]
+   }
+  ],
+  "examen": "pau",
+  "nombreParte": "Composition",
+  "minutos": 30,
+  "examenNumero": 30,
+  "id": "g-pau-prueba-6-x30",
+  "instrucciones": "6. Choose ONE of the following topics and WRITE a composition of about 140-180 words. If you choose the email, DO NOT SIGN it. (3 points)"
+ }
+]
