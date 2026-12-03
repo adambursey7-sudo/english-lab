@@ -3,10 +3,10 @@ Plan: docs\loop-banco-40.txt
 
 AVANCE DE EXÁMENES (meta: 40 de cada tipo)
 Tipo   Hechos   Revisados uno a uno   Faltan
-C1       28           13                12
-B2       15           15                25
-B1       15           13                25
-PAU      29           14                11
+C1       29           14                11
+B2       16           16                24
+B1       16           14                24
+PAU      30           15                10
 
 CUPO GASTADO EN EXÁMENES NUEVOS: 140 llamadas (B2 2: 8; PAU 15: 4; C1 15: 9; B1 3: 8; PAU 16: 2; B2 3: 8; PAU 17:
 3; C1 16: 10; B1 4: 9; B2 4: 8; PAU 18: 3; C1 17: 10; B1 5: 8; B2 5: 8; PAU 19: 3; C1 18: 9;
@@ -32,6 +32,12 @@ TANDA 13 (3/12, CERRADA): B1 15: 10; B2 15: 12; PAU 29: 3; C1 28: 9 (34 llamadas
   redacción) y C1 28 (nota 9,8, 9 llamadas, un tema propio por parte, 85/86 a ciegas: faltaba «provided that he
   gets»; opciones del Listening dichas de otra forma, sin regrabar). Fichas en revision\. OJO: el lanzador .ps1 se
   lanza con powershell -ExecutionPolicy Bypass -File (si no, Windows lo bloquea).
+
+TANDA 14 (3/12, CERRADA): B1 16: 7; B2 16: 9; PAU 30: 5; C1 29: 9 (30 llamadas). Faltan 69 exámenes. Todo con el
+  generador ya con control de variedad. A ciegas: B1 16 57/57, B2 16 82/82, PAU 30 10/10, C1 29 86/86. Arreglos: asuntos
+  repetidos entre partes, letras en serie, respuestas que faltaban y opciones del Listening copiadas del audio.
+  Audios REGRABADOS por oír: Listening 1 y 3 del B2 16. Fichas en revision\. Siguiente: tanda 15 (B1 17, B2 17,
+  PAU 31, C1 30).
 
 REPARTO EN SESIONES PARALELAS (30/11, lo pidió Adam: «terminar lo antes posible, si quieres más sesiones me lo
 pides»). Instrucciones para él: docs\loop-banco-40\sesiones\LEEME-para-Adam.txt. Receta común: como-revisar.txt.
