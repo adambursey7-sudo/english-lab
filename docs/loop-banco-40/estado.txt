@@ -3,7 +3,7 @@ Plan: docs\loop-banco-40.txt
 
 AVANCE DE EXÁMENES (meta: 40 de cada tipo)
 Tipo   Hechos   Revisados uno a uno   Faltan
-C1       26           12                14
+C1       27           13                13
 B2       14           14                26
 B1       14           12                26
 PAU      28           14                12
@@ -17,7 +17,7 @@ OCTAVA TANDA: B1 10: 8; B2 10: 9; PAU 24: 3; C1 23: 10 (30 llamadas). Faltan 93 
 NOVENA TANDA: B1 11: 10; B2 11: 8 (admitido a mano); PAU 25: 3; C1 24: 10 (31 llamadas). Faltan 89 exámenes.
 DÉCIMA TANDA: B1 12: 8; B2 12: 8; PAU 26: 4; C1 25: 10 (30 llamadas). Faltan 85 exámenes.
 UNDÉCIMA TANDA: B1 13: 8; B2 13: 8; PAU 27: 4; C1 26: 11 (31 llamadas). Faltan 81 exámenes.
-DUODÉCIMA TANDA: B1 14: 8; B2 14: 8; PAU 28: 2; …
+DUODÉCIMA TANDA: B1 14: 8; B2 14: 8; PAU 28: 2; C1 27: 11 (29 llamadas). Faltan 77 exámenes.
 
 REPARTO EN SESIONES PARALELAS (30/11, lo pidió Adam: «terminar lo antes posible, si quieres más sesiones me lo
 pides»). Instrucciones para él: docs\loop-banco-40\sesiones\LEEME-para-Adam.txt. Receta común: como-revisar.txt.
@@ -232,6 +232,19 @@ MEJORA 6 (generador d3d779d + ef0b611): la instrucción del diálogo de la PAU p
 ahora mayúscula donde empieza frase, respuestas de 7 palabras o más y «?» cuando el amigo contesta una pregunta;
 el email ya no puede repetir el texto y el texto se pide de B1 alto/B2. OJO: d3d779d rompía niveles.mjs (un
 apóstrofo) y se coló porque el grep de las pruebas no miraba «fail»; arreglado en ef0b611 (53/53).
+C1 NÚMERO 27 (nuevo): TERMINADO (app 60f3d64, generador 1e9138e). Nota 9,9, 11 llamadas, 86/86 a ciegas. Citas
+recortadas, una lectura que regalaba una respuesta, frases repetidas entre lecturas, un hueco fácil, formas que
+faltaban, opciones del Listening que copiaban el audio, carta y propuesta nuevas, fotos nuevas y Cormac → Fintan.
+Ningún audio cambia. PENDIENTE para Adam: los Listening 2, 3 y 4 son los tres de colegios bilingües (arreglarlo es
+reescribir y regrabar el Listening 3) (revision/c1-27.txt).
+MEJORA 7 (2dc7583): 429 explicaciones del error en 15 exámenes no eran frases completas («Elegir D porque…»,
+«Choosing D, because…»); arregladas. como-revisar.txt con «LO APRENDIDO EN LA TANDA 12».
+DUODÉCIMA TANDA CERRADA Y LOOP DE NOCHE TERMINADO (3/12, hacia las 6 de la mañana): tres tandas, doce exámenes nuevos
+(B1 12–14, B2 12–14, PAU 26–28, C1 25–27), siete mejoras, todo en commits locales, SIN SUBIR a GitHub ni unir.
+Audios regrabados para que Adam los oiga: B1 12 (L1, L2), B2 12 (L1, L3), C1 25 (L1, L4), B1 13 (L1, L2, L4), B2 13
+(L1, L3, L4), B1 14 (L1, L2, L3), B2 14 (L1). Para decidir: lecturas 1 a 4 del B2 con la misma historia (diseño del
+generador) y los tres Listening de colegios bilingües del C1 27.
+Siguientes: B1 15, B2 15, PAU 29, C1 28.
 
 PETICIONES NUEVAS DE ADAM (1/12 por la noche). Pidió seguir en otra sesión; el prompt está en
 sesiones/seguir-otra-sesion.txt. Orden:
