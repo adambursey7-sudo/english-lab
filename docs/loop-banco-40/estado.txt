@@ -4,8 +4,8 @@ Plan: docs\loop-banco-40.txt
 AVANCE DE EXÁMENES (meta: 40 de cada tipo)
 Tipo   Hechos   Revisados uno a uno   Faltan
 C1       27           13                13
-B2       14           14                26
-B1       14           12                26
+B2       15           15                25
+B1       15           13                25
 PAU      28           14                12
 
 CUPO GASTADO EN EXÁMENES NUEVOS: 140 llamadas (B2 2: 8; PAU 15: 4; C1 15: 9; B1 3: 8; PAU 16: 2; B2 3: 8; PAU 17:
@@ -18,6 +18,15 @@ NOVENA TANDA: B1 11: 10; B2 11: 8 (admitido a mano); PAU 25: 3; C1 24: 10 (31 ll
 DÉCIMA TANDA: B1 12: 8; B2 12: 8; PAU 26: 4; C1 25: 10 (30 llamadas). Faltan 85 exámenes.
 UNDÉCIMA TANDA: B1 13: 8; B2 13: 8; PAU 27: 4; C1 26: 11 (31 llamadas). Faltan 81 exámenes.
 DUODÉCIMA TANDA: B1 14: 8; B2 14: 8; PAU 28: 2; C1 27: 11 (29 llamadas). Faltan 77 exámenes.
+TANDA 13 (3/12, A MEDIAS): B1 15: 10; B2 15: 12 (22 llamadas). Faltan 75 exámenes. Los dos se lanzaron sin Speaking
+  (scripts\nuevo-examen.ps1 del generador no pasaba --speaking; ARREGLADO, ya pone --speaking y --max-llamadas 11
+  salvo en la PAU) y se completaron relanzando node src\generar.mjs <nivel> 15 --speaking (sigue donde iba).
+  B1 15 (c29a492): 57/57 a ciegas; lectura 6 nueva, Listening 1 y 2 REGRABADOS (por oír). B2 15 (e0d9c4d): 82/82;
+  sin regrabar. Fichas en revision\. PARADOS a propósito la PAU 29 y el C1 28: Adam quiere primero que el generador
+  no repita historias, preguntas ni asuntos dentro de un mismo examen. Encargo para otra sesión con Fable en
+  C:\dev\examenes-lab\docs\loop-variedad.txt (trabaja en la copia C:\dev\examenes-lab-t-variedad, rama
+  loop/variedad). Cuando Adam diga que sí a unirlo: git merge loop/variedad en loop/banco-40 del generador y seguir
+  con PAU 29 y C1 28.
 
 REPARTO EN SESIONES PARALELAS (30/11, lo pidió Adam: «terminar lo antes posible, si quieres más sesiones me lo
 pides»). Instrucciones para él: docs\loop-banco-40\sesiones\LEEME-para-Adam.txt. Receta común: como-revisar.txt.
