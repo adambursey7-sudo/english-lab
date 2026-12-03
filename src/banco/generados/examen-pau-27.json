@@ -1,0 +1,496 @@
+[
+ {
+  "destreza": "prueba",
+  "parte": 1,
+  "titulo": "A first judo lesson for beginners",
+  "texto": "Every Saturday morning, the sports hall of a small town school fills with the sound of bare feet on soft green mats. This is the open day of the Larchmont Judo Club, and this year 42 people have signed up for a first lesson, almost twice as many as last year. Most of them are teenagers, although a handful of parents have also decided to give it a try.\n\nThe lesson begins with a bow, which is the first thing the beginners learn. Then the coach, Petra Kessler, shows them how to fall safely. \"Nobody throws anyone on the first day,\" she says. \"We spend twenty minutes just learning to land on the mat, because a good fall means you do not get hurt.\" Only once everyone can fall sideways, backwards and forwards without hesitating does the group move on.\n\nAfter a short break, the beginners work in pairs. They learn a simple hold in which one person keeps the other on the floor for as long as possible. The exercise is not about strength, the coach explains, but about balance and patience. After forty minutes, several of them are out of breath, laughing and asking for water.\n\nArjun Fadel, 15, came because his cousin has trained for two years. \"I thought judo was only for strong people,\" he says. \"But the smallest girl in my group beat me twice. At first I felt embarrassed, but then I realised I was picking up something new every minute.\" He plans to come back next week.\n\nThe first lesson costs nothing. After that, the fee is 18 euros a month, and a uniform can be borrowed during the first season. Parents are encouraged to stay and watch from the benches. Alma Teague, whose daughter joined the group, was impressed by what she witnessed. \"I expected a lot of noise and rough games,\" she says. \"Instead, the children listened carefully, helped each other up and thanked their partners at the end.\"\n\nBy the end of the morning, 30 of the 42 beginners had put their names on the list for the autumn course. This comes as no surprise to Ms Kessler. \"Judo teaches respect and patience,\" she says. \"And those are qualities that stay with you long after you leave the hall.\"",
+  "items": [
+   {
+    "n": 1,
+    "tipo": "verdaderoFalso",
+    "afirmacion": "a) The club had fewer people at this open day than it had the year before.",
+    "correcta": false,
+    "pruebas": [
+     "almost twice as many as last year",
+     "This is the open day of the Larchmont Judo Club, and this year 42 people have signed up for a first lesson, almost twice as many as last year.",
+     "this year 42 people have signed up for a first lesson, almost twice as many as last year"
+    ],
+    "explica": {
+     "error": {
+      "en": "Some students see only the number 42 and think the club is small, so they choose True.",
+      "es": "Algunos alumnos ven solo el número 42 y creen que el club es pequeño, así que marcan Verdadero."
+     },
+     "regla": {
+      "en": "\"Twice as many as\" means double, so compare this year with last year.",
+      "es": "«Twice as many as» significa el doble, así que hay que comparar este año con el anterior."
+     },
+     "correcto": {
+      "en": "False: 42 people is \"almost twice as many as last year\", so there were more people, not fewer.",
+      "es": "Falso: 42 personas es «almost twice as many as last year», es decir, más gente, no menos."
+     }
+    },
+    "pregunta": "1. Say whether the following sentences are TRUE or FALSE according to the text. COPY the evidence from the text. No marks will be given without the evidence. (1.5 points)",
+    "explicacion": "\"Twice as many as\" means double, so compare this year with last year. False: 42 people is \"almost twice as many as last year\", so there were more people, not fewer."
+   },
+   {
+    "n": 2,
+    "tipo": "verdaderoFalso",
+    "afirmacion": "b) Newcomers do not have to pay anything for the first class.",
+    "correcta": true,
+    "pruebas": [
+     "costs nothing",
+     "The first lesson costs nothing."
+    ],
+    "explica": {
+     "error": {
+      "en": "The sentence about \"18 euros a month\" can make you think everything is paid, so you choose False.",
+      "es": "La frase sobre «18 euros a month» puede hacer pensar que todo se paga, y se marca Falso."
+     },
+     "regla": {
+      "en": "Separate the first lesson from the later monthly fee: the text gives two different facts.",
+      "es": "Separa la primera clase de la cuota mensual posterior: el texto da dos datos distintos."
+     },
+     "correcto": {
+      "en": "True: \"The first lesson costs nothing.\" The fee only starts \"After that\".",
+      "es": "Verdadero: «The first lesson costs nothing.» La cuota solo empieza «After that»."
+     }
+    },
+    "explicacion": "Separate the first lesson from the later monthly fee: the text gives two different facts. True: \"The first lesson costs nothing.\" The fee only starts \"After that\"."
+   },
+   {
+    "n": 3,
+    "tipo": "verdaderoFalso",
+    "afirmacion": "c) Arjun found the first lesson easy because he was stronger than the others.",
+    "correcta": false,
+    "pruebas": [
+     "the smallest girl in my group beat me twice",
+     "But the smallest girl in my group beat me twice.",
+     "At first I felt embarrassed",
+     "But the smallest girl in my group beat me twice. At first I felt embarrassed"
+    ],
+    "explica": {
+     "error": {
+      "en": "Students read \"I thought judo was only for strong people\" and think Arjun felt strong himself.",
+      "es": "Los alumnos leen «I thought judo was only for strong people» y creen que Arjun se sentía fuerte."
+     },
+     "regla": {
+      "en": "A word like \"But\" shows that the speaker's first idea changed.",
+      "es": "Una palabra como «But» indica que la primera idea del hablante cambió."
+     },
+     "correcto": {
+      "en": "False: \"the smallest girl in my group beat me twice\", so he was not stronger than the others, and \"At first I felt embarrassed\", so he did not find it easy.",
+      "es": "Falso: «the smallest girl in my group beat me twice», así que no era más fuerte que los demás, y «At first I felt embarrassed», así que no le resultó fácil."
+     }
+    },
+    "explicacion": "A word like \"But\" shows that the speaker's first idea changed. False: \"the smallest girl in my group beat me twice\", so he was not stronger than the others, and \"At first I felt embarrassed\", so he did not find it easy."
+   },
+   {
+    "n": 4,
+    "tipo": "palabra",
+    "pregunta": "2. ANSWER the questions below. COPY no more than 10 words and/or a number from the text to answer each question. (1.5 points)\na) How long do the beginners practise falling?",
+    "correctas": [
+     "twenty minutes",
+     "spend twenty minutes just learning to land",
+     "We spend twenty minutes",
+     "twenty minutes just learning to land",
+     "twenty minutes just learning to land on the mat",
+     "We spend twenty minutes just learning to land",
+     "spend twenty minutes just learning to land on the mat"
+    ],
+    "explica": {
+     "error": {
+      "en": "Some students write \"forty minutes\", which is the time when the beginners are already tired.",
+      "es": "Algunos escriben «forty minutes», que es el momento en que los principiantes ya están cansados."
+     },
+     "regla": {
+      "en": "Look for the time expression next to the activity in the question: falling or landing.",
+      "es": "Busca la expresión de tiempo junto a la actividad de la pregunta: caer o aterrizar."
+     },
+     "correcto": {
+      "en": "\"We spend twenty minutes just learning to land on the mat\", so the answer is twenty minutes.",
+      "es": "«We spend twenty minutes just learning to land on the mat», así que la respuesta es twenty minutes."
+     }
+    },
+    "maxPalabras": 10,
+    "explicacion": "Look for the time expression next to the activity in the question: falling or landing. \"We spend twenty minutes just learning to land on the mat\", so the answer is twenty minutes."
+   },
+   {
+    "n": 5,
+    "tipo": "palabra",
+    "pregunta": "b) What does the coach say the hold exercise is about?",
+    "correctas": [
+     "balance and patience",
+     "but about balance and patience",
+     "about balance and patience"
+    ],
+    "explica": {
+     "error": {
+      "en": "Students answer \"strength\", because the text says what the exercise is not about.",
+      "es": "Los alumnos responden «strength», porque el texto dice de qué no trata el ejercicio."
+     },
+     "regla": {
+      "en": "In \"not about X, but about Y\", the answer is always Y.",
+      "es": "En «not about X, but about Y», la respuesta es siempre Y."
+     },
+     "correcto": {
+      "en": "\"not about strength, the coach explains, but about balance and patience\": the answer is balance and patience.",
+      "es": "«not about strength, the coach explains, but about balance and patience»: la respuesta es balance and patience."
+     }
+    },
+    "maxPalabras": 10,
+    "explicacion": "In \"not about X, but about Y\", the answer is always Y. \"not about strength, the coach explains, but about balance and patience\": the answer is balance and patience."
+   },
+   {
+    "n": 6,
+    "tipo": "palabra",
+    "pregunta": "c) How many of the beginners wanted to do the autumn course?",
+    "correctas": [
+     "30",
+     "30 of the 42 beginners",
+     "30 of the 42 beginners had put their names",
+     "30 of the 42"
+    ],
+    "explica": {
+     "error": {
+      "en": "Students write 42, which is the total number of beginners, not those who joined.",
+      "es": "Los alumnos escriben 42, que es el total de principiantes, no los que se apuntaron."
+     },
+     "regla": {
+      "en": "Check which number goes with the action in the question: putting names on the list.",
+      "es": "Comprueba qué número va con la acción de la pregunta: apuntarse en la lista."
+     },
+     "correcto": {
+      "en": "\"30 of the 42 beginners had put their names on the list\", so the answer is 30.",
+      "es": "«30 of the 42 beginners had put their names on the list», así que la respuesta es 30."
+     }
+    },
+    "maxPalabras": 10,
+    "explicacion": "Check which number goes with the action in the question: putting names on the list. \"30 of the 42 beginners had put their names on the list\", so the answer is 30."
+   },
+   {
+    "n": 7,
+    "tipo": "palabra",
+    "pregunta": "3. FIND a word or expression in the text that means… (1 point)\nd) to put your name on a list to take part in something (paragraph 1)",
+    "correctas": [
+     "signed up"
+    ],
+    "explica": {
+     "error": {
+      "en": "Students may write \"open day\", which is the event, not the action of registering.",
+      "es": "Algunos escriben «open day», que es el evento, no la acción de apuntarse."
+     },
+     "regla": {
+      "en": "The definition is an action, so look for a verb; \"sign up\" is a phrasal verb meaning to register.",
+      "es": "La definición es una acción, así que busca un verbo; «sign up» es un phrasal verb que significa inscribirse."
+     },
+     "correcto": {
+      "en": "\"42 people have signed up for a first lesson\": signed up means they put their names down.",
+      "es": "«42 people have signed up for a first lesson»: signed up significa que se han apuntado."
+     }
+    },
+    "explicacion": "The definition is an action, so look for a verb; \"sign up\" is a phrasal verb meaning to register. \"42 people have signed up for a first lesson\": signed up means they put their names down."
+   },
+   {
+    "n": 8,
+    "tipo": "palabra",
+    "pregunta": "e) in a way that does not cause danger or injury (paragraph 2)",
+    "correctas": [
+     "safely"
+    ],
+    "explica": {
+     "error": {
+      "en": "Students may choose \"carefully\", but that word is not in paragraph 2.",
+      "es": "Algunos eligen «carefully», pero esa palabra no está en el párrafo 2."
+     },
+     "regla": {
+      "en": "The definition begins with \"in a way\", so you need an adverb that describes how someone does something.",
+      "es": "La definición empieza por «in a way», así que se busca un adverbio que diga cómo se hace algo."
+     },
+     "correcto": {
+      "en": "\"shows them how to fall safely\": safely means without danger.",
+      "es": "«shows them how to fall safely»: safely significa sin peligro."
+     }
+    },
+    "explicacion": "The definition begins with \"in a way\", so you need an adverb that describes how someone does something. \"shows them how to fall safely\": safely means without danger."
+   },
+   {
+    "n": 9,
+    "tipo": "palabra",
+    "pregunta": "f) unable to breathe easily after hard exercise (paragraph 3)",
+    "correctas": [
+     "out of breath"
+    ],
+    "explica": {
+     "error": {
+      "en": "Students may write \"laughing\", which says what they do, not how they breathe.",
+      "es": "Algunos escriben «laughing», que dice lo que hacen, no cómo respiran."
+     },
+     "regla": {
+      "en": "The definition mentions breathing, so look for a word or expression linked to breath.",
+      "es": "La definición habla de respirar, así que busca una palabra o expresión relacionada con el aliento."
+     },
+     "correcto": {
+      "en": "\"several of them are out of breath, laughing and asking for water\": out of breath matches the definition.",
+      "es": "«several of them are out of breath, laughing and asking for water»: out of breath coincide con la definición."
+     }
+    },
+    "explicacion": "The definition mentions breathing, so look for a word or expression linked to breath. \"several of them are out of breath, laughing and asking for water\": out of breath matches the definition."
+   },
+   {
+    "n": 10,
+    "tipo": "palabra",
+    "pregunta": "g) taken for a short time and then given back (paragraph 5)",
+    "correctas": [
+     "borrowed"
+    ],
+    "explica": {
+     "error": {
+      "en": "Students may write \"joined\", which is about becoming a member, not about taking something for a time.",
+      "es": "Algunos escriben «joined», que trata de hacerse miembro, no de tomar algo un tiempo."
+     },
+     "regla": {
+      "en": "The text uses a passive form (\"can be ...\"), so look for a past participle.",
+      "es": "El texto usa una pasiva («can be ...»), así que busca un participio."
+     },
+     "correcto": {
+      "en": "\"a uniform can be borrowed during the first season\": borrowed means you give it back later.",
+      "es": "«a uniform can be borrowed during the first season»: borrowed significa que se devuelve después."
+     }
+    },
+    "explicacion": "The text uses a passive form (\"can be ...\"), so look for a past participle. \"a uniform can be borrowed during the first season\": borrowed means you give it back later."
+   }
+  ],
+  "examen": "pau",
+  "nombreParte": "Comprensión del texto",
+  "minutos": 25,
+  "examenNumero": 27,
+  "id": "g-pau-prueba-1-x27",
+  "instrucciones": "Read the text and answer questions 1, 2 and 3. In question 1, copy the exact words from the text as evidence; in question 2, copy no more than 10 words; in question 3, find the word in the text that matches each definition."
+ },
+ {
+  "destreza": "prueba",
+  "parte": 4,
+  "titulo": "Chatting about a first judo class",
+  "texto": "Your friend: Hello! Your brother told me you started judo yesterday. Tell me about it!\nYou: {{1}}\nYour friend: That sounds fun. Who taught the class?\nYou: {{2}}\nYour friend: Interesting. Were the other people in the group your age?\nYou: Not really, because {{3}}.\nYour friend: I see. I have never tried a sport like that.\nYou: Why don't you come along? {{4}}?\nYour friend: Maybe! What do I need to bring?\nYou: {{5}}\nYour friend: Easy. One more thing: I get tired very quickly.\nYou: That is fine. {{6}}?\nYour friend: Yes, please, I would like a few tips before we go!",
+  "items": [
+   {
+    "n": 1,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 1",
+    "modelo": "I loved it! It was tiring, but really exciting and fun  /  It was great, although my whole body was tired at the end",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en el diálogo, entre 2 y 25 palabras."
+    ],
+    "minPalabras": 2,
+    "maxPalabras": 25
+   },
+   {
+    "n": 2,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 2",
+    "modelo": "A young coach called Mr Rossi, who has a black belt  /  A friendly woman who has done judo for twenty years",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en el diálogo, entre 2 y 25 palabras."
+    ],
+    "minPalabras": 2,
+    "maxPalabras": 25
+   },
+   {
+    "n": 3,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 3",
+    "modelo": "most of them were much older than me, around thirty or forty  /  the group was full of adults and a few small children",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en el diálogo, entre 2 y 25 palabras."
+    ],
+    "minPalabras": 2,
+    "maxPalabras": 25
+   },
+   {
+    "n": 4,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 4 (acaba en «?»: tiene que ser una pregunta)",
+    "modelo": "Would you like to see a class on Saturday  /  Do you want to try a free lesson with me",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en el diálogo, entre 2 y 25 palabras."
+    ],
+    "minPalabras": 2,
+    "maxPalabras": 25
+   },
+   {
+    "n": 5,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 5",
+    "modelo": "Just wear comfortable clothes and bring water  /  You only need a bottle of water and a towel",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en el diálogo, entre 2 y 25 palabras."
+    ],
+    "minPalabras": 2,
+    "maxPalabras": 25
+   },
+   {
+    "n": 6,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 6 (acaba en «?»: tiene que ser una pregunta)",
+    "modelo": "Would you like me to give you some advice  /  Shall I explain how to warm up before the class",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en el diálogo, entre 2 y 25 palabras."
+    ],
+    "minPalabras": 2,
+    "maxPalabras": 25
+   }
+  ],
+  "examen": "pau",
+  "nombreParte": "Complete a conversation",
+  "minutos": 10,
+  "examenNumero": 27,
+  "id": "g-pau-prueba-4-x27",
+  "instrucciones": "4. READ this conversation and COMPLETE your part. Write the numbers (1-6) and complete each sentence on your exam paper. (1.5 points) If a gap ends with a question mark, you must write a question."
+ },
+ {
+  "destreza": "prueba",
+  "parte": 5,
+  "elegir": 3,
+  "items": [
+   {
+    "n": 1,
+    "tipo": "redaccion",
+    "tipoTexto": "situation",
+    "enunciado": "a) Your friend says that judo is a violent sport and that children should not do it. Give your opinion.",
+    "modelo": "I disagree. Judo teaches respect and balance, and children learn to fall safely, so I think it is a good sport for them.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ],
+    "minPalabras": 10,
+    "maxPalabras": 25
+   },
+   {
+    "n": 2,
+    "tipo": "redaccion",
+    "tipoTexto": "situation",
+    "enunciado": "b) You arrived twenty minutes late to your first judo lesson and the coach had already started. Apologise.",
+    "modelo": "I am very sorry I am late. The bus broke down, but I will leave home earlier next Saturday, I promise.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ],
+    "minPalabras": 10,
+    "maxPalabras": 25
+   },
+   {
+    "n": 3,
+    "tipo": "redaccion",
+    "tipoTexto": "situation",
+    "enunciado": "c) A classmate asks to borrow your judo uniform for a week, but you need it for training. Refuse politely.",
+    "modelo": "I am sorry, but I cannot lend it to you because I have training on Tuesday and Thursday. Maybe the club has a spare one.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ],
+    "minPalabras": 10,
+    "maxPalabras": 25
+   },
+   {
+    "n": 4,
+    "tipo": "redaccion",
+    "tipoTexto": "situation",
+    "enunciado": "d) Your younger cousin is nervous about going to her first judo lesson. Advise her.",
+    "modelo": "Do not worry. Wear comfortable clothes, listen to the coach and ask questions. Everybody is a beginner at first, so you will be fine.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ],
+    "minPalabras": 10,
+    "maxPalabras": 25
+   },
+   {
+    "n": 5,
+    "tipo": "redaccion",
+    "tipoTexto": "situation",
+    "enunciado": "e) You want to join a judo club in your town, but you do not know the times or the prices. Ask for information.",
+    "modelo": "Hello, I would like to join your club. What time are the classes for beginners, and how much does it cost per month?",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ],
+    "minPalabras": 10,
+    "maxPalabras": 25
+   }
+  ],
+  "examen": "pau",
+  "nombreParte": "Comment on a situation",
+  "minutos": 10,
+  "examenNumero": 27,
+  "id": "g-pau-prueba-5-x27",
+  "instrucciones": "5. Choose ONLY 3 of the following situations and WRITE what you would say in each one to show that you understand the context of the situation. Write between 10 and 25 words. (1.5 points) Only the first three you answer will be marked."
+ },
+ {
+  "destreza": "prueba",
+  "parte": 6,
+  "elegir": 1,
+  "items": [
+   {
+    "n": 1,
+    "tipo": "redaccion",
+    "tipoTexto": "composition",
+    "enunciado": "a) Some people say that all schools should offer a martial art such as judo. Do you agree? Write a composition giving your opinion.",
+    "minPalabras": 140,
+    "maxPalabras": 180,
+    "modelo": "Should every school offer judo? Some people believe that it is a good idea, but others think that schools have more important things to teach. In my opinion, judo lessons would be useful for most students.\n\nFirst, judo is good for the body. Students who practise it regularly become stronger and more flexible, and they learn to fall without getting hurt. This is especially important for young people who spend many hours sitting in front of a screen.\n\nSecond, judo teaches values. Students bow to their partners, listen to the coach and help each other. These habits can improve the atmosphere in the classroom as well.\n\nHowever, there are some problems. Some families may not be able to buy a uniform, and a school needs a safe room with mats. Not every student enjoys contact sports either.\n\nIn conclusion, I think schools should offer judo as an optional activity. In this way, everyone who wants to try it can do so, and nobody is forced to take part.",
+    "criterios": [
+     "Presentación: párrafos claros, puntuación correcta.",
+     "Organización: estructura del tipo de texto (email; for & against; opinion essay), registro adecuado, ideas enlazadas con conectores.",
+     "Contenido: me ciño al tema, ideas suficientes y variadas, sin repeticiones.",
+     "Corrección gramatical: frases bien construidas, variedad de estructuras, sin traducir del español.",
+     "Vocabulario: rico y no copiado del texto; menos de 4 faltas de ortografía (más de 3 restan)."
+    ]
+   },
+   {
+    "n": 2,
+    "tipo": "redaccion",
+    "tipoTexto": "email",
+    "enunciado": "b) An English-speaking friend is coming to stay with you for a weekend. Write an email telling your friend what you have planned and what to bring.",
+    "minPalabras": 140,
+    "maxPalabras": 180,
+    "modelo": "Hi!\n\nI can't wait to see you next weekend! My parents say you can stay in our spare room, so you will have your own space.\n\nI have planned a busy but relaxing weekend. On Friday evening we can have dinner at a small pizza place near my house, where the food is cheap and delicious. On Saturday morning we will take the bus to the coast and walk along the cliffs, and in the afternoon some friends from my class want to meet you at the beach. On Sunday we can sleep late and then visit the market in the old town before your train leaves.\n\nPlease bring comfortable shoes for the walk, a swimsuit and a warm jumper, because the evenings can be quite cold here, even in spring. You don't need to bring a towel; we have plenty.\n\nLet me know what time your train arrives, and I will meet you at the station.\n\nSee you soon!",
+    "criterios": [
+     "Presentación: párrafos claros, puntuación correcta.",
+     "Organización: estructura del tipo de texto (email; for & against; opinion essay), registro adecuado, ideas enlazadas con conectores.",
+     "Contenido: me ciño al tema, ideas suficientes y variadas, sin repeticiones.",
+     "Corrección gramatical: frases bien construidas, variedad de estructuras, sin traducir del español.",
+     "Vocabulario: rico y no copiado del texto; menos de 4 faltas de ortografía (más de 3 restan)."
+    ]
+   }
+  ],
+  "examen": "pau",
+  "nombreParte": "Composition",
+  "minutos": 30,
+  "examenNumero": 27,
+  "id": "g-pau-prueba-6-x27",
+  "instrucciones": "6. Choose ONE of the following topics and WRITE a composition of about 140-180 words. If you choose the email, DO NOT SIGN it. (3 points)"
+ }
+]
