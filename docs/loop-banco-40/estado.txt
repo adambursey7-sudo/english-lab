@@ -4,9 +4,9 @@ Plan: docs\loop-banco-40.txt
 AVANCE DE EXÁMENES (meta: 40 de cada tipo)
 Tipo   Hechos   Revisados uno a uno   Faltan
 C1       24           10                16
-B2       11           11                29
+B2       12           12                28
 B1       12           10                28
-PAU      25           11                15
+PAU      26           12                14
 
 CUPO GASTADO EN EXÁMENES NUEVOS: 140 llamadas (B2 2: 8; PAU 15: 4; C1 15: 9; B1 3: 8; PAU 16: 2; B2 3: 8; PAU 17:
 3; C1 16: 10; B1 4: 9; B2 4: 8; PAU 18: 3; C1 17: 10; B1 5: 8; B2 5: 8; PAU 19: 3; C1 18: 9;
@@ -15,7 +15,7 @@ SEXTA TANDA: B1 8: 10; B2 8: 8; PAU 22: 2; C1 21: 10 (30 llamadas). Faltan 101 e
 SÉPTIMA TANDA: B1 9: 8; B2 9: 9; PAU 23: 2; C1 22: 10 (29 llamadas). Faltan 97 exámenes.
 OCTAVA TANDA: B1 10: 8; B2 10: 9; PAU 24: 3; C1 23: 10 (30 llamadas). Faltan 93 exámenes.
 NOVENA TANDA: B1 11: 10; B2 11: 8 (admitido a mano); PAU 25: 3; C1 24: 10 (31 llamadas). Faltan 89 exámenes.
-DÉCIMA TANDA: B1 12: 8; ...
+DÉCIMA TANDA: B1 12: 8; B2 12: 8; PAU 26: 4; C1 25: … 
 
 REPARTO EN SESIONES PARALELAS (30/11, lo pidió Adam: «terminar lo antes posible, si quieres más sesiones me lo
 pides»). Instrucciones para él: docs\loop-banco-40\sesiones\LEEME-para-Adam.txt. Receta común: como-revisar.txt.
@@ -161,6 +161,18 @@ B1 NÚMERO 12 (nuevo): TERMINADO el 3/12 (app d7f19de, generador 37044fb). Nota 
 «el autor» sin saber si es chico o chica, citas inexactas, opciones del Listening que no se oían, dos chicos con voz
 de hombre (pasan a chicas; Listening 1 y 2 regrabados), el castillo en todo el examen (Writing 2 nuevo), fotos del
 Speaking 2 que repetían la obra de teatro y nombres repetidos (ficha en revision/b1-12.txt).
+MEJORA 2 (6b3b36e): el corrector acepta solo contracciones, números en cifra o letra y ortografía americana
+(src/motor/equivalentes.ts, con pruebas). En el banco había unas 150 respuestas a las que les faltaba alguna.
+PAU NÚMERO 26 (nueva): TERMINADA el 3/12 (app 74e9687, generador 97c53c0). Nota 9,5, 4 llamadas, 9/10 a ciegas (la
+distinta era la clave: no aceptaba «twelve degrees»). Formas que faltaban, una prueba de verdadero/falso que solo
+demostraba la mitad, dos explicaciones, el modelo de opinión copiaba el texto y Anton → Bastian (revision/pau-26.txt).
+B2 NÚMERO 12 (nuevo): TERMINADO el 3/12 (app aa02dbf, generador dd7006d). Nota 9,9, 8 llamadas, 82/82 a ciegas.
+Formas que faltaban, dos huecos de formación de palabras, «He» que delataba la respuesta en la lectura 7, voces
+repetidas y opciones sobrantes que no se oían (Listening 1 y 3 regrabados), Writing 2 sin doblaje, un solo
+examinador, fotos nuevas y nombres repetidos (revision/b2-12.txt). PARA DECIDIR: en todos los B2 del generador las
+lecturas 1 a 4 cuentan la misma historia (un tema por bloque).
+MEJORA 3 (ce3a423, generador e733c66): el criterio de longitud del diálogo de la PAU decía «en las situaciones,
+entre 10 y 25 palabras» en los 162 huecos; ahora «en el diálogo, entre 2 y 25». Y como-revisar.txt con lo aprendido.
 
 PETICIONES NUEVAS DE ADAM (1/12 por la noche). Pidió seguir en otra sesión; el prompt está en
 sesiones/seguir-otra-sesion.txt. Orden:
