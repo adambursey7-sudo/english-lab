@@ -5,7 +5,7 @@ AVANCE DE EXÁMENES (meta: 40 de cada tipo)
 Tipo   Hechos   Revisados uno a uno   Faltan
 C1       25           11                15
 B2       12           12                28
-B1       12           10                28
+B1       13           11                27
 PAU      26           12                14
 
 CUPO GASTADO EN EXÁMENES NUEVOS: 140 llamadas (B2 2: 8; PAU 15: 4; C1 15: 9; B1 3: 8; PAU 16: 2; B2 3: 8; PAU 17:
@@ -16,6 +16,7 @@ SÉPTIMA TANDA: B1 9: 8; B2 9: 9; PAU 23: 2; C1 22: 10 (29 llamadas). Faltan 97 
 OCTAVA TANDA: B1 10: 8; B2 10: 9; PAU 24: 3; C1 23: 10 (30 llamadas). Faltan 93 exámenes.
 NOVENA TANDA: B1 11: 10; B2 11: 8 (admitido a mano); PAU 25: 3; C1 24: 10 (31 llamadas). Faltan 89 exámenes.
 DÉCIMA TANDA: B1 12: 8; B2 12: 8; PAU 26: 4; C1 25: 10 (30 llamadas). Faltan 85 exámenes.
+UNDÉCIMA TANDA: B1 13: 8; …
 
 REPARTO EN SESIONES PARALELAS (30/11, lo pidió Adam: «terminar lo antes posible, si quieres más sesiones me lo
 pides»). Instrucciones para él: docs\loop-banco-40\sesiones\LEEME-para-Adam.txt. Receta común: como-revisar.txt.
@@ -182,6 +183,17 @@ DÉCIMA TANDA CERRADA (3/12 de madrugada): cuatro exámenes nuevos y tres mejora
 Audios para que Adam los oiga: Listening 1 y 2 del B1 12, 1 y 3 del B2 12 y 1 y 4 del C1 25 (todos regrabados).
 Para decidir: en los B2 del generador las lecturas 1 a 4 cuentan la misma historia. Registro de temas: 02a1c2c.
 Siguientes (undécima): B1 13 (generándose), B2 13, PAU 27, C1 26.
+
+UNDÉCIMA TANDA (3/12 de madrugada, mismo loop de noche).
+MEJORA 4 (generador 65a8739): el generador recibe la lista de nombres que ya salen en 3 exámenes o más del banco
+(src/nombres-usados.mjs, con prueba) y reglas nuevas sacadas de las revisiones: un solo examinador; fotos de la
+parte 2 con otro tema; opciones del Writing con temas distintos; ningún chico hablando en un audio; opciones que
+sobran en el emparejar del Listening también nombradas; no adivinar si quien escribe es hombre o mujer. El B1 13 y
+el B2 13 se generaron ANTES; la PAU 27 y el C1 26 ya van con las reglas nuevas.
+B1 NÚMERO 13 (nuevo): TERMINADO el 3/12 (app 0d98137, generador 3315e03). Nota 9,4, 8 llamadas, 57/57 a ciegas.
+Huecos con más respuestas, un chico y una chica con voz de adulto (Listening 1 y 2 regrabados), cinco opciones del
+Listening 4 que no se oían (regrabado), Writing 2 y fotos del Speaking 2 nuevas (el músico de la calle y la
+botella salían en todo), email firmado y siete nombres repetidos o de personajes (revision/b1-13.txt).
 
 PETICIONES NUEVAS DE ADAM (1/12 por la noche). Pidió seguir en otra sesión; el prompt está en
 sesiones/seguir-otra-sesion.txt. Orden:
