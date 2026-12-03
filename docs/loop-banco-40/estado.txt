@@ -5,7 +5,7 @@ AVANCE DE EXÁMENES (meta: 40 de cada tipo)
 Tipo   Hechos   Revisados uno a uno   Faltan
 C1       24           10                16
 B2       11           11                29
-B1       11            9                29
+B1       12           10                28
 PAU      25           11                15
 
 CUPO GASTADO EN EXÁMENES NUEVOS: 140 llamadas (B2 2: 8; PAU 15: 4; C1 15: 9; B1 3: 8; PAU 16: 2; B2 3: 8; PAU 17:
@@ -15,6 +15,7 @@ SEXTA TANDA: B1 8: 10; B2 8: 8; PAU 22: 2; C1 21: 10 (30 llamadas). Faltan 101 e
 SÉPTIMA TANDA: B1 9: 8; B2 9: 9; PAU 23: 2; C1 22: 10 (29 llamadas). Faltan 97 exámenes.
 OCTAVA TANDA: B1 10: 8; B2 10: 9; PAU 24: 3; C1 23: 10 (30 llamadas). Faltan 93 exámenes.
 NOVENA TANDA: B1 11: 10; B2 11: 8 (admitido a mano); PAU 25: 3; C1 24: 10 (31 llamadas). Faltan 89 exámenes.
+DÉCIMA TANDA: B1 12: 8; ...
 
 REPARTO EN SESIONES PARALELAS (30/11, lo pidió Adam: «terminar lo antes posible, si quieres más sesiones me lo
 pides»). Instrucciones para él: docs\loop-banco-40\sesiones\LEEME-para-Adam.txt. Receta común: como-revisar.txt.
@@ -138,7 +139,7 @@ Horas y cifras en otras formas, cuatro nombres repetidos (Fiona Kasprzak era igu
 despedidas (ficha en revision/pau-25.txt). Con él el paquete pasó de 6 MB: límite de la caché sin conexión subido a
 10 MB en vite.config.ts. Un modelo de su diálogo era demasiado corto para las pruebas: alargado en c46b9da.
 B2 NÚMERO 11 (nuevo): TERMINADO el 3/12 (app c46b9da, generador cf41cd0). El generador le dio 7,9 (no entraba): la
-lectura de frases quitadas tenía una frase que cabía en dos huecos. Arreglada a mano y admitida (scriptsdmitir.mjs,
+lectura de frases quitadas tenía una frase que cabía en dos huecos. Arreglada a mano y admitida (scripts\admitir.mjs,
 nota 9,8). A ciegas 82/82. Restos del arreglo en explicaciones, formas que faltaban, una frase del Listening 3 y una
 voz de niña para una adulta en el Listening 1 (los dos regrabados) y nombres repetidos (ficha en revision/b2-11.txt).
 C1 NÚMERO 24 (nuevo): TERMINADO el 3/12 (app 2db2315, generador 67d820c). Nota 9,9, 10 llamadas, 86/86 a ciegas.
@@ -150,6 +151,16 @@ principal. Audios para que Adam los oiga: Listening 2 y 4 del B1 11, Listening 1
 C1 24 (todos regrabados). Para decidir: tema de la chaqueta muy repetido en el B1 11; límite de la caché sin conexión
 subido a 10 MB (si el banco sigue creciendo, cargar los exámenes por partes).
 Siguientes: B1 12, B2 12, PAU 26, C1 25.
+
+DÉCIMA TANDA (3/12 de madrugada, Adam: «haz un loop con todas las tandas que quieras, me voy a dormir… más
+exámenes, mejores revisiones, mejores explicaciones»). Loop de hasta tres tandas (décima, undécima y duodécima),
+con una pasada de mejora sobre el banco al cerrar cada una. Commits locales, sin subir.
+MEJORA 1 (b55b28c): scripts\citas-explicaciones.py busca citas de las explicaciones que no están en el texto o el
+audio (python scripts/citas-explicaciones.py [tipo número]). Arregladas las cuatro del banco (B2 6, 7, 8 y 10).
+B1 NÚMERO 12 (nuevo): TERMINADO el 3/12 (app d7f19de, generador 37044fb). Nota 9,7, 8 llamadas, 57/57 a ciegas.
+«el autor» sin saber si es chico o chica, citas inexactas, opciones del Listening que no se oían, dos chicos con voz
+de hombre (pasan a chicas; Listening 1 y 2 regrabados), el castillo en todo el examen (Writing 2 nuevo), fotos del
+Speaking 2 que repetían la obra de teatro y nombres repetidos (ficha en revision/b1-12.txt).
 
 PETICIONES NUEVAS DE ADAM (1/12 por la noche). Pidió seguir en otra sesión; el prompt está en
 sesiones/seguir-otra-sesion.txt. Orden:
