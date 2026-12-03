@@ -112,3 +112,15 @@ LO APRENDIDO EN LA TANDA 11 (3/12/2026)
   una explicación puede citar la frase vieja sin «says» delante (B2 13, hueco 8).
 - Al quitar o cambiar a quien habla en un audio, busca también sus pronombres en preguntas y explicaciones
   («the boy», «He says», «del propio…»).
+
+LO APRENDIDO EN LA TANDA 12 (3/12/2026)
+- El generador ya no pone las redacciones sobre el tema de su bloque (antes salían del mismo tema que los
+  Listening 1 y 2 en casi todos los exámenes). En la PAU, el diálogo lleva mayúscula donde empieza frase y
+  respuestas completas, y el email no puede repetir el texto.
+- Explicaciones del error: tienen que ser frases completas. «Elegir D porque…» / «Choosing D, because…» no lo
+  son; se arreglaron 429 en el banco («Puede tentar elegir D porque…», «It is tempting to choose D, because…»).
+- En C1, mirar también que las opciones correctas del Listening no copien el audio palabra por palabra (es
+  demasiado fácil) y que una lectura no regale la respuesta de otra parte (lectura 1 → transformación 5 en el C1 27).
+- Al comprobar pruebas, no basta con que un grep encuentre la línea de resumen: hay que leer «fail 0» (o que no
+  salga «FAIL»). Un commit del generador rompió niveles.mjs por un apóstrofo dentro de una cadena con comillas
+  simples y pasó por eso.
