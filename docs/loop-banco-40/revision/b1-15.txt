@@ -1,0 +1,41 @@
+REVISIÓN UNO A UNO · B1 examen 15 (nuevo, hecho con el generador de C:\dev\examenes-lab)
+Fecha: 3/12/2026, tanda 13. Resuelto entero sin ver la clave (por un revisor aparte) y comparado después.
+
+VEREDICTO: LISTO CON CAMBIOS (dos lecturas con la misma historia, dos preguntas del Listening casi iguales, huecos
+con una segunda respuesta, opciones del Listening que no se nombraban y un email modelo con un horario que no cuadraba).
+
+CÓMO SE HIZO
+- Generador: nota 9,7 sobre 10, 10 llamadas a Claude. Se lanzó primero sin Speaking (el lanzador corto no lo pedía;
+  ya está arreglado en scripts\nuevo-examen.ps1 del generador) y se completó después con --speaking.
+- Temas: un chico que colecciona insectos (lecturas 1 a 3), el portátil que se estropea antes de una entrega
+  (lecturas 4 a 6), las gallinas del colegio (Listening 1 y 2), el tren nocturno (Listening 3 y 4), la visita de una
+  bombera o bombero al colegio (Speaking 3 y 4). Writing: cumpleaños en el lago; artículo sobre estar en forma o
+  historia de una mochila olvidada.
+
+RESULTADO A CIEGAS
+- Reading y Use of English: 32 de 32. Listening: 25 de 25. Ninguna distinta.
+
+LO QUE HE CAMBIADO
+- Lectura 6: contaba casi lo mismo que la 4 (portátil que se apaga de noche, alguien ayuda, la batería) y el hueco 4
+  admitía «off», «black» y «dark». Historia nueva (zumo derramado, la profesora tenía una copia por correo) con seis
+  huecos de una sola respuesta: at, that, for, what, than, as. Explicaciones nuevas.
+- Lectura 3, pregunta 5: la buena hablaba de «ganar» y el texto no; ahora «cares more about learning than about
+  finding the rare beetle».
+- Lectura 4: «and I never trust one machine again» → «and I will never trust just one machine again».
+- Lectura 5, hueco 5: la opción mala «because» también tenía sentido; ahora «as long as».
+- Listening 1, fragmento 7: repetía la pregunta de los huevos del Listening 2 (y chocaba con la pregunta 4, que dice
+  que hay pocos). Ahora es dónde guardar la comida de las gallinas. AUDIO REGRABADO.
+- Listening 2, conversación 4: quien proponía la mesa en la puerta del colegio era el granjero; ahora es Mona, la
+  ayudante del colegio. AUDIO REGRABADO.
+- Listening 4, pregunta 5: las dos opciones malas no salían en el audio; ahora «Tickets should be cheaper» y «Night
+  trains should be faster», que el audio descarta.
+- Writing 1: en el modelo, el bus llegaba a las 8:50 y aun así pedía quedar más tarde; ahora llega a las 9:20.
+  Enunciado: «Thank Cem» en vez de «Thank him».
+
+LO QUE ESTÁ BIEN
+- Claves con una sola respuesta, letras repartidas, voces sin repetir, voz de niña para Molly.
+- Speaking: un solo examinador y fotos de la parte 2 (pan con la abuela, excursionistas) que no repiten la parte 3.
+- citas-explicaciones: 0. repaso-banco: nada. 57 de 57 explicaciones en tres partes.
+
+PENDIENTE
+- Falta oír los Listening 1 y 2 regrabados.
