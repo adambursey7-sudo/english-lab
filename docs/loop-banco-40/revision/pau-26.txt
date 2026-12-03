@@ -1,0 +1,34 @@
+REVISIÓN UNO A UNO · PAU examen 26 (nuevo, hecho con el generador de C:\dev\examenes-lab)
+Fecha: 3/12/2026, décima tanda. Resuelto entero sin ver la clave (por un revisor aparte) y comparado después.
+
+VEREDICTO: LISTO CON CAMBIOS (respuestas cortas con formas que faltaban, una prueba que no demostraba toda la
+frase, dos explicaciones inexactas, un modelo que copiaba el texto y un nombre repetido).
+
+CÓMO SE HIZO
+- Generador: nota 9,5 sobre 10, 4 llamadas a Claude (tope 11). Su resolutor sacó un 80 %: falló justo donde la
+  clave estaba incompleta (ver abajo).
+- Tema: una tormenta en una ruta de montaña (Alder Ridge).
+
+RESULTADO A CIEGAS
+- 9 de 10. La que salió distinta era culpa de la clave: en «¿Cuánto bajó la temperatura?» el revisor puso
+  «twelve degrees» y la clave solo aceptaba «by twelve degrees» y frases más largas.
+
+LO QUE HE CAMBIADO
+- Pregunta 2a: ahora vale «twelve degrees» (y con cifra, «12 degrees», que ya acepta el corrector).
+- Pregunta 2b: la hora también en cifras (4:10, 4.10, 16:10...).
+- Pregunta 2c: más formas copiadas del texto («a weather sign showing the latest forecast...», «put a weather sign»).
+- Verdadero/falso b («había aviso, pero algunos no le hicieron caso»): la prueba solo demostraba que había aviso.
+  Ahora valen «Many people did not check it, and others ignored it» y otras dos frases del texto.
+- Explicaciones: la del vocabulario f decía que la definición pide una sola palabra (vale «a word or
+  expression»); la de la 2c decía que el puente era «lo único más» del final.
+- Diálogo, hueco 6: el modelo empieza con mayúscula (va después de «Great idea!»).
+- Redacción de opinión: el modelo copiaba frases del enunciado y del texto; dichas con otras palabras (169 palabras).
+- Nombre: Anton Keller → Bastian Keller (Anton salía en la PAU 25, la de justo antes).
+
+LO QUE ESTÁ BIEN
+- Todos los modelos del diálogo y de las situaciones tienen la longitud pedida. El email va sin firmar, como pide
+  la PAU, y con una sola despedida. Nivel B1+/B2 y explicaciones sin suponer si alguien es chico o chica.
+
+PENDIENTE
+- El criterio «en las situaciones, entre 10 y 25 palabras» sale también en los huecos del diálogo (2 a 25) en
+  todas las PAU: se arregla para todo el banco en la pasada de mejora de esta tanda.

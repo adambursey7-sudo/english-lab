@@ -1,0 +1,503 @@
+[
+ {
+  "destreza": "prueba",
+  "parte": 1,
+  "titulo": "Storm on Alder Ridge",
+  "texto": "Forty-two walkers had to be helped down from Alder Ridge on Saturday after a sudden storm hit the mountain in the middle of the afternoon. The group, mostly students and families, had started the route at nine o'clock in clear, warm weather.\n\nAccording to the local rescue team, the temperature fell by twelve degrees in less than an hour. Strong wind, heavy rain and hail made the narrow path dangerous, and thick cloud meant that people could not see more than ten metres in front of them. Twelve walkers called for help, and the team reached the first of them at ten past four.\n\nBastian Keller, who leads the team, said that most of the problems could have been avoided. ‘The forecast clearly said that a storm was possible after two o'clock,’ he explained. ‘Many people did not check it, and others ignored it because the morning was so beautiful. A good walker always carries a waterproof jacket, a torch and enough water.’\n\nFarida Pappas, a teacher who was walking with her class of fifteen-year-olds, agreed that she had been lucky. ‘We were already near the top when the sky turned grey, so we decided to turn back at once,’ she said. ‘The students stayed calm because we had practised what to do in a storm. Now they say they would like to walk with me again.’\n\nNobody was seriously hurt, although three people were taken to a small hospital with cold and a few minor injuries. The last walker came down the mountain at half past nine that night, tired but safe. The route has been closed for two days so that workers can repair a bridge that the rain damaged.\n\nThe rescue team now plans to put a weather sign at the start of the path, showing the latest forecast every morning. Keller hopes that it will make people think before they set out. ‘The mountain will always be there,’ he said. ‘It is better to come back another day than to take a risk.’",
+  "items": [
+   {
+    "n": 1,
+    "tipo": "verdaderoFalso",
+    "afirmacion": "a) The walkers began their route in bad weather.",
+    "correcta": false,
+    "pruebas": [
+     "in clear, warm weather",
+     "The group, mostly students and families, had started the route at nine o'clock in clear, warm weather."
+    ],
+    "explica": {
+     "error": {
+      "en": "You may think the walkers started in bad weather because the report is about a storm. The storm came later, in the afternoon.",
+      "es": "Puedes pensar que empezaron con mal tiempo porque la noticia trata de una tormenta. Pero la tormenta llegó más tarde, por la tarde."
+     },
+     "regla": {
+      "en": "Check the time of each event. The weather at the start of the walk is not the weather during the storm.",
+      "es": "Fíjate en el momento de cada hecho. El tiempo al empezar la ruta no es el de la tormenta."
+     },
+     "correcto": {
+      "en": "False. The group started at nine o'clock \"in clear, warm weather\".",
+      "es": "Falso. El grupo salió a las nueve «in clear, warm weather» (con tiempo claro y cálido)."
+     }
+    },
+    "pregunta": "1. Say whether the following sentences are TRUE or FALSE according to the text. COPY the evidence from the text. No marks will be given without the evidence. (1.5 points)",
+    "explicacion": "Check the time of each event. The weather at the start of the walk is not the weather during the storm. False. The group started at nine o'clock \"in clear, warm weather\"."
+   },
+   {
+    "n": 2,
+    "tipo": "verdaderoFalso",
+    "afirmacion": "b) A warning about the weather was available, but some walkers did not take notice of it.",
+    "correcta": true,
+    "pruebas": [
+     "The forecast clearly said that a storm was possible after two o'clock",
+     "Many people did not check it, and others ignored it",
+     "others ignored it because the morning was so beautiful"
+    ],
+    "explica": {
+     "error": {
+      "en": "You may answer False because Keller says people \"did not check it\". But that only shows they did not use the warning, not that there was none.",
+      "es": "Puedes contestar Falso porque Keller dice que la gente «did not check it». Eso solo indica que no usaron el aviso, no que no existiera."
+     },
+     "regla": {
+      "en": "A sentence can be true when the information existed and people ignored it. Ask: did the information exist?",
+      "es": "Una frase puede ser verdadera si la información existía y la gente la ignoró. Pregúntate: ¿existía la información?"
+     },
+     "correcto": {
+      "en": "True. The forecast \"clearly said that a storm was possible after two o'clock\", and \"others ignored it\".",
+      "es": "Verdadero. La previsión decía claramente que «a storm was possible after two o'clock» y «others ignored it»."
+     }
+    },
+    "explicacion": "A sentence can be true when the information existed and people ignored it. Ask: did the information exist? True. The forecast \"clearly said that a storm was possible after two o'clock\", and \"others ignored it\"."
+   },
+   {
+    "n": 3,
+    "tipo": "verdaderoFalso",
+    "afirmacion": "c) Several walkers suffered serious injuries in the storm.",
+    "correcta": false,
+    "pruebas": [
+     "Nobody was seriously hurt",
+     "Nobody was seriously hurt, although three people were taken to a small hospital with cold and a few minor injuries."
+    ],
+    "explica": {
+     "error": {
+      "en": "You may say True because three people went to hospital. But the text says their problems were small.",
+      "es": "Puedes decir Verdadero porque tres personas fueron al hospital. Pero el texto dice que sus problemas eran leves."
+     },
+     "regla": {
+      "en": "Compare strong and weak words: \"seriously\" is the opposite of \"minor\". Do not stop at the word \"hospital\".",
+      "es": "Compara palabras fuertes y débiles: «seriously» es lo contrario de «minor». No te quedes solo con «hospital»."
+     },
+     "correcto": {
+      "en": "False. \"Nobody was seriously hurt\", and the three people had \"a few minor injuries\".",
+      "es": "Falso. «Nobody was seriously hurt» y los tres tenían «a few minor injuries»."
+     }
+    },
+    "explicacion": "Compare strong and weak words: \"seriously\" is the opposite of \"minor\". Do not stop at the word \"hospital\". False. \"Nobody was seriously hurt\", and the three people had \"a few minor injuries\"."
+   },
+   {
+    "n": 4,
+    "tipo": "palabra",
+    "pregunta": "2. ANSWER the questions below. COPY no more than 10 words and/or a number from the text to answer each question. (1.5 points)\na) How much did the temperature fall in less than an hour?",
+    "correctas": [
+     "by twelve degrees",
+     "fell by twelve degrees",
+     "the temperature fell by twelve degrees in less than an hour",
+     "twelve degrees",
+     "the temperature fell by twelve degrees"
+    ],
+    "maxPalabras": 10,
+    "explica": {
+     "error": {
+      "en": "You may write \"ten metres\" or \"an hour\". These are in the same paragraph, but they are about how far people could see and about time.",
+      "es": "Puedes escribir «ten metres» o «an hour». Están en el mismo párrafo, pero hablan de la visibilidad y del tiempo."
+     },
+     "regla": {
+      "en": "A \"how much\" question asks for a number plus its unit. Find the number linked to the word in the question: temperature.",
+      "es": "Una pregunta «how much» pide un número con su unidad. Busca el número unido a la palabra de la pregunta: temperature."
+     },
+     "correcto": {
+      "en": "The answer is \"by twelve degrees\": \"the temperature fell by twelve degrees in less than an hour\".",
+      "es": "La respuesta es «by twelve degrees»: «the temperature fell by twelve degrees in less than an hour»."
+     }
+    },
+    "explicacion": "A \"how much\" question asks for a number plus its unit. Find the number linked to the word in the question: temperature. The answer is \"by twelve degrees\": \"the temperature fell by twelve degrees in less than an hour\"."
+   },
+   {
+    "n": 5,
+    "tipo": "palabra",
+    "pregunta": "b) What time did the rescue team reach the first walker?",
+    "correctas": [
+     "ten past four",
+     "at ten past four",
+     "reached the first of them at ten past four",
+     "4:10",
+     "4.10",
+     "at 4:10",
+     "at 4.10",
+     "16:10",
+     "16.10",
+     "at 16:10",
+     "at 16.10"
+    ],
+    "maxPalabras": 10,
+    "explica": {
+     "error": {
+      "en": "You may copy \"nine o'clock\" or \"half past nine\". Those times are when the walk started and when the last walker came down.",
+      "es": "Puedes copiar «nine o'clock» o «half past nine». Esas horas son la salida y la bajada del último excursionista."
+     },
+     "regla": {
+      "en": "When there are many times in a text, link each one to its event. Look for the event in the question: the team reached the first walker.",
+      "es": "Si hay varias horas en un texto, une cada una con su hecho. Busca el hecho de la pregunta: el equipo llegó al primer excursionista."
+     },
+     "correcto": {
+      "en": "The team \"reached the first of them at ten past four\".",
+      "es": "El equipo «reached the first of them at ten past four»."
+     }
+    },
+    "explicacion": "When there are many times in a text, link each one to its event. Look for the event in the question: the team reached the first walker. The team \"reached the first of them at ten past four\"."
+   },
+   {
+    "n": 6,
+    "tipo": "palabra",
+    "pregunta": "c) What does the rescue team plan to put at the start of the path?",
+    "correctas": [
+     "a weather sign",
+     "a weather sign at the start of the path",
+     "put a weather sign at the start of the path",
+     "put a weather sign",
+     "a weather sign showing the latest forecast",
+     "a weather sign showing the latest forecast every morning",
+     "a weather sign, showing the latest forecast every morning"
+    ],
+    "maxPalabras": 10,
+    "explica": {
+     "error": {
+      "en": "You may answer \"a bridge\" because it is another object near the end of the text. But workers repair the bridge; they do not put it there.",
+      "es": "Puedes contestar «a bridge» porque es otro objeto del final del texto. Pero los obreros lo reparan, no lo ponen."
+     },
+     "regla": {
+      "en": "Look for the verb of the question (\"plans to put\") and read the words after it.",
+      "es": "Busca el verbo de la pregunta («plans to put») y lee las palabras que vienen después."
+     },
+     "correcto": {
+      "en": "The team \"plans to put a weather sign at the start of the path\".",
+      "es": "El equipo «plans to put a weather sign at the start of the path»."
+     }
+    },
+    "explicacion": "Look for the verb of the question (\"plans to put\") and read the words after it. The team \"plans to put a weather sign at the start of the path\"."
+   },
+   {
+    "n": 7,
+    "tipo": "palabra",
+    "pregunta": "3. FIND a word or expression in the text that means… (1 point)\nd) happening quickly and without warning (paragraph 1)",
+    "correctas": [
+     "sudden"
+    ],
+    "explica": {
+     "error": {
+      "en": "You may write \"clear\" because it is also an adjective in paragraph 1. But \"clear\" describes the weather in the morning.",
+      "es": "Puedes escribir «clear» porque también es un adjetivo del párrafo 1. Pero «clear» describe el tiempo de la mañana."
+     },
+     "regla": {
+      "en": "Find an adjective in the paragraph that matches the definition: something that comes fast and nobody expects.",
+      "es": "Busca en el párrafo un adjetivo que encaje con la definición: algo que llega rápido y nadie espera."
+     },
+     "correcto": {
+      "en": "\"a sudden storm hit the mountain\": the storm came quickly and by surprise.",
+      "es": "«a sudden storm hit the mountain»: la tormenta llegó rápido y por sorpresa."
+     }
+    },
+    "explicacion": "Find an adjective in the paragraph that matches the definition: something that comes fast and nobody expects. \"a sudden storm hit the mountain\": the storm came quickly and by surprise."
+   },
+   {
+    "n": 8,
+    "tipo": "palabra",
+    "pregunta": "e) small hard balls of ice that fall from the sky (paragraph 2)",
+    "correctas": [
+     "hail"
+    ],
+    "explica": {
+     "error": {
+      "en": "You may write \"rain\" because it is next to it in the sentence. But the definition talks about ice, not water.",
+      "es": "Puedes escribir «rain» porque está al lado en la frase. Pero la definición habla de hielo, no de agua."
+     },
+     "regla": {
+      "en": "Read the whole list of weather words and choose the one that matches the details: hard, small, ice.",
+      "es": "Lee toda la lista de palabras del tiempo y elige la que encaja con los detalles: dura, pequeña, hielo."
+     },
+     "correcto": {
+      "en": "\"Strong wind, heavy rain and hail\": hail is the word for small balls of ice.",
+      "es": "«Strong wind, heavy rain and hail»: hail es el granizo, bolitas de hielo."
+     }
+    },
+    "explicacion": "Read the whole list of weather words and choose the one that matches the details: hard, small, ice. \"Strong wind, heavy rain and hail\": hail is the word for small balls of ice."
+   },
+   {
+    "n": 9,
+    "tipo": "palabra",
+    "pregunta": "f) did not pay attention to something (paragraph 3)",
+    "correctas": [
+     "ignored"
+    ],
+    "explica": {
+     "error": {
+      "en": "You may write \"did not check\" because it is close in meaning. But not checking something is not the same as knowing about it and not paying attention: Keller says others \"ignored\" the forecast.",
+      "es": "Puedes escribir «did not check» porque se parece en significado. Pero no mirar algo no es lo mismo que saberlo y no hacerle caso: Keller dice que otros «ignored» la previsión."
+     },
+     "regla": {
+      "en": "Look for a verb in the past with the same meaning as the definition, in the right paragraph.",
+      "es": "Busca un verbo en pasado con el mismo significado que la definición, en el párrafo indicado."
+     },
+     "correcto": {
+      "en": "\"others ignored it because the morning was so beautiful\": they did not pay attention to it.",
+      "es": "«others ignored it because the morning was so beautiful»: no le hicieron caso."
+     }
+    },
+    "explicacion": "Look for a verb in the past with the same meaning as the definition, in the right paragraph. \"others ignored it because the morning was so beautiful\": they did not pay attention to it."
+   },
+   {
+    "n": 10,
+    "tipo": "palabra",
+    "pregunta": "g) quiet and not afraid or worried (paragraph 4)",
+    "correctas": [
+     "calm"
+    ],
+    "explica": {
+     "error": {
+      "en": "You may write \"lucky\" because it also describes how Farida felt. But lucky means having good fortune, not being quiet or unafraid.",
+      "es": "Puedes escribir «lucky» porque también describe cómo se sentía Farida. Pero lucky es tener suerte, no estar tranquila ni sin miedo."
+     },
+     "regla": {
+      "en": "The definition describes a feeling of people in a difficult moment. Look for an adjective after a verb like \"stayed\".",
+      "es": "La definición describe un estado de ánimo en un momento difícil. Busca un adjetivo después de un verbo como «stayed»."
+     },
+     "correcto": {
+      "en": "\"The students stayed calm\": they were not afraid because they had practised.",
+      "es": "«The students stayed calm»: no tenían miedo porque habían practicado."
+     }
+    },
+    "explicacion": "The definition describes a feeling of people in a difficult moment. Look for an adjective after a verb like \"stayed\". \"The students stayed calm\": they were not afraid because they had practised."
+   }
+  ],
+  "examen": "pau",
+  "nombreParte": "Comprensión del texto",
+  "minutos": 25,
+  "examenNumero": 26,
+  "id": "g-pau-prueba-1-x26",
+  "instrucciones": "Read the text and answer questions 1, 2 and 3. In question 1, copy the exact words from the text as evidence; in question 2, copy no more than 10 words; in question 3, find the word in the text that matches each definition."
+ },
+ {
+  "destreza": "prueba",
+  "parte": 4,
+  "titulo": "A chat about a mountain storm",
+  "texto": "Your friend: Hi! My cousin says you were on Alder Ridge on Saturday. Is that true?\nYou: {{1}}\nYour friend: Wow! And what was the weather like when you started the walk?\nYou: {{2}}\nYour friend: So the storm must have been a big surprise. How did you feel when the rain began?\nYou: {{3}}\nYour friend: Poor you! I hope you are warm and dry now.\nYou: Yes, I am, thanks. Anyway, {{4}}?\nYour friend: I was at home reading a book all day. I did not even hear the thunder! Do you think walkers should always check the forecast before a long walk?\nYou: {{5}}\nYour friend: I agree. Let's go for a walk together soon, when the weather is good.\nYou: Great idea! {{6}}?\nYour friend: I think Sunday is best, because the forecast says it will be sunny.",
+  "items": [
+   {
+    "n": 1,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 1",
+    "minPalabras": 2,
+    "maxPalabras": 25,
+    "modelo": "Yes, it is true. I went there with my class.  /  Yes, I was there. It was a real adventure.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   },
+   {
+    "n": 2,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 2",
+    "minPalabras": 2,
+    "maxPalabras": 25,
+    "modelo": "It was sunny and warm. The sky was blue.  /  The weather was lovely, so we only took small bags.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   },
+   {
+    "n": 3,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 3",
+    "minPalabras": 2,
+    "maxPalabras": 25,
+    "modelo": "I felt cold and a bit scared.  /  I was afraid at first, but my teacher helped us stay calm.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   },
+   {
+    "n": 4,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 4 (acaba en «?»: tiene que ser una pregunta)",
+    "minPalabras": 2,
+    "maxPalabras": 25,
+    "modelo": "where were you  /  what did you do that day",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   },
+   {
+    "n": 5,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 5",
+    "minPalabras": 2,
+    "maxPalabras": 25,
+    "modelo": "Yes, I do. It is easy to look at the forecast, and it can keep walkers safe.  /  I think so, because the weather can change very fast in the mountains.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   },
+   {
+    "n": 6,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 6 (acaba en «?»: tiene que ser una pregunta)",
+    "minPalabras": 2,
+    "maxPalabras": 25,
+    "modelo": "Which day shall we go  /  When is the best day for you",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   }
+  ],
+  "examen": "pau",
+  "nombreParte": "Complete a conversation",
+  "minutos": 10,
+  "examenNumero": 26,
+  "id": "g-pau-prueba-4-x26",
+  "instrucciones": "4. READ this conversation and COMPLETE your part. Write the numbers (1-6) and complete each sentence on your exam paper. (1.5 points) If a gap ends with a question mark, you must write a question."
+ },
+ {
+  "destreza": "prueba",
+  "parte": 5,
+  "elegir": 3,
+  "items": [
+   {
+    "n": 1,
+    "tipo": "redaccion",
+    "tipoTexto": "situation",
+    "enunciado": "a) Your friend Kwabena wants to climb a mountain tomorrow, but the forecast says a storm is coming. Advise him.",
+    "minPalabras": 10,
+    "maxPalabras": 25,
+    "modelo": "I think you should stay at home tomorrow, Kwabena. A storm is coming, so it is better to go another day.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   },
+   {
+    "n": 2,
+    "tipo": "redaccion",
+    "tipoTexto": "situation",
+    "enunciado": "b) You arrived one hour late for a mountain walk, and your group waited for you in the rain. Apologise.",
+    "minPalabras": 10,
+    "maxPalabras": 25,
+    "modelo": "I am really sorry I was late. My bus broke down, and I should have called you. I hope you are not too cold.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   },
+   {
+    "n": 3,
+    "tipo": "redaccion",
+    "tipoTexto": "situation",
+    "enunciado": "c) Your classmate Filip invites you on a long walk, but it has rained all week. Refuse politely.",
+    "minPalabras": 10,
+    "maxPalabras": 25,
+    "modelo": "Thanks for asking, Filip, but I would rather not come. It has rained all week, and I do not like walking in mud.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   },
+   {
+    "n": 4,
+    "tipo": "redaccion",
+    "tipoTexto": "situation",
+    "enunciado": "d) You want to walk on a mountain path tomorrow, but there was a storm last night. Ask for information.",
+    "minPalabras": 10,
+    "maxPalabras": 25,
+    "modelo": "Good morning. Is the path to the top open tomorrow after last night's storm? Could you also tell me if there is any damage?",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   },
+   {
+    "n": 5,
+    "tipo": "redaccion",
+    "tipoTexto": "situation",
+    "enunciado": "e) You bought a jacket from an outdoor shop that said it was waterproof, but it let the rain in. Complain to them.",
+    "minPalabras": 10,
+    "maxPalabras": 25,
+    "modelo": "I bought this jacket last week, and you said it was waterproof. It let the rain in, so I would like my money back.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   }
+  ],
+  "examen": "pau",
+  "nombreParte": "Comment on a situation",
+  "minutos": 10,
+  "examenNumero": 26,
+  "id": "g-pau-prueba-5-x26",
+  "instrucciones": "5. Choose ONLY 3 of the following situations and WRITE what you would say in each one to show that you understand the context of the situation. Write between 10 and 25 words. (1.5 points) Only the first three you answer will be marked."
+ },
+ {
+  "destreza": "prueba",
+  "parte": 6,
+  "elegir": 1,
+  "items": [
+   {
+    "n": 1,
+    "tipo": "redaccion",
+    "tipoTexto": "composition",
+    "enunciado": "a) Some people say that walkers should always check the weather forecast and stay at home if a storm is possible. Do you agree? Write a composition of 140–180 words giving your opinion and your reasons.",
+    "minPalabras": 140,
+    "maxPalabras": 180,
+    "modelo": "Many people enjoy walking in the mountains, but the weather can change very quickly there. In my opinion, anyone planning a hike ought to look at the weather report first and postpone it if bad weather is expected.\n\nFirst of all, safety is the most important thing. In bad weather a mountain trail can turn slippery and almost invisible within minutes. Moreover, rescuers have to risk their own lives to help those who did not listen to the advice. Besides, a walk in the rain is not much fun. You get cold, you cannot see the views and you may have to turn back anyway.\n\nOn the other hand, some people say that a forecast is not always right. That is true, but it is better to lose one day than to have an accident. You can also choose a shorter route or walk another day.\n\nTo sum up, I believe that checking the weather is a simple habit that can save lives. Another sunny day will always come.",
+    "criterios": [
+     "Presentación: párrafos claros, puntuación correcta.",
+     "Organización: estructura del tipo de texto (email; for & against; opinion essay), registro adecuado, ideas enlazadas con conectores.",
+     "Contenido: me ciño al tema, ideas suficientes y variadas, sin repeticiones.",
+     "Corrección gramatical: frases bien construidas, variedad de estructuras, sin traducir del español.",
+     "Vocabulario: rico y no copiado del texto; menos de 4 faltas de ortografía (más de 3 restan)."
+    ]
+   },
+   {
+    "n": 2,
+    "tipo": "redaccion",
+    "tipoTexto": "email",
+    "enunciado": "b) A friend from another country wants to start walking in the mountains. Write an email to your friend (140–180 words) telling him about a walk when the weather changed, and giving him some advice.",
+    "minPalabras": 140,
+    "maxPalabras": 180,
+    "modelo": "Hi Amadou,\n\nThanks for your message! I am glad you want to start walking in the mountains. It is a great way to relax.\n\nLast month I went on a walk with my cousins. The morning was sunny, so we left our coats at home. That was a big mistake! In the afternoon the sky turned dark, the wind got stronger and it began to rain heavily. We were wet and cold, and the path was so slippery that we walked very slowly. In the end, a farmer let us wait in his barn until the rain stopped.\n\nHere is my advice for you. First, always look at the forecast before you leave. Second, carry a waterproof jacket, some food and a bottle of water, even if the day looks beautiful. Finally, go with a friend and tell someone which route you will take.\n\nIf you like, we can go on an easy walk together when you visit me in the summer. Write soon and tell me what you think!\n\nBest wishes,",
+    "criterios": [
+     "Presentación: párrafos claros, puntuación correcta.",
+     "Organización: estructura del tipo de texto (email; for & against; opinion essay), registro adecuado, ideas enlazadas con conectores.",
+     "Contenido: me ciño al tema, ideas suficientes y variadas, sin repeticiones.",
+     "Corrección gramatical: frases bien construidas, variedad de estructuras, sin traducir del español.",
+     "Vocabulario: rico y no copiado del texto; menos de 4 faltas de ortografía (más de 3 restan)."
+    ]
+   }
+  ],
+  "examen": "pau",
+  "nombreParte": "Composition",
+  "minutos": 30,
+  "examenNumero": 26,
+  "id": "g-pau-prueba-6-x26",
+  "instrucciones": "6. Choose ONE of the following topics and WRITE a composition of about 140-180 words. If you choose the email, DO NOT SIGN it. (3 points)"
+ }
+]
