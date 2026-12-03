@@ -3,7 +3,7 @@ Plan: docs\loop-banco-40.txt
 
 AVANCE DE EXÁMENES (meta: 40 de cada tipo)
 Tipo   Hechos   Revisados uno a uno   Faltan
-C1       25           11                15
+C1       26           12                14
 B2       13           13                27
 B1       13           11                27
 PAU      27           13                13
@@ -16,7 +16,7 @@ SÉPTIMA TANDA: B1 9: 8; B2 9: 9; PAU 23: 2; C1 22: 10 (29 llamadas). Faltan 97 
 OCTAVA TANDA: B1 10: 8; B2 10: 9; PAU 24: 3; C1 23: 10 (30 llamadas). Faltan 93 exámenes.
 NOVENA TANDA: B1 11: 10; B2 11: 8 (admitido a mano); PAU 25: 3; C1 24: 10 (31 llamadas). Faltan 89 exámenes.
 DÉCIMA TANDA: B1 12: 8; B2 12: 8; PAU 26: 4; C1 25: 10 (30 llamadas). Faltan 85 exámenes.
-UNDÉCIMA TANDA: B1 13: 8; B2 13: 8; PAU 27: 4; …
+UNDÉCIMA TANDA: B1 13: 8; B2 13: 8; PAU 27: 4; C1 26: 11 (31 llamadas). Faltan 81 exámenes.
 
 REPARTO EN SESIONES PARALELAS (30/11, lo pidió Adam: «terminar lo antes posible, si quieres más sesiones me lo
 pides»). Instrucciones para él: docs\loop-banco-40\sesiones\LEEME-para-Adam.txt. Receta común: como-revisar.txt.
@@ -203,6 +203,15 @@ Generado antes de la mejora del generador y con casi todo lo que esa mejora evit
 de bodas como la parte 3, voces repetidas o de niña para adultas, opciones sobrantes que no se oían y 13 nombres
 repetidos (Listening 1, 3 y 4 regrabados). También huecos con más respuestas y explicaciones que contradecían el
 audio (revision/b2-13.txt).
+C1 NÚMERO 26 (nuevo): TERMINADO el 3/12 (app c98b981, generador d23d55b). Primer C1 con las reglas nuevas: el
+generador lo dejó fuera (7,9) por vocabulario fácil en las lecturas 2 y 3; reescritas a mano sin tocar las frases
+citadas y admitido (9,9). 86/86 a ciegas y SIN fallos de voces, examinador ni opciones sobrantes. Arreglos: lecturas
+1 y 2 con el mismo inicio, huecos con varias respuestas, formas que faltaban, modelo que copiaba el enunciado,
+carta nueva, fotos nuevas y Mirela → Ilinca. Ningún audio cambia (revision/c1-26.txt).
+UNDÉCIMA TANDA CERRADA (3/12 de madrugada): cuatro exámenes nuevos, commits locales, SIN SUBIR. Mejora de la tanda:
+el generador aprende de las revisiones (65a8739 allí) y como-revisar.txt con «LO APRENDIDO EN LA TANDA 11».
+Audios para que Adam los oiga: Listening 1, 2 y 4 del B1 13 y 1, 3 y 4 del B2 13 (regrabados).
+Siguientes (duodécima): B1 14 (generándose), B2 14, PAU 28, C1 27.
 
 PETICIONES NUEVAS DE ADAM (1/12 por la noche). Pidió seguir en otra sesión; el prompt está en
 sesiones/seguir-otra-sesion.txt. Orden:

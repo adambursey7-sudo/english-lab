@@ -96,3 +96,19 @@ Trucos al arreglar:
   hay límite de palabra.
 - Los scripts con barras invertidas, con Write o Edit, nunca por heredoc de Bash (se pierden las barras).
 - Al regrabar, el id va entero: python scripts/audios.py --solo g-b2-listening-1-x12 --forzar.
+
+LO APRENDIDO EN LA TANDA 11 (3/12/2026)
+- python scripts/repaso-banco.py [tipo número]: un solo examinador, ninguna voz repetida dentro de una misma
+  conversación y ninguna explicación con «he or she». Tiene que dar «nada» en cada examen nuevo.
+- El generador ya recibe los nombres gastados del banco y reglas contra lo que más salía (examinador, voces de
+  niño, fotos de la parte 2, opciones del Writing, opciones sobrantes del Listening, «el autor»). Con ellas, el
+  C1 26 salió sin ninguno de esos fallos. Lo que sigue saliendo: el mismo tema en Listening, Writing y Speaking, y
+  lecturas del mismo bloque que empiezan casi igual.
+- Si el generador deja fuera un examen por vocabulario fácil: reescribir el texto con vocabulario del nivel pero
+  sin tocar las frases que citan las explicaciones (comprobarlo con un assert, como en
+  C:\dev\examenes-lab\salida\arreglo-c1-26-vocabulario.py) y admitirlo con scripts/admitir.mjs.
+- Cada vez que cambies una frase de un texto o añadas una línea a un audio, vuelve a pasar
+  citas-explicaciones.py y busca la frase vieja con grep: una línea nueva en medio de una cita la rompe (B1 13), y
+  una explicación puede citar la frase vieja sin «says» delante (B2 13, hueco 8).
+- Al quitar o cambiar a quien habla en un audio, busca también sus pronombres en preguntas y explicaciones
+  («the boy», «He says», «del propio…»).
