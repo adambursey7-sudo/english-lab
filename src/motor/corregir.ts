@@ -1,5 +1,6 @@
 import type { Ejercicio, Examen, Item, Respuestas } from '../banco/tipos';
 import { TIPOS_EVALUABLES, esCanarias } from '../banco/tipos';
+import { mismaRespuesta } from './equivalentes';
 
 /** Deja una respuesta escrita lista para comparar: minúsculas, sin espacios de más, sin puntuación de los extremos, comillas rectas. */
 export function normaliza(texto: string): string {
@@ -62,12 +63,12 @@ export function corrigeItem(item: Item, respuesta: string | undefined, comunes: 
     case 'palabra': {
       const limpia = normaliza(dada);
       const cabe = item.maxPalabras === undefined || cuentaPalabras(limpia) <= item.maxPalabras;
-      correcto = limpia !== '' && cabe && item.correctas.some((c) => normaliza(c) === limpia);
+      correcto = limpia !== '' && cabe && item.correctas.some((c) => mismaRespuesta(limpia, normaliza(c)));
       break;
     }
     case 'transformacion': {
       const limpia = normaliza(dada);
-      correcto = limpia !== '' && item.correctas.some((c) => normaliza(c) === limpia);
+      correcto = limpia !== '' && item.correctas.some((c) => mismaRespuesta(limpia, normaliza(c)));
       break;
     }
     case 'verdaderoFalso': {
