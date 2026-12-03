@@ -1,0 +1,32 @@
+REVISIÓN UNO A UNO · PAU examen 28 (nuevo, hecho con el generador de C:\dev\examenes-lab)
+Fecha: 3/12/2026, duodécima tanda. Resuelto entero sin ver la clave (por un revisor aparte) y comparado después.
+
+VEREDICTO: LISTO CON CAMBIOS (texto algo fácil, respuestas cortas que faltaban, modelos del diálogo cortos o sin
+mayúscula, una situación de 26 palabras, una redacción que copiaba el enunciado y un email que repetía el texto).
+
+CÓMO SE HIZO
+- Generador: nota 10 sobre 10, 2 llamadas a Claude (tope 11). Su resolutor sacó un 100 %.
+- Tema: una chica que gana un premio nacional de poesía.
+
+RESULTADO A CIEGAS
+- 10 de 10.
+
+LO QUE HE CAMBIADO
+- Nivel: seis frases más ricas sin tocar las que piden las preguntas («which put many young writers off», «It
+  still hasn't sunk in», «out of reach»...).
+- Respuesta corta b: cuatro formas más copiadas del texto («due to a new rule that allowed entries by email»...).
+- Vocabulario g («admits»): la explicación decía «lo dice con sinceridad»; ahora «aunque preferiría no decirlo».
+- Diálogo: modelos más completos; mayúscula donde empieza frase (huecos 2 y 4); el hueco 6 ahora acaba en «?»,
+  porque la respuesta del amigo («At four o'clock») pide una pregunta.
+- Situación b: 26 palabras; ahora 24.
+- Redacción a: copiaba el enunciado en la primera frase. Redacción b: el email volvía a contar el premio de poesía
+  del texto; ahora un amigo que viene a pasar el fin de semana (154 palabras, sin firmar, una sola despedida).
+
+LO QUE ESTÁ BIEN
+- Clave correcta. Las pruebas de verdadero o falso demuestran la frase entera. Vocabulario con una sola respuesta.
+- Nombres sin repetir en el banco. Explicaciones sin adivinar si alguien es chico o chica.
+
+MEJORA DEL GENERADOR QUE SALE DE AQUÍ (d3d779d y ef0b611 en examenes-lab)
+- La instrucción del diálogo pedía las preguntas «sin mayúscula»: ahora mayúscula cuando empieza frase, respuestas
+  completas de 7 palabras o más y «?» cuando el amigo contesta una pregunta. El email ya no puede repetir el texto
+  y el texto se pide algo más rico (B1 alto/B2).

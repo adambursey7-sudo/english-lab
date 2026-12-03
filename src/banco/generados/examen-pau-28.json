@@ -1,0 +1,491 @@
+[
+ {
+  "destreza": "prueba",
+  "parte": 1,
+  "titulo": "A poem that wins a prize",
+  "texto": "A poem written by a sixteen-year-old student has won this year's national young writers' prize. Astrid Kallio, who lives in a small mountain town, wrote \"The Last Bus Home\" in a notebook during her daily journey to school. The prize was announced on Friday at a ceremony in the capital.\n\nMore than 4,200 young people sent in poems this year, which is almost twice as many as last year. The organisers say the rise is partly due to a new rule that allowed entries by email. Until then, entries had to be posted on paper, which put many young writers off.\n\nThe judges read every poem without seeing the names of the writers. Felipe Arango, the head of the panel, says Astrid's poem stood out at once. \"Although it is barely twenty lines long, it manages to capture an entire day,\" the judge explains. \"You can almost hear the engine and feel the cold window.\"\n\nAstrid says she never planned to enter the competition. Her English teacher, Kareem Pillai, found the poem in her notebook and sent it in without telling her. \"I was angry for about five minutes,\" she laughs. \"Then I was simply astonished. It still hasn't sunk in.\"\n\nAlong with 1,500 euros, the winner has been offered a place on a residential summer writing course. Her poem will also be printed in a book with the ten best entries, which schools across the country will receive in January. Astrid plans to spend part of the money on a better notebook, although she admits that she will probably save the rest.\n\nMr Pillai hopes the success will encourage other students. \"Many teenagers assume poetry is dull and out of reach,\" he says. \"But a poem can be about a bus, a kitchen or a bad day. Anyone can try.\" Since then, he has set up a weekly poetry club, which twelve students have already signed up for.",
+  "items": [
+   {
+    "n": 1,
+    "tipo": "verdaderoFalso",
+    "afirmacion": "a) Far more young people entered the competition this year than last year.",
+    "correcta": true,
+    "pruebas": [
+     "almost twice as many as last year",
+     "More than 4,200 young people sent in poems this year, which is almost twice as many as last year."
+    ],
+    "explica": {
+     "error": {
+      "en": "Some students think the number is the same or smaller because the text gives no old figure, only a comparison.",
+      "es": "Algunos creen que el número es igual o menor porque el texto no da la cifra anterior, solo una comparación."
+     },
+     "regla": {
+      "en": "Comparisons like \"twice as many\" tell you the size of a change, so read them closely.",
+      "es": "Comparaciones como «twice as many» indican el tamaño de un cambio, así que léelas con atención."
+     },
+     "correcto": {
+      "en": "True: there were \"almost twice as many as last year\", so far more people entered.",
+      "es": "Verdadero: hubo «almost twice as many as last year», es decir, mucha más gente participó."
+     }
+    },
+    "pregunta": "1. Say whether the following sentences are TRUE or FALSE according to the text. COPY the evidence from the text. No marks will be given without the evidence. (1.5 points)",
+    "explicacion": "Comparisons like \"twice as many\" tell you the size of a change, so read them closely. True: there were \"almost twice as many as last year\", so far more people entered."
+   },
+   {
+    "n": 2,
+    "tipo": "verdaderoFalso",
+    "afirmacion": "b) The judges knew who had written each poem.",
+    "correcta": false,
+    "pruebas": [
+     "without seeing the names of the writers",
+     "The judges read every poem without seeing the names of the writers."
+    ],
+    "explica": {
+     "error": {
+      "en": "Students may think judges always know the writers because Astrid's town is named, but the judges did not see any names.",
+      "es": "Se puede pensar que los jueces conocen a los autores, pero no veían ningún nombre."
+     },
+     "regla": {
+      "en": "\"Without + -ing\" means the action did not happen.",
+      "es": "«Without + -ing» significa que la acción no ocurrió."
+     },
+     "correcto": {
+      "en": "False: the judges read every poem \"without seeing the names of the writers\".",
+      "es": "Falso: los jueces leyeron cada poema «without seeing the names of the writers»."
+     }
+    },
+    "explicacion": "\"Without + -ing\" means the action did not happen. False: the judges read every poem \"without seeing the names of the writers\"."
+   },
+   {
+    "n": 3,
+    "tipo": "verdaderoFalso",
+    "afirmacion": "c) Astrid herself sent her poem to the competition.",
+    "correcta": false,
+    "pruebas": [
+     "sent it in without telling her",
+     "Her English teacher, Kareem Pillai, found the poem in her notebook and sent it in without telling her."
+    ],
+    "explica": {
+     "error": {
+      "en": "Students see that Astrid wrote the poem and think she also sent it, but her teacher did that.",
+      "es": "Como Astrid escribió el poema, se supone que lo envió ella, pero lo hizo su profesor."
+     },
+     "regla": {
+      "en": "Check who does each action: writing and sending can be done by different people.",
+      "es": "Fíjate en quién hace cada acción: escribir y enviar pueden hacerlo personas distintas."
+     },
+     "correcto": {
+      "en": "False: her English teacher \"sent it in without telling her\".",
+      "es": "Falso: su profesor de inglés lo «sent it in without telling her»."
+     }
+    },
+    "explicacion": "Check who does each action: writing and sending can be done by different people. False: her English teacher \"sent it in without telling her\"."
+   },
+   {
+    "n": 4,
+    "tipo": "palabra",
+    "pregunta": "2. ANSWER the questions below. COPY no more than 10 words and/or a number from the text to answer each question. (1.5 points)\na) Where did Astrid write her poem?",
+    "correctas": [
+     "in a notebook",
+     "in a notebook during her daily journey to school",
+     "during her daily journey to school"
+    ],
+    "explica": {
+     "error": {
+      "en": "Some students answer \"on the bus\" because of the title, but the question asks where she wrote it, and the text says in a notebook.",
+      "es": "Algunos responden «on the bus» por el título, pero el texto dice que la escribió en un cuaderno."
+     },
+     "regla": {
+      "en": "For a short answer, find the sentence with the verb of the question (wrote) and copy the key words.",
+      "es": "En una respuesta corta, busca la frase con el verbo de la pregunta (wrote) y copia las palabras clave."
+     },
+     "correcto": {
+      "en": "She wrote it \"in a notebook during her daily journey to school\".",
+      "es": "Lo escribió «in a notebook during her daily journey to school»."
+     }
+    },
+    "maxPalabras": 10,
+    "explicacion": "For a short answer, find the sentence with the verb of the question (wrote) and copy the key words. She wrote it \"in a notebook during her daily journey to school\"."
+   },
+   {
+    "n": 5,
+    "tipo": "palabra",
+    "pregunta": "b) Why did more people enter the competition this year?",
+    "correctas": [
+     "entries by email",
+     "a new rule that allowed entries by email",
+     "due to a new rule that allowed entries by email",
+     "partly due to a new rule that allowed entries by email",
+     "a new rule",
+     "allowed entries by email"
+    ],
+    "explica": {
+     "error": {
+      "en": "Students may answer \"because the poems were easier\", but the reason is a rule about how to send them.",
+      "es": "Algunos responden que los poemas eran más fáciles, pero la razón es una norma sobre cómo enviarlos."
+     },
+     "regla": {
+      "en": "Look for reason words like \"due to\" to find the cause.",
+      "es": "Busca expresiones de causa como «due to» para encontrar el motivo."
+     },
+     "correcto": {
+      "en": "The rise is due to \"a new rule that allowed entries by email\".",
+      "es": "El aumento se debe a «a new rule that allowed entries by email»."
+     }
+    },
+    "maxPalabras": 10,
+    "explicacion": "Look for reason words like \"due to\" to find the cause. The rise is due to \"a new rule that allowed entries by email\"."
+   },
+   {
+    "n": 6,
+    "tipo": "palabra",
+    "pregunta": "c) What does Astrid want to buy with part of the prize money?",
+    "correctas": [
+     "a better notebook",
+     "on a better notebook",
+     "spend part of the money on a better notebook"
+    ],
+    "explica": {
+     "error": {
+      "en": "Students may say \"a book\", because a book is printed with the poems, but that is not what she will buy.",
+      "es": "Algunos dicen «a book» porque se imprimirá un libro, pero no es lo que ella comprará."
+     },
+     "regla": {
+      "en": "Look for the words \"plans to\" to find what someone wants to do.",
+      "es": "Busca «plans to» para encontrar lo que alguien quiere hacer."
+     },
+     "correcto": {
+      "en": "She plans to spend part of the money \"on a better notebook\".",
+      "es": "Planea gastar parte del dinero «on a better notebook»."
+     }
+    },
+    "maxPalabras": 10,
+    "explicacion": "Look for the words \"plans to\" to find what someone wants to do. She plans to spend part of the money \"on a better notebook\"."
+   },
+   {
+    "n": 7,
+    "tipo": "palabra",
+    "pregunta": "3. FIND a word or expression in the text that means… (1 point)\nd) told the public about something in an official way (paragraph 1)",
+    "correctas": [
+     "announced"
+    ],
+    "explica": {
+     "error": {
+      "en": "Students may write \"won\", which is nearby but does not mean telling people officially.",
+      "es": "Algunos escriben «won», que está cerca pero no significa comunicar algo oficialmente."
+     },
+     "regla": {
+      "en": "Match the definition to a word in the right paragraph and keep its form.",
+      "es": "Relaciona la definición con una palabra del párrafo indicado y mantén su forma."
+     },
+     "correcto": {
+      "en": "\"The prize was announced on Friday\" means it was officially made public.",
+      "es": "«The prize was announced on Friday» significa que se hizo público oficialmente."
+     }
+    },
+    "explicacion": "Match the definition to a word in the right paragraph and keep its form. \"The prize was announced on Friday\" means it was officially made public."
+   },
+   {
+    "n": 8,
+    "tipo": "palabra",
+    "pregunta": "e) an increase in a number or amount (paragraph 2)",
+    "correctas": [
+     "rise"
+    ],
+    "explica": {
+     "error": {
+      "en": "Some students choose \"rule\" because it is in the same sentence, but it is not a number going up.",
+      "es": "Algunos eligen «rule» por estar en la misma frase, pero no indica que un número suba."
+     },
+     "regla": {
+      "en": "\"Rise\" can be a noun meaning an increase, as in \"a rise in prices\".",
+      "es": "«Rise» puede ser un sustantivo que significa aumento, como en «a rise in prices»."
+     },
+     "correcto": {
+      "en": "\"The organisers say the rise is partly due to a new rule\" talks about more entries.",
+      "es": "«The organisers say the rise is partly due to a new rule» habla de más participantes."
+     }
+    },
+    "explicacion": "\"Rise\" can be a noun meaning an increase, as in \"a rise in prices\". \"The organisers say the rise is partly due to a new rule\" talks about more entries."
+   },
+   {
+    "n": 9,
+    "tipo": "palabra",
+    "pregunta": "f) was easy to notice because it was better than the others (paragraph 3)",
+    "correctas": [
+     "stood out"
+    ],
+    "explica": {
+     "error": {
+      "en": "Students may write only \"stood\" or \"said\", but the phrasal verb needs both words.",
+      "es": "Algunos escriben solo «stood», pero el verbo con partícula necesita las dos palabras."
+     },
+     "regla": {
+      "en": "\"Stand out\" is a phrasal verb meaning to be clearly better or different.",
+      "es": "«Stand out» es un phrasal verb que significa destacar."
+     },
+     "correcto": {
+      "en": "\"Astrid's poem stood out at once\" means it was clearly the best.",
+      "es": "«Astrid's poem stood out at once» significa que destacó claramente."
+     }
+    },
+    "explicacion": "\"Stand out\" is a phrasal verb meaning to be clearly better or different. \"Astrid's poem stood out at once\" means it was clearly the best."
+   },
+   {
+    "n": 10,
+    "tipo": "palabra",
+    "pregunta": "g) says that something is true, even if you do not want to (paragraph 5)",
+    "correctas": [
+     "admits"
+    ],
+    "explica": {
+     "error": {
+      "en": "Students may choose \"plans\", which is in the same sentence, but it is about the future, not about saying something unwillingly.",
+      "es": "Algunos eligen «plans», de la misma frase, pero habla del futuro, no de reconocer algo."
+     },
+     "regla": {
+      "en": "\"Admit\" is followed by \"that\" and a fact the person says reluctantly.",
+      "es": "«Admit» va seguido de «that» y un hecho que se reconoce a regañadientes."
+     },
+     "correcto": {
+      "en": "\"she admits that she will probably save the rest\" shows she says it although she would rather not.",
+      "es": "«she admits that she will probably save the rest» muestra que lo reconoce aunque preferiría no decirlo."
+     }
+    },
+    "explicacion": "\"Admit\" is followed by \"that\" and a fact the person says reluctantly. \"she admits that she will probably save the rest\" shows she says it although she would rather not."
+   }
+  ],
+  "examen": "pau",
+  "nombreParte": "Comprensión del texto",
+  "minutos": 25,
+  "examenNumero": 28,
+  "id": "g-pau-prueba-1-x28",
+  "instrucciones": "Read the text and answer questions 1, 2 and 3. In question 1, copy the exact words from the text as evidence; in question 2, copy no more than 10 words; in question 3, find the word in the text that matches each definition."
+ },
+ {
+  "destreza": "prueba",
+  "parte": 4,
+  "titulo": "Talking about a poetry prize",
+  "texto": "Your friend: Hi! Did you hear that a girl from our region won the national poetry prize?\nYou: Yes, I read about it. {{1}}\nYour friend: It's called \"The Last Bus Home\". She wrote it on her way to school.\nYou: That's interesting. {{2}}?\nYour friend: She is sixteen, so only one year older than us.\nYou: Wow. And {{3}}?\nYour friend: Her teacher sent the poem in. She didn't know anything about it!\nYou: {{4}}?\nYour friend: No, she wasn't angry for long. She says she was just very surprised.\nYou: I'd love to write something too. {{5}}\nYour friend: Then you should join the poetry club at our school. It meets every Thursday.\nYou: Great. {{6}}?\nYour friend: At four o'clock, after lessons. I'll go with you.",
+  "items": [
+   {
+    "n": 1,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 1",
+    "minPalabras": 2,
+    "maxPalabras": 25,
+    "modelo": "I'd really like to know what the poem is called.  /  I wonder what the title of her winning poem is.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en el diálogo, entre 2 y 25 palabras."
+    ]
+   },
+   {
+    "n": 2,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 2 (acaba en «?»: tiene que ser una pregunta)",
+    "minPalabras": 2,
+    "maxPalabras": 25,
+    "modelo": "How old is the girl who won the prize  /  How old is the winner of the competition",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en el diálogo, entre 2 y 25 palabras."
+    ]
+   },
+   {
+    "n": 3,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 3 (acaba en «?»: tiene que ser una pregunta)",
+    "minPalabras": 2,
+    "maxPalabras": 25,
+    "modelo": "how did she manage to enter the competition  /  who sent her poem to the competition in the end",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en el diálogo, entre 2 y 25 palabras."
+    ]
+   },
+   {
+    "n": 4,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 4 (acaba en «?»: tiene que ser una pregunta)",
+    "minPalabras": 2,
+    "maxPalabras": 25,
+    "modelo": "Was she angry with her teacher about that  /  Was she annoyed that he didn't tell her",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en el diálogo, entre 2 y 25 palabras."
+    ]
+   },
+   {
+    "n": 5,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 5",
+    "minPalabras": 2,
+    "maxPalabras": 25,
+    "modelo": "But I really don't know how to begin a poem.  /  The problem is that I never have any good ideas.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en el diálogo, entre 2 y 25 palabras."
+    ]
+   },
+   {
+    "n": 6,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 6 (acaba en «?»: tiene que ser una pregunta)",
+    "minPalabras": 2,
+    "maxPalabras": 25,
+    "modelo": "What time does the poetry club start on Thursdays  /  When does the club begin after lessons on Thursday",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en el diálogo, entre 2 y 25 palabras."
+    ]
+   }
+  ],
+  "examen": "pau",
+  "nombreParte": "Complete a conversation",
+  "minutos": 10,
+  "examenNumero": 28,
+  "id": "g-pau-prueba-4-x28",
+  "instrucciones": "4. READ this conversation and COMPLETE your part. Write the numbers (1-6) and complete each sentence on your exam paper. (1.5 points) If a gap ends with a question mark, you must write a question."
+ },
+ {
+  "destreza": "prueba",
+  "parte": 5,
+  "elegir": 3,
+  "items": [
+   {
+    "n": 1,
+    "tipo": "redaccion",
+    "tipoTexto": "situation",
+    "enunciado": "a) Your teacher says that poems are boring and wants to stop reading them in class. Give your opinion.",
+    "minPalabras": 10,
+    "maxPalabras": 25,
+    "modelo": "I don't agree. Poems can be short and exciting, and they help us to understand feelings. I think we should read more of them.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   },
+   {
+    "n": 2,
+    "tipo": "redaccion",
+    "tipoTexto": "situation",
+    "enunciado": "b) You borrowed your friend's book of poems and left it on the bus. Apologise.",
+    "minPalabras": 10,
+    "maxPalabras": 25,
+    "modelo": "I'm really sorry. I left your book on the bus by mistake. I will phone the bus company and buy you a new one.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   },
+   {
+    "n": 3,
+    "tipo": "redaccion",
+    "tipoTexto": "situation",
+    "enunciado": "c) A classmate asks you to read your private poem aloud to the whole class. Refuse politely.",
+    "minPalabras": 10,
+    "maxPalabras": 25,
+    "modelo": "Thank you for asking, but I'd rather not. The poem is very personal and I feel shy. Maybe I can show it to you later.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   },
+   {
+    "n": 4,
+    "tipo": "redaccion",
+    "tipoTexto": "situation",
+    "enunciado": "d) Your brother wants to enter a poetry competition but he has no ideas. Advise him.",
+    "minPalabras": 10,
+    "maxPalabras": 25,
+    "modelo": "Why don't you write about something from your daily life? You should keep a notebook and write down anything interesting you see.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   },
+   {
+    "n": 5,
+    "tipo": "redaccion",
+    "tipoTexto": "situation",
+    "enunciado": "e) You see a poster for a poetry evening at the library. Ask for information.",
+    "minPalabras": 10,
+    "maxPalabras": 25,
+    "modelo": "Excuse me, could you tell me what time the poetry evening starts? Also, do I have to pay, or is it free?",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   }
+  ],
+  "examen": "pau",
+  "nombreParte": "Comment on a situation",
+  "minutos": 10,
+  "examenNumero": 28,
+  "id": "g-pau-prueba-5-x28",
+  "instrucciones": "5. Choose ONLY 3 of the following situations and WRITE what you would say in each one to show that you understand the context of the situation. Write between 10 and 25 words. (1.5 points) Only the first three you answer will be marked."
+ },
+ {
+  "destreza": "prueba",
+  "parte": 6,
+  "elegir": 1,
+  "items": [
+   {
+    "n": 1,
+    "tipo": "redaccion",
+    "tipoTexto": "composition",
+    "enunciado": "a) Do you think writing poems is a good activity for teenagers? Give reasons for your opinion.",
+    "minPalabras": 140,
+    "maxPalabras": 180,
+    "modelo": "Many people think that poetry is only for adults or for people who love books. In my opinion, it is a great way for young people to spend their free time, and I would like to explain why.\n\nFirst, poems help us to express feelings. When we are angry, sad or happy, it is sometimes difficult to say it aloud. Writing a few lines can be easier. Second, poetry makes us think about words. We have to choose each one carefully, so our vocabulary improves, and this also helps in other subjects.\n\nHowever, there are some problems. Some students feel nervous when others read their work, and a competition can make them feel under pressure. Also, not everybody enjoys poetry, and nobody should be forced to write it.\n\nIn conclusion, I believe that schools should offer poetry as a free activity. Teenagers who try it may discover a new hobby, and they may learn something about themselves.",
+    "criterios": [
+     "Presentación: párrafos claros, puntuación correcta.",
+     "Organización: estructura del tipo de texto (email; for & against; opinion essay), registro adecuado, ideas enlazadas con conectores.",
+     "Contenido: me ciño al tema, ideas suficientes y variadas, sin repeticiones.",
+     "Corrección gramatical: frases bien construidas, variedad de estructuras, sin traducir del español.",
+     "Vocabulario: rico y no copiado del texto; menos de 4 faltas de ortografía (más de 3 restan)."
+    ]
+   },
+   {
+    "n": 2,
+    "tipo": "redaccion",
+    "tipoTexto": "email",
+    "enunciado": "b) A friend from another town is coming to stay with you for a weekend. Write an email to your friend saying what you have planned, what to bring and how to get to your house.",
+    "minPalabras": 140,
+    "maxPalabras": 180,
+    "modelo": "Hi!\n\nI'm really happy that you can finally come and stay with us next weekend. My parents are looking forward to meeting you too.\n\nI have planned lots of things for us. On Saturday morning we can go to the market in the old town, and in the afternoon we could hire bikes and ride along the coast. In the evening there is a free concert in the park, which should be great fun. On Sunday we will have lunch with my grandparents, who make the best paella in the world.\n\nYou don't need to bring much: comfortable shoes, a swimsuit in case it is sunny and a warm jumper for the evening.\n\nTo get to my house, take bus number 12 from the station and get off at the stop opposite the library. My house is the blue one on the corner, and I will be waiting for you outside.\n\nSee you soon!",
+    "criterios": [
+     "Presentación: párrafos claros, puntuación correcta.",
+     "Organización: estructura del tipo de texto (email; for & against; opinion essay), registro adecuado, ideas enlazadas con conectores.",
+     "Contenido: me ciño al tema, ideas suficientes y variadas, sin repeticiones.",
+     "Corrección gramatical: frases bien construidas, variedad de estructuras, sin traducir del español.",
+     "Vocabulario: rico y no copiado del texto; menos de 4 faltas de ortografía (más de 3 restan)."
+    ]
+   }
+  ],
+  "examen": "pau",
+  "nombreParte": "Composition",
+  "minutos": 30,
+  "examenNumero": 28,
+  "id": "g-pau-prueba-6-x28",
+  "instrucciones": "6. Choose ONE of the following topics and WRITE a composition of about 140-180 words. If you choose the email, DO NOT SIGN it. (3 points)"
+ }
+]
