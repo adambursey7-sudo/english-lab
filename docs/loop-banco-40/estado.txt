@@ -4,9 +4,9 @@ Plan: docs\loop-banco-40.txt
 AVANCE DE EXÁMENES (meta: 40 de cada tipo)
 Tipo   Hechos   Revisados uno a uno   Faltan
 C1       26           12                14
-B2       13           13                27
-B1       13           11                27
-PAU      27           13                13
+B2       14           14                26
+B1       14           12                26
+PAU      28           14                12
 
 CUPO GASTADO EN EXÁMENES NUEVOS: 140 llamadas (B2 2: 8; PAU 15: 4; C1 15: 9; B1 3: 8; PAU 16: 2; B2 3: 8; PAU 17:
 3; C1 16: 10; B1 4: 9; B2 4: 8; PAU 18: 3; C1 17: 10; B1 5: 8; B2 5: 8; PAU 19: 3; C1 18: 9;
@@ -17,6 +17,7 @@ OCTAVA TANDA: B1 10: 8; B2 10: 9; PAU 24: 3; C1 23: 10 (30 llamadas). Faltan 93 
 NOVENA TANDA: B1 11: 10; B2 11: 8 (admitido a mano); PAU 25: 3; C1 24: 10 (31 llamadas). Faltan 89 exámenes.
 DÉCIMA TANDA: B1 12: 8; B2 12: 8; PAU 26: 4; C1 25: 10 (30 llamadas). Faltan 85 exámenes.
 UNDÉCIMA TANDA: B1 13: 8; B2 13: 8; PAU 27: 4; C1 26: 11 (31 llamadas). Faltan 81 exámenes.
+DUODÉCIMA TANDA: B1 14: 8; B2 14: 8; PAU 28: 2; …
 
 REPARTO EN SESIONES PARALELAS (30/11, lo pidió Adam: «terminar lo antes posible, si quieres más sesiones me lo
 pides»). Instrucciones para él: docs\loop-banco-40\sesiones\LEEME-para-Adam.txt. Receta común: como-revisar.txt.
@@ -212,6 +213,25 @@ UNDÉCIMA TANDA CERRADA (3/12 de madrugada): cuatro exámenes nuevos, commits lo
 el generador aprende de las revisiones (65a8739 allí) y como-revisar.txt con «LO APRENDIDO EN LA TANDA 11».
 Audios para que Adam los oiga: Listening 1, 2 y 4 del B1 13 y 1, 3 y 4 del B2 13 (regrabados).
 Siguientes (duodécima): B1 14 (generándose), B2 14, PAU 28, C1 27.
+
+DUODÉCIMA TANDA (3/12 de madrugada, mismo loop de noche).
+B1 NÚMERO 14 (nuevo): TERMINADO (app 4a30939, generador 35f7880). Nota 9,3, 8 llamadas, 56/57 a ciegas (la distinta
+tenía dos respuestas: hueco reescrito). Primer B1 con las reglas nuevas: sin nombres gastados ni voces mal. El gato
+del vecino en casi todo (Listening 3 con un perro, Writing 1 y modelo de historia nuevos), email firmado, una
+respuesta que no se decía del todo y frases poco naturales (Listening 1, 2 y 3 regrabados) (revision/b1-14.txt).
+MEJORA 5 (generador d4d4003): las redacciones de un bloque no van sobre el tema de ese bloque (el Writing comparte
+bloque con los primeros Listening y casi todas las revisiones lo encontraban).
+B2 NÚMERO 14 (nuevo): TERMINADO (app 85864af, generador 3aa043b). Nota 9,9, 8 llamadas, 82/82 a ciegas. Generado
+antes de la mejora 5: Writing todo de abuelos (email y reseña nuevos). Huecos con más respuestas, explicaciones en
+español con géneros adivinados o frases rotas, Leo → Tobin (Listening 1 regrabado) y Greta → Rosalba
+(revision/b2-14.txt).
+PAU NÚMERO 28 (nueva): TERMINADA (app 1866058, generador d469818). Nota 10, 2 llamadas, 10/10 a ciegas. Texto más
+rico, respuestas cortas, diálogo, una situación larga, redacción que copiaba y email que repetía el texto
+(revision/pau-28.txt).
+MEJORA 6 (generador d3d779d + ef0b611): la instrucción del diálogo de la PAU pedía las preguntas sin mayúscula;
+ahora mayúscula donde empieza frase, respuestas de 7 palabras o más y «?» cuando el amigo contesta una pregunta;
+el email ya no puede repetir el texto y el texto se pide de B1 alto/B2. OJO: d3d779d rompía niveles.mjs (un
+apóstrofo) y se coló porque el grep de las pruebas no miraba «fail»; arreglado en ef0b611 (53/53).
 
 PETICIONES NUEVAS DE ADAM (1/12 por la noche). Pidió seguir en otra sesión; el prompt está en
 sesiones/seguir-otra-sesion.txt. Orden:
