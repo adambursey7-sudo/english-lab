@@ -1,0 +1,488 @@
+[
+ {
+  "destreza": "prueba",
+  "parte": 1,
+  "titulo": "Forgotten Pictures",
+  "texto": "When Aino Kerr cleared out a drawer in her late grandmother's flat last spring, she expected to find old bills and a few keys. Instead she discovered a heavy album with a green cover, which had been hidden under a pile of tablecloths. Inside were 212 photographs, the oldest of them taken in 1948.\n\nMost of the pictures show ordinary moments: a birthday picnic, a boat on a lake, children standing in front of a new school. \"I did not know half of these people,\" Ms Kerr said. \"My mother recognised only 30 of them, so we spent three weekends writing names on small labels.\"\n\nInstead of throwing the album away, Ms Kerr took it to the town archive, where volunteers scan old family pictures for free. Freya Kovacs, who runs the project, says such discoveries are becoming more common. \"People are moving to smaller homes, so they find boxes they had forgotten,\" she explained. \"Last year we received 140 albums, whereas only 60 arrived the year before.\"\n\nAccording to Ms Kovacs, the biggest danger for old photographs is not time but damp air. Albums kept in cellars or attics often develop mould, which can ruin the paper within a few years. The archive therefore advises owners to keep their pictures in a cool, dry room and to avoid sticky tape, which leaves yellow marks.\n\nDigital copies are only part of the story. Piers Ackroyd, a psychologist who studies memory, believes that looking at family albums can strengthen relationships. \"When grandparents describe a photograph, young people hear stories they would never hear otherwise,\" Mr Ackroyd said. \"Phone pictures disappear in a folder with thousands of others, but an album invites you to sit down and talk.\" Despite this, Mr Ackroyd admits that printing every picture would be too expensive for most families.\n\nMs Kerr has now put 80 scanned photographs on a website, hoping that distant relatives will recognise the people. So far, eleven strangers have written to her, and two turned out to be cousins.",
+  "items": [
+   {
+    "n": 1,
+    "tipo": "verdaderoFalso",
+    "afirmacion": "a) Aino Kerr was looking for photographs when she opened the drawer.",
+    "correcta": false,
+    "pruebas": [
+     "she expected to find old bills and a few keys",
+     "When Aino Kerr cleared out a drawer in her late grandmother's flat last spring, she expected to find old bills and a few keys."
+    ],
+    "explica": {
+     "error": {
+      "en": "It is tempting to answer True because she did find photographs, but she was not looking for them: the album was a surprise.",
+      "es": "Tienta contestar True porque sí encontró fotos, pero no las buscaba: el álbum fue una sorpresa."
+     },
+     "regla": {
+      "en": "Check what a person expected or wanted, not only what happened in the end.",
+      "es": "Fíjate en lo que la persona esperaba o quería, no solo en lo que pasó al final."
+     },
+     "correcto": {
+      "en": "False: she \"expected to find old bills and a few keys\", and the album was a surprise (\"Instead she discovered a heavy album\").",
+      "es": "Falso: \"expected to find old bills and a few keys\"; el álbum fue una sorpresa (\"Instead she discovered a heavy album\")."
+     }
+    },
+    "pregunta": "1. Say whether the following sentences are TRUE or FALSE according to the text. COPY the evidence from the text. No marks will be given without the evidence. (1.5 points)",
+    "explicacion": "Check what a person expected or wanted, not only what happened in the end. False: she \"expected to find old bills and a few keys\", and the album was a surprise (\"Instead she discovered a heavy album\")."
+   },
+   {
+    "n": 2,
+    "tipo": "verdaderoFalso",
+    "afirmacion": "b) The town archive helps families to make digital copies of their old pictures without charging them.",
+    "correcta": true,
+    "pruebas": [
+     "scan old family pictures for free",
+     "Instead of throwing the album away, Ms Kerr took it to the town archive, where volunteers scan old family pictures for free."
+    ],
+    "explica": {
+     "error": {
+      "en": "Some students think the service must cost money because it is run by an archive.",
+      "es": "Algunos creen que el servicio es de pago porque lo ofrece un archivo."
+     },
+     "regla": {
+      "en": "\"For free\" means without paying; \"scan\" means to make a digital copy.",
+      "es": "\"For free\" significa sin pagar; \"scan\" es hacer una copia digital."
+     },
+     "correcto": {
+      "en": "True: the volunteers \"scan old family pictures for free\".",
+      "es": "Verdadero: los voluntarios \"scan old family pictures for free\"."
+     }
+    },
+    "explicacion": "\"For free\" means without paying; \"scan\" means to make a digital copy. True: the volunteers \"scan old family pictures for free\"."
+   },
+   {
+    "n": 3,
+    "tipo": "verdaderoFalso",
+    "afirmacion": "c) Mr Ackroyd thinks that most families can afford to print all their pictures.",
+    "correcta": false,
+    "pruebas": [
+     "would be too expensive for most families",
+     "Despite this, Mr Ackroyd admits that printing every picture would be too expensive for most families."
+    ],
+    "explica": {
+     "error": {
+      "en": "Students read that Mr Ackroyd likes albums and think he believes everything can be printed.",
+      "es": "Como a Mr Ackroyd le gustan los álbumes, se piensa que cree que todo se puede imprimir."
+     },
+     "regla": {
+      "en": "Words like \"Despite this\" show that the writer adds an opposite idea.",
+      "es": "Palabras como \"Despite this\" indican que se añade una idea contraria."
+     },
+     "correcto": {
+      "en": "False: printing every picture \"would be too expensive for most families\".",
+      "es": "Falso: imprimir todas las fotos \"would be too expensive for most families\"."
+     }
+    },
+    "explicacion": "Words like \"Despite this\" show that the writer adds an opposite idea. False: printing every picture \"would be too expensive for most families\"."
+   },
+   {
+    "n": 4,
+    "tipo": "palabra",
+    "pregunta": "2. ANSWER the questions below. COPY no more than 10 words and/or a number from the text to answer each question. (1.5 points)\na) What did Ms Kerr and her mother write on small labels?",
+    "correctas": [
+     "names",
+     "names on small labels",
+     "writing names on small labels"
+    ],
+    "maxPalabras": 10,
+    "explica": {
+     "error": {
+      "en": "Some students answer \"30 of them\", which is only the number of people the mother knew.",
+      "es": "Algunos responden \"30 of them\", que es solo cuántas personas conocía la madre."
+     },
+     "regla": {
+      "en": "Look for the verb of the question (\"write\") and take the thing that follows it in the text.",
+      "es": "Busca el verbo de la pregunta (\"write\") y toma lo que le sigue en el texto."
+     },
+     "correcto": {
+      "en": "They spent three weekends \"writing names on small labels\".",
+      "es": "Pasaron tres fines de semana \"writing names on small labels\"."
+     }
+    },
+    "explicacion": "Look for the verb of the question (\"write\") and take the thing that follows it in the text. They spent three weekends \"writing names on small labels\"."
+   },
+   {
+    "n": 5,
+    "tipo": "palabra",
+    "pregunta": "b) According to Ms Kovacs, what is the biggest danger for old photographs?",
+    "correctas": [
+     "damp air",
+     "not time but damp air"
+    ],
+    "maxPalabras": 10,
+    "explica": {
+     "error": {
+      "en": "Students answer \"time\" because old photographs seem to suffer from age, but the text says the opposite.",
+      "es": "Se responde \"time\" porque las fotos viejas parecen sufrir por la edad, pero el texto dice lo contrario."
+     },
+     "regla": {
+      "en": "In \"not X but Y\", the real answer is Y, the idea after \"but\".",
+      "es": "En \"not X but Y\", la respuesta real es Y, la idea que va después de \"but\"."
+     },
+     "correcto": {
+      "en": "The danger is \"not time but damp air\", so the answer is damp air.",
+      "es": "El peligro es \"not time but damp air\", así que la respuesta es damp air."
+     }
+    },
+    "explicacion": "In \"not X but Y\", the real answer is Y, the idea after \"but\". The danger is \"not time but damp air\", so the answer is damp air."
+   },
+   {
+    "n": 6,
+    "tipo": "palabra",
+    "pregunta": "c) According to Ms Kovacs, why do more people find forgotten boxes of pictures now?",
+    "correctas": [
+     "moving to smaller homes",
+     "are moving to smaller homes",
+     "People are moving to smaller homes",
+     "because people are moving to smaller homes"
+    ],
+    "maxPalabras": 10,
+    "explica": {
+     "error": {
+      "en": "Some students copy \"140 albums\", but that number shows how many albums the archive received, not the reason.",
+      "es": "Algunos copian \"140 albums\", pero ese número indica cuántos álbumes recibió el archivo, no el motivo."
+     },
+     "regla": {
+      "en": "For a \"why\" question, look for the reason near words such as \"so\" or \"because\"; here the reason comes before \"so they find boxes\".",
+      "es": "En una pregunta con \"why\", busca el motivo cerca de palabras como \"so\" o \"because\"; aquí el motivo va antes de \"so they find boxes\"."
+     },
+     "correcto": {
+      "en": "Ms Kovacs says \"People are moving to smaller homes, so they find boxes they had forgotten\".",
+      "es": "Ms Kovacs dice \"People are moving to smaller homes, so they find boxes they had forgotten\"."
+     }
+    },
+    "explicacion": "For a \"why\" question, look for the reason near words such as \"so\" or \"because\"; here the reason comes before \"so they find boxes\". Ms Kovacs says \"People are moving to smaller homes, so they find boxes they had forgotten\"."
+   },
+   {
+    "n": 7,
+    "tipo": "palabra",
+    "pregunta": "3. FIND a word or expression in the text that means… (1 point)\nd) to empty a place by taking out the things that are inside it (paragraph 1)",
+    "correctas": [
+     "cleared out"
+    ],
+    "explica": {
+     "error": {
+      "en": "Students may write \"discovered\", but that word means to find something, not to empty a place.",
+      "es": "Se puede escribir \"discovered\", pero significa encontrar algo, no vaciar un lugar."
+     },
+     "regla": {
+      "en": "The phrasal verb \"clear out\" is used with a place: you clear out a drawer, a room or a garage.",
+      "es": "El verbo con partícula \"clear out\" se usa con un lugar: vaciar un cajón, una habitación o un garaje."
+     },
+     "correcto": {
+      "en": "\"Aino Kerr cleared out a drawer\" means she emptied it.",
+      "es": "\"Aino Kerr cleared out a drawer\" significa que vació el cajón."
+     }
+    },
+    "explicacion": "The phrasal verb \"clear out\" is used with a place: you clear out a drawer, a room or a garage. \"Aino Kerr cleared out a drawer\" means she emptied it."
+   },
+   {
+    "n": 8,
+    "tipo": "palabra",
+    "pregunta": "e) normal, with nothing special or surprising about it (paragraph 2)",
+    "correctas": [
+     "ordinary"
+    ],
+    "explica": {
+     "error": {
+      "en": "Some students write \"new\" because it is near the end of the sentence, but \"a new school\" only says the school was not old.",
+      "es": "Algunos escriben \"new\" por estar al final de la frase, pero \"a new school\" solo dice que el colegio no era viejo."
+     },
+     "regla": {
+      "en": "Look for an adjective that describes the nouns, then match it with the meaning of the definition.",
+      "es": "Busca un adjetivo que describa los nombres y relaciónalo con el significado de la definición."
+     },
+     "correcto": {
+      "en": "\"ordinary moments\" are normal everyday events such as \"a birthday picnic\".",
+      "es": "\"ordinary moments\" son momentos normales de cada día, como \"a birthday picnic\"."
+     }
+    },
+    "explicacion": "Look for an adjective that describes the nouns, then match it with the meaning of the definition. \"ordinary moments\" are normal everyday events such as \"a birthday picnic\"."
+   },
+   {
+    "n": 9,
+    "tipo": "palabra",
+    "pregunta": "f) a soft grey or green growth that appears on things in damp places (paragraph 4)",
+    "correctas": [
+     "mould"
+    ],
+    "explica": {
+     "error": {
+      "en": "Students may choose \"damp\", because it is in the same paragraph, but \"damp\" describes wet air, not a growth.",
+      "es": "Se puede elegir \"damp\" por estar en el mismo párrafo, pero \"damp\" describe aire húmedo, no un hongo."
+     },
+     "regla": {
+      "en": "The definition names a thing (a noun), so look for the noun that can \"develop\" in wet places.",
+      "es": "La definición nombra una cosa (un sustantivo), así que busca el sustantivo que puede \"develop\" en lugares húmedos."
+     },
+     "correcto": {
+      "en": "Albums \"often develop mould, which can ruin the paper\".",
+      "es": "Los álbumes \"often develop mould, which can ruin the paper\"."
+     }
+    },
+    "explicacion": "The definition names a thing (a noun), so look for the noun that can \"develop\" in wet places. Albums \"often develop mould, which can ruin the paper\"."
+   },
+   {
+    "n": 10,
+    "tipo": "palabra",
+    "pregunta": "g) to make something stronger or better (paragraph 5)",
+    "correctas": [
+     "strengthen"
+    ],
+    "explica": {
+     "error": {
+      "en": "Some students write \"relationships\", the word that comes next, but that is the thing being made stronger.",
+      "es": "Algunos escriben \"relationships\", la palabra siguiente, pero eso es lo que se hace más fuerte."
+     },
+     "regla": {
+      "en": "The definition begins with \"to\", so look for a verb; \"-en\" at the end of a word often makes a verb from an adjective (strong, strengthen).",
+      "es": "La definición empieza con \"to\", así que busca un verbo; la terminación \"-en\" suele formar verbos a partir de adjetivos (strong, strengthen)."
+     },
+     "correcto": {
+      "en": "Looking at family albums “can strengthen relationships”, which means it makes family bonds stronger.",
+      "es": "Mirar los álbumes de familia “can strengthen relationships”, es decir, hace más fuertes los lazos familiares."
+     }
+    },
+    "explicacion": "The definition begins with \"to\", so look for a verb; \"-en\" at the end of a word often makes a verb from an adjective (strong, strengthen). Looking at family albums “can strengthen relationships”, which means it makes family bonds stronger."
+   }
+  ],
+  "examen": "pau",
+  "nombreParte": "Comprensión del texto",
+  "minutos": 25,
+  "examenNumero": 29,
+  "id": "g-pau-prueba-1-x29",
+  "instrucciones": "Read the text and answer questions 1, 2 and 3. In question 1, copy the exact words from the text as evidence; in question 2, copy no more than 10 words; in question 3, find the word in the text that matches each definition."
+ },
+ {
+  "destreza": "prueba",
+  "parte": 4,
+  "titulo": "Talking about an old photo album",
+  "texto": "Your friend: Guess what? I found an old photo album in a drawer at my grandparents' house.\nYou: That's amazing! {{1}}?\nYour friend: It's from the 1980s. There are lots of pictures of my mum as a teenager!\nYou: Really? {{2}}?\nYour friend: Yes, she looks very different, with huge glasses and a strange hairstyle.\nYou: Great. {{3}}?\nYour friend: Of course! Come on Saturday afternoon and we'll look at it together. Do you take many photos with your phone?\nYou: Yes, because {{4}}.\nYour friend: True, but phones break, and then everything is lost. Anyway, my grandparents' anniversary is next month and I have no idea for a present.\nYou: {{5}}\nYour friend: Brilliant idea! They'll love it. Mum wants to scan the best pictures, but what should we do with the original album?\nYou: {{6}}\nYour friend: Good point. I'll buy a box tomorrow.",
+  "items": [
+   {
+    "n": 1,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 1 (acaba en «?»: tiene que ser una pregunta)",
+    "minPalabras": 2,
+    "maxPalabras": 25,
+    "modelo": "How old is the album and what is inside it  /  Can you tell me how old it is and what it shows",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en el diálogo, entre 2 y 25 palabras."
+    ]
+   },
+   {
+    "n": 2,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 2 (acaba en «?»: tiene que ser una pregunta)",
+    "minPalabras": 2,
+    "maxPalabras": 25,
+    "modelo": "Did she look very different when she was young  /  Did your mum look the same as she does now",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en el diálogo, entre 2 y 25 palabras."
+    ]
+   },
+   {
+    "n": 3,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 3 (acaba en «?»: tiene que ser una pregunta)",
+    "minPalabras": 2,
+    "maxPalabras": 25,
+    "modelo": "Could I come to your house and see it too  /  Can I come and look at the album with you",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en el diálogo, entre 2 y 25 palabras."
+    ]
+   },
+   {
+    "n": 4,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 4",
+    "minPalabras": 2,
+    "maxPalabras": 25,
+    "modelo": "I like to remember the places I visit  /  my phone is always in my pocket",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en el diálogo, entre 2 y 25 palabras."
+    ]
+   },
+   {
+    "n": 5,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 5",
+    "minPalabras": 2,
+    "maxPalabras": 25,
+    "modelo": "Why don't you make a small book with the best photos?  /  You could give them a new album with old pictures.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en el diálogo, entre 2 y 25 palabras."
+    ]
+   },
+   {
+    "n": 6,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 6",
+    "minPalabras": 2,
+    "maxPalabras": 25,
+    "modelo": "Keep it in a dry box in a cool room.  /  I think you should put it in a safe, dry place.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en el diálogo, entre 2 y 25 palabras."
+    ]
+   }
+  ],
+  "examen": "pau",
+  "nombreParte": "Complete a conversation",
+  "minutos": 10,
+  "examenNumero": 29,
+  "id": "g-pau-prueba-4-x29",
+  "instrucciones": "4. READ this conversation and COMPLETE your part. Write the numbers (1-6) and complete each sentence on your exam paper. (1.5 points) If a gap ends with a question mark, you must write a question."
+ },
+ {
+  "destreza": "prueba",
+  "parte": 5,
+  "elegir": 3,
+  "items": [
+   {
+    "n": 1,
+    "tipo": "redaccion",
+    "tipoTexto": "situation",
+    "enunciado": "a) Your cousins plan to throw away old family photos to save space. Advise them.",
+    "minPalabras": 10,
+    "maxPalabras": 25,
+    "modelo": "Please don't throw them away. Scan the best pictures first, and keep the albums in a box, because you cannot buy those memories again.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   },
+   {
+    "n": 2,
+    "tipo": "redaccion",
+    "tipoTexto": "situation",
+    "enunciado": "b) You borrowed a family album from your neighbour and a page now has a coffee stain. Apologise.",
+    "minPalabras": 10,
+    "maxPalabras": 25,
+    "modelo": "I am sorry about the stain on your album. I was careless, and I will pay to repair the page if you want.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   },
+   {
+    "n": 3,
+    "tipo": "redaccion",
+    "tipoTexto": "situation",
+    "enunciado": "c) A friend asks you to post private childhood photos of your family on social media. Refuse politely.",
+    "minPalabras": 10,
+    "maxPalabras": 25,
+    "modelo": "Thanks for asking, but I would rather not post those pictures online. They are private, and my parents would not like it.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   },
+   {
+    "n": 4,
+    "tipo": "redaccion",
+    "tipoTexto": "situation",
+    "enunciado": "d) Your teacher asks the class to bring old family photographs for a history project. Ask for information.",
+    "minPalabras": 10,
+    "maxPalabras": 25,
+    "modelo": "Could you tell us how many photographs we should bring and when we have to give them back to you?",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   },
+   {
+    "n": 5,
+    "tipo": "redaccion",
+    "tipoTexto": "situation",
+    "enunciado": "e) Your grandmother has a new smartphone but does not know how to send photos to the family. Offer to help her.",
+    "minPalabras": 10,
+    "maxPalabras": 25,
+    "modelo": "Grandma, I can show you how to send photos this Sunday. It's really easy, and you'll soon be sharing pictures with everyone.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   }
+  ],
+  "examen": "pau",
+  "nombreParte": "Comment on a situation",
+  "minutos": 10,
+  "examenNumero": 29,
+  "id": "g-pau-prueba-5-x29",
+  "instrucciones": "5. Choose ONLY 3 of the following situations and WRITE what you would say in each one to show that you understand the context of the situation. Write between 10 and 25 words. (1.5 points) Only the first three you answer will be marked."
+ },
+ {
+  "destreza": "prueba",
+  "parte": 6,
+  "elegir": 1,
+  "items": [
+   {
+    "n": 1,
+    "tipo": "redaccion",
+    "tipoTexto": "composition",
+    "enunciado": "a) Some people say that old printed family photographs are more valuable than digital pictures on a phone. Do you agree? Write a composition giving your opinion and reasons.",
+    "minPalabras": 140,
+    "maxPalabras": 180,
+    "modelo": "Nowadays most of us take hundreds of photographs with our phones, but I believe that printed family photos are more valuable than digital ones.\n\nFirst of all, a printed picture is a real object. You can hold it, write a name on the back and keep it for fifty years. Phone pictures, on the other hand, are often lost when a phone breaks or when we change to a new one. Moreover, a printed album helps relatives to spend time together. When a grandmother opens an old book of photos, she tells stories that nobody would hear in any other way.\n\nHowever, digital pictures also have clear advantages. They are cheap, we can send them to friends in seconds, and a whole family can keep copies of them. Besides, a phone is always in our pocket when something special happens.\n\nIn my opinion, the best solution is to use both. We can take pictures with our phones every day and print the best twenty each year. In this way, our children will have a small album to open.",
+    "criterios": [
+     "Presentación: párrafos claros, puntuación correcta.",
+     "Organización: estructura del tipo de texto (email; for & against; opinion essay), registro adecuado, ideas enlazadas con conectores.",
+     "Contenido: me ciño al tema, ideas suficientes y variadas, sin repeticiones.",
+     "Corrección gramatical: frases bien construidas, variedad de estructuras, sin traducir del español.",
+     "Vocabulario: rico y no copiado del texto; menos de 4 faltas de ortografía (más de 3 restan)."
+    ]
+   },
+   {
+    "n": 2,
+    "tipo": "redaccion",
+    "tipoTexto": "email",
+    "enunciado": "b) Your friend has invited you to a birthday party on Saturday, but you have an important exam on Monday. Write an email to your friend. Thank them, explain why you cannot go and suggest another plan.",
+    "minPalabras": 140,
+    "maxPalabras": 180,
+    "modelo": "Hi,\n\nThank you so much for inviting me to your birthday party on Saturday. It sounds like a great plan, and I really wanted to come.\n\nUnfortunately, I have a very important maths exam on Monday morning, and I have not studied enough yet. My parents have told me that I must stay at home and revise all weekend, so I am afraid I cannot be there. I am really sorry about that.\n\nHowever, I would like to celebrate with you in another way. Why don't we meet next Friday after school? We could go to the new pizza place near the park, and I will pay for your dinner as a present. After the exam I will be free, so we could also go to the cinema the week after.\n\nPlease tell me if that suits you, and have a lovely party!\n\nHope to see you soon,",
+    "criterios": [
+     "Presentación: párrafos claros, puntuación correcta.",
+     "Organización: estructura del tipo de texto (email; for & against; opinion essay), registro adecuado, ideas enlazadas con conectores.",
+     "Contenido: me ciño al tema, ideas suficientes y variadas, sin repeticiones.",
+     "Corrección gramatical: frases bien construidas, variedad de estructuras, sin traducir del español.",
+     "Vocabulario: rico y no copiado del texto; menos de 4 faltas de ortografía (más de 3 restan)."
+    ]
+   }
+  ],
+  "examen": "pau",
+  "nombreParte": "Composition",
+  "minutos": 30,
+  "examenNumero": 29,
+  "id": "g-pau-prueba-6-x29",
+  "instrucciones": "6. Choose ONE of the following topics and WRITE a composition of about 140-180 words. If you choose the email, DO NOT SIGN it. (3 points)"
+ }
+]
