@@ -15,6 +15,11 @@ export const CRITERIOS_PAU_CORTOS = [
   'Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras.',
 ];
 
+/** Los mismos, con la longitud del diálogo (de 2 a 25 palabras por hueco). */
+export const CRITERIOS_PAU_DIALOGO = CRITERIOS_PAU_CORTOS.map((c) =>
+  c === 'Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras.' ? 'Ni muy corto ni muy largo: en el diálogo, entre 2 y 25 palabras.' : c,
+);
+
 export const CRITERIOS_PAU_REDACCION = [
   'Presentación: párrafos claros, puntuación correcta.',
   'Organización: estructura del tipo de texto (email; for & against; opinion essay), registro adecuado, ideas enlazadas con conectores.',
@@ -142,12 +147,12 @@ export const PAU_EXAMEN_1: Ejercicio[] = [
       'Your friend: I’m really looking forward to it.\n' +
       'You: {{6}}',
     items: [
-      { n: 1, tipo: 'redaccion', tipoTexto: 'dialogue', enunciado: 'Hueco 1', minPalabras: 2, maxPalabras: 25, modelo: 'Where would you like to go?  /  Have you got any place in mind?', criterios: CRITERIOS_PAU_CORTOS, explicacion: 'La respuesta del amigo («Somewhere by the sea») indica que preguntas adónde ir.' },
-      { n: 2, tipo: 'redaccion', tipoTexto: 'dialogue', enunciado: 'Hueco 2 (acaba en «?»: tiene que ser una pregunta)', minPalabras: 2, maxPalabras: 25, modelo: 'how are we getting there  /  how will we travel', criterios: CRITERIOS_PAU_CORTOS, explicacion: 'Contesta «By bus», así que preguntas cómo ir. Ojo: el «And» ya está escrito y el «?» también.' },
-      { n: 3, tipo: 'redaccion', tipoTexto: 'dialogue', enunciado: 'Hueco 3', minPalabras: 2, maxPalabras: 25, modelo: 'Have you booked a hotel yet?  /  Have you thought about where we’ll sleep?', criterios: CRITERIOS_PAU_CORTOS, explicacion: '«I had thought about it, but I don’t know any good places to stay» responde a una pregunta sobre el alojamiento.' },
-      { n: 4, tipo: 'redaccion', tipoTexto: 'dialogue', enunciado: 'Hueco 4', minPalabras: 2, maxPalabras: 25, modelo: 'I’m sure she can let us stay at her place.  /  I’ll ask him if we can sleep at his flat.', criterios: CRITERIOS_PAU_CORTOS, explicacion: 'Después de «my cousin lives there» y antes de «That would be fantastic!»: ofreces que os deje dormir allí.' },
-      { n: 5, tipo: 'redaccion', tipoTexto: 'dialogue', enunciado: 'Hueco 5 (acaba en «?»: tiene que ser una pregunta)', minPalabras: 2, maxPalabras: 25, modelo: 'when do you want to leave  /  when shall we go', criterios: CRITERIOS_PAU_CORTOS, explicacion: 'Contesta «Let’s leave on Friday after class»: preguntas cuándo salir.' },
-      { n: 6, tipo: 'redaccion', tipoTexto: 'dialogue', enunciado: 'Hueco 6', minPalabras: 2, maxPalabras: 25, modelo: 'Me too! It’s going to be a great weekend.  /  So am I. I can’t wait!', criterios: CRITERIOS_PAU_CORTOS, explicacion: 'Cierra la conversación respondiendo a «I’m really looking forward to it» con el mismo entusiasmo.' },
+      { n: 1, tipo: 'redaccion', tipoTexto: 'dialogue', enunciado: 'Hueco 1', minPalabras: 2, maxPalabras: 25, modelo: 'Where would you like to go?  /  Have you got any place in mind?', criterios: CRITERIOS_PAU_DIALOGO, explicacion: 'La respuesta del amigo («Somewhere by the sea») indica que preguntas adónde ir.' },
+      { n: 2, tipo: 'redaccion', tipoTexto: 'dialogue', enunciado: 'Hueco 2 (acaba en «?»: tiene que ser una pregunta)', minPalabras: 2, maxPalabras: 25, modelo: 'how are we getting there  /  how will we travel', criterios: CRITERIOS_PAU_DIALOGO, explicacion: 'Contesta «By bus», así que preguntas cómo ir. Ojo: el «And» ya está escrito y el «?» también.' },
+      { n: 3, tipo: 'redaccion', tipoTexto: 'dialogue', enunciado: 'Hueco 3', minPalabras: 2, maxPalabras: 25, modelo: 'Have you booked a hotel yet?  /  Have you thought about where we’ll sleep?', criterios: CRITERIOS_PAU_DIALOGO, explicacion: '«I had thought about it, but I don’t know any good places to stay» responde a una pregunta sobre el alojamiento.' },
+      { n: 4, tipo: 'redaccion', tipoTexto: 'dialogue', enunciado: 'Hueco 4', minPalabras: 2, maxPalabras: 25, modelo: 'I’m sure she can let us stay at her place.  /  I’ll ask him if we can sleep at his flat.', criterios: CRITERIOS_PAU_DIALOGO, explicacion: 'Después de «my cousin lives there» y antes de «That would be fantastic!»: ofreces que os deje dormir allí.' },
+      { n: 5, tipo: 'redaccion', tipoTexto: 'dialogue', enunciado: 'Hueco 5 (acaba en «?»: tiene que ser una pregunta)', minPalabras: 2, maxPalabras: 25, modelo: 'when do you want to leave  /  when shall we go', criterios: CRITERIOS_PAU_DIALOGO, explicacion: 'Contesta «Let’s leave on Friday after class»: preguntas cuándo salir.' },
+      { n: 6, tipo: 'redaccion', tipoTexto: 'dialogue', enunciado: 'Hueco 6', minPalabras: 2, maxPalabras: 25, modelo: 'Me too! It’s going to be a great weekend.  /  So am I. I can’t wait!', criterios: CRITERIOS_PAU_DIALOGO, explicacion: 'Cierra la conversación respondiendo a «I’m really looking forward to it» con el mismo entusiasmo.' },
     ],
   },
   {

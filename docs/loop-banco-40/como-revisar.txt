@@ -66,3 +66,33 @@ NO TOCAR TODAVÍA
   ya tienen guardados. Se decidirá con el registro de intentos nuevo. (En el Listening sí se arregla si hay
   números repetidos dentro del mismo papel.)
 - Los ids de los ejercicios.
+
+LO APRENDIDO EN LAS TANDAS 9 Y 10 (3/12/2026)
+Herramientas nuevas:
+- python scripts/citas-explicaciones.py [tipo número]: avisa de las explicaciones que dicen «el texto dice “…”» con
+  palabras que no están así en el texto o el audio. Tiene que dar 0 en cada examen nuevo.
+- El corrector ya acepta solo (src/motor/equivalentes.ts): contracciones (don't = do not, I'd = I had / I would),
+  números en cifra o en letra (12 = twelve, 250 = two hundred and fifty) y ortografía americana (color, organize,
+  center, traveled). NO hace falta añadir esas formas a «correctas». Las horas (4:10, 4.10, 16:10) SÍ hay que
+  añadirlas a mano.
+Qué mirar además (salió en exámenes que dieron 100 % a ciegas):
+- Pronombres que delatan la respuesta: si en una lectura de emparejar personas solo hay un hombre, «He…» regala la
+  respuesta. Escribir las frases con «This person…».
+- «He/she», «el autor» o «la autora» cuando el texto no dice si quien escribe es chico o chica: «quien escribe»,
+  «the writer».
+- Formación de palabras: que no quepa otra palabra de la misma raíz (USE → useless, pero también «unusual») y que
+  la respuesta salga de verdad de la raíz (CELEBRATE no da «celebrity»).
+- Un mismo tema en muchas partes: si el Writing 2 repite el tema de los Listening y del Writing 1, el alumno no
+  puede elegir de verdad. Cambiar dos de las tareas.
+- Speaking: un solo examinador en todo el examen (el generador a veces pone uno por parte) y fotos de la parte 2
+  que no repitan el tema de la parte 3.
+- Voces: ninguna repetida dentro de una parte; niños con voz de niño. Solo hay voces de niña (en-GB-MaisieNeural,
+  en-US-AnaNeural): un chico con voz de hombre adulto se cambia por una chica (y su nombre, y «he» → «she»).
+- En la parte de emparejar del Listening (cinco personas), las opciones que sobran también se nombran y se
+  descartan en el audio.
+- PAU: la prueba de un verdadero/falso tiene que demostrar TODA la frase, no solo la mitad.
+Trucos al arreglar:
+- Para cambiar nombres en el JSON crudo, usar replace y no \b: delante puede ir «\n» (barra y ene) y entonces no
+  hay límite de palabra.
+- Los scripts con barras invertidas, con Write o Edit, nunca por heredoc de Bash (se pierden las barras).
+- Al regrabar, el id va entero: python scripts/audios.py --solo g-b2-listening-1-x12 --forzar.
