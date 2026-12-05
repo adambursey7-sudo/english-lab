@@ -1,0 +1,57 @@
+REVISIÓN UNO A UNO · B2 examen 18 (nuevo, hecho con el generador que da un tema propio a cada parte)
+Fecha: 5/12/2026. Resuelto entero sin ver la clave y comparado después.
+
+VEREDICTO: LISTO CON CAMBIOS (las tres repeticiones leves de las que avisó el generador eran verdad y están
+arregladas; además, otras dos frases regalaban «unpleasant» y una explicación citaba una frase que no existe).
+Ningún audio regrabado.
+
+CÓMO SE HIZO
+- Generador: nota 9,6 sobre 10, 7 llamadas a Claude. Avisó de tres repeticiones leves: la lectura 4 y el
+  Listening 4 giran alrededor de «tree»; la lectura 6 y el Listening 1 comparten mucho vocabulario (solve,
+  unpleasant, embarrassing, lamp, chat, frighten, bothered, strange); la lectura 6 regala la respuesta de la
+  pregunta 5 de la lectura 3 («unpleasant»).
+- Temas: una artista callejera que se hizo famosa sin querer, aprender a cocinar con vídeos de internet, el día
+  de deportes de un pueblo con mucha historia, mudarse a una casa más pequeña, correr para quitarse el estrés, un
+  año en una base polar, quién termina de verdad los cursos en línea, los que aún arreglan máquinas de escribir,
+  devolver una granja a la naturaleza, la semana laboral de cuatro días.
+
+RESULTADO A CIEGAS
+- 82 de 82 (Reading y Use of English 52, Listening 30). Ninguna distinta.
+
+LO QUE HE CAMBIADO
+- Lectura 4, pregunta 3: «this oak tree» (Listening 4 habla de árboles y bosque) → «this stone bridge», con sus
+  explicaciones.
+- Lectura 6: «It sounded rather unpleasant» regalaba la pregunta 5 de la lectura 3 → «rather grim» (texto y
+  explicación del hueco 2). Para que no copie el vocabulario del Listening 1: «solve anything» → «cure
+  anything», «embarrassing» → «humiliating», «the second street lamp» → «the second bus stop», «could still chat
+  to someone» → «could still hold a conversation» (y explicación del hueco 4), «still frighten me» → «still
+  scare me», «never bothered to look at» → «never taken the time to explore», y la frase B «something strange»
+  → «something odd» (y explicación del hueco 3). La historia ya no se parece a la del nadador del extracto 8
+  más que en lo de empezar un deporte de adulto.
+- Listening 1, pregunta 8, opción C: «can be unpleasant» → «can be hard» (también regalaba la palabra; la
+  opción no se dice en el audio, así que no hay que regrabar).
+- Writing 1, modelo: «unpleasant surprises» → «nasty surprises» (mismo motivo).
+- Lectura 1, pregunta 2: la explicación de la opción B citaba «put the attention of people», que no está en el
+  texto (citas-explicaciones avisaba); reescrita.
+
+LO QUE ESTÁ BIEN
+- Clave correcta en todo; una sola respuesta defendible en las de elegir (probadas las opciones malas en cada
+  hueco); alternativas suficientes (have/own/possess; nine per cent/9%; study partner/partner; whether she'd…);
+  transformaciones de 2 a 5 palabras; raíces de la formación de palabras correctas y sin otra palabra de la
+  misma raíz que quepa.
+- Letras bien repartidas: lectura 1 C A D B D A C B; lectura 5 C A D B C A; lectura 6 C F B A G D (sobra E);
+  Listening 1 B C A C A B C A; Listening 4 C A B C A B A.
+- Listening: las respuestas se oyen y las opciones malas también se nombran; en el Listening 3 las tres letras
+  que sobran (C, D, H) se descartan en el audio. Numeración sin repetidos. Voces sin repetir dentro de una
+  conversación; un solo examinador (Ms Vickers); fotos de la parte 2 (música, ropa) distintas de la parte 3
+  (semana de cuatro días).
+- Lectura 7: preguntas con «Which person…», sin pronombres que delaten.
+- Writing: tareas de temas distintos entre sí y de las lecturas y los Listening; modelos dentro de 140–190.
+- Lectura 2 (cocinar con vídeos) y Listening 2 (cursos en línea) tocan los dos el aprender por internet, pero
+  con asuntos y vocabulario distintos; se deja.
+- citas-explicaciones: 0. repaso-banco: nada. 82 de 82 explicaciones en tres partes. npm test (27 archivos,
+  436 pruebas, ningún fallo) y typecheck en verde.
+
+PENDIENTE
+- Nada para Adam. ['b2', 18] queda por añadir a EXIGIDOS en src\banco\explica.test.ts (lo hace quien coordina la
+  tanda).
