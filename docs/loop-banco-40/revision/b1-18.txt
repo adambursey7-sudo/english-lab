@@ -1,0 +1,49 @@
+REVISIÓN UNO A UNO · B1 examen 18 (nuevo, hecho con el generador que da un tema propio a cada parte)
+Fecha: 5/12/2026, tanda 15. Resuelto entero sin ver la clave (por un revisor aparte) y comparado después.
+
+VEREDICTO: LISTO CON CAMBIOS (letras en serie entre partes, un dato repetido entre la lectura 5 y el Listening 3,
+demasiado calzado en el examen y una explicación floja).
+
+CÓMO SE HIZO
+- Generador: nota 9,9 sobre 10, 7 llamadas a Claude. El Listening 4 se grabó en un segundo intento.
+- Temas: la primera videollamada de una abuela, cambiar de colegio a mitad de curso, un bibliobús que visita
+  pueblos pequeños, un mercadillo de segunda mano en el colegio, la primera visita al teatro, un colegio sin papel
+  durante una semana, una clase de surf que sale mal, una clase que aprende a meditar.
+
+RESULTADO A CIEGAS
+- 57 de 57 (Reading y Use of English 32, Listening 25). Ninguna distinta. (La lectura 6, hueco 3, ya aceptaba
+  «down», «out» y «off».)
+
+LO QUE HE CAMBIADO
+- Letras: la lectura 5 (C A D B C A) repetía la lectura 3 (C A D B C), el Listening 2 (B C A C B A) repetía la
+  lectura 1 (B C A C B) y el Listening 4 (B C A C A B) empezaba igual. Reordenadas las opciones (con sus
+  explicaciones): lectura 5 D B C A B D, Listening 2 A C B A B C, Listening 4 A B A C C B.
+- Lectura 5: el dinero del mercadillo iba a «new trees in the playground», que es la respuesta 6 del Listening 3
+  («trees for the playground»). Ahora «new books for the school library» (texto y explicación del hueco 6).
+- Lectura 1, texto B: era una zapatería («Keegan's Shoes»), y el Listening 1 (7, botas con la cremallera rota) y
+  la lectura 5 (botas de fútbol que no le quedan) ya hablan de calzado. Ahora «Keegan's Coats» (texto, pregunta 2
+  y sus explicaciones).
+- Lectura 1, pregunta 3: la regla decía «'Still' means something is going to happen», que no explica nada. Ahora
+  «'Still' shows that a plan has not changed. After 'but', you often find what is different.»
+- No se ha regrabado ningún audio (solo cambia el orden de las opciones impresas).
+
+LO QUE ESTÁ BIEN
+- Una sola respuesta defendible en todas las preguntas; buenas trampas en la lectura 2 (H y G casi valen para
+  Prakash y Keiko, pero no) y en la lectura 4 (F, la frase que sobra, habla de la conductora pero no del frío).
+- Lectura 3 sin «he/she»: el texto no dice si quien escribe es chico o chica y las preguntas dicen «the writer».
+- Listening: todas las respuestas se oyen; las opciones malas también se nombran y se descartan (escalada y
+  tenis de mesa, caballos y granjero, almohada, bancos y radio del colegio, frío y olas en el surf); las buenas no
+  copian el audio. Voces distintas dentro de cada conversación.
+- Audios comprobados con ffprobe y ffmpeg: ninguno cortado (L1 143 s, L2 145 s, L3 107 s, L4 145 s, sin errores
+  de lectura, un tramo por extracto y todos acaban en silencio). El Listening 4 del segundo intento está entero,
+  hasta «I've already paid for another lesson!».
+- Writing y Speaking con temas propios (trabajo en un taller de bicis, viajar en vacaciones, un mapa del castillo,
+  camping y panadería en las fotos, meditar en las partes 3 y 4); un solo examinador (Ms Verrall). Modelos
+  dentro de las palabras (email 112, artículo 117, historia 117).
+- citas-explicaciones: 0. repaso-banco: nada. 57 de 57 explicaciones en tres partes. npm test (435 de 435) y
+  typecheck en verde.
+
+PENDIENTE
+- Nada de contenido. La historia del Writing 2 (una puerta secreta en el castillo) se parece a la del B1 17
+  (castillo de noche): no es del mismo examen, así que se deja.
+- Nada que oír (no se ha regrabado ningún audio).
