@@ -73,6 +73,9 @@ async def genera(guion: dict, forzar: bool) -> Path | None:
         carpeta = Path(tmp)
         for i, linea in enumerate(guion["guion"]):
             if "pausa" in linea:
+                # Una pausa de 0 ms da un trozo de mp3 vacío y el concat corta el audio ahí: se salta.
+                if int(linea["pausa"]) <= 0:
+                    continue
                 p = carpeta / f"{i:04d}-pausa.mp3"
                 silencio(int(linea["pausa"]), p)
                 trozos.append(p)
