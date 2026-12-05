@@ -3,10 +3,10 @@ Plan: docs\loop-banco-40.txt
 
 AVANCE DE EXÁMENES (meta: 40 de cada tipo)
 Tipo   Hechos   Revisados uno a uno   Faltan
-C1       29           14                11
-B2       16           16                24
-B1       16           14                24
-PAU      30           15                10
+C1       30           15                10
+B2       17           17                23
+B1       17           15                23
+PAU      31           16                 9
 
 CUPO GASTADO EN EXÁMENES NUEVOS: 140 llamadas (B2 2: 8; PAU 15: 4; C1 15: 9; B1 3: 8; PAU 16: 2; B2 3: 8; PAU 17:
 3; C1 16: 10; B1 4: 9; B2 4: 8; PAU 18: 3; C1 17: 10; B1 5: 8; B2 5: 8; PAU 19: 3; C1 18: 9;
@@ -38,6 +38,22 @@ TANDA 14 (3/12, CERRADA): B1 16: 7; B2 16: 9; PAU 30: 5; C1 29: 9 (30 llamadas).
   repetidos entre partes, letras en serie, respuestas que faltaban y opciones del Listening copiadas del audio.
   Audios REGRABADOS por oír: Listening 1 y 3 del B2 16. Fichas en revision\. Siguiente: tanda 15 (B1 17, B2 17,
   PAU 31, C1 30).
+
+TANDA 15 (5/12, CERRADA): B1 17: 12; B2 17: 10; PAU 31: 2; C1 30: 10 (34 llamadas). Faltan 65 exámenes.
+  A ciegas: B1 17 57/57, B2 17 82/82, PAU 31 10/10, C1 30 86/86. Revisión de cada uno por un subagente aparte con el
+  encargo común salida\encargo-revisor.txt (fuera del repo); fichas en revision\. Commits 7c1a0ad, 050504b, 98b9aaf,
+  d412e83. Ningún audio regrabado tras la revisión.
+  Incidencias del generador:
+  · B1 17: el bloque 4 devolvió solo el Listening 3 y la ronda de rehacer no miraba las partes que faltan (falló dos
+    veces). Arreglado con Fable en el generador (f3633bb): una parte ausente se rehace con su tema del plan y al
+    relanzar solo se escribe lo que falta.
+  · B2 17 (7,9): una explicación con el español igual al inglés; arreglada a mano y admitida (9,8).
+  · C1 30 (7,9): vocabulario básico en la lectura 2; reescrita y admitida (9,9). Su Listening 4 salió cortado por una
+    pausa de 0 ms en el guion: scripts\audios.py (aquí, 25e968c, y en el generador) ya salta esas pausas. Revisados
+    todos los mp3 del banco: ninguno más cortado.
+  PENDIENTE para Adam: la lectura 7 del C1 30 (inflación de notas, lo que vale una nota) toca el mismo asunto que el
+  Listening 3 del C1 29. Decidir si se cambia uno.
+  Siguiente: tanda 16 (B1 18, B2 18, PAU 32, C1 31).
 
 REPARTO EN SESIONES PARALELAS (30/11, lo pidió Adam: «terminar lo antes posible, si quieres más sesiones me lo
 pides»). Instrucciones para él: docs\loop-banco-40\sesiones\LEEME-para-Adam.txt. Receta común: como-revisar.txt.
