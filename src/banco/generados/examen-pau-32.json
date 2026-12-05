@@ -1,0 +1,500 @@
+[
+ {
+  "destreza": "prueba",
+  "parte": 1,
+  "titulo": "A school powered by the sun",
+  "texto": "When students at Pinewater Secondary School returned after the summer holidays, they found something new above their classrooms. Workers had covered most of the roof with 240 solar panels, which now produce electricity for lights, computers and kitchen equipment. The project cost 95,000 euros, and the school expects to recover the money in about eight years.\n\nAccording to the head teacher, Patricia Kinsella, the idea was born during a difficult winter. \"Our energy bill had almost doubled, and we were spending money that should have gone on books and sports,\" she explains. \"Although some parents thought the plan was too expensive, most of them supported it once they had seen the figures.\"\n\nThe results of the first twelve months have been encouraging. The panels supplied 58 per cent of the electricity that the building used, whereas the original forecast was only 45 per cent. During weekends and holidays, when the classrooms are empty, the extra power is sent to the local grid, the network that carries electricity to nearby homes. The school receives a small payment for it.\n\nNot everything has gone smoothly. In spring, dust and bird droppings reduced the amount of energy collected, so a company now cleans the panels twice a year. Production also falls sharply in December, which means that the school still depends on ordinary suppliers during the darkest months.\n\nFor many pupils, however, the biggest change is in the classroom. A screen in the entrance hall shows how much electricity is being generated at any moment, and science teachers use this information in their lessons. Kenneth Amadi, aged seventeen, belongs to a student team that checks the numbers every week. \"Before this, I never thought about where energy came from,\" he says. \"Now I switch things off without anyone reminding me.\"\n\nDespite the high initial cost, two other schools in the area are already studying whether they could follow Pinewater's example. The local council has promised to publish a guide next year to help them.",
+  "items": [
+   {
+    "n": 1,
+    "tipo": "verdaderoFalso",
+    "afirmacion": "a) The school will need roughly ten years to get back what it spent on the panels.",
+    "correcta": false,
+    "pruebas": [
+     "the school expects to recover the money in about eight years",
+     "The project cost 95,000 euros, and the school expects to recover the money in about eight years.",
+     "expects to recover the money in about eight years",
+     "recover the money in about eight years"
+    ],
+    "explica": {
+     "error": {
+      "en": "Some students answer True because they see a number of years and do not check it. The text says eight, not ten.",
+      "es": "Hay quien marca True porque ve un número de años y no lo comprueba. El texto dice ocho, no diez."
+     },
+     "regla": {
+      "en": "When a sentence has a number, compare it with the number in the text. \"Roughly\" and \"about\" mean the same.",
+      "es": "Cuando una frase tiene un número, compáralo con el del texto. «Roughly» y «about» significan lo mismo."
+     },
+     "correcto": {
+      "en": "False: the project \"cost 95,000 euros\", and the school expects to recover the money \"in about eight years\", not ten.",
+      "es": "Falso: el proyecto «cost 95,000 euros» y el centro espera recuperar el dinero «in about eight years» (en unos ocho años), no en diez."
+     }
+    },
+    "pregunta": "1. Say whether the following sentences are TRUE or FALSE according to the text. COPY the evidence from the text. No marks will be given without the evidence. (1.5 points)",
+    "explicacion": "When a sentence has a number, compare it with the number in the text. \"Roughly\" and \"about\" mean the same. False: the project \"cost 95,000 euros\", and the school expects to recover the money \"in about eight years\", not ten."
+   },
+   {
+    "n": 2,
+    "tipo": "verdaderoFalso",
+    "afirmacion": "b) At first, certain families had doubts about the price of the project.",
+    "correcta": true,
+    "pruebas": [
+     "some parents thought the plan was too expensive",
+     "Although some parents thought the plan was too expensive, most of them supported it once they had seen the figures.",
+     "Although some parents thought the plan was too expensive, most of them supported it once they had seen the figures",
+     "some parents thought the plan was too expensive, most of them supported it once they had seen the figures",
+     "Although some parents thought the plan was too expensive"
+    ],
+    "explica": {
+     "error": {
+      "en": "You may answer False because most parents supported the plan. But before that, some thought it was too expensive.",
+      "es": "Puedes marcar False porque la mayoría de los padres apoyó el plan. Pero antes algunos pensaban que era demasiado caro."
+     },
+     "regla": {
+      "en": "\"Although\" introduces a contrast. \"Once they had seen the figures\" shows that their opinion changed later.",
+      "es": "«Although» introduce un contraste. «Once they had seen the figures» indica que su opinión cambió después."
+     },
+     "correcto": {
+      "en": "True: \"some parents thought the plan was too expensive\", and they only supported it \"once they had seen the figures\", so the doubts came first.",
+      "es": "Verdadero: «some parents thought the plan was too expensive» y solo lo apoyaron «once they had seen the figures» (cuando vieron las cifras), así que las dudas fueron al principio."
+     }
+    },
+    "explicacion": "\"Although\" introduces a contrast. \"Once they had seen the figures\" shows that their opinion changed later. True: \"some parents thought the plan was too expensive\", and they only supported it \"once they had seen the figures\", so the doubts came first."
+   },
+   {
+    "n": 3,
+    "tipo": "verdaderoFalso",
+    "afirmacion": "c) In their first year, the panels provided a smaller share of the school's power than had been predicted.",
+    "correcta": false,
+    "pruebas": [
+     "58 per cent of the electricity that the building used, whereas the original forecast was only 45 per cent",
+     "The panels supplied 58 per cent of the electricity that the building used, whereas the original forecast was only 45 per cent.",
+     "The results of the first twelve months have been encouraging. The panels supplied 58 per cent of the electricity that the building used, whereas the original forecast was only 45 per cent.",
+     "The panels supplied 58 per cent of the electricity that the building used, whereas the original forecast was only 45 per cent"
+    ],
+    "explica": {
+     "error": {
+      "en": "If you mix up the two figures, you may think 45 per cent was the real result. It was only the forecast.",
+      "es": "Si confundes las dos cifras, puedes creer que el 45 % fue el resultado real. Era solo la previsión."
+     },
+     "regla": {
+      "en": "\"Whereas\" compares two different facts. A \"forecast\" is what people expect before it happens.",
+      "es": "«Whereas» compara dos datos distintos. Un «forecast» es lo que se espera antes de que ocurra."
+     },
+     "correcto": {
+      "en": "False: in \"the first twelve months\" the panels supplied 58 per cent, which is more than the 45 per cent in the forecast.",
+      "es": "Falso: en «the first twelve months» (el primer año) los paneles aportaron el 58 %, más que el 45 % previsto."
+     }
+    },
+    "explicacion": "\"Whereas\" compares two different facts. A \"forecast\" is what people expect before it happens. False: in \"the first twelve months\" the panels supplied 58 per cent, which is more than the 45 per cent in the forecast."
+   },
+   {
+    "n": 4,
+    "tipo": "palabra",
+    "pregunta": "2. ANSWER the questions below. COPY no more than 10 words and/or a number from the text to answer each question. (1.5 points)\na) What happens to the electricity that the school does not need at weekends and in the holidays?",
+    "correctas": [
+     "sent to the local grid",
+     "is sent to the local grid",
+     "the extra power is sent to the local grid",
+     "extra power is sent to the local grid",
+     "to the local grid",
+     "the local grid"
+    ],
+    "explica": {
+     "error": {
+      "en": "Writing only that the school receives a payment is not enough. The question asks where the electricity goes.",
+      "es": "No basta con escribir que el centro recibe un pago. La pregunta es qué pasa con la electricidad."
+     },
+     "regla": {
+      "en": "\"Does not need\" points to the words \"the extra power\". Look at the verb that follows them.",
+      "es": "«Does not need» remite a «the extra power». Fíjate en el verbo que va detrás."
+     },
+     "correcto": {
+      "en": "The extra power \"is sent to the local grid\".",
+      "es": "La energía sobrante «is sent to the local grid» (se envía a la red local)."
+     }
+    },
+    "maxPalabras": 10,
+    "explicacion": "\"Does not need\" points to the words \"the extra power\". Look at the verb that follows them. The extra power \"is sent to the local grid\"."
+   },
+   {
+    "n": 5,
+    "tipo": "palabra",
+    "pregunta": "b) What problem in spring explains why the panels are now cleaned twice a year?",
+    "correctas": [
+     "dust and bird droppings",
+     "dust and bird droppings reduced the amount of energy collected",
+     "dust and bird droppings reduced the amount of energy",
+     "In spring, dust and bird droppings"
+    ],
+    "explica": {
+     "error": {
+      "en": "Some students write about December, but low production in winter has nothing to do with cleaning.",
+      "es": "Algunos responden con lo de diciembre, pero la baja producción en invierno no tiene que ver con la limpieza."
+     },
+     "regla": {
+      "en": "\"So\" introduces a result. The cause is just before it.",
+      "es": "«So» introduce una consecuencia. La causa está justo delante."
+     },
+     "correcto": {
+      "en": "\"Dust and bird droppings\" reduced the energy collected, so a company now cleans the panels.",
+      "es": "«Dust and bird droppings» reducían la energía captada, así que ahora una empresa limpia los paneles."
+     }
+    },
+    "maxPalabras": 10,
+    "explicacion": "\"So\" introduces a result. The cause is just before it. \"Dust and bird droppings\" reduced the energy collected, so a company now cleans the panels."
+   },
+   {
+    "n": 6,
+    "tipo": "palabra",
+    "pregunta": "c) Where is the screen that shows how much electricity is being produced?",
+    "correctas": [
+     "in the entrance hall",
+     "the entrance hall",
+     "A screen in the entrance hall",
+     "entrance hall"
+    ],
+    "explica": {
+     "error": {
+      "en": "\"In the classroom\" is tempting because that word appears just before, but the screen is not there.",
+      "es": "«In the classroom» tienta porque aparece justo antes, pero la pantalla no está allí."
+     },
+     "regla": {
+      "en": "For a \"where\" question, look for a phrase of place next to the thing you are asked about.",
+      "es": "En una pregunta con «where», busca una expresión de lugar junto al objeto por el que te preguntan."
+     },
+     "correcto": {
+      "en": "The text says \"A screen in the entrance hall\".",
+      "es": "El texto dice «A screen in the entrance hall» (una pantalla en el vestíbulo de entrada)."
+     }
+    },
+    "maxPalabras": 10,
+    "explicacion": "For a \"where\" question, look for a phrase of place next to the thing you are asked about. The text says \"A screen in the entrance hall\"."
+   },
+   {
+    "n": 7,
+    "tipo": "palabra",
+    "pregunta": "3. FIND a word or expression in the text that means… (1 point)\nd) become twice as big as before (paragraph 2)",
+    "correctas": [
+     "doubled"
+    ],
+    "explica": {
+     "error": {
+      "en": "\"Spending\" is about using money, not about something becoming twice as big.",
+      "es": "«Spending» se refiere a gastar dinero, no a que algo se duplique."
+     },
+     "regla": {
+      "en": "Many verbs come from numbers: \"double\" comes from two times.",
+      "es": "Muchos verbos vienen de cantidades: «double» significa multiplicar por dos."
+     },
+     "correcto": {
+      "en": "\"Doubled\": the energy bill \"had almost doubled\".",
+      "es": "«Doubled»: la factura de la energía «had almost doubled» (casi se había duplicado)."
+     }
+    },
+    "explicacion": "Many verbs come from numbers: \"double\" comes from two times. \"Doubled\": the energy bill \"had almost doubled\"."
+   },
+   {
+    "n": 8,
+    "tipo": "palabra",
+    "pregunta": "e) a statement about what will probably happen in the future (paragraph 3)",
+    "correctas": [
+     "forecast"
+    ],
+    "explica": {
+     "error": {
+      "en": "\"Results\" are what really happened, so they do not match this definition.",
+      "es": "«Results» son lo que ocurrió de verdad, así que no encajan con la definición."
+     },
+     "regla": {
+      "en": "We often talk about a weather \"forecast\": information given before something happens.",
+      "es": "Se habla mucho del «weather forecast»: información que se da antes de que algo ocurra."
+     },
+     "correcto": {
+      "en": "\"Forecast\": \"the original forecast was only 45 per cent\".",
+      "es": "«Forecast» (previsión): «the original forecast was only 45 per cent»."
+     }
+    },
+    "explicacion": "We often talk about a weather \"forecast\": information given before something happens. \"Forecast\": \"the original forecast was only 45 per cent\"."
+   },
+   {
+    "n": 9,
+    "tipo": "palabra",
+    "pregunta": "f) suddenly and by a large amount (paragraph 4)",
+    "correctas": [
+     "sharply"
+    ],
+    "explica": {
+     "error": {
+      "en": "\"Smoothly\" is also an adverb in this paragraph, but it means without problems.",
+      "es": "«Smoothly» también es un adverbio del párrafo, pero significa sin problemas."
+     },
+     "regla": {
+      "en": "Adverbs that end in \"-ly\" often tell us how something rises or falls.",
+      "es": "Los adverbios acabados en «-ly» suelen indicar cómo sube o baja algo."
+     },
+     "correcto": {
+      "en": "\"Sharply\": production \"falls sharply in December\".",
+      "es": "«Sharply» (bruscamente): la producción «falls sharply in December»."
+     }
+    },
+    "explicacion": "Adverbs that end in \"-ly\" often tell us how something rises or falls. \"Sharply\": production \"falls sharply in December\"."
+   },
+   {
+    "n": 10,
+    "tipo": "palabra",
+    "pregunta": "g) existing at the beginning of a process (paragraph 6)",
+    "correctas": [
+     "initial"
+    ],
+    "explica": {
+     "error": {
+      "en": "\"Local\" is another adjective in this paragraph, but it is about a place, not about the beginning.",
+      "es": "«Local» es otro adjetivo del párrafo, pero habla de un lugar, no del comienzo."
+     },
+     "regla": {
+      "en": "\"Initial\" is similar to the Spanish word \"inicial\" and goes before a noun.",
+      "es": "«Initial» se parece a «inicial» y va delante del sustantivo."
+     },
+     "correcto": {
+      "en": "\"Initial\": \"Despite the high initial cost\".",
+      "es": "«Initial» (inicial): «Despite the high initial cost»."
+     }
+    },
+    "explicacion": "\"Initial\" is similar to the Spanish word \"inicial\" and goes before a noun. \"Initial\": \"Despite the high initial cost\"."
+   }
+  ],
+  "examen": "pau",
+  "nombreParte": "Comprensión del texto",
+  "minutos": 25,
+  "examenNumero": 32,
+  "id": "g-pau-prueba-1-x32",
+  "instrucciones": "Read the text and answer questions 1, 2 and 3. In question 1, copy the exact words from the text as evidence; in question 2, copy no more than 10 words; in question 3, find the word in the text that matches each definition."
+ },
+ {
+  "destreza": "prueba",
+  "parte": 4,
+  "titulo": "New solar panels at school",
+  "instrucciones": "4. READ this conversation and COMPLETE your part. Write the numbers (1-6) and complete each sentence on your exam paper. (1.5 points) If a gap ends with a question mark, you must write a question.",
+  "texto": "Your friend: Have you heard that our school is going to put solar panels on the roof?\nYou: Yes, I have. {{1}}\nYour friend: I'm glad you like the idea. I also think it's much better for the environment.\nYou: And {{2}}?\nYour friend: The workers are going to start in July, after the exams.\nYou: That's a good time. {{3}}\nYour friend: Really? I didn't know your uncle had panels at home. Is he happy with them?\nYou: Yes, very happy, because {{4}}\nYour friend: Paying less every month is great. I hope the school can save money too.\nYou: And {{5}}?\nYour friend: Yes, we can. The science club is going to paint a big mural about clean energy on the playground wall.\nYou: {{6}}\nYour friend: Fantastic! It'll be fun to paint it together. Let's sign up tomorrow at break.",
+  "items": [
+   {
+    "n": 1,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 1",
+    "minPalabras": 2,
+    "maxPalabras": 25,
+    "modelo": "I think it's a really great idea.  /  In my opinion, it's excellent news for everyone.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en el diálogo, entre 2 y 25 palabras."
+    ]
+   },
+   {
+    "n": 2,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 2 (acaba en «?»: tiene que ser una pregunta)",
+    "minPalabras": 2,
+    "maxPalabras": 25,
+    "modelo": "when are the workers going to start installing them  /  do you know when the work is going to begin",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en el diálogo, entre 2 y 25 palabras."
+    ]
+   },
+   {
+    "n": 3,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 3",
+    "minPalabras": 2,
+    "maxPalabras": 25,
+    "modelo": "My uncle put solar panels on his house last year.  /  My uncle has had solar panels at home since April.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en el diálogo, entre 2 y 25 palabras."
+    ]
+   },
+   {
+    "n": 4,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 4",
+    "minPalabras": 2,
+    "maxPalabras": 25,
+    "modelo": "his electricity bills are much lower than they were before.  /  he now pays much less money for his electricity.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en el diálogo, entre 2 y 25 palabras."
+    ]
+   },
+   {
+    "n": 5,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 5 (acaba en «?»: tiene que ser una pregunta)",
+    "minPalabras": 2,
+    "maxPalabras": 25,
+    "modelo": "can we students help with the project in any way  /  is there anything that students can do to help",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en el diálogo, entre 2 y 25 palabras."
+    ]
+   },
+   {
+    "n": 6,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 6",
+    "minPalabras": 2,
+    "maxPalabras": 25,
+    "modelo": "Count me in! I'd love to help paint it.  /  That sounds great. I'd really like to take part too.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en el diálogo, entre 2 y 25 palabras."
+    ]
+   }
+  ],
+  "examen": "pau",
+  "nombreParte": "Complete a conversation",
+  "minutos": 10,
+  "examenNumero": 32,
+  "id": "g-pau-prueba-4-x32"
+ },
+ {
+  "destreza": "prueba",
+  "parte": 5,
+  "instrucciones": "5. Choose ONLY 3 of the following situations and WRITE what you would say in each one to show that you understand the context of the situation. Write between 10 and 25 words. (1.5 points) Only the first three you answer will be marked.",
+  "elegir": 3,
+  "items": [
+   {
+    "n": 1,
+    "tipo": "redaccion",
+    "tipoTexto": "situation",
+    "enunciado": "a) Your class is discussing whether the money for solar panels should be spent on a new gym instead. Give your opinion.",
+    "minPalabras": 10,
+    "maxPalabras": 25,
+    "modelo": "In my opinion, a new gym is more urgent because ours is tiny and we have nowhere to do PE when it rains.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   },
+   {
+    "n": 2,
+    "tipo": "redaccion",
+    "tipoTexto": "situation",
+    "enunciado": "b) You promised to help your classmates prepare a poster about solar energy, but you forgot to go. Apologise.",
+    "minPalabras": 10,
+    "maxPalabras": 25,
+    "modelo": "I'm really sorry I didn't come yesterday. I completely forgot, but I can finish the poster this evening.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   },
+   {
+    "n": 3,
+    "tipo": "redaccion",
+    "tipoTexto": "situation",
+    "enunciado": "c) A teacher asks you to give a talk about the new panels to parents on Saturday. Refuse politely.",
+    "minPalabras": 10,
+    "maxPalabras": 25,
+    "modelo": "Thank you for asking me, but I'm afraid I can't do it because I have a match on Saturday.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   },
+   {
+    "n": 4,
+    "tipo": "redaccion",
+    "tipoTexto": "situation",
+    "enunciado": "d) Your neighbour wants to buy solar panels but he has only spoken to one company. Advise him.",
+    "minPalabras": 10,
+    "maxPalabras": 25,
+    "modelo": "You should ask two or three more companies for their prices before you decide which one to choose.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   },
+   {
+    "n": 5,
+    "tipo": "redaccion",
+    "tipoTexto": "situation",
+    "enunciado": "e) You are visiting a school with solar panels and you want to know more about them. Ask for information.",
+    "minPalabras": 10,
+    "maxPalabras": 25,
+    "modelo": "Excuse me, could you tell me when these panels were installed and whether the students helped to choose them?",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   }
+  ],
+  "examen": "pau",
+  "nombreParte": "Comment on a situation",
+  "minutos": 10,
+  "examenNumero": 32,
+  "id": "g-pau-prueba-5-x32"
+ },
+ {
+  "destreza": "prueba",
+  "parte": 6,
+  "instrucciones": "6. Choose ONE of the following topics and WRITE a composition of about 140-180 words. If you choose the email, DO NOT SIGN it. (3 points)",
+  "elegir": 1,
+  "items": [
+   {
+    "n": 1,
+    "tipo": "redaccion",
+    "tipoTexto": "composition",
+    "enunciado": "a) Should every school be obliged to have solar panels on its roof? Write a composition discussing the arguments for and against, and give your opinion.",
+    "minPalabras": 140,
+    "maxPalabras": 180,
+    "modelo": "Many people are worried about pollution and the price of energy. For this reason, some of them think that all schools should have solar panels.\n\nThere are clear advantages. First, sunlight is a clean source of energy, so schools would pollute much less. Second, they could save money on their bills and use it to pay for school trips or better computers. In addition, students would learn about the environment through a real example.\n\nHowever, there are also some problems. Panels are expensive, and not every school can pay for them. What is more, some buildings are very old or receive little sun because there are tall buildings around them. In those cases, the results might be disappointing.\n\nIn my opinion, solar panels are an excellent idea, but they should not be compulsory everywhere. The government ought to study each building first and give money to the schools where panels would really work. If that happened, both students and the planet would benefit.",
+    "criterios": [
+     "Presentación: párrafos claros, puntuación correcta.",
+     "Organización: estructura del tipo de texto (email; for & against; opinion essay), registro adecuado, ideas enlazadas con conectores.",
+     "Contenido: me ciño al tema, ideas suficientes y variadas, sin repeticiones.",
+     "Corrección gramatical: frases bien construidas, variedad de estructuras, sin traducir del español.",
+     "Vocabulario: rico y no copiado del texto; menos de 4 faltas de ortografía (más de 3 restan)."
+    ]
+   },
+   {
+    "n": 2,
+    "tipo": "redaccion",
+    "tipoTexto": "email",
+    "enunciado": "b) An English friend is coming to stay with you for a weekend next month. Write an email suggesting what you could do together, explaining what your friend should bring and asking about food preferences.",
+    "minPalabras": 140,
+    "maxPalabras": 180,
+    "modelo": "Hi there,\n\nI'm so happy that you are coming to stay with us next month! I have been thinking about what we could do, and I have a few ideas.\n\nOn Saturday morning, we could visit the old market in the centre, where you can try some typical sweets. After lunch, if the weather is nice, we can rent bikes and ride along the river. In the evening, some of my friends are going to play music in a small café, so we could go and listen to them. On Sunday, I'd like to take you to the mountains for an easy walk.\n\nPlease bring comfortable shoes and a warm jacket, because it can be quite cold at night. You don't need to bring a towel, as we have plenty at home.\n\nBy the way, is there any food that you don't like or can't eat? My dad wants to cook something special for you.\n\nWrite back soon!\n\nBest wishes",
+    "criterios": [
+     "Presentación: párrafos claros, puntuación correcta.",
+     "Organización: estructura del tipo de texto (email; for & against; opinion essay), registro adecuado, ideas enlazadas con conectores.",
+     "Contenido: me ciño al tema, ideas suficientes y variadas, sin repeticiones.",
+     "Corrección gramatical: frases bien construidas, variedad de estructuras, sin traducir del español.",
+     "Vocabulario: rico y no copiado del texto; menos de 4 faltas de ortografía (más de 3 restan)."
+    ]
+   }
+  ],
+  "examen": "pau",
+  "nombreParte": "Composition",
+  "minutos": 30,
+  "examenNumero": 32,
+  "id": "g-pau-prueba-6-x32"
+ }
+]

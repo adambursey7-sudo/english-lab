@@ -1,0 +1,45 @@
+REVISIÓN UNO A UNO · PAU examen 32 (nuevo, hecho con el generador de C:\dev\examenes-lab, ya con el control de variedad)
+Fecha: 5/12/2026. Resuelto entero sin ver la clave (por un revisor aparte) y comparado después.
+
+VEREDICTO: LISTO CON CAMBIOS (el diálogo y dos modelos repetían el texto; pruebas del verdadero o falso que no
+demostraban la frase entera; respuestas aceptadas que faltaban).
+
+CÓMO SE HIZO
+- Generador: nota 9,9 sobre 10, 2 llamadas a Claude. Tema «paneles solares en el tejado del colegio» (todo el
+  examen, como en todas las PAU).
+
+RESULTADO A CIEGAS
+- 10 de 10. Ninguna distinta.
+
+LO QUE HE CAMBIADO
+- Pregunta 1 (verdadero o falso): más pruebas aceptadas («expects to recover the money in about eight years»,
+  «recover the money in about eight years»); la explicación cita también lo que costó («cost 95,000 euros»), que es
+  lo que se recupera.
+- Pregunta 2: la afirmación dice «At first»; las pruebas solo demostraban las dudas. Ahora se acepta la frase entera
+  con «once they had seen the figures» (y la que empieza por «Although…») y la explicación lo usa para demostrar
+  que las dudas fueron al principio.
+- Pregunta 3: la afirmación dice «In their first year»; se añade la prueba que empieza por «The results of the
+  first twelve months…» y la explicación lo cita.
+- Preguntas 4, 5 y 6: más respuestas aceptadas, todas copiadas y de 10 palabras o menos («extra power is sent to
+  the local grid», «to the local grid», «the local grid», «dust and bird droppings reduced the amount of energy»,
+  «In spring, dust and bird droppings», «entrance hall»). El corrector pide la frase exacta.
+- Diálogo: repetía el texto. «when the classrooms are empty» era la frase del texto → «after the exams»; el equipo
+  de alumnos que revisa los datos (el de Kenneth) → el club de ciencias va a pintar un mural sobre energía limpia
+  en el patio, y el cierre del amigo y el modelo del hueco 6 van con eso («Count me in! I'd love to help paint
+  it.»). Contracciones en el modelo del hueco 1.
+- Situación a): el modelo («ahorrar para gastar en deporte») calcaba «money that should have gone on books and
+  sports»; ahora defiende el gimnasio. Situación e): el modelo preguntaba la producción y el precio, las cifras del
+  texto; ahora pregunta cuándo se pusieron y si los alumnos ayudaron a elegirlos.
+- Redacción a): «buy computers or improve the library» (eco de «books» del texto) → «pay for school trips or better
+  computers». 163 palabras.
+
+LO QUE ESTÁ BIEN
+- Texto natural y del nivel; las cuatro palabras de la pregunta 3 son únicas en su párrafo y con una sola respuesta.
+- El email (visita de un amigo) no tiene nada que ver con el texto; el modelo, 160 palabras y sin firma.
+- Situaciones b), c) y d) sin calcar el texto. Nombres inventados (Patricia Kinsella, Kenneth Amadi).
+- citas-explicaciones: 0. repaso-banco: nada. 10 de 10 explicaciones en tres partes.
+- npm test: 437 de 437. typecheck limpio.
+
+PENDIENTE
+- Nada (la PAU no tiene audios; ninguno regrabado). Falta añadir ['pau', 32] a EXIGIDOS en
+  src\banco\explica.test.ts (lo hace quien coordina la tanda).
