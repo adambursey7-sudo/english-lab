@@ -1,0 +1,50 @@
+REVISIÓN UNO A UNO · C1 examen 31 (nuevo, hecho con el generador que da un tema propio a cada parte)
+Fecha: 5/12/2026. Resuelto entero sin ver la clave (por un revisor aparte) y comparado después.
+
+VEREDICTO: LISTO CON CAMBIOS (dos lecturas sobre el mismo asunto, natación en dos lecturas, letras en serie en la
+lectura 8 y opciones del Listening copiadas del audio). Sin regrabar.
+
+CÓMO SE HIZO
+- Generador: nota 9,9 sobre 10, 9 llamadas a Claude.
+- Temas, uno por parte: cuando los expertos discuten en público, la ética de visitar comunidades aisladas (cambiado:
+  ver abajo), el explorador como héroe y como intruso, la música como medicina, la sociedad sin efectivo y los que
+  se quedan atrás, la presión sobre los niños con talento en el deporte, las mujeres olvidadas de la informática,
+  la confianza entre desconocidos, la supervivencia de las escuelas rurales pequeñas, quién decide qué cocina es
+  auténtica, el ajedrez, los ordenadores y el orgullo humano.
+
+RESULTADO A CIEGAS
+- 86 de 86 (Reading y Use of English 52, Listening 34). Ninguna distinta.
+
+LO QUE HE CAMBIADO
+- Lectura 2: el pueblo aislado al que se llega a pie («who actually invited us») y la lectura 3 (el explorador como
+  «uninvited guest») eran el mismo asunto, y la 2 casi regalaba el hueco 3 de la 3. Reescrita la lectura 2 sobre la
+  contaminación lumínica («Losing the dark»), con los mismos ocho huecos y las mismas respuestas (to, until/till,
+  more, how, that/which, for, have, as/though); el hueco 4 termina en «feels about itself» para que no quepa
+  «when». Explicaciones de los ocho huecos reescritas. No toca el sueño, que es el tema del extracto 2 del
+  Listening 1.
+- Lectura 4, transformación 6: era una final de natación, y la natación ya es el tema de la lectura 7. Ahora es un
+  examen teórico de conducir («no matter how hard he studied»), con sus respuestas y explicación.
+- Lectura 8: las respuestas iban D A E B C dos veces; cambiado el orden de las preguntas (ahora A C E B D C A D B E).
+- Listening 1, pregunta 1: la buena («struggling to get into an account») copiaba el audio; ahora «his annoyance
+  at being locked out of one of his own accounts».
+- Listening 2: las notas 3, 5 y 7 copiaban el audio («box of … outside her front door», «cameras on houses …
+  feel like suspects», «trust depends above all on»); dichas de otra forma. Regla de la explicación 7 rehecha.
+- Listening 4, opción H de la tarea 2: copiaba «one correct recipe»; ahora «Treating a single version of a dish
+  as the true one ignores its history».
+- Speaking 1: «a pastime you've taken up» repetía la escalada del Listening 1; ahora una habilidad que siempre has
+  querido aprender bien.
+
+LO QUE ESTÁ BIEN
+- Una sola respuesta defendible en las lecturas 1, 5, 6, 7 y 8; letras repartidas en las lecturas 1, 5, 6 y 7 y
+  en los Listening 1, 3 y 4. Formación de palabras con raíces reales; transformaciones de 3 a 6 palabras.
+- Listening 4: las tres opciones que sobran de cada tarea se nombran y se descartan en el audio (reseña en el
+  periódico, viaje, documental; pequeños productores, nacidos en la región, olvidar la tradición).
+- Un solo examinador (Ms Whitlock); fotos de la parte 2 (reparar cosas, mal tiempo) distintas de la parte 3
+  (ajedrez). Modelos del Writing entre 244 y 252 palabras; Writing sin repetir los temas del examen.
+- Audios: los cuatro duran más de 2 minutos (3:16, 2:50, 3:13, 2:41). Las preguntas cambiadas no se oyen en el
+  audio, así que no hay que regrabar.
+- citas-explicaciones: 0. repaso-banco: nada. 86 de 86 explicaciones en tres partes. npm test y typecheck en verde.
+
+PENDIENTE
+- Nada que oír (no se ha regrabado ningún audio). Falta añadir ['c1', 31] a EXIGIDOS en src\banco\explica.test.ts
+  (lo hace Adam).
