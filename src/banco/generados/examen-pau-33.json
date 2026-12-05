@@ -1,0 +1,496 @@
+[
+ {
+  "destreza": "prueba",
+  "parte": 1,
+  "titulo": "More than letters at the door",
+  "texto": "In the mountain village of High Penrow, the road ends at a stone bridge, and many houses can only be reached on foot. For the last eleven years, Keira Ashby has delivered the post there, walking about fourteen kilometres a day. She carries letters, parcels and bread or medicine for people who cannot easily leave home.\n\nOnly 230 people live in the village, and almost a third of them are over seventy. The bank closed six years ago, and the only bus now runs just twice a week. As a result, the daily visit of the postwoman has become more important than it used to be.\n\n\"Some people wait at the window for me,\" says Ashby, who is forty-two. \"Although I have a timetable, I can't just push a letter through the door and disappear.\" She usually spends a few minutes checking that her older neighbours are well. Last winter, she called a doctor after finding that one man's heating had broken.\n\nHer work is not easy. Between December and February, snow often blocks the upper paths, which are steep and narrow. Despite the weather, Ashby has missed only four days in the past three years. She wears boots with metal spikes and pulls the heaviest parcels on a small sledge, a flat vehicle that slides over snow.\n\nHowever, the future of the service is uncertain. The number of letters has fallen by 40 per cent in ten years, and the regional post company is considering a plan to deliver only three days a week. More than 600 people have signed a petition, a written request asking the company to change its mind.\n\nPatrick Fenn, who runs the village café, believes the plan would be a serious mistake. \"A computer can send a message, but it cannot notice that someone's curtains are still closed at midday,\" he argues. The company says it will not make a final decision until spring. \"People here are patient,\" says Ashby. \"But they do like to know that somebody is coming.\"",
+  "items": [
+   {
+    "n": 1,
+    "tipo": "verdaderoFalso",
+    "afirmacion": "a) A lot of homes in High Penrow are impossible to get to by car.",
+    "correcta": true,
+    "pruebas": [
+     "many houses can only be reached on foot",
+     "In the mountain village of High Penrow, the road ends at a stone bridge, and many houses can only be reached on foot.",
+     "the road ends at a stone bridge, and many houses can only be reached on foot"
+    ],
+    "explica": {
+     "error": {
+      "en": "Some students answer False because the text mentions a road. But the road \"ends at a stone bridge\", so it does not go to many houses.",
+      "es": "Hay quien responde False porque el texto menciona una carretera. Pero la carretera «ends at a stone bridge», así que no llega a muchas casas."
+     },
+     "regla": {
+      "en": "\"On foot\" means walking. \"Only on foot\" means you cannot use a car or another vehicle.",
+      "es": "«On foot» significa a pie. «Only on foot» quiere decir que no se puede usar coche ni otro vehículo."
+     },
+     "correcto": {
+      "en": "True: the text says that \"many houses can only be reached on foot\".",
+      "es": "Verdadero: el texto dice que «many houses can only be reached on foot»."
+     }
+    },
+    "pregunta": "1. Say whether the following sentences are TRUE or FALSE according to the text. COPY the evidence from the text. No marks will be given without the evidence. (1.5 points)",
+    "explicacion": "\"On foot\" means walking. \"Only on foot\" means you cannot use a car or another vehicle. True: the text says that \"many houses can only be reached on foot\"."
+   },
+   {
+    "n": 2,
+    "tipo": "verdaderoFalso",
+    "afirmacion": "b) People in the village can catch a bus every day of the week.",
+    "correcta": false,
+    "pruebas": [
+     "the only bus now runs just twice a week",
+     "The bank closed six years ago, and the only bus now runs just twice a week.",
+     "and the only bus now runs just twice a week"
+    ],
+    "explica": {
+     "error": {
+      "en": "You may mix up the bus with the \"daily visit\" of the postwoman. The visit is daily, but the bus is not.",
+      "es": "Es fácil confundir el autobús con la «daily visit» de la cartera. La visita es diaria, pero el autobús no."
+     },
+     "regla": {
+      "en": "\"Twice a week\" means two times every week, which is very different from every day.",
+      "es": "«Twice a week» significa dos veces por semana, muy distinto de todos los días."
+     },
+     "correcto": {
+      "en": "False: \"the only bus now runs just twice a week\".",
+      "es": "Falso: «the only bus now runs just twice a week»."
+     }
+    },
+    "explicacion": "\"Twice a week\" means two times every week, which is very different from every day. False: \"the only bus now runs just twice a week\"."
+   },
+   {
+    "n": 3,
+    "tipo": "verdaderoFalso",
+    "afirmacion": "c) Winter weather has often kept Ashby away from her job in recent years.",
+    "correcta": false,
+    "pruebas": [
+     "Despite the weather, Ashby has missed only four days in the past three years.",
+     "Between December and February, snow often blocks the upper paths, which are steep and narrow. Despite the weather, Ashby has missed only four days in the past three years."
+    ],
+    "explica": {
+     "error": {
+      "en": "It is tempting to answer True because snow \"often blocks the upper paths\". However, this does not mean that she often stays at home.",
+      "es": "Tienta responder True porque la nieve «often blocks the upper paths». Sin embargo, eso no significa que ella falte a menudo."
+     },
+     "regla": {
+      "en": "\"Despite\" introduces a problem that did not stop something from happening.",
+      "es": "«Despite» (a pesar de) presenta un problema que no impidió que algo ocurriera."
+     },
+     "correcto": {
+      "en": "False: snow blocks the paths in winter, but \"Despite the weather, Ashby has missed only four days in the past three years\".",
+      "es": "Falso: en invierno la nieve corta los caminos, pero «Despite the weather, Ashby has missed only four days in the past three years» (solo ha faltado cuatro días en tres años)."
+     }
+    },
+    "explicacion": "\"Despite\" introduces a problem that did not stop something from happening. False: snow blocks the paths in winter, but \"Despite the weather, Ashby has missed only four days in the past three years\"."
+   },
+   {
+    "n": 4,
+    "tipo": "palabra",
+    "pregunta": "2. ANSWER the questions below. COPY no more than 10 words and/or a number from the text to answer each question. (1.5 points)\na) What did Ashby do when she found that a man's heating was not working?",
+    "correctas": [
+     "called a doctor",
+     "she called a doctor",
+     "Last winter, she called a doctor"
+    ],
+    "explica": {
+     "error": {
+      "en": "Writing that she spends a few minutes with neighbours is too general. The question asks about the broken heating.",
+      "es": "Decir que pasa unos minutos con los vecinos es demasiado general. La pregunta es sobre la calefacción rota."
+     },
+     "regla": {
+      "en": "Find the key word of the question, \"heating\", and read the whole sentence around it.",
+      "es": "Busca la palabra clave de la pregunta, «heating», y lee la frase completa donde aparece."
+     },
+     "correcto": {
+      "en": "The text says \"she called a doctor after finding that one man's heating had broken\".",
+      "es": "El texto dice «she called a doctor after finding that one man's heating had broken»."
+     }
+    },
+    "maxPalabras": 10,
+    "explicacion": "Find the key word of the question, \"heating\", and read the whole sentence around it. The text says \"she called a doctor after finding that one man's heating had broken\"."
+   },
+   {
+    "n": 5,
+    "tipo": "palabra",
+    "pregunta": "b) What does Ashby use to move the heaviest parcels over the snow?",
+    "correctas": [
+     "a small sledge",
+     "small sledge",
+     "on a small sledge",
+     "pulls the heaviest parcels on a small sledge",
+     "sledge",
+     "a small sledge, a flat vehicle that slides over snow"
+    ],
+    "explica": {
+     "error": {
+      "en": "\"Boots with metal spikes\" is wrong: she wears them, but the parcels travel on something else.",
+      "es": "«Boots with metal spikes» es incorrecto: las botas las lleva puestas, pero los paquetes van en otra cosa."
+     },
+     "regla": {
+      "en": "A new word is often explained just after it: a sledge is \"a flat vehicle that slides over snow\".",
+      "es": "Una palabra nueva suele explicarse justo después: un «sledge» es «a flat vehicle that slides over snow»."
+     },
+     "correcto": {
+      "en": "She \"pulls the heaviest parcels on a small sledge\".",
+      "es": "Ella «pulls the heaviest parcels on a small sledge» (un pequeño trineo)."
+     }
+    },
+    "maxPalabras": 10,
+    "explicacion": "A new word is often explained just after it: a sledge is \"a flat vehicle that slides over snow\". She \"pulls the heaviest parcels on a small sledge\"."
+   },
+   {
+    "n": 6,
+    "tipo": "palabra",
+    "pregunta": "c) What change is the regional post company thinking about?",
+    "correctas": [
+     "to deliver only three days a week",
+     "deliver only three days a week",
+     "delivering only three days a week",
+     "a plan to deliver only three days a week",
+     "considering a plan to deliver only three days a week"
+    ],
+    "explica": {
+     "error": {
+      "en": "\"The number of letters has fallen\" is not the answer. It is a change that has already happened, not the company's plan.",
+      "es": "«The number of letters has fallen» no es la respuesta. Es un cambio que ya ha ocurrido, no el plan de la empresa."
+     },
+     "regla": {
+      "en": "\"Is considering a plan\" means the same as \"is thinking about\" doing something.",
+      "es": "«Is considering a plan» equivale a «is thinking about» hacer algo."
+     },
+     "correcto": {
+      "en": "The company is considering \"a plan to deliver only three days a week\".",
+      "es": "La empresa estudia «a plan to deliver only three days a week»."
+     }
+    },
+    "maxPalabras": 10,
+    "explicacion": "\"Is considering a plan\" means the same as \"is thinking about\" doing something. The company is considering \"a plan to deliver only three days a week\"."
+   },
+   {
+    "n": 7,
+    "tipo": "palabra",
+    "pregunta": "3. FIND a word or expression in the text that means… (1 point)\nd) things wrapped in paper or put in boxes so that they can be sent to someone (paragraph 1)",
+    "correctas": [
+     "parcels"
+    ],
+    "explica": {
+     "error": {
+      "en": "\"Letters\" is the tempting answer, but letters are written messages, not wrapped things or boxes.",
+      "es": "«Letters» es la respuesta tentadora, pero son cartas, no objetos envueltos ni cajas."
+     },
+     "regla": {
+      "en": "The definition is plural and talks about wrapping and boxes, so look for a plural noun about post.",
+      "es": "La definición está en plural y habla de envolver y de cajas: busca un sustantivo plural relacionado con el correo."
+     },
+     "correcto": {
+      "en": "\"Parcels\": she carries \"letters, parcels and bread or medicine\".",
+      "es": "«Parcels» (paquetes): ella lleva «letters, parcels and bread or medicine»."
+     }
+    },
+    "explicacion": "The definition is plural and talks about wrapping and boxes, so look for a plural noun about post. \"Parcels\": she carries \"letters, parcels and bread or medicine\"."
+   },
+   {
+    "n": 8,
+    "tipo": "palabra",
+    "pregunta": "e) a plan that shows the times when things should be done (paragraph 3)",
+    "correctas": [
+     "timetable",
+     "a timetable"
+    ],
+    "explica": {
+     "error": {
+      "en": "\"Window\" or \"winter\" do not fit: neither of them is a plan with times.",
+      "es": "«Window» o «winter» no encajan: ninguna es un plan con horas."
+     },
+     "regla": {
+      "en": "\"Timetable\" joins \"time\" and \"table\": a list of times for classes, trains or work.",
+      "es": "«Timetable» une «time» y «table»: una lista de horas para clases, trenes o trabajo."
+     },
+     "correcto": {
+      "en": "\"Timetable\": Ashby says \"Although I have a timetable\".",
+      "es": "«Timetable» (horario): Ashby dice «Although I have a timetable»."
+     }
+    },
+    "explicacion": "\"Timetable\" joins \"time\" and \"table\": a list of times for classes, trains or work. \"Timetable\": Ashby says \"Although I have a timetable\"."
+   },
+   {
+    "n": 9,
+    "tipo": "palabra",
+    "pregunta": "f) going up or down very sharply, and so hard to climb (paragraph 4)",
+    "correctas": [
+     "steep"
+    ],
+    "explica": {
+     "error": {
+      "en": "\"Narrow\" is next to the right word, but it means not wide.",
+      "es": "«Narrow» está al lado de la palabra correcta, pero significa estrecho."
+     },
+     "regla": {
+      "en": "\"Steep\" describes a hill, path or stairs that go up or down very quickly.",
+      "es": "«Steep» describe una cuesta, un camino o unas escaleras con mucha pendiente."
+     },
+     "correcto": {
+      "en": "\"Steep\": the upper paths \"are steep and narrow\".",
+      "es": "«Steep» (empinado): los caminos altos «are steep and narrow»."
+     }
+    },
+    "explicacion": "\"Steep\" describes a hill, path or stairs that go up or down very quickly. \"Steep\": the upper paths \"are steep and narrow\"."
+   },
+   {
+    "n": 10,
+    "tipo": "palabra",
+    "pregunta": "g) not yet known or decided (paragraph 5)",
+    "correctas": [
+     "uncertain"
+    ],
+    "explica": {
+     "error": {
+      "en": "\"Regional\" is another adjective here, but it means belonging to an area.",
+      "es": "«Regional» es otro adjetivo del párrafo, pero significa de una zona."
+     },
+     "regla": {
+      "en": "The prefix \"un-\" means not: \"uncertain\" is not certain.",
+      "es": "El prefijo «un-» indica negación: «uncertain» es no seguro."
+     },
+     "correcto": {
+      "en": "\"Uncertain\": \"the future of the service is uncertain\".",
+      "es": "«Uncertain» (incierto): «the future of the service is uncertain»."
+     }
+    },
+    "explicacion": "The prefix \"un-\" means not: \"uncertain\" is not certain. \"Uncertain\": \"the future of the service is uncertain\"."
+   }
+  ],
+  "examen": "pau",
+  "nombreParte": "Comprensión del texto",
+  "minutos": 25,
+  "examenNumero": 33,
+  "id": "g-pau-prueba-1-x33",
+  "instrucciones": "Read the text and answer questions 1, 2 and 3. In question 1, copy the exact words from the text as evidence; in question 2, copy no more than 10 words; in question 3, find the word in the text that matches each definition."
+ },
+ {
+  "destreza": "prueba",
+  "parte": 4,
+  "titulo": "Talking about the village postwoman",
+  "instrucciones": "4. READ this conversation and COMPLETE your part. Write the numbers (1-6) and complete each sentence on your exam paper. (1.5 points) If a gap ends with a question mark, you must write a question.",
+  "texto": "Your friend: Did you read that article about the postwoman in the mountain village?\nYou: Yes, I did. {{1}}?\nYour friend: What impressed me most was that she checks if the old people are all right.\nYou: I liked that too. And {{2}}?\nYour friend: No, I don't think so. Walking so far every day would be too hard for me.\nYou: But {{3}}?\nYour friend: Because people send far fewer letters than before, and the company wants to save money.\nYou: Well, I think {{4}}.\nYour friend: That's true. Seeing someone at your door is much better than getting a phone call, especially if you live alone.\nYou: {{5}}?\nYour friend: Yes, there is something. Our class could make a short video about her work and share it online.\nYou: Good idea. {{6}}\nYour friend: Great, thanks! I'll wait for your message tonight, and then we can plan the video together.",
+  "items": [
+   {
+    "n": 1,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 1 (acaba en «?»: tiene que ser una pregunta)",
+    "minPalabras": 2,
+    "maxPalabras": 25,
+    "modelo": "What was the thing that impressed you most  /  Which part of the story did you like best",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en el diálogo, entre 2 y 25 palabras."
+    ]
+   },
+   {
+    "n": 2,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 2 (acaba en «?»: tiene que ser una pregunta)",
+    "minPalabras": 2,
+    "maxPalabras": 25,
+    "modelo": "would you like to have a job like hers  /  do you think you could do her job",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en el diálogo, entre 2 y 25 palabras."
+    ]
+   },
+   {
+    "n": 3,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 3 (acaba en «?»: tiene que ser una pregunta)",
+    "minPalabras": 2,
+    "maxPalabras": 25,
+    "modelo": "why does the company want to deliver less often  /  why do they want to change such a useful service",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en el diálogo, entre 2 y 25 palabras."
+    ]
+   },
+   {
+    "n": 4,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 4",
+    "minPalabras": 2,
+    "maxPalabras": 25,
+    "modelo": "her visits are very important for people who live alone  /  a phone call can never be as good as a real visit",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en el diálogo, entre 2 y 25 palabras."
+    ]
+   },
+   {
+    "n": 5,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 5 (acaba en «?»: tiene que ser una pregunta)",
+    "minPalabras": 2,
+    "maxPalabras": 25,
+    "modelo": "Is there anything we can do to help the village  /  Do you know if we can do something to help",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en el diálogo, entre 2 y 25 palabras."
+    ]
+   },
+   {
+    "n": 6,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 6",
+    "minPalabras": 2,
+    "maxPalabras": 25,
+    "modelo": "I'll ask my brother if we can borrow his camera and text you tonight.  /  I'll write some questions for her tonight and send them to you.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en el diálogo, entre 2 y 25 palabras."
+    ]
+   }
+  ],
+  "examen": "pau",
+  "nombreParte": "Complete a conversation",
+  "minutos": 10,
+  "examenNumero": 33,
+  "id": "g-pau-prueba-4-x33"
+ },
+ {
+  "destreza": "prueba",
+  "parte": 5,
+  "instrucciones": "5. Choose ONLY 3 of the following situations and WRITE what you would say in each one to show that you understand the context of the situation. Write between 10 and 25 words. (1.5 points) Only the first three you answer will be marked.",
+  "elegir": 3,
+  "items": [
+   {
+    "n": 1,
+    "tipo": "redaccion",
+    "tipoTexto": "situation",
+    "enunciado": "a) Your class is discussing whether small mountain villages should still get post every day. Give your opinion.",
+    "minPalabras": 10,
+    "maxPalabras": 25,
+    "modelo": "In my opinion, they should get post every day because many older people there depend on that service.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   },
+   {
+    "n": 2,
+    "tipo": "redaccion",
+    "tipoTexto": "situation",
+    "enunciado": "b) You forgot to give your neighbour a parcel that the postwoman left at your house last week. Apologise.",
+    "minPalabras": 10,
+    "maxPalabras": 25,
+    "modelo": "I'm really sorry, I completely forgot about your parcel. I should have brought it to you last week.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   },
+   {
+    "n": 3,
+    "tipo": "redaccion",
+    "tipoTexto": "situation",
+    "enunciado": "c) A friend asks you to go on a long walk up a snowy mountain path this afternoon. Refuse politely.",
+    "minPalabras": 10,
+    "maxPalabras": 25,
+    "modelo": "Thanks for asking me, but I'd rather not go today. I don't have the right boots for snow.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   },
+   {
+    "n": 4,
+    "tipo": "redaccion",
+    "tipoTexto": "situation",
+    "enunciado": "d) Your youth group wants to help old people who live far from the village shop. Suggest something.",
+    "minPalabras": 10,
+    "maxPalabras": 25,
+    "modelo": "Why don't we take turns to do their shopping on Saturdays? We could also stay and chat with them.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   },
+   {
+    "n": 5,
+    "tipo": "redaccion",
+    "tipoTexto": "situation",
+    "enunciado": "e) You are at a village post office and want to send a heavy box abroad. Ask for information.",
+    "minPalabras": 10,
+    "maxPalabras": 25,
+    "modelo": "Excuse me, could you tell me how much it costs to send this box abroad and how long it takes?",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   }
+  ],
+  "examen": "pau",
+  "nombreParte": "Comment on a situation",
+  "minutos": 10,
+  "examenNumero": 33,
+  "id": "g-pau-prueba-5-x33"
+ },
+ {
+  "destreza": "prueba",
+  "parte": 6,
+  "instrucciones": "6. Choose ONE of the following topics and WRITE a composition of about 140-180 words. If you choose the email, DO NOT SIGN it. (3 points)",
+  "elegir": 1,
+  "items": [
+   {
+    "n": 1,
+    "tipo": "redaccion",
+    "tipoTexto": "composition",
+    "enunciado": "a) Some people say that local post workers are no longer necessary because we can do almost everything on the internet. Do you agree? Write a composition giving your opinion.",
+    "minPalabras": 140,
+    "maxPalabras": 180,
+    "modelo": "Nowadays we can send messages, pay bills and buy almost anything with a phone. For this reason, some people believe that local post workers are not needed any more. I completely disagree with this idea.\n\nFirstly, not everybody uses the internet. Many elderly people find it difficult, and in some country areas the connection is very slow. These people still need someone who can bring them official letters, bank cards or new passports.\n\nSecondly, people buy more things online than before, and those things have to arrive at their homes. A worker who knows every street can do this job better than a stranger.\n\nFinally, real letters and cards still matter to many of us. A birthday card in the post feels much more personal than a quick message on a screen, and it is something you can keep for years.\n\nIn conclusion, technology is very useful, but it cannot do everything. In my view, we should protect this service, especially in small places where people have few other choices.",
+    "criterios": [
+     "Presentación: párrafos claros, puntuación correcta.",
+     "Organización: estructura del tipo de texto (email; for & against; opinion essay), registro adecuado, ideas enlazadas con conectores.",
+     "Contenido: me ciño al tema, ideas suficientes y variadas, sin repeticiones.",
+     "Corrección gramatical: frases bien construidas, variedad de estructuras, sin traducir del español.",
+     "Vocabulario: rico y no copiado del texto; menos de 4 faltas de ortografía (más de 3 restan)."
+    ]
+   },
+   {
+    "n": 2,
+    "tipo": "redaccion",
+    "tipoTexto": "email",
+    "enunciado": "b) You have recently joined a cooking course for young people. Write an email to a friend: describe the course, say what you have learnt and invite your friend to join you.",
+    "minPalabras": 140,
+    "maxPalabras": 180,
+    "modelo": "Hi there,\n\nHow are you? I hope your exams went well. I'm writing because I've got some news: I joined a cooking course for young people last month!\n\nThe classes are on Friday evenings at the sports centre near my house. There are only ten of us, so the teacher has enough time to help everybody. She is very funny and never gets angry when we burn something.\n\nSo far, I've learnt how to make fresh pasta, two kinds of soup and a delicious lemon cake. Before the course, I could hardly fry an egg, but now I cook dinner for my family every Sunday. They seem quite surprised!\n\nWhy don't you come with me? There are still a few free places, and the first lesson is free, so you can try it before you decide. If you enjoy it, we could practise together at weekends. We could also have a pizza after class.\n\nWrite back soon and tell me what you think.\n\nBest wishes",
+    "criterios": [
+     "Presentación: párrafos claros, puntuación correcta.",
+     "Organización: estructura del tipo de texto (email; for & against; opinion essay), registro adecuado, ideas enlazadas con conectores.",
+     "Contenido: me ciño al tema, ideas suficientes y variadas, sin repeticiones.",
+     "Corrección gramatical: frases bien construidas, variedad de estructuras, sin traducir del español.",
+     "Vocabulario: rico y no copiado del texto; menos de 4 faltas de ortografía (más de 3 restan)."
+    ]
+   }
+  ],
+  "examen": "pau",
+  "nombreParte": "Composition",
+  "minutos": 30,
+  "examenNumero": 33,
+  "id": "g-pau-prueba-6-x33"
+ }
+]

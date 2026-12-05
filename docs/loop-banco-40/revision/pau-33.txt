@@ -1,0 +1,45 @@
+REVISIÓN UNO A UNO · PAU examen 33 (nuevo, hecho con el generador de C:\dev\examenes-lab, ya con el control de variedad)
+Fecha: 5/12/2026. Resuelto entero sin ver la clave (por un revisor aparte) y comparado después.
+
+VEREDICTO: LISTO CON CAMBIOS (pruebas del verdadero o falso que no demostraban la frase entera; el diálogo y el
+modelo de la redacción repetían el texto; dos expresiones poco naturales en el texto).
+
+CÓMO SE HIZO
+- Generador: nota 10 sobre 10, 2 llamadas a Claude. Tema «una cartera en un pueblo de montaña» (todo el examen,
+  como en todas las PAU).
+
+RESULTADO A CIEGAS
+- 10 de 10. Ninguna distinta.
+
+LO QUE HE CAMBIADO
+- Texto: «The bank closed six years ago, whereas the only bus…» → «…, and the only bus…» (no hay contraste, el
+  «whereas» sonaba raro); «boots with metal points» → «boots with metal spikes» (lo natural). Pruebas y
+  explicación de la pregunta 5 al día.
+- Pregunta 1 (verdadero o falso): la afirmación dice «A lot of homes»; la prueba principal era «can only be
+  reached on foot», sin «many houses». Ahora la principal es «many houses can only be reached on foot» y se acepta
+  también «the road ends at a stone bridge, and many houses…». Quitada la prueba incompleta.
+- Pregunta 3: la afirmación habla del tiempo de invierno; la prueba corta («Ashby has missed only four days…») no
+  lo nombraba. Ahora la prueba tiene que llevar «Despite the weather, …» (o las dos frases con «snow often
+  blocks the upper paths»); quitada la corta. La explicación dice también que la nieve corta los caminos.
+- Pregunta 2: pruebas con la frase nueva (sin «whereas»).
+- Preguntas 5 y 6: más respuestas aceptadas, copiadas y de 10 palabras o menos («sledge», «a small sledge, a flat
+  vehicle that slides over snow», «considering a plan to deliver only three days a week»).
+- Diálogo: la petición en internet era la del texto (los 600 que firman); ahora la clase quiere grabar un vídeo
+  corto sobre su trabajo, y el cierre del amigo y el modelo del hueco 6 van con eso. «Because…, so the company…»
+  (dos conectores) → «Because…, and the company…».
+- Redacción a): el modelo calcaba el texto (medicinas a domicilio; el cartero que hace compañía y pide ayuda si
+  algo va mal = la cartera que llamó al médico). Ahora habla de documentos oficiales y del valor de las cartas y
+  tarjetas de verdad. 170 palabras.
+
+LO QUE ESTÁ BIEN
+- Texto natural y del nivel; las cuatro palabras de la pregunta 3 son únicas en su párrafo y con una sola
+  respuesta (parcels, timetable, steep, uncertain).
+- El email (curso de cocina) no tiene nada que ver con el texto; el modelo, 165 palabras y sin firma.
+- Las cinco situaciones no calcan el texto (la a) da una opinión con palabras propias; la e) pregunta por enviar
+  una caja al extranjero). Nombres inventados (Keira Ashby, Patrick Fenn).
+- citas-explicaciones: 0. repaso-banco: nada. 10 de 10 explicaciones en tres partes.
+- npm test: 440 de 440. typecheck limpio.
+
+PENDIENTE
+- Nada (la PAU no tiene audios; ninguno regrabado). Falta añadir ['pau', 33] a EXIGIDOS en
+  src\banco\explica.test.ts (lo hace quien coordina la tanda).
