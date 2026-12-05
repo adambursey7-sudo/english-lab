@@ -1,0 +1,498 @@
+[
+ {
+  "destreza": "prueba",
+  "parte": 1,
+  "titulo": "A stage of their own",
+  "texto": "Every Friday evening, an old fish market in the coastal town of Pennford fills with noise. Around forty teenagers meet there to rehearse, which means practising a play before the public sees it. The group, called the Back Door Players, began four years ago with only seven members and no money at all.\n\nIts founder, Freya Ashby, is a former nurse who had never directed a play before. \"I simply noticed that young people here had nowhere to go in winter,\" she explains. Although she expected the idea to last a few months, the waiting list now contains more than twenty names.\n\nMembers do much more than act. Some of them design costumes, while others control the lights or sell tickets. Last spring, the group built most of its scenery, the painted background on the stage, from wood and cardboard that local shops had thrown away. As a result, their latest show cost less than 300 euros, and all 180 seats were sold for each of its three nights.\n\nKeziah Pemberton, aged seventeen, joined because a friend persuaded her. At first, she refused to say a single line and spent her time painting. \"I was terribly shy, and I thought everyone would laugh at me,\" she remembers. Last month, however, she played the main character, and she says that speaking in class no longer frightens her.\n\nDespite its success, the group faces a serious problem. The town council, which owns the building, plans to repair the roof next year, and the work could take eight months. Whereas some parents want to cancel the summer show, the teenagers have suggested performing outdoors in the park.\n\nAshby is hopeful. She believes that the members will find an answer, as long as adults are willing to listen to them. \"They are far more capable than people imagine,\" she says. A final decision is expected in March.",
+  "items": [
+   {
+    "n": 1,
+    "tipo": "verdaderoFalso",
+    "afirmacion": "a) The woman who started the group had no earlier experience as a theatre director.",
+    "correcta": true,
+    "pruebas": [
+     "had never directed a play before",
+     "Its founder, Freya Ashby, is a former nurse who had never directed a play before.",
+     "a former nurse who had never directed a play before"
+    ],
+    "explica": {
+     "error": {
+      "en": "Some students answer False because Freya leads the group now. The question is about her experience before it started.",
+      "es": "Hay quien responde False porque Freya dirige el grupo ahora. La pregunta es sobre su experiencia antes de empezar."
+     },
+     "regla": {
+      "en": "\"Had never + past participle\" means that something had not happened before that moment.",
+      "es": "«Had never + participio» indica que algo no había ocurrido nunca antes de ese momento."
+     },
+     "correcto": {
+      "en": "True: she \"had never directed a play before\".",
+      "es": "Verdadero: «had never directed a play before», es decir, nunca había dirigido una obra."
+     }
+    },
+    "pregunta": "1. Say whether the following sentences are TRUE or FALSE according to the text. COPY the evidence from the text. No marks will be given without the evidence. (1.5 points)",
+    "explicacion": "\"Had never + past participle\" means that something had not happened before that moment. True: she \"had never directed a play before\"."
+   },
+   {
+    "n": 2,
+    "tipo": "verdaderoFalso",
+    "afirmacion": "b) The group paid a lot of money for new materials to make the background for its stage.",
+    "correcta": false,
+    "pruebas": [
+     "wood and cardboard that local shops had thrown away",
+     "Last spring, the group built most of its scenery, the painted background on the stage, from wood and cardboard that local shops had thrown away.",
+     "from wood and cardboard that local shops had thrown away"
+    ],
+    "explica": {
+     "error": {
+      "en": "You may answer True because the group built its own scenery. But building something does not mean buying new materials.",
+      "es": "Puedes responder True porque el grupo construyó su propio decorado. Pero construir algo no implica comprar materiales nuevos."
+     },
+     "regla": {
+      "en": "A FALSE sentence can have two wrong ideas. Here neither is true: the materials were not new, and they did not cost a lot.",
+      "es": "Una frase falsa puede tener dos ideas equivocadas. Aquí no se cumple ninguna: el material no era nuevo y no costó mucho."
+     },
+     "correcto": {
+      "en": "False: most of the scenery came from “wood and cardboard that local shops had thrown away”, and the whole show “cost less than 300 euros”.",
+      "es": "Falso: casi todo el decorado salió de «wood and cardboard that local shops had thrown away» (material que las tiendas habían tirado), y la obra entera «cost less than 300 euros»."
+     }
+    },
+    "explicacion": "A FALSE sentence can have two wrong ideas. Here neither is true: the materials were not new, and they did not cost a lot. False: most of the scenery came from “wood and cardboard that local shops had thrown away”, and the whole show “cost less than 300 euros”."
+   },
+   {
+    "n": 3,
+    "tipo": "verdaderoFalso",
+    "afirmacion": "c) Keziah was keen to speak on stage as soon as she became a member.",
+    "correcta": false,
+    "pruebas": [
+     "she refused to say a single line",
+     "At first, she refused to say a single line and spent her time painting.",
+     "At first, she refused to say a single line",
+     "refused to say a single line"
+    ],
+    "explica": {
+     "error": {
+      "en": "It is easy to answer True because she later played the main character. That happened last month, not at the start.",
+      "es": "Es fácil responder True porque después hizo el papel principal. Eso fue el mes pasado, no al principio."
+     },
+     "regla": {
+      "en": "Check the time words: \"at first\" and \"last month, however\" show a change.",
+      "es": "Fíjate en las expresiones de tiempo: «at first» y «last month, however» marcan un cambio."
+     },
+     "correcto": {
+      "en": "False: at first \"she refused to say a single line\".",
+      "es": "Falso: al principio «she refused to say a single line», se negaba a decir una sola frase."
+     }
+    },
+    "explicacion": "Check the time words: \"at first\" and \"last month, however\" show a change. False: at first \"she refused to say a single line\"."
+   },
+   {
+    "n": 4,
+    "tipo": "palabra",
+    "pregunta": "2. ANSWER the questions below. COPY no more than 10 words and/or a number from the text to answer each question. (1.5 points)\na) Why did Freya Ashby decide to start the group?",
+    "correctas": [
+     "nowhere to go in winter",
+     "had nowhere to go in winter",
+     "young people here had nowhere to go in winter",
+     "because young people here had nowhere to go in winter",
+     "young people here had nowhere to go"
+    ],
+    "explica": {
+     "error": {
+      "en": "Some students write about the waiting list. That shows the success of the group, not the reason for starting it.",
+      "es": "Hay quien habla de la lista de espera. Eso muestra el éxito del grupo, no el motivo para crearlo."
+     },
+     "regla": {
+      "en": "For a \"why\" question, look for what the person saw or felt before acting.",
+      "es": "En una pregunta con «why», busca lo que la persona vio o sintió antes de actuar."
+     },
+     "correcto": {
+      "en": "She noticed that young people there \"had nowhere to go in winter\".",
+      "es": "Se dio cuenta de que los jóvenes de allí «had nowhere to go in winter», no tenían adónde ir en invierno."
+     }
+    },
+    "maxPalabras": 10,
+    "explicacion": "For a \"why\" question, look for what the person saw or felt before acting. She noticed that young people there \"had nowhere to go in winter\"."
+   },
+   {
+    "n": 5,
+    "tipo": "palabra",
+    "pregunta": "b) What did Keziah do with her time when she first joined?",
+    "correctas": [
+     "painting",
+     "painted",
+     "spent her time painting",
+     "her time painting",
+     "she spent her time painting"
+    ],
+    "explica": {
+     "error": {
+      "en": "\"Played the main character\" is tempting, but Keziah did that last month, much later.",
+      "es": "«Played the main character» resulta tentador, pero eso lo hizo el mes pasado, mucho después."
+     },
+     "regla": {
+      "en": "\"Spend time + -ing\" tells you the activity someone was doing.",
+      "es": "«Spend time + -ing» indica a qué actividad dedicaba alguien su tiempo."
+     },
+     "correcto": {
+      "en": "At first, Keziah \"spent her time painting\".",
+      "es": "Al principio, Keziah «spent her time painting», se dedicaba a pintar."
+     }
+    },
+    "maxPalabras": 10,
+    "explicacion": "\"Spend time + -ing\" tells you the activity someone was doing. At first, Keziah \"spent her time painting\"."
+   },
+   {
+    "n": 6,
+    "tipo": "palabra",
+    "pregunta": "c) What have the teenagers suggested doing about the summer show?",
+    "correctas": [
+     "performing outdoors",
+     "performing outdoors in the park",
+     "suggested performing outdoors in the park",
+     "the teenagers have suggested performing outdoors in the park",
+     "have suggested performing outdoors in the park"
+    ],
+    "explica": {
+     "error": {
+      "en": "Do not answer \"cancel the summer show\": that is what some parents want, not the teenagers.",
+      "es": "No respondas «cancel the summer show»: eso es lo que quieren algunos padres, no los adolescentes."
+     },
+     "regla": {
+      "en": "\"Whereas\" compares two different opinions, so check who holds each one. \"Suggest\" is followed by -ing.",
+      "es": "«Whereas» contrapone dos opiniones, así que mira de quién es cada una. «Suggest» va seguido de -ing."
+     },
+     "correcto": {
+      "en": "The teenagers \"have suggested performing outdoors in the park\".",
+      "es": "Los adolescentes «have suggested performing outdoors in the park», han propuesto actuar al aire libre en el parque."
+     }
+    },
+    "maxPalabras": 10,
+    "explicacion": "\"Whereas\" compares two different opinions, so check who holds each one. \"Suggest\" is followed by -ing. The teenagers \"have suggested performing outdoors in the park\"."
+   },
+   {
+    "n": 7,
+    "tipo": "palabra",
+    "pregunta": "3. FIND a word or expression in the text that means… (1 point)\nd) next to the sea (paragraph 1)",
+    "correctas": [
+     "coastal"
+    ],
+    "explica": {
+     "error": {
+      "en": "\"Market\" is a place in the same sentence, but it does not describe where the town is.",
+      "es": "«Market» es un lugar de la misma frase, pero no describe dónde está el pueblo."
+     },
+     "regla": {
+      "en": "The noun \"coast\" means land beside the sea; the ending \"-al\" makes it an adjective.",
+      "es": "El sustantivo «coast» significa costa; la terminación «-al» lo convierte en adjetivo."
+     },
+     "correcto": {
+      "en": "The word is \"coastal\", as in \"the coastal town of Pennford\".",
+      "es": "La palabra es «coastal», como en «the coastal town of Pennford», el pueblo costero."
+     }
+    },
+    "explicacion": "The noun \"coast\" means land beside the sea; the ending \"-al\" makes it an adjective. The word is \"coastal\", as in \"the coastal town of Pennford\"."
+   },
+   {
+    "n": 8,
+    "tipo": "palabra",
+    "pregunta": "e) a person who starts an organisation (paragraph 2)",
+    "correctas": [
+     "founder"
+    ],
+    "explica": {
+     "error": {
+      "en": "\"Nurse\" also describes Freya, but it is her old job, not a person who starts something.",
+      "es": "«Nurse» también describe a Freya, pero es su antiguo trabajo, no quien crea algo."
+     },
+     "regla": {
+      "en": "The verb \"found\" can mean to start an organisation; \"-er\" names the person who does it.",
+      "es": "El verbo «found» puede significar fundar; «-er» nombra a la persona que lo hace."
+     },
+     "correcto": {
+      "en": "The word is \"founder\": \"Its founder, Freya Ashby\".",
+      "es": "La palabra es «founder» (fundadora): «Its founder, Freya Ashby»."
+     }
+    },
+    "explicacion": "The verb \"found\" can mean to start an organisation; \"-er\" names the person who does it. The word is \"founder\": \"Its founder, Freya Ashby\"."
+   },
+   {
+    "n": 9,
+    "tipo": "palabra",
+    "pregunta": "f) made someone agree to do something by giving them reasons (paragraph 4)",
+    "correctas": [
+     "persuaded"
+    ],
+    "explica": {
+     "error": {
+      "en": "\"Refused\" is in the same paragraph, but it means said no to doing something.",
+      "es": "«Refused» está en el mismo párrafo, pero significa que se negó a hacer algo."
+     },
+     "regla": {
+      "en": "\"Persuade someone\" means to get them to agree. The definition is in the past, so the word is too.",
+      "es": "«Persuade someone» es convencer a alguien. La definición está en pasado, así que la palabra también."
+     },
+     "correcto": {
+      "en": "The word is \"persuaded\": Keziah joined \"because a friend persuaded her\".",
+      "es": "La palabra es «persuaded» (convenció): «because a friend persuaded her»."
+     }
+    },
+    "explicacion": "\"Persuade someone\" means to get them to agree. The definition is in the past, so the word is too. The word is \"persuaded\": Keziah joined \"because a friend persuaded her\"."
+   },
+   {
+    "n": 10,
+    "tipo": "palabra",
+    "pregunta": "g) having the ability to do things well (paragraph 6)",
+    "correctas": [
+     "capable"
+    ],
+    "explica": {
+     "error": {
+      "en": "\"Hopeful\" is also an adjective here, but it means expecting good things.",
+      "es": "«Hopeful» también es un adjetivo de este párrafo, pero significa optimista o esperanzado."
+     },
+     "regla": {
+      "en": "Look for an adjective that describes what people can do. \"Capable\" is close to \"able\".",
+      "es": "Busca un adjetivo que describa lo que alguien puede hacer. «Capable» se parece a «able»."
+     },
+     "correcto": {
+      "en": "The word is \"capable\": \"They are far more capable than people imagine\".",
+      "es": "La palabra es «capable» (capaces): «They are far more capable than people imagine»."
+     }
+    },
+    "explicacion": "Look for an adjective that describes what people can do. \"Capable\" is close to \"able\". The word is \"capable\": \"They are far more capable than people imagine\"."
+   }
+  ],
+  "examen": "pau",
+  "nombreParte": "Comprensión del texto",
+  "minutos": 25,
+  "examenNumero": 31,
+  "id": "g-pau-prueba-1-x31",
+  "instrucciones": "Read the text and answer questions 1, 2 and 3. In question 1, copy the exact words from the text as evidence; in question 2, copy no more than 10 words; in question 3, find the word in the text that matches each definition."
+ },
+ {
+  "destreza": "prueba",
+  "parte": 4,
+  "titulo": "Talking about a new theatre group",
+  "texto": "Your friend: You look really happy today. Has something good happened?\nYou: Yes! {{1}}\nYour friend: A youth theatre group? I didn't know you were interested in acting. When do you meet?\nYou: {{2}}\nYour friend: Every Saturday morning from ten to one? That's quite a long session.\nYou: It is, but it's fun. And {{3}}?\nYour friend: Me? No, I've never acted on a stage. I think I'd be too nervous.\nYou: I was nervous at the beginning too, but {{4}}\nYour friend: So those breathing and voice exercises before every rehearsal really work? Maybe I should try them.\nYou: We're preparing a comedy for June. {{5}}?\nYour friend: Of course I'd like to come and see it! Is there any way I can help before then?\nYou: {{6}}\nYour friend: Design the posters for the show? Sure, I can do that. I love drawing.",
+  "items": [
+   {
+    "n": 1,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 1",
+    "modelo": "I've just joined a youth theatre group.  /  I've become a member of a youth theatre group.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en el diálogo, entre 2 y 25 palabras."
+    ],
+    "minPalabras": 2,
+    "maxPalabras": 25
+   },
+   {
+    "n": 2,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 2",
+    "modelo": "We meet every Saturday morning from ten to one.  /  We get together on Saturday mornings from ten until one.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en el diálogo, entre 2 y 25 palabras."
+    ],
+    "minPalabras": 2,
+    "maxPalabras": 25
+   },
+   {
+    "n": 3,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 3 (acaba en «?»: tiene que ser una pregunta)",
+    "modelo": "have you ever acted on a stage  /  have you ever taken part in a play",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en el diálogo, entre 2 y 25 palabras."
+    ],
+    "minPalabras": 2,
+    "maxPalabras": 25
+   },
+   {
+    "n": 4,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 4",
+    "modelo": "we do some breathing and voice exercises before every rehearsal, and they really help.  /  the breathing and voice exercises we do before rehearsals calm me down.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en el diálogo, entre 2 y 25 palabras."
+    ],
+    "minPalabras": 2,
+    "maxPalabras": 25
+   },
+   {
+    "n": 5,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 5 (acaba en «?»: tiene que ser una pregunta)",
+    "modelo": "Would you like to come and see it  /  Do you want to come and watch our show",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en el diálogo, entre 2 y 25 palabras."
+    ],
+    "minPalabras": 2,
+    "maxPalabras": 25
+   },
+   {
+    "n": 6,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 6",
+    "modelo": "You could design the posters for the show.  /  Why don't you help us with the posters for the show?",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en el diálogo, entre 2 y 25 palabras."
+    ],
+    "minPalabras": 2,
+    "maxPalabras": 25
+   }
+  ],
+  "examen": "pau",
+  "nombreParte": "Complete a conversation",
+  "minutos": 10,
+  "examenNumero": 31,
+  "id": "g-pau-prueba-4-x31",
+  "instrucciones": "4. READ this conversation and COMPLETE your part. Write the numbers (1-6) and complete each sentence on your exam paper. (1.5 points) If a gap ends with a question mark, you must write a question."
+ },
+ {
+  "destreza": "prueba",
+  "parte": 5,
+  "elegir": 3,
+  "items": [
+   {
+    "n": 1,
+    "tipo": "redaccion",
+    "tipoTexto": "situation",
+    "enunciado": "a) Your friend wants to join a theatre group but he is afraid of speaking in public. Advise him.",
+    "modelo": "Don't worry, everyone feels nervous at first. Start with a small part and practise your lines at home with your family.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ],
+    "minPalabras": 10,
+    "maxPalabras": 25
+   },
+   {
+    "n": 2,
+    "tipo": "redaccion",
+    "tipoTexto": "situation",
+    "enunciado": "b) You arrive forty minutes late for a rehearsal. The other actors have been waiting for you. Apologise.",
+    "modelo": "I'm really sorry for being so late. My bus broke down, and it won't happen again.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ],
+    "minPalabras": 10,
+    "maxPalabras": 25
+   },
+   {
+    "n": 3,
+    "tipo": "redaccion",
+    "tipoTexto": "situation",
+    "enunciado": "c) A classmate asks you to act in a play the night before an important exam. Refuse politely.",
+    "modelo": "Thanks for thinking of me, but I'm afraid I can't. I've got an important exam the next morning and need to sleep.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ],
+    "minPalabras": 10,
+    "maxPalabras": 25
+   },
+   {
+    "n": 4,
+    "tipo": "redaccion",
+    "tipoTexto": "situation",
+    "enunciado": "d) Your theatre group needs money to buy new costumes. Suggest something.",
+    "modelo": "How about organising a cake sale at school? We could also ask our families to give us old clothes.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ],
+    "minPalabras": 10,
+    "maxPalabras": 25
+   },
+   {
+    "n": 5,
+    "tipo": "redaccion",
+    "tipoTexto": "situation",
+    "enunciado": "e) You are interested in a youth theatre course, but the poster gives very few details. Ask for information.",
+    "modelo": "Excuse me, could you tell me how much the course costs and which days the classes are?",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ],
+    "minPalabras": 10,
+    "maxPalabras": 25
+   }
+  ],
+  "examen": "pau",
+  "nombreParte": "Comment on a situation",
+  "minutos": 10,
+  "examenNumero": 31,
+  "id": "g-pau-prueba-5-x31",
+  "instrucciones": "5. Choose ONLY 3 of the following situations and WRITE what you would say in each one to show that you understand the context of the situation. Write between 10 and 25 words. (1.5 points) Only the first three you answer will be marked."
+ },
+ {
+  "destreza": "prueba",
+  "parte": 6,
+  "elegir": 1,
+  "items": [
+   {
+    "n": 1,
+    "tipo": "redaccion",
+    "tipoTexto": "composition",
+    "enunciado": "a) Should theatre be a compulsory subject at secondary school? Write a composition giving your opinion and reasons.",
+    "minPalabras": 140,
+    "maxPalabras": 180,
+    "modelo": "Many schools offer theatre as a free-time activity, but some people believe that every student should study it. In my opinion, every student should try it, but it should not be compulsory for their whole time at school.\n\nOn the one hand, acting can be very useful. Students learn to speak clearly, to work in a team and to control their nerves. These skills are important when they have to give a presentation or go to a job interview. Theatre also gives them a break from exams and screens.\n\nOn the other hand, not everybody enjoys being the centre of attention. Someone who hates public speaking could feel stressed if they were forced to perform in front of the class. In addition, students already have a lot of subjects and homework.\n\nTo sum up, I think schools should include a short theatre course for everyone, with different tasks such as designing, writing or acting. After that, students who love it could choose to continue.",
+    "criterios": [
+     "Presentación: párrafos claros, puntuación correcta.",
+     "Organización: estructura del tipo de texto (email; for & against; opinion essay), registro adecuado, ideas enlazadas con conectores.",
+     "Contenido: me ciño al tema, ideas suficientes y variadas, sin repeticiones.",
+     "Corrección gramatical: frases bien construidas, variedad de estructuras, sin traducir del español.",
+     "Vocabulario: rico y no copiado del texto; menos de 4 faltas de ortografía (más de 3 restan)."
+    ]
+   },
+   {
+    "n": 2,
+    "tipo": "redaccion",
+    "tipoTexto": "email",
+    "enunciado": "b) An English-speaking friend is going to visit your town for a weekend next month. Write an email to your friend suggesting plans and explaining what to bring.",
+    "minPalabras": 140,
+    "maxPalabras": 180,
+    "modelo": "Hi!\n\nI'm so happy that you are coming to visit me next month. I have been thinking about what we can do, and I have a few ideas.\n\nOn Saturday morning, we could walk around the old part of town and have breakfast at my favourite café. If the weather is nice, we can spend the afternoon at the beach and play volleyball with some of my friends. In the evening, my parents want to cook a typical meal for you, so I hope you will be hungry!\n\nOn Sunday, we could rent bikes and ride to a small village in the hills. The views from there are amazing.\n\nAs for your bag, don't forget to bring comfortable shoes, a swimsuit and a warm jacket, because it can be cold at night. You don't need to bring a towel, since I can lend you one.\n\nLet me know what time your train arrives, and we will meet you at the station.\n\nSee you very soon!",
+    "criterios": [
+     "Presentación: párrafos claros, puntuación correcta.",
+     "Organización: estructura del tipo de texto (email; for & against; opinion essay), registro adecuado, ideas enlazadas con conectores.",
+     "Contenido: me ciño al tema, ideas suficientes y variadas, sin repeticiones.",
+     "Corrección gramatical: frases bien construidas, variedad de estructuras, sin traducir del español.",
+     "Vocabulario: rico y no copiado del texto; menos de 4 faltas de ortografía (más de 3 restan)."
+    ]
+   }
+  ],
+  "examen": "pau",
+  "nombreParte": "Composition",
+  "minutos": 30,
+  "examenNumero": 31,
+  "id": "g-pau-prueba-6-x31",
+  "instrucciones": "6. Choose ONE of the following topics and WRITE a composition of about 140-180 words. If you choose the email, DO NOT SIGN it. (3 points)"
+ }
+]

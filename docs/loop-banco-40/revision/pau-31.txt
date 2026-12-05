@@ -1,0 +1,41 @@
+REVISIÓN UNO A UNO · PAU examen 31 (nuevo, hecho con el generador de C:\dev\examenes-lab, ya con el control de variedad)
+Fecha: 5/12/2026. Resuelto entero sin ver la clave (por un revisor aparte) y comparado después.
+
+VEREDICTO: LISTO CON CAMBIOS (el diálogo y dos modelos repetían la historia del texto; respuestas aceptadas que
+faltaban; una frase mal dicha en el modelo de la redacción).
+
+CÓMO SE HIZO
+- Generador: nota 10 sobre 10, 2 llamadas a Claude. Tema «un grupo de teatro juvenil» (todo el examen, como en
+  todas las PAU).
+
+RESULTADO A CIEGAS
+- 10 de 10. Ninguna distinta.
+
+LO QUE HE CAMBIADO
+- Pregunta 2 (verdadero o falso): la afirmación tiene dos ideas («paid a lot of money» y «new materials»); la
+  explicación solo demostraba la segunda. Ahora cita también «cost less than 300 euros» y la regla explica que
+  una frase falsa puede tener dos ideas equivocadas.
+- Preguntas 1, 2 y 3: más pruebas aceptadas (la frase con «a former nurse…», «At first, she refused to say a
+  single line», «refused to say a single line», «from wood and cardboard…»).
+- Preguntas 4, 5 y 6: más respuestas aceptadas, todas de 10 palabras o menos («because young people here had
+  nowhere to go in winter», «young people here had nowhere to go», «she spent her time painting», «her time
+  painting», «the teenagers have suggested performing outdoors in the park»…). El corrector pide la frase exacta.
+- Diálogo: repetía la historia de Keziah (nervios al principio, los compañeros que te ayudan) y el decorado pintado
+  del texto. El hueco 4 ahora va de ejercicios de respiración y voz antes de los ensayos y el amigo lo retoma; el
+  hueco 6, de diseñar los carteles («Design the posters for the show?»). Modelos nuevos; contracción en el hueco 1.
+- Situación a): el modelo («empieza ayudando entre bastidores y luego un papel pequeño») calcaba a Keziah; nuevo.
+  Situación c): el modelo repetía el enunciado («study for an exam»); nuevo.
+- Redacción a): «it should not be compulsory for years» no tenía sentido; ahora «it should not be compulsory for
+  their whole time at school», que encaja con la conclusión. «A very shy person» (otra vez Keziah) → «Someone who
+  hates public speaking». 164 palabras.
+
+LO QUE ESTÁ BIEN
+- Texto natural y del nivel; las cuatro palabras de la pregunta 3 son únicas en su párrafo.
+- Pruebas del verdadero o falso que demuestran la frase entera.
+- El email (visita de un amigo) no tiene nada que ver con el texto; el modelo, 165 palabras y sin firma.
+- citas-explicaciones: 0. repaso-banco: nada. 10 de 10 explicaciones en tres partes.
+- npm test: 433 de 433. typecheck limpio.
+
+PENDIENTE
+- Nada (la PAU no tiene audios). Falta añadir ['pau', 31] a EXIGIDOS en src\banco\explica.test.ts (lo hace quien
+  coordina la tanda).
