@@ -1,0 +1,60 @@
+REVISIÓN UNO A UNO · C1 examen 32 (nuevo, hecho con el generador que da un tema propio a cada parte)
+Fecha: 5/12/2026. Resuelto entero sin ver la clave y comparado después.
+
+VEREDICTO: LISTO CON CAMBIOS (cinco opciones correctas del Listening que copiaban el audio y alternativas que
+faltaban en dos transformaciones). Sin regrabar.
+
+CÓMO SE HIZO
+- Generador: nota 9,8 sobre 10, 17 llamadas a Claude en dos tandas (se cortó en el tope de 11 con el Listening 4
+  justo por debajo del mínimo de palabras largas; relanzado, rehízo el Listening 4 y dos partes dudosas).
+- Temas, uno por parte: la vuelta discreta del castor, la cultura de la suscripción y el fin de la propiedad, la
+  mente de los animales y lo que podemos saber, los diarios corrientes como fuente histórica, qué es el hogar para
+  quien se muda sin parar, la tristeza normal convertida en enfermedad, la jubilación como invento moderno, perderse
+  como experiencia que desaparece, el narrador poco fiable y la confianza del lector, qué hace que una conferencia
+  merezca la pena, la astronomía aficionada y la ciencia.
+
+RESULTADO A CIEGAS
+- 86 de 86 (Reading y Use of English 52, Listening 34). Ninguna distinta.
+- Las lecturas 1, 3 y 7, que el resolvedor del generador acertó al 88 %, 88 % y 67 %, se han mirado hueco a hueco:
+  una sola respuesta defendible en cada una. Lectura 1: ninguna opción mala cabe (sought/set about/offer/conclude/
+  bearing/brought back/thoroughly/taken for granted). Lectura 3: hopeless no encaja con un perro mirando la mesa;
+  «such … feel» exige el plural abilities. Lectura 7 (E B G F C A, sobra D): la trampa es G en el hueco 2 («those
+  days» parece seguir a «told to cheer up»), pero G habla de «the very people who arrived with soup», y la sopa
+  solo sale después del hueco 2; además el párrafo tras el hueco 2 («Context, in other words…») solo sigue a B.
+  A solo cabe en el 6 («those signs»), C en el 5 («That last possibility»), F en el 4 («this way of thinking» +
+  «The individual pays too»). Sin cambios.
+
+LO QUE HE CAMBIADO
+- Listening 1, pregunta 2: la buena («how long they had to spend doing nothing») copiaba «doing nothing»; ahora
+  «how much of the time was spent idle».
+- Listening 1, pregunta 5: la buena («knowing that he could stop the dentist») copiaba «just knowing I could»;
+  ahora «an agreement that let him halt the treatment».
+- Listening 1, pregunta 6: la buena («arrange a visit just to talk») copiaba «arrange one» y «just sit and chat»;
+  ahora «book a visit with no treatment at the practice near her».
+- Listening 3, pregunta 3: la buena copiaba «on a first reading»; ahora «small inconsistencies that the text
+  contains from the start».
+- Listening 3, pregunta 5: la buena copiaba «what had really happened»; ahora «She had to construct a complete
+  hidden record of the real events».
+- Lectura 4: alternativas añadidas en la 1 (wishes she had consulted / had been to see / had visited) y en la 5
+  (such a hit / a big hit / a triumph that).
+- Las explicaciones de las preguntas cambiadas citan el audio y no la opción, así que siguen valiendo.
+
+LO QUE ESTÁ BIEN
+- Avisos de solapamiento del generador: ya no aplican a la versión final. La lectura 5 trata de diarios corrientes
+  como fuente histórica y el Listening 4 (rehecho) de conferencias; la lectura 7 trata de la tristeza convertida en
+  enfermedad y el Listening 3 del narrador poco fiable. El narrador poco fiable solo sale en el Listening 3 (la
+  lectura 7 dice de pasada «Sadness can be an unreliable guide», nada más). Sin cambios.
+- Letras repartidas en todas las lecturas (1: C A D B C D B A; 5: C A D B A C; 8: C A E B D A D B E C) y en los
+  Listening. Formación de palabras con raíces reales; transformaciones de 3 a 6 palabras.
+- Listening 4: las tres opciones que sobran de cada tarea se nombran y se descartan (conocer gente, materia
+  desconocida, requisito del curso; humor, imágenes, consejos prácticos).
+- Un solo examinador (Ms Yardley); fotos de la parte 2 (concentración, cooperación) distintas de la parte 3
+  (astronomía). Writing (ejercicio para adultos, auriculares, patio comunitario, comedor) sin repetir temas del
+  examen.
+- Audios: los cuatro duran más de 2 minutos (3:11, 3:34, 3:06, 3:22).
+- citas-explicaciones: 0. repaso-banco: nada. 86 de 86 explicaciones en tres partes. npm test (442 de 442) y
+  typecheck en verde.
+
+PENDIENTE
+- Nada que oír (no se ha regrabado ningún audio). Falta añadir ['c1', 32] a EXIGIDOS en src\banco\explica.test.ts
+  (lo hace Adam).
