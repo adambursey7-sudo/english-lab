@@ -1,0 +1,37 @@
+REVISIÓN UNO A UNO · B1 examen 17 (nuevo, hecho con el generador que da un tema propio a cada parte)
+Fecha: 5/12/2026, tanda 15. Resuelto entero sin ver la clave (por un revisor aparte) y comparado después.
+
+VEREDICTO: LISTO CON CAMBIOS (letras en serie, un hueco con dos respuestas y una frase que no se entendía).
+
+CÓMO SE HIZO
+- Generador: nota 10 sobre 10, 12 llamadas a Claude. La llamada del bloque 4 devolvió solo el Listening 3 y faltó
+  el Listening 4; se arregló en el generador y el Listening 4 se escribió aparte después.
+- Temas: una cartera perdida y un desconocido honrado, un partido de voley en la playa, un viaje en ferry a una isla
+  pequeña, una granja de miel, un fin de semana de pesca con el abuelo, una semana trabajando en el zoo, un fósil
+  encontrado en la playa, lavar el coche de la familia a cambio de paga.
+
+RESULTADO A CIEGAS
+- 57 de 57 (Reading y Use of English 32, Listening 25). Ninguna distinta.
+
+LO QUE HE CAMBIADO
+- Letras: la lectura 1 (B C A B C), el Listening 1 (C B A C B A C) y el Listening 2 (B C A B C A) iban en serie, y
+  la lectura 1 empezaba igual que el Listening 2. Reordenadas las opciones (con sus explicaciones): ahora
+  A C B C A, B A C C A B A y C A A B C B.
+- Lectura 1, texto B: «There's no need to help unless your back is better» no se entendía (¿tiene que ayudar o no?).
+  Ahora «You don't have to help, of course, because your back is still bad.» Explicación de la opción B nueva.
+- Lectura 6, hueco 2: «we got ___ at five» admitía también «there» (llegar al lago a las cinco). Ahora «we got ___ of
+  bed at five» → «out». Explicación nueva en tres partes («get up» a secas o «get out of bed»).
+- No se ha regrabado ningún audio (solo cambia el orden de las opciones impresas).
+
+LO QUE ESTÁ BIEN
+- Una sola respuesta defendible en todas las demás preguntas; buenas trampas en la lectura 2 (B y D casi valen para
+  Freya y Koji, pero no) y en la lectura 4 (D no cabe en el hueco 2 por los jerséis).
+- Listening: todas las respuestas se oyen y las opciones malas también se nombran y se descartan; las buenas no
+  copian el audio. Voces distintas dentro de cada conversación; la niña del Listening 1 con voz de niña.
+- Writing y Speaking con temas propios (castillo de noche, dormir bien, la cocina con luces, baile y acampada en las
+  fotos, lavar el coche en las partes 3 y 4); un solo examinador (Mrs Ellwood). Modelos dentro de las palabras
+  (email 115, artículo 114, historia 106).
+- citas-explicaciones: 0. repaso-banco: nada. 57 de 57 explicaciones en tres partes. npm test y typecheck en verde.
+
+PENDIENTE
+- Nada. Nada que oír (no se ha regrabado ningún audio).

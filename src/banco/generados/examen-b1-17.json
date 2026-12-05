@@ -1,0 +1,2540 @@
+[
+ {
+  "destreza": "reading-use",
+  "parte": 1,
+  "titulo": "Short messages",
+  "instrucciones": "Read the five short texts (A–E). For each question, choose the correct answer.",
+  "secciones": [
+   {
+    "letra": "A",
+    "titulo": "Shop notice",
+    "texto": "FARRUGIA SHOES\nFrom Monday, we can only give you your money back if you bring your receipt and the shoes are in their box. Without a receipt, you can change them for another pair within two weeks. Shoes bought in the sale cannot be changed."
+   },
+   {
+    "letra": "B",
+    "titulo": "Text message",
+    "texto": "Hello Mr Fischer, it's Kamala from flat 6. Some of us are planting flowers by the front door on Saturday. We've got enough plants, but we need more tools. Could we borrow yours? You don't have to help, of course, because your back is still bad."
+   },
+   {
+    "letra": "C",
+    "titulo": "Email",
+    "texto": "Hi all,\nFrom next week, our badminton hour will be on Thursdays, not Tuesdays, because the hall is needed for dance classes. The time and price are the same as before. If you can't come on the new day, tell me soon and I'll return your money.\nFemi"
+   },
+   {
+    "letra": "D",
+    "titulo": "Note on the fridge",
+    "texto": "Petra,\nAunt Rita is coming for dinner at eight, and I won't be home until seven. I've already made the soup, so you needn't cook. Could you tidy the living room and lay the table? Please don't touch the papers on my desk, though!\nDad"
+   },
+   {
+    "letra": "E",
+    "titulo": "Message to staff",
+    "texto": "To all café staff:\nSome of you have asked about time off in August. It's our busiest month, so only one person can be away each week. Write your dates on the list in the kitchen. If two people want the same week, the first name on the list gets it.\nArturo Acosta, manager"
+   }
+  ],
+  "items": [
+   {
+    "n": 1,
+    "tipo": "opciones",
+    "pregunta": "A: What does this notice tell customers?",
+    "opciones": [
+     "You need a receipt if you want your money back.",
+     "Shoes from the sale can be changed for two weeks.",
+     "You can get your money back without the shoe box."
+    ],
+    "correcta": 0,
+    "explica": {
+     "regla": {
+      "en": "\"Only … if\" gives a condition that you must follow.",
+      "es": "«Only … if» indica una condición que hay que cumplir obligatoriamente."
+     },
+     "correcto": {
+      "en": "The notice says \"we can only give you your money back if you bring your receipt\".",
+      "es": "El aviso dice «we can only give you your money back if you bring your receipt»: sin recibo no devuelven el dinero."
+     },
+     "porOpcion": [
+      null,
+      {
+       "en": "The notice says \"Shoes bought in the sale cannot be changed\".",
+       "es": "El aviso dice «Shoes bought in the sale cannot be changed»: los zapatos rebajados no se cambian."
+      },
+      {
+       "en": "To get your money back, the shoes must be \"in their box\".",
+       "es": "Para recuperar el dinero, los zapatos tienen que estar «in their box»."
+      }
+     ]
+    },
+    "explicacion": "\"Only … if\" gives a condition that you must follow. The notice says \"we can only give you your money back if you bring your receipt\"."
+   },
+   {
+    "n": 2,
+    "tipo": "opciones",
+    "pregunta": "B: Why is Kamala writing to Mr Fischer?",
+    "opciones": [
+     "To ask him to buy some more plants for the door",
+     "To tell him that he has to help with the work",
+     "To ask if the neighbours can use some of his things"
+    ],
+    "correcta": 2,
+    "explica": {
+     "regla": {
+      "en": "\"Could we borrow…?\" is a polite way to ask to use another person's things.",
+      "es": "«Could we borrow…?» es una forma educada de pedir prestado algo."
+     },
+     "correcto": {
+      "en": "Kamala says \"we need more tools. Could we borrow yours?\"",
+      "es": "Kamala dice «we need more tools. Could we borrow yours?»: quiere que les preste sus herramientas."
+     },
+     "porOpcion": [
+      {
+       "en": "Kamala says \"We've got enough plants\".",
+       "es": "Kamala dice «We've got enough plants»: no necesitan más plantas."
+      },
+      {
+       "en": "Kamala says “You don't have to help”, because his back is still bad.",
+       "es": "Kamala dice «You don't have to help», porque todavía le duele la espalda: no tiene que ayudar."
+      },
+      null
+     ]
+    },
+    "explicacion": "\"Could we borrow…?\" is a polite way to ask to use another person's things. Kamala says \"we need more tools. Could we borrow yours?\""
+   },
+   {
+    "n": 3,
+    "tipo": "opciones",
+    "pregunta": "C: What is the main purpose of Femi's email?",
+    "opciones": [
+     "To say that the activity will cost more from next week",
+     "To explain that a weekly activity is changing its day",
+     "To invite the players to join some new dance classes"
+    ],
+    "correcta": 1,
+    "explica": {
+     "regla": {
+      "en": "The main purpose is usually the news that affects the readers most.",
+      "es": "El propósito principal suele ser la noticia que más afecta a quienes leen."
+     },
+     "correcto": {
+      "en": "The badminton hour \"will be on Thursdays, not Tuesdays\".",
+      "es": "La hora de bádminton «will be on Thursdays, not Tuesdays»: cambia de día."
+     },
+     "porOpcion": [
+      {
+       "en": "The email says \"The time and price are the same as before\".",
+       "es": "El correo dice «The time and price are the same as before»: no sube el precio."
+      },
+      null,
+      {
+       "en": "Dance classes are only the reason why the hall is not free on Tuesdays.",
+       "es": "Las clases de baile solo explican por qué la sala no está libre los martes."
+      }
+     ]
+    },
+    "explicacion": "The main purpose is usually the news that affects the readers most. The badminton hour \"will be on Thursdays, not Tuesdays\"."
+   },
+   {
+    "n": 4,
+    "tipo": "opciones",
+    "pregunta": "D: What does Dad want Petra to do?",
+    "opciones": [
+     "Make some soup for dinner before he gets home",
+     "Put away all the papers that are on his desk",
+     "Help to get the home ready for a visitor"
+    ],
+    "correcta": 2,
+    "explica": {
+     "regla": {
+      "en": "\"You needn't\" means that something is not necessary.",
+      "es": "«You needn't» significa que no hace falta hacer algo."
+     },
+     "correcto": {
+      "en": "Dad asks Petra to \"tidy the living room and lay the table\" before Aunt Rita comes.",
+      "es": "Su padre le pide «tidy the living room and lay the table» antes de que llegue la tía Rita."
+     },
+     "porOpcion": [
+      {
+       "en": "Dad says \"I've already made the soup, so you needn't cook\".",
+       "es": "El padre dice «I've already made the soup, so you needn't cook»: la sopa ya está hecha."
+      },
+      {
+       "en": "The note says \"Please don't touch the papers on my desk\".",
+       "es": "La nota dice «Please don't touch the papers on my desk»: no debe tocarlos."
+      },
+      null
+     ]
+    },
+    "explicacion": "\"You needn't\" means that something is not necessary. Dad asks Petra to \"tidy the living room and lay the table\" before Aunt Rita comes."
+   },
+   {
+    "n": 5,
+    "tipo": "opciones",
+    "pregunta": "E: What should the café staff understand from this message?",
+    "opciones": [
+     "Two workers cannot both be away in the same August week.",
+     "The manager will choose the best dates for each worker.",
+     "Nobody is allowed to take any time off during August."
+    ],
+    "correcta": 0,
+    "explica": {
+     "regla": {
+      "en": "\"Only one person\" sets a limit: it does not mean \"nobody\".",
+      "es": "«Only one person» pone un límite: no significa que nadie pueda."
+     },
+     "correcto": {
+      "en": "The message says \"only one person can be away each week\".",
+      "es": "El mensaje dice «only one person can be away each week»: dos personas no pueden faltar la misma semana."
+     },
+     "porOpcion": [
+      null,
+      {
+       "en": "The workers write their own dates on the list in the kitchen.",
+       "es": "Son los propios trabajadores quienes apuntan sus fechas en la lista de la cocina."
+      },
+      {
+       "en": "One person can be away each week, so time off is possible.",
+       "es": "Cada semana puede faltar una persona, así que sí se puede coger tiempo libre."
+      }
+     ]
+    },
+    "explicacion": "\"Only one person\" sets a limit: it does not mean \"nobody\". The message says \"only one person can be away each week\"."
+   }
+  ],
+  "examen": "b1",
+  "nombreParte": "Short messages",
+  "minutos": 5,
+  "examenNumero": 17,
+  "id": "g-b1-reading-1-x17"
+ },
+ {
+  "destreza": "reading-use",
+  "parte": 2,
+  "titulo": "Lost wallets, kind strangers",
+  "instrucciones": "Five people want to read a story about a lost wallet. Read the eight stories (A–H) and choose the best one for each person (1–5). There are three stories you do not need.",
+  "secciones": [
+   {
+    "letra": "A",
+    "titulo": "A long walk",
+    "texto": "My wallet fell out of my pocket in the street, and I didn't even notice. That evening, an old man knocked at my door. He had found my address on a card inside. He doesn't have a car, and there's no bus from his village, so he had walked for an hour to bring it to me."
+   },
+   {
+    "letra": "B",
+    "titulo": "A message online",
+    "texto": "Who searches the internet for a stranger? Luckily for me, someone did. A woman read the name on my bank card and sent me a message that same night. We met outside the train station the next morning. I wanted to buy her breakfast, but she was in a hurry, and I haven't seen her since."
+   },
+   {
+    "letra": "C",
+    "titulo": "Left on the bus",
+    "texto": "I was so tired after work that I left my wallet on the number 12 bus. The next day, I phoned the bus company, and they said a passenger had given it to the driver. I picked it up at their office, and nothing was missing. I'd love to say thank you, but nobody knows who that passenger was."
+   },
+   {
+    "letra": "D",
+    "titulo": "A very young helper",
+    "texto": "While she was playing in the park, a nine-year-old girl saw my wallet under a seat. She and her mother took it straight to the police. When an officer called me, I asked if I could meet the family. A week later, I visited their house with a big box of paints, because the girl loves art."
+   },
+   {
+    "letra": "E",
+    "titulo": "A surprise in the post",
+    "texto": "I never expected to see my wallet again after losing it on holiday in another country. However, three weeks after I got home, a small packet arrived. Inside were my wallet and a postcard from a man called Andrei, who sells tickets at a museum there. He had even paid for the stamps himself."
+   },
+   {
+    "letra": "F",
+    "titulo": "Friday games",
+    "texto": "Losing my wallet was the best thing that happened to me last year. The man who found it, Keanu, asked me to collect it from his flat. I noticed a chess board on his table, and we decided to have a quick game. Now we play every Friday evening, and he has become a close friend."
+   },
+   {
+    "letra": "G",
+    "titulo": "The photo was still there",
+    "texto": "I dropped my wallet at a concert and felt terrible all weekend. On Monday, a cleaner found it in a bin and phoned me. Someone had taken the money before throwing it away, but the old photo of my parents' wedding was still inside. When the cleaner gave it to me, I was so happy that I cried."
+   },
+   {
+    "letra": "H",
+    "titulo": "No reward, thanks",
+    "texto": "My wallet was full of cash that I needed for my rent. A woman who sells fruit at the market saw it fall and kept it safe until I came back. I offered her some of the money, but she refused. \"Give it to people who need it,\" she said. So I took some to a food bank."
+   }
+  ],
+  "opcionesComunes": [
+   "A long walk",
+   "A message online",
+   "Left on the bus",
+   "A very young helper",
+   "A surprise in the post",
+   "Friday games",
+   "The photo was still there",
+   "No reward, thanks"
+  ],
+  "items": [
+   {
+    "n": 1,
+    "tipo": "emparejar",
+    "pregunta": "Freya enjoys stories about new friendships. Freya wants to read about an owner and a finder who still spend time together.",
+    "correcta": 5,
+    "explica": {
+     "error": {
+      "en": "In B the owner meets the finder, but says \"I haven't seen her since\".",
+      "es": "En B se conocen, pero quien escribe dice «I haven't seen her since»: no hay amistad."
+     },
+     "regla": {
+      "en": "Look for present tenses and words like \"now\" and \"every\" to find things that still happen.",
+      "es": "Busca el presente y palabras como «now» o «every» para saber qué sigue ocurriendo."
+     },
+     "correcto": {
+      "en": "F is right: \"Now we play every Friday evening, and he has become a close friend.\"",
+      "es": "La respuesta es F: «Now we play every Friday evening, and he has become a close friend»."
+     }
+    },
+    "explicacion": "Look for present tenses and words like \"now\" and \"every\" to find things that still happen. F is right: \"Now we play every Friday evening, and he has become a close friend.\""
+   },
+   {
+    "n": 2,
+    "tipo": "emparejar",
+    "pregunta": "Koji uses public transport every day. Koji would like a story about something lost during a journey, where the owner never discovers who helped.",
+    "correcta": 2,
+    "explica": {
+     "error": {
+      "en": "B mentions a train station, but the owner meets the woman who found the wallet.",
+      "es": "En B aparece una estación de tren, pero quien escribe sí conoce a la mujer que encontró la cartera."
+     },
+     "regla": {
+      "en": "Check both needs: the place where it was lost and what the owner knows about the finder.",
+      "es": "Comprueba las dos condiciones: dónde se perdió y qué sabe quien la perdió sobre quien la encontró."
+     },
+     "correcto": {
+      "en": "C is right: the wallet was left on a bus, and \"nobody knows who that passenger was\".",
+      "es": "La respuesta es C: la cartera se quedó en el autobús y «nobody knows who that passenger was»."
+     }
+    },
+    "explicacion": "Check both needs: the place where it was lost and what the owner knows about the finder. C is right: the wallet was left on a bus, and \"nobody knows who that passenger was\"."
+   },
+   {
+    "n": 3,
+    "tipo": "emparejar",
+    "pregunta": "Parisa believes that kindness should be passed on. Parisa is looking for a finder who says no to money and wants it to help others.",
+    "correcta": 7,
+    "explica": {
+     "error": {
+      "en": "In B the woman does not have breakfast with the owner because she is in a hurry, not to help others.",
+      "es": "En B la mujer no acepta el desayuno porque tiene prisa, no para que se ayude a otras personas."
+     },
+     "regla": {
+      "en": "\"Refuse\" means to say no to something that someone offers you.",
+      "es": "«Refuse» significa rechazar algo que te ofrecen."
+     },
+     "correcto": {
+      "en": "H is right: \"she refused. 'Give it to people who need it,' she said.\"",
+      "es": "La respuesta es H: «she refused. 'Give it to people who need it,' she said»."
+     }
+    },
+    "explicacion": "\"Refuse\" means to say no to something that someone offers you. H is right: \"she refused. 'Give it to people who need it,' she said.\""
+   },
+   {
+    "n": 4,
+    "tipo": "emparejar",
+    "pregunta": "Amir admires people who make a real effort. Amir wants to read about a finder who travelled to the owner's home without any transport.",
+    "correcta": 0,
+    "explica": {
+     "error": {
+      "en": "In D somebody visits a home, but it is the owner who goes to the girl's house.",
+      "es": "En D hay una visita a una casa, pero es quien perdió la cartera quien va a casa de la niña."
+     },
+     "regla": {
+      "en": "Notice who goes to whose home, and how that person gets there.",
+      "es": "Fíjate en quién va a casa de quién y en cómo llega hasta allí."
+     },
+     "correcto": {
+      "en": "A is right: the old man \"had walked for an hour to bring it to me\".",
+      "es": "La respuesta es A: el anciano «had walked for an hour to bring it to me»."
+     }
+    },
+    "explicacion": "Notice who goes to whose home, and how that person gets there. A is right: the old man \"had walked for an hour to bring it to me\"."
+   },
+   {
+    "n": 5,
+    "tipo": "emparejar",
+    "pregunta": "Florin travels abroad a lot. Florin wants to know if a wallet lost in a foreign country can find its way home.",
+    "correcta": 4,
+    "explica": {
+     "error": {
+      "en": "A also has a finder who takes the wallet to the owner's home, but nobody is abroad.",
+      "es": "En A también llevan la cartera a casa, pero no se pierde en el extranjero."
+     },
+     "regla": {
+      "en": "\"Abroad\" means in another country; look for that idea in different words.",
+      "es": "«Abroad» significa en el extranjero; busca esa idea expresada con otras palabras."
+     },
+     "correcto": {
+      "en": "E is right: the wallet was lost \"on holiday in another country\" and arrived in a small packet.",
+      "es": "La respuesta es E: se perdió «on holiday in another country» y llegó a casa en un paquete pequeño."
+     }
+    },
+    "explicacion": "\"Abroad\" means in another country; look for that idea in different words. E is right: the wallet was lost \"on holiday in another country\" and arrived in a small packet."
+   }
+  ],
+  "examen": "b1",
+  "nombreParte": "Matching people and texts",
+  "minutos": 10,
+  "examenNumero": 17,
+  "id": "g-b1-reading-2-x17"
+ },
+ {
+  "destreza": "reading-use",
+  "parte": 3,
+  "titulo": "One player short",
+  "instrucciones": "Read the text and the questions below. For each question, choose the correct answer.",
+  "texto": "I have never thought of myself as a sporty person. When my cousin Katrin invited me to the coast one hot Sunday in July, I only wanted to sit under an umbrella and finish my book. However, her volleyball team was one player short, and she didn't stop asking until I said yes.\n\nThe other team was made up of four students who had been practising together all summer. They wore blue shirts and looked very serious. On our side there was Katrin, her neighbour Paolo, a dentist called Mrs Fujita, and me. Mrs Fujita was nearly sixty, and I thought she would be our weakest player. I couldn't have been more wrong. She hardly ever ran, but she always seemed to know where the ball was going to land.\n\nThe first set was a disaster. The sand was so hot that I kept jumping from one foot to the other, and the sun was in my eyes. I hit the ball into the net five times. We lost badly, and I told Katrin that she should find someone else. Without saying anything about my mistakes, Mrs Fujita gave me her cap and told me to watch the other players' hands before they touched the ball.\n\nIt sounded too simple, but it worked. In the second set I began to guess what was coming, and we won by two points. By then, people walking along the beach had stopped to watch, and some were cheering for us.\n\nIn the end, the students won the third set and the match. Strangely, I didn't mind at all. I had spent two hours without thinking about my phone or my exams, and my book was still in my bag. Next Sunday Katrin's team will have its usual player back, but I'm going to ask if they need one more.",
+  "items": [
+   {
+    "n": 1,
+    "tipo": "opciones",
+    "pregunta": "Why did the writer agree to play?",
+    "opciones": [
+     "The writer was getting bored with reading a book.",
+     "The writer wanted to get better at a favourite sport.",
+     "Katrin's team needed a person and she kept asking.",
+     "Mrs Fujita asked the writer to play instead of her."
+    ],
+    "correcta": 2,
+    "explica": {
+     "regla": {
+      "en": "\"One player short\" means that a team needs one more player.",
+      "es": "«One player short» significa que al equipo le falta una persona."
+     },
+     "correcto": {
+      "en": "The team was \"one player short\", and Katrin \"didn't stop asking until I said yes\".",
+      "es": "El equipo estaba «one player short» y Katrin «didn't stop asking until I said yes»."
+     },
+     "porOpcion": [
+      {
+       "en": "The writer \"only wanted to sit under an umbrella and finish my book\".",
+       "es": "Quien escribe «only wanted to sit under an umbrella and finish my book»: no se aburría leyendo."
+      },
+      {
+       "en": "The writer has never felt like \"a sporty person\", so this was not a favourite sport.",
+       "es": "Quien escribe nunca se ha considerado «a sporty person», así que no era su deporte favorito."
+      },
+      null,
+      {
+       "en": "Mrs Fujita played in the same team and did not ask the writer to replace her.",
+       "es": "Mrs Fujita jugaba en el mismo equipo y no pidió que la sustituyeran."
+      }
+     ]
+    },
+    "explicacion": "\"One player short\" means that a team needs one more player. The team was \"one player short\", and Katrin \"didn't stop asking until I said yes\"."
+   },
+   {
+    "n": 2,
+    "tipo": "opciones",
+    "pregunta": "What do we learn about Mrs Fujita as a player?",
+    "opciones": [
+     "She was much better than the writer had expected.",
+     "She ran around more than the others in her team.",
+     "She had been practising with the students all summer.",
+     "She found it hard to guess where the ball would go."
+    ],
+    "correcta": 0,
+    "explica": {
+     "regla": {
+      "en": "\"I couldn't have been more wrong\" means that the first idea was completely false.",
+      "es": "«I couldn't have been more wrong» significa que la primera impresión era totalmente equivocada."
+     },
+     "correcto": {
+      "en": "The writer expected her to be the weakest player, but says \"I couldn't have been more wrong\".",
+      "es": "Quien escribe pensaba que sería la más floja, pero reconoce: «I couldn't have been more wrong»."
+     },
+     "porOpcion": [
+      null,
+      {
+       "en": "The text says \"She hardly ever ran\".",
+       "es": "El texto dice «She hardly ever ran»: casi nunca corría."
+      },
+      {
+       "en": "It was the four students who had been practising together all summer.",
+       "es": "Quienes habían entrenado juntos todo el verano eran los cuatro estudiantes."
+      },
+      {
+       "en": "She \"always seemed to know where the ball was going to land\".",
+       "es": "Ella «always seemed to know where the ball was going to land»: lo adivinaba muy bien."
+      }
+     ]
+    },
+    "explicacion": "\"I couldn't have been more wrong\" means that the first idea was completely false. The writer expected her to be the weakest player, but says \"I couldn't have been more wrong\"."
+   },
+   {
+    "n": 3,
+    "tipo": "opciones",
+    "pregunta": "What did Mrs Fujita do after the first set?",
+    "opciones": [
+     "She told Katrin to look for a different player.",
+     "She explained to the writer what the mistakes were.",
+     "She showed the writer how to hit the ball over the net.",
+     "She lent the writer something and gave some advice."
+    ],
+    "correcta": 3,
+    "explica": {
+     "regla": {
+      "en": "The answer can use general words: a \"cap\" is \"something\", and \"told me to\" can be \"advice\".",
+      "es": "La respuesta puede usar palabras generales: la «cap» es «something» y «told me to» es un consejo."
+     },
+     "correcto": {
+      "en": "Mrs Fujita \"gave me her cap and told me to watch the other players' hands\".",
+      "es": "Mrs Fujita «gave me her cap and told me to watch the other players' hands»: prestó algo y aconsejó."
+     },
+     "porOpcion": [
+      {
+       "en": "It was the writer who told Katrin to find someone else.",
+       "es": "Fue quien escribe quien le dijo a Katrin que buscara a otra persona."
+      },
+      {
+       "en": "She helped \"Without saying anything about my mistakes\".",
+       "es": "Ayudó «Without saying anything about my mistakes»: no comentó los fallos."
+      },
+      {
+       "en": "Her advice was about watching hands, not about how to hit the ball.",
+       "es": "Su consejo era mirar las manos, no cómo golpear la pelota."
+      },
+      null
+     ]
+    },
+    "explicacion": "The answer can use general words: a \"cap\" is \"something\", and \"told me to\" can be \"advice\". Mrs Fujita \"gave me her cap and told me to watch the other players' hands\"."
+   },
+   {
+    "n": 4,
+    "tipo": "opciones",
+    "pregunta": "How did the writer feel when the match finished?",
+    "opciones": [
+     "annoyed that the other team had been so serious",
+     "happy with the afternoon in spite of the result",
+     "sorry that there had been no time to read the book",
+     "proud because Katrin's team had won the match"
+    ],
+    "correcta": 1,
+    "explica": {
+     "regla": {
+      "en": "\"I didn't mind\" means that something did not make you unhappy.",
+      "es": "«I didn't mind» significa que algo no te importó o no te molestó."
+     },
+     "correcto": {
+      "en": "The students won, but the writer says \"Strangely, I didn't mind at all\".",
+      "es": "Ganaron los estudiantes, pero quien escribe dice «Strangely, I didn't mind at all»."
+     },
+     "porOpcion": [
+      {
+       "en": "The students looked serious, but the writer never complains about it at the end.",
+       "es": "Los estudiantes parecían serios, pero al final no hay ninguna queja sobre eso."
+      },
+      null,
+      {
+       "en": "The book stayed in the bag, and the writer does not seem sorry about it.",
+       "es": "El libro se quedó en la mochila y no se muestra ninguna pena por ello."
+      },
+      {
+       "en": "\"The students won the third set and the match\".",
+       "es": "«The students won the third set and the match»: el equipo de Katrin perdió."
+      }
+     ]
+    },
+    "explicacion": "\"I didn't mind\" means that something did not make you unhappy. The students won, but the writer says \"Strangely, I didn't mind at all\"."
+   },
+   {
+    "n": 5,
+    "tipo": "opciones",
+    "pregunta": "What might the writer say to a friend after that day?",
+    "opciones": [
+     "\"I only played to help my cousin, and once was enough for me.\"",
+     "\"We played so badly all afternoon that nobody wanted to watch.\"",
+     "\"I didn't expect to enjoy it, but now I'd like to play again.\"",
+     "\"I'm going to join the students and practise with them on Sundays.\""
+    ],
+    "correcta": 2,
+    "explica": {
+     "regla": {
+      "en": "To sum up a story, compare how the writer feels at the start and at the end.",
+      "es": "Para resumir una historia, compara cómo se siente quien escribe al principio y al final."
+     },
+     "correcto": {
+      "en": "At first the writer only wanted to read, but at the end says \"I'm going to ask if they need one more\".",
+      "es": "Al principio solo quería leer, pero al final dice «I'm going to ask if they need one more»."
+     },
+     "porOpcion": [
+      {
+       "en": "The writer wants to ask about playing again, so once was not enough.",
+       "es": "Quiere preguntar si puede volver a jugar, así que una vez no le bastó."
+      },
+      {
+       "en": "Their team won the second set, and people \"had stopped to watch\".",
+       "es": "Su equipo ganó el segundo set y la gente «had stopped to watch»."
+      },
+      null,
+      {
+       "en": "The writer wants to ask Katrin's team, not the students.",
+       "es": "Quiere preguntar en el equipo de Katrin, no unirse a los estudiantes."
+      }
+     ]
+    },
+    "explicacion": "To sum up a story, compare how the writer feels at the start and at the end. At first the writer only wanted to read, but at the end says \"I'm going to ask if they need one more\"."
+   }
+  ],
+  "examen": "b1",
+  "nombreParte": "A longer text",
+  "minutos": 10,
+  "examenNumero": 17,
+  "id": "g-b1-reading-3-x17"
+ },
+ {
+  "destreza": "reading-use",
+  "parte": 4,
+  "titulo": "A day on Green Rock",
+  "instrucciones": "Read the blog post. Five sentences have been removed. Choose from sentences A–F the one which fits each gap (1–5). There is one extra sentence which you do not need to use.",
+  "texto": "Green Rock is a tiny island that you can only reach by sea. I visited it in April with my cousin, and the journey was almost as good as the island itself.\n\nOur ferry was supposed to leave at nine o'clock. {{1}} We used the extra time to buy hot bread rolls from a small baker's near the harbour.\n\nWhen we finally got on the boat, most people went straight inside. We decided to sit upstairs in the open air. {{2}} Luckily, my cousin had packed two thick jumpers, so we were able to stay there.\n\nHalfway across, the captain slowed down and pointed to the left. {{3}} We watched them jump out of the water beside us for several minutes.\n\nThere are no cars at all on the island. {{4}} We chose to walk, because we wanted to stop and take photos whenever we liked. The path took us past old stone houses, green fields and a white lighthouse.\n\nBy four o'clock our legs were tired, and we were already sitting by the harbour. {{5}} If we had missed it, we would have had to sleep on the island. Although we only had a few hours on Green Rock, I am already planning to go back.",
+  "opcionesComunes": [
+   "A family of dolphins was swimming only a few metres away.",
+   "However, thick fog meant that we had to wait for an hour.",
+   "Instead, visitors can either hire a bike or explore on foot.",
+   "Unfortunately, I felt so sick that I had to lie down below.",
+   "It was much colder and windier up there than we had expected.",
+   "We had made sure that we would not be late for the last boat home."
+  ],
+  "items": [
+   {
+    "n": 1,
+    "tipo": "emparejar",
+    "correcta": 1,
+    "explica": {
+     "error": {
+      "en": "You may choose D because it also tells us about a problem. But feeling sick does not explain the words «the extra time».",
+      "es": "Puedes elegir la D porque también habla de un problema. Pero marearse no explica las palabras «the extra time»."
+     },
+     "regla": {
+      "en": "Look at the sentence after the gap. Words like «the extra time» point back to a delay.",
+      "es": "Mira la frase posterior al hueco. Palabras como «the extra time» remiten a un retraso."
+     },
+     "correcto": {
+      "en": "B is right: «we had to wait for an hour» gives the writer «the extra time» to buy bread rolls.",
+      "es": "La B es correcta: «we had to wait for an hour» explica el «extra time» para comprar panecillos."
+     }
+    },
+    "explicacion": "Look at the sentence after the gap. Words like «the extra time» point back to a delay. B is right: «we had to wait for an hour» gives the writer «the extra time» to buy bread rolls."
+   },
+   {
+    "n": 2,
+    "tipo": "emparejar",
+    "correcta": 4,
+    "explica": {
+     "error": {
+      "en": "D may look possible because they are on the boat. But it says «lie down below», and the next sentence says they were able to stay upstairs.",
+      "es": "La D puede parecer posible porque van en el barco. Pero dice «lie down below», y la frase siguiente dice que pudieron quedarse arriba."
+     },
+     "regla": {
+      "en": "A solution after the gap helps you find the problem. Warm clothes solve the problem of cold.",
+      "es": "Una solución después del hueco ayuda a encontrar el problema. La ropa de abrigo soluciona el frío."
+     },
+     "correcto": {
+      "en": "E is right: it was «much colder and windier up there», so the «two thick jumpers» were useful.",
+      "es": "La E es correcta: hacía «much colder and windier up there», así que los «two thick jumpers» vinieron bien."
+     }
+    },
+    "explicacion": "A solution after the gap helps you find the problem. Warm clothes solve the problem of cold. E is right: it was «much colder and windier up there», so the «two thick jumpers» were useful."
+   },
+   {
+    "n": 3,
+    "tipo": "emparejar",
+    "correcta": 0,
+    "explica": {
+     "error": {
+      "en": "F also mentions a boat, but it cannot explain who «them» are or why they «jump out of the water».",
+      "es": "La F también menciona un barco, pero no explica quiénes son «them» ni por qué saltan fuera del agua."
+     },
+     "regla": {
+      "en": "A pronoun such as «them» needs a plural noun before it.",
+      "es": "Un pronombre como «them» necesita antes un sustantivo en plural."
+     },
+     "correcto": {
+      "en": "A is right: «them» means the dolphins, which «jump out of the water».",
+      "es": "La A es correcta: «them» se refiere a los delfines, que «jump out of the water»."
+     }
+    },
+    "explicacion": "A pronoun such as «them» needs a plural noun before it. A is right: «them» means the dolphins, which «jump out of the water»."
+   },
+   {
+    "n": 4,
+    "tipo": "emparejar",
+    "correcta": 2,
+    "explica": {
+     "error": {
+      "en": "A is about animals in the sea, so it does not follow the idea that there are no cars.",
+      "es": "La A trata de animales en el mar, así que no continúa la idea de que no hay coches."
+     },
+     "regla": {
+      "en": "«Instead» introduces what you do in place of something that is not possible.",
+      "es": "«Instead» introduce lo que se hace en lugar de algo que no es posible."
+     },
+     "correcto": {
+      "en": "C is right: with no cars, visitors can «hire a bike or explore on foot», and then «We chose to walk».",
+      "es": "La C es correcta: sin coches, se puede «hire a bike or explore on foot», y luego «We chose to walk»."
+     }
+    },
+    "explicacion": "«Instead» introduces what you do in place of something that is not possible. C is right: with no cars, visitors can «hire a bike or explore on foot», and then «We chose to walk»."
+   },
+   {
+    "n": 5,
+    "tipo": "emparejar",
+    "correcta": 5,
+    "explica": {
+     "error": {
+      "en": "B mentions waiting, but the fog delayed the morning trip. It does not fit at the end of the day.",
+      "es": "La B habla de esperar, pero la niebla retrasó el viaje de la mañana. No encaja al final del día."
+     },
+     "regla": {
+      "en": "Find the noun that «it» replaces in the sentence after the gap.",
+      "es": "Busca el sustantivo al que sustituye «it» en la frase posterior al hueco."
+     },
+     "correcto": {
+      "en": "F is right: «it» is «the last boat home». Missing it would mean sleeping on the island.",
+      "es": "La F es correcta: «it» es «the last boat home». Perderlo significaría dormir en la isla."
+     }
+    },
+    "explicacion": "Find the noun that «it» replaces in the sentence after the gap. F is right: «it» is «the last boat home». Missing it would mean sleeping on the island."
+   }
+  ],
+  "examen": "b1",
+  "nombreParte": "Missing sentences",
+  "minutos": 8,
+  "examenNumero": 17,
+  "id": "g-b1-reading-4-x17"
+ },
+ {
+  "destreza": "reading-use",
+  "parte": 5,
+  "titulo": "A visit to a honey farm",
+  "instrucciones": "Read the text and choose the correct word (A, B, C or D) for each gap.",
+  "texto": "Visitors to Bramble Hill Honey Farm should wear long trousers and closed shoes. At the start of the tour, the owner, Gloria Lozano, {{1}} everyone a white jacket and a special hat. Then she leads the group across a field full of wild flowers. As you get closer to the bees, you are asked to {{2}} calm and move slowly. Gloria explains that one bee makes only a very small {{3}} of honey in its whole life. Back in the farm shop, you can {{4}} three different kinds and choose your favourite. The dark one has a surprisingly strong {{5}}. The tour lasts about an hour, and it is a good idea to book in {{6}}, as places fill up quickly.",
+  "items": [
+   {
+    "n": 1,
+    "tipo": "opciones",
+    "opciones": [
+     "puts",
+     "dresses",
+     "gives",
+     "wears"
+    ],
+    "correcta": 2,
+    "explica": {
+     "regla": {
+      "en": "«Give» can be followed by a person and then a thing: give someone something.",
+      "es": "«Give» puede ir seguido de una persona y luego una cosa: give someone something."
+     },
+     "correcto": {
+      "en": "«Gives everyone a white jacket» means that each visitor receives one.",
+      "es": "«Gives everyone a white jacket» significa que cada visitante recibe una."
+     },
+     "porOpcion": [
+      {
+       "en": "We say «put something on someone», not «puts everyone a jacket».",
+       "es": "Se dice «put something on someone», no «puts everyone a jacket»."
+      },
+      {
+       "en": "«Dress» can take a person, but not a person and then a jacket.",
+       "es": "«Dress» puede llevar una persona, pero no una persona y después una chaqueta."
+      },
+      null,
+      {
+       "en": "«Wear» means to have clothes on your own body.",
+       "es": "«Wear» significa llevar ropa puesta uno mismo."
+      }
+     ]
+    },
+    "explicacion": "«Give» can be followed by a person and then a thing: give someone something. «Gives everyone a white jacket» means that each visitor receives one."
+   },
+   {
+    "n": 2,
+    "tipo": "opciones",
+    "opciones": [
+     "stay",
+     "hold",
+     "leave",
+     "last"
+    ],
+    "correcta": 0,
+    "explica": {
+     "regla": {
+      "en": "«Stay» can be followed by an adjective: stay calm, stay quiet, stay safe.",
+      "es": "«Stay» puede ir seguido de un adjetivo: stay calm, stay quiet, stay safe."
+     },
+     "correcto": {
+      "en": "«Stay calm» means do not get nervous near the bees.",
+      "es": "«Stay calm» significa mantener la calma cerca de las abejas."
+     },
+     "porOpcion": [
+      null,
+      {
+       "en": "«Hold» needs an object here, for example «hold yourself still».",
+       "es": "Aquí «hold» necesitaría un objeto, por ejemplo «hold yourself still»."
+      },
+      {
+       "en": "«Leave calm» does not mean to remain relaxed.",
+       "es": "«Leave calm» no significa permanecer tranquilo."
+      },
+      {
+       "en": "«Last» means to continue for a time and is not used with «calm» like this.",
+       "es": "«Last» significa durar y no se usa así con «calm»."
+      }
+     ]
+    },
+    "explicacion": "«Stay» can be followed by an adjective: stay calm, stay quiet, stay safe. «Stay calm» means do not get nervous near the bees."
+   },
+   {
+    "n": 3,
+    "tipo": "opciones",
+    "opciones": [
+     "number",
+     "size",
+     "piece",
+     "amount"
+    ],
+    "correcta": 3,
+    "explica": {
+     "regla": {
+      "en": "Use «amount of» with things you cannot count, such as honey, water or money.",
+      "es": "Usa «amount of» con cosas incontables, como honey, water o money."
+     },
+     "correcto": {
+      "en": "«A very small amount of honey» means very little honey.",
+      "es": "«A very small amount of honey» significa muy poca miel."
+     },
+     "porOpcion": [
+      {
+       "en": "«A number of» goes with plural countable nouns, and honey is uncountable.",
+       "es": "«A number of» va con contables en plural, y honey es incontable."
+      },
+      {
+       "en": "«Size» says how big something is, not how much honey there is.",
+       "es": "«Size» indica lo grande que es algo, no cuánta miel hay."
+      },
+      {
+       "en": "A «piece» is used for solid things, such as cake or paper.",
+       "es": "«Piece» se usa para cosas sólidas, como un pastel o papel."
+      },
+      null
+     ]
+    },
+    "explicacion": "Use «amount of» with things you cannot count, such as honey, water or money. «A very small amount of honey» means very little honey."
+   },
+   {
+    "n": 4,
+    "tipo": "opciones",
+    "opciones": [
+     "prove",
+     "taste",
+     "feel",
+     "cook"
+    ],
+    "correcta": 1,
+    "explica": {
+     "regla": {
+      "en": "To «taste» food is to put a little in your mouth to see what it is like.",
+      "es": "«Taste» una comida es probar un poco para ver cómo sabe."
+     },
+     "correcto": {
+      "en": "In the shop you «taste three different kinds» and then choose your favourite.",
+      "es": "En la tienda se prueban («taste») tres tipos distintos y luego se elige el favorito."
+     },
+     "porOpcion": [
+      {
+       "en": "«Prove» means to show that something is true. It is not used for trying food.",
+       "es": "«Prove» significa demostrar. No se usa para probar comida."
+      },
+      null,
+      {
+       "en": "«Feel» is about touching or emotions, not about trying different kinds of honey.",
+       "es": "«Feel» se refiere a tocar o sentir, no a probar tipos de miel."
+      },
+      {
+       "en": "Visitors are in a shop choosing a favourite; they are not cooking the honey.",
+       "es": "Los visitantes están en una tienda eligiendo su favorita; no están cocinando la miel."
+      }
+     ]
+    },
+    "explicacion": "To «taste» food is to put a little in your mouth to see what it is like. In the shop you «taste three different kinds» and then choose your favourite."
+   },
+   {
+    "n": 5,
+    "tipo": "opciones",
+    "opciones": [
+     "sense",
+     "recipe",
+     "flavour",
+     "feeling"
+    ],
+    "correcta": 2,
+    "explica": {
+     "regla": {
+      "en": "The «flavour» of a food is how it tastes: a strong flavour, a sweet flavour.",
+      "es": "El «flavour» de un alimento es su sabor: a strong flavour, a sweet flavour."
+     },
+     "correcto": {
+      "en": "«A surprisingly strong flavour» describes how the dark honey tastes.",
+      "es": "«A surprisingly strong flavour» describe a qué sabe la miel oscura."
+     },
+     "porOpcion": [
+      {
+       "en": "«Sense» is an ability such as sight or smell, not the taste of a food.",
+       "es": "«Sense» es un sentido como la vista o el olfato, no el sabor de un alimento."
+      },
+      {
+       "en": "A «recipe» is a list of steps for cooking; it is not described as the taste of honey.",
+       "es": "Una «recipe» es una receta; no es el sabor de la miel."
+      },
+      null,
+      {
+       "en": "A «feeling» is something a person has, not a quality of honey.",
+       "es": "Un «feeling» es algo que siente una persona, no una cualidad de la miel."
+      }
+     ]
+    },
+    "explicacion": "The «flavour» of a food is how it tastes: a strong flavour, a sweet flavour. «A surprisingly strong flavour» describes how the dark honey tastes."
+   },
+   {
+    "n": 6,
+    "tipo": "opciones",
+    "opciones": [
+     "advance",
+     "front",
+     "forward",
+     "before"
+    ],
+    "correcta": 0,
+    "explica": {
+     "regla": {
+      "en": "The fixed expression «in advance» means before the time something happens.",
+      "es": "La expresión fija «in advance» significa con antelación."
+     },
+     "correcto": {
+      "en": "«Book in advance» is right because «places fill up quickly».",
+      "es": "«Book in advance» es correcto porque «places fill up quickly»."
+     },
+     "porOpcion": [
+      null,
+      {
+       "en": "«In front» is about position, and it usually continues with «of».",
+       "es": "«In front» indica posición y normalmente continúa con «of»."
+      },
+      {
+       "en": "«Book in forward» is not an English expression.",
+       "es": "«Book in forward» no es una expresión inglesa."
+      },
+      {
+       "en": "«Before» does not follow «in» in this expression.",
+       "es": "«Before» no va detrás de «in» en esta expresión."
+      }
+     ]
+    },
+    "explicacion": "The fixed expression «in advance» means before the time something happens. «Book in advance» is right because «places fill up quickly»."
+   }
+  ],
+  "examen": "b1",
+  "nombreParte": "Multiple-choice cloze",
+  "minutos": 6,
+  "examenNumero": 17,
+  "id": "g-b1-reading-5-x17"
+ },
+ {
+  "destreza": "reading-use",
+  "parte": 6,
+  "titulo": "Fishing with Grandad",
+  "instrucciones": "Read the text and write ONE word in each gap.",
+  "texto": "Grandad lives near a quiet lake, and he has been fishing there {{1}} more than forty years. Last June, I stayed with him for a weekend so that he could teach me. On Saturday we got {{2}} of bed at five, when it was still dark. I used to think that fishing was boring, but I soon changed my mind. Grandad showed me how to hold the rod and told me to be as quiet {{3}} possible. We waited for two long hours before anything happened. At last, I caught a silver fish! It was so small {{4}} we just took a quick photo and put it back. Now I'm really looking forward {{5}} going again. Next time, I want to catch a fish {{6}} is longer than my arm!",
+  "items": [
+   {
+    "n": 1,
+    "tipo": "palabra",
+    "correctas": [
+     "for"
+    ],
+    "explica": {
+     "error": {
+      "en": "«Since» is wrong here because it needs a starting point, but «more than forty years» is a length of time.",
+      "es": "«Since» no vale aquí porque necesita un punto de partida, y «more than forty years» es una duración."
+     },
+     "regla": {
+      "en": "With the present perfect, use «for» with a length of time and «since» with a starting point.",
+      "es": "Con el present perfect, usa «for» con una duración y «since» con un punto de partida."
+     },
+     "correcto": {
+      "en": "«For» completes the sentence: «he has been fishing there for more than forty years».",
+      "es": "«For» completa la frase: el abuelo lleva más de cuarenta años pescando allí."
+     }
+    },
+    "explicacion": "With the present perfect, use «for» with a length of time and «since» with a starting point. «For» completes the sentence: «he has been fishing there for more than forty years»."
+   },
+   {
+    "n": 2,
+    "tipo": "palabra",
+    "correctas": [
+     "out"
+    ],
+    "explica": {
+     "error": {
+      "en": "It is tempting to write «up», because «get up» means to leave your bed. But «get up of bed» is wrong: before «of bed» you need «out».",
+      "es": "Puede tentar escribir «up», porque «get up» es levantarse. Pero «get up of bed» está mal: delante de «of bed» va «out»."
+     },
+     "regla": {
+      "en": "Say «get up» on its own, or «get out of bed». Both mean to leave your bed after sleeping.",
+      "es": "Se dice «get up» a secas o «get out of bed». Las dos significan levantarse de la cama."
+     },
+     "correcto": {
+      "en": "The missing word is «out»: «we got out of bed at five, when it was still dark».",
+      "es": "La palabra que falta es «out»: se levantaron a las cinco, cuando todavía era de noche."
+     }
+    },
+    "explicacion": "Say «get up» on its own, or «get out of bed». Both mean to leave your bed after sleeping. The missing word is «out»: «we got out of bed at five, when it was still dark»."
+   },
+   {
+    "n": 3,
+    "tipo": "palabra",
+    "correctas": [
+     "as"
+    ],
+    "explica": {
+     "error": {
+      "en": "«Than» is wrong because it follows a comparative such as «quieter», but here we have «as quiet».",
+      "es": "«Than» es incorrecto porque va detrás de un comparativo como «quieter», y aquí tenemos «as quiet»."
+     },
+     "regla": {
+      "en": "Use «as + adjective + as possible» to say that something should be as quiet, quick or good as it can be.",
+      "es": "Usa «as + adjetivo + as possible» para decir «lo más... posible»."
+     },
+     "correcto": {
+      "en": "The answer is «as»: «be as quiet as possible».",
+      "es": "La respuesta es «as»: «be as quiet as possible» significa estar lo más callado posible."
+     }
+    },
+    "explicacion": "Use «as + adjective + as possible» to say that something should be as quiet, quick or good as it can be. The answer is «as»: «be as quiet as possible»."
+   },
+   {
+    "n": 4,
+    "tipo": "palabra",
+    "correctas": [
+     "that"
+    ],
+    "explica": {
+     "error": {
+      "en": "«As» may look possible, but after «so small» we need «that» to introduce the result.",
+      "es": "«As» puede parecer posible, pero después de «so small» hace falta «that» para introducir la consecuencia."
+     },
+     "regla": {
+      "en": "Use «so + adjective + that» to show the result of something.",
+      "es": "Usa «so + adjetivo + that» para expresar la consecuencia de algo."
+     },
+     "correcto": {
+      "en": "The answer is «that»: the fish was «so small that» they put it back.",
+      "es": "La respuesta es «that»: el pez era tan pequeño que lo devolvieron al agua."
+     }
+    },
+    "explicacion": "Use «so + adjective + that» to show the result of something. The answer is «that»: the fish was «so small that» they put it back."
+   },
+   {
+    "n": 5,
+    "tipo": "palabra",
+    "correctas": [
+     "to"
+    ],
+    "explica": {
+     "error": {
+      "en": "«For» is tempting because of «look for», but that means to search for something.",
+      "es": "«For» tienta por «look for», pero esa expresión significa buscar algo."
+     },
+     "regla": {
+      "en": "The expression «look forward to» is followed by a noun or a verb with -ing.",
+      "es": "La expresión «look forward to» va seguida de un sustantivo o de un verbo en -ing."
+     },
+     "correcto": {
+      "en": "The answer is «to»: «I'm really looking forward to going again».",
+      "es": "La respuesta es «to»: quien escribe tiene muchas ganas de volver a ir."
+     }
+    },
+    "explicacion": "The expression «look forward to» is followed by a noun or a verb with -ing. The answer is «to»: «I'm really looking forward to going again»."
+   },
+   {
+    "n": 6,
+    "tipo": "palabra",
+    "correctas": [
+     "that",
+     "which"
+    ],
+    "explica": {
+     "error": {
+      "en": "«Who» is wrong because we use it for people, and this word refers to «a fish».",
+      "es": "«Who» es incorrecto porque se usa para personas, y esta palabra se refiere a «a fish»."
+     },
+     "regla": {
+      "en": "Use «that» or «which» in a relative clause about a thing or an animal.",
+      "es": "Usa «that» o «which» en una oración de relativo sobre una cosa o un animal."
+     },
+     "correcto": {
+      "en": "Both «that» and «which» work: «a fish that is longer than my arm».",
+      "es": "Valen «that» y «which»: quien escribe quiere pescar un pez que sea más largo que su brazo."
+     }
+    },
+    "explicacion": "Use «that» or «which» in a relative clause about a thing or an animal. Both «that» and «which» work: «a fish that is longer than my arm»."
+   }
+  ],
+  "examen": "b1",
+  "nombreParte": "Open cloze",
+  "minutos": 6,
+  "examenNumero": 17,
+  "id": "g-b1-reading-6-x17"
+ },
+ {
+  "destreza": "writing",
+  "parte": 1,
+  "titulo": "A night walk at the castle",
+  "instrucciones": "Read the email from your friend and the notes. Write your reply in about 100 words.",
+  "items": [
+   {
+    "n": 1,
+    "tipo": "redaccion",
+    "tipoTexto": "email",
+    "enunciado": "You have received this email from your English-speaking friend Hamza.\n\n\"Hi!\nGuess what? Next month there is a night walk around the old castle. A guide dressed as a servant from 500 years ago tells stories, and visitors solve clues to find a secret room. I can get two free tickets. Would you like to come with me? [Note: Say yes and why]\nWe can go on Friday or Saturday. Which day is better for you? [Note: Choose a day and explain]\nThe castle is outside town. How should we get there? [Note: Suggest something]\nIs there anything you want to know before we go? [Note: Ask Hamza a question]\nWrite soon,\nHamza\"\n\nWrite your email to Hamza, using all the notes.",
+    "minPalabras": 90,
+    "maxPalabras": 130,
+    "modelo": "Hi Hamza,\n\nThanks for your email. I would love to come with you! A night walk around the castle sounds really exciting, especially because we can solve clues and look for a secret room.\n\nSaturday is better for me. I have to look after my little cousin on Friday evening, so I cannot go out then.\n\nHow about going there by bus? It stops near the castle gate, so we do not need to ask our parents to drive us. We could meet at the bus station at seven.\n\nI would also like to know one thing. What should we wear? I imagine it will be cold inside those old walls.\n\nSee you soon,\nCorin",
+    "criterios": [
+     "Accepts the invitation and gives a reason",
+     "Chooses Friday or Saturday and explains why",
+     "Suggests a way of getting to the castle",
+     "Asks Hamza at least one clear question",
+     "Uses a friendly greeting and ending, and is about 100 words long"
+    ]
+   }
+  ],
+  "examen": "b1",
+  "nombreParte": "Reply to an email",
+  "minutos": 20,
+  "examenNumero": 17,
+  "id": "g-b1-writing-1-x17"
+ },
+ {
+  "destreza": "writing",
+  "parte": 2,
+  "titulo": "Article or story",
+  "instrucciones": "Choose ONE of these two tasks. Write your answer in about 100 words.",
+  "elegir": 1,
+  "items": [
+   {
+    "n": 1,
+    "tipo": "redaccion",
+    "tipoTexto": "article",
+    "enunciado": "You see this notice in an English-language magazine for students.\n\nARTICLES WANTED: How do you relax before going to sleep?\nWhat do you do in the last hour of your day? Is there anything that stops you from sleeping well? What advice would you give to other students?\nThe best articles will appear in next month's magazine.\n\nWrite your article.",
+    "minPalabras": 90,
+    "maxPalabras": 130,
+    "modelo": "A calm end to a busy day\n\nDo you find it hard to fall asleep? I used to have the same problem, especially before important exams.\n\nNow I follow a simple plan. About an hour before bed, I have a warm shower and prepare my clothes for the next day. Then I make a cup of tea without caffeine and write down anything that worries me.\n\nThe biggest problem for me was my phone. I used to read messages until midnight, so my brain never had a rest. These days it stays in the kitchen.\n\nMy advice is to try one small change this week. You might be surprised how much better you feel!",
+    "criterios": [
+     "Answers the three questions in the notice",
+     "Has a title and is organised in clear paragraphs",
+     "Speaks to the reader in a friendly way",
+     "Gives at least one piece of advice",
+     "Is about 100 words long"
+    ]
+   },
+   {
+    "n": 2,
+    "tipo": "redaccion",
+    "tipoTexto": "story",
+    "enunciado": "Your English teacher has asked you to write a story. Your story must begin with this sentence:\n\n\"As soon as I pressed the button, all the lights in the kitchen started to flash.\"\n\nWrite your story.",
+    "minPalabras": 90,
+    "maxPalabras": 130,
+    "modelo": "As soon as I pressed the button, all the lights in the kitchen started to flash. My parents had just bought a system that controlled the lamps by voice, and I wanted to test it before they came home.\n\n\"Stop!\" I shouted, but the lights changed from white to bright green. Then the radio came on very loudly. I looked for the instructions, although I could hardly see anything.\n\nWhile I was searching under the table, the front door opened. My mother stared at me and laughed. She said one calm word, and everything went back to normal. I had chosen the party setting by mistake!",
+    "criterios": [
+     "Begins with the sentence given",
+     "Tells a clear story with a beginning, a middle and an end",
+     "Uses past tenses correctly",
+     "Uses linking words such as although, while or then",
+     "Is about 100 words long"
+    ]
+   }
+  ],
+  "examen": "b1",
+  "nombreParte": "Article or story",
+  "minutos": 25,
+  "examenNumero": 17,
+  "id": "g-b1-writing-2-x17"
+ },
+ {
+  "destreza": "listening",
+  "parte": 1,
+  "titulo": "Seven short extracts",
+  "instrucciones": "You will hear seven short recordings. For each question, choose the correct answer, A, B or C. You will hear each recording twice.",
+  "audio": {
+   "hablantes": [
+    {
+     "id": "S1",
+     "descripcion": "A woman talking about getting fit",
+     "voz": "en-GB-SoniaNeural"
+    },
+    {
+     "id": "S2",
+     "descripcion": "A man talking about a novel",
+     "voz": "en-GB-ThomasNeural"
+    },
+    {
+     "id": "S3",
+     "descripcion": "A woman, a friend of the shopper",
+     "voz": "en-GB-LibbyNeural"
+    },
+    {
+     "id": "S4",
+     "descripcion": "A man who has been shopping",
+     "voz": "en-GB-RyanNeural"
+    },
+    {
+     "id": "S5",
+     "descripcion": "A woman talking about her pottery class",
+     "voz": "en-US-AriaNeural"
+    },
+    {
+     "id": "S6",
+     "descripcion": "Sandra Mistry, a hotel manager leaving a phone message",
+     "voz": "en-AU-NatashaNeural"
+    },
+    {
+     "id": "S7",
+     "descripcion": "A man speaking to his neighbours at a meeting",
+     "voz": "en-IE-ConnorNeural"
+    },
+    {
+     "id": "S8",
+     "descripcion": "A girl talking about a walk in the forest",
+     "voz": "en-GB-MaisieNeural"
+    }
+   ],
+   "guion": [
+    {
+     "quien": "S1",
+     "texto": "I really wanted to get fitter this winter, so I visited the sports centre. Swimming was my first idea, but the pool is only open to adults very early. My friend loves her dance group, although that class is already full. In the end, I put my name down for the climbing wall. My first lesson is on Monday."
+    },
+    {
+     "pausa": 1500
+    },
+    {
+     "quien": "S2",
+     "texto": "You really should read the novel I finished last night. When I saw it in the library, there was a picture of an old bicycle on the front. Mine is a newer copy, and it just shows a red door. The tall clock is only on the poster for the film, which I haven't seen."
+    },
+    {
+     "pausa": 1500
+    },
+    {
+     "quien": "S3",
+     "texto": "Did you find a present for your sister?"
+    },
+    {
+     "quien": "S4",
+     "texto": "Yes, at last. I wanted to get her a watch, but it was far too expensive."
+    },
+    {
+     "quien": "S3",
+     "texto": "What about that warm scarf you showed me online?"
+    },
+    {
+     "quien": "S4",
+     "texto": "The shop had sold out. So I chose a backpack, which she can take to college."
+    },
+    {
+     "pausa": 1500
+    },
+    {
+     "quien": "S5",
+     "texto": "My pottery class is getting more interesting every week. At the beginning of the course, I made a very simple cup. Last Wednesday, I finally managed to make a bowl, and I'm quite proud of it. The teacher says we'll try a large flat plate next week, which sounds difficult."
+    },
+    {
+     "pausa": 1500
+    },
+    {
+     "quien": "S6",
+     "texto": "Hello, this is Sandra Mistry from the Crown Hotel, about your first day on Monday. You don't need to bring any photographs, because we'll take one here for your staff card. We'll also lend you a white shirt. However, please remember your passport or identity card, so that we can check your details."
+    },
+    {
+     "pausa": 1500
+    },
+    {
+     "quien": "S7",
+     "texto": "Thanks for coming, everyone. I know some of you want to paint the entrance of our building, but the paint hasn't arrived yet. The broken bench in the yard will be repaired by a company next month. So this Saturday, let's collect all the old furniture that people have left downstairs."
+    },
+    {
+     "pausa": 1500
+    },
+    {
+     "quien": "S8",
+     "texto": "We went for a long walk in the forest on Sunday. Dad was hoping to show me some deer, but we only found their footprints. I heard an owl, although I couldn't see it anywhere. Then, on the way back, a fox ran across the path right in front of us!"
+    }
+   ],
+   "veces": 2,
+   "archivo": "audio/g-b1-listening-1-x17.mp3"
+  },
+  "items": [
+   {
+    "n": 1,
+    "tipo": "opciones",
+    "pregunta": "Which activity is the woman going to start?",
+    "opciones": [
+     "swimming in an indoor pool",
+     "climbing on an indoor wall",
+     "dancing with a group"
+    ],
+    "correcta": 1,
+    "explica": {
+     "regla": {
+      "en": "Listen for the final decision. Phrases like 'in the end' often introduce it.",
+      "es": "Fíjate en la decisión final. Expresiones como «in the end» suelen presentarla."
+     },
+     "correcto": {
+      "en": "She says: 'In the end, I put my name down for the climbing wall.'",
+      "es": "La mujer dice: «In the end, I put my name down for the climbing wall», es decir, se apuntó a escalada."
+     },
+     "porOpcion": [
+      {
+       "en": "Swimming was only her 'first idea'; the pool is only open to adults very early.",
+       "es": "Nadar fue solo su «first idea»; la piscina solo abre para adultos muy temprano."
+      },
+      null,
+      {
+       "en": "It is her friend who loves the dance group, and 'that class is already full'.",
+       "es": "Es su amiga o amigo quien disfruta del grupo de baile, y «that class is already full»."
+      }
+     ]
+    },
+    "explicacion": "Listen for the final decision. Phrases like 'in the end' often introduce it. She says: 'In the end, I put my name down for the climbing wall.'"
+   },
+   {
+    "n": 2,
+    "tipo": "opciones",
+    "pregunta": "What is on the front of the man's own copy of the novel?",
+    "opciones": [
+     "a red door",
+     "an old bicycle",
+     "a tall clock"
+    ],
+    "correcta": 0,
+    "explica": {
+     "regla": {
+      "en": "When several versions are described, find the one the question asks about. 'Mine' means the speaker's own.",
+      "es": "Cuando se describen varias versiones, busca la que pide la pregunta. «Mine» significa la suya propia."
+     },
+     "correcto": {
+      "en": "He says: 'Mine is a newer copy, and it just shows a red door.'",
+      "es": "El hombre dice: «Mine is a newer copy, and it just shows a red door»."
+     },
+     "porOpcion": [
+      null,
+      {
+       "en": "The old bicycle was on the book he saw in the library, not on his copy.",
+       "es": "La bicicleta antigua estaba en el libro que vio en la biblioteca, no en su ejemplar."
+      },
+      {
+       "en": "The tall clock is 'only on the poster for the film'.",
+       "es": "El reloj alto está «only on the poster for the film»."
+      }
+     ]
+    },
+    "explicacion": "When several versions are described, find the one the question asks about. 'Mine' means the speaker's own. He says: 'Mine is a newer copy, and it just shows a red door.'"
+   },
+   {
+    "n": 3,
+    "tipo": "opciones",
+    "pregunta": "What has the man bought for his sister?",
+    "opciones": [
+     "a scarf",
+     "a watch",
+     "a backpack"
+    ],
+    "correcta": 2,
+    "explica": {
+     "regla": {
+      "en": "All three things are mentioned. Listen for the verb that shows the real choice, such as 'chose'.",
+      "es": "Se mencionan las tres cosas. Presta atención al verbo que indica la elección real, como «chose»."
+     },
+     "correcto": {
+      "en": "The man says: 'So I chose a backpack, which she can take to college.'",
+      "es": "El hombre dice: «So I chose a backpack, which she can take to college»."
+     },
+     "porOpcion": [
+      {
+       "en": "He could not buy the scarf because 'the shop had sold out'.",
+       "es": "No pudo comprar la bufanda porque «the shop had sold out»."
+      },
+      {
+       "en": "He wanted a watch, but 'it was far too expensive'.",
+       "es": "Quería un reloj, pero «it was far too expensive»."
+      },
+      null
+     ]
+    },
+    "explicacion": "All three things are mentioned. Listen for the verb that shows the real choice, such as 'chose'. The man says: 'So I chose a backpack, which she can take to college.'"
+   },
+   {
+    "n": 4,
+    "tipo": "opciones",
+    "pregunta": "What did the woman make last Wednesday?",
+    "opciones": [
+     "a cup",
+     "a plate",
+     "a bowl"
+    ],
+    "correcta": 2,
+    "explica": {
+     "regla": {
+      "en": "Match the time in the question with the time in the recording: beginning, last Wednesday or next week.",
+      "es": "Relaciona el momento de la pregunta con el del audio: al principio, el miércoles pasado o la semana que viene."
+     },
+     "correcto": {
+      "en": "She says: 'Last Wednesday, I finally managed to make a bowl.'",
+      "es": "La mujer dice: «Last Wednesday, I finally managed to make a bowl»."
+     },
+     "porOpcion": [
+      {
+       "en": "She made the cup 'at the beginning of the course'.",
+       "es": "La taza la hizo «at the beginning of the course»."
+      },
+      {
+       "en": "The plate is for 'next week', so she has not made it yet.",
+       "es": "El plato es para «next week», así que todavía no lo ha hecho."
+      },
+      null
+     ]
+    },
+    "explicacion": "Match the time in the question with the time in the recording: beginning, last Wednesday or next week. She says: 'Last Wednesday, I finally managed to make a bowl.'"
+   },
+   {
+    "n": 5,
+    "tipo": "opciones",
+    "pregunta": "What must the new worker take to the hotel?",
+    "opciones": [
+     "an identity document",
+     "two photographs",
+     "a white shirt"
+    ],
+    "correcta": 0,
+    "explica": {
+     "regla": {
+      "en": "'However' often comes before the important instruction. 'Remember your…' means you must bring it.",
+      "es": "«However» suele ir antes de la instrucción importante. «Remember your…» significa que debes llevarlo."
+     },
+     "correcto": {
+      "en": "The message says: 'please remember your passport or identity card'.",
+      "es": "El mensaje dice: «please remember your passport or identity card»."
+     },
+     "porOpcion": [
+      null,
+      {
+       "en": "The speaker says 'You don't need to bring any photographs'.",
+       "es": "El mensaje dice «You don't need to bring any photographs»."
+      },
+      {
+       "en": "The hotel will lend the worker a white shirt.",
+       "es": "El hotel le prestará una camisa blanca: «We'll also lend you a white shirt»."
+      }
+     ]
+    },
+    "explicacion": "'However' often comes before the important instruction. 'Remember your…' means you must bring it. The message says: 'please remember your passport or identity card'."
+   },
+   {
+    "n": 6,
+    "tipo": "opciones",
+    "pregunta": "What are the neighbours going to do this Saturday?",
+    "opciones": [
+     "paint the entrance of the building",
+     "take away some old furniture",
+     "repair a bench in the yard"
+    ],
+    "correcta": 1,
+    "explica": {
+     "regla": {
+      "en": "'So this Saturday, let's…' introduces the plan, after the other ideas have been rejected.",
+      "es": "«So this Saturday, let's…» presenta el plan, una vez descartadas las otras ideas."
+     },
+     "correcto": {
+      "en": "The man says: 'let's collect all the old furniture that people have left downstairs'.",
+      "es": "El hombre dice: «let's collect all the old furniture that people have left downstairs»."
+     },
+     "porOpcion": [
+      {
+       "en": "They cannot paint yet because 'the paint hasn't arrived'.",
+       "es": "Aún no pueden pintar porque «the paint hasn't arrived yet»."
+      },
+      null,
+      {
+       "en": "A company will repair the bench next month.",
+       "es": "Una empresa arreglará el banco el mes que viene."
+      }
+     ]
+    },
+    "explicacion": "'So this Saturday, let's…' introduces the plan, after the other ideas have been rejected. The man says: 'let's collect all the old furniture that people have left downstairs'."
+   },
+   {
+    "n": 7,
+    "tipo": "opciones",
+    "pregunta": "Which animal did the girl see?",
+    "opciones": [
+     "a fox",
+     "an owl",
+     "a deer"
+    ],
+    "correcta": 0,
+    "explica": {
+     "regla": {
+      "en": "Hearing an animal or finding its footprints is not the same as seeing it.",
+      "es": "Oír un animal o encontrar sus huellas no es lo mismo que verlo."
+     },
+     "correcto": {
+      "en": "She says: 'a fox ran across the path right in front of us'.",
+      "es": "La niña dice: «a fox ran across the path right in front of us»."
+     },
+     "porOpcion": [
+      null,
+      {
+       "en": "She heard an owl but 'couldn't see it anywhere'.",
+       "es": "Oyó un búho, pero «couldn't see it anywhere»."
+      },
+      {
+       "en": "They did not see deer: 'we only found their footprints'.",
+       "es": "No vieron ciervos: «we only found their footprints»."
+      }
+     ]
+    },
+    "explicacion": "Hearing an animal or finding its footprints is not the same as seeing it. She says: 'a fox ran across the path right in front of us'."
+   }
+  ],
+  "examen": "b1",
+  "nombreParte": "Seven short extracts",
+  "minutos": 9,
+  "examenNumero": 17,
+  "id": "g-b1-listening-1-x17"
+ },
+ {
+  "destreza": "listening",
+  "parte": 2,
+  "titulo": "Six short conversations",
+  "instrucciones": "You will hear six short conversations. For each question, choose the correct answer, A, B or C. You will hear each conversation twice.",
+  "audio": {
+   "hablantes": [
+    {
+     "id": "S1",
+     "descripcion": "A woman who likes cycling",
+     "voz": "en-GB-SoniaNeural"
+    },
+    {
+     "id": "S2",
+     "descripcion": "A man talking to a friend about cycling",
+     "voz": "en-GB-RyanNeural"
+    },
+    {
+     "id": "S3",
+     "descripcion": "A man who is planning a dinner",
+     "voz": "en-IE-ConnorNeural"
+    },
+    {
+     "id": "S4",
+     "descripcion": "A woman, a friend of the cook",
+     "voz": "en-US-AriaNeural"
+    },
+    {
+     "id": "S5",
+     "descripcion": "A woman who has been to the theatre",
+     "voz": "en-GB-LibbyNeural"
+    },
+    {
+     "id": "S6",
+     "descripcion": "A man who has been to the theatre",
+     "voz": "en-GB-ThomasNeural"
+    },
+    {
+     "id": "S7",
+     "descripcion": "A woman who is learning magic tricks",
+     "voz": "en-AU-NatashaNeural"
+    },
+    {
+     "id": "S8",
+     "descripcion": "A man, a friend of the beginner magician",
+     "voz": "en-GB-RyanNeural"
+    },
+    {
+     "id": "S9",
+     "descripcion": "A girl, a pupil",
+     "voz": "en-GB-MaisieNeural"
+    },
+    {
+     "id": "S10",
+     "descripcion": "Mrs Costa, a female teacher",
+     "voz": "en-GB-SoniaNeural"
+    },
+    {
+     "id": "S11",
+     "descripcion": "A man who works from home",
+     "voz": "en-GB-ThomasNeural"
+    },
+    {
+     "id": "S12",
+     "descripcion": "A woman, a friend of the office worker",
+     "voz": "en-US-AriaNeural"
+    }
+   ],
+   "guion": [
+    {
+     "quien": "S1",
+     "texto": "Have you tried the new cycle path by the river?"
+    },
+    {
+     "quien": "S2",
+     "texto": "I rode along it on Sunday morning. The surface is lovely and smooth."
+    },
+    {
+     "quien": "S1",
+     "texto": "I agree, and the views are great. But there were so many people on it!"
+    },
+    {
+     "quien": "S2",
+     "texto": "That's true. I had to stop every two minutes because of walkers and dogs."
+    },
+    {
+     "pausa": 1500
+    },
+    {
+     "quien": "S3",
+     "texto": "Six people are coming to dinner on Friday, and I'm getting really nervous."
+    },
+    {
+     "quien": "S4",
+     "texto": "What are you planning to cook for them?"
+    },
+    {
+     "quien": "S3",
+     "texto": "I found a French fish recipe. I've never tried it, but it looks amazing."
+    },
+    {
+     "quien": "S4",
+     "texto": "I wouldn't do that. Make your vegetable curry instead. You've cooked it lots of times, and it's delicious."
+    },
+    {
+     "pausa": 1500
+    },
+    {
+     "quien": "S5",
+     "texto": "So, what did you think of the play last night?"
+    },
+    {
+     "quien": "S6",
+     "texto": "The actors were excellent. I believed every word they said."
+    },
+    {
+     "quien": "S5",
+     "texto": "Me too, especially the woman who played the mother. It was much too long, though."
+    },
+    {
+     "quien": "S6",
+     "texto": "Definitely. They could easily cut half an hour from the second part."
+    },
+    {
+     "pausa": 1500
+    },
+    {
+     "quien": "S7",
+     "texto": "I've been practising magic tricks since the summer. Do you want to see one?"
+    },
+    {
+     "quien": "S8",
+     "texto": "Of course! Are you enjoying it?"
+    },
+    {
+     "quien": "S7",
+     "texto": "I am now. At first I kept dropping the cards, and I almost gave up."
+    },
+    {
+     "quien": "S8",
+     "texto": "And now?"
+    },
+    {
+     "quien": "S7",
+     "texto": "Now I can do five tricks quite well, so I want to learn more."
+    },
+    {
+     "pausa": 1500
+    },
+    {
+     "quien": "S9",
+     "texto": "Mrs Costa, can I ask about my science talk? I've written everything down on three pages."
+    },
+    {
+     "quien": "S10",
+     "texto": "You've clearly worked hard. Are you going to read it all to the class?"
+    },
+    {
+     "quien": "S9",
+     "texto": "I think so. I'm afraid of forgetting something."
+    },
+    {
+     "quien": "S10",
+     "texto": "Put a few key words on small cards. Then you can look at your classmates while you speak."
+    },
+    {
+     "pausa": 1500
+    },
+    {
+     "quien": "S11",
+     "texto": "I've been working from home for two months now."
+    },
+    {
+     "quien": "S12",
+     "texto": "Lucky you! No more crowded trains in the morning."
+    },
+    {
+     "quien": "S11",
+     "texto": "That part is nice, and I get plenty of work done. But I really miss having lunch with the others."
+    },
+    {
+     "quien": "S12",
+     "texto": "Can't you go into the office sometimes?"
+    },
+    {
+     "quien": "S11",
+     "texto": "I'm going to ask my boss about it tomorrow."
+    }
+   ],
+   "veces": 2,
+   "archivo": "audio/g-b1-listening-2-x17.mp3"
+  },
+  "items": [
+   {
+    "n": 1,
+    "tipo": "opciones",
+    "pregunta": "You will hear two friends talking about a cycle path. What do they agree about it?",
+    "opciones": [
+     "It needs a better surface.",
+     "It has rather boring views.",
+     "It is too busy with people."
+    ],
+    "correcta": 2,
+    "explica": {
+     "regla": {
+      "en": "For agreement, listen for one opinion and then a reply such as 'That's true'.",
+      "es": "Para saber en qué coinciden, busca una opinión seguida de una respuesta como «That's true»."
+     },
+     "correcto": {
+      "en": "The woman says 'there were so many people on it' and the man answers 'That's true'.",
+      "es": "La mujer dice «there were so many people on it» y el hombre responde «That's true»."
+     },
+     "porOpcion": [
+      {
+       "en": "The man says 'The surface is lovely and smooth'.",
+       "es": "El hombre dice «The surface is lovely and smooth»."
+      },
+      {
+       "en": "The woman says 'the views are great'.",
+       "es": "La mujer dice «the views are great»."
+      },
+      null
+     ]
+    },
+    "explicacion": "For agreement, listen for one opinion and then a reply such as 'That's true'. The woman says 'there were so many people on it' and the man answers 'That's true'."
+   },
+   {
+    "n": 2,
+    "tipo": "opciones",
+    "pregunta": "You will hear a man talking to a friend about a dinner. What does the friend advise him to do?",
+    "opciones": [
+     "serve a dish he knows well",
+     "try the new fish recipe",
+     "invite a smaller number of guests"
+    ],
+    "correcta": 0,
+    "explica": {
+     "regla": {
+      "en": "'I wouldn't do that' rejects an idea, and 'instead' introduces the advice.",
+      "es": "«I wouldn't do that» rechaza una idea, e «instead» presenta el consejo."
+     },
+     "correcto": {
+      "en": "She says 'Make your vegetable curry instead. You've cooked it lots of times'.",
+      "es": "La amiga dice «Make your vegetable curry instead. You've cooked it lots of times»."
+     },
+     "porOpcion": [
+      null,
+      {
+       "en": "She says 'I wouldn't do that' about the fish recipe he has never tried.",
+       "es": "Sobre la receta de pescado que nunca ha probado, ella dice «I wouldn't do that»."
+      },
+      {
+       "en": "Six guests are mentioned, but she never suggests inviting fewer.",
+       "es": "Se habla de seis invitados, pero ella nunca propone invitar a menos."
+      }
+     ]
+    },
+    "explicacion": "'I wouldn't do that' rejects an idea, and 'instead' introduces the advice. She says 'Make your vegetable curry instead. You've cooked it lots of times'."
+   },
+   {
+    "n": 3,
+    "tipo": "opciones",
+    "pregunta": "You will hear two people talking about a play. What is their opinion of it?",
+    "opciones": [
+     "The acting was good, but it should be shorter.",
+     "The story was good, but the actors were weak.",
+     "The second part was better than the first one."
+    ],
+    "correcta": 0,
+    "explica": {
+     "regla": {
+      "en": "People often give a good point and then a bad one. 'Though' marks the contrast.",
+      "es": "A menudo se da un punto bueno y luego uno malo. «Though» marca el contraste."
+     },
+     "correcto": {
+      "en": "They say 'The actors were excellent' and 'It was much too long, though'.",
+      "es": "Dicen «The actors were excellent» y «It was much too long, though»."
+     },
+     "porOpcion": [
+      null,
+      {
+       "en": "The actors were not weak: the man calls them 'excellent'.",
+       "es": "Los actores no fueron flojos: el hombre dice que fueron «excellent»."
+      },
+      {
+       "en": "The man says they could 'cut half an hour from the second part', so he does not praise it.",
+       "es": "El hombre dice que podrían «cut half an hour from the second part», así que no la elogia."
+      }
+     ]
+    },
+    "explicacion": "People often give a good point and then a bad one. 'Though' marks the contrast. They say 'The actors were excellent' and 'It was much too long, though'."
+   },
+   {
+    "n": 4,
+    "tipo": "opciones",
+    "pregunta": "You will hear a woman talking about magic tricks. How does she feel about her hobby now?",
+    "opciones": [
+     "She is ready to give it up.",
+     "She is keen to continue with it.",
+     "She is bored with practising it."
+    ],
+    "correcta": 1,
+    "explica": {
+     "regla": {
+      "en": "Notice the difference between 'at first' and 'now'. The question asks about now.",
+      "es": "Distingue entre «at first» y «now». La pregunta es sobre el momento actual."
+     },
+     "correcto": {
+      "en": "She says she is enjoying it now and 'I want to learn more'.",
+      "es": "La mujer dice que ahora lo disfruta y «I want to learn more»."
+     },
+     "porOpcion": [
+      {
+       "en": "She 'almost gave up' only at first, when she kept dropping the cards.",
+       "es": "Solo «almost gave up» al principio, cuando se le caían las cartas."
+      },
+      null,
+      {
+       "en": "When asked if she is enjoying it, she answers 'I am now'.",
+       "es": "Cuando le preguntan si lo disfruta, responde «I am now»."
+      }
+     ]
+    },
+    "explicacion": "Notice the difference between 'at first' and 'now'. The question asks about now. She says she is enjoying it now and 'I want to learn more'."
+   },
+   {
+    "n": 5,
+    "tipo": "opciones",
+    "pregunta": "You will hear a girl talking to her teacher. What does the teacher suggest?",
+    "opciones": [
+     "writing a longer text for the talk",
+     "reading all the pages to the class",
+     "using short notes during the talk"
+    ],
+    "correcta": 2,
+    "explica": {
+     "regla": {
+      "en": "Advice is often given with an imperative, for example 'Put…'.",
+      "es": "Los consejos suelen darse en imperativo, por ejemplo «Put…»."
+     },
+     "correcto": {
+      "en": "The teacher says 'Put a few key words on small cards'.",
+      "es": "La profesora dice «Put a few key words on small cards»."
+     },
+     "porOpcion": [
+      {
+       "en": "The girl already has three pages, and the teacher does not ask for more.",
+       "es": "La niña ya tiene tres páginas y la profesora no le pide más."
+      },
+      {
+       "en": "Reading it all is the girl's idea; the teacher wants her to look at her classmates.",
+       "es": "Leerlo todo es idea de la niña; la profesora quiere que mire a sus compañeros."
+      },
+      null
+     ]
+    },
+    "explicacion": "Advice is often given with an imperative, for example 'Put…'. The teacher says 'Put a few key words on small cards'."
+   },
+   {
+    "n": 6,
+    "tipo": "opciones",
+    "pregunta": "You will hear a man talking about working from home. What is his problem?",
+    "opciones": [
+     "He finds it hard to finish his work there.",
+     "He misses spending time with his workmates.",
+     "He dislikes the crowded trains in the morning."
+    ],
+    "correcta": 1,
+    "explica": {
+     "regla": {
+      "en": "After 'That part is nice…', the word 'But' introduces the problem.",
+      "es": "Después de «That part is nice…», la palabra «But» introduce el problema."
+     },
+     "correcto": {
+      "en": "He says 'I really miss having lunch with the others'.",
+      "es": "El hombre dice «I really miss having lunch with the others»."
+     },
+     "porOpcion": [
+      {
+       "en": "He says the opposite: 'I get plenty of work done'.",
+       "es": "Dice lo contrario: «I get plenty of work done»."
+      },
+      null,
+      {
+       "en": "His friend mentions the trains, and avoiding them is a good thing for him now.",
+       "es": "Su amiga menciona los trenes, y ahora evitarlos es algo bueno para él."
+      }
+     ]
+    },
+    "explicacion": "After 'That part is nice…', the word 'But' introduces the problem. He says 'I really miss having lunch with the others'."
+   }
+  ],
+  "examen": "b1",
+  "nombreParte": "Six short conversations",
+  "minutos": 9,
+  "examenNumero": 17,
+  "id": "g-b1-listening-2-x17"
+ },
+ {
+  "destreza": "listening",
+  "parte": 3,
+  "titulo": "A week working at the zoo",
+  "instrucciones": "You will hear a zoo worker talking to some students who are going to work at a zoo for a week. For each question, write ONE word in the gap to complete the notes.",
+  "texto": "MY WEEK AT THE ZOO\n\nWhere to meet each morning: next to the {{1}}\n\nWhat to wear on your feet: {{2}}\n\nAnimals you will help to feed on Monday: the {{3}}\n\nWhat you must bring from home: your own {{4}}\n\nBaby animal that visitors often ask about: the {{5}}\n\nWhat each student will give on Friday: a short {{6}}",
+  "audio": {
+   "hablantes": [
+    {
+     "id": "A",
+     "descripcion": "Rosa Villanueva, a woman who works at a zoo",
+     "voz": "en-AU-NatashaNeural"
+    }
+   ],
+   "guion": [
+    {
+     "quien": "A",
+     "texto": "Good morning, everyone. My name's Rosa Villanueva, and I'll be looking after you during your week at the zoo. Please listen carefully, because there are a few things you need to know."
+    },
+    {
+     "pausa": 800
+    },
+    {
+     "quien": "A",
+     "texto": "We start at half past eight every day. Don't wait for me at the main gate, because it gets very busy there. Instead, we'll meet next to the fountain. It's just behind the ticket office, so you can't miss it."
+    },
+    {
+     "pausa": 800
+    },
+    {
+     "quien": "A",
+     "texto": "Now, what about clothes? We'll give you a green T-shirt, so you don't need to buy anything special. However, you must wear boots. Some students arrive in trainers, but the ground is often wet and dirty."
+    },
+    {
+     "pausa": 800
+    },
+    {
+     "quien": "A",
+     "texto": "On Monday, your first job will be in the children's area. You won't be cleaning the rabbits' house until later in the week. On that first morning, you're going to help us feed the goats. They're very friendly, although they sometimes try to eat people's clothes!"
+    },
+    {
+     "pausa": 800
+    },
+    {
+     "quien": "A",
+     "texto": "You'll have a break for lunch at one o'clock. You can get free water in the staff room, and there are gloves there for you too. But you have to bring your own lunch from home, as the café is only for visitors."
+    },
+    {
+     "pausa": 800
+    },
+    {
+     "quien": "A",
+     "texto": "People will probably ask you questions while you're working. Many of them want to see our baby monkey, which was born last month. The lions are popular too, but they haven't had any babies this year."
+    },
+    {
+     "pausa": 800
+    },
+    {
+     "quien": "A",
+     "texto": "Finally, something about Friday. You don't have to write a report about your week. What we'd like is for each of you to give a short talk to the rest of the group. You can show some photos if you want to. Right, are there any questions?"
+    }
+   ],
+   "veces": 2,
+   "archivo": "audio/g-b1-listening-3-x17.mp3"
+  },
+  "items": [
+   {
+    "n": 1,
+    "tipo": "palabra",
+    "correctas": [
+     "fountain"
+    ],
+    "explica": {
+     "error": {
+      "en": "Some students write \"gate\", but the speaker says \"Don't wait for me at the main gate\".",
+      "es": "Algunos escriben «gate», pero se dice «Don't wait for me at the main gate», es decir, que no se espere allí."
+     },
+     "regla": {
+      "en": "The word \"instead\" often comes before the correct information, after another idea is rejected.",
+      "es": "La palabra «instead» suele ir antes de la información correcta, después de descartar otra idea."
+     },
+     "correcto": {
+      "en": "The answer is \"fountain\": \"we'll meet next to the fountain\".",
+      "es": "La respuesta es «fountain»: «we'll meet next to the fountain»."
+     }
+    },
+    "explicacion": "The word \"instead\" often comes before the correct information, after another idea is rejected. The answer is \"fountain\": \"we'll meet next to the fountain\"."
+   },
+   {
+    "n": 2,
+    "tipo": "palabra",
+    "correctas": [
+     "boots"
+    ],
+    "explica": {
+     "error": {
+      "en": "\"Trainers\" is wrong. Some students wear them, but the ground is often wet and dirty.",
+      "es": "«Trainers» es incorrecto. Algunos estudiantes las llevan, pero el suelo suele estar mojado y sucio."
+     },
+     "regla": {
+      "en": "\"Must\" shows that something is necessary. Listen for what comes after it.",
+      "es": "«Must» indica que algo es obligatorio. Fíjate en lo que viene después."
+     },
+     "correcto": {
+      "en": "The answer is \"boots\": \"you must wear boots\".",
+      "es": "La respuesta es «boots» (botas): «you must wear boots»."
+     }
+    },
+    "explicacion": "\"Must\" shows that something is necessary. Listen for what comes after it. The answer is \"boots\": \"you must wear boots\"."
+   },
+   {
+    "n": 3,
+    "tipo": "palabra",
+    "correctas": [
+     "goats"
+    ],
+    "explica": {
+     "error": {
+      "en": "\"Rabbits\" is tempting, but cleaning the rabbits' house happens later in the week.",
+      "es": "«Rabbits» es tentador, pero la limpieza de la casa de los conejos es más adelante en la semana."
+     },
+     "regla": {
+      "en": "Check the day and the action. Two animals can be mentioned, but only one matches both.",
+      "es": "Comprueba el día y la acción. Pueden mencionarse dos animales, pero solo uno coincide con ambos."
+     },
+     "correcto": {
+      "en": "The answer is \"goats\": \"On that first morning, you're going to help us feed the goats.\"",
+      "es": "La respuesta es «goats» (cabras): «On that first morning, you're going to help us feed the goats»."
+     }
+    },
+    "explicacion": "Check the day and the action. Two animals can be mentioned, but only one matches both. The answer is \"goats\": \"On that first morning, you're going to help us feed the goats.\""
+   },
+   {
+    "n": 4,
+    "tipo": "palabra",
+    "correctas": [
+     "lunch"
+    ],
+    "explica": {
+     "error": {
+      "en": "\"Water\" and \"gloves\" are wrong because you can get them in the staff room.",
+      "es": "«Water» y «gloves» son incorrectas porque se consiguen en la sala del personal."
+     },
+     "regla": {
+      "en": "\"But\" often marks a change from what you are given to what you need to bring.",
+      "es": "«But» suele marcar el paso de lo que te dan a lo que tienes que llevar."
+     },
+     "correcto": {
+      "en": "The answer is \"lunch\": \"you have to bring your own lunch from home\".",
+      "es": "La respuesta es «lunch» (comida): «you have to bring your own lunch from home»."
+     }
+    },
+    "explicacion": "\"But\" often marks a change from what you are given to what you need to bring. The answer is \"lunch\": \"you have to bring your own lunch from home\"."
+   },
+   {
+    "n": 5,
+    "tipo": "palabra",
+    "correctas": [
+     "monkey"
+    ],
+    "explica": {
+     "error": {
+      "en": "\"Lion\" is wrong. Lions are popular, but \"they haven't had any babies this year\".",
+      "es": "«Lion» es incorrecto. Los leones gustan mucho, pero «they haven't had any babies this year»."
+     },
+     "regla": {
+      "en": "When two animals are named, listen for the detail in the question: here, a baby.",
+      "es": "Cuando se nombran dos animales, busca el detalle de la pregunta: aquí, que sea una cría."
+     },
+     "correcto": {
+      "en": "The answer is \"monkey\": \"Many of them want to see our baby monkey\".",
+      "es": "La respuesta es «monkey» (mono): «Many of them want to see our baby monkey»."
+     }
+    },
+    "explicacion": "When two animals are named, listen for the detail in the question: here, a baby. The answer is \"monkey\": \"Many of them want to see our baby monkey\"."
+   },
+   {
+    "n": 6,
+    "tipo": "palabra",
+    "correctas": [
+     "talk"
+    ],
+    "explica": {
+     "error": {
+      "en": "\"Report\" is wrong because the speaker says \"You don't have to write a report\".",
+      "es": "«Report» es incorrecto porque se dice «You don't have to write a report»."
+     },
+     "regla": {
+      "en": "\"Don't have to\" means something is not necessary. The real task often comes next.",
+      "es": "«Don't have to» significa que algo no es necesario. La tarea real suele venir después."
+     },
+     "correcto": {
+      "en": "The answer is \"talk\": each student has \"to give a short talk to the rest of the group\".",
+      "es": "La respuesta es «talk» (charla): cada estudiante tiene que «to give a short talk to the rest of the group»."
+     }
+    },
+    "explicacion": "\"Don't have to\" means something is not necessary. The real task often comes next. The answer is \"talk\": each student has \"to give a short talk to the rest of the group\"."
+   }
+  ],
+  "examen": "b1",
+  "nombreParte": "Notes from a talk",
+  "minutos": 8,
+  "examenNumero": 17,
+  "id": "g-b1-listening-3-x17"
+ },
+ {
+  "destreza": "listening",
+  "parte": 4,
+  "titulo": "A surprise in the stones",
+  "instrucciones": "You will hear an interview with a woman called Tilda Navarro, who found a fossil on a beach. For each question, choose the correct answer, A, B or C. You will hear the interview twice.",
+  "audio": {
+   "hablantes": [
+    {
+     "id": "A",
+     "descripcion": "Dominic, a radio presenter",
+     "voz": "en-GB-ThomasNeural"
+    },
+    {
+     "id": "B",
+     "descripcion": "Tilda Navarro, a nurse who found a fossil",
+     "voz": "en-AU-NatashaNeural"
+    }
+   ],
+   "guion": [
+    {
+     "quien": "A",
+     "texto": "Today in the studio we have Tilda Navarro, a nurse who found a fossil on a beach. Tilda, welcome. What did you think when you first saw it?"
+    },
+    {
+     "quien": "B",
+     "texto": "Not much, to be honest. It was a flat grey stone with some curved lines on it. I thought the sea had probably made those marks. I put it in my coat pocket because it felt nice and smooth."
+    },
+    {
+     "pausa": 700
+    },
+    {
+     "quien": "A",
+     "texto": "But later you took it to the town museum. Why?"
+    },
+    {
+     "quien": "B",
+     "texto": "Well, my brother said I should sell it online, but I wasn't interested in money. And I didn't need anyone to clean it. The thing is, I couldn't stop looking at those lines. I just had to find out what had made them."
+    },
+    {
+     "pausa": 700
+    },
+    {
+     "quien": "A",
+     "texto": "An expert there studied it. How was that?"
+    },
+    {
+     "quien": "B",
+     "texto": "He said it was part of a sea animal that lived millions of years ago. I'd already guessed it might be very old, so that didn't shock me. His words weren't hard to follow either. But he learned so much from one tiny hole! He could even tell that another animal had tried to eat it. I found that amazing."
+    },
+    {
+     "pausa": 700
+    },
+    {
+     "quien": "A",
+     "texto": "In the end, you gave the fossil to the museum. Was that easy?"
+    },
+    {
+     "quien": "B",
+     "texto": "No, it wasn't. Nobody told me I had to do it. For a week it sat on my kitchen table, and I really wanted to keep it there. Then I imagined it in a glass case, where lots of people could enjoy it. Now I'm sure I did the right thing."
+    },
+    {
+     "pausa": 700
+    },
+    {
+     "quien": "A",
+     "texto": "The local newspaper wrote about you. Were you pleased?"
+    },
+    {
+     "quien": "B",
+     "texto": "The photo was fine, although my hair looked terrible! And it was quite a long story, which was kind of them. But they called me a fossil expert. That really annoyed me, because I know almost nothing. The man at the museum is the expert."
+    },
+    {
+     "pausa": 700
+    },
+    {
+     "quien": "A",
+     "texto": "Finally, what's your advice for people who'd like to find one?"
+    },
+    {
+     "quien": "B",
+     "texto": "Some people think you need expensive tools, but you don't. Others say you should only go after a big storm. I found mine on a calm, sunny day. What matters is that you walk slowly and look carefully. Most people rush along the beach and miss everything."
+    },
+    {
+     "quien": "A",
+     "texto": "Tilda, thank you very much."
+    },
+    {
+     "quien": "B",
+     "texto": "You're welcome."
+    }
+   ],
+   "veces": 2,
+   "archivo": "audio/g-b1-listening-4-x17.mp3"
+  },
+  "items": [
+   {
+    "n": 1,
+    "tipo": "opciones",
+    "pregunta": "What did Tilda think when she first saw the stone?",
+    "opciones": [
+     "She was sure that it was very old.",
+     "She believed it was nothing special.",
+     "She thought someone had lost it."
+    ],
+    "correcta": 1,
+    "explica": {
+     "regla": {
+      "en": "For a first reaction, listen for what the speaker thought at that moment, such as 'Not much, to be honest'.",
+      "es": "Para una primera reacción, fíjate en lo que la persona pensó en ese momento, como «Not much, to be honest»."
+     },
+     "correcto": {
+      "en": "She believed it was nothing special: she says 'Not much' and thought 'the sea had probably made those marks'.",
+      "es": "Creyó que no era nada especial: dice «Not much» y pensó que «the sea had probably made those marks»."
+     },
+     "porOpcion": [
+      {
+       "en": "At first she thought 'the sea had probably made those marks', so she did not see it as something very old.",
+       "es": "Al principio pensó que «the sea had probably made those marks», así que no la veía como algo muy antiguo."
+      },
+      null,
+      {
+       "en": "She puts it in her own pocket, but she never says that another person had lost it.",
+       "es": "Ella se la guarda en su bolsillo, pero nunca dice que otra persona la hubiera perdido."
+      }
+     ]
+    },
+    "explicacion": "For a first reaction, listen for what the speaker thought at that moment, such as 'Not much, to be honest'. She believed it was nothing special: she says 'Not much' and thought 'the sea had probably made those marks'."
+   },
+   {
+    "n": 2,
+    "tipo": "opciones",
+    "pregunta": "Why did Tilda take the stone to the museum?",
+    "opciones": [
+     "She wanted to know what had made the lines.",
+     "She hoped to hear how much money it was worth.",
+     "She needed someone to clean it properly."
+    ],
+    "correcta": 0,
+    "explica": {
+     "regla": {
+      "en": "Speakers often reject some reasons first. The real reason may come after 'The thing is'.",
+      "es": "A menudo se descartan primero algunos motivos. El verdadero puede venir después de «The thing is»."
+     },
+     "correcto": {
+      "en": "She wanted to know what had made the lines: 'I just had to find out what had made them'.",
+      "es": "Quería saber qué había hecho las líneas: «I just had to find out what had made them»."
+     },
+     "porOpcion": [
+      null,
+      {
+       "en": "Her brother talked about selling it, but she says 'I wasn't interested in money'.",
+       "es": "Su hermano habló de venderla, pero ella dice «I wasn't interested in money»."
+      },
+      {
+       "en": "She says 'I didn't need anyone to clean it'.",
+       "es": "Dice «I didn't need anyone to clean it»."
+      }
+     ]
+    },
+    "explicacion": "Speakers often reject some reasons first. The real reason may come after 'The thing is'. She wanted to know what had made the lines: 'I just had to find out what had made them'."
+   },
+   {
+    "n": 3,
+    "tipo": "opciones",
+    "pregunta": "What surprised Tilda when the expert studied the fossil?",
+    "opciones": [
+     "how old the sea animal was",
+     "how difficult his words were",
+     "how much one small detail told him"
+    ],
+    "correcta": 2,
+    "explica": {
+     "regla": {
+      "en": "To find what surprised someone, listen for strong words like 'amazing' and check what they describe.",
+      "es": "Para saber qué sorprendió a alguien, busca palabras fuertes como «amazing» y comprueba a qué se refieren."
+     },
+     "correcto": {
+      "en": "It was how much one small detail told him: 'he learned so much from one tiny hole'.",
+      "es": "Fue cuánto le reveló un pequeño detalle: «he learned so much from one tiny hole»."
+     },
+     "porOpcion": [
+      {
+       "en": "She had 'already guessed it might be very old', so that did not shock her.",
+       "es": "Ya había supuesto que podía ser muy antiguo («already guessed it might be very old»), así que no le impactó."
+      },
+      {
+       "en": "She says 'His words weren't hard to follow either'.",
+       "es": "Dice «His words weren't hard to follow either»."
+      },
+      null
+     ]
+    },
+    "explicacion": "To find what surprised someone, listen for strong words like 'amazing' and check what they describe. It was how much one small detail told him: 'he learned so much from one tiny hole'."
+   },
+   {
+    "n": 4,
+    "tipo": "opciones",
+    "pregunta": "How does Tilda feel about giving the fossil to the museum?",
+    "opciones": [
+     "She is sorry that she did not keep it at home.",
+     "It was a hard choice, but she is happy with it.",
+     "She is a bit angry that she had to do it."
+    ],
+    "correcta": 1,
+    "explica": {
+     "regla": {
+      "en": "Feelings can change during an answer. Listen to the end, especially after words like 'Then' and 'Now'.",
+      "es": "Los sentimientos pueden cambiar durante una respuesta. Escucha hasta el final, sobre todo tras «Then» y «Now»."
+     },
+     "correcto": {
+      "en": "It was a hard choice, but she is happy: it wasn't easy, and 'Now I'm sure I did the right thing'.",
+      "es": "Fue una decisión difícil, pero está contenta: no fue fácil y «Now I'm sure I did the right thing»."
+     },
+     "porOpcion": [
+      {
+       "en": "She wanted to keep it for a while, but now she is 'sure I did the right thing'.",
+       "es": "Durante un tiempo quiso quedársela, pero ahora está segura de que hizo lo correcto («sure I did the right thing»)."
+      },
+      null,
+      {
+       "en": "She was not forced: 'Nobody told me I had to do it'.",
+       "es": "Nadie la obligó: «Nobody told me I had to do it»."
+      }
+     ]
+    },
+    "explicacion": "Feelings can change during an answer. Listen to the end, especially after words like 'Then' and 'Now'. It was a hard choice, but she is happy: it wasn't easy, and 'Now I'm sure I did the right thing'."
+   },
+   {
+    "n": 5,
+    "tipo": "opciones",
+    "pregunta": "What annoyed Tilda about the newspaper story?",
+    "opciones": [
+     "the way her hair looked in the photo",
+     "the small amount of space it was given",
+     "the way it described what she knows"
+    ],
+    "correcta": 2,
+    "explica": {
+     "regla": {
+      "en": "Several details may be mentioned. Choose the one joined to the feeling in the question: 'annoyed'.",
+      "es": "Pueden mencionarse varios detalles. Elige el que va unido al sentimiento de la pregunta: «annoyed»."
+     },
+     "correcto": {
+      "en": "It was how it described what she knows: 'they called me a fossil expert. That really annoyed me'.",
+      "es": "Fue cómo describía sus conocimientos: «they called me a fossil expert. That really annoyed me»."
+     },
+     "porOpcion": [
+      {
+       "en": "She jokes that her hair 'looked terrible', but says 'The photo was fine'.",
+       "es": "Bromea con que su pelo «looked terrible», pero dice «The photo was fine»."
+      },
+      {
+       "en": "She says 'it was quite a long story, which was kind of them'.",
+       "es": "Dice «it was quite a long story, which was kind of them»."
+      },
+      null
+     ]
+    },
+    "explicacion": "Several details may be mentioned. Choose the one joined to the feeling in the question: 'annoyed'. It was how it described what she knows: 'they called me a fossil expert. That really annoyed me'."
+   },
+   {
+    "n": 6,
+    "tipo": "opciones",
+    "pregunta": "What does Tilda think is most important if you want to find a fossil?",
+    "opciones": [
+     "taking your time and looking closely",
+     "buying good tools before you start",
+     "going to the beach after bad weather"
+    ],
+    "correcta": 0,
+    "explica": {
+     "regla": {
+      "en": "The phrase 'What matters is' introduces the idea that the speaker thinks is most important.",
+      "es": "La expresión «What matters is» presenta la idea que la persona considera más importante."
+     },
+     "correcto": {
+      "en": "Taking your time and looking closely: 'What matters is that you walk slowly and look carefully'.",
+      "es": "Ir con calma y mirar bien: «What matters is that you walk slowly and look carefully»."
+     },
+     "porOpcion": [
+      null,
+      {
+       "en": "Some people think you need expensive tools, but Tilda says 'you don't'.",
+       "es": "Hay quien cree que hacen falta herramientas caras, pero Tilda dice «you don't»."
+      },
+      {
+       "en": "Others say this, but she found hers 'on a calm, sunny day'.",
+       "es": "Otros lo dicen, pero ella encontró el suyo «on a calm, sunny day»."
+      }
+     ]
+    },
+    "explicacion": "The phrase 'What matters is' introduces the idea that the speaker thinks is most important. Taking your time and looking closely: 'What matters is that you walk slowly and look carefully'."
+   }
+  ],
+  "examen": "b1",
+  "nombreParte": "An interview",
+  "minutos": 9,
+  "examenNumero": 17,
+  "id": "g-b1-listening-4-x17"
+ },
+ {
+  "destreza": "speaking",
+  "parte": 1,
+  "titulo": "Interview",
+  "instrucciones": "Answer the examiner's questions about yourself and your life. Give a reason or an example in each answer.",
+  "items": [
+   {
+    "n": 1,
+    "tipo": "hablar",
+    "interlocutor": "Good morning. My name is Mrs Ellwood. I'm going to be your examiner today. First, I'd like to ask you some questions about yourself.",
+    "preguntas": [
+     "Can you tell me about the area where you live?",
+     "What do you enjoy most about your school or your job?",
+     "What do you like doing when you have some free time?",
+     "Which meal do you most enjoy, and why?",
+     "What would you like to learn to do in the future?",
+     "Can you tell me about a holiday that you really enjoyed?"
+    ],
+    "segundos": 120,
+    "modelo": "A good answer replies directly to each question and adds a reason, a detail or an example. It uses the present simple for habits, the past simple or present perfect for experiences, and phrases such as 'I'd like to' or 'I'm going to' for plans. Answers are usually two or three sentences long."
+   }
+  ],
+  "examen": "b1",
+  "nombreParte": "Interview",
+  "minutos": 2,
+  "examenNumero": 17,
+  "id": "g-b1-speaking-1-x17"
+ },
+ {
+  "destreza": "speaking",
+  "parte": 2,
+  "titulo": "Describing a photo",
+  "instrucciones": "Each candidate describes one photograph for about one minute. Say what you can see, where the people are and what they are doing.",
+  "items": [
+   {
+    "n": 1,
+    "tipo": "hablar",
+    "interlocutor": "Now I'd like each of you to talk on your own about a photograph. Candidate A, here is your photograph. It shows people in a dance class. You have about one minute.",
+    "preguntas": [
+     "Please tell us what you can see in your photograph."
+    ],
+    "imagenes": [
+     "A bright dance studio with a wooden floor and a very large mirror. Five adults of different ages, in comfortable T-shirts and trainers, are trying to copy their teacher. The teacher stands at the front with both arms in the air and a big smile. One older man is turning the wrong way and laughing. Water bottles and bags are lying next to the wall, and sunlight comes in through tall windows."
+    ],
+    "segundos": 60,
+    "modelo": "A good answer describes the place (a dance studio), the people and their clothes, and what they are doing, using the present continuous. It mentions details such as the mirror, the bags and the man who is turning the wrong way. It uses phrases like 'in the background' or 'next to', and guesses how people feel with 'they might be' or 'he looks'."
+   },
+   {
+    "n": 2,
+    "tipo": "hablar",
+    "interlocutor": "Thank you. Candidate B, here is your photograph. It shows people on a camping trip. You have about one minute.",
+    "preguntas": [
+     "Please tell us what you can see in your photograph."
+    ],
+    "imagenes": [
+     "Two young women are putting up an orange tent in a green forest clearing late in the afternoon. One is kneeling on the grass and holding a long metal pole. The other is reading the instructions with a confused face. Two big rucksacks, a rolled sleeping bag and a small cooking pot are on the ground. Dark clouds are appearing above the tall trees."
+    ],
+    "segundos": 60,
+    "modelo": "A good answer says where the women are, what each one is doing and which objects are on the ground. It describes the colours, the trees and the weather. It makes guesses such as 'they must be camping', 'it might rain soon' or 'she doesn't seem to understand the instructions'."
+   }
+  ],
+  "examen": "b1",
+  "nombreParte": "Describing a photo",
+  "minutos": 3,
+  "examenNumero": 17,
+  "id": "g-b1-speaking-2-x17"
+ },
+ {
+  "destreza": "speaking",
+  "parte": 3,
+  "titulo": "Collaborative task",
+  "instrucciones": "Talk together with your partner. Discuss all the ideas, give your opinions and try to reach a decision.",
+  "items": [
+   {
+    "n": 1,
+    "tipo": "hablar",
+    "interlocutor": "Now I'd like you to talk about something together for about two minutes. Here is a situation and some ideas for you to discuss. First you have some time to look at the task.",
+    "preguntaCentral": "A teenager is going to wash the family car every weekend to get some pocket money. Talk together about the things the family should agree on before the job starts, and decide which two are the most important.",
+    "ideas": [
+     "how much money to pay",
+     "which day to do it",
+     "cleaning the inside too",
+     "saving water",
+     "checking the work afterwards"
+    ],
+    "preguntas": [
+     "Which two things are the most important for the family to agree on?"
+    ],
+    "segundos": 120,
+    "segundosLectura": 10,
+    "modelo": "A good answer discusses several of the ideas with reasons, for example that a clear price avoids arguments or that using a bucket saves water. Both students ask for each other's opinion, agree or disagree politely, make suggestions with 'we could' or 'what about', and finish by choosing two things."
+   }
+  ],
+  "examen": "b1",
+  "nombreParte": "Collaborative task",
+  "minutos": 4,
+  "examenNumero": 17,
+  "id": "g-b1-speaking-3-x17"
+ },
+ {
+  "destreza": "speaking",
+  "parte": 4,
+  "titulo": "Discussion",
+  "instrucciones": "Answer the examiner's questions and discuss your ideas with your partner. Explain your opinions.",
+  "items": [
+   {
+    "n": 1,
+    "tipo": "hablar",
+    "interlocutor": "You have been talking about washing the family car for pocket money. Now I'd like to ask you some more questions about this.",
+    "preguntas": [
+     "Would you enjoy washing a car to get some pocket money? Why or why not?",
+     "What jobs do you do, or did you use to do, to help at home?",
+     "Do you think children should be paid for helping their families? Why?",
+     "If you got some money for washing a car, would you spend it or save it?",
+     "What other ways can young people earn a little money where you live?"
+    ],
+    "segundos": 180,
+    "modelo": "A good answer gives a clear opinion and supports it with reasons and personal examples. It uses 'used to' for past habits, the second conditional for imagined situations and modals such as 'should' or 'have to'. The students react to each other with phrases like 'I agree' or 'I see what you mean, but'."
+   }
+  ],
+  "examen": "b1",
+  "nombreParte": "Discussion",
+  "minutos": 3,
+  "examenNumero": 17,
+  "id": "g-b1-speaking-4-x17"
+ }
+]
