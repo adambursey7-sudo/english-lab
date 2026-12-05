@@ -1,0 +1,56 @@
+REVISIÓN UNO A UNO · B1 examen 19 (nuevo, hecho con el generador que da un tema propio a cada parte)
+Fecha: 5/12/2026, tanda 17. Resuelto entero sin ver la clave (por un revisor aparte) y comparado después.
+
+VEREDICTO: LISTO CON CAMBIOS (un hombre con voz de mujer en el Listening 2, un hotel en dos Listening, la misma
+bici roja reparada en la lectura 4 y en la foto del Speaking 2, y letras en serie entre los Listening 1 y 4).
+
+CÓMO SE HIZO
+- Generador: nota 9,9 sobre 10, 7 llamadas a Claude. Avisaba de que los Listening 1 y 2 giraban alrededor de un
+  hotel.
+- Temas: una noche de acampada con ruidos raros, una regata de remo en el puerto, una exposición de fotos en el
+  salón del colegio, un vecino nuevo que hace ruido (batería), trabajar los sábados en una librería, un horno de
+  pizza hecho por una clase, una estación meteorológica en el colegio, un día en cama con un resfriado.
+
+RESULTADO A CIEGAS
+- 57 de 57 (Reading y Use of English 32, Listening 25). Ninguna distinta. (Tras reordenar las opciones del
+  Listening 4, la comparación da ahora 55 de 57: las preguntas 2 y 6 cambian de letra, no de respuesta.)
+
+LO QUE HE CAMBIADO
+- Listening 2, conversación 2: el hombre que juega al voleibol hablaba con en-AU-NatashaNeural (voz de mujer).
+  Ahora en-AU-WilliamNeural. Regrabado.
+- Listening 1, extracto 5: la mujer iba «to the hotel» y el Listening 2 (conversación 1) trata de un hotel que no
+  era como en las fotos. Ahora coge el tren «into town» y dice «See you at your flat!»; la pregunta es «How will
+  the woman travel to her friend's flat?». Las opciones y las explicaciones no cambian. Regrabado.
+- Speaking 2, foto A: era un taller de bicis con una bici roja a la que arreglan una rueda, y la foto más votada
+  de la lectura 4 es «an old man who was repairing a red bicycle». Ahora es una tienda de reparar móviles (cambian
+  la pantalla rota con un destornillador); el modelo de respuesta va con ella. Sigue siendo «someone repairing
+  something» y no toca el tema de las partes 3 y 4 (resfriado).
+- Letras: el Listening 1 (B C A C B A C) y el Listening 4 (B C A C A B) empezaban igual. Reordenadas las opciones
+  de las preguntas 2 y 6 del Listening 4 con sus explicaciones: ahora B B A C A C (dos de cada letra).
+
+LO QUE ESTÁ BIEN
+- Una sola respuesta defendible en todas las preguntas. Lectura 5: «enjoys/keeps to practise» y «suggested/
+  considered to put» no son gramaticales; lectura 6 ya acepta «on/onto» y «who/that»; Listening 3 acepta singular
+  y plural.
+- Lectura 2: las tres sobrantes (A erizo, E nueces, G radio) se parecen a las buenas pero fallan en algo claro; la
+  madre de la pregunta 2 tiene un hijo y el texto F habla de «my little girl», sin que eso cambie la respuesta.
+- Listening: todas las respuestas se oyen; las opciones malas también se nombran y se descartan (anillo y moneda,
+  tenis y piscina, sopa y huevos, valla y flores, tren y taxi, reloj y bufanda, cojines y cesta; en el Listening 4,
+  notas, amigos, errores, aburrimiento, reparar, hablar en clase, dinero del director). Las buenas no copian el
+  audio. Voces distintas dentro de cada conversación; la niña del extracto 7 con voz de niña.
+- Audios comprobados con ffprobe y ffmpeg, sin errores de lectura: L1 148 s, L2 143 s (los dos regrabados), L3
+  116 s, L4 152 s.
+- Writing con temas propios (grupo de estudio de mates, árboles en la calle, clase de punto) y modelos dentro de
+  las palabras (email 106, artículo 104, historia 102). Speaking con un solo examinador (Ms Ormerod).
+- citas-explicaciones: 0. repaso-banco: nada. 57 de 57 explicaciones en tres partes. npm test (439 de 439) y
+  typecheck en verde.
+
+PENDIENTE
+- Vecino ruidoso: la lectura 5 (un vecino que toca la batería de noche) no repite de forma clara al B1 16, donde
+  el vecino solo invita a una fiesta en una conversación corta del Listening 2 («don't worry about the music»).
+  Se deja; si Adam quiere evitar el tema del vecino en dos B1, cambiar la lectura 5.
+- Una lectura del B1 16 (noche en un castillo) y la lectura 2 de este examen tienen golpes nocturnos que resultan ser cosas de un árbol (rama allí,
+  nueces aquí). No es del mismo examen; se deja.
+- Falta añadir ['b1', 19] a EXIGIDOS en src\banco\explica.test.ts (lo hace Adam).
+- Audios regrabados que conviene oír: g-b1-listening-1-x19 (extracto 5) y g-b1-listening-2-x19 (voz nueva del
+  hombre del voleibol).
