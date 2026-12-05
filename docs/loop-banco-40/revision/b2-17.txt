@@ -1,0 +1,46 @@
+REVISIÓN UNO A UNO · B2 examen 17 (nuevo, hecho con el generador que da un tema propio a cada parte)
+Fecha: 5/12/2026, tanda 15. Resuelto entero sin ver la clave (por un revisor aparte) y comparado después.
+
+VEREDICTO: LISTO CON CAMBIOS (dos repeticiones entre partes de las que avisó el generador, una lectura que
+regalaba dos palabras de la formación de palabras, una alternativa que pasaba de las cinco palabras y un nombre
+repetido). Ningún audio regrabado.
+
+CÓMO SE HIZO
+- Generador: nota 7,9 sobre 10; se quedó fuera solo porque la explicación «correcto» de la pregunta 10 de la
+  lectura 7 tenía el español igual que el inglés. Arreglada a mano y admitido con scripts/admitir.mjs (nota 9,8).
+  10 llamadas a Claude. Avisó de dos repeticiones leves: la lectura 4 y el Listening 2 giran alrededor de la
+  rodilla («knee»), y la lectura 5 regala la respuesta de la pregunta 1 de la lectura 3 («uncomfortable»). Las dos
+  eran verdad y están arregladas.
+- Temas: una isla que limita los turistas, un cocinero que solo usa productos de la zona, alumnos mentores, un
+  colegio que da clase al aire libre todo el año, perros de terapia en los colegios, la historia de un reloj de
+  torre, las bicis eléctricas y el debate entre ciclistas, el teatro aficionado y su gente, tres generaciones bajo
+  el mismo techo, un pueblo con su propia moneda.
+
+RESULTADO A CIEGAS
+- 82 de 82 (Reading y Use of English 52, Listening 30). Ninguna distinta.
+
+LO QUE HE CAMBIADO
+- Lectura 5: «a slightly uncomfortable question» regalaba «uncomfortable» (lectura 3, pregunta 1); ahora «a
+  slightly unsettling question» (texto y explicación). La opción B de la pregunta 6 decía «such an uncomfortable
+  and wasted morning»; ahora «such a cold and wasted morning». «With great patience» enseñaba la forma «patience»
+  de la lectura 3, pregunta 3 («impatience»); ahora «with great care» (texto y explicación de la opción B, pregunta 2).
+- Lectura 4, pregunta 4: la rodilla de Arthur repetía la operación de rodilla de Stefan (Listening 2, pregunta 5);
+  ahora le revisan la vista («have his eyes examined»), con sus explicaciones.
+- Lectura 4, pregunta 2: quitada la alternativa «wishes that she hadn't spent» (seis palabras; la contracción
+  cuenta como dos).
+- Lectura 2, pregunta 1: también vale «those» («none of those is produced»).
+- Listening 1: la alumna del extracto 3 se llamaba Maeve, igual que la ponente del Listening 2; ahora Tessa. El
+  nombre no se dice en el audio, así que no hay que regrabar.
+
+LO QUE ESTÁ BIEN
+- Clave correcta en todo; una sola respuesta defendible en las de elegir; transformaciones de 2 a 5 palabras;
+  letras bien repartidas (lectura 1 B D C A B D A C; Listening 4 B C A C A B C).
+- Listening: las respuestas se oyen y las opciones malas también se nombran; en el Listening 3 las tres letras que
+  sobran (B, G, H) se descartan en el audio. Voces sin repetir dentro de una conversación; un solo examinador
+  (Ms Ellwood); fotos de la parte 2 (concentrarse, problemas prácticos) distintas de la parte 3 (moneda local).
+- Writing: tareas de temas distintos entre sí y de las lecturas y los Listening.
+- citas-explicaciones: 0. repaso-banco: nada. 82 de 82 explicaciones en tres partes. npm test y typecheck en verde.
+
+PENDIENTE
+- Nada para Adam. ['b2', 17] queda por añadir a EXIGIDOS en src\banco\explica.test.ts (lo hace quien coordina la
+  tanda, porque otro revisor estaba editando ese archivo a la vez).
