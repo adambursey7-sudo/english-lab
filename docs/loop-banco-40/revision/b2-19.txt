@@ -1,0 +1,68 @@
+REVISIÓN UNO A UNO · B2 examen 19 (nuevo, hecho con el generador que da un tema propio a cada parte)
+Fecha: 5/12/2026. Resuelto entero sin ver la clave y comparado después.
+
+VEREDICTO: LISTO CON CAMBIOS (dos listas de opciones copiadas de los B2 17 y 18, demasiadas C en el Listening,
+tres nombres repetidos del B2 18 y dos temas que se cruzaban entre Writing y Speaking; todo arreglado).
+Ningún audio regrabado.
+
+CÓMO SE HIZO
+- Generador: nota 7,9 sobre 10 → quedó fuera solo porque el texto de la lectura 1 tenía vocabulario demasiado
+  básico. Se reescribió a mano sin tocar huecos ni citas y se admitió con scripts/admitir.mjs (nota 9,7).
+  9 llamadas a Claude. Variedad 7: una letra era la correcta en el 34 % de las preguntas y dos listas de
+  opciones se repetían.
+- Temas: un banco de tiempo donde la moneda son las horas, alquilar ropa en vez de comprarla, vacaciones en casa
+  en vez de en el extranjero, coleccionar cámaras antiguas, un año dando la vuelta al mundo en velero, los
+  patinetes eléctricos y lo que se discute de ellos, tirar menos comida en un supermercado, una playa que
+  desaparece cada invierno, una escuela en el bosque, el experimento de ir andando al trabajo.
+
+RESULTADO A CIEGAS
+- 82 de 82 (Reading y Use of English 52, Listening 30). Ninguna distinta. (Tras reordenar las opciones de dos
+  preguntas del Listening, la comparación con mis respuestas de antes da 80 de 82: son esas dos, a propósito.)
+
+LO QUE HE CAMBIADO
+- Lectura 1, hueco 4: la lista price/cost/value/worth era la misma del hueco 8 del B2 17 → equal / valuable /
+  costly / worth (sigue la D), con explicaciones nuevas de cada opción mala.
+- Lectura 1, hueco 6: la lista Despite/However/Whereas/Although estaba ya en los B2 17 y 18 → Otherwise /
+  However / Therefore / Instead (sigue la B), con explicaciones nuevas.
+- Lectura 1 reescrita (vocabulario nuevo): suena natural; solo «I would tell you to give it a go» → «I would urge
+  you to give it a go» (texto y explicación del hueco 8). El resto («no interest whatsoever», «scheme»,
+  «newcomers find this principle puzzling», «fully booked») se deja: es B2 y está bien usado.
+- Letras: la C salía en el 34 % de las preguntas de A/B/C(/D). Listening 1, pregunta 5: la correcta pasa de C a
+  A; Listening 4, pregunta 7: de C a B (solo se reordenan las opciones y sus explicaciones; no se dicen en el
+  audio). Ahora: A 9, B 9, C 8, D 3.
+- Nombres repetidos del B2 18: lectura 7 «Goran Lisowski» → «Augustin Lisowski», «Lamar Goodwin» → «Bertrand
+  Goodwin»; lectura 1 «Rafael Quintero» → «Ignacio Quintero» (sin pronombres que cambiar).
+- Writing 2, email: Mustafa empezaba en una clínica de animales, y el segundo par de fotos del Speaking 2 es de
+  gente con animales → recepción de un polideportivo («a sports centre»); en el modelo, «worried about their pet»
+  → «in a hurry to get to a class».
+- Speaking 2, primer par de fotos: gente haciendo música, igual que la reseña de música del Writing 2 → gente
+  celebrando ocasiones especiales (cumpleaños de familia en un parque / despedida de una compañera en la
+  oficina), con preguntas y modelo nuevos.
+- Alternativas que faltaban: transformación 1 «have someone/somebody paint the stairs»; transformación 2 «wish
+  that I had studied» / «wish that I'd studied»; Listening 2, hueco 4, horas «12:00», «12.00», «12 pm», «12pm»,
+  «12 noon», «twelve noon».
+
+LO QUE ESTÁ BIEN
+- Clave correcta en todo; una sola respuesta defendible en las de elegir (probadas las opciones malas en cada
+  hueco); transformaciones de 2 a 5 palabras; raíces de la formación de palabras correctas y sin otra palabra de
+  la misma raíz que quepa.
+- Letras: lectura 1 C A B D C B D A; lectura 5 C A D B C A; lectura 6 C F A G E B (sobra D, que choca con
+  «on my own»); lectura 7 C A D B A C B D A C; Listening 1 B C A B A A C B; Listening 4 B A C B C A B.
+- Listening: las respuestas se oyen y las opciones malas también se nombran; en el Listening 3 las tres letras
+  que sobran (E, G, H) se descartan en el audio; en el Listening 2 cada hueco tiene su distractor (fruta/leche,
+  carteles, las siete, helado, el colegio, enterrar, cajas pesadas). Numeración sin repetidos. Voces sin
+  repetir dentro de una conversación; un solo examinador (Ms Orwin).
+- Lectura 7: frases con «This person…», sin pronombres que delaten. Lectura 5: «the writer» sin género.
+- Writing: modelos dentro de 140–190 (171, 174, 179, 173 tras el cambio del email); criterios correctos.
+- citas-explicaciones: 0. repaso-banco: nada. 82 de 82 explicaciones en tres partes. npm test (27 archivos,
+  441 pruebas, ningún fallo) y typecheck en verde.
+
+PENDIENTE
+- Para Adam: el Listening 4 (escuela en el bosque, una maestra que saca a primaria al aire libre todo el año)
+  repite claramente el asunto de la lectura 5 del B2 17 («Lessons Under the Sky», un maestro que da clase al
+  aire libre). Cambiarlo es escribir y regrabar una entrevista entera; no lo he forzado. Que decida si se deja
+  o se rehace.
+- Leve, se deja: la lectura 7 (patinetes eléctricos) toca el mismo campo que el Listening 2 del B2 17 (bicis
+  eléctricas en un club de ciclismo), pero el asunto es otro; y dentro del examen la lectura 7 y el Speaking
+  3–4 (ir andando al trabajo) hablan los dos de cómo se va al trabajo, con vocabulario distinto.
+- ['b2', 19] queda por añadir a EXIGIDOS en src\banco\explica.test.ts (lo hace quien coordina la tanda).
