@@ -3,10 +3,10 @@ Plan: docs\loop-banco-40.txt
 
 AVANCE DE EXÁMENES (meta: 40 de cada tipo)
 Tipo   Hechos   Revisados uno a uno   Faltan
-C1       31           16                 9
-B2       18           18                22
-B1       18           16                22
-PAU      32           17                 8
+C1       32           17                 8
+B2       19           19                21
+B1       19           17                21
+PAU      33           18                 7
 
 CUPO GASTADO EN EXÁMENES NUEVOS: 140 llamadas (B2 2: 8; PAU 15: 4; C1 15: 9; B1 3: 8; PAU 16: 2; B2 3: 8; PAU 17:
 3; C1 16: 10; B1 4: 9; B2 4: 8; PAU 18: 3; C1 17: 10; B1 5: 8; B2 5: 8; PAU 19: 3; C1 18: 9;
@@ -64,6 +64,21 @@ TANDA 16 (5/12, CERRADA): B1 18: 7; B2 18: 7; PAU 32: 2; C1 31: 9 (25 llamadas).
   regalaban otra respuesta («unpleasant»), opciones del Listening copiadas del audio y, en la PAU, diálogo y
   situaciones que repetían el texto y pruebas del verdadero/falso que no cubrían la frase entera.
   Siguiente: tanda 17 (B1 19, B2 19, PAU 33, C1 32).
+
+TANDA 17 (5/12, CERRADA): B1 19: 7; B2 19: 9; PAU 33: 2; C1 32: 17 (35 llamadas). Faltan 57 exámenes.
+  A ciegas: B1 19 57/57, B2 19 82/82, PAU 33 10/10, C1 32 86/86. Commits 76a745f, d8ee7c5, 44e8f7a, c3975c9.
+  · B1 19: el hombre del voleibol del Listening 2 hablaba con voz de mujer y el Listening 1 repetía el hotel del 2.
+    REGRABADOS Listening 1 y 2 (por oír).
+  · B2 19 (7,9): vocabulario básico en la lectura 1; reescrita y admitida (9,7). Listas de opciones repetidas de los
+    B2 17 y 18, nombres repetidos del B2 18 y letras mal repartidas, arreglados.
+  · C1 32: se cortó en el tope de 11 llamadas (Listening 4 con 5,9 % de palabras largas, mínimo 6 %); relanzado,
+    rehizo esa parte y dos dudosas (17 llamadas en total, la más cara hasta ahora). Revisado hueco a hueco: bien.
+  PENDIENTE para Adam: el Listening 4 del B2 19 (escuela en el bosque) repite la lectura 5 del B2 17 (clases al
+  aire libre); cambiarlo es reescribir y regrabar la entrevista. Rozan también: la lectura 5 del B1 19 (vecino que
+  toca la batería) con el vecino de la fiesta del B1 16, y los golpes de noche que vienen de un árbol (B1 19
+  lectura 2 y B1 16).
+  Comprobado al cerrar: 443 pruebas, tipos, build, build:pages, build:producto y test:producto en verde.
+  Siguiente: tanda 18 (B1 20, B2 20, PAU 34, C1 33).
 
 REPARTO EN SESIONES PARALELAS (30/11, lo pidió Adam: «terminar lo antes posible, si quieres más sesiones me lo
 pides»). Instrucciones para él: docs\loop-banco-40\sesiones\LEEME-para-Adam.txt. Receta común: como-revisar.txt.
