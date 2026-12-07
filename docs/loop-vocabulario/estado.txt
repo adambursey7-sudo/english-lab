@@ -1,0 +1,28 @@
+LOOP VOCABULARIO - estado (7/12/2026). PARADO por Adam al acabar la primera vuelta; se retoma cuando el diga.
+Rama loop/vocabulario, carpeta C:/dev/english-lab-t-vocabulario. Solo commits locales.
+Enlace de bocetos: (pendiente: todavia no hay pantallas que capturar)
+
+PASOS
+1 palabras: HECHO. 442 entradas, 395 distintas, comparadas una a una con vocab.json.
+2 audio: GRABADO (386 mp3 en public/vocab, 2 MB; hay menos que palabras porque envy (n)/(v) y similares comparten).
+  Los mp3 no entran en la precache. Falta: reproducirlos en la app y quitar public/vocab de la version de venta
+  (EXCLUIR en scripts/preparar-producto.mjs, y comprobarlo en scripts/comprobar-producto.mjs).
+  Nadie ha escuchado aun: row (pelea), tear (lagrima), object to, present with, increase in, use of (recortados de frase).
+3 siete juegos: SIN HACER la pantalla.
+4 quien lo ve: regla hecha y probada (veVocabulario); falta la entrada en Inicio.tsx / App.tsx.
+5 que salgan todas: motor hecho y probado (palabrasDeRonda, progreso); falta elegir lista y contador en pantalla.
+6 tres juegos nuevos: motor hecho (opcionesPreposicion, opcionesPhrasal, opcionesFamilia); falta la pantalla.
+7 fallos con pruebas: hechas las del motor (src/vocabulario/motor.test.ts); revisar al hacer las pantallas.
+8 prueba final: la simulacion del motor ve las 395; falta navegador a 390 px, builds, producto y /code-review low.
+
+SIGUIENTE
+Crear src/vocabulario/Juegos.tsx, Pantalla.tsx, audio.ts y vocabulario.css, y engancharlos en Inicio y App.
+
+DECISIONES
+- Listas en src/vocabulario/listas/*.txt (formato en LEEME.md de esa carpeta). Otra unidad = otro .txt + grabar audios.
+- El hueco de cada ejemplo va entre corchetes: sirve para irregulares y separados.
+- En los juegos de hueco y en el dictado, ensenar la traduccion como pista: asi solo vale una respuesta.
+- Guardar cada respuesta al momento con apuntar(), para no perder la ronda si sale a medias.
+- Un solo elemento Audio reutilizado (iPhone); si play() falla por AbortError/NotAllowedError, no usar la voz del movil.
+- Acertar otra vez el mismo dia no sube de caja (si no, se daria por aprendida en una tarde).
+- Juego con menos de 4 palabras utiles en la lista elegida: desactivado.

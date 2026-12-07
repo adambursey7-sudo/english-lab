@@ -1,0 +1,260 @@
+// Motor de los juegos de vocabulario: qué palabras tocan en cada ronda, qué opciones se ofrecen, cómo se corrige y el
+// progreso de cada alumno (guardado en su móvil). Sin React: todo se prueba en motor.test.ts.
+
+import { examenesPropios, type Perfil } from '../motor/perfiles';
+import { sinParentesis, VOCABULARIO, type Ficha } from './datos';
+
+export type TipoJuego = 'tarjetas' | 'emparejar' | 'dictado' | 'escuchar' | 'completar' | 'parejas' | 'contrarreloj' | 'preposicion' | 'phrasal' | 'familias';
+
+export interface InfoJuego { id: TipoJuego; titulo: string; descripcion: string; icono: string; porRonda: number }
+
+export const JUEGOS: InfoJuego[] = [
+  { id: 'tarjetas', titulo: 'Tarjetas', descripcion: 'Oyes la palabra, piensas qué significa y das la vuelta.', icono: '🃏', porRonda: 10 },
+  { id: 'emparejar', titulo: 'Emparejar', descripcion: 'Une cada palabra con su significado.', icono: '🔗', porRonda: 6 },
+  { id: 'dictado', titulo: 'Escuchar y escribir', descripcion: 'Oyes una palabra y la escribes bien.', icono: '✍️', porRonda: 8 },
+  { id: 'escuchar', titulo: 'Escuchar y elegir', descripcion: 'Oyes una palabra y eliges cuál es.', icono: '👂', porRonda: 10 },
+  { id: 'completar', titulo: 'Completar la frase', descripcion: 'Elige lo que falta en la frase.', icono: '🧩', porRonda: 8 },
+  { id: 'parejas', titulo: 'Parejas', descripcion: 'Da la vuelta a las cartas y encuentra cada palabra con su traducción.', icono: '🧠', porRonda: 6 },
+  { id: 'contrarreloj', titulo: 'Contrarreloj', descripcion: 'Un minuto: ¿cuántas aciertas?', icono: '⏱️', porRonda: 40 },
+  { id: 'preposicion', titulo: '¿Qué preposición va?', descripcion: 'depend ___ → on', icono: '📍', porRonda: 10 },
+  { id: 'phrasal', titulo: 'Monta el phrasal verb', descripcion: 'call + off = cancelar', icono: '🧱', porRonda: 8 },
+  { id: 'familias', titulo: 'Familias de palabras', descripcion: 'forgive, forgiveness, unforgiving: elige la que encaja.', icono: '🌳', porRonda: 8 },
+];
+
+/** Los que preparan la PAU y el profesor. Los invitados y los demás alumnos, no. */
+export function veVocabulario(perfil: Perfil | undefined): boolean {
+  return perfil !== undefined && (perfil.profe === true || examenesPropios(perfil).includes('pau'));
+}
+
+// ---- Textos ----
+
+/** Primer significado, el que sale en los juegos. */
+export const primera = (p: Pick<Ficha, 'es'>) => p.es.split(/[,;]/)[0].trim();
+
+/** Para comparar lo que se escribe: sin mayúsculas, apóstrofo curvo = recto, guion = espacio, -ize = -ise. */
+export function normaliza(s: string): string {
+  return s.toLowerCase()
+    .replace(/[‘’ʼ`´]/g, "'")
+    .replace(/[-‐-―]/g, ' ')
+    .replace(/[.,;:!?()"“”/]/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim()
+    .replace(/(apolog|special)iz/g, '$1is')
+    .replace(/\brumors\b/g, 'rumours');
+}
+
+/** ¿Está bien escrita? Vale con o sin lo que va entre paréntesis. */
+export function aciertaEscrita(p: Ficha, dada: string): boolean {
+  const buenas = [p.dice, sinParentesis(p.id), p.id.replace(/\((n|v)\)/g, ''), ...p.vale];
+  return dada.trim() !== '' && buenas.some((b) => normaliza(b) === normaliza(dada));
+}
+
+const CORCHETES = /\[([^\]]+)\]/g;
+export const HUECO = '_____';
+export const fraseEntera = (p: Ficha) => p.frase.replace(CORCHETES, '$1');
+export const fraseConHueco = (p: Ficha) => p.frase.replace(CORCHETES, HUECO);
+
+/** La frase con solo la preposición tapada (la última palabra del último corchete). */
+export function fraseSinPreposicion(p: Ficha): string {
+  const ultimo = p.frase.lastIndexOf('[');
+  const fin = p.frase.indexOf(']', ultimo);
+  const dentro = p.frase.slice(ultimo + 1, fin).split(' ');
+  dentro.pop();
+  return (p.frase.slice(0, ultimo) + [...dentro, HUECO].join(' ') + p.frase.slice(fin + 1)).replace(CORCHETES, '$1');
+}
+
+// ---- Palabras que se confunden ----
+
+const significados = (p: Ficha) => p.es.toLowerCase().replace(/\([^)]*\)/g, '').split(/[,;]/).map((s) => s.replace(/\s+/g, ' ').trim()).filter(Boolean);
+
+/** ¿Podrían valer las dos como respuesta? Mismo texto, algún significado igual o en un grupo «=» de las listas. */
+export function seConfunden(a: Ficha, b: Ficha, grupos: string[][] = VOCABULARIO.confusos): boolean {
+  if (a.id === b.id || normaliza(a.dice) === normaliza(b.dice)) return true;
+  const de = significados(a);
+  if (significados(b).some((s) => de.includes(s))) return true;
+  return grupos.some((g) => g.includes(a.id) && g.includes(b.id));
+}
+
+// ---- Azar ----
+
+export type Azar = () => number;
+export function barajar<T>(lista: readonly T[], azar: Azar = Math.random): T[] {
+  const a = [...lista];
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.floor(azar() * (i + 1));
+    [a[i], a[j]] = [a[j], a[i]];
+  }
+  return a;
+}
+
+// ---- Opciones ----
+
+/** Tres palabras falsas que no se confunden con la buena ni entre sí; mejor del mismo tipo (y, al oír, parecidas). */
+export function distractores(p: Ficha, todas: Ficha[] = VOCABULARIO.palabras, azar: Azar = Math.random, parecidas = false): Ficha[] {
+  const puntos = (q: Ficha) => {
+    let s = azar() * 2;
+    if (q.tipo === p.tipo) s += 2;
+    if (parecidas) {
+      if (q.dice[0] === p.dice[0]) s += 2;
+      if (q.dice.slice(-3) === p.dice.slice(-3)) s += 1;
+      if (q.dice.split(' ').length === p.dice.split(' ').length) s += 1;
+    }
+    return s;
+  };
+  const fuera: Ficha[] = [];
+  for (const { q } of todas.map((x) => ({ q: x, s: puntos(x) })).sort((a, b) => b.s - a.s)) {
+    if (seConfunden(p, q) || fuera.some((f) => normaliza(f.dice) === normaliza(q.dice) || primera(f) === primera(q))) continue;
+    fuera.push(q);
+    if (fuera.length === 3) break;
+  }
+  return fuera;
+}
+
+const PREPOSICIONES = ['on', 'of', 'to', 'for', 'with', 'at', 'in', 'from', 'about', 'by', 'into', 'over'];
+
+/** Preposiciones que valen para la ficha: «beneficial for / to» → for, to. */
+export function preposicionesDe(p: Ficha): string[] {
+  const trozos = sinParentesis(p.id).split(' / ');
+  return trozos.map((t) => t.split(' ').pop() ?? '');
+}
+
+/** Opciones de «¿Qué preposición va?»: una buena y tres que no valen en esa frase. */
+export function opcionesPreposicion(p: Ficha, azar: Azar = Math.random): { buena: string; opciones: string[] } {
+  const valen = preposicionesDe(p);
+  const buena = valen[0];
+  const base = sinParentesis(p.id).split(' ')[0];
+  // agree on / with / to: si la misma palabra va con otra preposición en las listas, esa no se ofrece.
+  const hermanas = VOCABULARIO.palabras.filter((q) => q.tipo === 'prep' && sinParentesis(q.id).split(' ')[0] === base).flatMap(preposicionesDe);
+  const malas = PREPOSICIONES.filter((x) => !valen.includes(x) && !hermanas.includes(x) && !p.noOfrecer.includes(x));
+  return { buena, opciones: barajar([buena, ...barajar(malas, azar).slice(0, 3)], azar) };
+}
+
+/** «call off» → call + off; «count someone in» → count + in; «come up with» → come + up with. */
+export function piezasPhrasal(p: Ficha): { verbo: string; particula: string } {
+  const [verbo, ...resto] = p.dice.split(' ').filter((x) => x !== 'someone');
+  return { verbo, particula: resto.join(' ') };
+}
+
+/** Cuatro verbos y cuatro partículas con los que solo se puede montar un phrasal verb que signifique eso. */
+export function opcionesPhrasal(p: Ficha, azar: Azar = Math.random): { verbos: string[]; particulas: string[] } {
+  const buena = piezasPhrasal(p);
+  const pvs = VOCABULARIO.palabras.filter((q) => q.tipo === 'pv');
+  const otros = new Set(p.noOfrecer);
+  for (const q of pvs) {
+    const z = piezasPhrasal(q);
+    if (seConfunden(p, q)) otros.add(`${z.verbo} ${z.particula}`);
+  }
+  otros.delete(`${buena.verbo} ${buena.particula}`);
+  const verbos = [buena.verbo];
+  const particulas = [buena.particula];
+  // Primero, partículas que sí van con ese verbo (call on / call off): es lo que hay que distinguir.
+  const suyas = pvs.filter((q) => piezasPhrasal(q).verbo === buena.verbo);
+  for (const q of [...barajar(suyas, azar).slice(0, 2), ...barajar(pvs, azar)]) {
+    const z = piezasPhrasal(q);
+    if (particulas.length < 4 && !particulas.includes(z.particula) && verbos.every((v) => !otros.has(`${v} ${z.particula}`))) particulas.push(z.particula);
+    if (verbos.length < 4 && !verbos.includes(z.verbo) && particulas.every((x) => !otros.has(`${z.verbo} ${x}`))) verbos.push(z.verbo);
+  }
+  return { verbos: barajar(verbos, azar), particulas: barajar(particulas, azar) };
+}
+
+/** Formas de su familia para elegir (sin dos que valgan a la vez: despair / desperation). Menos de dos = no se puede jugar. */
+export function opcionesFamilia(p: Ficha, familias: Ficha[][] = VOCABULARIO.familias): string[] {
+  const suya = familias.find((g) => g.includes(p));
+  if (!suya) return [];
+  const prohibidas = suya.filter((q) => q !== p && q.dice !== p.dice && q.tipo === p.tipo && seConfunden(p, q)).map((q) => q.dice);
+  return [...new Set(suya.map((q) => q.dice))].filter((d) => !prohibidas.includes(d));
+}
+
+/** ¿Puede salir esta palabra en ese juego? */
+export function sirve(juego: TipoJuego, p: Ficha): boolean {
+  if (juego === 'preposicion') return p.tipo === 'prep';
+  if (juego === 'phrasal') return p.tipo === 'pv';
+  if (juego === 'familias') return opcionesFamilia(p).length >= 2;
+  return true;
+}
+
+// ---- Progreso (repaso espaciado, por alumno, en el móvil) ----
+
+/** Días hasta que vuelve, según cuántas veces seguidas la ha sabido. */
+export const INTERVALOS = [1, 3, 7, 14, 30];
+export const APRENDIDA = INTERVALOS.length;
+
+export interface Tarjeta { caja: number; proxima: string; ultima: string; fallos: number; aciertos: number }
+export type Tarjetas = Record<string, Tarjeta>;
+
+export function dia(d: Date = new Date()): string {
+  return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+}
+export function sumarDias(iso: string, n: number): string {
+  const [a, m, d] = iso.split('-').map(Number);
+  return dia(new Date(a, m - 1, d + n));
+}
+
+export function responder(t: Tarjeta | undefined, bien: boolean, hoy: string): Tarjeta {
+  if (!bien) return { caja: 0, proxima: sumarDias(hoy, INTERVALOS[0]), ultima: hoy, fallos: (t?.fallos ?? 0) + 1, aciertos: t?.aciertos ?? 0 };
+  const aciertos = (t?.aciertos ?? 0) + 1;
+  if (!t) return { caja: 1, proxima: sumarDias(hoy, INTERVALOS[1]), ultima: hoy, fallos: 0, aciertos };
+  // Acertarla otra vez antes de que toque no la da por aprendida: si no, cinco rondas el mismo día bastarían.
+  if (t.caja >= APRENDIDA || t.proxima > hoy) return { ...t, ultima: hoy, aciertos };
+  const caja = t.caja + 1;
+  return { caja, proxima: sumarDias(hoy, INTERVALOS[Math.min(caja, APRENDIDA - 1)]), ultima: hoy, fallos: t.fallos, aciertos };
+}
+
+const clave = (perfilId: string) => `english-lab.vocabulario:${perfilId}`;
+
+export function leerTarjetas(perfilId: string): Tarjetas {
+  try {
+    const x: unknown = JSON.parse(localStorage.getItem(clave(perfilId)) ?? '{}');
+    if (!x || typeof x !== 'object' || Array.isArray(x)) return {};
+    return Object.fromEntries(Object.entries(x as Tarjetas).filter(([, t]) => t && typeof t.caja === 'number' && typeof t.proxima === 'string' && typeof t.ultima === 'string'));
+  } catch {
+    return {};
+  }
+}
+
+export function apuntar(perfilId: string, id: string, bien: boolean, hoy = dia()): void {
+  const t = leerTarjetas(perfilId);
+  t[id] = responder(t[id], bien, hoy);
+  try {
+    localStorage.setItem(clave(perfilId), JSON.stringify(t));
+  } catch {
+    // Sin almacenamiento se juega igual, pero no se recuerda.
+  }
+}
+
+export function progreso(palabras: Ficha[], t: Tarjetas, hoy = dia()): { vistas: number; aprendidas: number; paraHoy: number; total: number } {
+  const suyas = palabras.map((p) => t[p.id]).filter((x): x is Tarjeta => x !== undefined);
+  return {
+    total: palabras.length,
+    vistas: suyas.length,
+    aprendidas: suyas.filter((x) => x.caja >= APRENDIDA).length,
+    paraHoy: suyas.filter((x) => x.caja < APRENDIDA && x.proxima <= hoy).length,
+  };
+}
+
+/**
+ * Palabras de una ronda. La mitad de los sitios son para palabras nuevas aunque haya repasos pendientes (si no, con
+ * muchos repasos nunca saldrían todas); el resto, repasos que tocan hoy y, si sobra sitio, las que hace más que no salen.
+ * En los juegos de unir no entran dos que se confundan: la que se queda fuera sigue siendo nueva para la próxima.
+ */
+export function palabrasDeRonda(juego: TipoJuego, palabras: Ficha[], t: Tarjetas, hoy = dia(), azar: Azar = Math.random): Ficha[] {
+  const cuantas = JUEGOS.find((j) => j.id === juego)!.porRonda;
+  const unir = juego === 'emparejar' || juego === 'parejas';
+  const utiles = barajar(palabras.filter((p) => sirve(juego, p)), azar);
+  const nuevas = utiles.filter((p) => !t[p.id]);
+  const vistas = utiles.filter((p) => t[p.id]);
+  const tocan = vistas.filter((p) => t[p.id].caja < APRENDIDA && t[p.id].proxima <= hoy).sort((a, b) => t[a.id].caja - t[b.id].caja || t[b.id].fallos - t[a.id].fallos);
+  const resto = vistas.filter((p) => !tocan.includes(p)).sort((a, b) => t[a.id].ultima.localeCompare(t[b.id].ultima));
+  const ronda: Ficha[] = [];
+  const meter = (de: Ficha[], tope: number) => {
+    for (const p of de) {
+      if (ronda.length >= tope) return;
+      if (!ronda.includes(p) && !(unir && ronda.some((q) => seConfunden(p, q)))) ronda.push(p);
+    }
+  };
+  meter(nuevas, Math.ceil(cuantas / 2));
+  meter(tocan, cuantas);
+  meter(nuevas, cuantas);
+  meter(resto, cuantas);
+  return barajar(ronda, azar);
+}

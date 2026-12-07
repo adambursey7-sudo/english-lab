@@ -1,0 +1,253 @@
+import { existsSync, readFileSync } from 'node:fs';
+import { beforeEach, describe, expect, it, vi } from 'vitest';
+import { PERFILES } from '../motor/perfiles';
+import { leerListas, nombreAudio, VOCABULARIO as V, type Ficha } from './datos';
+import {
+  aciertaEscrita, apuntar, barajar, distractores, fraseConHueco, fraseEntera, fraseSinPreposicion, HUECO, JUEGOS, leerTarjetas, normaliza, opcionesFamilia, opcionesPhrasal, opcionesPreposicion,
+  palabrasDeRonda, piezasPhrasal, preposicionesDe, primera, progreso, responder, seConfunden, sirve, sumarDias, veVocabulario, type Tarjetas,
+} from './motor';
+
+const f = (id: string): Ficha => {
+  const p = V.palabras.find((x) => x.id === id);
+  if (!p) throw new Error(`no está «${id}»`);
+  return p;
+};
+/** Azar repetible. */
+const semilla = (n: number) => () => { n = (n * 1664525 + 1013904223) % 4294967296; return n / 4294967296; };
+
+describe('palabras', () => {
+  it('no hay errores en las listas', () => expect(V.errores).toEqual([]));
+  it('están las 442 entradas y 395 distintas', () => {
+    // Al añadir una unidad nueva, estas cinco listas siguen teniendo que estar enteras.
+    const cuantas = Object.fromEntries(V.listas.map((l) => [l.id, l.palabras.length]));
+    expect(cuantas).toMatchObject({ 'unidad-4': 60, 'unidad-5': 61, 'unidad-6': 64, 'phrasal-verbs': 139, preposiciones: 118 });
+    const cinco = V.listas.filter((l) => ['unidad-4', 'unidad-5', 'unidad-6', 'phrasal-verbs', 'preposiciones'].includes(l.id));
+    expect(cinco.reduce((n, l) => n + l.palabras.length, 0)).toBe(442);
+    expect(new Set(cinco.flatMap((l) => l.palabras)).size).toBe(395);
+  });
+  // La lista original no está en el repo (es público): solo se compara en el PC de Adam.
+  const FUENTE = 'C:/dev/english-lab-fuentes/vocabulario-2bach/vocab.json';
+  it.skipIf(!existsSync(FUENTE))('son las mismas que las de la lista original, una a una', () => {
+    const d = JSON.parse(readFileSync(FUENTE, 'utf8')) as Record<string, [string, string][]>;
+    const nombre: Record<string, string> = { '4 2': 'unidad-4', 5: 'unidad-5', 6: 'unidad-6', 'PHRASAL VERBS': 'phrasal-verbs', PREPOSITIONS: 'preposiciones' };
+    for (const [k, pares] of Object.entries(d)) {
+      const l = V.listas.find((x) => x.id === nombre[k])!;
+      expect(l.palabras.map((p) => p.id).sort(), k).toEqual(pares.map(([en]) => en.replace(/\u2019/g, "'").trim()).sort());
+    }
+  });
+  it('las repetidas cuentan en todas sus listas', () => expect(f('aim for').listas.sort()).toEqual(['phrasal-verbs', 'preposiciones', 'unidad-6']));
+  it('nombre y verbo van separados', () => {
+    for (const w of ['envy', 'delay', 'despair', 'rush', 'advance', 'recruit', 'remark', 'reward']) {
+      expect(f(`${w} (n)`).tipo).toBe('n');
+      expect(f(`${w} (v)`).tipo).toBe('v');
+      expect(f(`${w} (n)`).dice).toBe(w);
+      expect(primera(f(`${w} (n)`))).not.toBe(primera(f(`${w} (v)`)));
+    }
+  });
+  it('significados de la lista', () => {
+    expect(f('row').es).toContain('pelea');
+    expect(f('screen').es).toContain('investigar');
+  });
+  it('cada frase tiene hueco, y la definición no dice la palabra', () => {
+    for (const p of V.palabras) {
+      expect(fraseConHueco(p), p.id).toContain(HUECO);
+      expect(fraseEntera(p), p.id).not.toMatch(/[[\]]/);
+      expect(p.dice, p.id).not.toMatch(/[()/|]/);
+      // Fuera del hueco no puede estar ya la respuesta.
+      expect(normaliza(fraseConHueco(p)).includes(normaliza(p.dice)), p.id).toBe(false);
+    }
+  });
+  it('una unidad nueva es un archivo más', () => {
+    const v = leerListas(['# id: unidad-1\n# titulo: U1\n# orden: 1\nfoo | n | algo | a thing | A [foo] here.\nbar', '# id: b\n# orden: 2\nbar | v | hacer | to do | I [bar] it.']);
+    expect(v.errores).toEqual([]);
+    expect(v.listas.map((l) => l.palabras.length)).toEqual([2, 1]);
+    expect(v.palabras.length).toBe(2);
+  });
+  it('todas tienen su audio', () => {
+    for (const p of V.palabras) expect(existsSync(`public/vocab/${nombreAudio(p)}.mp3`), p.id).toBe(true);
+  });
+});
+
+describe('quién lo ve', () => {
+  it('los de PAU y Adam; los demás y el invitado, no', () => {
+    expect(veVocabulario(undefined)).toBe(false);
+    expect(PERFILES.filter(veVocabulario).map((p) => p.id).sort()).toEqual(['adam', 'aroa', 'claudia', 'javi', 'josito', 'laurita', 'maria']);
+  });
+});
+
+describe('nunca dos opciones correctas', () => {
+  it('parejas conocidas', () => {
+    for (const [a, b] of [['stare at', 'gaze at'], ['despair (n)', 'desperation'], ['agree on', 'agree with'], ['agree on', 'agree to'], ['envy (n)', 'envy (v)'], ['catch up', 'catch up (with)'], ['break up', 'split up'], ['over and over', 'time and time again']]) {
+      expect(seConfunden(f(a), f(b)), `${a} / ${b}`).toBe(true);
+    }
+    expect(seConfunden(f('call off'), f('call on'))).toBe(false);
+  });
+  it('distractores: tres, distintos y sin confusión, para las 395', () => {
+    const azar = semilla(7);
+    for (const p of V.palabras) for (const oido of [false, true]) {
+      const d = distractores(p, V.palabras, azar, oido);
+      expect(d.length, p.id).toBe(3);
+      for (const q of d) expect(seConfunden(p, q), `${p.id} / ${q.id}`).toBe(false);
+      expect(new Set([p, ...d].map((x) => normaliza(x.dice))).size, p.id).toBe(4);
+      expect(new Set([p, ...d].map(primera)).size, p.id).toBe(4);
+    }
+  });
+  it('en emparejar y parejas no entran dos que se confundan', () => {
+    for (let i = 1; i <= 60; i++) for (const j of ['emparejar', 'parejas'] as const) {
+      const r = palabrasDeRonda(j, V.palabras, {}, '2026-12-07', semilla(i));
+      expect(r.length).toBe(6);
+      for (const a of r) for (const b of r) if (a !== b) expect(seConfunden(a, b)).toBe(false);
+    }
+  });
+});
+
+describe('¿qué preposición va?', () => {
+  const preps = V.palabras.filter((p) => sirve('preposicion', p));
+  it('cuatro opciones, una sola buena, y la frase entera se recompone', () => {
+    const azar = semilla(3);
+    for (const p of preps) {
+      const { buena, opciones } = opcionesPreposicion(p, azar);
+      expect(new Set(opciones).size, p.id).toBe(4);
+      expect(opciones.filter((o) => preposicionesDe(p).includes(o)), p.id).toEqual([buena]);
+      for (const o of opciones) if (o !== buena) expect(p.noOfrecer, p.id).not.toContain(o);
+      expect(fraseSinPreposicion(p).replace(HUECO, buena), p.id).toBe(fraseEntera(p));
+    }
+  });
+  it('agree on no ofrece with ni to; beneficial no ofrece for y to a la vez', () => {
+    for (let i = 1; i < 60; i++) {
+      for (const id of ['agree on', 'agree with', 'agree to']) expect(opcionesPreposicion(f(id), semilla(i)).opciones.filter((o) => ['on', 'with', 'to'].includes(o)).length).toBe(1);
+      expect(opcionesPreposicion(f('beneficial for / to'), semilla(i)).opciones.filter((o) => ['for', 'to'].includes(o)).length).toBe(1);
+    }
+  });
+});
+
+describe('monta el phrasal verb', () => {
+  it('piezas', () => {
+    expect(piezasPhrasal(f('come up with'))).toEqual({ verbo: 'come', particula: 'up with' });
+    expect(piezasPhrasal(f('count someone in'))).toEqual({ verbo: 'count', particula: 'in' });
+  });
+  it('cuatro y cuatro, y ninguna otra combinación significa lo mismo', () => {
+    const pvs = V.palabras.filter((p) => sirve('phrasal', p));
+    const azar = semilla(11);
+    for (const p of pvs) for (let k = 0; k < 5; k++) {
+      const { verbos, particulas } = opcionesPhrasal(p, azar);
+      const z = piezasPhrasal(p);
+      expect([new Set(verbos).size, new Set(particulas).size], p.id).toEqual([4, 4]);
+      expect(verbos).toContain(z.verbo);
+      expect(particulas).toContain(z.particula);
+      for (const v of verbos) for (const x of particulas) {
+        if (v === z.verbo && x === z.particula) continue;
+        expect(p.noOfrecer, p.id).not.toContain(`${v} ${x}`);
+        const q = pvs.find((o) => piezasPhrasal(o).verbo === v && piezasPhrasal(o).particula === x);
+        if (q) expect(seConfunden(p, q), `${p.id} / ${q.id}`).toBe(false);
+      }
+    }
+  });
+});
+
+describe('familias', () => {
+  it('opciones de forgive y sin despair / desperation a la vez', () => {
+    expect(opcionesFamilia(f('forgiveness')).sort()).toEqual(['forgive', 'forgiveness', 'forgiving', 'unforgiving']);
+    expect(opcionesFamilia(f('desperation'))).not.toContain('despair');
+    expect(opcionesFamilia(f('despair (n)'))).not.toContain('desperation');
+    expect(opcionesFamilia(f('row'))).toEqual([]);
+  });
+  it('la buena siempre está', () => {
+    for (const p of V.palabras.filter((x) => sirve('familias', x))) expect(opcionesFamilia(p)).toContain(p.dice);
+  });
+});
+
+describe('huecos y respuestas escritas', () => {
+  it('irregulares y separados', () => {
+    expect(fraseConHueco(f('break up'))).toBe(`Marta and Luis ${HUECO} after two years together.`);
+    expect(fraseConHueco(f('put off'))).toBe(`Don't ${HUECO} it ${HUECO} until tomorrow: do it today.`);
+    expect(fraseEntera(f('put off'))).toContain('put it off');
+  });
+  it('apóstrofo curvo o recto, mayúsculas, guion', () => {
+    for (const s of ["break someone's trust", 'break someone\u2019s trust', ' Break  someone\u00B4s trust. ']) expect(aciertaEscrita(f("break someone's trust"), s)).toBe(true);
+    expect(aciertaEscrita(f('well-being'), 'well being')).toBe(true);
+    expect(aciertaEscrita(f('apologise'), 'apologize')).toBe(true);
+    expect(aciertaEscrita(f('apologise'), 'apology')).toBe(false);
+    expect(aciertaEscrita(f('row'), '')).toBe(false);
+  });
+  it('beneficial for y beneficial to; con y sin paréntesis', () => {
+    for (const s of ['beneficial for', 'beneficial to', 'beneficial for / to']) expect(aciertaEscrita(f('beneficial for / to'), s)).toBe(true);
+    for (const s of ['discourage from', 'discourage someone from']) expect(aciertaEscrita(f('discourage (someone) from'), s)).toBe(true);
+    for (const s of ['late for', 'be late for']) expect(aciertaEscrita(f('(be) late for'), s)).toBe(true);
+    expect(aciertaEscrita(f('envy (n)'), 'envy')).toBe(true);
+  });
+  it('lo que se oye, escrito tal cual, siempre vale', () => {
+    for (const p of V.palabras) expect(aciertaEscrita(p, p.dice), p.id).toBe(true);
+  });
+});
+
+describe('progreso y rondas', () => {
+  beforeEach(() => {
+    const m = new Map<string, string>();
+    vi.stubGlobal('localStorage', { getItem: (k: string) => m.get(k) ?? null, setItem: (k: string, v: string) => m.set(k, v), removeItem: (k: string) => m.delete(k) });
+  });
+  it('cada alumno lo suyo, y la repetida cuenta en sus listas', () => {
+    apuntar('a', 'aim for', true);
+    expect(leerTarjetas('b')).toEqual({});
+    for (const l of V.listas) expect(progreso(l.palabras, leerTarjetas('a')).vistas, l.id).toBe(f('aim for').listas.includes(l.id) ? 1 : 0);
+  });
+  it('lo guardado roto no rompe nada', () => {
+    localStorage.setItem('english-lab.vocabulario:a', '{"row":null,"tear":{"caja":"x"}}');
+    expect(leerTarjetas('a')).toEqual({});
+  });
+  it('cajas: fallar vuelve mañana; acertar el mismo día no la da por aprendida', () => {
+    let t = responder(undefined, true, '2026-12-07');
+    for (let i = 0; i < 10; i++) t = responder(t, true, '2026-12-07');
+    expect(t.caja).toBe(1);
+    expect(responder(t, false, '2026-12-07')).toMatchObject({ caja: 0, proxima: '2026-12-08' });
+    let hoy = '2026-12-07';
+    let n = 0;
+    while (t.caja < 5 && n++ < 10) { hoy = t.proxima; t = responder(t, true, hoy); }
+    expect(t.caja).toBe(5);
+  });
+  it('aunque haya 100 repasos pendientes, media ronda es nueva', () => {
+    const t: Tarjetas = Object.fromEntries(V.palabras.slice(0, 100).map((p) => [p.id, { caja: 0, proxima: '2026-01-01', ultima: '2026-01-01', fallos: 3, aciertos: 0 }]));
+    for (const j of JUEGOS) {
+      const r = palabrasDeRonda(j.id, V.palabras, t, '2026-12-07', semilla(5));
+      const quedan = V.palabras.filter((p) => !t[p.id] && sirve(j.id, p)).length;
+      expect(r.filter((p) => !t[p.id]).length, j.id).toBeGreaterThanOrEqual(Math.min(quedan, Math.ceil(r.length / 2)));
+      expect(new Set(r).size).toBe(r.length);
+    }
+  });
+  it('toda palabra sale en varios juegos', () => {
+    for (const p of V.palabras) expect(JUEGOS.filter((j) => sirve(j.id, p)).length, p.id).toBeGreaterThanOrEqual(7);
+  });
+});
+
+describe('simulación de un alumno', () => {
+  const jugar = (juegos: typeof JUEGOS, palabras: Ficha[], n: number) => {
+    const azar = semilla(n);
+    const t: Tarjetas = {};
+    let hoy = '2026-12-07';
+    let rondas = 0;
+    while (palabras.some((p) => !t[p.id]) && rondas < 2000) {
+      const j = juegos[Math.floor(azar() * juegos.length)];
+      // Del contrarreloj solo da tiempo a unas 15; falla una de cada cuatro y juega seis rondas al día.
+      for (const p of palabrasDeRonda(j.id, palabras, t, hoy, azar).slice(0, 15)) t[p.id] = responder(t[p.id], azar() > 0.25, hoy);
+      if (++rondas % 6 === 0) hoy = sumarDias(hoy, 1);
+    }
+    return { vistas: palabras.filter((p) => t[p.id]).length, rondas };
+  };
+  it('con todo mezclado y los diez juegos salen las 395', () => {
+    const r = jugar(JUEGOS, V.palabras, 1);
+    console.log(`Simulación: ${r.vistas} de ${V.palabras.length} palabras en ${r.rondas} rondas`);
+    expect(r.vistas).toBe(V.palabras.length);
+    expect(r.rondas).toBeLessThan(300);
+  });
+  it('también con un solo juego de los siete, y lista por lista', () => {
+    for (const j of JUEGOS.slice(0, 7)) expect(jugar([j], V.palabras, 2).vistas, j.id).toBe(V.palabras.length);
+    for (const l of V.listas) expect(jugar(JUEGOS, l.palabras, 3).vistas, l.id).toBe(l.palabras.length);
+  });
+  it('en los tres nuevos salen todas las que pueden', () => {
+    for (const j of JUEGOS.slice(7)) {
+      const suyas = V.palabras.filter((p) => sirve(j.id, p));
+      expect(jugar([j], suyas, 4).vistas, j.id).toBe(suyas.length);
+    }
+  });
+  it('barajar no pierde nada', () => expect(barajar([1, 2, 3], semilla(1)).sort()).toEqual([1, 2, 3]));
+});
