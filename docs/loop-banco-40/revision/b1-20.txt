@@ -1,0 +1,66 @@
+REVISIÓN UNO A UNO · B1 examen 20 (nuevo, hecho con el generador que da un tema propio a cada parte)
+Fecha: 13/12/2026. Resuelto entero sin ver la clave (por un revisor aparte) y comparado después.
+
+VEREDICTO: LISTO CON CAMBIOS (el mismo dolor de espalda con médico en dos Listening y en el B1 18, dos preguntas casi
+iguales a otras del B1 19, opciones correctas que copiaban el audio y dos opciones malas que casi valían).
+
+CÓMO SE HIZO
+- Generador: nota 9,6 sobre 10, 7 llamadas a Claude. Su máquina acertó el 98 % a ciegas (lectura 6: 83 %; el resto,
+  100 %). Avisos leves: las lecturas 3 y 6 y el Listening 4 empezaban parecido («last month», «last Friday», «last
+  week»), y la lectura 4 y el Listening 4 nombran las dos «roof».
+- Temas: un primer vuelo en solitario, mirar las estrellas en una noche clara, una cueva descubierta por dos amigos,
+  una contraseña de familia que todos olvidan, un día sin libros en el colegio, un campo de fútbol que quieren
+  cerrar, una tormenta que cierra el colegio, una tienda donde todo es casero.
+
+RESULTADO A CIEGAS
+- 57 de 57 (Reading y Use of English 32, Listening 25). Ninguna distinta. (Tras cambiar el hueco 4 de la lectura 6,
+  la comparación da ahora 56 de 57: ese hueco es nuevo.)
+
+LO QUE HE CAMBIADO
+- Listening 2, conversación 6: un hombre con dolor de espalda al que el médico manda moverse cada hora. Era la misma
+  historia que el extracto 6 del Listening 1 y que el extracto 4 del B1 18. Ahora va de un limonero con las hojas
+  amarillas que recibe demasiada agua. Pregunta, opciones y explicaciones nuevas. Regrabado.
+- Listening 1, extracto 6: también era dolor de espalda y médico. Ahora es un hombre que duerme mal y tiene que dejar
+  el café de la tarde. Regrabado.
+- Listening 1, extracto 4: misma pregunta y mismas opciones (piscina y muro de escalada) que el extracto 2 del B1 19.
+  Ahora se descartan la bolera y montar a caballo; la respuesta (paseo en bici) no cambia. Regrabado.
+- Listening 4: el colegio se llamaba «Riverside», como el campo de fútbol del Listening 3; ahora es «Highfield».
+  Empieza con «Earlier this month». Regrabado.
+- Listening 4: las opciones correctas 1, 2, 3, 5 y 6 repetían casi palabra por palabra el audio; dichas de otra forma.
+  Dos opciones malas no se oían («lessons on the radio», «teach online») y ahora se nombran y se descartan.
+- Listening 1 (preguntas 1, 5 y 7) y Listening 2 (pregunta 2): la opción correcta copiaba el audio; cambiada.
+- Lectura 6, hueco 4: era «used to», el mismo hueco 4 del B1 19. Ahora es «just as useful as». El hueco 5 acepta
+  también «using».
+- Lectura 5: fuera dos opciones que casi valían («took an hour looking», «even if we never have to…»); ahora «kept» y
+  «until». Además, Bianca escribe «the password» y no «the word», porque la clave era un número.
+- Lectura 3: empieza sin «Last month»; la opción correcta de la pregunta 1 se entendía mal; corregidas las
+  explicaciones 1 y 2 (la 2 decía que se sentaron después de los veinte minutos).
+- Lectura 1: la tienda devolvía el dinero y además regalaba la lámpara; ahora solo paga el envío. El texto C dice que
+  lo escribe un profesor, porque la pregunta lo daba por hecho.
+- Lectura 2, pregunta 2: copiaba «a member of staff» del texto; dicha de otra forma.
+- Speaking 2, foto A: era un mercado, muy cerca de la tienda de las partes 3 y 4. Ahora es un parque infantil, con su
+  modelo de respuesta.
+- Explicaciones: reescritas todas las de lo anterior; comillas españolas en la parte en español; «la hablante» en el
+  Listening 3.
+
+LO QUE ESTÁ BIEN
+- Una sola respuesta defendible en todas las preguntas tras los cambios. Letras repartidas y sin series iguales entre
+  partes (Listening 1: A B B A C C B; Listening 2: C A C A B B; Listening 4: B C C B A A).
+- Ninguna lista de opciones ni nombre de personaje repetido de los B1 18 y 19.
+- Lectura 4: la frase que sobra (A) no entra en ningún hueco. «Roof» en la cueva y en el colegio no ayuda a responder
+  nada; se deja.
+- Listening 3: respuestas claras, con distractores (mayo, sábado, nueve) y con cifra y letra aceptadas.
+- Voces distintas dentro de cada conversación. Un solo examinador (Ms Whitaker).
+- Writing con temas propios (feria de ciencias, un plato fácil, un piano viejo) y modelos dentro de las palabras
+  (email 103, artículo 109, historia 108).
+- Audios comprobados con ffprobe y ffmpeg, sin errores de lectura: L1 140 s, L2 171 s, L4 147 s (los tres
+  regrabados), L3 95 s.
+- citas-explicaciones: 0. repaso-banco: nada. 57 de 57 explicaciones en tres partes. npm test (445 de 445) y
+  typecheck en verde. ['b1', 20] añadido a EXIGIDOS.
+
+PENDIENTE
+- Nada que impida usarlo. Parecidos que se dejan porque la historia es otra: una contraseña olvidada (conversación
+  corta del B1 19 y lectura 5 de aquí), una cueva (conversación corta del B1 19 y lectura 4) y una visita a un
+  castillo (extracto corto en los dos).
+- Nadie ha escuchado los audios regrabados; conviene oír g-b1-listening-1-x20 (extractos 4 y 6),
+  g-b1-listening-2-x20 (conversación 6) y g-b1-listening-4-x20 (principio).
