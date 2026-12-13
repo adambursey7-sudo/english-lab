@@ -1,0 +1,70 @@
+REVISIÓN UNO A UNO · B1 examen 21 (nuevo, hecho con el generador que da un tema propio a cada parte)
+Fecha: 13/12/2026. Resuelto entero sin ver la clave (por un revisor aparte) y comparado después.
+
+VEREDICTO: LISTO CON CAMBIOS GRANDES (dos lecturas hechas de nuevo porque repetían las del B1 18 y el B1 20, seis
+extractos o conversaciones del Listening nuevos o muy cambiados y los cuatro audios regrabados). Las partes nuevas
+las escribió el mismo revisor: falta que otra persona o sesión las resuelva a ciegas (lista en PENDIENTE).
+
+CÓMO SE HIZO
+- Generador: nota 9,5 sobre 10, 9 llamadas a Claude. Su máquina acertó el 100 % a ciegas. Variedad 5,5 de 10 (baja).
+- Temas que recibió: un abuelo que aprende a usar una tableta, un concierto en una iglesia antigua, un museo de
+  inventos raros, un torneo de tenis de mesa, una cartera en un pueblo de montaña, un experimento que sale mal, un
+  grupo que ensaya en un garaje, llevar gafas por primera vez. El de la tableta ya no está: ver lectura 2.
+
+RESULTADO A CIEGAS
+- 57 de 57 (Reading y Use of English 32, Listening 25) en la versión del generador. Ninguna distinta.
+- Tras los cambios, salida\rev-b1-21.json ya no sirve para comparar: hay partes nuevas y letras movidas.
+
+LO QUE HE CAMBIADO
+- Lectura 2, entera: era casi la del B1 18 (ayuda a una abuela con las videollamadas): ayudante en casa, clase del
+  sábado que presta tableta, guía impresa, teléfono por la tarde, vídeos cortos y pantalla sencilla. Ahora son ocho
+  sitios raros donde dormir. Además, la lista salía con la letra repetida («A) A Tablet Tuesday…»); corregido.
+- Lectura 3, entera: era la misma historia que la lectura 3 del B1 20 (voy sin ganas, hace frío, chocolate caliente,
+  me encanta y volveré) y «me sobraba una entrada» ya salía en la lectura 6 del B1 18. Ahora, en la misma iglesia,
+  alguien olvida apagar la campana y suena en pleno concierto. Cinco preguntas nuevas.
+- Lectura 5: los huecos 3 y 6 compartían tres opciones y repetían respuestas («although» del B1 19, «so that» del
+  B1 20). Ahora son «hit» y «until». En el hueco 2, «already» en vez de «ever».
+- Lectura 6: el hueco 5 admitía «could» además de «did»; ahora es «was/were». El hueco 2 acepta también «by» (la
+  explicación decía que estaba mal, y no lo está) y el 4, «along».
+- Lectura 1: la tienda de lámparas (había una en el B1 20) es de sombreros; las opciones 1 y 4, dichas de otra forma.
+- Listening 1: nuevos el extracto 3 (dormir mal y médico, como el B1 20; ahora, una clase de conducir), el 6 (una
+  garza en el agua, como el B1 20; ahora, un piso nuevo) y el 7 (tren, taxi o autobús al aeropuerto, como el B1 19;
+  ahora, cómo aprendió italiano). En el 1 el regalo ya no es para la hermana (B1 19). En el 5 cambia la respuesta.
+- Listening 2: nueva la conversación 4 (había dos de planes de fin de semana en la misma parte); la 1, la 3, la 5 y la
+  6, escritas de nuevo con la misma situación; opciones de la 2 cambiadas.
+- En los dos, las opciones correctas copiaban el audio y nadie usaba contracciones («It is», «I will»): corregido.
+  Los nombres que se repetían entre partes (Colm, Simone, Mohan, Mei) ya no están.
+- Listening 3: solo se oía un día y un sitio; ahora hay un cambio de plan (martes en el gimnasio, jueves en la
+  biblioteca) y el cuaderno se opone al móvil. Fuera el apellido Keita, que era del B1 19.
+- Listening 4: un batería, alfombras para el ruido y parar a las ocho eran de la lectura 5 del B1 19; ahora toca el
+  bajo, usan colchones y acaban a las nueve. Pregunta 5 nueva (el primer concierto se hizo corto), porque «sale mal
+  pero acaba bien» estaba también en la lectura 3 y el Listening 3. Opciones de la 2, 3, 4 y 6 cambiadas; los
+  distractores se oyen y se descartan. Empieza de otra forma que la entrevista del B1 19.
+- Writing 1: el email decía «next Saturday» y luego preguntaba qué día; y los puntos eran casi los del B1 20. Puntos
+  y modelo nuevos. Writing 2: una palabra del artículo modelo daba la respuesta 6 del Listening 3.
+- Speaking: foto A sin chubasquero en una mañana de sol; foto B sin la chica que hace una foto (igual en el B1 20);
+  primera pregunta de la parte 4, más natural.
+- Explicaciones: reescritas todas las de lo anterior; comillas españolas en la parte en español.
+
+LO QUE ESTÁ BIEN
+- Una sola respuesta defendible en todas las preguntas, a mi juicio, también en las nuevas. Letras sin series iguales
+  entre partes: lectura 3, B D C A D; Listening 1, B A C C A B A; Listening 2, C B A C A B; Listening 4, A B B A C C.
+- Lectura 4: la frase que sobra (F) no entra en ningún hueco.
+- Voces distintas dentro de cada conversación. Un solo examinador (Ms Vasquez). Fotos lejos del tema de las gafas.
+- Modelos dentro de las palabras: email 114, artículo 104, historia 102.
+- Los cuatro audios, regrabados y comprobados con ffprobe y ffmpeg, sin errores de lectura: L1 162 s, L2 146 s,
+  L3 117 s, L4 152 s.
+- citas-explicaciones: 0. repaso-banco: nada. 57 de 57 explicaciones en tres partes. npm test (448 de 448) y
+  typecheck en verde. ['b1', 21] añadido a EXIGIDOS.
+
+PENDIENTE
+- Volver a resolver a ciegas lo nuevo: lecturas 2 y 3 enteras; lectura 5, huecos 3 y 6; lectura 6, hueco 5;
+  Listening 1, extractos 3, 5, 6 y 7; Listening 2 entero; Listening 3, huecos 2, 3 y 6; Listening 4, preguntas 2 a 6.
+- Parecidos que se dejan porque la historia es otra: la cartera de montaña (lectura 6) y el bibliobús del B1 18
+  (carretera estrecha, nieve o hielo, vecinos mayores y noticias); la feria de ciencias (Listening 3) y el Writing 1
+  del B1 20.
+- Nadie ha escuchado los audios regrabados: g-b1-listening-1-x21, g-b1-listening-2-x21, g-b1-listening-3-x21 y
+  g-b1-listening-4-x21.
+
+SEGUNDA LECTURA (sesión principal, después de los arreglos): lecturas 2, 3, 5 y 6 y los cuatro Listening resueltos
+a ciegas sin ver la clave: 47 de 47.
