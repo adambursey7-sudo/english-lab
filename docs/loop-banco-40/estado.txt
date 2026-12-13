@@ -3,10 +3,10 @@ Plan: docs\loop-banco-40.txt
 
 AVANCE DE EXÁMENES (meta: 40 de cada tipo)
 Tipo   Hechos   Revisados uno a uno   Faltan
-C1       32           17                 8
-B2       19           19                21
-B1       19           17                21
-PAU      33           18                 7
+C1       33           18                 7
+B2       20           20                20
+B1       20           18                20
+PAU      34           19                 6
 
 CUPO GASTADO EN EXÁMENES NUEVOS: 140 llamadas (B2 2: 8; PAU 15: 4; C1 15: 9; B1 3: 8; PAU 16: 2; B2 3: 8; PAU 17:
 3; C1 16: 10; B1 4: 9; B2 4: 8; PAU 18: 3; C1 17: 10; B1 5: 8; B2 5: 8; PAU 19: 3; C1 18: 9;
@@ -79,6 +79,19 @@ TANDA 17 (5/12, CERRADA): B1 19: 7; B2 19: 9; PAU 33: 2; C1 32: 17 (35 llamadas)
   lectura 2 y B1 16).
   Comprobado al cerrar: 443 pruebas, tipos, build, build:pages, build:producto y test:producto en verde.
   Siguiente: tanda 18 (B1 20, B2 20, PAU 34, C1 33).
+
+TANDA 18 (13/12, CERRADA): B1 20: 7; B2 20: 8; PAU 34: 3; C1 33: 10 (28 llamadas). Faltan 53 exámenes.
+  Primera tanda hecha con el generador nuevo (C:\dev\examenes-lab-afinador, rama afinador/generador, sin unir).
+  A ciegas: B1 20 57/57, B2 20 82/82, PAU 34 10/10, C1 33 85/86 (faltaba una alternativa en la lectura 4). Commits
+  2dbdff3, 0e43563, 6162a07, 38a3621.
+  · B1 20: historias repetidas dentro del examen y del B1 19, cambiadas. REGRABADOS Listening 1, 2 y 4 (por oír).
+  · B2 20: lectura 6 y cuatro extractos del Listening 1 nuevos (repetían los B2 17 y 19). REGRABADOS Listening 1, 3
+    y 4 (por oír). Lo nuevo, resuelto otra vez a ciegas por la sesión principal: 14/14.
+  · C1 33: sin regrabar. Lecturas 1, 4 y 7 retocadas y resueltas otra vez a ciegas: 20/20.
+  Para el generador: las opciones correctas del Listening siguen copiando el audio, repite historias de los exámenes
+  anteriores del mismo tipo y, en el C1, las transformaciones con WISH, SOONER y SAID/BELIEVED salen casi siempre.
+  Comprobado al cerrar: 447 pruebas, tipos, build, build:pages, build:producto y test:producto en verde.
+  Siguiente: tanda 19 (B1 21, B2 21, PAU 35, C1 34).
 
 REPARTO EN SESIONES PARALELAS (30/11, lo pidió Adam: «terminar lo antes posible, si quieres más sesiones me lo
 pides»). Instrucciones para él: docs\loop-banco-40\sesiones\LEEME-para-Adam.txt. Receta común: como-revisar.txt.
