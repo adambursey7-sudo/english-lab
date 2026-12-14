@@ -1,0 +1,505 @@
+[
+ {
+  "destreza": "prueba",
+  "parte": 1,
+  "titulo": "Learning to dance at Fairmead",
+  "texto": "Every Tuesday evening, the old sports hall of Fairmead Community Centre fills with music and nervous laughter. Forty-two adults, most of them with no dance experience, have joined a beginners' course that started in September. The class costs six pounds a session and has become one of the most popular activities in town.\n\nThe teacher, Anjali Pritchard, danced professionally for twelve years before moving to the area. She says the biggest obstacle is not talent but embarrassment. “Most people arrive convinced they have two left feet,” she explains. “In the first lesson we learn no steps. We simply walk to the rhythm and smile, which breaks the ice surprisingly quickly.”\n\nThe course follows a careful plan. In the first month, students practise basic movements such as turning and changing weight from one foot to the other. Only in the second month do they try a complete routine, which lasts about three minutes. In December, the group hopes to perform it for their families at the centre's winter party.\n\nFor many people, the benefits go beyond exercise. Aksel Fourie, a bus driver who joined after his doctor advised him to be more active, admits he almost gave up after the second week. “My legs ached and I kept forgetting the steps,” he says. “But I noticed I was sleeping better, so I stayed.” He now attends every lesson, and often arrives early to practise alone.\n\nNot everybody is so enthusiastic. Some residents complain that the hall is too small for such a large group, and a few students have left because the hard floor hurts their knees. The centre's manager has promised to buy rubber mats next spring, provided that enough money is raised at the party.\n\nDespite these problems, the waiting list for the next course already has thirty names. Pritchard thinks the secret is simple. “Dancing is one of the few activities where nobody looks at a phone,” she says. “People come to forget their worries, and they usually go home lighter than they arrived.”",
+  "items": [
+   {
+    "n": 1,
+    "tipo": "verdaderoFalso",
+    "afirmacion": "a) The teacher became a professional dancer after moving to the area.",
+    "correcta": false,
+    "pruebas": [
+     "The teacher, Anjali Pritchard, danced professionally for twelve years before moving to the area",
+     "The teacher, Anjali Pritchard, danced professionally for twelve years before moving to the area."
+    ],
+    "explica": {
+     "error": {
+      "en": "Students may choose True because the text mentions both facts: she was a professional dancer and she moved to the area. But the order is the opposite.",
+      "es": "Se puede marcar verdadero porque el texto nombra las dos cosas: fue bailarina profesional y se mudó a la zona. Pero el orden es el contrario."
+     },
+     "regla": {
+      "en": "When a statement puts two events in order, check the linking word. “Before moving” means that the move came second.",
+      "es": "Cuando una afirmación ordena dos hechos, mira la palabra que los une. «Before moving» significa que la mudanza fue lo segundo."
+     },
+     "correcto": {
+      "en": "False: “The teacher, Anjali Pritchard, danced professionally for twelve years before moving to the area”. Copy the sentence up to “area”, because the last words prove the order.",
+      "es": "Falso: «The teacher, Anjali Pritchard, danced professionally for twelve years before moving to the area». Copia la frase hasta «area», porque las últimas palabras son las que prueban el orden."
+     }
+    },
+    "pregunta": "1. Say whether the following sentences are TRUE or FALSE according to the text. COPY the evidence from the text. No marks will be given without the evidence. (1.5 points)",
+    "explicacion": "When a statement puts two events in order, check the linking word. “Before moving” means that the move came second. False: “The teacher, Anjali Pritchard, danced professionally for twelve years before moving to the area”. Copy the sentence up to “area”, because the last words prove the order."
+   },
+   {
+    "n": 2,
+    "tipo": "verdaderoFalso",
+    "afirmacion": "b) In the first class, the students learn several simple steps.",
+    "correcta": false,
+    "pruebas": [
+     "In the first lesson we learn no steps",
+     "In the first lesson we learn no steps.",
+     "In the first lesson we learn no steps. We simply walk to the rhythm and smile",
+     "In the first lesson we learn no steps. We simply walk to the rhythm and smile, which breaks the ice surprisingly quickly."
+    ],
+    "explica": {
+     "error": {
+      "en": "Students may think a dance class starts with steps, but the teacher says the opposite about the first lesson.",
+      "es": "Se suele pensar que una clase de baile empieza con pasos, pero la profesora dice lo contrario de la primera clase."
+     },
+     "regla": {
+      "en": "Watch small negative words such as “no”: they can turn a true idea into a false one.",
+      "es": "Fíjate en palabras negativas como «no»: pueden convertir una idea verdadera en falsa."
+     },
+     "correcto": {
+      "en": "False: “In the first lesson we learn no steps”. They only walk to the rhythm and smile.",
+      "es": "Falso: «In the first lesson we learn no steps». Solo caminan al ritmo y sonríen."
+     }
+    },
+    "explicacion": "Watch small negative words such as “no”: they can turn a true idea into a false one. False: “In the first lesson we learn no steps”. They only walk to the rhythm and smile."
+   },
+   {
+    "n": 3,
+    "tipo": "verdaderoFalso",
+    "afirmacion": "c) A student who drives a bus nearly stopped coming to the course after two weeks.",
+    "correcta": true,
+    "pruebas": [
+     "a bus driver who joined after his doctor advised him to be more active, admits he almost gave up after the second week",
+     "Aksel Fourie, a bus driver who joined after his doctor advised him to be more active, admits he almost gave up after the second week."
+    ],
+    "explica": {
+     "error": {
+      "en": "Students may answer false because he “now attends every lesson”, but the statement is about how he nearly stopped earlier.",
+      "es": "Algunos marcan falso porque «now attends every lesson», pero la afirmación habla de cuando casi lo deja al principio."
+     },
+     "regla": {
+      "en": "“Almost gave up” means he nearly stopped but did not. Read the time words too (after the second week = after two weeks).",
+      "es": "«Almost gave up» significa que casi lo deja, pero no lo hizo. Lee también las palabras de tiempo (after the second week = tras dos semanas)."
+     },
+     "correcto": {
+      "en": "True: “a bus driver who joined after his doctor advised him to be more active, admits he almost gave up after the second week”. Start at “a bus driver”, because the statement also gives his job.",
+      "es": "Verdadero: «a bus driver who joined after his doctor advised him to be more active, admits he almost gave up after the second week». Empieza en «a bus driver», porque la afirmación también dice su trabajo."
+     }
+    },
+    "explicacion": "“Almost gave up” means he nearly stopped but did not. Read the time words too (after the second week = after two weeks). True: “a bus driver who joined after his doctor advised him to be more active, admits he almost gave up after the second week”. Start at “a bus driver”, because the statement also gives his job."
+   },
+   {
+    "n": 4,
+    "tipo": "palabra",
+    "pregunta": "2. ANSWER the questions below. COPY no more than 10 words and/or a number from the text to answer each question. (1.5 points)\na) What does the centre's manager promise to buy?",
+    "correctas": [
+     "rubber mats",
+     "buy rubber mats next spring",
+     "to buy rubber mats next spring",
+     "has promised to buy rubber mats next spring",
+     "The centre's manager has promised to buy rubber mats",
+     "rubber mats next spring",
+     "centre's manager has promised to buy rubber mats",
+     "centre's manager has promised to buy rubber mats next spring",
+     "buy rubber mats",
+     "to buy rubber mats",
+     "promised to buy rubber mats",
+     "has promised to buy rubber mats",
+     "promised to buy rubber mats next spring"
+    ],
+    "maxPalabras": 10,
+    "explica": {
+     "error": {
+      "en": "Students may copy “the hard floor”, because it appears just before. But that is the problem, not the thing the manager will buy.",
+      "es": "Se puede copiar «the hard floor», porque aparece justo antes. Pero ese es el problema, no lo que va a comprar el centro."
+     },
+     "regla": {
+      "en": "Find the person in the text (the centre's manager) and look for the verb of the question (promised to buy) next to it.",
+      "es": "Localiza a la persona en el texto (the centre's manager) y busca junto a ella el verbo de la pregunta (promised to buy)."
+     },
+     "correcto": {
+      "en": "The answer is “rubber mats”: “The centre's manager has promised to buy rubber mats next spring”.",
+      "es": "La respuesta es «rubber mats»: «The centre's manager has promised to buy rubber mats next spring»."
+     }
+    },
+    "explicacion": "Find the person in the text (the centre's manager) and look for the verb of the question (promised to buy) next to it. The answer is “rubber mats”: “The centre's manager has promised to buy rubber mats next spring”."
+   },
+   {
+    "n": 5,
+    "tipo": "palabra",
+    "pregunta": "b) How long does the dance that students try in the second month last?",
+    "correctas": [
+     "about three minutes",
+     "lasts about three minutes",
+     "which lasts about three minutes",
+     "three minutes",
+     "a complete routine, which lasts about three minutes"
+    ],
+    "maxPalabras": 10,
+    "explica": {
+     "error": {
+      "en": "Students may copy “the first month” or “the second month”, which are times of the course, not the length of the routine.",
+      "es": "Algunos copian «the first month» o «the second month», que son momentos del curso, no la duración de la coreografía."
+     },
+     "regla": {
+      "en": "For “How long” questions, look for a length of time (minutes, hours, weeks) in the same sentence as the thing asked about.",
+      "es": "En las preguntas «How long», busca una duración (minutos, horas, semanas) en la misma frase que lo que se pregunta."
+     },
+     "correcto": {
+      "en": "The answer is “about three minutes”: “a complete routine, which lasts about three minutes”.",
+      "es": "La respuesta es «about three minutes»: «a complete routine, which lasts about three minutes»."
+     }
+    },
+    "explicacion": "For “How long” questions, look for a length of time (minutes, hours, weeks) in the same sentence as the thing asked about. The answer is “about three minutes”: “a complete routine, which lasts about three minutes”."
+   },
+   {
+    "n": 6,
+    "tipo": "palabra",
+    "pregunta": "c) How many names are on the waiting list for the next course?",
+    "correctas": [
+     "thirty names",
+     "has thirty names",
+     "already has thirty names",
+     "thirty",
+     "already has thirty",
+     "has thirty"
+    ],
+    "maxPalabras": 10,
+    "explica": {
+     "error": {
+      "en": "Students may copy “forty-two”, because it is the other big number in the text, but that is the number of adults in the present course.",
+      "es": "Algunos copian «forty-two» por ser el otro número grande del texto, pero son los adultos del curso actual."
+     },
+     "regla": {
+      "en": "With “How many” questions, check what each number counts: the waiting list is a different group from the students in the class.",
+      "es": "En las preguntas «How many», comprueba qué cuenta cada número: la lista de espera es un grupo distinto de los alumnos de la clase."
+     },
+     "correcto": {
+      "en": "The answer is “thirty names”, or only “thirty”: “the waiting list for the next course already has thirty names”.",
+      "es": "La respuesta es «thirty names», o solo «thirty»: «the waiting list for the next course already has thirty names»."
+     }
+    },
+    "explicacion": "With “How many” questions, check what each number counts: the waiting list is a different group from the students in the class. The answer is “thirty names”, or only “thirty”: “the waiting list for the next course already has thirty names”."
+   },
+   {
+    "n": 7,
+    "tipo": "palabra",
+    "pregunta": "3. FIND a word or expression in the text that means… (1 point)\nd) a problem that makes it difficult to do or achieve something (paragraph 2)",
+    "correctas": [
+     "obstacle"
+    ],
+    "explica": {
+     "error": {
+      "en": "Students may write “embarrassment”, but that is a feeling. It is the example the teacher gives of a problem, not the word for “problem”.",
+      "es": "Se puede escribir «embarrassment», pero eso es un sentimiento. Es el ejemplo de problema que da la profesora, no la palabra que significa «problema»."
+     },
+     "regla": {
+      "en": "Put the definition in the place of the word: “the biggest problem is not talent but…” makes sense, so the word before “is” is the one you need.",
+      "es": "Pon la definición en el lugar de la palabra: «el mayor problema no es el talento, sino…» tiene sentido, así que la palabra que va delante de «is» es la que buscas."
+     },
+     "correcto": {
+      "en": "The word is “obstacle”: “the biggest obstacle is not talent but embarrassment”.",
+      "es": "La palabra es «obstacle»: «the biggest obstacle is not talent but embarrassment»."
+     }
+    },
+    "explicacion": "Put the definition in the place of the word: “the biggest problem is not talent but…” makes sense, so the word before “is” is the one you need. The word is “obstacle”: “the biggest obstacle is not talent but embarrassment”."
+   },
+   {
+    "n": 8,
+    "tipo": "palabra",
+    "pregunta": "e) a fixed series of movements that are done in order (paragraph 3)",
+    "correctas": [
+     "routine"
+    ],
+    "explica": {
+     "error": {
+      "en": "Students may write “movements”, which appears just before, but a routine is the whole series, not one single movement.",
+      "es": "Algunos escriben «movements», que aparece justo antes, pero «routine» es la serie completa, no un solo movimiento."
+     },
+     "regla": {
+      "en": "Look for the noun that the definition describes in the paragraph; here the clue is that it is “complete” and “lasts about three minutes”.",
+      "es": "Busca en el párrafo el sustantivo que describe la definición; aquí la pista es que es «complete» y «lasts about three minutes»."
+     },
+     "correcto": {
+      "en": "The word is “routine”: “they try a complete routine, which lasts about three minutes”.",
+      "es": "La palabra es «routine»: «they try a complete routine, which lasts about three minutes»."
+     }
+    },
+    "explicacion": "Look for the noun that the definition describes in the paragraph; here the clue is that it is “complete” and “lasts about three minutes”. The word is “routine”: “they try a complete routine, which lasts about three minutes”."
+   },
+   {
+    "n": 9,
+    "tipo": "palabra",
+    "pregunta": "f) felt a continuous pain that was not very strong (paragraph 4)",
+    "correctas": [
+     "ached"
+    ],
+    "explica": {
+     "error": {
+      "en": "Students may write “hurts”, but it is in paragraph 5 and it is in the present. The definition begins with “felt”, so the word must be in the past.",
+      "es": "Se puede escribir «hurts», pero está en el párrafo 5 y va en presente. La definición empieza por «felt», así que la palabra tiene que ir en pasado."
+     },
+     "regla": {
+      "en": "Use the form of the definition and the paragraph number to find the word. “Ache” is for a pain that continues, as in “headache” or “toothache”.",
+      "es": "Usa la forma de la definición y el número de párrafo para encontrar la palabra. «Ache» es un dolor que no se va, como en «headache» o «toothache»."
+     },
+     "correcto": {
+      "en": "The word is “ached”: “My legs ached and I kept forgetting the steps”.",
+      "es": "La palabra es «ached»: «My legs ached and I kept forgetting the steps»."
+     }
+    },
+    "explicacion": "Use the form of the definition and the paragraph number to find the word. “Ache” is for a pain that continues, as in “headache” or “toothache”. The word is “ached”: “My legs ached and I kept forgetting the steps”."
+   },
+   {
+    "n": 10,
+    "tipo": "palabra",
+    "pregunta": "g) people who live in a particular place (paragraph 5)",
+    "correctas": [
+     "residents"
+    ],
+    "explica": {
+     "error": {
+      "en": "Students may write “students” or “families”, because those groups appear in the text, but they are not defined by where they live.",
+      "es": "Algunos escriben «students» o «families», porque esos grupos aparecen en el texto, pero no se definen por dónde viven."
+     },
+     "regla": {
+      "en": "A definition with “live in a place” points to a word for the people of a town or area; check which word in the paragraph does that.",
+      "es": "Una definición con «live in a place» apunta a una palabra para la gente de un pueblo o zona; mira qué palabra del párrafo hace eso."
+     },
+     "correcto": {
+      "en": "The word is “residents”: “Some residents complain that the hall is too small”.",
+      "es": "La palabra es «residents»: «Some residents complain that the hall is too small»."
+     }
+    },
+    "explicacion": "A definition with “live in a place” points to a word for the people of a town or area; check which word in the paragraph does that. The word is “residents”: “Some residents complain that the hall is too small”."
+   }
+  ],
+  "examen": "pau",
+  "nombreParte": "Comprensión del texto",
+  "minutos": 25,
+  "examenNumero": 36,
+  "id": "g-pau-prueba-1-x36",
+  "instrucciones": "Read the text and answer questions 1, 2 and 3. In question 1, copy the exact words from the text as evidence; in question 2, copy no more than 10 words; in question 3, find the word in the text that matches each definition."
+ },
+ {
+  "destreza": "prueba",
+  "parte": 4,
+  "titulo": "A driving theory test next week",
+  "instrucciones": "4. READ this conversation and COMPLETE your part. Write the numbers (1-6) and complete each sentence on your exam paper. (1.5 points) If a gap ends with a question mark, you must write a question.",
+  "texto": "Your friend: I'm so nervous! I have my driving theory test next week.\nYou: Oh dear! {{1}}?\nYour friend: On Thursday morning, at half past nine.\nYou: And {{2}}?\nYour friend: Not enough, to be honest. I've only done five practice tests, and I failed two of them.\nYou: Don't worry. {{3}}\nYour friend: Really? That would be a great help. The traffic signs are the most difficult part for me.\nYou: I had the same problem last year. {{4}}\nYour friend: What a good idea! I'll try that this evening. Where shall we meet tomorrow?\nYou: {{5}}\nYour friend: Perfect. It's always quiet there, so nobody will disturb us. I'll see you at five.\nYou: Great. And when you get your licence, {{6}}?\nYour friend: To the beach, of course! You'll be my first passenger.",
+  "items": [
+   {
+    "n": 1,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 1 (acaba en «?»: tiene que ser una pregunta)",
+    "minPalabras": 2,
+    "maxPalabras": 25,
+    "modelo": "When exactly is it  /  What day is the test and what time does it start",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en el diálogo, entre 2 y 25 palabras."
+    ]
+   },
+   {
+    "n": 2,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 2 (acaba en «?»: tiene que ser una pregunta)",
+    "minPalabras": 2,
+    "maxPalabras": 25,
+    "modelo": "have you studied a lot for it  /  do you think you have practised enough",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en el diálogo, entre 2 y 25 palabras."
+    ]
+   },
+   {
+    "n": 3,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 3",
+    "minPalabras": 2,
+    "maxPalabras": 25,
+    "modelo": "I can help you to study tomorrow afternoon if you like.  /  We could do some practice tests together this week.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en el diálogo, entre 2 y 25 palabras."
+    ]
+   },
+   {
+    "n": 4,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 4",
+    "minPalabras": 2,
+    "maxPalabras": 25,
+    "modelo": "I drew each sign on a card and wrote the meaning on the back.  /  I used a free app with a short quiz about the signs.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en el diálogo, entre 2 y 25 palabras."
+    ]
+   },
+   {
+    "n": 5,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 5",
+    "minPalabras": 2,
+    "maxPalabras": 25,
+    "modelo": "Let's meet at the library next to the school.  /  You can come to my house, because my parents will be at work.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en el diálogo, entre 2 y 25 palabras."
+    ]
+   },
+   {
+    "n": 6,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 6 (acaba en «?»: tiene que ser una pregunta)",
+    "minPalabras": 2,
+    "maxPalabras": 25,
+    "modelo": "where will you take me in your car  /  where shall we go on our first trip",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en el diálogo, entre 2 y 25 palabras."
+    ]
+   }
+  ],
+  "examen": "pau",
+  "nombreParte": "Complete a conversation",
+  "minutos": 10,
+  "examenNumero": 36,
+  "id": "g-pau-prueba-4-x36"
+ },
+ {
+  "destreza": "prueba",
+  "parte": 5,
+  "instrucciones": "5. Choose ONLY 3 of the following situations and WRITE what you would say in each one to show that you understand the context of the situation. Write between 10 and 25 words. (1.5 points) Only the first three you answer will be marked.",
+  "elegir": 3,
+  "items": [
+   {
+    "n": 1,
+    "tipo": "redaccion",
+    "tipoTexto": "situation",
+    "enunciado": "a) Your friend has got a very bad mark in history and is afraid to tell her parents. Advise her.",
+    "minPalabras": 10,
+    "maxPalabras": 25,
+    "modelo": "If I were you, I would tell them tonight. They may be angry at first, but they will be glad that you were honest.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   },
+   {
+    "n": 2,
+    "tipo": "redaccion",
+    "tipoTexto": "situation",
+    "enunciado": "b) You broke your grandmother's favourite cup while you were doing the washing-up. Apologise.",
+    "minPalabras": 10,
+    "maxPalabras": 25,
+    "modelo": "I'm so sorry, Grandma. Your favourite cup slipped out of my hands and broke. I'll look for another one just like it.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   },
+   {
+    "n": 3,
+    "tipo": "redaccion",
+    "tipoTexto": "situation",
+    "enunciado": "c) You asked for a vegetarian sandwich in a café, but the one they have brought you has ham in it. Complain politely.",
+    "minPalabras": 10,
+    "maxPalabras": 25,
+    "modelo": "Excuse me, I ordered a vegetarian sandwich, but there is ham in this one. Could you change it for me, please?",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   },
+   {
+    "n": 4,
+    "tipo": "redaccion",
+    "tipoTexto": "situation",
+    "enunciado": "d) Your friend wants you both to dye your hair blue this weekend, but you do not like the idea. Refuse politely.",
+    "minPalabras": 10,
+    "maxPalabras": 25,
+    "modelo": "Thanks for thinking of me, but I'd rather keep my natural colour. I'm sure blue will look great on you, though!",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   },
+   {
+    "n": 5,
+    "tipo": "redaccion",
+    "tipoTexto": "situation",
+    "enunciado": "e) You have seen an advertisement for a second-hand bicycle and you phone the seller. Ask for information.",
+    "minPalabras": 10,
+    "maxPalabras": 25,
+    "modelo": "Hello, I'm calling about the bicycle. Could you tell me how old it is and whether the brakes work well?",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   }
+  ],
+  "examen": "pau",
+  "nombreParte": "Comment on a situation",
+  "minutos": 10,
+  "examenNumero": 36,
+  "id": "g-pau-prueba-5-x36"
+ },
+ {
+  "destreza": "prueba",
+  "parte": 6,
+  "instrucciones": "6. Choose ONE of the following topics and WRITE a composition of about 140-180 words. If you choose the email, DO NOT SIGN it. (3 points)",
+  "elegir": 1,
+  "items": [
+   {
+    "n": 1,
+    "tipo": "redaccion",
+    "tipoTexto": "composition",
+    "enunciado": "a) Some people think that all shops should close on Sundays. Do you agree? Write a composition giving your opinion and your reasons.",
+    "minPalabras": 140,
+    "maxPalabras": 180,
+    "modelo": "Nowadays, many supermarkets and shopping centres open seven days a week. Some people would like this to change. In my opinion, shops should close on Sundays, although there should be a few exceptions.\n\nTo begin with, shop assistants deserve to rest at the weekend like everybody else. When parents have to work every Sunday, they can hardly spend any time with their children. Moreover, small family businesses cannot afford to open every day, so they lose customers to big companies, which have many more employees.\n\nOn the other hand, some people are so busy during the week that Sunday is the only day when they can go shopping. It is also true that shops in tourist areas would lose a lot of money if they closed.\n\nIn conclusion, I believe that shops should close on Sundays, except for chemists and bakeries. Most of us could organise our time better and buy what we need on another day. If we spent less time shopping, we would have more time for the people we love.",
+    "criterios": [
+     "Presentación: párrafos claros, puntuación correcta.",
+     "Organización: estructura del tipo de texto (email; for & against; opinion essay), registro adecuado, ideas enlazadas con conectores.",
+     "Contenido: me ciño al tema, ideas suficientes y variadas, sin repeticiones.",
+     "Corrección gramatical: frases bien construidas, variedad de estructuras, sin traducir del español.",
+     "Vocabulario: rico y no copiado del texto; menos de 4 faltas de ortografía (más de 3 restan)."
+    ]
+   },
+   {
+    "n": 2,
+    "tipo": "redaccion",
+    "tipoTexto": "email",
+    "enunciado": "b) You have just started a part-time job. Write an email to a friend who lives in another city: describe the job, say what you find difficult about it and ask if you can visit your friend in the summer.",
+    "minPalabras": 140,
+    "maxPalabras": 180,
+    "modelo": "Hi!\n\nI haven't heard from you for ages, so I thought I would write and tell you my news. Three weeks ago I started working at a small cinema in the city centre!\n\nI work on Friday evenings and Saturday afternoons. I sell tickets and popcorn, and when the film ends, I help to tidy up. The other people who work there are really friendly, and the best thing is that I can watch all the films for free.\n\nHowever, it isn't always easy. I find it hard to be patient when customers are rude, and I can't go out with my friends on Fridays any more. Besides, I get home so late that I'm always tired the next morning.\n\nAnyway, I'm saving up for a train ticket because I'd love to see you this summer. Would it be all right if I stayed with you for a few days in July? I could help with the cooking!\n\nLet me know what your parents think, and say hello to them from me.\n\nLove,",
+    "criterios": [
+     "Presentación: párrafos claros, puntuación correcta.",
+     "Organización: estructura del tipo de texto (email; for & against; opinion essay), registro adecuado, ideas enlazadas con conectores.",
+     "Contenido: me ciño al tema, ideas suficientes y variadas, sin repeticiones.",
+     "Corrección gramatical: frases bien construidas, variedad de estructuras, sin traducir del español.",
+     "Vocabulario: rico y no copiado del texto; menos de 4 faltas de ortografía (más de 3 restan)."
+    ]
+   }
+  ],
+  "examen": "pau",
+  "nombreParte": "Composition",
+  "minutos": 30,
+  "examenNumero": 36,
+  "id": "g-pau-prueba-6-x36"
+ }
+]
