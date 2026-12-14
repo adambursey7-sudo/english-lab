@@ -17,8 +17,8 @@ export default defineConfig(({ mode }) => ({
       // sabe darlos enteros, así que en el iPhone fallaba o salía sin sonido. Va aparte, con soporte de trozos.
       workbox: {
         globPatterns: ['**/*.{js,css,html,svg,png,jpg,ico,woff2}'],
-        // El banco de ejercicios va dentro del paquete (>6 MiB con el banco de 40): sin este límite mayor el build falla y no se precachea.
-        maximumFileSizeToCacheInBytes: 10 * 1024 * 1024,
+        // El banco de ejercicios va dentro del paquete (unos 15 MiB con el banco de 40): sin este límite mayor el build falla y no se precachea.
+        maximumFileSizeToCacheInBytes: 20 * 1024 * 1024,
         runtimeCaching: [
           {
             urlPattern: ({ url }) => url.pathname.endsWith('.mp4'),
@@ -46,5 +46,6 @@ export default defineConfig(({ mode }) => ({
   ],
   // `npm run preview` detrás de Tailscale Funnel (enlace público provisional mientras no esté en GitHub Pages).
   preview: { allowedHosts: ['.ts.net'] },
-  test: { include: ['src/**/*.test.ts'] },
+  // Sin caché de módulos: con ella, los exámenes nuevos de generados/ (import.meta.glob) no entraban en las pruebas.
+  test: { include: ['src/**/*.test.ts'], fsModuleCache: false },
 }));

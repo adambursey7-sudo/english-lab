@@ -3,10 +3,10 @@ Plan: docs\loop-banco-40.txt
 
 AVANCE DE EXÁMENES (meta: 40 de cada tipo)
 Tipo   Hechos   Revisados uno a uno   Faltan
-C1       33           18                 7
-B2       20           20                20
-B1       20           18                20
-PAU      34           19                 6
+C1       34           19                 6
+B2       21           21                19
+B1       21           19                19
+PAU      35           20                 5
 
 CUPO GASTADO EN EXÁMENES NUEVOS: 140 llamadas (B2 2: 8; PAU 15: 4; C1 15: 9; B1 3: 8; PAU 16: 2; B2 3: 8; PAU 17:
 3; C1 16: 10; B1 4: 9; B2 4: 8; PAU 18: 3; C1 17: 10; B1 5: 8; B2 5: 8; PAU 19: 3; C1 18: 9;
@@ -92,6 +92,26 @@ TANDA 18 (13/12, CERRADA): B1 20: 7; B2 20: 8; PAU 34: 3; C1 33: 10 (28 llamadas
   anteriores del mismo tipo y, en el C1, las transformaciones con WISH, SOONER y SAID/BELIEVED salen casi siempre.
   Comprobado al cerrar: 447 pruebas, tipos, build, build:pages, build:producto y test:producto en verde.
   Siguiente: tanda 19 (B1 21, B2 21, PAU 35, C1 34).
+
+TANDA 19 (14/12, CERRADA): B1 21: 9; B2 21: 10; PAU 35: 3; C1 34: 10 (32 llamadas). Faltan 49 exámenes.
+  A ciegas: B1 21 57/57, B2 21 81/82 (una transformación con trampa, cambiada), PAU 35 10/10, C1 34 86/86. Lo que
+  reescribió cada revisor lo volvió a resolver a ciegas la sesión principal: 47/47, 70/70, 10/10 y 30/30. Commits
+  8f8c2cd, db02c17, a9f8a26, 4794ab3.
+  · B1 21: lecturas 2 y 3 y Listening 2 nuevos (repetían los B1 18, 19 y 20). REGRABADOS Listening 1 a 4 (por oír).
+  · B2 21: lectura 3 nueva (repetía el B2 19). REGRABADOS Listening 1 a 4 (por oír).
+  · PAU 35: diálogo, cuatro situaciones y redacción b) nuevos. Al cambiar un diálogo hay que cambiar también la
+    etiqueta «acaba en ?» de cada hueco (las pruebas no lo miran); revisadas todas las PAU: ninguna más mal.
+  · C1 34 (7,9): una explicación con el español igual que el inglés; arreglada a mano y admitida (9,9).
+  PENDIENTE para Adam: el Speaking 3 y 4 del C1 34 tratan de los perfiles de personas fallecidas. Los exámenes
+  oficiales suelen evitar ese tema; decidir si se cambian.
+  COMPILACIÓN: el paquete pasó de 10 MB (10,6) y fallaban las tres compilaciones por el tope de la copia sin
+  conexión; subido a 20 MB en vite.config.ts. Cuando se publique, convendría cargar los exámenes por separado.
+  PRUEBAS: npm test reutilizaba una lista guardada de exámenes (caché de vitest) y los nuevos no entraban: cada examen
+  sumaba 1 prueba en vez de varias y la de explicaciones salía en verde sin mirar nada. Caché desactivada en
+  vite.config.ts; ahora son 585 (no 451) y todas en verde, así que los exámenes de las tandas anteriores están bien.
+  A partir de aquí, un B1, B2 o C1 nuevo suma 5 pruebas y una PAU 2: si sube menos, algo no se está leyendo.
+  Comprobado al cerrar: 585 pruebas, tipos, build, build:pages, build:producto y test:producto en verde.
+  Siguiente: tanda 20 (B1 22, B2 22, PAU 36, C1 35).
 
 REPARTO EN SESIONES PARALELAS (30/11, lo pidió Adam: «terminar lo antes posible, si quieres más sesiones me lo
 pides»). Instrucciones para él: docs\loop-banco-40\sesiones\LEEME-para-Adam.txt. Receta común: como-revisar.txt.
