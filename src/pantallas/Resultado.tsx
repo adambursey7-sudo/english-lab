@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from 'react';
 import type { Destreza, Ejercicio, Respuestas } from '../banco/tipos';
 import { apuntarResultado, intentosDe, leerHistorial, respuestasCorregibles } from '../motor/historial';
 import { encolarIntento, montarIntento } from '../motor/intentos';
-import { Diccionario } from '../componentes/Diccionario';
+import { Ayudante } from '../componentes/Ayudante';
 import { EstadoEnvio } from '../componentes/EstadoEnvio';
 import { sonar } from '../motor/sonidos';
 import { estaGuardada, fraseConSolucion, guardarPalabra, limpiarPalabra } from '../motor/diccionario';
@@ -255,7 +255,7 @@ export function Resultado({ lista, respuestas, onRepetir, onInicio, onEmpezar, o
         </div>
         )}
       </main>
-      <Diccionario />
+      <Ayudante fase="despues" lista={lista} respuestas={respuestas} />
     </div>
   );
 }
