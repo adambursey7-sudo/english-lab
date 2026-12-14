@@ -1,0 +1,495 @@
+[
+ {
+  "destreza": "prueba",
+  "parte": 1,
+  "titulo": "A pizza oven built by a class",
+  "texto": "A group of thirty students at Ridgeway School have spent the autumn building a wood-fired pizza oven in the school garden. The project, which started in September, will be finished next week, and the first pizzas are planned for the open evening on 14 December.\n\nThe idea came from Ayesha Haddow, a science teacher who wanted her classes to learn about heat in a practical way. 'Textbooks explain how heat moves, but it is much more convincing when you can feel it,' she says. The students first made a small clay model, and then they built the real oven using 420 bricks, a bag of sand and a great deal of patience.\n\nThe work was not always easy. Although the group met every Thursday, bad weather forced them to stop for three weeks in October. Rain also damaged the first dome, so the students had to take it down and start again. 'We were angry at first,' admits Iker Lomas, 15, 'but the second dome is much stronger because we had learnt from our mistakes.'\n\nThe project cost about £600, which was paid for by a cake sale and a donation from a local bakery. Its owner, Arturo Fagan, also visited the school to teach the students how to prepare dough. 'Many young people have never made bread,' he says. 'Watching them discover it has been the best part of my year.'\n\nNot everybody is fully convinced, however. Some parents worry that an open fire could be dangerous, and the head teacher has therefore asked for a metal fence around the oven. Ms Haddow accepts the rule, although she believes that the risk is small as long as an adult is always present.\n\nOnce the oven is ready, the students will use it every Friday lunchtime during the summer term. They hope to sell the pizzas at a low price and spend the profits on new garden tools. 'We want it to last for years,' says Iker, 'so younger pupils can enjoy it after we leave.'",
+  "items": [
+   {
+    "n": 1,
+    "tipo": "verdaderoFalso",
+    "afirmacion": "a) The group built the real oven before making any smaller version of it.",
+    "correcta": false,
+    "pruebas": [
+     "The students first made a small clay model",
+     "The students first made a small clay model, and then they built the real oven using 420 bricks, a bag of sand and a great deal of patience."
+    ],
+    "explica": {
+     "error": {
+      "en": "You may think the real oven came first because the text talks about 'the real oven' and the bricks. But the small model was made before it.",
+      "es": "Puedes pensar que el horno de verdad fue lo primero porque el texto habla de 'the real oven' y de los ladrillos. Pero el modelo pequeño se hizo antes."
+     },
+     "regla": {
+      "en": "Words like 'first' and 'then' show the order of events. Check which thing comes first.",
+      "es": "Palabras como 'first' y 'then' marcan el orden de los hechos. Fíjate en qué va primero."
+     },
+     "correcto": {
+      "en": "False: 'The students first made a small clay model, and then they built the real oven'. The small model came first.",
+      "es": "Falso: 'The students first made a small clay model, and then they built the real oven'. El modelo pequeño fue lo primero."
+     }
+    },
+    "pregunta": "1. Say whether the following sentences are TRUE or FALSE according to the text. COPY the evidence from the text. No marks will be given without the evidence. (1.5 points)",
+    "explicacion": "Words like 'first' and 'then' show the order of events. Check which thing comes first. False: 'The students first made a small clay model, and then they built the real oven'. The small model came first."
+   },
+   {
+    "n": 2,
+    "tipo": "verdaderoFalso",
+    "afirmacion": "b) The students had to rebuild part of their oven because of the weather.",
+    "correcta": true,
+    "pruebas": [
+     "Rain also damaged the first dome, so the students had to take it down and start again",
+     "Rain also damaged the first dome, so the students had to take it down and start again."
+    ],
+    "explica": {
+     "error": {
+      "en": "You may think the bad weather only stopped the work for three weeks, so the answer is false. But the rain also damaged a part of the oven.",
+      "es": "Puedes pensar que el mal tiempo solo paró las obras tres semanas y marcar falso. Pero la lluvia también estropeó una parte del horno."
+     },
+     "regla": {
+      "en": "'Start again' means 'do it a second time'. A dome is one part of an oven, and rain is a kind of weather.",
+      "es": "'Start again' significa 'hacerlo por segunda vez'. La cúpula es una parte del horno y la lluvia es un tipo de tiempo."
+     },
+     "correcto": {
+      "en": "True: 'Rain also damaged the first dome, so the students had to take it down and start again.'",
+      "es": "Verdadero: 'Rain also damaged the first dome, so the students had to take it down and start again.' (la lluvia obligó a rehacer la cúpula)."
+     }
+    },
+    "explicacion": "'Start again' means 'do it a second time'. A dome is one part of an oven, and rain is a kind of weather. True: 'Rain also damaged the first dome, so the students had to take it down and start again.'"
+   },
+   {
+    "n": 3,
+    "tipo": "verdaderoFalso",
+    "afirmacion": "c) Every parent believes that the fire in the oven is safe.",
+    "correcta": false,
+    "pruebas": [
+     "Some parents worry that an open fire could be dangerous",
+     "Some parents worry that an open fire could be dangerous, and the head teacher has therefore asked for a metal fence around the oven."
+    ],
+    "explica": {
+     "error": {
+      "en": "You may think everybody agrees because the oven is a school project that ends well. But some parents are afraid of the fire.",
+      "es": "Puedes pensar que todos están de acuerdo porque es un proyecto escolar que sale bien. Pero algunos padres temen el fuego."
+     },
+     "regla": {
+      "en": "'Some' does not mean 'every'. 'Not everybody is fully convinced' tells you that people disagree.",
+      "es": "'Some' no significa 'every'. 'Not everybody is fully convinced' indica que hay desacuerdo."
+     },
+     "correcto": {
+      "en": "False: 'Some parents worry that an open fire could be dangerous', so not every parent thinks it is safe.",
+      "es": "Falso: 'Some parents worry that an open fire could be dangerous', así que no todos los padres creen que sea seguro."
+     }
+    },
+    "explicacion": "'Some' does not mean 'every'. 'Not everybody is fully convinced' tells you that people disagree. False: 'Some parents worry that an open fire could be dangerous', so not every parent thinks it is safe."
+   },
+   {
+    "n": 4,
+    "tipo": "palabra",
+    "pregunta": "2. ANSWER the questions below. COPY no more than 10 words and/or a number from the text to answer each question. (1.5 points)\na) How much did the project cost?",
+    "correctas": [
+     "£600",
+     "about £600",
+     "cost about £600",
+     "The project cost about £600",
+     "project cost about £600"
+    ],
+    "maxPalabras": 10,
+    "explica": {
+     "error": {
+      "en": "You may write '420', but that is the number of bricks, not the money.",
+      "es": "Puedes escribir '420', pero ese es el número de ladrillos, no el dinero."
+     },
+     "regla": {
+      "en": "For 'how much' about money, look for the pound sign in the text.",
+      "es": "Para 'how much' con dinero, busca el símbolo de la libra en el texto."
+     },
+     "correcto": {
+      "en": "The answer is in paragraph 4: 'The project cost about £600'.",
+      "es": "La respuesta está en el párrafo 4: 'The project cost about £600' (el proyecto costó unas 600 libras)."
+     }
+    },
+    "explicacion": "For 'how much' about money, look for the pound sign in the text. The answer is in paragraph 4: 'The project cost about £600'."
+   },
+   {
+    "n": 5,
+    "tipo": "palabra",
+    "pregunta": "b) What did the head teacher ask for to make the oven safer?",
+    "correctas": [
+     "a metal fence",
+     "a metal fence around the oven",
+     "asked for a metal fence around the oven",
+     "metal fence",
+     "the head teacher has therefore asked for a metal fence",
+     "metal fence around the oven",
+     "head teacher has therefore asked for a metal fence"
+    ],
+    "maxPalabras": 10,
+    "explica": {
+     "error": {
+      "en": "You may write 'an adult', because the text says an adult must be present. But that is Ms Haddow's opinion, not what the head teacher asked for.",
+      "es": "Puedes escribir 'an adult', porque el texto dice que debe haber un adulto. Pero eso es la opinión de la Sra. Haddow, no lo que pidió la dirección del colegio."
+     },
+     "regla": {
+      "en": "Find the person in the question ('the head teacher') and read what comes after 'asked for'.",
+      "es": "Localiza a la persona de la pregunta ('the head teacher') y lee lo que va después de 'asked for'."
+     },
+     "correcto": {
+      "en": "The answer is in paragraph 5: 'the head teacher has therefore asked for a metal fence around the oven'.",
+      "es": "La respuesta está en el párrafo 5: 'the head teacher has therefore asked for a metal fence around the oven' (una valla de metal)."
+     }
+    },
+    "explicacion": "Find the person in the question ('the head teacher') and read what comes after 'asked for'. The answer is in paragraph 5: 'the head teacher has therefore asked for a metal fence around the oven'."
+   },
+   {
+    "n": 6,
+    "tipo": "palabra",
+    "pregunta": "c) When will the students use the oven once it is ready?",
+    "correctas": [
+     "every Friday lunchtime",
+     "every Friday lunchtime during the summer term",
+     "will use it every Friday lunchtime during the summer term",
+     "the students will use it every Friday lunchtime"
+    ],
+    "maxPalabras": 10,
+    "explica": {
+     "error": {
+      "en": "You may write 'on 14 December', but that is the open evening when the first pizzas are planned, not the regular use of the oven.",
+      "es": "Puedes escribir 'on 14 December', pero esa es la tarde de puertas abiertas con las primeras pizzas, no el uso habitual del horno."
+     },
+     "regla": {
+      "en": "'When' questions can need a day or a regular time. Look for words like 'every' after 'once the oven is ready'.",
+      "es": "Las preguntas con 'when' pueden pedir un día o un horario habitual. Busca palabras como 'every' después de 'once the oven is ready'."
+     },
+     "correcto": {
+      "en": "The answer is in paragraph 6: 'the students will use it every Friday lunchtime during the summer term'.",
+      "es": "La respuesta está en el párrafo 6: 'the students will use it every Friday lunchtime during the summer term' (cada viernes a la hora de comer)."
+     }
+    },
+    "explicacion": "'When' questions can need a day or a regular time. Look for words like 'every' after 'once the oven is ready'. The answer is in paragraph 6: 'the students will use it every Friday lunchtime during the summer term'."
+   },
+   {
+    "n": 7,
+    "tipo": "palabra",
+    "pregunta": "3. FIND a word or expression in the text that means… (1 point)\nd) making you feel sure that something is true (paragraph 2)",
+    "correctas": [
+     "convincing"
+    ],
+    "explica": {
+     "error": {
+      "en": "You may choose 'practical', which is also in the paragraph. But it describes a way of learning, not the feeling of being sure.",
+      "es": "Puedes elegir 'practical', que también está en el párrafo. Pero describe una forma de aprender, no la sensación de estar seguro."
+     },
+     "regla": {
+      "en": "Match the definition with the word that has the same meaning in the sentence: 'much more ... when you can feel it'.",
+      "es": "Relaciona la definición con la palabra que tiene ese significado en la frase: 'much more ... when you can feel it'."
+     },
+     "correcto": {
+      "en": "'convincing' fits: 'it is much more convincing when you can feel it'.",
+      "es": "'convincing' encaja: 'it is much more convincing when you can feel it' (resulta más convincente)."
+     }
+    },
+    "explicacion": "Match the definition with the word that has the same meaning in the sentence: 'much more ... when you can feel it'. 'convincing' fits: 'it is much more convincing when you can feel it'."
+   },
+   {
+    "n": 8,
+    "tipo": "palabra",
+    "pregunta": "e) says that something is true, although you do not really want to (paragraph 3)",
+    "correctas": [
+     "admits"
+    ],
+    "explica": {
+     "error": {
+      "en": "You may choose 'says', but it has no idea of saying something unwillingly.",
+      "es": "Puedes elegir 'says', pero no tiene la idea de decir algo a regañadientes."
+     },
+     "regla": {
+      "en": "Look at the verb that introduces the quote. Iker says 'We were angry at first', something he is not proud of.",
+      "es": "Fíjate en el verbo que presenta la cita. Iker dice 'We were angry at first', algo de lo que no está orgulloso."
+     },
+     "correcto": {
+      "en": "'admits' fits: 'admits Iker Lomas, 15'. He says it is true that they were angry, although he would prefer not to.",
+      "es": "'admits' encaja: 'admits Iker Lomas, 15'. Reconoce que se enfadaron, aunque preferiría no decirlo."
+     }
+    },
+    "explicacion": "Look at the verb that introduces the quote. Iker says 'We were angry at first', something he is not proud of. 'admits' fits: 'admits Iker Lomas, 15'. He says it is true that they were angry, although he would prefer not to."
+   },
+   {
+    "n": 9,
+    "tipo": "palabra",
+    "pregunta": "f) money that is given to help a project or a cause (paragraph 4)",
+    "correctas": [
+     "donation"
+    ],
+    "explica": {
+     "error": {
+      "en": "You may choose 'cake sale', because it also brought money. But people paid for cakes; nobody simply gave money.",
+      "es": "Puedes elegir 'cake sale', porque también dio dinero. Pero la gente pagaba por pasteles; nadie daba dinero sin más."
+     },
+     "regla": {
+      "en": "A 'donation' is a gift, with nothing received in return.",
+      "es": "Una 'donation' es un regalo, sin recibir nada a cambio."
+     },
+     "correcto": {
+      "en": "'donation' fits: 'a donation from a local bakery'.",
+      "es": "'donation' encaja: 'a donation from a local bakery' (un donativo de una panadería local)."
+     }
+    },
+    "explicacion": "A 'donation' is a gift, with nothing received in return. 'donation' fits: 'a donation from a local bakery'."
+   },
+   {
+    "n": 10,
+    "tipo": "palabra",
+    "pregunta": "g) the money you keep after paying all the costs (paragraph 6)",
+    "correctas": [
+     "profits"
+    ],
+    "explica": {
+     "error": {
+      "en": "You may choose 'price', because it is in the same sentence. But the price is what customers pay, not what is left.",
+      "es": "Puedes elegir 'price', porque está en la misma frase. Pero el precio es lo que paga el cliente, no lo que sobra."
+     },
+     "regla": {
+      "en": "Read the whole sentence: the students sell pizzas and then spend the money that is left on tools.",
+      "es": "Lee la frase entera: los alumnos venden pizzas y luego gastan el dinero que queda en herramientas."
+     },
+     "correcto": {
+      "en": "'profits' fits: 'spend the profits on new garden tools'.",
+      "es": "'profits' encaja: 'spend the profits on new garden tools' (gastar los beneficios en herramientas nuevas)."
+     }
+    },
+    "explicacion": "Read the whole sentence: the students sell pizzas and then spend the money that is left on tools. 'profits' fits: 'spend the profits on new garden tools'."
+   }
+  ],
+  "examen": "pau",
+  "nombreParte": "Comprensión del texto",
+  "minutos": 25,
+  "examenNumero": 34,
+  "id": "g-pau-prueba-1-x34",
+  "instrucciones": "Read the text and answer questions 1, 2 and 3. In question 1, copy the exact words from the text as evidence; in question 2, copy no more than 10 words; in question 3, find the word in the text that matches each definition."
+ },
+ {
+  "destreza": "prueba",
+  "parte": 4,
+  "titulo": "Planning an anniversary dinner",
+  "instrucciones": "4. READ this conversation and COMPLETE your part. Write the numbers (1-6) and complete each sentence on your exam paper. (1.5 points) If a gap ends with a question mark, you must write a question.",
+  "texto": "Your friend: Did you read the article about the school pizza oven? It made me want to cook for my family.\nYou: Interesting. {{1}}?\nYour friend: Yes, it's my parents' wedding anniversary on Saturday. They got married twenty years ago, and I want to make dinner for them.\nYou: That's lovely. {{2}}\nYour friend: Thanks, that would be perfect. I only know how to make toast!\nYou: Don't worry. {{3}}?\nYour friend: They love fish, but they don't eat meat.\nYou: Then {{4}}\nYour friend: Great idea! But I don't have a big pan.\nYou: {{5}}\nYour friend: Perfect, thanks. The dinner is at seven, so what time should we start cooking?\nYou: {{6}}\nYour friend: That sounds sensible. See you on Saturday!",
+  "items": [
+   {
+    "n": 1,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 1 (acaba en «?»: tiene que ser una pregunta)",
+    "minPalabras": 2,
+    "maxPalabras": 25,
+    "modelo": "Are you planning to cook for a special day  /  Is there a special occasion coming up in your family",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en el diálogo, entre 2 y 25 palabras."
+    ]
+   },
+   {
+    "n": 2,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 2",
+    "minPalabras": 2,
+    "maxPalabras": 25,
+    "modelo": "I can help you choose a recipe if you like.  /  I could come to your house and cook with you.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en el diálogo, entre 2 y 25 palabras."
+    ]
+   },
+   {
+    "n": 3,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 3 (acaba en «?»: tiene que ser una pregunta)",
+    "minPalabras": 2,
+    "maxPalabras": 25,
+    "modelo": "What do your parents like to eat  /  What kind of food do they enjoy the most",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en el diálogo, entre 2 y 25 palabras."
+    ]
+   },
+   {
+    "n": 4,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 4",
+    "minPalabras": 2,
+    "maxPalabras": 25,
+    "modelo": "we could make a fish soup with fresh bread.  /  we could cook a simple fish pie with some vegetables.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en el diálogo, entre 2 y 25 palabras."
+    ]
+   },
+   {
+    "n": 5,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 5",
+    "minPalabras": 2,
+    "maxPalabras": 25,
+    "modelo": "That's no problem. I can bring one from my house.  /  I can lend you the big one from our kitchen.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en el diálogo, entre 2 y 25 palabras."
+    ]
+   },
+   {
+    "n": 6,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 6",
+    "minPalabras": 2,
+    "maxPalabras": 25,
+    "modelo": "We should start at about five o'clock.  /  Let's begin at half past four so we have plenty of time.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en el diálogo, entre 2 y 25 palabras."
+    ]
+   }
+  ],
+  "examen": "pau",
+  "nombreParte": "Complete a conversation",
+  "minutos": 10,
+  "examenNumero": 34,
+  "id": "g-pau-prueba-4-x34"
+ },
+ {
+  "destreza": "prueba",
+  "parte": 5,
+  "instrucciones": "5. Choose ONLY 3 of the following situations and WRITE what you would say in each one to show that you understand the context of the situation. Write between 10 and 25 words. (1.5 points) Only the first three you answer will be marked.",
+  "elegir": 3,
+  "items": [
+   {
+    "n": 1,
+    "tipo": "redaccion",
+    "tipoTexto": "situation",
+    "enunciado": "a) Your teacher asks if the class should serve hot or cold food at the end-of-year party. Give your opinion.",
+    "minPalabras": 10,
+    "maxPalabras": 25,
+    "modelo": "I think cold food is a better idea, because it is usually hot in June and we can prepare everything the day before.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   },
+   {
+    "n": 2,
+    "tipo": "redaccion",
+    "tipoTexto": "situation",
+    "enunciado": "b) You promised to bring cheese for the class cooking day, but you forgot it. Apologise.",
+    "minPalabras": 10,
+    "maxPalabras": 25,
+    "modelo": "I'm really sorry, but I forgot the cheese. I can run to the shop now and buy some before we start.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   },
+   {
+    "n": 3,
+    "tipo": "redaccion",
+    "tipoTexto": "situation",
+    "enunciado": "c) A neighbour invites you to a garden party on the day of your school cooking contest. Refuse politely.",
+    "minPalabras": 10,
+    "maxPalabras": 25,
+    "modelo": "Thank you so much for inviting me, but I have a cooking contest at school that day. Could we meet next week instead?",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   },
+   {
+    "n": 4,
+    "tipo": "redaccion",
+    "tipoTexto": "situation",
+    "enunciado": "d) Your younger cousin wants to fry some chips on his own, but he has never cooked before. Advise him.",
+    "minPalabras": 10,
+    "maxPalabras": 25,
+    "modelo": "You should ask an adult to stay with you, and you must never leave the kitchen while the oil is hot.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   },
+   {
+    "n": 5,
+    "tipo": "redaccion",
+    "tipoTexto": "situation",
+    "enunciado": "e) You see a poster for a weekend bread course at a local shop. Ask for information.",
+    "minPalabras": 10,
+    "maxPalabras": 25,
+    "modelo": "Excuse me, could you tell me how much the weekend course costs and whether beginners are welcome?",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   }
+  ],
+  "examen": "pau",
+  "nombreParte": "Comment on a situation",
+  "minutos": 10,
+  "examenNumero": 34,
+  "id": "g-pau-prueba-5-x34"
+ },
+ {
+  "destreza": "prueba",
+  "parte": 6,
+  "instrucciones": "6. Choose ONE of the following topics and WRITE a composition of about 140-180 words. If you choose the email, DO NOT SIGN it. (3 points)",
+  "elegir": 1,
+  "items": [
+   {
+    "n": 1,
+    "tipo": "redaccion",
+    "tipoTexto": "composition",
+    "enunciado": "a) Some people think that advertisements for fast food should be banned near schools. Do you agree? Write a composition giving your opinion.",
+    "minPalabras": 140,
+    "maxPalabras": 180,
+    "modelo": "Fast food is cheap, quick and very popular with teenagers. Some people believe that its advertisements should not be allowed near schools, and I agree with them for several reasons.\n\nFirst of all, young people see these advertisements twice a day, on their way to school and on their way home. When you are hungry after six hours of lessons, a huge picture of a burger is difficult to ignore. Furthermore, most of them show happy groups of friends, but they never mention how much salt or sugar the food contains.\n\nOn the other hand, it is true that a ban would not solve the whole problem. Teenagers see even more advertising on their phones, and many of them learn their eating habits at home. However, that is not a good reason to do nothing.\n\nIn conclusion, I think that these advertisements should disappear from the streets around schools. If the healthy choice were also the easiest one to see, many students would probably eat better.",
+    "criterios": [
+     "Presentación: párrafos claros, puntuación correcta.",
+     "Organización: estructura del tipo de texto (email; for & against; opinion essay), registro adecuado, ideas enlazadas con conectores.",
+     "Contenido: me ciño al tema, ideas suficientes y variadas, sin repeticiones.",
+     "Corrección gramatical: frases bien construidas, variedad de estructuras, sin traducir del español.",
+     "Vocabulario: rico y no copiado del texto; menos de 4 faltas de ortografía (más de 3 restan)."
+    ]
+   },
+   {
+    "n": 2,
+    "tipo": "redaccion",
+    "tipoTexto": "email",
+    "enunciado": "b) Your family has just moved to a different neighbourhood. Write an email to a friend: describe your new home, say what you miss about the old one and ask for ideas to decorate your room.",
+    "minPalabras": 140,
+    "maxPalabras": 180,
+    "modelo": "Hi!\n\nHow are things? I'm sorry I haven't written for so long, but we moved house two weeks ago and I have been surrounded by boxes ever since.\n\nOur new flat is on the fifth floor of a quiet building near the park. It is smaller than the old one, but it has a sunny balcony and, best of all, I don't have to share a bedroom with my brother any more! The neighbours seem friendly too.\n\nTo be honest, there are some things that I miss. I used to walk to school in five minutes, whereas now I have to catch a bus at half past seven. I also miss meeting you in the square every evening.\n\nNow I need your help. My room has plain white walls and it looks a bit sad. You are much more creative than me, so what would you do with it? Should I paint it or put up some posters?\n\nWrite back soon!\n\nBest wishes",
+    "criterios": [
+     "Presentación: párrafos claros, puntuación correcta.",
+     "Organización: estructura del tipo de texto (email; for & against; opinion essay), registro adecuado, ideas enlazadas con conectores.",
+     "Contenido: me ciño al tema, ideas suficientes y variadas, sin repeticiones.",
+     "Corrección gramatical: frases bien construidas, variedad de estructuras, sin traducir del español.",
+     "Vocabulario: rico y no copiado del texto; menos de 4 faltas de ortografía (más de 3 restan)."
+    ]
+   }
+  ],
+  "examen": "pau",
+  "nombreParte": "Composition",
+  "minutos": 30,
+  "examenNumero": 34,
+  "id": "g-pau-prueba-6-x34"
+ }
+]

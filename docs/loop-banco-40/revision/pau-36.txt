@@ -1,0 +1,50 @@
+REVISIÓN UNO A UNO · PAU examen 36 (nuevo, hecho con el generador afinado de C:\dev\examenes-lab-afinador)
+Fecha: 14/12/2026, tanda 20. Resuelto sin ver la clave y comparado después.
+
+VEREDICTO: LISTO CON CAMBIOS (el diálogo, las cinco situaciones y la redacción a) iban otra vez del baile, como el texto;
+la pregunta 9 era la misma que una de la PAU 34; faltaban respuestas válidas en las preguntas 4, 5 y 6).
+
+CÓMO SE HIZO
+- Generador afinado: nota 9,5; 3 llamadas; su máquina acertó el 90 % a ciegas (9 de 10); originalidad 7,6.
+- Tema: una clase de baile para principiantes adultos.
+
+RESULTADO A CIEGAS
+- 9 de 10 en el examen tal como llegó. Distinta: la pregunta 6. Respondí «thirty» y la clave solo aceptaba «thirty
+  names», aunque la instrucción deja copiar solo el número. El fallo era de la clave y está arreglado.
+- Las preguntas 1 y 9 cambiaron después: si se vuelve a comparar salida\rev-pau-36.json, salen distintas por eso.
+
+LO QUE HE CAMBIADO
+- Nombre: Kamala ya sale en el B1 17, el C1 19 y el C1 25. Ahora la profesora es Anjali Pritchard.
+- Texto: «although he still arrives early» no tenía sentido → «and often arrives early». Lo demás, igual. 336 palabras.
+- Pregunta 1 nueva: era casi la frase del texto y dejaba el mismo orden de verdaderos y falsos que la PAU 35. Ahora
+  pregunta qué fue antes, el baile profesional o la mudanza, y la prueba tiene que llegar hasta «area».
+- Pregunta 2: dos pruebas más aceptadas (la frase con la siguiente).
+- Pregunta 3: la explicación solo citaba media prueba; ahora cita también el trabajo del alumno.
+- Preguntas 4, 5 y 6: más respuestas aceptadas, todas copiadas («buy rubber mats», «three minutes», «thirty»…).
+- Pregunta 9 nueva: «admits», con casi la misma definición, ya era la pregunta 8 de la PAU 34. Ahora es otra palabra
+  del párrafo 4.
+- Explicaciones retocadas: 4 (decía que se copiaba «a bigger hall», que no está en el texto), 6, 7 y 8.
+- Diálogo nuevo entero: era apuntarse a una clase de salsa. Ahora, el examen teórico de conducir. Las etiquetas
+  «acaba en ?» están puestas según el diálogo nuevo (huecos 1, 2 y 6) y comprobadas una a una.
+- Situaciones: las cinco nuevas. Una mala nota en historia, la taza rota de la abuela, un bocadillo vegetariano con
+  jamón, teñirse el pelo de azul y una bicicleta de segunda mano.
+- Redacción a) nueva: el baile obligatorio en el colegio repetía el texto y era como la de la PAU 31 (teatro
+  obligatorio). Ahora, cerrar las tiendas los domingos. Modelo nuevo, 173 palabras.
+- Redacción b): sigue siendo el trabajo a tiempo parcial, con un enunciado que pide tres cosas. Modelo nuevo, porque
+  el de antes empezaba como el de la PAU 35 y era en una panadería, como la de la PAU 34. 173 palabras.
+
+LO QUE ESTÁ BIEN
+- Una sola respuesta en cada pregunta. Las pruebas del verdadero o falso demuestran la frase entera.
+- Nivel justo de PAU en el texto (two left feet, breaks the ice, embarrassment, provided that).
+- No repite nombres, historias, diálogo, situaciones ni redacciones de las PAU 32 a 35.
+- citas-explicaciones: 0. repaso-banco: nada. 10 de 10 explicaciones en tres partes. npm test 587 de 587;
+  typecheck limpio.
+
+PENDIENTE
+- Resolver otra vez a ciegas lo reescrito: preguntas 1 y 9, diálogo, las cinco situaciones y las dos redacciones.
+- El tema se parece algo al de la PAU 27 (primera clase de judo para principiantes), pero la historia es otra.
+- La PAU no tiene audios: no se ha regrabado nada.
+
+SEGUNDA LECTURA (sesión principal, después de los arreglos): comprensión resuelta a ciegas, 10 de 10. La pregunta 2b
+decía «the complete routine» y regalaba la respuesta de la 3e («routine»): ahora pregunta por «the dance that students
+try in the second month». Diálogo, situaciones y redacciones leídos enteros: bien.

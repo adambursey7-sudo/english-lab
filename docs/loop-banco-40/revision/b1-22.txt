@@ -1,0 +1,70 @@
+REVISIÓN UNO A UNO · B1 examen 22 (nuevo, hecho con el generador afinado)
+Fecha: 14/12/2026, tanda 20. Resuelto entero sin ver la clave (por un revisor aparte) y comparado después.
+
+VEREDICTO: LISTO CON CAMBIOS GRANDES (varias situaciones repetían las de los B1 18 a 21; seis extractos o
+conversaciones del Listening nuevos, la entrevista escrita de nuevo y los cuatro audios regrabados). Lo nuevo lo
+escribió el mismo revisor: falta que otra persona o sesión lo resuelva a ciegas (lista en PENDIENTE).
+
+CÓMO SE HIZO
+- Generador afinado (C:\dev\examenes-lab-afinador): nota 9,8 sobre 10, 10 llamadas a Claude. Su máquina acertó el
+  100 % a ciegas. Variedad 8,5; originalidad 9,1. La grabación falló una vez por el servicio de voces y se repitió.
+- Temas que recibió: probar comida de otro país, presupuesto para un viaje escolar, un perro perdido, ahorrar agua
+  en un verano seco, piratas de la isla, un teléfono que cae al mar, un amigo por correspondencia que por fin viene,
+  alergia a los gatos.
+
+RESULTADO A CIEGAS
+- 57 de 57 (Reading y Use of English 32, Listening 25) en la versión del generador. Ninguna distinta.
+- Tras los cambios, salida\rev-b1-22.json ya no sirve para comparar: hay preguntas nuevas y letras movidas.
+
+LO QUE HE CAMBIADO
+- Lectura 1, texto B: la noche de meteoros seguía siendo la misma que la del Listening 2 (azotea) y la del B1 18
+  (a las once, abrigo). Ahora es un mensaje para devolver una cámara.
+- Lectura 3: la respuesta 3 copiaba el texto («too serious»); dicha de otra forma.
+- Lectura 4: el perro dormía bajo la mesa del jardín «all night»; ahora «all evening».
+- Lectura 5: «so that», «although» y «until» ya eran respuestas de los B1 20, 19 y 21, y «Although you think…,
+  remember» no sonaba natural. Huecos 1, 2, 4 y 5 nuevos (el 3 y el 6, iguales).
+- Lectura 6: «for» y «as» ya eran respuestas de los B1 21 y 20, y en el hueco 5 cabía también «that» («Nobody knows
+  that…»). Huecos 3 y 4 nuevos; en el 5, «People still wonder…», con la misma respuesta.
+- Listening 1: nuevos el extracto 2 (dormir mal, como el B1 20), el 3 (una sopa sin sal, como el B1 18), el 4
+  (vecinos que pintan una valla, como el B1 19) y el 6 (dónde poner un mueble, como el B1 21). Ahora: una mesa
+  reservada, el tiempo para un pícnic, la peluquería y una visita a la abuela. En el 1, el 5 y el 7 solo cambian las
+  opciones, que copiaban el audio. Tres segundos entre extractos (había uno y medio).
+- Listening 2: nuevas la conversación 1 (dibujos en una cueva, como el B1 19) y la 4 (meteoros y telescopio). Ahora:
+  la visita a un estadio y los carteles de la obra del colegio. En la 6, opciones que no copian el audio.
+- Listening 3: «lost things office» no se dice en inglés: «lost property office». Dos distractores que se oyen (nueve
+  teléfonos el verano anterior; no usar pañuelos de papel). Respuestas iguales.
+- Listening 4, entrevista nueva con el mismo tema: la invitada se llamaba Tessa y tenía la misma voz que la Tessa del
+  B1 18 (ahora Maren, con otra voz); la discusión por la música fuerte o tranquila era la del B1 21; tres respuestas
+  copiaban el audio y había distractores que no se oían. Seis preguntas nuevas.
+- Writing 1: el tenis de mesa salía en los B1 18, 19 y 21, y «acepta la invitación» en los cuatro últimos. Ahora una
+  amiga se muda y pide consejo para su cuarto. Modelo y criterios nuevos.
+- Writing 2: la frase de la historia decía «cloths» y regalaba la respuesta 4 del Listening 3; ahora «brush». En el
+  modelo, la chica limpia de verdad el ascensor (si no, el final no se entendía).
+- Speaking 2: la foto A era el mercado del B1 21; la B tenía nieve (B1 20), una bebida caliente (lectura 3) y un
+  gatito (la parte 3 va de alergia a los gatos). Ahora, una clase de natación y la recogida de naranjas. Speaking 4:
+  dos preguntas más naturales.
+- Explicaciones: escritas todas las de lo anterior; comillas españolas en la parte en español.
+
+LO QUE ESTÁ BIEN
+- Una sola respuesta defendible en todas las preguntas, a mi juicio, también en las nuevas. Letras sin series iguales
+  entre partes: lectura 1, B B A A C; lectura 3, A D B D C; lectura 5, D A C B C A; Listening 1, A A C B B C A;
+  Listening 2, C B A B A C; Listening 4, B C A A C B.
+- Lectura 4: la frase que sobra (E) no entra en ningún hueco.
+- Voces distintas dentro de cada conversación. Un solo examinador (Ms Vernon).
+- Modelos dentro de las palabras: email 110, artículo 108, historia 105.
+- Los cuatro audios, regrabados y comprobados con ffprobe y ffmpeg, sin errores de lectura: L1 184 s, L2 180 s,
+  L3 112 s, L4 171 s. El .json no guarda la duración: la app la lee del mp3.
+- citas-explicaciones: 0. repaso-banco: nada. 57 de 57 explicaciones en tres partes. npm test (592 de 592) y
+  typecheck en verde. ['b1', 22] añadido a EXIGIDOS.
+
+PENDIENTE
+- Volver a resolver a ciegas lo nuevo: lectura 1, pregunta 2; lectura 3, pregunta 3; lectura 5, huecos 1, 2, 4 y 5;
+  lectura 6, huecos 3, 4 y 5; Listening 1, preguntas 1 a 7; Listening 2, preguntas 1, 4 y 6; Listening 3, huecos 2
+  y 4; Listening 4 entero.
+- Parecidos que se dejan porque la historia es otra: la cueva y los dos amigos (lectura 6) y la cueva del B1 20; el
+  abrigo que el hombre no compra (Listening 2) y el abrigo devuelto del B1 21.
+- Nadie ha escuchado los audios regrabados: g-b1-listening-1-x22, g-b1-listening-2-x22, g-b1-listening-3-x22 y
+  g-b1-listening-4-x22.
+
+SEGUNDA LECTURA (sesión principal, después de los arreglos): Reading y Listening enteros resueltos a ciegas sin ver la
+clave: 57 de 57. Writing, Speaking y todas las explicaciones leídos: bien. Sin cambios.
