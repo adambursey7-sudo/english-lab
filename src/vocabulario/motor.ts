@@ -1,7 +1,7 @@
 // Motor de los juegos de vocabulario: qué palabras tocan en cada ronda, qué opciones se ofrecen, cómo se corrige y el
 // progreso de cada alumno (guardado en su móvil). Sin React: todo se prueba en motor.test.ts.
 
-import { examenesPropios, type Perfil } from '../motor/perfiles';
+import type { Perfil } from '../motor/perfiles';
 import { sinParentesis, VOCABULARIO, type Ficha } from './datos';
 
 export type TipoJuego = 'tarjetas' | 'emparejar' | 'dictado' | 'escuchar' | 'completar' | 'parejas' | 'contrarreloj' | 'preposicion' | 'phrasal' | 'familias';
@@ -21,9 +21,9 @@ export const JUEGOS: InfoJuego[] = [
   { id: 'familias', titulo: 'Familias de palabras', descripcion: 'forgive, forgiveness, unforgiving: elige la que encaja.', icono: '🌳', porRonda: 8 },
 ];
 
-/** Los que preparan la PAU y el profesor. Los invitados y los demás alumnos, no. */
+/** Todos los que tienen cuenta (sale al entrar en la PAU). El invitado no: no se le guarda el progreso. */
 export function veVocabulario(perfil: Perfil | undefined): boolean {
-  return perfil !== undefined && (perfil.profe === true || examenesPropios(perfil).includes('pau'));
+  return perfil !== undefined;
 }
 
 // ---- Textos ----

@@ -6,7 +6,7 @@ import './vocabulario.css';
 
 const VISIBLES = 5;
 
-/** La clasificación de la semana del examen que está mirando. Cada alumno recibe solo las de los exámenes que prepara. */
+/** La clasificación de la semana del examen que está mirando: salen todos los que han hecho algo de ese examen. */
 export function Clasificacion({ perfil, examen }: { perfil: Perfil; examen: Examen }) {
   const [tabla, setTabla] = useState<Tabla | null>(() => clasificacionGuardada(perfil.id));
   const [estado, setEstado] = useState<'cargando' | 'lista' | 'sin-conexion'>('cargando');
@@ -24,7 +24,6 @@ export function Clasificacion({ perfil, examen }: { perfil: Perfil; examen: Exam
   }, [perfil.id]);
 
   const grupo = tabla?.grupos[examen];
-  if (tabla && !grupo) return null; // un examen que no es de nadie de la clase (los de Canarias)
   const lista = conPuesto(grupo ?? []);
   const yo = lista.find((p) => p.yo);
   const arriba = toda ? lista : lista.slice(0, VISIBLES);

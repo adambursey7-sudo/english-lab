@@ -12,7 +12,7 @@ export interface Perfil {
   pin: string;
   /** Foto redonda en `public/img/` (opcional; si falta, sale la inicial). Adam decidió publicarlas (29/10). */
   foto?: string;
-  /** Adam (el profe) ve los dos exámenes; cada alumno, solo el suyo. */
+  /** Adam: ve la parte de profesor y no compite en la clasificación. */
   profe?: true;
 }
 
@@ -122,14 +122,15 @@ export function salirPerfil(): void {
 }
 
 /**
- * Exámenes que se ofrecen (decisión de Adam, 29/10): cada alumno solo ve el que prepara (la PAU o el Cambridge);
- * el invitado y Adam ven los dos.
+ * Exámenes que se ofrecen (decisión de Adam, 14/12/2026): todos a todo el mundo. A cada alumno le salen primero los que
+ * prepara, y la app se le abre en el suyo.
  */
 export function examenesDe(perfil: Perfil | undefined): Examen[] {
-  return !perfil || perfil.profe ? [...EXAMENES] : examenesPropios(perfil);
+  if (!perfil || perfil.profe) return [...EXAMENES];
+  return [...new Set([...examenesPropios(perfil), ...EXAMENES])];
 }
 
-/** Los exámenes que prepara el alumno (Adam, solo el suyo; para todos los que ve, `examenesDe`). */
+/** Los exámenes que prepara el alumno (puede entrar en todos: `examenesDe`). */
 export function examenesPropios(perfil: Perfil): Examen[] {
   return perfil.examenes ?? [perfil.examen];
 }

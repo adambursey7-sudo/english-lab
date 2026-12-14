@@ -40,14 +40,11 @@ function leerPerfiles() {
   for (const m of fuente.matchAll(/\{\s*id:\s*'([a-z0-9-]+)'[^}]*?pin:\s*'([0-9a-f]{64})'/g)) perfiles.set(m[1], m[2]);
   // El nombre de pila de cada alumno (lo único suyo que sale en los correos).
   for (const m of fuente.matchAll(/\{\s*id:\s*'([a-z0-9-]+)',\s*nombre:\s*'([^'\\]{1,40})'/g)) NOMBRES.set(m[1], m[2]);
-  // Qué exámenes prepara cada uno (para la clasificación). El profesor no compite: los ve todos.
-  for (const [ficha, id] of fuente.matchAll(/\{\s*id:\s*'([a-z0-9-]+)'[^}]*\}/g)) {
-    const suyos = /examenes:\s*\[([^\]]*)\]/.exec(ficha)?.[1].match(/[a-z0-9]+/g) ?? /examen:\s*'([a-z0-9]+)'/.exec(ficha)?.slice(1) ?? [];
-    PREPARA.set(id, { examenes: suyos, profe: /profe:\s*true/.test(ficha) });
-  }
+  // El profesor ve la clasificación, pero no compite.
+  for (const [ficha, id] of fuente.matchAll(/\{\s*id:\s*'([a-z0-9-]+)'[^}]*\}/g)) if (/profe:\s*true/.test(ficha)) PROFES.add(id);
   return perfiles;
 }
-const PREPARA = new Map();
+const PROFES = new Set();
 const NOMBRES = new Map();
 const PERFILES = leerPerfiles();
 const nombreDe = (alumno) => unaLinea(NOMBRES.get(alumno) ?? alumno, 40);
@@ -274,15 +271,14 @@ function puntosDe(alumno, examen, desde) {
   return puntos;
 }
 
-/** La clasificación que ve un alumno: solo los exámenes que prepara él, solo nombres de pila y solo quien tiene puntos. */
+/** La clasificación de cada examen: solo nombres de pila y solo quien tiene puntos. Todos pueden hacer todos los exámenes,
+ *  así que todos ven todas las tablas; hace falta el PIN. */
 function clasificacionPara(alumno) {
   const lunes = lunesDe(new Date());
-  const yo = PREPARA.get(alumno);
-  const alumnos = [...PERFILES.keys()].filter((a) => !PREPARA.get(a)?.profe);
-  const examenes = yo?.profe ? [...new Set(alumnos.flatMap((a) => PREPARA.get(a)?.examenes ?? []))] : (yo?.examenes ?? []);
+  const alumnos = [...PERFILES.keys()].filter((a) => !PROFES.has(a));
   const grupos = {};
-  for (const e of examenes) {
-    grupos[e] = alumnos.filter((a) => PREPARA.get(a)?.examenes.includes(e))
+  for (const e of EXAMENES) {
+    grupos[e] = alumnos
       .map((a) => ({ nombre: nombreDe(a), puntos: puntosDe(a, e, lunes.getTime()), yo: a === alumno }))
       .filter((p) => p.puntos > 0)
       .sort((a, b) => b.puntos - a.puntos || a.nombre.localeCompare(b.nombre, 'es'));

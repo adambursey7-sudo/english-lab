@@ -190,8 +190,15 @@ prueba('Todas las palabras tienen su audio', faltan.length === 0, faltan.join(',
 // ---- 5. Quién ve qué ----
 const c1 = await movil('eduardo');
 await c1.waitForTimeout(800);
-prueba('Un alumno de C1 no ve el vocabulario y ve la clasificación de C1', (await c1.locator('.voc-ronda').count()) === 0 && /C1/.test(await c1.locator('.voc-tabla h2').innerText()) && !/Josito/.test(await c1.locator('.voc-tabla').innerText()));
+prueba('Un alumno de C1 entra en C1, con su clasificación', (await c1.locator('.voc-ronda').count()) === 0 && /C1/.test(await c1.locator('.voc-tabla h2').innerText()));
+const examenes = await c1.locator('.fichas[aria-label="Examen"] .ficha').allInnerTexts();
+prueba('Puede entrar en todos los exámenes, el suyo primero', examenes.length === 6 && /C1/.test(examenes[0]), examenes.join(' | '));
+await cabe(c1, 'inicio con todos los exámenes');
 await foto(c1, '7-inicio-c1');
+await c1.locator('.fichas .ficha', { hasText: 'PAU' }).first().click();
+await c1.waitForSelector('.voc-tabla li');
+prueba('Y en la PAU ve el vocabulario y su clasificación', (await c1.locator('.voc-ronda').count()) === 1 && /Josito/.test(await c1.locator('.voc-tabla').innerText()));
+await foto(c1, '7-c1-en-pau');
 const invitado = await movil(null);
 prueba('El invitado no ve ni vocabulario ni clasificación', (await invitado.locator('.voc-ronda, .voc-tabla').count()) === 0);
 const profe = await movil('adam');

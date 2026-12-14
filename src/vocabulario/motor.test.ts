@@ -71,7 +71,7 @@ describe('palabras', () => {
 describe('quién lo ve', () => {
   it('los de PAU y Adam; los demás y el invitado, no', () => {
     expect(veVocabulario(undefined)).toBe(false);
-    expect(PERFILES.filter(veVocabulario).map((p) => p.id).sort()).toEqual(['adam', 'aroa', 'claudia', 'javi', 'josito', 'laurita', 'maria']);
+    expect(PERFILES.every(veVocabulario)).toBe(true);
   });
 });
 

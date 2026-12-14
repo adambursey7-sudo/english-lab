@@ -25,10 +25,10 @@ describe('perfiles con PIN', () => {
 
 describe('qué examen ve cada uno', () => {
   it('cada alumno solo el suyo; Adam y el invitado, los dos', () => {
-    for (const p of PERFILES) expect(examenesDe(p)).toEqual(p.profe ? [...EXAMENES] : (p.examenes ?? [p.examen]));
-    expect(examenesDe(PERFILES.find((p) => p.id === 'maria'))).toEqual(['pau']);
-    expect(examenesDe(PERFILES.find((p) => p.id === 'eduardo'))).toEqual(['c1']);
-    expect(examenesDe(PERFILES.find((p) => p.id === 'alba'))).toEqual(['b1', 'b2']);
+    for (const p of PERFILES) expect([...examenesDe(p)].sort()).toEqual([...EXAMENES].sort());
+    // Los que prepara, los primeros.
+    expect(examenesDe(PERFILES.find((p) => p.id === 'maria'))[0]).toBe('pau');
+    expect(examenesDe(PERFILES.find((p) => p.id === 'alba')).slice(0, 2)).toEqual(['b1', 'b2']);
     expect(examenesDe(undefined)).toEqual([...EXAMENES]);
   });
 

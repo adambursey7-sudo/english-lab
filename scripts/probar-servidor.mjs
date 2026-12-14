@@ -44,7 +44,7 @@ prueba('Cada alumno recibe solo sus notas', (await (await fetch(`${base}/api/not
 const luis = alumno('luis', '4321');
 const ronda = (id, aciertos, extra = {}) => post('/api/vocabulario', JSON.stringify({ id, fecha: new Date().toISOString(), juego: 'ronda', aciertos, total: 10, ...extra }), json(luis));
 const tabla = async (h) => (await fetch(`${base}/api/clasificacion`, { headers: h })).json();
-prueba('Sin puntos, la tabla sale vacía y solo con su examen', JSON.stringify((await tabla(luis)).grupos) === '{"pau":[]}');
+prueba('Sin puntos, todas las tablas salen vacías', Object.values((await tabla(luis)).grupos).every((g) => g.length === 0));
 prueba('Ronda de vocabulario: 201', (await ronda('ronda00001', 8)).status === 201);
 prueba('La misma ronda otra vez no cuenta doble: 200', (await ronda('ronda00001', 8)).status === 200 && (await tabla(luis)).grupos.pau[0].puntos === 8);
 prueba('Ronda sin id o vacía: 400', (await ronda('', 8)).status === 400 && (await ronda('ronda00002', 0, { total: 0 })).status === 400);
@@ -57,7 +57,7 @@ const intentoC1 = (id, aciertos) => post('/api/intento', JSON.stringify({ id, fe
 await intentoC1('intentoaaa1', 5); await intentoC1('intentoaaa2', 7); await intentoC1('intentoaaa3', 3);
 const deAna = await tabla(alumno());
 prueba('Del mismo ejercicio cuenta solo la mejor vez', deAna.grupos.c1[0].puntos === 7 && deAna.grupos.c1[0].yo === true);
-prueba('Cada alumno ve solo los de su examen', deAna.grupos.pau === undefined && !JSON.stringify(deAna).includes('Luis'));
+prueba('Todos ven todas las tablas, sin más datos que nombre y puntos', deAna.grupos.pau.length === 1 && Object.keys(deAna.grupos.pau[0]).join() === 'nombre,puntos,yo' && deAna.grupos.pau[0].yo === false);
 const deProfe = await tabla(alumno('profe', '9999'));
 prueba('El profesor ve todos los exámenes y no compite', deProfe.grupos.c1.length === 1 && deProfe.grupos.pau.length === 1 && !JSON.stringify(deProfe).includes('Profe'));
 prueba('Clasificación sin PIN: 401', (await fetch(`${base}/api/clasificacion`)).status === 401);
