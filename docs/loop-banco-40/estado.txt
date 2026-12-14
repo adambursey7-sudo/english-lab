@@ -114,6 +114,11 @@ TANDA 19 (14/12, CERRADA): B1 21: 9; B2 21: 10; PAU 35: 3; C1 34: 10 (32 llamada
   Siguiente: tanda 20 (B1 22, B2 22, PAU 36, C1 35).
 
 TANDA 20 (14/12, CERRADA): PAU 36: 3; B1 22: 10; B2 22: 10; C1 35: 11 (34 llamadas). Faltan 45 exámenes.
+GENERADOR, 14/12 (tras la tanda 20): recibe ya las escenas de los extractos y conversaciones sueltas del Listening de
+  los 10 últimos exámenes del nivel (versión revisada, la de este repo), manda rehacer las calcadas antes de grabar y
+  apunta las parecidas en informe.txt («Escenas de Listening parecidas…»): el revisor debe mirar esa lista.
+  Prueba real: 13 escenas de un B1, ninguna calcada. Código: src\situaciones.mjs del afinador. No cubre lo que se
+  parezca a una lectura, un Writing o un examen de otro nivel: eso sigue siendo cosa del revisor.
   A ciegas: PAU 36 9/10 (la clave no admitía solo el número), B1 22 57/57, B2 22 81/82 (faltaba una alternativa), C1 35
   86/86. La sesión principal volvió a resolver a ciegas los cuatro ya arreglados: 10/10, 57/57, 82/82 y 86/86. Commits
   33b05b8, ad60b55, dbfa7b2, 24945e4.

@@ -26,6 +26,8 @@ PASOS POR CADA EXAMEN (ninguno gasta cupo de Claude con el generador)
    - Nivel justo. Texto natural, sin errores de inglés. Temas que no se repiten dentro del examen.
    - Numeración de las preguntas sin repetidos dentro del mismo papel (Listening sobre todo).
    - Listening: la respuesta se OYE en el guion; las opciones malas también se nombran; no se acierta sin oír.
+     En salida\<tipo>-<n>\informe.txt del generador, la lista «Escenas de Listening parecidas a las de otros
+     exámenes» dice qué extractos comparar con cuáles (no salen las que repiten una lectura o un Writing).
      Si cambias algo que dice el guion, hay que regrabar ese audio:
        node scripts/exportar-guiones.mjs  &&  python scripts/audios.py --solo <id del ejercicio> --forzar
    - Explicaciones viejas con avisos internos sin borrar («Sustituir: esta opción no es válida», «ver nota»).
