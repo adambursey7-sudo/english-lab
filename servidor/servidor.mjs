@@ -183,8 +183,8 @@ function limpiarIntento(d, alumno) {
   const cuando = Date.parse(String(d.fecha ?? ''));
   const ahora = Date.now();
   // La fecha es la del móvil (el intento pudo esperar sin conexión), pero nunca del futuro ni de hace más de un año.
-  const fecha = new Date(Number.isFinite(cuando) && cuando <= ahora + 60_000 && cuando > ahora - 366 * 86_400_000 ? cuando : ahora).toISOString();
-  const partes = d.partes.map((p) => {
+  const fecha = new Date(Number.isFinite(cuando) && cuando <= ahora + 60_000 && cuando > ahora - 366 * 86_400_000 ? Math.min(cuando, ahora) : ahora).toISOString();
+  const partes =d.partes.map((p) => {
     if (!p || typeof p !== 'object') throw new Fallo(400, 'Intento no válido.');
     const ejercicio = idEjercicio(p.ejercicio);
     if (!ejercicio || !EXAMENES.includes(p.examen) || !DESTREZAS.includes(p.destreza)) throw new Fallo(400, 'Intento no válido.');
@@ -275,16 +275,25 @@ function puntosDe(alumno, examen, desde) {
  *  así que todos ven todas las tablas; hace falta el PIN. */
 function clasificacionPara(alumno) {
   const lunes = lunesDe(new Date());
-  const alumnos = [...PERFILES.keys()].filter((a) => !PROFES.has(a));
-  const grupos = {};
-  for (const e of EXAMENES) {
-    grupos[e] = alumnos
-      .map((a) => ({ nombre: nombreDe(a), puntos: puntosDe(a, e, lunes.getTime()), yo: a === alumno }))
-      .filter((p) => p.puntos > 0)
-      .sort((a, b) => b.puntos - a.puntos || a.nombre.localeCompare(b.nombre, 'es'));
+  const desde = diaDe(lunes);
+  if (tablaHecha?.desde !== desde) {
+    const alumnos = [...PERFILES.keys()].filter((a) => !PROFES.has(a));
+    const grupos = {};
+    for (const e of EXAMENES) {
+      grupos[e] = alumnos
+        .map((a) => ({ alumno: a, nombre: nombreDe(a), puntos: puntosDe(a, e, lunes.getTime()) }))
+        .filter((p) => p.puntos > 0)
+        .sort((a, b) => b.puntos - a.puntos || a.nombre.localeCompare(b.nombre, 'es'));
+    }
+    tablaHecha = { desde, grupos };
   }
-  return { desde: diaDe(lunes), grupos };
+  const grupos = {};
+  for (const e of EXAMENES) grupos[e] = tablaHecha.grupos[e].map((p) => ({ nombre: p.nombre, puntos: p.puntos, yo: p.alumno === alumno }));
+  return { desde, grupos };
 }
+/** La tabla ya calculada: vale hasta que entra un intento o una ronda, o cambia la semana. Recorre todo lo de todos los
+ *  alumnos, y pedirla no tiene límite por hora: sin esto, pedirla sin parar dejaría el servidor sin atender a nadie más. */
+let tablaHecha = null;
 
 const carpetaAvisos = join(RAIZ, 'avisos');
 const archivoNotas = join(RAIZ, 'notas.json');
@@ -368,6 +377,7 @@ const servidor = createServer(async (req, res) => {
       writeFileSync(`${ruta}.tmp`, texto);
       renameSync(`${ruta}.tmp`, ruta);
       suyos.push({ ...resumenIntento(intento), bytes: Buffer.byteLength(texto) });
+      tablaHecha = null;
       // El correo sale aparte: si falla o tarda, el intento ya está guardado y el alumno no espera.
       void avisarPorCorreo(RAIZ, alumno, correoIntento(intento, nombreDe(alumno), vez, `${enlaceApp(RAIZ)}#/profe/intento/${alumno}/${intento.id}`));
       return responder(res, 201, { ok: true }, cors);
@@ -384,13 +394,15 @@ const servidor = createServer(async (req, res) => {
       if (suyas.some((r) => r.id === id)) return responder(res, 200, { ok: true, repetido: true }, cors);
       const ahora = Date.now();
       const cuando = Date.parse(String(d.fecha ?? ''));
-      const fecha = new Date(Number.isFinite(cuando) && cuando <= ahora + 60_000 && cuando > ahora - 366 * 86_400_000 ? cuando : ahora).toISOString();
-      const lista = [...suyas, { id, fecha, juego: idEjercicio(d.juego).slice(0, 20), aciertos: entero(d.aciertos, 0, total), total }].slice(-MAX_RONDAS);
+      // Con el reloj del móvil algo adelantado se guarda la hora de aquí: una fecha futura contaría en dos semanas.
+      const fecha = new Date(Number.isFinite(cuando) && cuando <= ahora + 60_000 && cuando > ahora - 366 * 86_400_000 ? Math.min(cuando, ahora) : ahora).toISOString();
+      const lista =[...suyas, { id, fecha, juego: idEjercicio(d.juego).slice(0, 20), aciertos: entero(d.aciertos, 0, total), total }].slice(-MAX_RONDAS);
       mkdirSync(carpetaVocabulario, { recursive: true });
       const ruta = join(carpetaVocabulario, `${alumno}.json`);
       writeFileSync(`${ruta}.tmp`, JSON.stringify(lista));
       renameSync(`${ruta}.tmp`, ruta);
       rondas.set(alumno, lista);
+      tablaHecha = null;
       return responder(res, 201, { ok: true }, cors);
     }
     if (req.method === 'GET' && url.pathname === '/api/clasificacion') return responder(res, 200, clasificacionPara(alumnoDe(req)), cors);

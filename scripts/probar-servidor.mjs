@@ -53,6 +53,9 @@ for (let i = 0; i < 6; i++) await ronda(`rondatope${i}`, 10);
 prueba('Tope de 60 puntos de vocabulario al día', (await tabla(luis)).grupos.pau[0].puntos === 60);
 await ronda('rondavieja1', 10, { fecha: new Date(Date.now() - 8 * 86_400_000).toISOString() });
 prueba('Lo de hace más de una semana no suma', (await tabla(luis)).grupos.pau[0].puntos === 60);
+// Un móvil con el reloj adelantado: la ronda se guarda con la hora del servidor (si no, el domingo a medianoche contaría en dos semanas).
+await ronda('rondafutura1', 1, { fecha: new Date(Date.now() + 45_000).toISOString() });
+prueba('Una fecha adelantada se guarda como «ahora», nunca en el futuro', JSON.parse(readFileSync(join(datos, 'vocabulario', 'luis.json'), 'utf8')).every((r) => Date.parse(r.fecha) <= Date.now()));
 const intentoC1 = (id, aciertos) => post('/api/intento', JSON.stringify({ id, fecha: new Date().toISOString(), segundos: 60, partes: [{ ejercicio: 'c1-x', examen: 'c1', destreza: 'listening', numero: 1, parte: 1, nombreParte: 'x', aciertos, total: 8, vacias: 0, segundos: 60, respuestas: {} }] }), json());
 await intentoC1('intentoaaa1', 5); await intentoC1('intentoaaa2', 7); await intentoC1('intentoaaa3', 3);
 const deAna = await tabla(alumno());
@@ -61,6 +64,12 @@ prueba('Todos ven todas las tablas, sin más datos que nombre y puntos', deAna.g
 const deProfe = await tabla(alumno('profe', '9999'));
 prueba('El profesor ve todos los exámenes y no compite', deProfe.grupos.c1.length === 1 && deProfe.grupos.pau.length === 1 && !JSON.stringify(deProfe).includes('Profe'));
 prueba('Clasificación sin PIN: 401', (await fetch(`${base}/api/clasificacion`)).status === 401);
+// La tabla se guarda ya calculada: tiene que seguir al día y marcar «tú» según quién la pide.
+await tabla(luis);
+prueba('Otro intento de Ana: 201', (await intentoC1('intentoaaa4', 8)).status === 201);
+const trasOtro = await tabla(luis);
+prueba('La tabla guardada se rehace al entrar puntos nuevos', trasOtro.grupos.c1[0].puntos === 8);
+prueba('«Tú» depende de quién pide la tabla, no de quién la pidió antes', trasOtro.grupos.c1[0].yo === false && trasOtro.grupos.pau[0].yo === true && (await tabla(alumno())).grupos.c1[0].yo === true);
 
 // --- Bloqueo por fallos (con luis) ---
 const codigos = [];

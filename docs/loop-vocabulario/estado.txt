@@ -8,10 +8,23 @@ HECHO
   Todos los alumnos entran en todos los examenes y ven todas las tablas (decision de Adam, 14/12); Adam no compite.
 - La version de venta no lleva ni las listas ni los audios.
 - Pruebas: npm test, node scripts/probar-servidor.mjs, node scripts/flujo-vocabulario.mjs <capturas> (PLAYWRIGHT_CORE=C:/dev/e2e-herramientas/node_modules/playwright-core).
-- /code-review medium pasado y arreglado. /security-review NO ejecutado (la sesion no estaba dentro del repo): lanzarlo desde esta carpeta.
+- /code-review medium pasado y arreglado.
+- Seguridad (14/12, tarde): /api/vocabulario, /api/clasificacion y envio.ts revisados A MANO y probados contra un servidor
+  de prueba. El /security-review automatico sigue sin pasar: solo arranca con la sesion abierta dentro de esta carpeta.
+  Arreglado en local, SIN publicar y sin reiniciar el servidor de verdad (4180):
+  la clasificacion se guarda ya calculada hasta que entra un intento o una ronda (pedirla sin parar ya no carga el servidor)
+  y una fecha adelantada del movil se guarda como "ahora" (no cuenta en dos semanas). Pruebas nuevas en probar-servidor.mjs.
+
+PENDIENTE DE QUE ADAM DECIDA (seguridad)
+- Los PIN de 4 cifras se deducen de las huellas que van en la app y en el repo publico (12 de 12, en decimas de segundo):
+  cualquiera de fuera puede hacerse pasar por un alumno ante el servidor (leer sus notas y comentarios, subir cosas,
+  gastar el diccionario, inflar la clasificacion). Arreglo propuesto: que el PIN lo compruebe el servidor con un archivo
+  fuera del repo, quitar las huellas de la app y dar PIN nuevos a todos. Cambia la entrada de los alumnos: no hacerlo sin su si.
+- La clasificacion se fia de lo que dice el movil: con un PIN se pueden mandar ejercicios inventados (4000 puntos de un
+  envio). No tiene cierre completo (las respuestas van en la app); Adam recibe un correo por cada intento y lo veria.
 
 FALTA
-- /security-review de las rutas nuevas, desde esta carpeta.
+- /security-review automatico, abriendo la sesion en esta carpeta (opcional: la revision a mano ya esta hecha).
 - Escuchar row, tear, object to, present with, increase in, use of.
 - Unidades 1 a 3 (faltan los PDF). Despues, la escalada; otros juegos, con bocetos antes; los cuatro grupos, al final.
 El servidor (puerto 4180) arranca con Windows desde esta carpeta: acceso directo "English Lab servidor" en Inicio.
