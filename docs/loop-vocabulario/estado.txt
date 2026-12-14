@@ -1,8 +1,8 @@
-VOCABULARIO - estado (14/12/2026). Rama loop/vocabulario, carpeta C:/dev/english-lab-t-vocabulario. PUBLICADO en master el 14/12 (208a727).
+VOCABULARIO - estado (14/12/2026). Rama loop/vocabulario, carpeta C:/dev/english-lab-t-vocabulario. PUBLICADO en master el 14/12; la escalada, el 14/12 por la tarde.
 Bocetos: https://claude.ai/artifact/PVmrbKsSejhUYEXg2u8iWU (cuatro propuestas; Adam eligio ronda del dia + sala debajo)
 
 HECHO
-- Ronda del dia de 10 palabras (inicio y pantalla de vocabulario) y sala con los diez juegos: src/vocabulario/Pantalla.tsx y Juegos.tsx.
+- Ronda del dia de 10 palabras (inicio y pantalla de vocabulario) y sala con los once juegos: src/vocabulario/Pantalla.tsx y Juegos.tsx.
 - Clasificacion semanal por examen en el inicio: Clasificacion.tsx, envio.ts y, en el servidor, /api/vocabulario y /api/clasificacion.
   Un punto por acierto desde el lunes; mejor vez de cada ejercicio; vocabulario suma en la PAU, tope 60 al dia; writing y speaking no dan puntos.
   Todos los alumnos entran en todos los examenes y ven todas las tablas (decision de Adam, 14/12); Adam no compite.
@@ -11,22 +11,17 @@ HECHO
 - /code-review medium pasado y arreglado.
 - Seguridad (14/12, tarde): /api/vocabulario, /api/clasificacion y envio.ts revisados A MANO y probados contra un servidor
   de prueba. El /security-review automatico sigue sin pasar: solo arranca con la sesion abierta dentro de esta carpeta.
-  Arreglado en local, SIN publicar y sin reiniciar el servidor de verdad (4180):
+  Arreglado y publicado el 14/12 (servidor de verdad reiniciado ese dia):
   la clasificacion se guarda ya calculada hasta que entra un intento o una ronda (pedirla sin parar ya no carga el servidor)
   y una fecha adelantada del movil se guarda como "ahora" (no cuenta en dos semanas). Pruebas nuevas en probar-servidor.mjs.
-- La escalada (14/12, tarde): juego numero once de la sala, EN LOCAL, sin publicar. Cada acierto sube 100 m, cada fallo baja 100 m,
+- La escalada (14/12, tarde): juego numero once de la sala, PUBLICADO (Adam la probo: "funciona bien"). Cada acierto sube 100 m, cada fallo baja 100 m,
   campamentos a 400 y 700 m que ya no se pierden y cima a 1000 m. Sale el significado y se elige la palabra entre cuatro.
   La fallada vuelve tres preguntas despues. Mismas palabras (14 por ronda), mismo repaso y mismos puntos que los demas
   (solo cuenta la primera vez que sale cada palabra). Reglas en motor.ts (pasoEscalada), pantalla en Juegos.tsx (Escalada).
-  Pruebas nuevas en motor.test.ts y en flujo-vocabulario.mjs. No toca el servidor. Falta que Adam la pruebe y diga si se publica.
+  Pruebas nuevas en motor.test.ts y en flujo-vocabulario.mjs. No toca el servidor.
 
-PENDIENTE DE QUE ADAM DECIDA (seguridad)
-- Los PIN de 4 cifras se deducen de las huellas que van en la app y en el repo publico (12 de 12, en decimas de segundo):
-  cualquiera de fuera puede hacerse pasar por un alumno ante el servidor (leer sus notas y comentarios, subir cosas,
-  gastar el diccionario, inflar la clasificacion). Arreglo propuesto: que el PIN lo compruebe el servidor con un archivo
-  fuera del repo, quitar las huellas de la app y dar PIN nuevos a todos. Cambia la entrada de los alumnos: no hacerlo sin su si.
-- La clasificacion se fia de lo que dice el movil: con un PIN se pueden mandar ejercicios inventados (4000 puntos de un
-  envio). No tiene cierre completo (las respuestas van en la app); Adam recibe un correo por cada intento y lo veria.
+PENDIENTE DE QUE ADAM DECIDA
+- Dos decisiones abiertas: el detalle esta en las notas privadas de Claude, no aqui (este repositorio es publico).
 
 FALTA
 - /security-review automatico, abriendo la sesion en esta carpeta (opcional: la revision a mano ya esta hecha).
