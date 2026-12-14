@@ -7,7 +7,7 @@ import { borrarBorrador, guardarBorrador, leerBorrador, tieneRespuestas } from '
 import type { Destreza, Ejercicio, Respuestas } from './banco/tipos';
 import { Consejos } from './pantallas/Consejos';
 import { apuntarVistos } from './motor/examen';
-import { elegirPerfil, examenesDe, perfilActivo, salirPerfil, type Perfil } from './motor/perfiles';
+import { comprobarPin, credencialesActivas, elegirPerfil, examenesDe, perfilActivo, salirPerfil, type Perfil } from './motor/perfiles';
 import { Inicio } from './pantallas/Inicio';
 import { subirRondas } from './vocabulario/envio';
 import { veVocabulario } from './vocabulario/motor';
@@ -79,6 +79,35 @@ export function App() {
   useEffect(() => aplicarColor(), []);
   // Lo que se quedó sin subir al PC del profesor (intentos y avisos de error) se manda al abrir la app y al volver la red.
   const perfilActual = perfil?.id;
+  // La sesión guardada se comprueba con el servidor al abrir y al volver la red: si el PIN ya no es ese (Adam lo cambió),
+  // se cierra y se pide el nuevo. Si el servidor no contesta, se sigue dentro: el progreso está en el móvil.
+  const [pinCambiado, setPinCambiado] = useState(false);
+  useEffect(() => {
+    const c = perfilActual ? credencialesActivas() : undefined;
+    if (!c) return;
+    let vivo = true;
+    let ultima = 0;
+    const revisar = () => {
+      // Al volver a la app también (un móvil la deja abierta días), pero no más de una vez por minuto.
+      if (document.visibilityState === 'hidden' || Date.now() - ultima < 60_000) return;
+      ultima = Date.now();
+      void comprobarPin(c.id, c.pin).then((r) => {
+        if (!vivo || r !== 'mal') return;
+        salirPerfil();
+        setPerfil(undefined);
+        setInvitado(false);
+        setPinCambiado(true);
+      });
+    };
+    revisar();
+    window.addEventListener('online', revisar);
+    document.addEventListener('visibilitychange', revisar);
+    return () => {
+      vivo = false;
+      window.removeEventListener('online', revisar);
+      document.removeEventListener('visibilitychange', revisar);
+    };
+  }, [perfilActual]);
   useEffect(() => {
     if (!perfilActual) return;
     const subir = () => { void subirPendientes(); void reintentarAvisos(); void subirRondas(); };
@@ -139,8 +168,10 @@ export function App() {
   if (!perfil && !invitado) {
     return (
       <Perfiles
+        pinCambiado={pinCambiado}
         onEntrar={(p, pin) => {
           elegirPerfil(p, pin);
+          setPinCambiado(false);
           setPerfil(p);
           setEstado({ pantalla: 'inicio' });
         }}

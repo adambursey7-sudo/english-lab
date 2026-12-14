@@ -2,18 +2,21 @@
 // tamaños, entradas mal formadas, subidas a la vez, nombres con ../ y que la clave de Adam no salga en los registros.
 // Uso: node scripts/probar-servidor.mjs        (sale con código 1 si algo falla)
 import { spawn } from 'node:child_process';
-import { createHash } from 'node:crypto';
-import { existsSync, mkdtempSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
+import { fichaPin, guardarPines } from '../servidor/pines.mjs';
 
 const PUERTO = 4190 + Math.floor(Math.random() * 500);
 const base = `http://127.0.0.1:${PUERTO}`;
 const dir = mkdtempSync(join(tmpdir(), 'elab-servidor-'));
-const huella = (id, pin) => createHash('sha256').update(`english-lab:${id}:${pin}`).digest('hex');
 const perfiles = join(dir, 'perfiles.ts');
-writeFileSync(perfiles, `export const PERFILES = [\n  { id: 'ana', nombre: 'Ana', examen: 'c1', pin: '${huella('ana', '1234')}' },\n  { id: 'luis', nombre: 'Luis', examen: 'pau', pin: '${huella('luis', '4321')}' },\n  { id: 'profe', nombre: 'Profe', examen: 'c1', profe: true, pin: '${huella('profe', '9999')}' },\n];\n`);
+writeFileSync(perfiles, `export const PERFILES = [\n  { id: 'ana', nombre: 'Ana', examen: 'c1' },\n  { id: 'luis', nombre: 'Luis', examen: 'pau' },\n  { id: 'profe', nombre: 'Profe', examen: 'c1', profe: true },\n  { id: 'nuevo', nombre: 'Nuevo', examen: 'b1' },\n  { id: 'eva', nombre: 'Eva', examen: 'b2' },\n  { id: 'teo', nombre: 'Teo', examen: 'b2' },\n];\n`);
 const datos = join(dir, 'datos');
+// Los PIN, donde los tiene el servidor de verdad: en su carpeta de datos, no en la lista de alumnos. «nuevo» aún no tiene.
+mkdirSync(datos, { recursive: true });
+const pines = { ana: fichaPin('ana', '1234'), luis: fichaPin('luis', '4321'), profe: fichaPin('profe', '9999'), eva: fichaPin('eva', '5555'), teo: fichaPin('teo', '2468') };
+guardarPines(datos, pines);
 
 const proc = spawn(process.execPath, ['servidor/servidor.mjs'], { env: { ...process.env, DICCIONARIO_PRUEBA: '1', PUERTO: String(PUERTO), ENTREGAS_DIR: datos, PERFILES_TS: perfiles, MAX_DISCO_ALUMNO: '3000000' }, stdio: ['ignore', 'pipe', 'pipe'] });
 let registro = '';
@@ -38,6 +41,31 @@ prueba('Sin cabeceras: 401', (await post('/api/entrega', entrega(), { 'Content-T
 prueba('Alumno que no existe: 401', (await post('/api/entrega', entrega(), json(alumno('pepe')))).status === 401);
 prueba('PIN de otro alumno: 401', (await post('/api/entrega', entrega(), json(alumno('ana', '4321')))).status === 401);
 prueba('PIN con letras o largo: 401', (await post('/api/entrega', entrega(), json(alumno('ana', '12a4')))).status === 401 && (await post('/api/entrega', entrega(), json(alumno('ana', '123456')))).status === 401);
+const entrar = async (id, pin) => (await fetch(`${base}/api/entrar`, { headers: alumno(id, pin) })).status;
+prueba('Entrar con el PIN bueno: 200; con otro o sin nada: 401', (await entrar('ana', '1234')) === 200 && (await entrar('ana', '4321')) === 401 && (await fetch(`${base}/api/entrar`)).status === 401);
+prueba('Un alumno al que aún no se le ha puesto PIN no entra, y no se le dice que el PIN está mal: 503', (await entrar('nuevo', '1234')) === 503 && (await entrar('nuevo', '0000')) === 503);
+prueba('La huella antigua, la que iba en la app, ya no vale como PIN', (await entrar('ana', 'a'.repeat(64))) === 401);
+// Una sesión guardada con el PIN de antes lo repite cada vez que se abre la app: eso no puede dejar bloqueado al alumno.
+const viejas = [];
+for (let i = 0; i < 12; i++) viejas.push(await entrar('eva', '1111'));
+prueba('Repetir el mismo PIN malo (una sesión antigua) no bloquea', viejas.every((c) => c === 401) && (await entrar('eva', '5555')) === 200, viejas.join(','));
+// Adam cambia un PIN con scripts/pin.mjs: vale en el momento, sin reiniciar, y el anterior deja de abrir.
+await new Promise((r) => setTimeout(r, 30));
+guardarPines(datos, { ...pines, eva: fichaPin('eva', '7777') });
+prueba('Cambiar un PIN vale sin reiniciar el servidor y jubila el anterior', (await entrar('eva', '7777')) === 200 && (await entrar('eva', '5555')) === 401 && (await entrar('ana', '1234')) === 200);
+// Antes, un acierto borraba los fallos: bastaba esperar a que el alumno de verdad abriese la app para seguir probando.
+const teo = [];
+for (const pin of ['0001', '0002', '0003', '0004', '2468', '0005', '2468']) teo.push(await entrar('teo', pin));
+prueba('Un acierto por medio no borra los fallos: al quinto PIN malo, bloqueo', teo.join() === '401,401,401,401,200,401,429', teo.join(','));
+guardarPines(datos, { ...pines, eva: fichaPin('eva', '7777'), teo: fichaPin('teo', '1357') });
+prueba('Si Adam le cambia el PIN a un bloqueado, puede entrar con el nuevo', (await entrar('teo', '1357')) === 200);
+// A medio escribir o roto, el archivo no deja a nadie fuera: siguen valiendo los PIN que ya estaban leídos.
+await new Promise((r) => setTimeout(r, 30));
+writeFileSync(join(datos, 'pines.json'), '{ "ana": ');
+const conRoto = [await entrar('ana', '1234'), await entrar('eva', '7777'), await entrar('ana', '4321')];
+guardarPines(datos, { ...pines, eva: fichaPin('eva', '7777'), teo: fichaPin('teo', '1357') });
+prueba('Con pines.json roto siguen valiendo los PIN de antes, y se arregla al reescribirlo', conRoto.join() === '200,200,401' && (await entrar('ana', '1234')) === 200, conRoto.join(','));
+prueba('Los PIN no se guardan en claro', !/"(1234|4321|9999|7777)"/.test(readFileSync(join(datos, 'pines.json'), 'utf8')));
 prueba('Cada alumno recibe solo sus notas', (await (await fetch(`${base}/api/notas`, { headers: alumno('luis', '4321') })).json()).ana === undefined);
 
 // --- Vocabulario y clasificación (antes de bloquear a luis) ---
@@ -73,9 +101,9 @@ prueba('«Tú» depende de quién pide la tabla, no de quién la pidió antes', 
 
 // --- Bloqueo por fallos (con luis) ---
 const codigos = [];
-for (let i = 0; i < 6; i++) codigos.push((await post('/api/entrega', entrega(), json(alumno('luis', '0000')))).status);
-prueba('5 PIN malos y luego bloqueo 429', codigos.slice(0, 5).every((c) => c === 401) && codigos[5] === 429, codigos.join(','));
-prueba('Bloqueado aunque ponga el PIN bueno: 429', (await post('/api/entrega', entrega(), json(alumno('luis', '4321')))).status === 429);
+for (let i = 0; i < 6; i++) codigos.push((await post('/api/entrega', entrega(), json(alumno('luis', `000${i}`)))).status);
+prueba('5 PIN malos distintos y luego bloqueo 429', codigos.slice(0, 5).every((c) => c === 401) && codigos[5] === 429, codigos.join(','));
+prueba('Bloqueado aunque ponga el PIN bueno: 429', (await post('/api/entrega', entrega(), json(alumno('luis', '4321')))).status === 429 && (await entrar('luis', '4321')) === 429);
 prueba('Ana no se ve afectada por el bloqueo de Luis', (await post('/api/entrega', entrega(), json())).status === 201);
 
 // --- Tamaños y formato ---
@@ -103,7 +131,7 @@ prueba('Método raro en /api/entrega: 404', (await fetch(`${base}/api/entrega`, 
 // --- Nombres maliciosos ---
 const antes = (a) => (existsSync(join(datos, 'entregas', a)) ? readdirSync(join(datos, 'entregas', a)).length : 0);
 // Lo que el servidor crea a propósito; cualquier otra cosa sería un nombre que se ha escapado de su carpeta.
-const SUYAS = ['entregas', 'intentos', 'vocabulario', 'correos', 'clave-adam.txt', 'perfiles.ts', 'notas.json'];
+const SUYAS = ['entregas', 'intentos', 'vocabulario', 'correos', 'clave-adam.txt', 'pines.json', 'perfiles.ts', 'notas.json'];
 const fuera = () => readdirSync(datos).filter((f) => !SUYAS.includes(f));
 prueba('ejercicio y título con ../ no escapan de la carpeta', await (async () => {
   const r = await post('/api/entrega', entrega('hola', { ejercicio: '../../../etc/passwd', titulo: '..\\..\\boom/../x' }), json());

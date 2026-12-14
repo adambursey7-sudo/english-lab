@@ -1,7 +1,6 @@
 // Simula de verdad los casos de error y los estados vacíos del alumno (sin red, audio, servidor que falla, en blanco,
 // primera vez) a 390 px, y comprueba los textos. Entra como Adam con un PIN de prueba solo en esta página.
 // Uso: node scripts/flujo-errores.mjs <carpeta-salida> [url]     (PLAYWRIGHT_CORE = carpeta de playwright-core)
-import { createHash } from 'node:crypto';
 import { mkdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { createRequire } from 'node:module';
@@ -10,7 +9,6 @@ const salida = process.argv[2] ?? 'docs/errores-alumno/capturas';
 const url = process.argv[3] ?? 'http://127.0.0.1:5290/';
 const { chromium } = createRequire(import.meta.url)(process.env.PLAYWRIGHT_CORE);
 mkdirSync(salida, { recursive: true });
-const huella = createHash('sha256').update('english-lab:adam:1234').digest('hex');
 let fallos = 0;
 const anota = (nombre, ok, detalle = '') => {
   if (!ok) fallos++;
@@ -24,10 +22,8 @@ await contexto.addInitScript(() => {
     if (!localStorage.getItem('english-lab.sesion')) localStorage.setItem('english-lab.sesion', 'adam:1234');
   } catch {}
 });
-await contexto.route('**/src/motor/perfiles.ts*', async (ruta) => {
-  const r = await ruta.fetch();
-  await ruta.fulfill({ response: r, body: (await r.text()).replace('97712cda8fec868a35dfca9d7edaef7948d9ecd430625ec69a59c71ea66b8859', huella) });
-});
+// El PIN lo comprueba el servidor de Adam: aquí contesta la propia prueba, para no llamar al de verdad con un PIN de mentira.
+await contexto.route('**/api/entrar', (ruta) => ruta.fulfill({ status: 200, headers: { 'access-control-allow-origin': '*', 'access-control-allow-headers': '*' }, contentType: 'application/json', body: '{"ok":true}' }));
 const p = await contexto.newPage();
 const errores = [];
 p.on('pageerror', (e) => errores.push(e.message));

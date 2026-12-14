@@ -1,25 +1,32 @@
-import { createHash } from 'node:crypto';
+import { readFileSync } from 'node:fs';
 import { describe, expect, it, vi } from 'vitest';
 import { EXAMENES } from '../banco/tipos';
-import { sha256 } from './sha256';
-import { PERFILES, elegirPerfil, etiquetaExamenes, examenesDe, huellaPin, perfilActivo, perfilesDe, pinCorrecto } from './perfiles';
+import { PERFILES, comprobarPin, credencialesActivas, elegirPerfil, etiquetaExamenes, examenesDe, perfilActivo, perfilesDe } from './perfiles';
 
 describe('perfiles con PIN', () => {
-  it('sha256 coincide con el de Node (el que usa scripts/pin.mjs)', () => {
-    for (const texto of ['', 'abc', 'english-lab:eduardo:0420', 'ñandú 🦜', 'x'.repeat(200)]) {
-      expect(sha256(texto)).toBe(createHash('sha256').update(texto).digest('hex'));
-    }
+  it('la app no lleva nada del PIN: ni el número ni su huella', () => {
+    // El repo y la app son públicos, y de la huella de cuatro cifras se saca el PIN en un momento.
+    const fuente = readFileSync(new URL('./perfiles.ts', import.meta.url), 'utf8');
+    expect(fuente).not.toMatch(/[0-9a-f]{32,}/);
+    for (const p of PERFILES) expect(Object.keys(p), p.nombre).not.toContain('pin');
   });
 
-  it('el PIN correcto abre y uno distinto no', () => {
-    const perfil = { ...PERFILES[0], pin: huellaPin(PERFILES[0].id, '1234') };
-    expect(pinCorrecto(perfil, '1234')).toBe(true);
-    expect(pinCorrecto(perfil, '1235')).toBe(false);
-    expect(pinCorrecto({ ...perfil, pin: '' }, '1234')).toBe(false);
+  it('el PIN lo decide el servidor de Adam: se le pregunta con el alumno y el PIN en las cabeceras', async () => {
+    const pedidos: { url: string; cabeceras: Record<string, string> }[] = [];
+    const contesta = (estado: number) => (async (url: RequestInfo | URL, init?: RequestInit) => {
+      pedidos.push({ url: String(url), cabeceras: init?.headers as Record<string, string> });
+      return { status: estado } as Response;
+    }) as typeof fetch;
+    expect(await comprobarPin('eduardo', '1234', contesta(200))).toBe('bien');
+    expect(pedidos[0].url).toMatch(/\/api\/entrar$/);
+    expect(pedidos[0].cabeceras).toMatchObject({ 'X-Alumno': 'eduardo', 'X-Pin': '1234' });
+    expect(await comprobarPin('eduardo', '1235', contesta(401))).toBe('mal');
+    expect(await comprobarPin('eduardo', '1234', contesta(429))).toBe('espera');
   });
 
-  it('todos los alumnos tienen PIN puesto', () => {
-    for (const p of PERFILES) expect(p.pin, p.nombre).toMatch(/^[0-9a-f]{64}$/);
+  it('si el servidor no contesta o falla, no se sabe: ni entra ni se le echa', async () => {
+    expect(await comprobarPin('eduardo', '1234', (async () => { throw new TypeError('sin red'); }) as typeof fetch)).toBe('sin-servidor');
+    for (const estado of [404, 500, 502]) expect(await comprobarPin('eduardo', '1234', (async () => ({ status: estado }) as Response) as typeof fetch)).toBe('sin-servidor');
   });
 });
 
@@ -43,7 +50,7 @@ describe('qué examen ve cada uno', () => {
 });
 
 describe('sesión', () => {
-  it('solo vale si lleva el PIN bueno; escribir el nombre a mano no abre', () => {
+  it('guarda quién entró y con qué PIN; solo el nombre, o un PIN que no son cuatro cifras, no es una sesión', () => {
     const datos = new Map<string, string>();
     vi.stubGlobal('localStorage', {
       getItem: (k: string) => datos.get(k) ?? null,
@@ -51,20 +58,19 @@ describe('sesión', () => {
       removeItem: (k: string) => void datos.delete(k),
     });
     const perfil = PERFILES[0];
-    const pinReal = perfil.pin;
-    perfil.pin = huellaPin(perfil.id, '1234');
     try {
       elegirPerfil(perfil, '1234');
       expect(perfilActivo()).toBe(perfil);
-      datos.set('english-lab.sesion', perfil.id);
-      expect(perfilActivo()).toBeUndefined();
-      datos.set('english-lab.sesion', `${perfil.id}:9999`);
-      expect(perfilActivo()).toBeUndefined();
+      expect(credencialesActivas()).toEqual({ id: perfil.id, pin: '1234' });
+      for (const mala of [perfil.id, `${perfil.id}:`, `${perfil.id}:12a4`, `${perfil.id}:12345`, 'nadie:1234']) {
+        datos.set('english-lab.sesion', mala);
+        expect(perfilActivo(), mala).toBeUndefined();
+        expect(credencialesActivas(), mala).toBeUndefined();
+      }
       datos.set('english-lab.perfil', 'viejo');
       perfilActivo();
       expect(datos.has('english-lab.perfil')).toBe(false);
     } finally {
-      perfil.pin = pinReal;
       vi.unstubAllGlobals();
     }
   });

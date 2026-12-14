@@ -2,16 +2,15 @@
 // servidor de correo falso que solo apunta lo que recibe. No toca los datos reales ni manda ningún correo de verdad.
 // Uso: node scripts/probar-correos.mjs        (sale con código 1 si algo falla)
 import { spawn } from 'node:child_process';
-import { createHash } from 'node:crypto';
 import { existsSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { createServer } from 'node:net';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
+import { fichaPin, guardarPines } from '../servidor/pines.mjs';
 
 const dir = mkdtempSync(join(tmpdir(), 'elab-correos-'));
-const huella = (id, pin) => createHash('sha256').update(`english-lab:${id}:${pin}`).digest('hex');
 const perfiles = join(dir, 'perfiles.ts');
-writeFileSync(perfiles, `export const PERFILES = [\n  { id: 'ana', nombre: 'Ana', examen: 'c1', pin: '${huella('ana', '1234')}' },\n  { id: 'luis', nombre: 'Luis', examen: 'pau', pin: '${huella('luis', '4321')}' },\n];\n`);
+writeFileSync(perfiles, `export const PERFILES = [\n  { id: 'ana', nombre: 'Ana', examen: 'c1' },\n  { id: 'luis', nombre: 'Luis', examen: 'pau' },\n];\n`);
 
 let fallos = 0;
 const prueba = (nombre, ok, detalle = '') => { if (!ok) fallos++; console.log(`${ok ? '✔' : '✘'} ${nombre}${detalle ? ' — ' + detalle : ''}`); };
@@ -80,6 +79,8 @@ let puertoLibre = 4700 + Math.floor(Math.random() * 400);
 async function arrancar(datos, extra = {}) {
   const PUERTO = puertoLibre++;
   const base = `http://127.0.0.1:${PUERTO}`;
+  mkdirSync(datos, { recursive: true });
+  guardarPines(datos, { ana: fichaPin('ana', '1234'), luis: fichaPin('luis', '4321') });
   const proc = spawn(process.execPath, ['servidor/servidor.mjs'], { env: { ...process.env, DICCIONARIO_PRUEBA: '1', PUERTO: String(PUERTO), ENTREGAS_DIR: datos, PERFILES_TS: perfiles, URL_APP: 'https://app.example/english-lab', ...extra }, stdio: ['ignore', 'pipe', 'pipe'] });
   const s = { base, proc, registro: '', datos };
   proc.stdout.on('data', (d) => (s.registro += d));
@@ -134,7 +135,7 @@ const limpio = JSON.parse(readFileSync(join(datos1, 'intentos', 'ana', `${sucio.
 prueba('… a nombre de quien puso el PIN, no del que diga el envío', limpio.alumno === 'ana' && !existsSync(join(datos1, 'intentos', 'luis')));
 prueba('… sin rutas, sin etiquetas, nota recortada al máximo y fecha que no es del futuro', !/[./\\]/.test(limpio.partes[0].ejercicio) && !/[<>]/.test(limpio.partes[0].nombreParte) && limpio.partes[0].aciertos === 8 && Date.parse(limpio.fecha) <= Date.now() + 60_000, JSON.stringify([limpio.partes[0].ejercicio, limpio.partes[0].nombreParte, limpio.partes[0].aciertos]));
 prueba('… respuestas: solo números de pregunta, solo textos, sin caracteres de control y recortadas', Object.keys(limpio.partes[0].respuestas).join() === '1,3' && limpio.partes[0].respuestas['1'] === 'ab' && limpio.partes[0].respuestas['3'].length === 6000, Object.keys(limpio.partes[0].respuestas).join());
-prueba('Nada sale de la carpeta de datos', readdirSync(datos1).every((f) => ['clave-adam.txt', 'entregas', 'intentos', 'correos'].includes(f)), readdirSync(datos1).join(','));
+prueba('Nada sale de la carpeta de datos', readdirSync(datos1).every((f) => ['clave-adam.txt', 'pines.json', 'entregas', 'intentos', 'correos'].includes(f)), readdirSync(datos1).join(','));
 await hasta(() => eml(join(datos1, 'correos')).length >= 2);
 const m2 = leerMensaje(readFileSync(join(datos1, 'correos', eml(join(datos1, 'correos')).sort()[1]), 'utf8'));
 prueba('El correo de ese intento no lleva etiquetas del alumno', !/<script/i.test(m2.html) && !/<script/i.test(m2.texto));

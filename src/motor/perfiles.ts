@@ -1,15 +1,13 @@
 import { EXAMENES, ETIQUETA_EXAMEN, NOMBRES_EXAMEN, type Examen } from '../banco/tipos';
-import { sha256 } from './sha256';
+import { URL_SERVIDOR } from '../config';
 
-/** Un alumno de Adam: su nombre, el examen que prepara (el que se abre por defecto) y la huella de su PIN. */
+/** Un alumno de Adam: su nombre y el examen que prepara (el que se abre por defecto). */
 export interface Perfil {
   id: string;
   nombre: string;
   examen: Examen;
   /** Si prepara más de uno (Alba: B1 y B2), todos, con `examen` el primero. Si falta, solo `examen`. */
   examenes?: Examen[];
-  /** sha256 de `english-lab:<id>:<PIN>`; el PIN de 4 cifras lo da Adam y se cambia con `node scripts/pin.mjs`. */
-  pin: string;
   /** Foto redonda en `public/img/` (opcional; si falta, sale la inicial). Adam decidió publicarlas (29/10). */
   foto?: string;
   /** Adam: ve la parte de profesor y no compite en la clasificación. */
@@ -17,27 +15,29 @@ export interface Perfil {
 }
 
 /**
- * Los alumnos (29/10/2026). El progreso de cada uno se guarda aparte en el móvil con su id. El PIN es un candado
- * sencillo para que nadie entre en el perfil de otro: la app no tiene servidor y el repo es público.
+ * Los alumnos (29/10/2026). El progreso de cada uno se guarda aparte en el móvil con su id. Cada uno entra con un PIN
+ * de 4 cifras que le da Adam (`node scripts/pin.mjs`). Aquí no hay nada del PIN, ni su huella: la app y el repo son
+ * públicos y cuatro cifras se sacan de una huella en un momento. Lo comprueba el servidor de Adam (`comprobarPin`).
  */
 // En la versión de producto no hay alumnos: la lista queda vacía y el minificador quita los datos del paquete.
 export const PERFILES: Perfil[] = import.meta.env.MODE === 'producto' ? [] : [
-  { id: 'eduardo', nombre: 'Eduardo', examen: 'c1', pin: '3574df32b00dcf72020feb3f58962cafefc62ab4e458b86db6c456c1448982fa' },
-  { id: 'gabriela', nombre: 'Gabriela', examen: 'c1', pin: '33e1b7047a2b091869f79833b2fea1554a2b3c07e252cae6ce483bc3ace7cd3e' },
-  { id: 'adam', nombre: 'Adam', examen: 'c1', profe: true, pin: '97712cda8fec868a35dfca9d7edaef7948d9ecd430625ec69a59c71ea66b8859' },
-  { id: 'josito', nombre: 'Josito', examen: 'pau', foto: 'perfil-josito.jpg', pin: '0512b2cbc0140857bf9194d238549e0e0f2d5208781c7957e9d445d82e15e056' },
-  { id: 'laurita', nombre: 'Laurita', examen: 'pau', foto: 'perfil-laurita.jpg', pin: '50bbf9689ff85f26db13a397d9967c3394c574ea17eb51bf126d3bcc43390a6a' },
-  { id: 'maria', nombre: 'María', examen: 'pau', foto: 'perfil-maria.jpg', pin: '6ee6c012193a4670182be25642d37ef8ca709b079a5e3548c055d0e27e386ccd' },
-  { id: 'aroa', nombre: 'Aroa', examen: 'pau', foto: 'perfil-aroa.jpg', pin: 'd82551e641f71547880c4964467bee263c237adf5575df046fd284598fdfc9e2' },
-  { id: 'alba', nombre: 'Alba', examen: 'b1', examenes: ['b1', 'b2'], pin: '62bf07e23547c31938e0a9c4a88684a2e22b2163a71fa1463e66ea0514e26339' },
-  { id: 'maria-l', nombre: 'María L', examen: 'b1', examenes: ['b1', 'b2'], pin: '5bb30d9380c08cd3566d431facd5ab60bc62950f3fb29df3c9f40a1fe53b802d' },
-  { id: 'claudia', nombre: 'Claudia', examen: 'b1', examenes: ['b1', 'b2', 'pau'], pin: '657b7a1491e51a9b3459a4990a499123fb69ae2effab2a5b1451d67e51b98d32' },
-  { id: 'sergio', nombre: 'Sergio', examen: 'b2', pin: '6ec60d8062bc57620033f630d348aaa97182d5b05ca3e0bc7a0c160e4097b9fa' },
-  { id: 'javi', nombre: 'Javi', examen: 'c1', examenes: ['c1', 'pau'], pin: '27bc8ab621b731289538d3283f763b6bfb82e31b200343631a3e0912f723314d' },
+  { id: 'eduardo', nombre: 'Eduardo', examen: 'c1' },
+  { id: 'gabriela', nombre: 'Gabriela', examen: 'c1' },
+  { id: 'adam', nombre: 'Adam', examen: 'c1', profe: true },
+  { id: 'josito', nombre: 'Josito', examen: 'pau', foto: 'perfil-josito.jpg' },
+  { id: 'laurita', nombre: 'Laurita', examen: 'pau', foto: 'perfil-laurita.jpg' },
+  { id: 'maria', nombre: 'María', examen: 'pau', foto: 'perfil-maria.jpg' },
+  { id: 'aroa', nombre: 'Aroa', examen: 'pau', foto: 'perfil-aroa.jpg' },
+  { id: 'alba', nombre: 'Alba', examen: 'b1', examenes: ['b1', 'b2'] },
+  { id: 'maria-l', nombre: 'María L', examen: 'b1', examenes: ['b1', 'b2'] },
+  { id: 'claudia', nombre: 'Claudia', examen: 'b1', examenes: ['b1', 'b2', 'pau'] },
+  { id: 'sergio', nombre: 'Sergio', examen: 'b2' },
+  { id: 'javi', nombre: 'Javi', examen: 'c1', examenes: ['c1', 'pau'] },
 ];
 
-// La sesión guarda `<id>:<PIN>` y se vuelve a comprobar al abrir: con solo el id cualquiera podía escribirlo a mano
-// y entrar sin PIN. Las sesiones antiguas (solo el id) no pasan y piden el PIN una vez.
+// La sesión guarda `<id>:<PIN>`, ya comprobado por el servidor al entrar. Al abrir la app se le vuelve a preguntar
+// (App.tsx): si Adam cambió el PIN, o alguien escribió la sesión a mano, se cierra y se pide el PIN. Sin conexión se
+// sigue dentro con lo que hay en el móvil, pero el servidor no da ni acepta nada sin el PIN bueno.
 const CLAVE = 'english-lab.sesion';
 const FALLOS = 'english-lab.fallos-pin';
 /** Claves de versiones anteriores que ya no se usan. */
@@ -53,7 +53,7 @@ export function perfilActivo(): Perfil | undefined {
     for (const k of VIEJAS) localStorage.removeItem(k);
     const [id, pin] = (localStorage.getItem(CLAVE) ?? '').split(':');
     const perfil = perfilDe(id);
-    return perfil && pin && pinCorrecto(perfil, pin) ? perfil : undefined;
+    return perfil && /^\d{4}$/.test(pin ?? '') ? perfil : undefined;
   } catch {
     return undefined;
   }
@@ -71,12 +71,22 @@ export function credencialesActivas(): { id: string; pin: string } | undefined {
   }
 }
 
-export function huellaPin(id: string, pin: string): string {
-  return sha256(`english-lab:${id}:${pin}`);
-}
+/** Lo que contesta el servidor sobre un PIN: es ese, no lo es, hay que esperar (demasiados fallos) o no se sabe. */
+export type ResultadoPin = 'bien' | 'mal' | 'espera' | 'sin-servidor';
 
-export function pinCorrecto(perfil: Perfil, pin: string): boolean {
-  return perfil.pin !== '' && huellaPin(perfil.id, pin) === perfil.pin;
+/** Pregunta al servidor de Adam si ese es el PIN del alumno. Sin red o con su PC apagado no se puede saber. */
+export async function comprobarPin(id: string, pin: string, enviar: typeof fetch = fetch): Promise<ResultadoPin> {
+  if (!URL_SERVIDOR) return 'sin-servidor';
+  const control = new AbortController();
+  const t = setTimeout(() => control.abort(), 8000);
+  try {
+    const r = await enviar(`${URL_SERVIDOR}/api/entrar`, { headers: { 'X-Alumno': id, 'X-Pin': pin }, cache: 'no-store', signal: control.signal });
+    return r.status === 200 ? 'bien' : r.status === 401 ? 'mal' : r.status === 429 ? 'espera' : 'sin-servidor';
+  } catch {
+    return 'sin-servidor';
+  } finally {
+    clearTimeout(t);
+  }
 }
 
 /** Tras 3 fallos seguidos hay que esperar 30 s (y otros 30 por cada fallo más). Devuelve los segundos que faltan. */
@@ -103,7 +113,7 @@ function leerFallos(): { veces: number; ultimo: number } {
   }
 }
 
-/** Entra con su perfil (el PIN ya comprobado) y se queda dentro en este móvil hasta que pulse «Salir». */
+/** Entra con su perfil (el PIN ya comprobado por el servidor) y se queda dentro en este móvil hasta que pulse «Salir». */
 export function elegirPerfil(perfil: Perfil, pin: string): void {
   try {
     localStorage.setItem(CLAVE, `${perfil.id}:${pin}`);

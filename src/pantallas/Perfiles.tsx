@@ -1,15 +1,17 @@
 import { leerMarca, urlLogo } from '../marca';
 import { useEffect, useRef, useState } from 'react';
 import { Cara } from '../componentes/Cara';
-import { apuntarFallo, esperaPin, etiquetaExamenes, PERFILES, pinCorrecto, type Perfil } from '../motor/perfiles';
+import { apuntarFallo, comprobarPin, esperaPin, etiquetaExamenes, PERFILES, type Perfil, type ResultadoPin } from '../motor/perfiles';
 
 interface Props {
   onEntrar: (perfil: Perfil, pin: string) => void;
   onInvitado: () => void;
+  /** Se le ha cerrado la sesión porque su PIN ya no es el que tenía guardado: se le explica. */
+  pinCambiado?: boolean;
 }
 
 /** Primera pantalla: cada alumno entra en su perfil con su PIN; sin cuenta se practica sin guardar nada. */
-export function Perfiles({ onEntrar, onInvitado }: Props) {
+export function Perfiles({ onEntrar, onInvitado, pinCambiado = false }: Props) {
   const marca = leerMarca();
   const [elegido, setElegido] = useState<Perfil>();
   const [texto, setTexto] = useState('');
@@ -39,6 +41,7 @@ export function Perfiles({ onEntrar, onInvitado }: Props) {
       </header>
 
       <main className="contenido inicio">
+        {pinCambiado && <p className="aviso-pin mal" role="status">Tu PIN ha cambiado. Pídele el nuevo a Adam y vuelve a entrar: no has perdido nada de lo que tenías hecho.</p>}
         <form className="buscar-usuario" onSubmit={buscar}>
           <label htmlFor="buscar-usuario"><b>Buscar usuario</b></label>
           <input id="buscar-usuario" type="text" autoComplete="off" autoCapitalize="words" placeholder="Tu nombre (y la inicial de tu apellido)" value={texto} onChange={(e) => { setTexto(e.target.value); setNoHay(false); }} />
@@ -60,6 +63,12 @@ function limpia(t: string): string {
   return t.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/\s+/g, ' ').trim();
 }
 
+const AVISO_PIN: Record<Exclude<ResultadoPin, 'bien'>, string> = {
+  mal: 'Ese no es. Prueba otra vez.',
+  espera: 'Demasiados intentos con este usuario. Espera un rato o avisa a Adam.',
+  'sin-servidor': 'Ahora no se puede comprobar tu PIN: no hay conexión con el ordenador de Adam. Prueba en un rato o entra sin cuenta.',
+};
+
 function TecladoPin({ perfil, onBien, onVolver }: { perfil: Perfil; onBien: (pin: string) => void; onVolver: () => void }) {
   const [pin, setPinVisible] = useState('');
   // El PIN de verdad va en una referencia: dos teclas seguidas antes de pintar no se pisan.
@@ -68,7 +77,16 @@ function TecladoPin({ perfil, onBien, onVolver }: { perfil: Perfil; onBien: (pin
     actual.current = typeof valor === 'function' ? valor(actual.current) : valor;
     setPinVisible(actual.current);
   };
-  const [mal, setMal] = useState(false);
+  // Lo último que contestó el servidor de Adam, que es quien sabe el PIN (la app no lo lleva).
+  const [fallo, setFallo] = useState<Exclude<ResultadoPin, 'bien'> | null>(null);
+  const mal = fallo === 'mal';
+  const [comprobando, setComprobando] = useState(false);
+  const ocupado = useRef(false);
+  const vivo = useRef(true);
+  useEffect(() => {
+    vivo.current = true;
+    return () => { vivo.current = false; };
+  }, []);
   const [espera, setEspera] = useState(() => esperaPin());
 
   // Cuenta atrás tras varios fallos seguidos.
@@ -79,29 +97,31 @@ function TecladoPin({ perfil, onBien, onVolver }: { perfil: Perfil; onBien: (pin
   }, [espera]);
 
   const pulsar = (cifra: string) => {
-    if (espera > 0 || actual.current.length >= 4) return;
+    if (espera > 0 || ocupado.current || actual.current.length >= 4) return;
     const nuevo = actual.current + cifra;
-    setMal(false);
+    setFallo(null);
     setPin(nuevo);
     if (nuevo.length < 4) return;
-    if (pinCorrecto(perfil, nuevo)) {
-      onBien(nuevo);
-      return;
-    }
-    apuntarFallo();
-    // Deja ver el cuarto punto un momento antes de vaciar.
-    window.setTimeout(() => {
+    ocupado.current = true;
+    setComprobando(true);
+    void comprobarPin(perfil.id, nuevo).then((r) => {
+      if (!vivo.current) return;
+      ocupado.current = false;
+      setComprobando(false);
+      if (r === 'bien') return onBien(nuevo);
+      if (r === 'mal') apuntarFallo();
       setPin('');
-      setMal(true);
+      setFallo(r);
       setEspera(esperaPin());
-    }, 250);
+    });
   };
+  const borrar = () => { if (!ocupado.current) setPin((p) => p.slice(0, -1)); };
 
   // En el ordenador también vale el teclado.
   useEffect(() => {
     const tecla = (e: KeyboardEvent) => {
       if (/^\d$/.test(e.key)) pulsar(e.key);
-      else if (e.key === 'Backspace') setPin((p) => p.slice(0, -1));
+      else if (e.key === 'Backspace') borrar();
       else if (e.key === 'Escape') onVolver();
     };
     window.addEventListener('keydown', tecla);
@@ -129,8 +149,8 @@ function TecladoPin({ perfil, onBien, onVolver }: { perfil: Perfil; onBien: (pin
         <div className={`puntos${mal ? ' mal' : ''}`} aria-live="polite" aria-label={`${pin.length} de 4 números`}>
           {[0, 1, 2, 3].map((i) => <span key={i} className={i < pin.length ? 'lleno' : ''} />)}
         </div>
-        <p className={`aviso-pin${mal ? ' mal' : ''}`} role="status">
-          {espera > 0 ? `Demasiados intentos. Espera ${espera} s.` : mal ? 'Ese no es. Prueba otra vez.' : ' '}
+        <p className={`aviso-pin${fallo && !comprobando ? ' mal' : ''}`} role="status">
+          {comprobando ? 'Comprobando…' : espera > 0 ? `Demasiados intentos. Espera ${espera} s.` : fallo ? AVISO_PIN[fallo] : ' '}
         </p>
         <div className="teclado" role="group" aria-label="Teclado del PIN">
           {['1', '2', '3', '4', '5', '6', '7', '8', '9'].map((c) => (
@@ -138,7 +158,7 @@ function TecladoPin({ perfil, onBien, onVolver }: { perfil: Perfil; onBien: (pin
           ))}
           <span />
           <button type="button" disabled={espera > 0} onClick={() => pulsar('0')}>0</button>
-          <button type="button" className="borrar" aria-label="Borrar" onClick={() => setPin((p) => p.slice(0, -1))}>⌫</button>
+          <button type="button" className="borrar" aria-label="Borrar" onClick={borrar}>⌫</button>
         </div>
         <p className="silencio pequeno centrado">¿No te acuerdas? Pídeselo a Adam.</p>
       </main>

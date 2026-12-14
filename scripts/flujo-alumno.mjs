@@ -1,8 +1,7 @@
 // Recorre en un móvil de 390 px lo que hace un alumno (elegir examen, reloj, audio limitado, corregir, reanudar,
 // micro denegado, enviar a Adam sin servidor, sin red) y saca capturas. Entra como Adam con un PIN de prueba que solo
-// existe en esta página (se cambia la huella al vuelo; no se toca el código).
+// existe en esta página (la comprobación del PIN la contesta la propia prueba).
 // Uso: node scripts/flujo-alumno.mjs <carpeta-salida> [url]     (PLAYWRIGHT_CORE = carpeta de playwright-core)
-import { createHash } from 'node:crypto';
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { createRequire } from 'node:module';
@@ -12,7 +11,6 @@ const url = process.argv[3] ?? 'http://127.0.0.1:5290/';
 const { chromium } = createRequire(import.meta.url)(process.env.PLAYWRIGHT_CORE);
 mkdirSync(salida, { recursive: true });
 
-const huella = createHash('sha256').update('english-lab:adam:1234').digest('hex');
 const resultados = [];
 const anota = (nombre, ok, detalle = '') => {
   resultados.push({ nombre, ok, detalle });
@@ -24,11 +22,8 @@ const contexto = await navegador.newContext({ viewport: { width: 390, height: 84
 await contexto.addInitScript(() => {
   try { if (!localStorage.getItem('english-lab.sesion')) localStorage.setItem('english-lab.sesion', 'adam:1234'); } catch {}
 });
-await contexto.route('**/src/motor/perfiles.ts*', async (ruta) => {
-  const r = await ruta.fetch();
-  const t = (await r.text()).replace('97712cda8fec868a35dfca9d7edaef7948d9ecd430625ec69a59c71ea66b8859', huella);
-  await ruta.fulfill({ response: r, body: t });
-});
+// El PIN lo comprueba el servidor de Adam: aquí contesta la propia prueba, para no llamar al de verdad con un PIN de mentira.
+await contexto.route('**/api/entrar', (ruta) => ruta.fulfill({ status: 200, headers: { 'access-control-allow-origin': '*', 'access-control-allow-headers': '*' }, contentType: 'application/json', body: '{"ok":true}' }));
 const pagina = await contexto.newPage();
 const errores = [];
 pagina.on('pageerror', (e) => errores.push(e.message));

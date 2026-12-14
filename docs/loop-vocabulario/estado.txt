@@ -20,8 +20,10 @@ HECHO
   (solo cuenta la primera vez que sale cada palabra). Reglas en motor.ts (pasoEscalada), pantalla en Juegos.tsx (Escalada).
   Pruebas nuevas en motor.test.ts y en flujo-vocabulario.mjs. No toca el servidor.
 
-PENDIENTE DE QUE ADAM DECIDA
-- Dos decisiones abiertas: el detalle esta en las notas privadas de Claude, no aqui (este repositorio es publico).
+ENTRADA CON PIN (14/12, tarde; decision de Adam)
+- El PIN ya no va en la app: lo comprueba el servidor contra pines.json, en su carpeta de datos (servidor/pines.mjs,
+  GET /api/entrar, scripts/pin.mjs). PIN nuevos para todos. Pruebas en probar-servidor.mjs, perfiles.test.ts y flujo-vocabulario.mjs.
+- Sin el PC de Adam encendido no se entra por primera vez en un movil; quien ya estaba dentro sigue.
 
 FALTA
 - /security-review automatico, abriendo la sesion en esta carpeta (opcional: la revision a mano ya esta hecha).

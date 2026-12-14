@@ -5,8 +5,8 @@
 //
 // Uso:  node servidor/servidor.mjs            (puerto 4180)     o     servidor\arrancar.ps1
 // Abrir al exterior: tailscale funnel --bg --https=10000 4180   (el 443 es de Jarvis y el 8443 de la vista previa).
-// Seguridad: cada alumno se identifica con su PIN (la misma huella que la app), 5 fallos seguidos bloquean a ese alumno
-// 15 minutos; la página de Adam pide una clave larga (clave-adam.txt, creada al primer arranque); tamaños limitados.
+// Seguridad: cada alumno se identifica con su PIN, que se comprueba contra pines.json (en la carpeta de datos, nunca en
+// el repo ni en la app: ver pines.mjs); 5 PIN malos distintos bloquean a ese alumno 15 minutos; la página de Adam pide una clave larga (clave-adam.txt, creada al primer arranque); tamaños limitados.
 import { createHash, randomBytes, timingSafeEqual } from 'node:crypto';
 import { createServer } from 'node:http';
 import { existsSync, mkdirSync, readFileSync, readdirSync, renameSync, unlinkSync, writeFileSync, createReadStream, statSync } from 'node:fs';
@@ -14,6 +14,7 @@ import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { consultar, limpiaContexto, limpiaPalabra } from './diccionario.mjs';
 import { avisarPorCorreo, correoAviso, correoIntento, enlaceApp, reintentarPendientes, unaLinea } from './correo.mjs';
+import { archivoPines, leerPines, pinVale } from './pines.mjs';
 
 const AQUI = dirname(fileURLToPath(import.meta.url));
 const PUERTO = Number(process.env.PUERTO ?? 4180);
@@ -33,11 +34,11 @@ const archivoClave = join(RAIZ, 'clave-adam.txt');
 if (!existsSync(archivoClave)) writeFileSync(archivoClave, randomBytes(24).toString('hex') + '\n');
 const CLAVE_ADAM = readFileSync(archivoClave, 'utf8').trim();
 
-/** Alumnos y huellas de PIN, leídos de la propia app para no repetirlos (src/motor/perfiles.ts). */
+/** Los alumnos, leídos de la propia app para no repetirlos (src/motor/perfiles.ts). Los PIN no están ahí: pines.mjs. */
 function leerPerfiles() {
   const fuente = readFileSync(process.env.PERFILES_TS ?? join(AQUI, '..', 'src', 'motor', 'perfiles.ts'), 'utf8');
-  const perfiles = new Map();
-  for (const m of fuente.matchAll(/\{\s*id:\s*'([a-z0-9-]+)'[^}]*?pin:\s*'([0-9a-f]{64})'/g)) perfiles.set(m[1], m[2]);
+  const perfiles = new Set();
+  for (const m of fuente.matchAll(/\{\s*id:\s*'([a-z0-9-]+)'/g)) perfiles.add(m[1]);
   // El nombre de pila de cada alumno (lo único suyo que sale en los correos).
   for (const m of fuente.matchAll(/\{\s*id:\s*'([a-z0-9-]+)',\s*nombre:\s*'([^'\\]{1,40})'/g)) NOMBRES.set(m[1], m[2]);
   // El profesor ve la clasificación, pero no compite.
@@ -54,23 +55,67 @@ const igual = (a, b) => {
   const y = Buffer.from(String(b));
   return x.length === y.length && timingSafeEqual(x, y);
 };
-const huella = (id, pin) => createHash('sha256').update(`english-lab:${id}:${pin}`).digest('hex');
-
-// Bloqueo por fallos: id del alumno (o «adam-panel») → { veces, hasta, bloqueos }. Cada bloqueo seguido dura el doble
-// (15 min, 30, 60… hasta 24 h) para que adivinar un PIN de 4 cifras por la puerta de internet no sea práctico; un
-// acierto lo pone a cero.
-const fallos = new Map();
-function bloqueado(clave) {
-  const f = fallos.get(clave);
-  return f && f.hasta > Date.now();
+// Los PIN se releen cuando cambia el archivo: `node scripts/pin.mjs` no pide reiniciar el servidor.
+let pines = { cuando: -1, fichas: {} };
+// scrypt es lento a propósito. El PIN que ya pasó se recuerda (su sha256, solo en memoria) para no repetirlo en cada petición.
+const comprobados = new Map();
+function pinesAlDia() {
+  let cuando;
+  try {
+    cuando = statSync(archivoPines(RAIZ)).mtimeMs;
+  } catch (e) {
+    if (e.code !== 'ENOENT') return; // no se deja mirar ahora mismo: se sigue con los de antes
+    cuando = 0;
+  }
+  if (cuando === pines.cuando) return;
+  try {
+    pines = { cuando, fichas: cuando === 0 ? {} : leerPines(RAIZ) };
+  } catch {
+    return; // a medio escribir o ilegible: valen los de antes y se vuelve a intentar en la siguiente petición
+  }
+  // PIN nuevos: lo recordado ya no vale, ni lo bueno ni lo malo, y quien estaba bloqueado puede probar con el suyo nuevo.
+  comprobados.clear();
+  fallos.clear();
 }
-function apuntaFallo(clave, tope) {
-  const f = fallos.get(clave) ?? { veces: 0, hasta: 0, bloqueos: 0 };
+function pinBueno(id, pin) {
+  const rapida = createHash('sha256').update(`${id}:${pin}`).digest();
+  const antes = comprobados.get(id);
+  if (antes && timingSafeEqual(antes, rapida)) return true;
+  if (!pinVale(pines.fichas[id], id, pin)) return false;
+  comprobados.set(id, rapida);
+  return true;
+}
+
+// Bloqueo por fallos: id del alumno (o «adam-panel») → { veces, hasta, bloqueos, probados }. Cada bloqueo seguido dura
+// el doble (15 min, 30, 60… hasta 24 h) para que adivinar un PIN de 4 cifras por la puerta de internet no sea práctico;
+// Un acierto NO lo pone a cero (si no, bastaría esperar a que el alumno de verdad abriese la app para seguir probando):
+// se olvida tras un día entero sin fallos nuevos, o cuando Adam cambia los PIN. El mismo PIN malo repetido se rechaza
+// sin contar otra vez ni calcular nada (alumnoDe): no acerca a adivinarlo, un móvil que sigue mandando el PIN antiguo no
+// deja bloqueado al alumno y repetirlo sin parar no carga el servidor.
+const fallos = new Map();
+const UN_DIA = 24 * 3_600_000;
+function fallosDe(clave) {
+  const f = fallos.get(clave);
+  if (f && f.hasta < Date.now() && Date.now() - f.ultimo > UN_DIA) {
+    fallos.delete(clave);
+    return undefined;
+  }
+  return f;
+}
+function bloqueado(clave) {
+  const f = fallosDe(clave);
+  return f !== undefined && f.hasta > Date.now();
+}
+function apuntaFallo(clave, tope, probado) {
+  const f = fallosDe(clave) ?? { veces: 0, hasta: 0, bloqueos: 0, ultimo: 0, probados: new Set() };
+  if (probado !== undefined) f.probados.add(probado);
   f.veces += 1;
+  f.ultimo = Date.now();
   if (f.veces >= tope) {
     f.hasta = Date.now() + Math.min(15 * 60_000 * 2 ** f.bloqueos, 24 * 3_600_000);
     f.bloqueos += 1;
     f.veces = 0;
+    f.probados.clear();
   }
   fallos.set(clave, f);
 }
@@ -104,9 +149,12 @@ function alumnoDe(req) {
   const id = String(req.headers['x-alumno'] ?? '').toLowerCase();
   const pin = String(req.headers['x-pin'] ?? '');
   if (!PERFILES.has(id) || !/^\d{4}$/.test(pin)) throw new Fallo(401, 'Alumno o PIN no válidos.');
+  pinesAlDia();
   if (bloqueado(id)) throw new Fallo(429, 'Demasiados intentos: espera unos minutos.');
-  if (!igual(huella(id, pin), PERFILES.get(id))) { apuntaFallo(id, 5); throw new Fallo(401, 'Alumno o PIN no válidos.'); }
-  fallos.delete(id);
+  // Sin PIN puesto (o sin pines.json) no es que el PIN esté mal: la app no debe echar a nadie por esto.
+  if (!Object.hasOwn(pines.fichas, id)) throw new Fallo(503, 'Este alumno aún no tiene PIN.');
+  if (fallosDe(id)?.probados.has(pin)) throw new Fallo(401, 'Alumno o PIN no válidos.');
+  if (!pinBueno(id, pin)) { apuntaFallo(id, 5, pin); throw new Fallo(401, 'Alumno o PIN no válidos.'); }
   return id;
 }
 
@@ -315,6 +363,11 @@ const servidor = createServer(async (req, res) => {
     if (req.method === 'OPTIONS') { res.writeHead(204, cors); return res.end(); }
 
     if (req.method === 'GET' && url.pathname === '/api/ping') return responder(res, 200, { ok: true }, cors);
+    // La app pregunta aquí si el PIN es el bueno antes de dejar entrar (ella no lo sabe) y al abrirse con una sesión guardada.
+    if (req.method === 'GET' && url.pathname === '/api/entrar') {
+      alumnoDe(req);
+      return responder(res, 200, { ok: true }, cors);
+    }
 
     // ---- alumnos ----
     if (req.method === 'POST' && url.pathname === '/api/entrega') {
@@ -521,4 +574,7 @@ servidor.requestTimeout = 120_000;
 servidor.listen(PUERTO, '127.0.0.1', () => {
   console.log(`English Lab · entregas en http://127.0.0.1:${PUERTO}/corregir   (datos en ${RAIZ}, ${PERFILES.size} alumnos)`);
   console.log(`Clave de Adam: ${archivoClave}`);
+  pinesAlDia();
+  const sinPin = [...PERFILES].filter((id) => !Object.hasOwn(pines.fichas, id));
+  if (sinPin.length > 0) console.warn(`Sin PIN (no pueden entrar hasta que se les ponga con «node scripts/pin.mjs»): ${sinPin.join(', ')}`);
 });

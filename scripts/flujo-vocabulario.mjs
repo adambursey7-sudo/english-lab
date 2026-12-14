@@ -2,11 +2,11 @@
 // once juegos y los permisos. Arranca él solo un servidor de entregas con datos de mentira y la app en desarrollo.
 // Uso: node scripts/flujo-vocabulario.mjs <carpeta-capturas>     (PLAYWRIGHT_CORE = carpeta de playwright-core)
 import { spawn } from 'node:child_process';
-import { createHash } from 'node:crypto';
-import { mkdirSync, mkdtempSync, readFileSync, writeFileSync } from 'node:fs';
+import { mkdirSync, mkdtempSync, readFileSync } from 'node:fs';
 import { createRequire } from 'node:module';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
+import { fichaPin, guardarPines } from '../servidor/pines.mjs';
 
 const salida = process.argv[2];
 if (!salida) throw new Error('Falta la carpeta de las capturas.');
@@ -18,12 +18,13 @@ const espera = (ms) => new Promise((r) => setTimeout(r, ms));
 let fallos = 0;
 const prueba = (nombre, ok, detalle = '') => { if (!ok) fallos++; console.log(`${ok ? '✔' : '✘'} ${nombre}${detalle ? ' — ' + detalle : ''}`); };
 
-// Todos los alumnos con PIN 1234, solo aquí: la huella se cambia al vuelo y el código no se toca.
-const conPin = (t) => t.replace(/(\{\s*(?:"?id"?):\s*['"]([a-z0-9-]+)['"][^}]*?pin:\s*['"])[0-9a-f]{64}/g, (_, antes, id) => antes + createHash('sha256').update(`english-lab:${id}:1234`).digest('hex'));
+// Todos los alumnos con PIN 1234, solo aquí: los PIN van en la carpeta de datos del servidor de mentira, como en el de verdad.
 const dir = mkdtempSync(join(tmpdir(), 'elab-vocab-'));
-writeFileSync(join(dir, 'perfiles.ts'), conPin(readFileSync('src/motor/perfiles.ts', 'utf8')));
+mkdirSync(join(dir, 'datos'), { recursive: true });
+const alumnos = [...readFileSync('src/motor/perfiles.ts', 'utf8').matchAll(/\{ id: '([a-z0-9-]+)'/g)].map((m) => m[1]);
+guardarPines(join(dir, 'datos'), Object.fromEntries(alumnos.map((id) => [id, fichaPin(id, '1234')])));
 const procesos = [
-  spawn(process.execPath, ['servidor/servidor.mjs'], { env: { ...process.env, PUERTO: '4391', ENTREGAS_DIR: join(dir, 'datos'), PERFILES_TS: join(dir, 'perfiles.ts'), ORIGENES_EXTRA: APP, DICCIONARIO_PRUEBA: '1' }, stdio: 'ignore' }),
+  spawn(process.execPath, ['servidor/servidor.mjs'], { env: { ...process.env, PUERTO: '4391', ENTREGAS_DIR: join(dir, 'datos'), ORIGENES_EXTRA: APP, DICCIONARIO_PRUEBA: '1' }, stdio: 'ignore' }),
   spawn(process.execPath, ['node_modules/vite/bin/vite.js', '--host', '127.0.0.1', '--port', '5391', '--strictPort'], { env: { ...process.env, VITE_URL_SERVIDOR: API }, stdio: 'ignore' }),
 ];
 const acabar = (codigo) => { for (const p of procesos) p.kill(); process.exit(codigo); };
@@ -38,7 +39,6 @@ const errores = [];
 async function movil(alumno, opciones = {}) {
   const c = await navegador.newContext({ viewport: { width: 390, height: 844 }, deviceScaleFactor: 1.5, isMobile: true, hasTouch: true, ...opciones });
   if (alumno) await c.addInitScript((a) => localStorage.setItem('english-lab.sesion', `${a}:1234`), alumno);
-  await c.route('**/src/motor/perfiles.ts*', async (r) => { const x = await r.fetch(); await r.fulfill({ response: x, body: conPin(await x.text()) }); });
   const p = await c.newPage();
   p.on('pageerror', (e) => errores.push(e.message));
   p.on('console', (m) => { if (m.type() === 'error') errores.push(m.text()); });
@@ -87,6 +87,35 @@ async function contestar(p, bien) {
   return que.juego;
 }
 const seguir = (p) => p.locator('.voc-juego > .btn').click();
+
+// ---- 0. Entrar: el PIN lo comprueba el servidor ----
+{
+  const c = await navegador.newContext({ viewport: { width: 390, height: 844 }, deviceScaleFactor: 1.5, isMobile: true, hasTouch: true });
+  const e = await c.newPage();
+  e.on('pageerror', (x) => errores.push(x.message));
+  await e.goto(APP, { waitUntil: 'domcontentloaded' });
+  await e.getByRole('button', { name: /saltar/i }).first().click({ timeout: 8000 }).catch(() => {});
+  await e.locator('#buscar-usuario').fill('aroa');
+  await e.getByRole('button', { name: 'Buscar' }).click();
+  const teclear = async (pin) => { for (const cifra of pin) await e.locator('.teclado button', { hasText: cifra }).click(); };
+  await teclear('9876');
+  await e.waitForFunction(() => /Ese no es/.test(document.querySelector('.aviso-pin')?.textContent ?? ''), null, { timeout: 8000 }).catch(() => {});
+  prueba('Un PIN que no es el suyo no entra', /Ese no es/.test(await e.locator('.aviso-pin').innerText()) && (await e.locator('.contenido.inicio').count()) === 0);
+  await foto(e, '0-pin-malo');
+  await teclear('1234');
+  await e.waitForSelector('.contenido.inicio .voc-ronda', { timeout: 10000 }).catch(() => {});
+  prueba('Con su PIN entra y se queda dentro', (await e.locator('.voc-ronda').count()) === 1 && (await e.evaluate(() => localStorage.getItem('english-lab.sesion'))) === 'aroa:1234');
+  prueba('La app que llega al móvil no lleva ninguna huella de PIN', !/[0-9a-f]{64}/.test(await (await fetch(`${APP}/src/motor/perfiles.ts`)).text()));
+  // Un móvil que se quedó con el PIN de antes: al abrir la app se le saca y se le explica.
+  await e.evaluate(() => localStorage.setItem('english-lab.sesion', 'aroa:0001'));
+  await e.reload({ waitUntil: 'domcontentloaded' });
+  await e.getByRole('button', { name: /saltar/i }).first().click({ timeout: 8000 }).catch(() => {});
+  await e.waitForSelector('#buscar-usuario', { timeout: 10000 }).catch(() => {});
+  prueba('Con el PIN antiguo guardado, se le pide el nuevo', /Tu PIN ha cambiado/.test(await e.locator('.contenido').innerText()) && (await e.evaluate(() => localStorage.getItem('english-lab.sesion'))) === null);
+  await foto(e, '0-pin-cambiado');
+  await cabe(e, 'entrada');
+  await c.close();
+}
 
 // ---- 1. Inicio de una alumna de PAU ----
 const p = await movil('aroa');
@@ -241,6 +270,8 @@ await foto(oscuro, '8-inicio-oscuro');
 procesos[0].kill();
 const sinPc = await movil('maria');
 await sinPc.waitForFunction(() => /No se ha podido/.test(document.querySelector('.voc-tabla')?.textContent ?? ''), null, { timeout: 15000 }).catch(() => {});
+// Para entonces la app ya ha preguntado por el PIN y no le han contestado: no por eso se echa a nadie.
+prueba('Con el PC apagado, quien ya había entrado sigue dentro', (await sinPc.evaluate(() => localStorage.getItem('english-lab.sesion'))) === 'maria:1234' && (await sinPc.locator('#buscar-usuario').count()) === 0);
 prueba('Con el PC apagado lo dice y se puede jugar', /subirán solos/.test(await sinPc.locator('.voc-tabla').innerText()) && (await sinPc.locator('.voc-ronda .btn').first().isEnabled()));
 
 const raros = errores.filter((e) => !/Failed to load resource|ERR_CONNECTION/.test(e));
