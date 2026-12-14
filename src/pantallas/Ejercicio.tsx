@@ -13,7 +13,8 @@ import { Confirmar } from '../componentes/Confirmar';
 import { comunesDe, cuentaPalabras, letra } from '../motor/corregir';
 import { guardarEntrega } from '../motor/entregas';
 import { AvisoEjercicio } from '../componentes/AvisoEjercicio';
-import { Diccionario } from '../componentes/Diccionario';
+import { Ayudante } from '../componentes/Ayudante';
+import { daPistas } from '../motor/ayudante';
 import { InsigniaVez } from '../componentes/InsigniaVez';
 import { intentosDe, leerHistorial } from '../motor/historial';
 import { marcaEjercicio } from '../motor/marcas';
@@ -231,10 +232,10 @@ export function PantallaEjercicio({ ejercicio, posicion, respuestas, onCambia, o
           </button>
           <div className="pie-fila">
             <button className="btn enlace" onClick={() => (contestados === 0 && sinEnviar.length === 0 ? onSalir() : setConfirmarSalida(true))}>Salir del ejercicio</button>
-            <Diccionario enPie />
           </div>
         </div>
       </main>
+      <Ayudante fase="antes" ejercicio={ejercicio} conPistas={daPistas(posicion.total)} activo={activo} />
     </div>
   );
 }
