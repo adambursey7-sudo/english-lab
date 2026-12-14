@@ -3,10 +3,10 @@ Plan: docs\loop-banco-40.txt
 
 AVANCE DE EXÁMENES (meta: 40 de cada tipo)
 Tipo   Hechos   Revisados uno a uno   Faltan
-C1       34           19                 6
-B2       21           21                19
-B1       21           19                19
-PAU      35           20                 5
+C1       35           20                 5
+B2       22           22                18
+B1       22           20                18
+PAU      36           21                 4
 
 CUPO GASTADO EN EXÁMENES NUEVOS: 140 llamadas (B2 2: 8; PAU 15: 4; C1 15: 9; B1 3: 8; PAU 16: 2; B2 3: 8; PAU 17:
 3; C1 16: 10; B1 4: 9; B2 4: 8; PAU 18: 3; C1 17: 10; B1 5: 8; B2 5: 8; PAU 19: 3; C1 18: 9;
@@ -112,6 +112,25 @@ TANDA 19 (14/12, CERRADA): B1 21: 9; B2 21: 10; PAU 35: 3; C1 34: 10 (32 llamada
   A partir de aquí, un B1, B2 o C1 nuevo suma 5 pruebas y una PAU 2: si sube menos, algo no se está leyendo.
   Comprobado al cerrar: 585 pruebas, tipos, build, build:pages, build:producto y test:producto en verde.
   Siguiente: tanda 20 (B1 22, B2 22, PAU 36, C1 35).
+
+TANDA 20 (14/12, CERRADA): PAU 36: 3; B1 22: 10; B2 22: 10; C1 35: 11 (34 llamadas). Faltan 45 exámenes.
+  A ciegas: PAU 36 9/10 (la clave no admitía solo el número), B1 22 57/57, B2 22 81/82 (faltaba una alternativa), C1 35
+  86/86. La sesión principal volvió a resolver a ciegas los cuatro ya arreglados: 10/10, 57/57, 82/82 y 86/86. Commits
+  33b05b8, ad60b55, dbfa7b2, 24945e4.
+  · PAU 36: diálogo, cinco situaciones y redacción a) nuevos (todo volvía a ir del tema del texto).
+  · B1 22: seis situaciones del Listening 1 y 2 y la entrevista del 4, nuevas. REGRABADOS Listening 1 a 4 (por oír).
+  · B2 22 (7,9): Listening 1, 2 y 4 muy cambiados; Writing 2 y fotos nuevas. REGRABADOS Listening 1 a 4 (por oír).
+  · C1 35 (7,9): lectura 4 nueva (otra vez WISH, SAID y SOONER). REGRABADO solo el Listening 1 (por oír).
+  · GENERADOR: el B2 22 y el C1 35 (y el C1 34) se quedaron en 7,9 por lo mismo: explicaciones que eran solo la cita en
+    inglés, iguales en las dos lenguas. Arregladas a mano y admitidos (9,9 y 9,7). Añadida la norma a las
+    instrucciones de src\generar.mjs (c4c1057, 103 pruebas bien); falta ver en la tanda 21 si deja de pasar.
+  · Para el generador, sin hacer: que no use WISH, SAID ni SOONER en el C1 y que reciba las situaciones del Listening 1
+    de los exámenes anteriores, que es lo que más obliga a regrabar.
+  · El servicio de voces falló muchas veces: si nuevo-examen.ps1 se corta al grabar, repetir solo
+    python scripts/audios.py banco/<nivel>/examen-<nivel>-<n>.json (guarda lo ya grabado) y después
+    node scripts/exportar.mjs <nivel> <n> --destino C:\dev\english-lab-t-banco-40.
+  Comprobado al cerrar: 602 pruebas, tipos, build, build:pages, build:producto y test:producto en verde.
+  Siguiente: tanda 21 (B1 23, B2 23, PAU 37, C1 36).
 
 REPARTO EN SESIONES PARALELAS (30/11, lo pidió Adam: «terminar lo antes posible, si quieres más sesiones me lo
 pides»). Instrucciones para él: docs\loop-banco-40\sesiones\LEEME-para-Adam.txt. Receta común: como-revisar.txt.
