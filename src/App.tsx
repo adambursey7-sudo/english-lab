@@ -9,6 +9,9 @@ import { Consejos } from './pantallas/Consejos';
 import { apuntarVistos } from './motor/examen';
 import { elegirPerfil, examenesDe, perfilActivo, salirPerfil, type Perfil } from './motor/perfiles';
 import { Inicio } from './pantallas/Inicio';
+import { subirRondas } from './vocabulario/envio';
+import { veVocabulario } from './vocabulario/motor';
+import { Vocabulario } from './vocabulario/Pantalla';
 import { PantallaEjercicio } from './pantallas/Ejercicio';
 import { Resultado } from './pantallas/Resultado';
 import { MisResultados } from './pantallas/MisResultados';
@@ -28,6 +31,7 @@ import { aplicarColor, ES_PRODUCTO, MODO_CLASE, marcaConfigurada } from './marca
 type Estado =
   | { pantalla: 'inicio' }
   | { pantalla: 'resultados' }
+  | { pantalla: 'vocabulario'; ronda: boolean }
   | { pantalla: 'ejercicio'; lista: Ejercicio[]; i: number; respuestas: Record<string, Respuestas>; inicios: Record<string, number> }
   | { pantalla: 'resultado'; lista: Ejercicio[]; respuestas: Record<string, Respuestas>; /** Ya apuntado y con el pop-up visto (se vuelve de Consejos). */ visto?: boolean; /** Revisión de un intento guardado: de cuándo era. */ revision?: string; /** El profesor ve el intento de un alumno: su nombre. */ deQuien?: string; /** Segundos en cada ejercicio. */ tiempos?: Record<string, number> }
   | { pantalla: 'consejos'; destreza?: Destreza; parte?: number; atras: Estado };
@@ -77,7 +81,7 @@ export function App() {
   const perfilActual = perfil?.id;
   useEffect(() => {
     if (!perfilActual) return;
-    const subir = () => { void subirPendientes(); void reintentarAvisos(); };
+    const subir = () => { void subirPendientes(); void reintentarAvisos(); void subirRondas(); };
     subir();
     window.addEventListener('online', subir);
     return () => window.removeEventListener('online', subir);
@@ -190,8 +194,12 @@ export function App() {
     );
   }
 
-  // «Mi progreso» es solo de quien tiene cuenta.
-  if (estado.pantalla === 'inicio' || (estado.pantalla === 'resultados' && !perfil)) {
+  if (estado.pantalla === 'vocabulario' && perfil && veVocabulario(perfil)) {
+    return <Vocabulario perfil={perfil} empezarRonda={estado.ronda} onSalir={() => setEstado({ pantalla: 'inicio' })} />;
+  }
+
+  // «Mi progreso» y el vocabulario son solo de quien tiene cuenta.
+  if (estado.pantalla === 'inicio' || estado.pantalla === 'vocabulario' || (estado.pantalla === 'resultados' && !perfil)) {
     return (
       <Inicio
         perfil={perfil}
@@ -202,6 +210,7 @@ export function App() {
           setEstado({ pantalla: 'inicio' });
         }}
         onEmpezar={empezar} onResultados={() => setEstado({ pantalla: 'resultados' })}
+        onVocabulario={(ronda) => setEstado({ pantalla: 'vocabulario', ronda })}
         onCambiarPerfil={cambiarPerfil}
         onConsejos={() => setEstado({ pantalla: 'consejos', atras: { pantalla: 'inicio' } })}
       />

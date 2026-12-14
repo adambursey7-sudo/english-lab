@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Juegos de vocabulario: cuatro propuestas</title>
+<meta name="claude:search" content="Página de bocetos con cuatro maneras de montar juegos de vocabulario de inglés en una app de exámenes. Cada propuesta es un móvil dibujado que se puede tocar: sala de juegos con parejas contra reloj, ronda del día mezclada, escalada de montaña y puzle de cuatro grupos. Incluye ventajas, inconvenientes, juegos conocidos en los que se inspira y una recomendación. Verde bosque y papel claro.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600;700&family=Zilla+Slab:wght@600;700&display=swap">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#fff,#151a12);--ink:light-dark(#26321f,#eef0e6);--ink2:light-dark(#59664f,#b3bda6);--line:light-dark(#d5dccb,#3a4532);
+--bosque:light-dark(#34502b,#1f2e19);--bosque2:light-dark(#46683a,#2d4325);--claro:#fffaf0;--claro2:#d2dfbd;
+--hoja:light-dark(#557f35,#a4cc82);--hoja2:light-dark(#e6eed9,#27331d);--teja:light-dark(#b4472b,#ec8c6c);--teja2:light-dark(#f6e2d8,#3a2519);
+--papel:light-dark(#fcfaf5,#24221b);--sol:#f3d27c;--soltinta:#4a3300;--sobre:light-dark(#fff,#15200f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 'Libre Franklin',system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:'Zilla Slab',Georgia,serif;line-height:1.1;margin:0;text-wrap:balance}
+h1{font-size:clamp(32px,5vw,46px)}h2{font-size:30px}h3{font-size:25px}p{margin:0}
+.w{max-width:1240px;margin:auto;padding-inline:16px}
+header{background:var(--bosque);color:var(--claro);padding:30px 0 150px}
+header p{max-width:66ch;color:var(--claro2);margin-top:10px}
+.cuatro{display:grid;gap:36px 24px;grid-template-columns:minmax(0,1fr);margin-top:-120px}
+@media(min-width:680px){.cuatro{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:1180px){.cuatro{grid-template-columns:repeat(4,minmax(0,1fr))}}
+article{display:grid;gap:12px;align-content:start}
+.movil{height:530px;width:100%;max-width:350px;margin-inline:auto;border:9px solid #10160d;border-radius:34px;background:var(--papel);overflow:hidden;display:flex;flex-direction:column;box-shadow:0 14px 30px #0003}
+.cab{background:var(--bosque2);color:var(--claro);padding:12px 14px;display:flex;justify-content:space-between;align-items:center;gap:8px;font-weight:600;min-height:52px}
+.cab span{font-size:14px;color:var(--claro2);font-variant-numeric:tabular-nums}
+.pan{flex:1;padding:12px;display:flex;flex-direction:column;gap:9px;overflow-y:auto;position:relative}
+button{font:inherit;color:inherit;cursor:pointer;touch-action:manipulation}
+:focus-visible{outline:3px solid var(--teja);outline-offset:2px}
+.b{border:1.5px solid var(--line);background:var(--sobre);border-radius:10px;min-height:44px;padding:6px 8px;font-weight:600;font-size:14.5px;line-height:1.2}
+.b:disabled{cursor:default}.b.si{background:var(--hoja2);border-color:var(--hoja);color:var(--hoja)}.b.no{background:var(--teja2);border-color:var(--teja);color:var(--teja)}
+.b.el{background:var(--sol);border-color:var(--sol);color:var(--soltinta)}
+.b.p{background:var(--bosque2);border-color:var(--bosque2);color:var(--claro)}
+.g2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.g4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;margin-inline:-5px}.g4 .b{font-size:12.5px;padding:2px 1px;letter-spacing:-.01em;min-height:56px}
+.fila{display:flex;justify-content:space-between;align-items:center;text-align:left;width:100%}
+.fila small{display:block;font-weight:400;color:var(--ink2);font-size:13px}.fila.q{opacity:.62}
+.gr{font-family:'Zilla Slab',serif;font-weight:700;font-size:25px;line-height:1.15;text-align:center;margin:8px 0}
+.pq{font-size:14px;color:var(--ink2);text-align:center}
+.av{height:6px;background:var(--line);border-radius:9px;overflow:hidden;flex:none}.av i{display:block;height:100%;background:var(--hoja)}
+input{font:16px 'Libre Franklin',sans-serif;width:100%;min-height:46px;border:1.5px solid var(--line);border-radius:10px;padding:6px 12px;background:var(--sobre);color:inherit}
+.grupo{border-radius:10px;padding:8px;text-align:center;font-size:13.5px;background:var(--hoja2)}.grupo b{display:block;color:var(--hoja)}
+.abajo{margin-top:auto}
+svg{display:block;width:100%}
+dl{margin:0;display:grid;gap:8px;font-size:15.5px}dt{font-weight:700}dt.a{color:var(--hoja)}dt.c{color:var(--teja)}dd{margin:0}
+.como{color:var(--ink2);font-size:15px}
+.rec{background:var(--sol);color:var(--soltinta);margin-top:56px;padding:36px 0}
+.rec .w{display:grid;gap:22px 48px}.rec p{margin-top:16px}
+@media(min-width:900px){.rec .w{grid-template-columns:1fr 1.2fr}}
+.pasos{margin:0;padding-left:22px}.pasos li+li{margin-top:8px}
+.vis{padding-block:48px}.vis ul{list-style:none;margin:20px 0 0;padding:0;display:grid;gap:0 40px}
+@media(min-width:760px){.vis ul{grid-template-columns:1fr 1fr}}
+.vis li{border-top:1px solid var(--line);padding:14px 0}.vis li b{display:block;font-size:17px}.vis a{color:var(--hoja)}
+.nota{font-size:14.5px;color:var(--ink2);max-width:75ch;margin-top:16px}
+footer{background:var(--bosque);color:var(--claro);padding:36px 0}footer ol{margin:14px 0 0;padding-left:22px;max-width:70ch}footer li+li{margin-top:8px}
+#mont{transition:transform .35s}@media(prefers-reduced-motion:reduce){#mont{transition:none}}
+</style>
+</head>
+<body>
+<header><div class="w">
+<h1>Juegos de vocabulario: cuatro propuestas</h1>
+<p>Los cuatro móviles se pueden tocar. Llevan palabras de las listas de 2.º de Bachillerato y los colores de English Lab. Son bocetos: no suenan ni guardan nada.</p>
+</div></header>
+<main>
+<div class="w cuatro">
+<article><div class="movil" id="sala"></div><h3>Sala de juegos</h3>
+<p class="como">Una lista con los 10 juegos y cada alumno entra al que quiere. Toca «Emparejar» para probarlo.</p>
+<dl><dt class="a">A favor</dt><dd>Es lo que menos cuesta montar. Sirve para practicar algo concreto, como solo preposiciones.</dd>
+<dt class="c">En contra</dt><dd>Muchos repetirán el juego fácil y no escribirán nunca. Diez botones juntos agobian.</dd></dl></article>
+<article><div class="movil" id="ronda"></div><h3>Ronda del día</h3>
+<p class="como">Un botón y unos minutos. La app mezcla los juegos, elige las palabras y repite las falladas.</p>
+<dl><dt class="a">A favor</dt><dd>No hay que decidir nada. Pasan por todas las palabras y también les toca escribir.</dd>
+<dt class="c">En contra</dt><dd>Se parece más a un repaso que a un juego. Necesita un buen final para enganchar.</dd></dl></article>
+<article><div class="movil" id="esc"></div><h3>La escalada</h3>
+<p class="como">Cada acierto sube y cada fallo baja un paso, pero nunca por debajo del último campamento.</p>
+<dl><dt class="a">A favor</dt><dd>Es la que más parece un videojuego. Hay algo que perder y una cima que alcanzar.</dd>
+<dt class="c">En contra</dt><dd>Lleva más trabajo de dibujo. Con prisa por subir, se contesta a boleo.</dd></dl></article>
+<article><div class="movil" id="grup"></div><h3>Cuatro grupos</h3>
+<p class="como">Un reto al día, igual para todos: 16 palabras que hay que juntar de cuatro en cuatro.</p>
+<dl><dt class="a">A favor</dt><dd>Hace pensar en el significado y se puede comentar en clase, porque todos tienen el mismo.</dd>
+<dt class="c">En contra</dt><dd>Salen solo 16 palabras al día. Hay que preparar y revisar cada reto para que no tenga dos soluciones.</dd></dl></article>
+</div>
+
+<section class="rec"><div class="w"><div><h2>Yo montaría la ronda del día, con la sala debajo</h2></div><div>
+<ol class="pasos"><li><b>Primero, la ronda del día</b> como botón grande. Así seguro que ven todas las palabras.</li>
+<li><b>Debajo, la sala de juegos</b>, para quien quiera seguir o practicar una sola cosa. Los juegos son los mismos, así que se aprovecha casi todo.</li>
+<li><b>Después, la escalada</b>, cuando lo anterior funcione y los alumnos lo hayan probado.</li></ol>
+<p>Los cuatro grupos los dejaría para el final, porque cada reto hay que hacerlo a mano.</p></div></div></section>
+
+<section class="w vis"><h2>Qué hay ya por ahí y qué aprovecho</h2>
+<ul>
+<li><b>Quizlet, «Match»</b>Seis parejas contra el reloj; cada error suma un segundo. Está tal cual en la sala de juegos. <a href="https://help.quizlet.com/hc/en-us/articles/360031183611">Ayuda de Quizlet</a></li>
+<li><b>Duolingo, «Match Madness»</b>Parejas con tiempo, con más parejas en cada nivel. Sirve para que emparejar se vaya complicando. <a href="https://newsletter.duoplanet.com/posts/when-duolingo-makes-you-sweat-2">Duoplanet</a></li>
+<li><b>Gimkit, «Don't Look Down»</b>Se sube contestando bien y se cae al fallar. De ahí sale la escalada, con campamentos para que fallar no desespere. <a href="https://www.jotform.com/blog/blooket-vs-gimkit/">Comparativa de Jotform</a></li>
+<li><b>Connections</b>Agrupar palabras según lo que tienen en común. Es la idea de los cuatro grupos. <a href="https://www.pcgamer.com/best-free-word-games-online-puzzles">Juegos de palabras en PC Gamer</a></li>
+<li><b>Games to Learn English</b>Phrasal verbs en 6 rondas de 8, y los fallados se repiten. La ronda del día hace lo mismo. <a href="https://www.gamestolearnenglish.com/phrasal-verbs/">Ver el juego</a></li>
+<li><b>Los puntos animan, pero no enseñan solos</b>En un estudio de 2026 con adultos, añadir puntos y progreso no mejoró lo que recordaban después. Por eso lo importante es repetir las falladas. <a href="https://research-portal.uu.nl/en/publications/gamified-feedback-in-adaptive-retrieval-practice-points-and-progr/">Universidad de Utrecht</a></li>
+</ul>
+<p class="nota">Solo he podido abrir la página de Games to Learn English. Lo demás sale de los resúmenes del buscador, porque esas webs bloquean la lectura automática. No he jugado a ninguno.</p></section>
+</main>
+<footer><div class="w"><h2>Lo que falta por decidir</h2><ol>
+<li>Qué propuesta montamos, o qué mezcla.</li>
+<li>Si la ronda del día es corta (10 palabras) o larga (20).</li>
+<li>Si los alumnos ven solo su progreso o también una clasificación de la clase. Yo empezaría con el suyo.</li></ol></div></footer>
+<script>{
+const $=id=>document.getElementById(id);
+const mezcla=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const pinta=(m,tit,der,html)=>{m.innerHTML=`<div class="cab">${tit}<span>${der}</span></div><div class="pan">${html}</div>`};
+const al=(m,sel,f)=>m.querySelectorAll(sel).forEach(b=>b.addEventListener('click',()=>f(b)));
+
+// Sala de juegos
+{const m=$('sala');let reloj;
+const J=[['Emparejar','Seis parejas contra el reloj'],['Tarjetas','Piensa y dale la vuelta'],['Escuchar y escribir','Oyes la palabra y la escribes'],['Escuchar y elegir','Oyes y eliges cuál es'],['Completar la frase','Elige lo que falta'],['Parejas','Cartas boca abajo'],['Contrarreloj','Un minuto: cuántas aciertas'],['¿Qué preposición va?','famous ___ → for'],['Monta el phrasal verb','turn + down = rechazar'],['Familias de palabras','forgive, forgiveness…']];
+const P=[['call off','cancelar'],['show off','presumir'],['deserve','merecer'],['staff','plantilla'],['gossip','cotillear'],['willpower','fuerza de voluntad']];
+const menu=()=>{clearInterval(reloj);pinta(m,'Vocabulario','Unidad 4 ▾',J.map((j,i)=>`<button class="b fila${i?' q':''}" ${i?'disabled':''}><span>${j[0]}<small>${j[1]}</small></span><span>${i?'':'Probar'}</span></button>`).join(''));al(m,'.fila:not(:disabled)',jugar)};
+const jugar=()=>{let s=0,el=null,ok=0;const I=mezcla(P),D=mezcla(P);
+pinta(m,'Emparejar','0 s',`<p class="pq">Toca una palabra y su significado</p><div class="g2">${I.map((p,i)=>`<button class="b" data-k="${p[0]}" data-l="i">${p[0]}</button><button class="b" data-k="${D[i][0]}" data-l="d">${D[i][1]}</button>`).join('')}</div><p class="pq" aria-live="polite">Cada error suma 1 segundo</p><button class="b abajo" data-v>Volver a los juegos</button>`);
+const t=m.querySelector('.cab span');reloj=setInterval(()=>{t.textContent=++s+' s'},1000);
+al(m,'[data-v]',menu);
+al(m,'[data-k]',b=>{if(!el||el.dataset.l===b.dataset.l){el?.classList.remove('el');el=b;b.classList.add('el');return}
+const a=el;el=null;a.classList.remove('el');
+if(a.dataset.k===b.dataset.k){for(const x of[a,b]){x.classList.add('si');x.disabled=true}if(++ok===6){clearInterval(reloj);m.querySelectorAll('.pq')[1].textContent=`¡Hecho en ${s} segundos!`}}
+else{t.textContent=++s+' s';for(const x of[a,b]){x.classList.add('no');setTimeout(()=>x.classList.remove('no'),450)}}})};
+menu()}
+
+// Ronda del día
+{const m=$('ronda');
+const Q=[{t:'¿Qué preposición va?',f:'Italy is famous ___ its food.',o:['for','of','in','to'],b:'for',n:'famous for',e:'famous for: famoso por'},
+{t:'Monta el phrasal verb',f:'rechazar',v:['turn','call','put','give'],p:['down','off','up','over'],b:'turn down',e:'He asked her out, but she turned him down.'},
+{t:'Familias de palabras',f:'He asked for ___, and she said yes.',o:['forgive','forgiveness','forgiving','unforgiving'],b:'forgiveness',e:'forgiveness: perdón'},
+{t:'Escríbela en inglés',f:'fecha límite',w:1,b:'deadline',e:'deadline: fecha límite'}];
+let cola,i,total,bien,fall;
+const ini=()=>{cola=[...Q];i=0;total=Q.length;bien=0;fall=new Set;
+pinta(m,'Vocabulario','Unidad 4 ▾',`<p class="gr">Tu ronda de hoy</p><p class="pq">5 palabras nuevas y 5 de repaso.<br>En el boceto, solo 4.</p><button class="b p" data-e style="min-height:56px;font-size:18px">Empezar</button><div class="abajo"><p class="pq" style="margin-bottom:8px">Has visto 128 de 395 palabras (ejemplo)</p><div class="av"><i style="width:32%"></i></div></div>`);al(m,'[data-e]',sig)};
+const fin=()=>{pinta(m,'Ronda terminada','',`<p class="gr">${bien} de ${total} a la primera</p><p class="pq">${fall.size?'Para mañana: '+Q.filter(q=>fall.has(q.b)).map(q=>q.n||q.b).join(', '):'Ninguna fallada. Volverán dentro de unos días para que no se olviden.'}</p><button class="b p abajo" data-e>Otra vez</button>`);al(m,'[data-e]',ini)};
+const sig=()=>{const q=cola[i];if(!q)return fin();
+const cuerpo=q.w?`<form><input aria-label="Escribe la palabra" placeholder="Escribe en inglés" autocomplete="off" autocapitalize="none" spellcheck="false"><button class="b p" style="width:100%;margin-top:8px">Comprobar</button></form>`:
+q.v?`<div class="g2">${q.v.map((v,k)=>`<button class="b" data-l="v">${v}</button><button class="b" data-l="p">${q.p[k]}</button>`).join('')}</div>`:`<div class="g2">${mezcla(q.o).map(o=>`<button class="b" data-o>${o}</button>`).join('')}</div>`;
+pinta(m,'Ronda del día',`${i+1} de ${cola.length}`,`<div class="av"><i style="width:${i/cola.length*100}%"></i></div><p class="pq">${q.t}</p><p class="gr">${q.f}</p>${cuerpo}<div class="abajo" aria-live="polite"></div>`);
+const cerrar=(ok,dada)=>{if(ok&&!fall.has(q.b))bien++;if(!ok&&!fall.has(q.b)){fall.add(q.b);cola.push(q)}
+m.querySelectorAll('.pan .b,input').forEach(b=>b.disabled=true);
+m.querySelector('.abajo').innerHTML=`<p class="pq" style="margin-bottom:8px"><b>${ok?'Bien.':'Era «'+q.b+'». Volverá a salir al final.'}</b><br>${q.e}</p><button class="b p" style="width:100%" data-s>Seguir</button>`;al(m,'[data-s]',()=>{i++;sig()})};
+al(m,'[data-o]',b=>{const ok=b.textContent===q.b;b.classList.add(ok?'si':'no');cerrar(ok)});
+const s={};al(m,'[data-l]',b=>{const l=b.dataset.l;s[l]?.classList.remove('el');s[l]=b;b.classList.add('el');if(s.v&&s.p){const ok=s.v.textContent+' '+s.p.textContent===q.b;for(const x of[s.v,s.p]){x.classList.remove('el');x.classList.add(ok?'si':'no')}cerrar(ok)}});
+m.querySelector('form')?.addEventListener('submit',e=>{e.preventDefault();const v=m.querySelector('input').value.trim().toLowerCase();if(v)cerrar(v===q.b)})};
+ini()}
+
+// La escalada
+{const m=$('esc');
+const Q=[['aplazar','put off','take off','show off'],['merecer','deserve','decrease','recruit'],['regañar','tell off','see off','go off'],['harto','fed up','left out','rushed'],['averiguar','find out','fall out','turn out'],['turno','shift','staff','field'],['presenciar','witness','screen','remark'],['superar','get over','go over','think over'],['cotillear','gossip','sigh','quit'],['loco de contento','over the moon','over and over','on purpose'],['inscribirse','sign up','show up','stay up'],['acabar (en un sitio)','end up','wait up','set up']];
+const R=[[30,196],[62,182],[92,170],[126,158],[158,142],[130,122],[158,106],[186,92],[168,70],[188,50],[204,28]];
+let h,cola,camp;
+const ini=()=>{h=0;camp=0;cola=mezcla(Q);dib('')};
+const dib=msg=>{const c=R[h],fin=h>=10;
+pinta(m,'La escalada',`${h*100} m`,`<svg viewBox="0 0 300 210" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Montaña: vas por ${h*100} de 1000 metros" style="height:180px;border-radius:12px;background:light-dark(#cfe3ea,#1d2b33);flex:none"><circle cx="46" cy="42" r="17" fill="#f3d27c"/><path d="M0 210L70 110 120 160 175 90 300 210Z" fill="#8fa98a"/><path d="M0 210L110 150 206 24 300 170V210Z" fill="#46683a"/><path d="M206 24l-30 40 16-6 12 12 14-13 14 7Z" fill="#fffaf0"/><polyline points="${R.map(r=>r.join()).join(' ')}" fill="none" stroke="#d2dfbd" stroke-width="2.5" stroke-dasharray="4 5"/>${[4,7].map(k=>`<path d="M${R[k][0]+6} ${R[k][1]+6}l11 -17 11 17z" fill="${h>=k?'#f3d27c':'#b4472b'}"/>`).join('')}<path d="M204 26V4l17 6-17 6" fill="#b4472b" stroke="#b4472b" stroke-width="2"/><g id="mont" transform="translate(${c[0]} ${c[1]})"><circle cy="-15" r="5" fill="#fffaf0" stroke="#26321f" stroke-width="1.5"/><path d="M0 -10V-3M0 -3l-5 6M0 -3l5 6M-6 -10L6 -6" stroke="#fffaf0" stroke-width="3.5" stroke-linecap="round"/></g></svg>
+<p class="pq" aria-live="polite">${msg||'Los campamentos guardan la altura'}</p>${fin?'<p class="gr">¡Has llegado a la cima!</p><button class="b p abajo" data-r>Otra montaña</button>':`<p class="gr" style="margin:2px 0">${cola[0][0]}</p>${mezcla(cola[0].slice(1)).map(o=>`<button class="b" data-o>${o}</button>`).join('')}`}`);
+al(m,'[data-r]',ini);
+al(m,'[data-o]',b=>{const q=cola.shift(),ok=b.textContent===q[1];
+if(ok){h++;cola.push(q);const nuevo=h===4||h===7;if(nuevo)camp=h;m.querySelectorAll('[data-o]').forEach(x=>x.disabled=true);b.classList.add('si');setTimeout(()=>dib(nuevo?'Campamento: de aquí ya no bajas':'Bien, 100 metros más'),350)}
+else{const antes=h;h=Math.max(camp,h-1);cola.splice(3,0,q);m.querySelectorAll('[data-o]').forEach(x=>{x.disabled=true;if(x.textContent===q[1])x.classList.add('si')});b.classList.add('no');setTimeout(()=>dib(`Era «${q[1]}». ${h<antes?'Bajas un paso.':'No bajas más.'}`),1000)}})};
+ini()}
+
+// Cuatro grupos
+{const m=$('grup');
+const G=[['Parejas',['break up','split up','ask out','go out with']],['Puntualidad',['punctual','on time','run late','delayed']],['Trabajo',['hire','staff','shift','quit']],['Cómo te sientes',['envious','fed up','despair','over the moon']]];
+let W,sel,hechos,vidas,msg;
+const ini=()=>{W=mezcla(G.flatMap(g=>g[1]));sel=[];hechos=[];vidas=4;msg='Junta cuatro que tengan algo en común';dib()};
+const dib=()=>{const fin=hechos.length===4||!vidas;
+pinta(m,'Cuatro grupos','Reto de hoy',`<p class="pq" aria-live="polite">${msg}</p>${(vidas?hechos:G).map(g=>`<div class="grupo"><b>${g[0]}</b>${g[1].join(', ')}</div>`).join('')}${vidas?`<div class="g4">${W.map(w=>`<button class="b${sel.includes(w)?' el':''}" data-w aria-pressed="${sel.includes(w)}">${w}</button>`).join('')}</div>`:''}<div class="abajo">${fin?'<button class="b p" style="width:100%" data-r>Otra vez</button>':`<p class="pq" style="margin-bottom:8px">Te ${vidas===1?'queda 1 intento':`quedan ${vidas} intentos`}</p><button class="b p" style="width:100%${sel.length<4?';opacity:.5':''}" data-c ${sel.length<4?'disabled':''}>Comprobar</button>`}</div>`);
+al(m,'[data-r]',ini);
+al(m,'[data-w]',b=>{const w=b.textContent,y=b.closest('.pan').scrollTop;sel=sel.includes(w)?sel.filter(x=>x!==w):sel.length<4?[...sel,w]:sel;dib();m.querySelector('.pan').scrollTop=y});
+al(m,'[data-c]',()=>{const g=G.find(g=>sel.every(w=>g[1].includes(w)));
+if(g){hechos.push(g);W=W.filter(w=>!sel.includes(w));sel=[];msg=hechos.length===4?'¡Los cuatro! Mañana, otro reto.':'¡Ese grupo está!'}
+else{const tres=G.some(g=>sel.filter(w=>g[1].includes(w)).length===3);vidas--;msg=!vidas?'Estos eran los grupos':tres?'Casi: una no es de ese grupo':'No van juntas'}dib()})};
+ini()}
+}</script>
+</body></html>

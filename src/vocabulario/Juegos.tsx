@@ -1,0 +1,334 @@
+// Los juegos de vocabulario. `Serie` pasa preguntas sueltas una a una (la ronda del día y siete de los juegos) y vuelve
+// a sacar al final las falladas; `Emparejar`, `Parejas` y `Contrarreloj` van a su aire. Todos avisan palabra a palabra
+// con `onPalabra` (solo la primera vez que se contesta) y terminan con `onFin`.
+
+import { useEffect, useMemo, useRef, useState } from 'react';
+import { callar, decir } from './audio';
+import type { Ficha } from './datos';
+import {
+  aciertaEscrita, barajar, distractores, fraseConHueco, fraseEntera, fraseSinPreposicion, opcionesFamilia, opcionesPhrasal, opcionesPreposicion,
+  piezasPhrasal, preposicionesDe, primera, type JuegoSuelto, type Paso,
+} from './motor';
+
+interface Avisos {
+  onPalabra: (p: Ficha, bien: boolean) => void;
+  onFin: () => void;
+}
+
+function BotonesOir({ p }: { p: Ficha }) {
+  return (
+    <span className="voc-oir">
+      <button type="button" className="btn chico sec" onClick={() => decir(p)}>Oír</button>
+      <button type="button" className="btn chico sec" onClick={() => decir(p, true)}>Más lento</button>
+    </span>
+  );
+}
+
+const ENUNCIADO: Record<JuegoSuelto, string> = {
+  tarjetas: '¿Qué significa? Piénsalo y dale la vuelta.',
+  dictado: 'Escríbela en inglés',
+  escuchar: '¿Qué palabra has oído?',
+  completar: '¿Qué falta en la frase?',
+  preposicion: '¿Qué preposición va?',
+  phrasal: 'Monta el phrasal verb',
+  familias: '¿Qué palabra de la familia encaja?',
+};
+
+// ---- Preguntas sueltas, una detrás de otra ----
+
+export function Serie({ pasos, onPalabra, onFin }: Avisos & { pasos: Paso[] }) {
+  const [cola, setCola] = useState<(Paso & { repetida?: boolean })[]>(pasos);
+  const [i, setI] = useState(0);
+  const [hecho, setHecho] = useState<boolean | null>(null);
+  const paso = cola[i];
+  useEffect(() => callar, []);
+  const contestar = (bien: boolean) => {
+    if (hecho !== null) return;
+    setHecho(bien);
+    if (!paso.repetida) {
+      onPalabra(paso.p, bien);
+      if (!bien) setCola((c) => [...c, { ...paso, repetida: true }]);
+    }
+  };
+  const seguir = () => {
+    if (i + 1 >= cola.length) return onFin();
+    setHecho(null);
+    setI(i + 1);
+  };
+  const { p, juego } = paso;
+  return (
+    <div className="voc-juego">
+      <div className="voc-avance" role="progressbar" aria-label="Preguntas" aria-valuemin={0} aria-valuemax={cola.length} aria-valuenow={i}>
+        <span style={{ width: `${(i / cola.length) * 100}%` }} />
+      </div>
+      <p className="silencio pequeno">{i + 1} de {cola.length}{paso.repetida ? ' · Otra vez, para que se quede' : ''}</p>
+      <Pregunta key={i} p={p} juego={juego} hecho={hecho} onContestar={contestar} onSeguir={seguir} />
+      {hecho !== null && juego !== 'tarjetas' && (
+        <div className={`voc-respuesta ${hecho ? 'ok' : 'ko'}`} role="status">
+          <b>{hecho ? 'Bien' : <>Era <span lang="en">«{p.dice}»</span></>}</b>
+          <span><span lang="en">{p.dice}</span>: {p.es}</span>
+          <span className="voc-ejemplo" lang="en">{fraseEntera(p)}</span>
+          <BotonesOir p={p} />
+        </div>
+      )}
+      {hecho !== null && juego !== 'tarjetas' && <button type="button" className="btn" autoFocus onClick={seguir}>{i + 1 >= cola.length ? 'Terminar' : 'Seguir'}</button>}
+    </div>
+  );
+}
+
+interface PropsPregunta { p: Ficha; juego: JuegoSuelto; hecho: boolean | null; onContestar: (bien: boolean) => void; onSeguir: () => void }
+
+function Pregunta({ p, juego, hecho, onContestar, onSeguir }: PropsPregunta) {
+  const alAire = juego === 'tarjetas' || juego === 'escuchar' || juego === 'dictado';
+  useEffect(() => { if (alAire) decir(p); else callar(); }, [p, alAire]);
+  const contestar = (bien: boolean) => { if (!alAire) decir(p); onContestar(bien); };
+  return (
+    <div className="hoja voc-pregunta">
+      <p className="silencio">{ENUNCIADO[juego]}</p>
+      {juego === 'tarjetas' && <Tarjeta p={p} onContestar={(bien) => { onContestar(bien); }} hecho={hecho} onSeguir={onSeguir} />}
+      {juego === 'dictado' && <Escribir p={p} hecho={hecho} onContestar={contestar} />}
+      {juego === 'phrasal' && <Montar p={p} hecho={hecho} onContestar={contestar} />}
+      {(juego === 'escuchar' || juego === 'completar' || juego === 'preposicion' || juego === 'familias') && <Elegir p={p} juego={juego} hecho={hecho} onContestar={contestar} />}
+    </div>
+  );
+}
+
+function Tarjeta({ p, hecho, onContestar, onSeguir }: Omit<PropsPregunta, 'juego'>) {
+  const [vuelta, setVuelta] = useState(false);
+  // Aquí contesta él mismo: no hay nada que enseñar después, así que pasa a la siguiente.
+  useEffect(() => { if (hecho !== null) onSeguir(); }, [hecho]); // eslint-disable-line react-hooks/exhaustive-deps
+  return (
+    <>
+      <p className="voc-grande" lang="en">{p.dice}</p>
+      <BotonesOir p={p} />
+      {vuelta ? (
+        <>
+          <p className="voc-significado">{p.es}</p>
+          <p className="silencio" lang="en">{p.def}</p>
+          <p className="voc-ejemplo" lang="en">{fraseEntera(p)}</p>
+          <div className="fila-botones">
+            <button type="button" className="btn sec" onClick={() => onContestar(false)}>No la sabía</button>
+            <button type="button" className="btn" onClick={() => onContestar(true)}>La sabía</button>
+          </div>
+        </>
+      ) : <button type="button" className="btn" autoFocus onClick={() => setVuelta(true)}>Dar la vuelta</button>}
+    </>
+  );
+}
+
+function Escribir({ p, hecho, onContestar }: Omit<PropsPregunta, 'juego' | 'onSeguir'>) {
+  const [valor, setValor] = useState('');
+  return (
+    <form className="voc-escribir" onSubmit={(e) => { e.preventDefault(); if (valor.trim() && hecho === null) onContestar(aciertaEscrita(p, valor)); }}>
+      <p className="voc-significado">{p.es}</p>
+      <BotonesOir p={p} />
+      <input className={`campo${hecho === null ? '' : hecho ? ' voc-ok' : ' voc-ko'}`} lang="en" autoFocus autoComplete="off" autoCorrect="off" autoCapitalize="none" spellCheck={false} value={valor} readOnly={hecho !== null} onChange={(e) => setValor(e.target.value)} aria-label="Escribe la palabra en inglés" placeholder="Escribe lo que oyes" />
+      {hecho === null && <button type="submit" className="btn" disabled={!valor.trim()}>Comprobar</button>}
+    </form>
+  );
+}
+
+function Elegir({ p, juego, hecho, onContestar }: Omit<PropsPregunta, 'onSeguir'>) {
+  const [elegida, setElegida] = useState<string | null>(null);
+  const opciones = useMemo(() => {
+    if (juego === 'preposicion') return opcionesPreposicion(p).opciones;
+    if (juego === 'familias') return barajar([p.dice, ...barajar(opcionesFamilia(p).filter((d) => d !== p.dice)).slice(0, 3)]);
+    return barajar([p, ...distractores(p, undefined, undefined, juego === 'escuchar')]).map((q) => q.dice);
+  }, [p, juego]);
+  const vale = (o: string) => (juego === 'preposicion' ? preposicionesDe(p).includes(o) : o === p.dice);
+  return (
+    <>
+      {juego === 'escuchar' ? <BotonesOir p={p} /> : (
+        <>
+          <p className="voc-frase" lang="en">{juego === 'preposicion' ? fraseSinPreposicion(p) : fraseConHueco(p)}</p>
+          <p className="silencio">{primera(p)}</p>
+        </>
+      )}
+      <div className="voc-opciones">
+        {opciones.map((o) => (
+          <button key={o} type="button" lang="en" className={`voc-opcion${hecho !== null && vale(o) ? ' ok' : ''}${elegida === o && !vale(o) ? ' ko' : ''}`} disabled={hecho !== null} onClick={() => { setElegida(o); onContestar(vale(o)); }}>{o}</button>
+        ))}
+      </div>
+    </>
+  );
+}
+
+function Montar({ p, hecho, onContestar }: Omit<PropsPregunta, 'juego' | 'onSeguir'>) {
+  const buena = piezasPhrasal(p);
+  const { verbos, particulas } = useMemo(() => opcionesPhrasal(p), [p]);
+  const [verbo, setVerbo] = useState<string | null>(null);
+  const [particula, setParticula] = useState<string | null>(null);
+  const elegir = (v: string | null, x: string | null) => {
+    setVerbo(v);
+    setParticula(x);
+    if (v && x) onContestar(v === buena.verbo && x === buena.particula);
+  };
+  const pieza = (texto: string, suya: boolean, marcada: boolean, alTocar: () => void) => (
+    <button key={texto} type="button" lang="en" aria-pressed={marcada} disabled={hecho !== null} onClick={alTocar} className={`voc-opcion${hecho !== null && suya ? ' ok' : ''}${hecho !== null && marcada && !suya ? ' ko' : ''}`}>{texto}</button>
+  );
+  return (
+    <>
+      <p className="voc-significado">{p.es}</p>
+      <p className="voc-montado" lang="en" aria-live="polite">{verbo ?? '…'} {particula ?? '…'}</p>
+      <div className="voc-dos">
+        <div className="voc-columna" role="group" aria-label="Verbo">{verbos.map((v) => pieza(v, v === buena.verbo, v === verbo, () => elegir(v, particula)))}</div>
+        <div className="voc-columna" role="group" aria-label="Partícula">{particulas.map((x) => pieza(x, x === buena.particula, x === particula, () => elegir(verbo, x)))}</div>
+      </div>
+    </>
+  );
+}
+
+/** Llama a `f` dentro de un rato, salvo que antes se salga del juego. */
+function useLuego() {
+  const relojes = useRef<number[]>([]);
+  useEffect(() => () => { relojes.current.forEach((r) => window.clearTimeout(r)); callar(); }, []);
+  return (f: () => void, ms: number) => { relojes.current.push(window.setTimeout(f, ms)); };
+}
+
+// ---- Emparejar, contra el reloj ----
+
+export function Emparejar({ palabras, onPalabra, onFin }: Avisos & { palabras: Ficha[] }) {
+  const derecha = useMemo(() => barajar(palabras), [palabras]);
+  const [elegida, setElegida] = useState<{ id: string; lado: 'en' | 'es' } | null>(null);
+  const [hechas, setHechas] = useState<string[]>([]);
+  const [mal, setMal] = useState<string[]>([]);
+  const [segundos, setSegundos] = useState(0);
+  const falladas = useRef(new Set<string>());
+  const luego = useLuego();
+  const acabado = hechas.length === palabras.length;
+  useEffect(() => {
+    if (acabado) return;
+    const r = window.setInterval(() => setSegundos((s) => s + 1), 1000);
+    return () => window.clearInterval(r);
+  }, [acabado]);
+  const tocar = (p: Ficha, lado: 'en' | 'es') => {
+    if (lado === 'en') decir(p);
+    if (!elegida || elegida.lado === lado) return setElegida({ id: p.id, lado });
+    setElegida(null);
+    const inglesa = palabras.find((q) => q.id === (lado === 'en' ? p.id : elegida.id))!;
+    if (elegida.id === p.id) {
+      if (!falladas.current.has(p.id)) onPalabra(inglesa, true);
+      setHechas((h) => [...h, p.id]);
+    } else {
+      // La que no se sabía es la inglesa que tenía delante.
+      if (!falladas.current.has(inglesa.id)) onPalabra(inglesa, false);
+      falladas.current.add(inglesa.id);
+      setSegundos((s) => s + 1);
+      setMal([`${elegida.lado}-${elegida.id}`, `${lado}-${p.id}`]);
+      luego(() => setMal([]), 450);
+    }
+  };
+  const boton = (p: Ficha, lado: 'en' | 'es') => (
+    <button key={p.id} type="button" lang={lado} disabled={hechas.includes(p.id)} aria-pressed={elegida?.id === p.id && elegida.lado === lado} className={`voc-opcion${hechas.includes(p.id) ? ' ok' : ''}${mal.includes(`${lado}-${p.id}`) ? ' ko' : ''}`} onClick={() => tocar(p, lado)}>{lado === 'en' ? p.dice : primera(p)}</button>
+  );
+  return (
+    <div className="voc-juego">
+      <div className="voc-marcador"><span>Une cada palabra con su significado</span><b>{segundos} s</b></div>
+      <div className="voc-dos">
+        <div className="voc-columna">{palabras.map((p) => boton(p, 'en'))}</div>
+        <div className="voc-columna">{derecha.map((p) => boton(p, 'es'))}</div>
+      </div>
+      {acabado ? (
+        <>
+          <p className="voc-respuesta ok" role="status"><b>Hecho en {segundos} segundos</b></p>
+          <button type="button" className="btn" autoFocus onClick={onFin}>Terminar</button>
+        </>
+      ) : <p className="silencio pequeno">Cada error suma un segundo.</p>}
+    </div>
+  );
+}
+
+// ---- Parejas (cartas boca abajo) ----
+
+export function Parejas({ palabras, onPalabra, onFin }: Avisos & { palabras: Ficha[] }) {
+  const cartas = useMemo(() => barajar(palabras.flatMap((p) => [{ clave: `en-${p.id}`, p, en: true }, { clave: `es-${p.id}`, p, en: false }])), [palabras]);
+  const [abiertas, setAbiertas] = useState<string[]>([]);
+  const [hechas, setHechas] = useState<string[]>([]);
+  const vistas = useRef(new Set<string>());
+  const falladas = useRef(new Set<string>());
+  const luego = useLuego();
+  const tocar = (c: (typeof cartas)[number]) => {
+    if (abiertas.length === 2 || abiertas.includes(c.clave) || hechas.includes(c.p.id)) return;
+    if (c.en) decir(c.p);
+    const ahora = [...abiertas, c.clave];
+    setAbiertas(ahora);
+    if (ahora.length === 2) {
+      const a = cartas.find((x) => x.clave === ahora[0])!;
+      if (a.p.id === c.p.id) {
+        if (!falladas.current.has(c.p.id)) onPalabra(c.p, true);
+        setHechas((h) => [...h, c.p.id]);
+        setAbiertas([]);
+      } else {
+        // Solo es fallo si ya había visto la pareja de la primera carta y aun así levantó otra: lo demás es suerte.
+        if (vistas.current.has(`${a.en ? 'es' : 'en'}-${a.p.id}`) && !falladas.current.has(a.p.id)) {
+          falladas.current.add(a.p.id);
+          onPalabra(a.p, false);
+        }
+        luego(() => setAbiertas([]), 1100);
+      }
+    }
+    vistas.current.add(c.clave);
+  };
+  return (
+    <div className="voc-juego">
+      <p className="silencio">Encuentra cada palabra con su traducción.</p>
+      <div className="voc-cartas">
+        {cartas.map((c, k) => {
+          const visible = abiertas.includes(c.clave) || hechas.includes(c.p.id);
+          return <button key={c.clave} type="button" className={`voc-carta${visible ? ' abierta' : ''}${hechas.includes(c.p.id) ? ' ok' : ''}`} lang={visible && c.en ? 'en' : undefined} aria-label={visible ? undefined : `Carta ${k + 1}, boca abajo`} onClick={() => tocar(c)}>{visible ? (c.en ? c.p.dice : primera(c.p)) : '?'}</button>;
+        })}
+      </div>
+      {hechas.length === palabras.length && <button type="button" className="btn" autoFocus onClick={onFin}>Terminar</button>}
+    </div>
+  );
+}
+
+// ---- Contrarreloj ----
+
+const SEGUNDOS = 60;
+
+export function Contrarreloj({ palabras, onPalabra, onFin }: Avisos & { palabras: Ficha[] }) {
+  const [i, setI] = useState(0);
+  const [quedan, setQuedan] = useState(SEGUNDOS);
+  const [aciertos, setAciertos] = useState(0);
+  const [elegida, setElegida] = useState<string | null>(null);
+  const luego = useLuego();
+  const p = palabras[i];
+  const acabado = quedan <= 0 || !p;
+  // Con la hora de final, no restando de uno en uno: si el móvil se duerme, el reloj sigue siendo verdad.
+  useEffect(() => {
+    const fin = Date.now() + SEGUNDOS * 1000;
+    const r = window.setInterval(() => setQuedan(Math.max(0, Math.ceil((fin - Date.now()) / 1000))), 250);
+    return () => window.clearInterval(r);
+  }, []);
+  const opciones = useMemo(() => (p ? barajar([p, ...distractores(p)]) : []), [p]);
+  if (acabado) {
+    return (
+      <div className="voc-juego">
+        <p className="voc-respuesta ok" role="status"><b>{palabras[i] ? 'Se acabó el tiempo' : 'Las has hecho todas'}</b><span>{aciertos} {aciertos === 1 ? 'acierto' : 'aciertos'} en un minuto</span></p>
+        <button type="button" className="btn" autoFocus onClick={onFin}>Ver cómo ha ido</button>
+      </div>
+    );
+  }
+  const elegir = (q: Ficha) => {
+    const bien = q.id === p.id;
+    setElegida(q.id);
+    onPalabra(p, bien);
+    if (bien) setAciertos((a) => a + 1);
+    // Al fallar se queda un momento más, para que dé tiempo a ver la buena.
+    luego(() => { setElegida(null); setI((n) => n + 1); }, bien ? 220 : 1000);
+  };
+  return (
+    <div className="voc-juego">
+      <div className="voc-marcador"><span>{aciertos} {aciertos === 1 ? 'acierto' : 'aciertos'}</span><b className={quedan <= 10 ? 'poco' : ''}>{quedan} s</b></div>
+      <div className="hoja voc-pregunta">
+        <p className="voc-significado">{primera(p)}</p>
+        <div className="voc-opciones">
+          {opciones.map((q) => (
+            <button key={q.id} type="button" lang="en" disabled={elegida !== null} className={`voc-opcion${elegida !== null && q.id === p.id ? ' ok' : ''}${elegida === q.id && q.id !== p.id ? ' ko' : ''}`} onClick={() => elegir(q)}>{q.dice}</button>
+          ))}
+        </div>
+      </div>
+    </div>
+  );
+}

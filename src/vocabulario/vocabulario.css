@@ -1,0 +1,68 @@
+/* Juegos de vocabulario y clasificación. Usa los colores de styles.css. */
+.voc-juego { display: grid; gap: 14px; }
+.voc-avance { height: 8px; border-radius: 999px; background: var(--line); overflow: hidden; }
+.voc-avance span { display: block; height: 100%; background: var(--ok); transition: width 0.3s; }
+.voc-progreso { display: grid; gap: 6px; }
+
+.voc-pregunta { display: grid; gap: 12px; justify-items: center; text-align: center; }
+.voc-pregunta > .btn, .voc-pregunta > .fila-botones { width: 100%; }
+.voc-grande { font-family: var(--display); font-size: 36px; font-weight: 700; line-height: 1.1; overflow-wrap: anywhere; }
+.voc-significado { font-size: 22px; font-weight: 700; line-height: 1.25; }
+.voc-frase { font-size: 19px; line-height: 1.55; }
+.voc-ejemplo { font-style: italic; }
+.voc-montado { font-family: var(--display); font-size: 26px; font-weight: 700; color: var(--ink2); }
+.voc-oir { display: flex; gap: 8px; justify-content: center; }
+.voc-escribir { display: grid; gap: 12px; width: 100%; }
+.voc-escribir .voc-ok { border-color: var(--ok); background: var(--ok-soft); }
+.voc-escribir .voc-ko { border-color: var(--pen); background: var(--pen-soft); }
+
+.voc-opciones { display: grid; gap: 8px; width: 100%; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.voc-dos { display: grid; gap: 10px; width: 100%; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.voc-columna { display: grid; gap: 8px; align-content: start; grid-auto-rows: minmax(56px, auto); }
+.voc-opcion {
+  min-width: 0; min-height: 52px; padding: 8px 10px; border: 1.5px solid var(--line); border-radius: 10px;
+  background: var(--paper2); color: var(--ink); font-size: 16px; font-weight: 600; line-height: 1.25; overflow-wrap: anywhere; touch-action: manipulation;
+}
+.voc-pregunta .voc-opcion { background: var(--paper); }
+.voc-opcion:disabled { cursor: default; }
+.voc-opcion[aria-pressed='true'] { border-color: var(--ink); background: var(--marker); color: var(--marker-ink); }
+.voc-opcion.ok, .voc-opcion.ok[aria-pressed='true'] { border-color: var(--ok); background: var(--ok-soft); color: var(--ok); }
+.voc-opcion.ko, .voc-opcion.ko[aria-pressed='true'] { border-color: var(--pen); background: var(--pen-soft); color: var(--pen); }
+
+.voc-respuesta { display: grid; gap: 4px; padding: 12px 14px; border-radius: 10px; }
+.voc-respuesta.ok { background: var(--ok-soft); }
+.voc-respuesta.ko { background: var(--pen-soft); }
+.voc-respuesta.ok > b { color: var(--ok); }
+.voc-respuesta.ko > b { color: var(--pen); }
+.voc-respuesta .voc-oir { justify-content: start; margin-top: 4px; }
+
+.voc-marcador { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+.voc-marcador b { font-family: var(--display); font-size: 24px; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.voc-marcador .poco { color: var(--pen); }
+
+/* minmax(0, 1fr) y altura mínima: con proporción fija, una traducción larga ensanchaba la columna. */
+.voc-cartas { display: grid; gap: 8px; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.voc-carta { min-width: 0; min-height: 88px; padding: 6px; border: 1.5px solid var(--navy); border-radius: 12px; background: var(--navy); color: var(--navy-ink); font-size: 15px; font-weight: 700; line-height: 1.2; overflow-wrap: anywhere; hyphens: auto; touch-action: manipulation; }
+.voc-carta.abierta { background: var(--paper2); color: var(--ink); }
+.voc-carta.ok { background: var(--ok-soft); border-color: var(--ok); color: var(--ok); }
+
+.voc-falladas ul { list-style: none; margin: 8px 0 0; padding: 0; display: grid; gap: 6px; }
+
+/* Ronda del día: el bloque que más destaca, en la pantalla de vocabulario y en el inicio. */
+.voc-ronda { display: grid; gap: 12px; padding: 18px 16px; border-radius: 14px; background: var(--navy); color: var(--navy-ink); }
+.voc-ronda small, .voc-ronda p { color: var(--navy-ink2); }
+.voc-ronda .voc-avance { background: var(--navy2); }
+.voc-ronda .voc-avance span { background: #f3d27c; }
+.voc-ronda .btn { background: #f3d27c; border-color: #f3d27c; color: #3b2519; }
+.voc-ronda .btn.sec { background: transparent; border-color: var(--navy-ink2); color: var(--navy-ink); }
+
+.voc-tabla { display: grid; gap: 8px; padding: 16px; border: 1px solid var(--line); border-radius: 14px; background: var(--paper2); }
+.voc-tabla ol { list-style: none; margin: 4px 0 0; padding: 0; display: grid; }
+.voc-tabla li { display: grid; grid-template-columns: 32px 1fr auto; align-items: center; gap: 10px; min-height: 46px; padding: 4px 8px; border-top: 1px solid var(--line); }
+.voc-tabla li b { font-family: var(--display); font-size: 20px; font-variant-numeric: tabular-nums; }
+.voc-tabla li.yo { background: var(--ok-soft); border-radius: 8px; font-weight: 600; }
+.voc-puesto { display: grid; place-items: center; width: 30px; height: 30px; border-radius: 50%; font-family: var(--display); font-weight: 700; color: var(--ink2); }
+.voc-puesto.p1 { background: #f3d27c; color: #4a3300; }
+.voc-puesto.p2 { background: #d5d9d2; color: #30372c; }
+.voc-puesto.p3 { background: #dba57a; color: #3b2519; }
+@media (prefers-reduced-motion: reduce) { .voc-avance span { transition: none; } }

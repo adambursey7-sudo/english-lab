@@ -12,7 +12,7 @@ const base = `http://127.0.0.1:${PUERTO}`;
 const dir = mkdtempSync(join(tmpdir(), 'elab-servidor-'));
 const huella = (id, pin) => createHash('sha256').update(`english-lab:${id}:${pin}`).digest('hex');
 const perfiles = join(dir, 'perfiles.ts');
-writeFileSync(perfiles, `export const PERFILES = [\n  { id: 'ana', nombre: 'Ana', examen: 'c1', pin: '${huella('ana', '1234')}' },\n  { id: 'luis', nombre: 'Luis', examen: 'pau', pin: '${huella('luis', '4321')}' },\n];\n`);
+writeFileSync(perfiles, `export const PERFILES = [\n  { id: 'ana', nombre: 'Ana', examen: 'c1', pin: '${huella('ana', '1234')}' },\n  { id: 'luis', nombre: 'Luis', examen: 'pau', pin: '${huella('luis', '4321')}' },\n  { id: 'profe', nombre: 'Profe', examen: 'c1', profe: true, pin: '${huella('profe', '9999')}' },\n];\n`);
 const datos = join(dir, 'datos');
 
 const proc = spawn(process.execPath, ['servidor/servidor.mjs'], { env: { ...process.env, DICCIONARIO_PRUEBA: '1', PUERTO: String(PUERTO), ENTREGAS_DIR: datos, PERFILES_TS: perfiles, MAX_DISCO_ALUMNO: '3000000' }, stdio: ['ignore', 'pipe', 'pipe'] });
@@ -39,6 +39,28 @@ prueba('Alumno que no existe: 401', (await post('/api/entrega', entrega(), json(
 prueba('PIN de otro alumno: 401', (await post('/api/entrega', entrega(), json(alumno('ana', '4321')))).status === 401);
 prueba('PIN con letras o largo: 401', (await post('/api/entrega', entrega(), json(alumno('ana', '12a4')))).status === 401 && (await post('/api/entrega', entrega(), json(alumno('ana', '123456')))).status === 401);
 prueba('Cada alumno recibe solo sus notas', (await (await fetch(`${base}/api/notas`, { headers: alumno('luis', '4321') })).json()).ana === undefined);
+
+// --- Vocabulario y clasificación (antes de bloquear a luis) ---
+const luis = alumno('luis', '4321');
+const ronda = (id, aciertos, extra = {}) => post('/api/vocabulario', JSON.stringify({ id, fecha: new Date().toISOString(), juego: 'ronda', aciertos, total: 10, ...extra }), json(luis));
+const tabla = async (h) => (await fetch(`${base}/api/clasificacion`, { headers: h })).json();
+prueba('Sin puntos, la tabla sale vacía y solo con su examen', JSON.stringify((await tabla(luis)).grupos) === '{"pau":[]}');
+prueba('Ronda de vocabulario: 201', (await ronda('ronda00001', 8)).status === 201);
+prueba('La misma ronda otra vez no cuenta doble: 200', (await ronda('ronda00001', 8)).status === 200 && (await tabla(luis)).grupos.pau[0].puntos === 8);
+prueba('Ronda sin id o vacía: 400', (await ronda('', 8)).status === 400 && (await ronda('ronda00002', 0, { total: 0 })).status === 400);
+prueba('Aciertos inflados se recortan al total', (await ronda('ronda00003', 9999)).status === 201 && (await tabla(luis)).grupos.pau[0].puntos === 18);
+for (let i = 0; i < 6; i++) await ronda(`rondatope${i}`, 10);
+prueba('Tope de 60 puntos de vocabulario al día', (await tabla(luis)).grupos.pau[0].puntos === 60);
+await ronda('rondavieja1', 10, { fecha: new Date(Date.now() - 8 * 86_400_000).toISOString() });
+prueba('Lo de hace más de una semana no suma', (await tabla(luis)).grupos.pau[0].puntos === 60);
+const intentoC1 = (id, aciertos) => post('/api/intento', JSON.stringify({ id, fecha: new Date().toISOString(), segundos: 60, partes: [{ ejercicio: 'c1-x', examen: 'c1', destreza: 'listening', numero: 1, parte: 1, nombreParte: 'x', aciertos, total: 8, vacias: 0, segundos: 60, respuestas: {} }] }), json());
+await intentoC1('intentoaaa1', 5); await intentoC1('intentoaaa2', 7); await intentoC1('intentoaaa3', 3);
+const deAna = await tabla(alumno());
+prueba('Del mismo ejercicio cuenta solo la mejor vez', deAna.grupos.c1[0].puntos === 7 && deAna.grupos.c1[0].yo === true);
+prueba('Cada alumno ve solo los de su examen', deAna.grupos.pau === undefined && !JSON.stringify(deAna).includes('Luis'));
+const deProfe = await tabla(alumno('profe', '9999'));
+prueba('El profesor ve todos los exámenes y no compite', deProfe.grupos.c1.length === 1 && deProfe.grupos.pau.length === 1 && !JSON.stringify(deProfe).includes('Profe'));
+prueba('Clasificación sin PIN: 401', (await fetch(`${base}/api/clasificacion`)).status === 401);
 
 // --- Bloqueo por fallos (con luis) ---
 const codigos = [];
@@ -71,7 +93,9 @@ prueba('Método raro en /api/entrega: 404', (await fetch(`${base}/api/entrega`, 
 
 // --- Nombres maliciosos ---
 const antes = (a) => (existsSync(join(datos, 'entregas', a)) ? readdirSync(join(datos, 'entregas', a)).length : 0);
-const fuera = () => readdirSync(datos).filter((f) => f !== 'entregas' && f !== 'clave-adam.txt' && f !== 'perfiles.ts' && f !== 'notas.json');
+// Lo que el servidor crea a propósito; cualquier otra cosa sería un nombre que se ha escapado de su carpeta.
+const SUYAS = ['entregas', 'intentos', 'vocabulario', 'correos', 'clave-adam.txt', 'perfiles.ts', 'notas.json'];
+const fuera = () => readdirSync(datos).filter((f) => !SUYAS.includes(f));
 prueba('ejercicio y título con ../ no escapan de la carpeta', await (async () => {
   const r = await post('/api/entrega', entrega('hola', { ejercicio: '../../../etc/passwd', titulo: '..\\..\\boom/../x' }), json());
   const id = (await r.json()).id;

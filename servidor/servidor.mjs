@@ -40,8 +40,14 @@ function leerPerfiles() {
   for (const m of fuente.matchAll(/\{\s*id:\s*'([a-z0-9-]+)'[^}]*?pin:\s*'([0-9a-f]{64})'/g)) perfiles.set(m[1], m[2]);
   // El nombre de pila de cada alumno (lo único suyo que sale en los correos).
   for (const m of fuente.matchAll(/\{\s*id:\s*'([a-z0-9-]+)',\s*nombre:\s*'([^'\\]{1,40})'/g)) NOMBRES.set(m[1], m[2]);
+  // Qué exámenes prepara cada uno (para la clasificación). El profesor no compite: los ve todos.
+  for (const [ficha, id] of fuente.matchAll(/\{\s*id:\s*'([a-z0-9-]+)'[^}]*\}/g)) {
+    const suyos = /examenes:\s*\[([^\]]*)\]/.exec(ficha)?.[1].match(/[a-z0-9]+/g) ?? /examen:\s*'([a-z0-9]+)'/.exec(ficha)?.slice(1) ?? [];
+    PREPARA.set(id, { examenes: suyos, profe: /profe:\s*true/.test(ficha) });
+  }
   return perfiles;
 }
+const PREPARA = new Map();
 const NOMBRES = new Map();
 const PERFILES = leerPerfiles();
 const nombreDe = (alumno) => unaLinea(NOMBRES.get(alumno) ?? alumno, 40);
@@ -220,6 +226,70 @@ const MAX_INTENTOS_ALUMNO = 5000;
 /** Lo justo de un intento para la lista del profesor (sin las respuestas). */
 const resumenIntento = (i) => ({ id: i.id, alumno: i.alumno, nombre: nombreDe(i.alumno), fecha: i.fecha, segundos: i.segundos, visto: i.visto === true, partes: i.partes.map((p) => ({ ejercicio: p.ejercicio, examen: p.examen, destreza: p.destreza, numero: p.numero, parte: p.parte, nombreParte: p.nombreParte, aciertos: p.aciertos, total: p.total, vacias: p.vacias })) });
 
+// ---- vocabulario y clasificación de la semana ----
+const carpetaVocabulario = join(RAIZ, 'vocabulario');
+const MAX_RONDAS = 3000;
+/** Puntos de vocabulario que cuentan al día: jugar mucho suma, pero no se gana la semana repitiendo rondas. */
+const TOPE_VOCABULARIO_DIA = 60;
+const rondas = new Map();
+/** Las rondas de vocabulario de un alumno (en memoria después de leerlas: solo este servidor escribe ahí). */
+function rondasDe(alumno) {
+  if (rondas.has(alumno)) return rondas.get(alumno);
+  let lista = [];
+  const ruta = join(carpetaVocabulario, `${alumno}.json`);
+  if (existsSync(ruta)) {
+    try {
+      const x = JSON.parse(readFileSync(ruta, 'utf8'));
+      if (!Array.isArray(x)) throw new Error('no es una lista');
+      lista = x.filter((r) => r && typeof r.id === 'string' && Number.isFinite(Date.parse(r.fecha)) && Number.isFinite(r.aciertos));
+    } catch {
+      // No se pisa un archivo que no se entiende: se aparta para poder mirarlo.
+      renameSync(ruta, `${ruta}.roto-${Date.now()}`);
+    }
+  }
+  rondas.set(alumno, lista);
+  return lista;
+}
+const dosCifras = (n) => String(n).padStart(2, '0');
+const diaDe = (d) => `${d.getFullYear()}-${dosCifras(d.getMonth() + 1)}-${dosCifras(d.getDate())}`;
+const lunesDe = (d) => new Date(d.getFullYear(), d.getMonth(), d.getDate() - ((d.getDay() + 6) % 7));
+
+/** Puntos de un alumno en un examen desde el lunes: sus aciertos, contando solo la mejor vez de cada ejercicio. El
+ *  vocabulario es de 2.º de Bachillerato y suma en la PAU. */
+function puntosDe(alumno, examen, desde) {
+  const mejor = new Map();
+  for (const i of intentosDe(alumno)) {
+    if (Date.parse(i.fecha) < desde) continue;
+    for (const p of i.partes) if (p.examen === examen) mejor.set(p.ejercicio, Math.max(mejor.get(p.ejercicio) ?? 0, p.aciertos));
+  }
+  let puntos = [...mejor.values()].reduce((s, n) => s + n, 0);
+  if (examen === 'pau') {
+    const dias = new Map();
+    for (const r of rondasDe(alumno)) {
+      const cuando = new Date(r.fecha);
+      if (cuando.getTime() >= desde) dias.set(diaDe(cuando), (dias.get(diaDe(cuando)) ?? 0) + r.aciertos);
+    }
+    for (const n of dias.values()) puntos += Math.min(TOPE_VOCABULARIO_DIA, n);
+  }
+  return puntos;
+}
+
+/** La clasificación que ve un alumno: solo los exámenes que prepara él, solo nombres de pila y solo quien tiene puntos. */
+function clasificacionPara(alumno) {
+  const lunes = lunesDe(new Date());
+  const yo = PREPARA.get(alumno);
+  const alumnos = [...PERFILES.keys()].filter((a) => !PREPARA.get(a)?.profe);
+  const examenes = yo?.profe ? [...new Set(alumnos.flatMap((a) => PREPARA.get(a)?.examenes ?? []))] : (yo?.examenes ?? []);
+  const grupos = {};
+  for (const e of examenes) {
+    grupos[e] = alumnos.filter((a) => PREPARA.get(a)?.examenes.includes(e))
+      .map((a) => ({ nombre: nombreDe(a), puntos: puntosDe(a, e, lunes.getTime()), yo: a === alumno }))
+      .filter((p) => p.puntos > 0)
+      .sort((a, b) => b.puntos - a.puntos || a.nombre.localeCompare(b.nombre, 'es'));
+  }
+  return { desde: diaDe(lunes), grupos };
+}
+
 const carpetaAvisos = join(RAIZ, 'avisos');
 const archivoNotas = join(RAIZ, 'notas.json');
 const leerNotas = () => (existsSync(archivoNotas) ? JSON.parse(readFileSync(archivoNotas, 'utf8')) : {});
@@ -306,6 +376,28 @@ const servidor = createServer(async (req, res) => {
       void avisarPorCorreo(RAIZ, alumno, correoIntento(intento, nombreDe(alumno), vez, `${enlaceApp(RAIZ)}#/profe/intento/${alumno}/${intento.id}`));
       return responder(res, 201, { ok: true }, cors);
     }
+    // Una ronda de vocabulario: cuántas acertó. El móvil la reenvía hasta que llega; el id evita contarla dos veces.
+    if (req.method === 'POST' && url.pathname === '/api/vocabulario') {
+      const alumno = alumnoDe(req);
+      if (demasiados(`vocabulario:${alumno}`)) throw new Fallo(429, 'Demasiados envíos seguidos.');
+      const d = objetoJson(await cuerpo(req, 2_000));
+      const id = String(d.id ?? '');
+      const total = entero(d.total, 0, 40);
+      if (!/^[a-z0-9]{8,40}$/.test(id) || total < 1) throw new Fallo(400, 'Ronda no válida.');
+      const suyas = rondasDe(alumno);
+      if (suyas.some((r) => r.id === id)) return responder(res, 200, { ok: true, repetido: true }, cors);
+      const ahora = Date.now();
+      const cuando = Date.parse(String(d.fecha ?? ''));
+      const fecha = new Date(Number.isFinite(cuando) && cuando <= ahora + 60_000 && cuando > ahora - 366 * 86_400_000 ? cuando : ahora).toISOString();
+      const lista = [...suyas, { id, fecha, juego: idEjercicio(d.juego).slice(0, 20), aciertos: entero(d.aciertos, 0, total), total }].slice(-MAX_RONDAS);
+      mkdirSync(carpetaVocabulario, { recursive: true });
+      const ruta = join(carpetaVocabulario, `${alumno}.json`);
+      writeFileSync(`${ruta}.tmp`, JSON.stringify(lista));
+      renameSync(`${ruta}.tmp`, ruta);
+      rondas.set(alumno, lista);
+      return responder(res, 201, { ok: true }, cors);
+    }
+    if (req.method === 'GET' && url.pathname === '/api/clasificacion') return responder(res, 200, clasificacionPara(alumnoDe(req)), cors);
     if (req.method === 'GET' && url.pathname === '/api/notas') {
       const alumno = alumnoDe(req);
       return responder(res, 200, { [alumno]: leerNotas()[alumno] ?? [] }, cors);

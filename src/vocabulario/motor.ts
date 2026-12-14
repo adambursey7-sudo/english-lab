@@ -258,3 +258,27 @@ export function palabrasDeRonda(juego: TipoJuego, palabras: Ficha[], t: Tarjetas
   meter(resto, cuantas);
   return barajar(ronda, azar);
 }
+
+// ---- Ronda del día ----
+
+export const POR_RONDA_DIA = 10;
+/** Juegos de una sola pregunta: los únicos que se pueden mezclar en la ronda del día. */
+export type JuegoSuelto = Exclude<TipoJuego, 'emparejar' | 'parejas' | 'contrarreloj'>;
+export interface Paso { p: Ficha; juego: JuegoSuelto }
+
+/**
+ * La ronda del día: diez palabras con el reparto de siempre (nuevas y repasos) y un juego para cada una según lo que
+ * sea y lo que sepa de ella. Siempre hay al menos dos para escribir, al final, y mejor de las que ya ha visto.
+ */
+export function rondaDelDia(palabras: Ficha[], t: Tarjetas, hoy = dia(), azar: Azar = Math.random): Paso[] {
+  const elegidas = palabrasDeRonda('tarjetas', palabras, t, hoy, azar).slice(0, POR_RONDA_DIA);
+  const escribir = [...elegidas].sort((a, b) => (t[b.id]?.caja ?? -1) - (t[a.id]?.caja ?? -1)).slice(0, 2);
+  const pasos = elegidas.filter((p) => !escribir.includes(p)).map((p, i): Paso => {
+    if (sirve('preposicion', p)) return { p, juego: 'preposicion' };
+    if (sirve('phrasal', p) && i % 3 !== 2) return { p, juego: 'phrasal' };
+    if (sirve('familias', p) && i % 2 === 0) return { p, juego: 'familias' };
+    if ((t[p.id]?.caja ?? 0) >= 2) return { p, juego: 'dictado' };
+    return { p, juego: i % 2 === 0 ? 'completar' : 'escuchar' };
+  });
+  return [...pasos, ...escribir.map((p): Paso => ({ p, juego: 'dictado' }))];
+}

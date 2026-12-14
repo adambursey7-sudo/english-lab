@@ -12,6 +12,9 @@ import { codigoExamen, leerCodigo } from '../motor/codigos';
 import { cargarNotas, leerNotasGuardadas, mediaNotas, notasDe, sobreDiez, textoNota, type NotasProfe } from '../motor/notas';
 import { Cara } from '../componentes/Cara';
 import { etiquetaExamenes, examenesDe, type Perfil } from '../motor/perfiles';
+import { Clasificacion } from '../vocabulario/Clasificacion';
+import { veVocabulario } from '../vocabulario/motor';
+import { TarjetaVocabulario } from '../vocabulario/Pantalla';
 
 /** Una frase corta por destreza para la tarjeta. */
 const LEMA: Record<Destreza, string> = {
@@ -38,13 +41,15 @@ interface Props {
   onResultados: () => void;
   onCambiarPerfil: () => void;
   onConsejos: () => void;
+  /** Vocabulario: `true` = directo a la ronda del día; `false` = a la lista de juegos. */
+  onVocabulario: (ronda: boolean) => void;
   /** Un ejercicio que se dejó a medias (cerró la app): se ofrece seguir donde estaba o descartarlo. */
   borrador?: { titulo: string; i: number; total: number };
   onContinuar?: () => void;
   onDescartar?: () => void;
 }
 
-export function Inicio({ perfil, onEmpezar, onResultados, onCambiarPerfil, onConsejos, borrador, onContinuar, onDescartar }: Props) {
+export function Inicio({ perfil, onEmpezar, onResultados, onCambiarPerfil, onConsejos, onVocabulario, borrador, onContinuar, onDescartar }: Props) {
   const marca = leerMarca();
   const examenes = examenesDe(perfil);
   const [examen, setExamen] = useState<Examen>(perfil?.examen ?? 'c1');
@@ -206,6 +211,9 @@ export function Inicio({ perfil, onEmpezar, onResultados, onCambiarPerfil, onCon
             ))}
           </div>
         )}
+
+        {perfil && examen === 'pau' && veVocabulario(perfil) && <TarjetaVocabulario perfil={perfil} onRonda={() => onVocabulario(true)} onJuegos={() => onVocabulario(false)} />}
+        {perfil && <Clasificacion key={perfil.id} perfil={perfil} examen={examen} />}
 
         <form className="buscar-codigo" onSubmit={buscarCodigo}>
           <input type="text" inputMode="text" autoCapitalize="characters" autoComplete="off" spellCheck={false} placeholder="Buscar examen por código: C1-003" aria-label="Código del examen" value={codigoTexto} onChange={(e) => { setCodigoTexto(e.target.value); setAvisoCodigo(''); }} />

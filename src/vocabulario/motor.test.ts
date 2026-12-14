@@ -4,7 +4,7 @@ import { PERFILES } from '../motor/perfiles';
 import { leerListas, nombreAudio, VOCABULARIO as V, type Ficha } from './datos';
 import {
   aciertaEscrita, apuntar, barajar, distractores, fraseConHueco, fraseEntera, fraseSinPreposicion, HUECO, JUEGOS, leerTarjetas, normaliza, opcionesFamilia, opcionesPhrasal, opcionesPreposicion,
-  palabrasDeRonda, piezasPhrasal, preposicionesDe, primera, progreso, responder, seConfunden, sirve, sumarDias, veVocabulario, type Tarjetas,
+  palabrasDeRonda, piezasPhrasal, preposicionesDe, primera, progreso, responder, rondaDelDia, seConfunden, sirve, sumarDias, veVocabulario, type Tarjetas,
 } from './motor';
 
 const f = (id: string): Ficha => {
@@ -250,4 +250,27 @@ describe('simulación de un alumno', () => {
     }
   });
   it('barajar no pierde nada', () => expect(barajar([1, 2, 3], semilla(1)).sort()).toEqual([1, 2, 3]));
+});
+
+describe('ronda del día', () => {
+  it('lleva diez palabras distintas, cada una en un juego que le sirve, y acaba escribiendo', () => {
+    for (let k = 0; k < 60; k++) {
+      const pasos = rondaDelDia(V.palabras, {});
+      expect(pasos).toHaveLength(10);
+      expect(new Set(pasos.map((x) => x.p.id)).size).toBe(10);
+      for (const x of pasos) expect(sirve(x.juego, x.p)).toBe(true);
+      expect(pasos.slice(-2).every((x) => x.juego === 'dictado')).toBe(true);
+    }
+  });
+  it('con rondas diarias acaban saliendo las 395', () => {
+    let t: Tarjetas = {};
+    let hoy = '2026-12-14';
+    let dias = 0;
+    while (Object.keys(t).length < V.palabras.length && dias < 100) {
+      for (const { p } of rondaDelDia(V.palabras, t, hoy)) t = { ...t, [p.id]: responder(t[p.id], true, hoy) };
+      hoy = sumarDias(hoy, 1);
+      dias++;
+    }
+    expect(Object.keys(t)).toHaveLength(V.palabras.length);
+  });
 });
