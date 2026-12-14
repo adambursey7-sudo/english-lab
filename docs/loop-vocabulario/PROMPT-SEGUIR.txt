@@ -1,0 +1,32 @@
+Seguimos con los juegos de vocabulario de English Lab. Trabaja en C:\dev\english-lab-t-vocabulario (rama loop/vocabulario).
+
+ANTES DE EMPEZAR
+- Lee docs/loop-vocabulario/estado.txt, src/vocabulario/listas/LEEME.md y la última sección de CLAUDE.md (vocabulario, clasificación y exámenes abiertos a todos).
+- Haz git fetch y comprueba si origin/master va por delante. Si es así, únela a esta rama antes de tocar nada.
+- Ya está publicado: ronda del día de 10 palabras, sala con 10 juegos, 395 palabras con audio y clasificación semanal por examen. No lo rehagas.
+
+QUÉ QUIERO, EN ESTE ORDEN
+1. Seguridad: pasa /security-review sobre las rutas /api/vocabulario y /api/clasificacion de servidor/servidor.mjs y src/vocabulario/envio.ts. Se publicó sin esa revisión. Si el código ya está unido y la revisión no encuentra cambios que mirar, revisa esos archivos directamente. Arregla lo que salga.
+2. Vocabulario nuevo: las unidades 1, 2 y 3 de 2.º de Bachillerato. Busca los PDF en Descargas; si no están, pídemelos y sigue con el punto 3.
+   - Saca las palabras por posición con pymupdf (pdftotext descoloca las traducciones) y compara el total con el PDF, una a una.
+   - Un .txt por unidad en src/vocabulario/listas, con traducciones, definiciones y frases propias, no copiadas.
+   - Apunta las familias de palabras y las que se confunden, y graba los audios con python scripts/audios-vocabulario.py.
+   - Enséñame una muestra de 10 fichas antes de escribir el resto.
+3. Juego nuevo: «La escalada». Cada acierto sube la montaña y cada fallo baja un paso, sin bajar nunca del último campamento. El boceto que ya vi está en docs/loop-vocabulario/bocetos/index.html. Que use las mismas palabras, el mismo repaso y la misma clasificación que los demás juegos.
+4. Después, propónme otros juegos nuevos: mira qué funciona en otras apps y enséñame 3 o 4 opciones en una página de bocetos que se pueda tocar, con ventajas e inconvenientes. No programes ninguno hasta que yo elija. «Cuatro grupos» (juntar 16 palabras de cuatro en cuatro) ya está en la lista, para el final.
+
+REGLAS
+- El repositorio es público: nada de subir los PDF, ni la marca del libro, ni el nombre de la profesora que sale en ellos.
+- No cambies las reglas de la clasificación sin preguntarme: semanal, un punto por acierto, la mejor vez de cada ejercicio y hasta 60 puntos al día de vocabulario.
+- No borres el progreso de los alumnos: no cambies el inglés que identifica una palabra ya publicada ni las claves que se guardan en el móvil.
+- La versión de venta no lleva ni las listas ni los audios.
+- No borres ni muevas la carpeta C:\dev\english-lab-t-vocabulario: de ahí arranca con Windows el servidor de los alumnos (puerto 4180). Para probar, usa otros puertos y datos de mentira. Si cambias el servidor, reinicia el de verdad solo al publicar.
+- No toques C:\dev\english-lab-t-banco-40: ahí se preparan los exámenes nuevos en otra sesión.
+
+AL TERMINAR CADA PUNTO
+- Pasa npm test, node scripts/probar-servidor.mjs si tocas el servidor, y node scripts/flujo-vocabulario.mjs <carpeta de capturas> con PLAYWRIGHT_CORE=C:/dev/e2e-herramientas/node_modules/playwright-core. Añade a ese recorrido lo que sea nuevo.
+- Pasa /code-review low (medium si tocas datos de alumnos).
+- Guarda en commits locales, actualiza estado.txt y ábremelo en el PC para que lo pruebe. No publiques hasta que yo diga que sí.
+- Háblame claro, sin códigos internos, y para al acabar cada punto para que te diga si seguimos.
+
+Empieza por el punto 1 y dime en pocas líneas cómo vas a hacerlo.
