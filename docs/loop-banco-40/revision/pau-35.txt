@@ -1,0 +1,48 @@
+REVISIÓN UNO A UNO · PAU examen 35 (nuevo, hecho con el generador afinado de C:\dev\examenes-lab-afinador)
+Fecha: 13/12/2026, tanda 18. Resuelto sin ver la clave y comparado después.
+
+VEREDICTO: LISTO CON CAMBIOS (el diálogo y cuatro situaciones iban otra vez de cosas perdidas, como el texto; el email
+repetía la mudanza de la PAU 34; la protagonista se llamaba igual que la entrenadora de la PAU 27; la pregunta 6
+hablaba de un «segundo» detector cuando el primero era prestado).
+
+CÓMO SE HIZO
+- Generador afinado: nota 8,9; 3 llamadas; 100 % a ciegas por su máquina; componente de nivel 5 de 10.
+- Tema: un anillo perdido que aparece cincuenta años después.
+
+RESULTADO A CIEGAS
+- 10 de 10 en el examen tal como llegó. Ninguna distinta.
+- La pregunta 6 cambió después de respuesta: si se vuelve a comparar salida\rev-pau-35.json, sale distinta por eso.
+
+LO QUE HE CAMBIADO
+- Nombres: Petra Kessler ya era la entrenadora de judo de la PAU 27; Patel y Ashgrove también estaban gastados. Ahora
+  Marlene Oster, Navin Chandra y Millbeck.
+- Texto, nivel: se quedaba algo corto. Suben unas pocas frases (who had worn it throughout her life, an abandoned
+  field, had been engraved, had given up hope, had probably been made of glass, donate, survived). 356 palabras.
+- Pregunta 6: el detector era prestado, así que el club no podía comprar «a second metal detector». Ahora «its own
+  metal detector», con sus alternativas y la explicación nueva.
+- Explicaciones de las preguntas 5, 7 y 8 retocadas (salón de actos; por qué no vale «lost»; el texto no dice si quien
+  recuerda la historia es hombre o mujer).
+- Diálogo nuevo entero: era un reloj perdido. Ahora, cuidar del perro de un amigo un fin de semana.
+- Situaciones a), b), c) y e) nuevas: eran un móvil encontrado, una cámara olvidada en un tren, un bono perdido y unas
+  llaves perdidas. Ahora, empezar las clases una hora más tarde, una chaqueta manchada de zumo, el bono de transporte
+  de estudiante y la paga que se acaba la primera semana.
+- Situación d): mismo enunciado (la visita al museo); el modelo dice ya qué pasó.
+- Redacción a): mismo enunciado; tres frases del modelo, más naturales. 168 palabras.
+- Redacción b) nueva: la mudanza era la de la PAU 34. Ahora, el primer concierto en directo. Modelo nuevo, 171 palabras.
+
+LO QUE ESTÁ BIEN
+- Una sola respuesta en cada pregunta. Las pruebas del verdadero o falso demuestran la frase entera, y las palabras de
+  la pregunta 3 son únicas en su párrafo (vanished, trace, despite, reward; «prize» e «although» tientan, pero no
+  encajan y la explicación dice por qué).
+- No repite nombres, historias, diálogo, situaciones ni redacciones de las PAU 32, 33 y 34.
+- citas-explicaciones: 0. repaso-banco: nada. 10 de 10 explicaciones en tres partes. npm test 449 de 449;
+  typecheck limpio.
+
+PENDIENTE
+- Resolver otra vez a ciegas lo reescrito: pregunta 6, diálogo, situaciones a), b), c) y e), y redacción b).
+- La redacción a) sigue el tema del texto (devolver lo que se encuentra), como en las PAU 32 y 33; la b) es libre.
+- La PAU no tiene audios: no se ha regrabado nada.
+
+SEGUNDA LECTURA (sesión principal, después de los arreglos): comprensión resuelta a ciegas, 10 de 10. El diálogo
+nuevo conservaba las etiquetas viejas («acaba en ?» en los huecos 2 y 6, cuando son el 1, el 3 y el 4): corregidas.
+Miradas todas las PAU del banco: ninguna más con ese fallo.

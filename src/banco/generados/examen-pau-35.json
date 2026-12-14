@@ -1,0 +1,501 @@
+[
+ {
+  "destreza": "prueba",
+  "parte": 1,
+  "titulo": "A ring comes home",
+  "texto": "A gold ring that vanished fifty years ago has finally returned to its owner. Marlene Oster, 74, lost it in the summer of 1974, while she was digging potatoes on her family's land near the village of Millbeck. She was only 24 at the time, and the ring had been a present from her grandmother, who had worn it throughout her life.\n\nThe discovery was made last March, when Alonso Fuentes, a 16-year-old student, joined a school project to clear an abandoned field behind the church. The land had once belonged to Mrs Oster's family. Using a metal detector borrowed from a local club, he picked up a strong signal under a thick layer of mud. \"I thought it was just a bottle top,\" he said. \"When I saw the gold, I could hardly breathe.\"\n\nTwo letters and a date had been engraved inside the ring, which helped the school to trace its owner. A neighbour remembered the story and provided Mrs Oster's address in a town 80 kilometres away. \"I had given up hope long ago,\" she explained. \"I looked for it for three weeks, and then my mother told me to forget it.\"\n\nAlthough the blue stone was missing, the ring was in surprisingly good condition. Navin Chandra, a jeweller who cleaned it free of charge, said that gold does not rust, whereas silver turns black in the ground. \"Dry, deep soil can protect metal,\" he said. \"Despite fifty winters, the ring needed only a bath and some polish.\" He added that the stone had probably been made of glass and had cracked in the cold.\n\nThe ring was returned on Friday in the school hall, in front of about 120 people. Mrs Oster offered Alonso a reward, but he refused at first. \"The best prize was seeing her face,\" he said. In the end, he agreed to donate the money to the school history club, which now plans to buy its own metal detector.\n\nMrs Oster now wears the ring every day. \"It has survived half a century without me,\" she said with a smile. \"I am not going to lose it again.\"",
+  "items": [
+   {
+    "n": 1,
+    "tipo": "verdaderoFalso",
+    "afirmacion": "a) The ring was lost while its owner was doing farm work.",
+    "correcta": true,
+    "pruebas": [
+     "while she was digging potatoes on her family's land",
+     "Marlene Oster, 74, lost it in the summer of 1974, while she was digging potatoes on her family's land near the village of Millbeck."
+    ],
+    "explica": {
+     "error": {
+      "en": "Some students say false because the text never says 'farm work'. The idea is there in different words.",
+      "es": "Algunos marcan falso porque el texto no dice «farm work». La idea está, pero con otras palabras."
+     },
+     "regla": {
+      "en": "True/false statements paraphrase the text, so look for the same idea in other words.",
+      "es": "Las afirmaciones de verdadero/falso parafrasean el texto: busca la misma idea con otras palabras."
+     },
+     "correcto": {
+      "en": "True: the ring was lost 'while she was digging potatoes on her family's land', which is farm work.",
+      "es": "Verdadero: el anillo se perdió «while she was digging potatoes on her family's land», es decir, haciendo trabajo del campo."
+     }
+    },
+    "pregunta": "1. Say whether the following sentences are TRUE or FALSE according to the text. COPY the evidence from the text. No marks will be given without the evidence. (1.5 points)",
+    "explicacion": "True/false statements paraphrase the text, so look for the same idea in other words. True: the ring was lost 'while she was digging potatoes on her family's land', which is farm work."
+   },
+   {
+    "n": 2,
+    "tipo": "verdaderoFalso",
+    "afirmacion": "b) Alonso found the ring without using any equipment.",
+    "correcta": false,
+    "pruebas": [
+     "Using a metal detector borrowed from a local club",
+     "Using a metal detector borrowed from a local club, he picked up a strong signal under a thick layer of mud."
+    ],
+    "explica": {
+     "error": {
+      "en": "Students may think he found it by chance while cleaning, so he needed nothing. But he had a tool.",
+      "es": "Se puede pensar que lo encontró por casualidad limpiando y sin nada más. Pero tenía una herramienta."
+     },
+     "regla": {
+      "en": "Check the sentence that explains how something was done: a tool in the text can make a statement false.",
+      "es": "Fíjate en la frase que explica cómo se hizo algo: una herramienta mencionada en el texto puede hacer falsa la afirmación."
+     },
+     "correcto": {
+      "en": "False: 'Using a metal detector borrowed from a local club' he found the signal.",
+      "es": "Falso: «Using a metal detector borrowed from a local club» detectó la señal."
+     }
+    },
+    "explicacion": "Check the sentence that explains how something was done: a tool in the text can make a statement false. False: 'Using a metal detector borrowed from a local club' he found the signal."
+   },
+   {
+    "n": 3,
+    "tipo": "verdaderoFalso",
+    "afirmacion": "c) The jeweller did not charge anything for cleaning the ring.",
+    "correcta": true,
+    "pruebas": [
+     "a jeweller who cleaned it free of charge",
+     "Navin Chandra, a jeweller who cleaned it free of charge, said that gold does not rust, whereas silver turns black in the ground."
+    ],
+    "explica": {
+     "error": {
+      "en": "Students may say false because a jeweller is a professional, and professionals usually charge. The text says otherwise.",
+      "es": "Se puede marcar falso porque un joyero es un profesional y suele cobrar. El texto dice lo contrario."
+     },
+     "regla": {
+      "en": "'Free of charge' means you do not pay anything.",
+      "es": "«Free of charge» significa que no se paga nada."
+     },
+     "correcto": {
+      "en": "True: Navin Chandra is 'a jeweller who cleaned it free of charge'.",
+      "es": "Verdadero: Navin Chandra es «a jeweller who cleaned it free of charge»."
+     }
+    },
+    "explicacion": "'Free of charge' means you do not pay anything. True: Navin Chandra is 'a jeweller who cleaned it free of charge'."
+   },
+   {
+    "n": 4,
+    "tipo": "palabra",
+    "pregunta": "2. ANSWER the questions below. COPY no more than 10 words and/or a number from the text to answer each question. (1.5 points)\na) Who gave Marlene Oster the ring?",
+    "correctas": [
+     "her grandmother",
+     "from her grandmother",
+     "a present from her grandmother",
+     "the ring had been a present from her grandmother",
+     "present from her grandmother",
+     "ring had been a present from her grandmother"
+    ],
+    "maxPalabras": 10,
+    "explica": {
+     "error": {
+      "en": "Students may write 'my mother', but her mother only appears when Mrs Oster talks about forgetting the ring.",
+      "es": "Se puede escribir «her mother», pero la madre solo aparece cuando la señora Oster habla de olvidar el anillo."
+     },
+     "regla": {
+      "en": "A 'who' question needs a person. Look for words like 'present from'.",
+      "es": "Una pregunta con «who» necesita una persona. Busca expresiones como «present from»."
+     },
+     "correcto": {
+      "en": "The ring 'had been a present from her grandmother'.",
+      "es": "El anillo «had been a present from her grandmother»."
+     }
+    },
+    "explicacion": "A 'who' question needs a person. Look for words like 'present from'. The ring 'had been a present from her grandmother'."
+   },
+   {
+    "n": 5,
+    "tipo": "palabra",
+    "pregunta": "b) How many people were in the school hall when the ring was returned?",
+    "correctas": [
+     "120",
+     "about 120",
+     "about 120 people",
+     "in front of about 120 people",
+     "in front of about 120",
+     "120 people",
+     "front of about 120 people",
+     "front of about 120"
+    ],
+    "maxPalabras": 10,
+    "explica": {
+     "error": {
+      "en": "Students may copy '80 kilometres' or '16-year-old', because other numbers appear in the text. They answer different questions.",
+      "es": "Se puede copiar «80 kilometres» o «16-year-old», porque hay otros números en el texto. Responden a otras preguntas."
+     },
+     "regla": {
+      "en": "For a 'how many' question, find the number that goes with the people and the place in the question.",
+      "es": "En una pregunta «how many», busca el número que va con las personas y el lugar de la pregunta."
+     },
+     "correcto": {
+      "en": "The ring was returned 'in front of about 120 people' in the school hall.",
+      "es": "El anillo se devolvió «in front of about 120 people» en el salón de actos del colegio."
+     }
+    },
+    "explicacion": "For a 'how many' question, find the number that goes with the people and the place in the question. The ring was returned 'in front of about 120 people' in the school hall."
+   },
+   {
+    "n": 6,
+    "tipo": "palabra",
+    "pregunta": "c) What does the school history club want to buy?",
+    "correctas": [
+     "its own metal detector",
+     "own metal detector",
+     "a metal detector",
+     "metal detector",
+     "to buy its own metal detector",
+     "buy its own metal detector",
+     "plans to buy its own metal detector",
+     "now plans to buy its own metal detector"
+    ],
+    "maxPalabras": 10,
+    "explica": {
+     "error": {
+      "en": "Students may write 'a reward', because it appears just before. But that is the money the club will spend, not the thing it wants to buy.",
+      "es": "Se puede escribir «a reward», porque aparece justo antes. Pero ese es el dinero que gastará el club, no lo que quiere comprar."
+     },
+     "regla": {
+      "en": "The question says 'want to buy' and the text says 'plans to buy'. The answer is the object that comes after 'buy'.",
+      "es": "La pregunta dice «want to buy» y el texto, «plans to buy». La respuesta es el objeto que viene después de «buy»."
+     },
+     "correcto": {
+      "en": "The club 'now plans to buy its own metal detector', because the one Alonso used was borrowed.",
+      "es": "El club «now plans to buy its own metal detector», porque el que usó Alonso era prestado."
+     }
+    },
+    "explicacion": "The question says 'want to buy' and the text says 'plans to buy'. The answer is the object that comes after 'buy'. The club 'now plans to buy its own metal detector', because the one Alonso used was borrowed."
+   },
+   {
+    "n": 7,
+    "tipo": "palabra",
+    "pregunta": "3. FIND a word or expression in the text that means… (1 point)\nd) disappeared completely (paragraph 1)",
+    "correctas": [
+     "vanished"
+    ],
+    "explica": {
+     "error": {
+      "en": "Students may write 'lost', but in the text Mrs Oster 'lost it': a person loses something. The definition is about the thing that disappears.",
+      "es": "Se puede escribir «lost», pero en el texto la señora Oster «lost it»: una persona pierde algo. La definición habla de la cosa que desaparece."
+     },
+     "regla": {
+      "en": "Look for a verb in the same form as the definition. 'Disappeared' is a past verb with no object, so the answer must be one too.",
+      "es": "Busca un verbo en la misma forma que la definición. «Disappeared» es un pasado sin complemento, así que la respuesta también."
+     },
+     "correcto": {
+      "en": "'A gold ring that vanished fifty years ago': 'vanished' means disappeared.",
+      "es": "«A gold ring that vanished fifty years ago»: «vanished» significa desapareció."
+     }
+    },
+    "explicacion": "Look for a verb in the same form as the definition. 'Disappeared' is a past verb with no object, so the answer must be one too. 'A gold ring that vanished fifty years ago': 'vanished' means disappeared."
+   },
+   {
+    "n": 8,
+    "tipo": "palabra",
+    "pregunta": "e) to find someone or something by following clues (paragraph 3)",
+    "correctas": [
+     "trace"
+    ],
+    "explica": {
+     "error": {
+      "en": "Students may write 'remembered', but that is what the neighbour did, not what the school did with the clues.",
+      "es": "Se puede escribir «remembered», pero eso es lo que hizo alguien del pueblo, no lo que hizo el colegio con las pistas."
+     },
+     "regla": {
+      "en": "The letters and the date are clues; the verb after 'helped the school to' tells what they did with them.",
+      "es": "Las letras y la fecha son pistas; el verbo después de «helped the school to» dice qué hicieron con ellas."
+     },
+     "correcto": {
+      "en": "The letters and date 'helped the school to trace its owner': 'trace' means find by clues.",
+      "es": "Las letras y la fecha «helped the school to trace its owner»: «trace» es localizar siguiendo pistas."
+     }
+    },
+    "explicacion": "The letters and the date are clues; the verb after 'helped the school to' tells what they did with them. The letters and date 'helped the school to trace its owner': 'trace' means find by clues."
+   },
+   {
+    "n": 9,
+    "tipo": "palabra",
+    "pregunta": "f) in spite of (paragraph 4)",
+    "correctas": [
+     "Despite"
+    ],
+    "explica": {
+     "error": {
+      "en": "Students may write 'Although', which has a similar meaning but is followed by a full clause, not by 'fifty winters'.",
+      "es": "Se puede escribir «Although», que significa algo parecido pero va seguido de una oración completa, no de «fifty winters»."
+     },
+     "regla": {
+      "en": "'Despite' is followed by a noun; 'although' is followed by a subject and a verb.",
+      "es": "«Despite» va seguido de un nombre; «although» va seguido de sujeto y verbo."
+     },
+     "correcto": {
+      "en": "'Despite fifty winters, the ring needed only a bath': 'despite' means in spite of.",
+      "es": "«Despite fifty winters, the ring needed only a bath»: «despite» significa a pesar de."
+     }
+    },
+    "explicacion": "'Despite' is followed by a noun; 'although' is followed by a subject and a verb. 'Despite fifty winters, the ring needed only a bath': 'despite' means in spite of."
+   },
+   {
+    "n": 10,
+    "tipo": "palabra",
+    "pregunta": "g) money or a gift given to thank someone (paragraph 5)",
+    "correctas": [
+     "reward"
+    ],
+    "explica": {
+     "error": {
+      "en": "Students may write 'prize', which is also in the paragraph, but Alonso says that seeing her face was the best 'prize', not money.",
+      "es": "Se puede escribir «prize», que también está en el párrafo, pero Alonso dice que ver su cara fue el mejor «prize», no dinero."
+     },
+     "regla": {
+      "en": "Choose the word that fits the whole definition: money or a gift offered to thank someone.",
+      "es": "Elige la palabra que encaja con toda la definición: dinero o regalo para dar las gracias."
+     },
+     "correcto": {
+      "en": "'Mrs Oster offered Alonso a reward': a reward is money given to thank someone.",
+      "es": "«Mrs Oster offered Alonso a reward»: «reward» es dinero que se da para agradecer algo."
+     }
+    },
+    "explicacion": "Choose the word that fits the whole definition: money or a gift offered to thank someone. 'Mrs Oster offered Alonso a reward': a reward is money given to thank someone."
+   }
+  ],
+  "examen": "pau",
+  "nombreParte": "Comprensión del texto",
+  "minutos": 25,
+  "examenNumero": 35,
+  "id": "g-pau-prueba-1-x35",
+  "instrucciones": "Read the text and answer questions 1, 2 and 3. In question 1, copy the exact words from the text as evidence; in question 2, copy no more than 10 words; in question 3, find the word in the text that matches each definition."
+ },
+ {
+  "destreza": "prueba",
+  "parte": 4,
+  "titulo": "Looking after a friend's dog",
+  "texto": "Your friend: Hi! Are you busy next weekend? I need to ask you a favour.\nYou: Not really. {{1}}?\nYour friend: We are going to my cousin's graduation in Dublin, and we can't take our dog with us. Could you look after him?\nYou: {{2}}\nYour friend: Thank you so much! I knew I could count on you.\nYou: And {{3}}?\nYour friend: Twice a day: once before breakfast and once in the evening.\nYou: That's easy. {{4}}?\nYour friend: No, not at all. He's a very calm dog, and he gets on well with everybody.\nYou: Good, because {{5}}\nYour friend: I see. Then I'm sure he will be the perfect guest. By the way, would you like me to bring you something from Dublin?\nYou: {{6}}\nYour friend: No problem. I'll come to your house with the dog on Friday at six. Thanks again!",
+  "items": [
+   {
+    "n": 1,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 1 (acaba en «?»: tiene que ser una pregunta)",
+    "minPalabras": 2,
+    "maxPalabras": 25,
+    "modelo": "What can I do for you  /  What do you need me to do",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en el diálogo, entre 2 y 25 palabras."
+    ]
+   },
+   {
+    "n": 2,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 2",
+    "minPalabras": 2,
+    "maxPalabras": 25,
+    "modelo": "Of course I can! I love dogs and I have no plans for the weekend.  /  Yes, I'd be happy to. He can sleep in my room.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en el diálogo, entre 2 y 25 palabras."
+    ]
+   },
+   {
+    "n": 3,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 3 (acaba en «?»: tiene que ser una pregunta)",
+    "minPalabras": 2,
+    "maxPalabras": 25,
+    "modelo": "how often do I have to feed him  /  how many times a day does he need to go for a walk",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en el diálogo, entre 2 y 25 palabras."
+    ]
+   },
+   {
+    "n": 4,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 4 (acaba en «?»: tiene que ser una pregunta)",
+    "minPalabras": 2,
+    "maxPalabras": 25,
+    "modelo": "Does he bark a lot when he is in a new place  /  Is he afraid of people he doesn't know",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en el diálogo, entre 2 y 25 palabras."
+    ]
+   },
+   {
+    "n": 5,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 5",
+    "minPalabras": 2,
+    "maxPalabras": 25,
+    "modelo": "we live in a small flat and our neighbours complain if there is any noise.  /  my little sister is a bit scared of dogs.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en el diálogo, entre 2 y 25 palabras."
+    ]
+   },
+   {
+    "n": 6,
+    "tipo": "redaccion",
+    "tipoTexto": "dialogue",
+    "enunciado": "Hueco 6",
+    "minPalabras": 2,
+    "maxPalabras": 25,
+    "modelo": "Yes, please. I'd love some Irish chocolate.  /  That's very kind, but just send me some photos of the city.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en el diálogo, entre 2 y 25 palabras."
+    ]
+   }
+  ],
+  "examen": "pau",
+  "nombreParte": "Complete a conversation",
+  "minutos": 10,
+  "examenNumero": 35,
+  "id": "g-pau-prueba-4-x35",
+  "instrucciones": "4. READ this conversation and COMPLETE your part. Write the numbers (1-6) and complete each sentence on your exam paper. (1.5 points) If a gap ends with a question mark, you must write a question."
+ },
+ {
+  "destreza": "prueba",
+  "parte": 5,
+  "instrucciones": "5. Choose ONLY 3 of the following situations and WRITE what you would say in each one to show that you understand the context of the situation. Write between 10 and 25 words. (1.5 points) Only the first three you answer will be marked.",
+  "elegir": 3,
+  "items": [
+   {
+    "n": 1,
+    "tipo": "redaccion",
+    "tipoTexto": "situation",
+    "enunciado": "a) Your school is thinking of starting lessons one hour later every day. Give your opinion.",
+    "minPalabras": 10,
+    "maxPalabras": 25,
+    "modelo": "I think it's a great idea, because most of us don't sleep enough and we can't concentrate early in the morning.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   },
+   {
+    "n": 2,
+    "tipo": "redaccion",
+    "tipoTexto": "situation",
+    "enunciado": "b) You spilled orange juice on a jacket that your cousin had lent you. Apologise.",
+    "minPalabras": 10,
+    "maxPalabras": 25,
+    "modelo": "I'm really sorry, but I spilled some juice on your jacket. I'll take it to the cleaner's tomorrow and pay for it myself.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   },
+   {
+    "n": 3,
+    "tipo": "redaccion",
+    "tipoTexto": "situation",
+    "enunciado": "c) You are at the bus station and you want to get a student travel card. Ask for information.",
+    "minPalabras": 10,
+    "maxPalabras": 25,
+    "modelo": "Excuse me, could you tell me how much a student travel card costs and what documents I need to get one?",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   },
+   {
+    "n": 4,
+    "tipo": "redaccion",
+    "tipoTexto": "situation",
+    "enunciado": "d) You paid for a museum tour, but the guide arrived forty minutes late. Complain to the organisers.",
+    "minPalabras": 10,
+    "maxPalabras": 25,
+    "modelo": "I'm not happy with the tour. We had to wait forty minutes for the guide, so I would like some of my money back.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   },
+   {
+    "n": 5,
+    "tipo": "redaccion",
+    "tipoTexto": "situation",
+    "enunciado": "e) Your younger brother always spends all his pocket money in the first week of the month. Advise him.",
+    "minPalabras": 10,
+    "maxPalabras": 25,
+    "modelo": "If I were you, I would divide the money into four parts and spend only one of them each week.",
+    "criterios": [
+     "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
+     "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
+     "Ni muy corto ni muy largo: en las situaciones, entre 10 y 25 palabras."
+    ]
+   }
+  ],
+  "examen": "pau",
+  "nombreParte": "Comment on a situation",
+  "minutos": 10,
+  "examenNumero": 35,
+  "id": "g-pau-prueba-5-x35"
+ },
+ {
+  "destreza": "prueba",
+  "parte": 6,
+  "instrucciones": "6. Choose ONE of the following topics and WRITE a composition of about 140-180 words. If you choose the email, DO NOT SIGN it. (3 points)",
+  "elegir": 1,
+  "items": [
+   {
+    "n": 1,
+    "tipo": "redaccion",
+    "tipoTexto": "composition",
+    "enunciado": "a) Some people think that whoever finds a lost object must always try to give it back to its owner. Do you agree? Write a composition giving your opinion and your reasons.",
+    "minPalabras": 140,
+    "maxPalabras": 180,
+    "modelo": "Most of us have found something in the street that belonged to somebody else. In my opinion, we should always try to give it back, although it is not always easy.\n\nFirst of all, it is a matter of honesty. If I lost something important, I would hope that a stranger would help me, so I should do the same. Moreover, some objects are worth much more to their owners than to anyone else. A diary or a family photo has no price, but losing it can be very sad.\n\nOn the other hand, searching for an owner takes time, and sometimes there is no name or address to follow. In these cases, the best solution is to leave the object at a police station or a lost property office, where the owner may look for it later.\n\nTo sum up, I believe that it is worth making a small effort to help another person. After all, any of us could be the next one to lose something.",
+    "criterios": [
+     "Presentación: párrafos claros, puntuación correcta.",
+     "Organización: estructura del tipo de texto (email; for & against; opinion essay), registro adecuado, ideas enlazadas con conectores.",
+     "Contenido: me ciño al tema, ideas suficientes y variadas, sin repeticiones.",
+     "Corrección gramatical: frases bien construidas, variedad de estructuras, sin traducir del español.",
+     "Vocabulario: rico y no copiado del texto; menos de 4 faltas de ortografía (más de 3 restan)."
+    ]
+   },
+   {
+    "n": 2,
+    "tipo": "redaccion",
+    "tipoTexto": "email",
+    "enunciado": "b) Last weekend you went to a live concert for the first time. Write an email to a friend: describe the experience, say what you did not like about it and ask about your friend's taste in music.",
+    "minPalabras": 140,
+    "maxPalabras": 180,
+    "modelo": "Hi!\n\nHow are you? I hope your exams went well. I'm writing because last Saturday I finally went to my first live concert, and I can't stop thinking about it!\n\nMy aunt had bought two tickets for a rock band that we both love. The concert was in the football stadium, and there were thousands of people singing at the same time. When the lights went out and the first song started, I got goose bumps. They played for more than two hours, and they sounded even better than on their albums.\n\nHowever, not everything was perfect. We had to queue for an hour and a half to get in, and a sandwich cost nine euros! Besides, the man in front of me was so tall that I could hardly see the stage.\n\nWhat about you? What kind of music are you listening to at the moment? Have you ever seen your favourite singer live, or do you prefer listening at home?\n\nWrite back soon and tell me everything.\n\nBest wishes,",
+    "criterios": [
+     "Presentación: párrafos claros, puntuación correcta.",
+     "Organización: estructura del tipo de texto (email; for & against; opinion essay), registro adecuado, ideas enlazadas con conectores.",
+     "Contenido: me ciño al tema, ideas suficientes y variadas, sin repeticiones.",
+     "Corrección gramatical: frases bien construidas, variedad de estructuras, sin traducir del español.",
+     "Vocabulario: rico y no copiado del texto; menos de 4 faltas de ortografía (más de 3 restan)."
+    ]
+   }
+  ],
+  "examen": "pau",
+  "nombreParte": "Composition",
+  "minutos": 30,
+  "examenNumero": 35,
+  "id": "g-pau-prueba-6-x35"
+ }
+]

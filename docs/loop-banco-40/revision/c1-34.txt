@@ -1,0 +1,79 @@
+REVISIÓN UNO A UNO · C1 examen 34 (nuevo, hecho con el generador que da un tema propio a cada parte)
+Fecha: 14/12/2026. Resuelto entero sin ver la clave y comparado después.
+
+VEREDICTO: LISTO CON CAMBIOS (cuatro transformaciones demasiado fáciles o repetidas, un informe del Writing que era el
+mismo que el del C1 31, un hueco de la lectura 7 que admitía el párrafo que sobra y unas fotos de artesanía que
+repetían tema). Sin regrabar.
+
+CÓMO SE HIZO
+- Generador: nota 7,9 sobre 10 al salir (en la lectura 3, pregunta 6, una explicación tenía el español igual que el
+  inglés); arreglada a mano y admitida con 9,9. 10 llamadas a Claude, 100 % a ciegas por su máquina.
+- Temas, uno por parte: la economía de los recuerdos deportivos, cómo cambian las epidemias las costumbres, tradiciones
+  reinventadas para turistas, cómo cambiaron los supermercados lo que comemos, el mito del trabajo soñado, las guías de
+  viaje y el turista moderno, la fascinación por las ruinas, los diarios que nadie relee, las etiquetas de generación,
+  aprender de memoria en tiempos de buscadores, los perfiles de las personas que han muerto.
+
+RESULTADO A CIEGAS
+- 86 de 86 (Reading y Use of English 52 de 52, Listening 34 de 34), sobre el examen tal como llegó. Ninguna distinta.
+- Ojo: salida\rev-c1-34.json tiene las respuestas con la numeración de llegada; después se han cambiado cuatro
+  transformaciones y el orden de la lectura 8, así que ya no sirve para comparar esas dos partes.
+
+LO QUE HE CAMBIADO
+- Lectura 4, preguntas 1, 2, 5 y 6: NUEVAS ENTERAS. La 1 (WISHES) repetía la estructura de los C1 31 y 32; la 2 (LETS),
+  la 5 (ENOUGH, con una Paloma que ya salía en el C1 32) y la 6 (SINCE) eran de nivel B1-B2. Ahora: INTENTION (has no
+  intention of moving), CHOICE (had no choice but to), CROSSED (crossed Frida's mind) y LIKELIHOOD (little likelihood of
+  the bridge). De las cuatro, solo INTENTION había salido antes, y con otra frase (en
+  los C1 1 a 3, hechos a mano).
+- Lectura 4, pregunta 4: añadida «time Kerrin's crew had ever seen».
+- Lectura 7, hueco 2: el párrafo que sobra (D, los viajeros que no quieren guía) también podía ir ahí, porque después
+  solo decía «Not everyone was pleased». Ahora sigue «…to see a book hold such power over a place», que solo encaja con
+  F. Explicación del hueco reescrita. El editor «Silas Hartnell» es ahora «Josiah Wetherby» (apellido ya usado en el C1 29).
+- Lectura 8: las mismas diez preguntas en otro orden, porque las respuestas iban casi en el orden de los textos (A, B,
+  C, E, F…). La de Henrik Salminen, además, más clara (decía que ver caer los muros calma, y el texto no dice eso).
+- Lectura 2: aceptadas «such» en la 2 («laid out such that…»; la explicación decía que era incorrecto) y «before» en la 6.
+- Lectura 1: título nuevo («The Shirt Off a Hero's Back»); los C1 31 y 33 ya tenían títulos con «The price of…».
+- Writing 2, tarea 3 (informe): NUEVA ENTERA, con su modelo (249 palabras) y sus criterios. Era la misma que la del C1 31
+  (dejar de cortar la hierba de un parque). Ahora, un trimestre sin timbres en el instituto.
+- Writing 1, modelo: decía que los ayuntamientos prestan herramientas «instead of selling them», que no tiene sentido.
+- Speaking 2, segunda tanda de fotos: NUEVA. Eran manualidades con un torno de alfarero, y ya hay una ceramista en la
+  lectura 6 y una restauradora de vidrieras en el Listening 1. Ahora, personas que actúan o hablan ante otros.
+- Speaking 3: la decisión final era «cuál ayudaría más a la familia» y una de las ideas es que las empresas ganen dinero
+  con el duelo; ahora se decide cuál necesita normas más claras. Speaking 4, pregunta 1: preguntaba por los muertos de
+  la propia familia; ahora, cómo se recuerda a los muertos en su país.
+- Nombres que no se oyen en el audio y ya salían en exámenes cercanos: Jolanta (C1 33), Julian (C1 32), Fenella y Nikolai
+  (B2 21) son ahora Leonora, Crispin, Cordelia y Quentin.
+- Listening 2, 3 y 4: tenían de título el tipo de ejercicio («Monologue»…); ahora «The pages nobody reads», «Born in
+  the same year» y «Off by heart».
+- Explicaciones: comillas españolas en el español de las lecturas 7 y 8 y del Listening 3; corregidas la del Listening 3,
+  pregunta 3, opción D (decía que no se comparan las dos épocas, y sí se comparan), la del Listening 3, pregunta 6 (una
+  cita mal encajada), la regla de la lectura 3, pregunta 7, y un «his or her» en la lectura 1.
+
+LO QUE ESTÁ BIEN
+- Las lecturas 3 (tradiciones para turistas) y 7 (guías de viaje) no se pisan: una va de un pueblo que vende su fiesta y
+  la otra, de cómo un libro decide qué se visita. Ni ejemplos ni vocabulario clave en común.
+- Frente al B2 21: los dos cuentan que el pan se pone al fondo para que el cliente pase por delante de todo. Aquí es un
+  ejemplo de un párrafo; el resto (la abuela, los productos, la variedad) es distinto, y son niveles distintos.
+- Frente a los C1 32 y 33: ninguna historia ni lista de opciones repetida. Se parecen de lejos la lectura 1 y la lectura
+  2 del C1 33 (subastas: allí, cómo se vende; aquí, recuerdos deportivos), el correo sobre los muebles del abuelo y la
+  casa heredada del C1 33, y el club de astronomía y el Speaking del C1 32. Situaciones y preguntas distintas.
+- Letras repartidas: lectura 1, C D B A D A B C; 5, C A B D A D; 6, A B D C; 7, C F A G B E; 8, D A F B C E A D B C;
+  Listening 1, B C A B A C; 3, D B C A A B; 4, F D C B E y E G B C F.
+- Listening: las opciones buenas no copian el audio. En el 4, tres opciones que sobran de cada lista se nombran y se
+  descartan (canciones, fechas, contraseñas; afición, enseñar a buscar, que recordar ya no haga falta).
+- Un solo examinador (Ms Whitaker); fotos de la parte 2 (moverse por la ciudad, hablar ante otros) distintas de la
+  parte 3. Modelos del Writing entre 232 y 256 palabras.
+- Audios: los cuatro duran unos 3 minutos (3:29, 2:53, 3:09, 3:06, calculado por el tamaño del archivo).
+- citas-explicaciones: 0. repaso-banco: nada. 86 de 86 explicaciones en tres partes. npm test (451 de 451) y typecheck
+  en verde. ['c1', 34] añadido a EXIGIDOS.
+
+PENDIENTE
+- Nada que oír por cambios (no se ha regrabado ningún audio).
+- La sesión principal tiene que volver a resolver a ciegas lo nuevo: lectura 4 (1, 2, 5 y 6), lectura 7 (hueco 2) y
+  lectura 8 (orden nuevo).
+- Decisión de Adam, no urgente: el Speaking 3 y 4 hablan de la muerte (los perfiles de quien ha fallecido). Está tratado
+  con cuidado, pero los exámenes oficiales suelen evitar el tema; si no le convence, se cambian las dos partes.
+- Para el generador: volvió a salir WISHES en las transformaciones y un enunciado de Writing calcado de otro examen;
+  conviene pasarle también los enunciados del Writing 2 de los exámenes anteriores.
+
+SEGUNDA LECTURA (sesión principal, después de los arreglos): lecturas 2, 4, 7 y 8 resueltas a ciegas sin ver la
+clave: 30 de 30. Corregida la primera frase de la lectura 7 (parecía que la ciudad se llamaba Josiah Wetherby).
