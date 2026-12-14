@@ -21,6 +21,12 @@ export default defineConfig(({ mode }) => ({
         maximumFileSizeToCacheInBytes: 20 * 1024 * 1024,
         runtimeCaching: [
           {
+            // Kate y Luke en 3D: no se bajan al instalar, solo la primera vez que salen.
+            urlPattern: ({ url }) => url.pathname.endsWith('.glb'),
+            handler: 'StaleWhileRevalidate',
+            options: { cacheName: 'avatares', cacheableResponse: { statuses: [200] } },
+          },
+          {
             urlPattern: ({ url }) => url.pathname.endsWith('.mp4'),
             handler: 'CacheFirst',
             options: { cacheName: 'intro', rangeRequests: true, cacheableResponse: { statuses: [200] } },

@@ -5,7 +5,7 @@ import { etiquetaParte } from '../banco/tipos';
 import { MODO_CLASE } from '../marca';
 import { consejosAyudante, fallosExplicados, pistaDe, queHayQueHacer } from '../motor/ayudante';
 import { hayDiccionario } from '../motor/diccionario';
-import { AvatarAyudante } from './AvatarAyudante';
+import { AvatarAyudante, EscenarioAyudante } from './AvatarAyudante';
 import { PanelDiccionario, usePalabraMarcada } from './Diccionario';
 
 type Props =
@@ -74,11 +74,12 @@ export function Ayudante(props: Props) {
         <div className="diccionario-velo" onClick={cerrar}>
           <div className="diccionario-panel ayudante-panel" role="dialog" aria-label={NOMBRE} onClick={(e) => e.stopPropagation()}>
             <div className="diccionario-cabeza">
-              <AvatarAyudante lado={44} />
+              {(vista !== 'menu' || !MODO_CLASE) && <AvatarAyudante lado={44} />}
               <h2>{NOMBRE}</h2>
               {vista !== 'menu' && <button type="button" className="btn chico sec" onClick={() => setVista('menu')}>Volver</button>}
               <button type="button" className="btn chico sec" onClick={cerrar}>Cerrar</button>
             </div>
+            {vista === 'menu' && <EscenarioAyudante />}
             {vista === 'menu' && <Menu {...props} conDiccionario={conDiccionario} ir={setVista} />}
             {vista === 'hacer' && props.fase === 'antes' && (
               <Bocadillo titulo="Qué hay que hacer">

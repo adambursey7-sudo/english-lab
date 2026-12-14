@@ -818,7 +818,11 @@ details[open] > :not(summary) { animation: aparecer 0.2s ease-out; }
 .ayudante:not(.sobre-pie) { flex: none; height: calc(76px + env(safe-area-inset-bottom, 0px)); }
 .ayudante-avatar { flex: none; display: grid; place-items: center; overflow: hidden; border-radius: 50%; background: var(--paper2); border: 2px solid var(--ink); box-shadow: 0 3px 10px rgba(0,0,0,.3); }
 .ayudante-boton:active .ayudante-avatar { transform: scale(0.94); }
-/* Provisional: la cara de Kate recortada del logo redondo, hasta que estén los personajes animados. */
+/* Kate y Luke en 3D. Mientras se bajan (o si el móvil no puede), la cara de Kate recortada del logo redondo. */
+.ayudante-avatar > * { grid-area: 1 / 1; }
+.ayudante-3d { width: 100%; height: 100%; overflow: hidden; pointer-events: none; }
+.ayudante-escenario { flex: none; display: block; width: 100%; height: clamp(170px, 34vh, 280px); padding: 0; border: 1px solid var(--line); border-radius: var(--radio); background: var(--paper2); cursor: pointer; overflow: hidden; -webkit-tap-highlight-color: transparent; }
+.ayudante-escenario[hidden] { display: block; visibility: hidden; height: 1px; border: 0; margin: 0; }
 .ayudante-avatar img { width: 100%; height: 100%; object-fit: cover; transform: scale(2.8); transform-origin: 27% 39%; }
 .ayudante-signo { font-family: var(--display); font-weight: 700; font-size: 1.6em; }
 .ayudante-globo { max-width: min(62vw, 260px); padding: 9px 13px; border-radius: 16px 16px 4px 16px; background: var(--marker); color: var(--marker-ink); border: 1.5px solid var(--marker-ink); font-weight: 600; font-size: 14px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; box-shadow: 0 3px 10px rgba(0,0,0,.25); animation: ayudante-asoma 0.18s ease-out; }
