@@ -3,8 +3,8 @@ import { beforeEach, describe, expect, it, vi } from 'vitest';
 import { PERFILES } from '../motor/perfiles';
 import { leerListas, nombreAudio, VOCABULARIO as V, type Ficha } from './datos';
 import {
-  aciertaEscrita, apuntar, barajar, distractores, fraseConHueco, fraseEntera, fraseSinPreposicion, HUECO, JUEGOS, leerTarjetas, normaliza, opcionesFamilia, opcionesPhrasal, opcionesPreposicion,
-  palabrasDeRonda, piezasPhrasal, preposicionesDe, primera, progreso, responder, rondaDelDia, seConfunden, sirve, sumarDias, veVocabulario, type Tarjetas,
+  aciertaEscrita, apuntar, barajar, CAMPAMENTOS, CIMA, distractores, empezarEscalada, fraseConHueco, fraseEntera, fraseSinPreposicion, HUECO, JUEGOS, leerTarjetas, normaliza, opcionesFamilia, opcionesPhrasal, opcionesPreposicion,
+  palabrasDeRonda, pasoEscalada, piezasPhrasal, preposicionesDe, primera, progreso, responder, rondaDelDia, seConfunden, sirve, sumarDias, veVocabulario, type Tarjetas,
 } from './motor';
 
 const f = (id: string): Ficha => {
@@ -215,7 +215,7 @@ describe('progreso y rondas', () => {
     }
   });
   it('toda palabra sale en varios juegos', () => {
-    for (const p of V.palabras) expect(JUEGOS.filter((j) => sirve(j.id, p)).length, p.id).toBeGreaterThanOrEqual(7);
+    for (const p of V.palabras) expect(JUEGOS.filter((j) => sirve(j.id, p)).length, p.id).toBeGreaterThanOrEqual(8);
   });
 });
 
@@ -233,18 +233,18 @@ describe('simulación de un alumno', () => {
     }
     return { vistas: palabras.filter((p) => t[p.id]).length, rondas };
   };
-  it('con todo mezclado y los diez juegos salen las 395', () => {
+  it('con todo mezclado y los once juegos salen las 395', () => {
     const r = jugar(JUEGOS, V.palabras, 1);
     console.log(`Simulación: ${r.vistas} de ${V.palabras.length} palabras en ${r.rondas} rondas`);
     expect(r.vistas).toBe(V.palabras.length);
     expect(r.rondas).toBeLessThan(300);
   });
-  it('también con un solo juego de los siete, y lista por lista', () => {
-    for (const j of JUEGOS.slice(0, 7)) expect(jugar([j], V.palabras, 2).vistas, j.id).toBe(V.palabras.length);
+  it('también con un solo juego de los ocho, y lista por lista', () => {
+    for (const j of JUEGOS.slice(0, 8)) expect(jugar([j], V.palabras, 2).vistas, j.id).toBe(V.palabras.length);
     for (const l of V.listas) expect(jugar(JUEGOS, l.palabras, 3).vistas, l.id).toBe(l.palabras.length);
   });
-  it('en los tres nuevos salen todas las que pueden', () => {
-    for (const j of JUEGOS.slice(7)) {
+  it('en los tres de un solo tipo de palabra salen todas las que pueden', () => {
+    for (const j of JUEGOS.slice(8)) {
       const suyas = V.palabras.filter((p) => sirve(j.id, p));
       expect(jugar([j], suyas, 4).vistas, j.id).toBe(suyas.length);
     }
@@ -272,5 +272,41 @@ describe('ronda del día', () => {
       dias++;
     }
     expect(Object.keys(t)).toHaveLength(V.palabras.length);
+  });
+});
+
+describe('la escalada', () => {
+  const seis = V.palabras.slice(0, 6);
+  const jugar = (respuestas: boolean[]) => respuestas.reduce(pasoEscalada, empezarEscalada(seis));
+  it('cada acierto sube un paso y cada fallo baja uno', () => {
+    expect(jugar([true, true, true]).altura).toBe(3);
+    expect(jugar([true, true, true, false]).altura).toBe(2);
+    expect(jugar([false, false]).altura).toBe(0);
+  });
+  it('nunca baja del último campamento', () => {
+    const [primero, segundo] = CAMPAMENTOS;
+    const hasta = (n: number) => Array<boolean>(n).fill(true);
+    expect(jugar([...hasta(primero), false, false, false])).toMatchObject({ altura: primero, campamento: primero });
+    expect(jugar([...hasta(primero + 2), false, false, false]).altura).toBe(primero);
+    expect(jugar([...hasta(segundo), false, true, false, false])).toMatchObject({ altura: segundo, campamento: segundo });
+    // Antes del primero no hay red: se puede volver a la salida.
+    expect(jugar([...hasta(primero - 1), false, false, false, false]).altura).toBe(0);
+  });
+  it('la cima es el final y no se pasa de ella', () => {
+    expect(jugar(Array<boolean>(CIMA).fill(true)).altura).toBe(CIMA);
+    expect(jugar(Array<boolean>(CIMA + 3).fill(true)).altura).toBe(CIMA);
+  });
+  it('la fallada vuelve tres preguntas después y la acertada se va al final', () => {
+    expect(jugar([false]).cola.map((p) => p.id)).toEqual([1, 2, 3, 0, 4, 5].map((i) => seis[i].id));
+    expect(jugar([true]).cola.map((p) => p.id)).toEqual([1, 2, 3, 4, 5, 0].map((i) => seis[i].id));
+    // Con pocas palabras tampoco se repite la misma dos veces seguidas ni se pierde ninguna.
+    const dos = pasoEscalada(empezarEscalada(seis.slice(0, 2)), false);
+    expect(dos.cola.map((p) => p.id)).toEqual([seis[1].id, seis[0].id]);
+  });
+  it('una ronda trae palabras de sobra para llegar arriba, y sin repetir', () => {
+    const r = palabrasDeRonda('escalada', V.palabras, {}, '2026-12-14', semilla(7));
+    expect(r.length).toBeGreaterThan(CIMA);
+    expect(r.length).toBeLessThanOrEqual(40);
+    expect(new Set(r).size).toBe(r.length);
   });
 });

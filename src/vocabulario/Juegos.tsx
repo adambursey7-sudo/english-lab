@@ -1,13 +1,13 @@
 // Los juegos de vocabulario. `Serie` pasa preguntas sueltas una a una (la ronda del día y siete de los juegos) y vuelve
-// a sacar al final las falladas; `Emparejar`, `Parejas` y `Contrarreloj` van a su aire. Todos avisan palabra a palabra
+// a sacar al final las falladas; `Emparejar`, `Parejas`, `Contrarreloj` y `Escalada` van a su aire. Todos avisan palabra a palabra
 // con `onPalabra` (solo la primera vez que se contesta) y terminan con `onFin`.
 
-import { useEffect, useMemo, useRef, useState } from 'react';
+import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import { callar, decir } from './audio';
 import type { Ficha } from './datos';
 import {
-  aciertaEscrita, barajar, distractores, fraseConHueco, fraseEntera, fraseSinPreposicion, opcionesFamilia, opcionesPhrasal, opcionesPreposicion,
-  piezasPhrasal, preposicionesDe, primera, type JuegoSuelto, type Paso,
+  aciertaEscrita, barajar, CAMPAMENTOS, CIMA, distractores, empezarEscalada, fraseConHueco, fraseEntera, fraseSinPreposicion, opcionesFamilia, opcionesPhrasal,
+  opcionesPreposicion, pasoEscalada, piezasPhrasal, preposicionesDe, primera, type JuegoSuelto, type Paso,
 } from './motor';
 
 interface Avisos {
@@ -321,6 +321,83 @@ export function Contrarreloj({ palabras, onPalabra, onFin }: Avisos & { palabras
   return (
     <div className="voc-juego">
       <div className="voc-marcador"><span>{aciertos} {aciertos === 1 ? 'acierto' : 'aciertos'}</span><b className={quedan <= 10 ? 'poco' : ''}>{quedan} s</b></div>
+      <div className="hoja voc-pregunta">
+        <p className="voc-significado">{primera(p)}</p>
+        <div className="voc-opciones">
+          {opciones.map((q) => (
+            <button key={q.id} type="button" lang="en" disabled={elegida !== null} className={`voc-opcion${elegida !== null && q.id === p.id ? ' ok' : ''}${elegida === q.id && q.id !== p.id ? ' ko' : ''}`} onClick={() => elegir(q)}>{q.dice}</button>
+          ))}
+        </div>
+      </div>
+    </div>
+  );
+}
+
+// ---- La escalada ----
+
+/** Por dónde sube: un punto por cada 100 metros, de la salida a la cima. */
+const RUTA: [number, number][] = [[48, 190], [84, 176], [116, 162], [150, 150], [184, 136], [176, 114], [204, 100], [232, 86], [222, 64], [242, 44], [246, 26]];
+const FIGURA = 'M0 -10V-3M0 -3l-5 6M0 -3l5 6M-6 -10L6 -6';
+
+// El dibujo sigue por los lados más allá del marco: en una pantalla ancha se ve más paisaje, no una montaña cortada.
+function Montana({ altura, campamento }: { altura: number; campamento: number }) {
+  const [x, y] = RUTA[altura];
+  return (
+    <svg className="voc-monte" viewBox="0 0 360 200" preserveAspectRatio="xMidYMax meet" role="img" aria-label={`Montaña: vas por ${altura * 100} de ${CIMA * 100} metros`}>
+      <circle cx="52" cy="40" r="16" fill="#f3d27c" />
+      <path d="M-400 200V186L-40 180 60 96 120 150 190 80 300 170 420 110 760 186V200Z" fill="#8fa98a" />
+      <path d="M-400 200V192L40 186 130 140 250 22 340 150 760 190V200Z" fill="#46683a" />
+      <path d="M250 22 205 66 224 59 237 72 253 58 268 70 281 66Z" fill="#fffaf0" />
+      <polyline points={RUTA.map((r) => r.join()).join(' ')} fill="none" stroke="#d2dfbd" strokeWidth="2.5" strokeDasharray="4 5" />
+      {CAMPAMENTOS.map((k) => <path key={k} d={`M${RUTA[k][0] + 8} ${RUTA[k][1] + 5}l11 -17 11 17z`} fill={campamento >= k ? '#f3d27c' : '#b4472b'} stroke="#26321f" strokeWidth="1.5" strokeLinejoin="round" />)}
+      <path d="M254 27V2l16 6-16 6" fill="#b4472b" stroke="#b4472b" strokeWidth="2" strokeLinejoin="round" />
+      <g className="voc-montanero" style={{ transform: `translate(${x}px, ${y}px)` }}>
+        <path d={FIGURA} fill="none" stroke="#26321f" strokeWidth="6.5" strokeLinecap="round" />
+        <path d={FIGURA} fill="none" stroke="#f3d27c" strokeWidth="3.5" strokeLinecap="round" />
+        <circle cy="-15" r="5" fill="#fffaf0" stroke="#26321f" strokeWidth="1.5" />
+      </g>
+    </svg>
+  );
+}
+
+export function Escalada({ palabras, onPalabra, onFin }: Avisos & { palabras: Ficha[] }) {
+  const [e, setE] = useState(() => empezarEscalada(palabras));
+  const [p, setP] = useState(palabras[0]);
+  const [elegida, setElegida] = useState<string | null>(null);
+  const [aviso, setAviso] = useState<ReactNode>('Cada acierto sube 100 metros. Los campamentos guardan la altura.');
+  const [preguntas, setPreguntas] = useState(0);
+  const contestadas = useRef(new Set<string>());
+  const luego = useLuego();
+  const opciones = useMemo(() => barajar([p, ...distractores(p)]), [p]);
+  if (e.altura >= CIMA && elegida === null) {
+    return (
+      <div className="voc-juego">
+        <Montana {...e} />
+        <p className="voc-respuesta ok" role="status"><b>¡Cima! {CIMA * 100} metros</b><span>Has llegado en {preguntas} preguntas.</span></p>
+        <button type="button" className="btn" autoFocus onClick={onFin}>Ver cómo ha ido</button>
+      </div>
+    );
+  }
+  const elegir = (q: Ficha) => {
+    const bien = q.id === p.id;
+    const sigue = pasoEscalada(e, bien);
+    decir(p);
+    // Como en los demás juegos, para el repaso y los puntos solo cuenta la primera vez que sale cada palabra.
+    if (!contestadas.current.has(p.id)) { contestadas.current.add(p.id); onPalabra(p, bien); }
+    setElegida(q.id);
+    setPreguntas((n) => n + 1);
+    setE(sigue);
+    if (bien) setAviso(sigue.altura >= CIMA ? '¡Cima!' : sigue.campamento > e.campamento ? 'Campamento: de aquí ya no bajas.' : 'Bien: 100 metros más.');
+    else setAviso(<>Era <span lang="en">«{p.dice}»</span>: {primera(p)}. {sigue.altura < e.altura ? 'Bajas 100 metros.' : e.altura === 0 ? 'Sigues en la salida.' : 'El campamento te sujeta: no bajas.'}</>);
+    // Al fallar se queda un momento más, para que dé tiempo a ver la buena.
+    luego(() => { setElegida(null); setP(sigue.cola[0]); }, bien ? 500 : 1300);
+  };
+  const meta = CAMPAMENTOS.find((k) => k > e.altura);
+  return (
+    <div className="voc-juego">
+      <div className="voc-marcador"><span>{meta ? `Próximo campamento: ${meta * 100} m` : `Cima: ${CIMA * 100} m`}</span><b>{e.altura * 100} m</b></div>
+      <Montana {...e} />
+      <p className="silencio pequeno voc-aviso" aria-live="polite">{aviso}</p>
       <div className="hoja voc-pregunta">
         <p className="voc-significado">{primera(p)}</p>
         <div className="voc-opciones">

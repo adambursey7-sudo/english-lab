@@ -74,6 +74,6 @@ Registro y plan: `docs/loop-diccionario-historial.md`. Sale de `origin/master` (
 
 ## Vocabulario, clasificación y exámenes abiertos a todos (14/12/2026)
 - **Todos los alumnos entran en todos los exámenes** (decisión de Adam del 14/12; anula «cada alumno, solo el suyo»). `examenesDe` da los suyos primero; `examenesPropios` sigue siendo lo que prepara (cabecera y «Mi progreso»).
-- `src/vocabulario/`: ronda del día de 10 palabras y sala con diez juegos (`Pantalla.tsx`, `Juegos.tsx`, `motor.ts`), listas en `listas/*.txt` (formato en su `LEEME.md`), audios en `public/vocab`. Sale en la PAU a quien tenga cuenta; nunca en la versión de venta.
+- `src/vocabulario/`: ronda del día de 10 palabras y sala con once juegos (`Pantalla.tsx`, `Juegos.tsx`, `motor.ts`; el último, «La escalada»: 10 pasos hasta la cima, campamentos en el 4 y el 7, reglas en `pasoEscalada`), listas en `listas/*.txt` (formato en su `LEEME.md`), audios en `public/vocab`. Sale en la PAU a quien tenga cuenta; nunca en la versión de venta.
 - **Clasificación semanal por examen** en el inicio (`Clasificacion.tsx`, `envio.ts`; servidor: `POST /api/vocabulario`, `GET /api/clasificacion`): un punto por acierto desde el lunes, mejor vez de cada ejercicio, vocabulario hasta 60 al día en la PAU. Writing y speaking no puntúan. Solo nombre de pila y puntos, y hace falta PIN.
 - Recorrido de prueba: `node scripts/flujo-vocabulario.mjs <capturas>` (`PLAYWRIGHT_CORE=C:/dev/e2e-herramientas/node_modules/playwright-core`).

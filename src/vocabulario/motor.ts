@@ -4,7 +4,7 @@
 import type { Perfil } from '../motor/perfiles';
 import { sinParentesis, VOCABULARIO, type Ficha } from './datos';
 
-export type TipoJuego = 'tarjetas' | 'emparejar' | 'dictado' | 'escuchar' | 'completar' | 'parejas' | 'contrarreloj' | 'preposicion' | 'phrasal' | 'familias';
+export type TipoJuego = 'tarjetas' | 'emparejar' | 'dictado' | 'escuchar' | 'completar' | 'parejas' | 'contrarreloj' | 'escalada' | 'preposicion' | 'phrasal' | 'familias';
 
 export interface InfoJuego { id: TipoJuego; titulo: string; descripcion: string; icono: string; porRonda: number }
 
@@ -16,6 +16,7 @@ export const JUEGOS: InfoJuego[] = [
   { id: 'completar', titulo: 'Completar la frase', descripcion: 'Elige lo que falta en la frase.', icono: '🧩', porRonda: 8 },
   { id: 'parejas', titulo: 'Parejas', descripcion: 'Da la vuelta a las cartas y encuentra cada palabra con su traducción.', icono: '🧠', porRonda: 6 },
   { id: 'contrarreloj', titulo: 'Contrarreloj', descripcion: 'Un minuto: ¿cuántas aciertas?', icono: '⏱️', porRonda: 40 },
+  { id: 'escalada', titulo: 'La escalada', descripcion: 'Cada acierto sube la montaña. Si fallas bajas, pero nunca por debajo del último campamento.', icono: '⛰️', porRonda: 14 },
   { id: 'preposicion', titulo: '¿Qué preposición va?', descripcion: 'depend ___ → on', icono: '📍', porRonda: 10 },
   { id: 'phrasal', titulo: 'Monta el phrasal verb', descripcion: 'call + off = cancelar', icono: '🧱', porRonda: 8 },
   { id: 'familias', titulo: 'Familias de palabras', descripcion: 'forgive, forgiveness, unforgiving: elige la que encaja.', icono: '🌳', porRonda: 8 },
@@ -263,7 +264,7 @@ export function palabrasDeRonda(juego: TipoJuego, palabras: Ficha[], t: Tarjetas
 
 export const POR_RONDA_DIA = 10;
 /** Juegos de una sola pregunta: los únicos que se pueden mezclar en la ronda del día. */
-export type JuegoSuelto = Exclude<TipoJuego, 'emparejar' | 'parejas' | 'contrarreloj'>;
+export type JuegoSuelto = Exclude<TipoJuego, 'emparejar' | 'parejas' | 'contrarreloj' | 'escalada'>;
 export interface Paso { p: Ficha; juego: JuegoSuelto }
 
 /**
@@ -281,4 +282,29 @@ export function rondaDelDia(palabras: Ficha[], t: Tarjetas, hoy = dia(), azar: A
     return { p, juego: i % 2 === 0 ? 'completar' : 'escuchar' };
   });
   return [...pasos, ...escribir.map((p): Paso => ({ p, juego: 'dictado' }))];
+}
+
+// ---- La escalada ----
+
+/** Pasos hasta la cima; cada uno son 100 metros. */
+export const CIMA = 10;
+/** Alturas que, una vez alcanzadas, ya no se pierden. */
+export const CAMPAMENTOS = [4, 7];
+/** Dónde está el alumno y qué palabras quedan: la primera de la cola es la que se pregunta. */
+export interface Escalada { altura: number; campamento: number; cola: Ficha[] }
+
+export const empezarEscalada = (palabras: Ficha[]): Escalada => ({ altura: 0, campamento: 0, cola: palabras });
+
+/**
+ * Contesta la primera de la cola. Acierto: un paso arriba y la palabra al final. Fallo: un paso abajo, sin pasar del
+ * último campamento, y la palabra vuelve tres preguntas después, cuando aún se acuerda de cuál era.
+ */
+export function pasoEscalada(e: Escalada, bien: boolean): Escalada {
+  const [p, ...resto] = e.cola;
+  if (bien) {
+    const altura = Math.min(CIMA, e.altura + 1);
+    return { altura, campamento: CAMPAMENTOS.includes(altura) ? altura : e.campamento, cola: [...resto, p] };
+  }
+  resto.splice(3, 0, p);
+  return { altura: Math.max(e.campamento, e.altura - 1), campamento: e.campamento, cola: resto };
 }

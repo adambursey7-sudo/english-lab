@@ -1,5 +1,5 @@
 // Recorre el vocabulario en un móvil de 390 px: inicio con la ronda y la clasificación, la ronda del día con fallos, los
-// diez juegos y los permisos. Arranca él solo un servidor de entregas con datos de mentira y la app en desarrollo.
+// once juegos y los permisos. Arranca él solo un servidor de entregas con datos de mentira y la app en desarrollo.
 // Uso: node scripts/flujo-vocabulario.mjs <carpeta-capturas>     (PLAYWRIGHT_CORE = carpeta de playwright-core)
 import { spawn } from 'node:child_process';
 import { createHash } from 'node:crypto';
@@ -130,10 +130,10 @@ await p.getByRole('button', { name: /saltar/i }).first().click({ timeout: 8000 }
 await p.waitForFunction((n) => document.querySelector('.voc-tabla li.yo b')?.textContent === String(n), buenas + media, { timeout: 10000 }).catch(() => {});
 prueba('Cerrar la app a media ronda no pierde los puntos', (await p.locator('.voc-tabla li.yo b').innerText()) === String(buenas + media), `${buenas} + ${media}`);
 
-// ---- 3. La sala: los diez juegos ----
+// ---- 3. La sala: los once juegos ----
 await p.getByRole('button', { name: 'Ver los juegos' }).click();
 await foto(p, '5-sala', true);
-prueba('La sala tiene los diez juegos', (await p.locator('.lista .tarjeta').count()) === 10);
+prueba('La sala tiene los once juegos', (await p.locator('.lista .tarjeta').count()) === 11);
 const esperado = await p.evaluate(async () => { const { VOCABULARIO } = await import('/src/vocabulario/datos.ts'); const m = await import('/src/vocabulario/motor.ts'); return VOCABULARIO.listas.map((l) => [l.corto, m.JUEGOS.map((g) => l.palabras.filter((x) => m.sirve(g.id, x)).length < 4)]); });
 for (const [corto, apagados] of esperado) {
   await p.getByRole('button', { name: corto, exact: true }).click();
@@ -169,6 +169,34 @@ for (const titulo of await p.locator('.lista .tarjeta b').allInnerTexts()) {
     prueba('El contrarreloj baja', Number.parseInt(await p.locator('.voc-marcador b').innerText(), 10) < 60);
     await p.getByRole('button', { name: 'Salir' }).click();
     continue;
+  } else if (titulo === 'La escalada') {
+    // Elige la buena o una mala mirando las listas y espera a que salga la pregunta siguiente (o la cima).
+    const responder = async (bien) => {
+      await p.evaluate(async (bien) => {
+        const { VOCABULARIO } = await import('/src/vocabulario/datos.ts');
+        const m = await import('/src/vocabulario/motor.ts');
+        const es = document.querySelector('.voc-significado').textContent;
+        const buenas = VOCABULARIO.palabras.filter((q) => m.primera(q) === es).map((q) => q.dice);
+        [...document.querySelectorAll('.voc-opcion')].find((b) => buenas.includes(b.textContent) === bien).click();
+      }, bien);
+      await p.waitForFunction(() => !document.querySelector('.voc-opcion:disabled'), null, { timeout: 5000 });
+    };
+    const metros = async () => Number.parseInt(await p.locator('.voc-marcador b').innerText(), 10);
+    const alturas = [];
+    // Cuatro bien (campamento), un fallo que no baja, sube uno, baja uno y otro fallo que tampoco pasa del campamento.
+    for (const [i, bien] of [true, true, true, true, false, true, false, false].entries()) {
+      await responder(bien);
+      alturas.push(await metros());
+      if (i === 2) await foto(p, '6-La-escalada');
+      if (i === 6) await foto(p, '6-La-escalada-fallo');
+      await cabe(p, titulo);
+    }
+    prueba('La escalada sube con los aciertos y baja con los fallos, sin pasar del campamento', alturas.join() === '100,200,300,400,400,500,400,400', alturas.join(' '));
+    prueba('La escalada avisa de cuál era la buena', /^Era «.+»: .+\. El campamento te sujeta/.test(await p.locator('.voc-aviso').innerText()), await p.locator('.voc-aviso').innerText());
+    for (let i = 0; i < 12 && (await p.locator('.voc-opcion').count()) > 0; i++) await responder(true);
+    prueba('La escalada llega a la cima', /Cima.*1000 metros/.test(await p.locator('.voc-respuesta').innerText().catch(() => '')) && /en 14 preguntas/.test(await p.locator('.voc-respuesta').innerText()));
+    await foto(p, '6-La-escalada-cima');
+    await seguir(p);
   } else {
     for (let i = 0; i < 25 && (await p.locator('.nota-grande').count()) === 0; i++) {
       if (titulo === 'Tarjetas' && i === 0) await foto(p, '6-Tarjetas');

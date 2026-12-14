@@ -14,6 +14,11 @@ HECHO
   Arreglado en local, SIN publicar y sin reiniciar el servidor de verdad (4180):
   la clasificacion se guarda ya calculada hasta que entra un intento o una ronda (pedirla sin parar ya no carga el servidor)
   y una fecha adelantada del movil se guarda como "ahora" (no cuenta en dos semanas). Pruebas nuevas en probar-servidor.mjs.
+- La escalada (14/12, tarde): juego numero once de la sala, EN LOCAL, sin publicar. Cada acierto sube 100 m, cada fallo baja 100 m,
+  campamentos a 400 y 700 m que ya no se pierden y cima a 1000 m. Sale el significado y se elige la palabra entre cuatro.
+  La fallada vuelve tres preguntas despues. Mismas palabras (14 por ronda), mismo repaso y mismos puntos que los demas
+  (solo cuenta la primera vez que sale cada palabra). Reglas en motor.ts (pasoEscalada), pantalla en Juegos.tsx (Escalada).
+  Pruebas nuevas en motor.test.ts y en flujo-vocabulario.mjs. No toca el servidor. Falta que Adam la pruebe y diga si se publica.
 
 PENDIENTE DE QUE ADAM DECIDA (seguridad)
 - Los PIN de 4 cifras se deducen de las huellas que van en la app y en el repo publico (12 de 12, en decimas de segundo):
@@ -26,6 +31,7 @@ PENDIENTE DE QUE ADAM DECIDA (seguridad)
 FALTA
 - /security-review automatico, abriendo la sesion en esta carpeta (opcional: la revision a mano ya esta hecha).
 - Escuchar row, tear, object to, present with, increase in, use of.
-- Unidades 1 a 3 (faltan los PDF). Despues, la escalada; otros juegos, con bocetos antes; los cuatro grupos, al final.
+- Unidades 1 a 3: Adam dice que no hay mas contenido (14/12); no se hacen mientras no lleguen los PDF.
+- Otros juegos nuevos: pagina de bocetos con 3 o 4 opciones antes de programar nada; los cuatro grupos, al final.
 El servidor (puerto 4180) arranca con Windows desde esta carpeta: acceso directo "English Lab servidor" en Inicio.
 Para seguir en otra sesion: PROMPT-SEGUIR.txt, en esta misma carpeta.

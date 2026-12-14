@@ -66,3 +66,9 @@
 .voc-puesto.p2 { background: #d5d9d2; color: #30372c; }
 .voc-puesto.p3 { background: #dba57a; color: #3b2519; }
 @media (prefers-reduced-motion: reduce) { .voc-avance span { transition: none; } }
+
+/* La escalada: la montaña con el montañero que sube y baja. */
+.voc-monte { display: block; width: 100%; aspect-ratio: 360 / 200; max-height: 200px; border-radius: 14px; background: #cfe3ea; }
+.voc-montanero { transition: transform 0.45s ease-out; }
+.voc-aviso { min-height: 2.9em; text-align: center; }
+@media (prefers-color-scheme: dark) { .voc-monte { background: #1d2b33; } }
