@@ -54,7 +54,7 @@ export function MisPalabras() {
           <p>Aún no tienes palabras guardadas.</p>
           <p className="silencio pequeno">
             Al corregir, toca «Guardar» al lado de un fallo y la palabra buena se queda aquí con su frase.
-            {hayDiccionario() ? ' También puedes mantener el dedo sobre una palabra del ejercicio y tocar «Buscar» abajo.' : ''}
+            {hayDiccionario() ? ' También puedes mantener el dedo sobre una palabra del ejercicio y tocar al ayudante, abajo a la derecha.' : ''}
           </p>
         </div>
       </section>

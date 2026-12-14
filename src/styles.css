@@ -706,8 +706,6 @@ a.tarjeta { color: inherit; text-decoration: none; }
 .tarjeta.intento-profe .mejor { grid-row: 1 / span 3; }
 
 /* Diccionario en contexto: botón flotante, panel y «Mis palabras». */
-.diccionario-boton { position: fixed; right: max(12px, env(safe-area-inset-right, 0px)); bottom: calc(16px + env(safe-area-inset-bottom, 0px)); z-index: 30; display: inline-flex; gap: 6px; align-items: center; padding: 10px 14px; border-radius: 999px; border: 1.5px solid var(--ink); background: var(--paper2); color: var(--ink); font-weight: 600; font-size: 14px; box-shadow: 0 3px 10px rgba(0,0,0,.25); }
-.diccionario-boton.con-palabra { background: var(--marker); color: var(--marker-ink); }
 .diccionario-velo { position: fixed; inset: 0; z-index: 40; background: rgba(0,0,0,.45); display: flex; align-items: flex-end; justify-content: center; }
 .diccionario-panel { width: 100%; max-width: 680px; max-height: 82vh; overflow: auto; display: grid; gap: 12px; align-content: start; padding: 16px max(16px, env(safe-area-inset-left, 0px)) calc(20px + env(safe-area-inset-bottom, 0px)); background: var(--paper); border-radius: 16px 16px 0 0; border-top: 3px solid var(--tono-reading-use); }
 .diccionario-cabeza { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
@@ -761,8 +759,6 @@ a.tarjeta { color: inherit; text-decoration: none; }
 
 /* Repaso de noche: el diccionario del ejercicio va en el pie fijo, al lado de «Salir», sin tapar el texto. */
 .pie-fila { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; }
-.diccionario.en-pie { display: contents; }
-.diccionario-boton.en-pie { position: static; box-shadow: none; min-height: 40px; max-width: 62%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .palabra-guardada-aviso { padding: 8px 12px; border-radius: var(--radio); background: var(--ok-soft); color: var(--ok); font-size: 14px; font-weight: 600; }
 
 /* Mis palabras para estudiar: guardar desde un fallo, las ya sabidas plegadas y el repaso con tarjetas. */
@@ -814,3 +810,31 @@ details[open] > :not(summary) { animation: aparecer 0.2s ease-out; }
 .cabecera.aula .cabecera-botones { flex: none; align-self: flex-start; display: grid; gap: 6px; justify-items: end; position: relative; z-index: 1; }
 .cabecera.aula .interruptor-sonido { min-height: 40px; padding: 6px 12px; font-size: 14px; white-space: nowrap; }
 .cabecera.aula .interruptor-sonido[aria-pressed='false'] { opacity: 0.85; }
+
+/* Ayudante flotante (Kate y Luke): círculo de 64 px abajo a la derecha; en el ejercicio va por encima del pie fijo. */
+.ayudante-boton { position: fixed; right: max(12px, env(safe-area-inset-right, 0px)); bottom: calc(16px + env(safe-area-inset-bottom, 0px)); z-index: 30; display: inline-flex; align-items: center; gap: 8px; padding: 0; border: 0; background: none; color: var(--ink); cursor: pointer; -webkit-tap-highlight-color: transparent; }
+.ayudante.sobre-pie .ayudante-boton { bottom: calc(118px + env(safe-area-inset-bottom, 0px)); }
+/* Donde no hay pie fijo (el resultado), la página deja al final el hueco del botón: así no tapa los últimos botones. */
+.ayudante:not(.sobre-pie) { flex: none; height: calc(76px + env(safe-area-inset-bottom, 0px)); }
+.ayudante-avatar { flex: none; display: grid; place-items: center; overflow: hidden; border-radius: 50%; background: var(--paper2); border: 2px solid var(--ink); box-shadow: 0 3px 10px rgba(0,0,0,.3); }
+.ayudante-boton:active .ayudante-avatar { transform: scale(0.94); }
+/* Provisional: la cara de Kate recortada del logo redondo, hasta que estén los personajes animados. */
+.ayudante-avatar img { width: 100%; height: 100%; object-fit: cover; transform: scale(2.8); transform-origin: 27% 39%; }
+.ayudante-signo { font-family: var(--display); font-weight: 700; font-size: 1.6em; }
+.ayudante-globo { max-width: min(62vw, 260px); padding: 9px 13px; border-radius: 16px 16px 4px 16px; background: var(--marker); color: var(--marker-ink); border: 1.5px solid var(--marker-ink); font-weight: 600; font-size: 14px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; box-shadow: 0 3px 10px rgba(0,0,0,.25); animation: ayudante-asoma 0.18s ease-out; }
+@keyframes ayudante-asoma { from { opacity: 0; transform: translateX(8px); } }
+@media (prefers-reduced-motion: reduce) { .ayudante-globo { animation: none; } .ayudante-boton:active .ayudante-avatar { transform: none; } }
+.ayudante-panel .diccionario-cabeza { justify-content: flex-start; }
+.ayudante-panel .diccionario-cabeza h2 { margin-right: auto; }
+.ayudante-panel .ayudante-avatar { box-shadow: none; border-width: 1.5px; }
+.ayudante-saludo { font-family: var(--display); font-size: 20px; }
+.ayudante-opciones { display: grid; gap: 8px; }
+.ayudante-opciones .btn { justify-content: flex-start; text-align: left; }
+.ayudante-bocadillo { display: grid; gap: 8px; padding: 12px 14px; border-radius: 4px 16px 16px 16px; background: var(--paper2); border: 1px solid var(--line); border-left: 5px solid var(--tono-reading-use); }
+.ayudante-bocadillo ul { display: grid; gap: 6px; padding-left: 18px; }
+.ayudante-fallos { display: grid; gap: 8px; }
+.ayudante-fallo { padding: 10px 14px; border-radius: var(--radio); background: var(--paper2); border: 1px solid var(--line); border-left: 5px solid var(--pen); }
+.ayudante-fallo summary { display: grid; gap: 2px; cursor: pointer; }
+.ayudante-fallo summary span { font-size: 14px; color: var(--ink2); }
+.ayudante-fallo p { margin-top: 8px; font-size: 15px; }
+@media print { .ayudante { display: none; } }

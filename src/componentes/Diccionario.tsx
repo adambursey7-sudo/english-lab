@@ -1,7 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
-import { createPortal } from 'react-dom';
 import { sonar } from '../motor/sonidos';
-import { buscarPalabra, fraseDe, hayDiccionario, limpiarPalabra, type FichaPalabra, type ResultadoBusqueda } from '../motor/diccionario';
+import { buscarPalabra, fraseDe, limpiarPalabra, type FichaPalabra, type ResultadoBusqueda } from '../motor/diccionario';
 
 /** La palabra seleccionada ahora mismo en la pantalla y la frase donde está. */
 function seleccionActual(): { palabra: string; contexto: string } | null {
@@ -11,52 +10,31 @@ function seleccionActual(): { palabra: string; contexto: string } | null {
   if (!palabra) return null;
   const nodo = sel.anchorNode;
   const el = nodo instanceof Element ? nodo : nodo?.parentElement;
-  // Los botones de la propia app (el diccionario, los huecos…) no cuentan como texto del ejercicio.
-  if (!el || el.closest('.diccionario')) return null;
+  // Lo que dice el propio ayudante (su botón, sus paneles) no cuenta como texto del ejercicio.
+  if (!el || el.closest('.ayudante, .diccionario-velo')) return null;
   const parrafo = el.closest('p, li, .pregunta, .comun-texto, .opcion, .frase, .linea')?.textContent ?? el.textContent ?? '';
   return { palabra, contexto: fraseDe(parrafo, palabra) };
 }
 
-/**
- * Botón «Diccionario» (solo con cuenta y con servidor): si hay una palabra seleccionada, la busca con su frase;
- * si no, deja escribirla. El resultado sale en un panel sin salir de la app. `enPie` = va dentro del pie fijo del
- * ejercicio, al lado de «Salir», en vez de flotar encima del texto.
- */
-export function Diccionario({ enPie = false }: { enPie?: boolean }) {
+/** La palabra que el alumno tiene marcada en el texto (con su frase), al día mientras cambia la selección. */
+export function usePalabraMarcada(activo: boolean): { palabra: string; contexto: string } | null {
   const [sel, setSel] = useState<{ palabra: string; contexto: string } | null>(null);
-  const [abierto, setAbierto] = useState(false);
-  const activo = hayDiccionario();
-
   useEffect(() => {
     if (!activo) return;
     const alCambiar = () => setSel(seleccionActual());
+    // Mientras estaba apagado (un panel abierto) la selección pudo cambiar o perderse: se lee otra vez al volver.
+    alCambiar();
     document.addEventListener('selectionchange', alCambiar);
     return () => document.removeEventListener('selectionchange', alCambiar);
   }, [activo]);
-
-  if (!activo) return null;
-  return (
-    <div className={`diccionario${enPie ? ' en-pie' : ''}`}>
-      {!abierto && (
-        <button
-          type="button"
-          className={`diccionario-boton${sel ? ' con-palabra' : ''}${enPie ? ' en-pie' : ''}`}
-          // Al tocarlo, el móvil quita la selección antes del clic: se guarda la palabra en el panel, no se vuelve a leer.
-          onPointerDown={(e) => e.preventDefault()}
-          onClick={() => setAbierto(true)}
-          aria-label={sel ? `Buscar ${sel.palabra} en el diccionario` : 'Abrir el diccionario'}
-        >
-          <span aria-hidden="true">📖</span>
-          <span>{sel ? `Buscar «${sel.palabra.length > 18 ? sel.palabra.slice(0, 17) + '…' : sel.palabra}»` : 'Diccionario'}</span>
-        </button>
-      )}
-      {/* En el cuerpo de la página: así el velo tapa toda la pantalla aunque el botón esté en el pie fijo. */}
-      {abierto && createPortal(<PanelDiccionario inicial={sel} onCerrar={() => setAbierto(false)} />, document.body)}
-    </div>
-  );
+  return activo ? sel : null;
 }
 
-function PanelDiccionario({ inicial, onCerrar }: { inicial: { palabra: string; contexto: string } | null; onCerrar: () => void }) {
+/**
+ * El panel del diccionario (solo con cuenta y con servidor): busca la palabra marcada con su frase o deja escribirla.
+ * Lo abre el ayudante flotante (`Ayudante.tsx`); va en el cuerpo de la página para que el velo tape toda la pantalla.
+ */
+export function PanelDiccionario({ inicial, onCerrar }: { inicial: { palabra: string; contexto: string } | null; onCerrar: () => void }) {
   const [texto, setTexto] = useState(inicial?.palabra ?? '');
   const [contexto, setContexto] = useState(inicial?.contexto ?? '');
   const [buscando, setBuscando] = useState(false);
@@ -101,7 +79,7 @@ function PanelDiccionario({ inicial, onCerrar }: { inicial: { palabra: string; c
           <button type="submit" className="btn chico" disabled={buscando || limpiarPalabra(texto) === ''}>Buscar</button>
         </form>
         {contexto && <p className="diccionario-frase">En: «{contexto}»</p>}
-        {!inicial && !resultado && !buscando && <p className="silencio pequeno">Consejo: mantén el dedo sobre una palabra del texto para seleccionarla y toca «Buscar». Así te la explico en su frase y se guarda en «Mis palabras».</p>}
+        {!inicial && !resultado && !buscando && <p className="silencio pequeno">Consejo: mantén el dedo sobre una palabra del texto para marcarla y tócame. Así te la explico en su frase y se guarda en «Mis palabras».</p>}
         {buscando && <p className="silencio" role="status">Buscando…</p>}
         {resultado?.estado === 'ok' && (
           <>
