@@ -1,0 +1,84 @@
+REVISIÓN UNO A UNO · B2 examen 22 (nuevo, hecho con el generador afinado)
+Fecha: 14/12/2026, tanda 20. Resuelto entero sin ver la clave (por un revisor aparte) y comparado después.
+
+VEREDICTO: LISTO CON CAMBIOS GRANDES (cuatro extractos del Listening 1 repetían situaciones de otros B2; el Listening 2
+y la entrevista se han escrito de nuevo con el mismo tema; dos transformaciones, dos redacciones y un par de fotos son
+nuevos; los cuatro audios, regrabados). Lo nuevo lo escribió el mismo revisor: falta que otra persona o sesión lo
+resuelva a ciegas (lista en PENDIENTE).
+
+CÓMO SE HIZO
+- Generador afinado (C:\dev\examenes-lab-afinador): salió con 7,9 porque la explicación de la pregunta 7 del
+  Listening 4 tenía el español igual que el inglés; arreglada a mano y admitida con 9,9. 10 llamadas a Claude. Su
+  máquina acertó el 99 % a ciegas (falló una del Listening 1). El servicio de voces falló varias veces y la grabación se
+  repitió.
+- Temas que recibió: casas inteligentes que se pasan de listas, un festival que no deja basura, un recetario familiar,
+  un cine pequeño que lucha por no cerrar, un viaje en bici por tres países, una bióloga que graba sonidos del bosque,
+  esgrima como deporte escolar, exploradores que cartografiaron un río de la selva, un restaurante sin menú, trabajo de
+  temporada en una estación de esquí.
+
+RESULTADO A CIEGAS
+- 81 de 82 en la versión del generador (Reading y Use of English 51 de 52, Listening 30 de 30). Distinta: la
+  transformación 5. Escribí «was the first person to measure», que es correcto, y la clave solo aceptaba «was the first
+  to measure». Añadido. La del Listening 1 que falló la máquina no se sabe cuál es; a mí me salieron las ocho.
+- Tras los cambios, salida\rev-b2-22.json ya no sirve para comparar (da 61 de 82): hay preguntas nuevas, letras movidas
+  y la lectura 7 va en otro orden.
+
+LO QUE HE CAMBIADO
+- Lectura 2, hueco 1: la respuesta era «to», como en el B2 20. Ahora el hueco está en la primera frase («takes place»).
+- Lectura 3, hueco 7: la respuesta era «carefully», como en el B2 21. Ahora SUCCESS → successfully.
+- Lectura 4: la 2 era WISH con una maleta mal hecha (WISH salió en los B2 17, 18 y 19) y la 6 era MADE (B2 21). Ahora
+  SO («so heavy that») y RUN («run out of»). La 1, la 3 y la 5 aceptan más formas correctas.
+- Lectura 5: los plazos no cuadraban del todo (la crisis llega en primavera y el plazo es marzo): «the following March».
+  Una explicación (pregunta 4, opción C) no decía lo que dice el texto; varias citas mal encajadas en español.
+- Lectura 6: los viajeros cruzaban Luxemburgo en una tarde (tercer día) pero entraban en Alemania el séptimo. Arreglado en
+  el texto y en la frase B; mismas letras.
+- Lectura 7: los guardas recibían avisos en horas, pero nadie tocaba las grabadoras en diez semanas; ahora algunas
+  mandan el sonido por satélite. Las cinco primeras letras eran las mismas que en el B2 20 (C E A D B): preguntas en
+  otro orden.
+- Listening 1: nuevos el extracto 3 (un hallazgo con detector de metales: B2 16 y PAU 35; y parecido al B2 21), el 4 (una
+  novela con el final precipitado, igual que en el B2 21) y el 6 (dos amigos y la escalada, como en el B2 19). Ahora: un
+  concurso de radio, un hotel y una moto vendida. En el 2, compartir herramientas entre vecinos era el email del B2 18;
+  ahora comparten un coche. En el 1, el 5, el 7 y el 8, opciones que no copian el audio y respuestas falsas que se oyen.
+- Listening 2, charla escrita de nuevo con el mismo tema: casi no se oían respuestas falsas, las frases copiaban el audio,
+  «patience» y «forty» ya eran respuestas del B2 20, y «piste» es una palabra francesa que un alumno no sabe escribir. Los
+  huecos 2, 5, 6 y 7 tienen respuesta nueva; los otros seis, la misma. Los diez tienen ya una respuesta falsa que se oye.
+- Listening 3: los cinco hablaban sin contracciones y la lista de opciones copiaba el audio; arreglado. «What kept me
+  awake» era la frase de un hablante del B2 20. Mismas letras.
+- Listening 4, entrevista retocada entera: tres opciones correctas copiaban el audio («trust their own judgement»…) y la
+  mayoría de las falsas no se oía. Ahora se nombran y se descartan. Las letras eran A C B A C B C, en serie; ahora
+  C A B B A C A. Otras dos voces: las de antes eran la misma pareja del B2 21.
+- Writing 2, artículo: los alumnos que duermen poco, como la reseña del B2 21 → la mejor edad. Reseña: el curso de
+  cerámica (sale en los Listening de los B2 17 y 19 y en muchos más) → una sala de escape. Modelos y criterios nuevos.
+- Speaking 1: dos preguntas del B2 18 y una del B2 20; tres nuevas. Speaking 2, segundo par de fotos: un tren lleno y
+  alguien en bici entre árboles, iguales que las del B2 20 → personas que leen.
+- Nombres repetidos de los B2 17 a 21 o muy gastados: Chiara, Haugen, Mireille, Sylvie, Harriet, Colm, Hilda, Ilse,
+  Lionel, Lavinia y Callum → Prudence, Farrow, Estelle, Maribel, Oonagh, Digby, Celestine, Anneliese, Thaddeus, Ottavia
+  y Clement.
+- Explicaciones: escritas todas las de lo anterior; comillas españolas en la parte en español. Ninguna tiene el español
+  igual que el inglés.
+
+LO QUE ESTÁ BIEN
+- El aviso del generador sobre la cerámica: el Speaking 2 ya no la tocaba, y ahora el Writing 2 tampoco.
+- Una sola respuesta defendible en todas las preguntas, a mi juicio, también en las nuevas. Transformaciones de 2 a 5
+  palabras. Ninguna respuesta de las de escribir se lee en otra parte del examen.
+- Letras: lectura 1 A C B C D B D A; lectura 5 D D C B B A; lectura 6 C F A E B G; lectura 7 B D A C E A D B E C;
+  Listening 1 B C C A A C B B; Listening 3 G A F D B; Listening 4 C A B B A C A.
+- Listening 3: las tres opciones que sobran (C, E, H) se descartan en el audio.
+- Voces distintas dentro de cada conversación. Un solo examinador (Ms Brandt). Fotos de la parte 2 distintas de la 3.
+- Modelos de Writing dentro de 140–190 (174, 178, 172, 170).
+- Los cuatro audios, regrabados y comprobados con ffprobe y ffmpeg, sin errores de lectura: L1 238 s, L2 211 s, L3 155 s,
+  L4 201 s. Están todas las frases del guion.
+- citas-explicaciones: 0. repaso-banco: nada. 82 de 82 explicaciones en tres partes. ['b2', 22] añadido a EXIGIDOS.
+- npm test (597 de 597) y typecheck en verde.
+
+PENDIENTE
+- Volver a resolver a ciegas lo nuevo: lectura 2, hueco 1; lectura 3, hueco 7; lectura 4, preguntas 2 y 6; lectura 6,
+  hueco 5; lectura 7 entera (cambia el orden); Listening 1 a 4 enteros.
+- Nadie ha escuchado los audios regrabados: g-b2-listening-1-x22, g-b2-listening-2-x22, g-b2-listening-3-x22 y
+  g-b2-listening-4-x22.
+- Parecidos que se dejan: la sala de estudio del Writing 2 sale también en el C1 25 y, de pasada, en un modelo del B2 16;
+  el cine pequeño (lectura 5) toca de lejos las noches de cine del B2 20, con otra historia; la selva aparece en la
+  lectura 7 y en el Listening 3 porque los dos temas venían dados.
+
+SEGUNDA LECTURA (sesión principal, después de los arreglos): Reading y Listening enteros resueltos a ciegas sin ver la
+clave ni esta ficha: 82 de 82. Writing, Speaking y todas las explicaciones leídos: bien. Sin cambios.
