@@ -821,8 +821,26 @@ details[open] > :not(summary) { animation: aparecer 0.2s ease-out; }
 /* Kate y Luke en 3D. Mientras se bajan (o si el móvil no puede), la cara de Kate recortada del logo redondo. */
 .ayudante-avatar > * { grid-area: 1 / 1; }
 .ayudante-3d { width: 100%; height: 100%; overflow: hidden; pointer-events: none; }
-.ayudante-escenario { flex: none; display: block; width: 100%; height: clamp(170px, 34vh, 280px); padding: 0; border: 1px solid var(--line); border-radius: var(--radio); background: var(--paper2); cursor: pointer; overflow: hidden; -webkit-tap-highlight-color: transparent; }
-.ayudante-escenario[hidden] { display: block; visibility: hidden; height: 1px; border: 0; margin: 0; }
+/* Abierto: Kate y Luke de pie sobre la página, sin recuadro, y encima el bocadillo con la pregunta. La página se aclara para que se vean bien. */
+.ayudante-velo { --velo: rgba(243,238,228,.78); position: fixed; inset: 0; z-index: 40; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; gap: 14px; padding: calc(12px + env(safe-area-inset-top, 0px)) 12px env(safe-area-inset-bottom, 0px); background: var(--velo); -webkit-backdrop-filter: blur(3px); backdrop-filter: blur(3px); animation: ayudante-aparece 0.2s ease-out; }
+@media (prefers-color-scheme: dark) { .ayudante-velo { --velo: rgba(104,98,84,.82); } }
+@keyframes ayudante-aparece { from { opacity: 0; } }
+.ayudante-globazo { position: relative; flex: 0 1 auto; min-height: 120px; width: 100%; max-width: 440px; display: flex; flex-direction: column; background: var(--paper2); border: 2px solid var(--ink); border-radius: 22px; box-shadow: 0 6px 20px rgba(0,0,0,.18); }
+.ayudante-globazo > * { margin: 0 14px 10px; flex: none; }
+.ayudante-globazo > .diccionario-cabeza { margin-top: 12px; }
+.ayudante-globazo::before, .ayudante-globazo::after { content: ''; position: absolute; left: 50%; border: solid transparent; border-bottom: 0; margin: 0; }
+.ayudante-globazo::before { bottom: -15px; margin-left: -14px; border-width: 14px 14px 0; border-top-color: var(--ink); }
+.ayudante-globazo::after { bottom: -11px; margin-left: -12px; border-width: 12px 12px 0; border-top-color: var(--paper2); }
+.ayudante-globazo-dentro { flex: 0 1 auto !important; min-height: 0; overflow: auto; display: grid; gap: 10px; align-content: start; }
+.ayudante-dentro { display: contents; }
+.ayudante-globazo .ayudante-opciones { gap: 6px; }
+.ayudante-globazo .ayudante-opciones .btn { min-height: 44px; padding-block: 8px; }
+.ayudante-suelo { flex: none; width: 100%; max-width: 520px; height: clamp(230px, 50vh, 560px); height: clamp(230px, 50dvh, 560px); }
+.ayudante-escenario { display: grid; place-items: center; width: 100%; height: 100%; padding: 0; border: 0; background: none; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+.ayudante-escenario > * { grid-area: 1 / 1; }
+.ayudante-escenario > .ayudante-avatar { width: 150px; height: 150px; }
+@media (min-width: 760px) { .ayudante-velo { align-items: flex-end; padding-right: 28px; } .ayudante-suelo { max-width: 440px; height: clamp(230px, 46vh, 560px); } }
+@media (prefers-reduced-motion: reduce) { .ayudante-velo { animation: none; } }
 .ayudante-avatar img { width: 100%; height: 100%; object-fit: cover; transform: scale(2.8); transform-origin: 27% 39%; }
 .ayudante-signo { font-family: var(--display); font-weight: 700; font-size: 1.6em; }
 .ayudante-globo { max-width: min(62vw, 260px); padding: 9px 13px; border-radius: 16px 16px 4px 16px; background: var(--marker); color: var(--marker-ink); border: 1.5px solid var(--marker-ink); font-weight: 600; font-size: 14px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; box-shadow: 0 3px 10px rgba(0,0,0,.25); animation: ayudante-asoma 0.18s ease-out; }

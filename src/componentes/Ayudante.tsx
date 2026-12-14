@@ -71,30 +71,38 @@ export function Ayudante(props: Props) {
       )}
       {vista === 'diccionario' && createPortal(<PanelDiccionario inicial={marcadaAlAbrir} onCerrar={cerrar} />, document.body)}
       {vista !== null && vista !== 'diccionario' && createPortal(
-        <div className="diccionario-velo" onClick={cerrar}>
-          <div className="diccionario-panel ayudante-panel" role="dialog" aria-label={NOMBRE} onClick={(e) => e.stopPropagation()}>
+        // En la clase de Kate salen ella y Luke de pie sobre la página, con un bocadillo encima; en la versión de venta, un panel normal.
+        <div className={MODO_CLASE ? 'ayudante-velo' : 'diccionario-velo'} onClick={cerrar}>
+          <div className={`ayudante-panel ${MODO_CLASE ? 'ayudante-globazo' : 'diccionario-panel'}`} role="dialog" aria-label={NOMBRE} onClick={(e) => e.stopPropagation()}>
             <div className="diccionario-cabeza">
-              {(vista !== 'menu' || !MODO_CLASE) && <AvatarAyudante lado={44} />}
-              <h2>{NOMBRE}</h2>
+              {!MODO_CLASE && <AvatarAyudante lado={44} />}
+              <h2>{MODO_CLASE && vista === 'menu' ? pregunta(props) : NOMBRE}</h2>
               {vista !== 'menu' && <button type="button" className="btn chico sec" onClick={() => setVista('menu')}>Volver</button>}
               <button type="button" className="btn chico sec" onClick={cerrar}>Cerrar</button>
             </div>
-            {vista === 'menu' && <EscenarioAyudante />}
-            {vista === 'menu' && <Menu {...props} conDiccionario={conDiccionario} ir={setVista} />}
-            {vista === 'hacer' && props.fase === 'antes' && (
-              <Bocadillo titulo="Qué hay que hacer">
-                <ul>{queHayQueHacer(props.ejercicio).map((l) => <li key={l}>{l}</li>)}</ul>
-              </Bocadillo>
-            )}
-            {vista === 'pista' && props.fase === 'antes' && <Pistas ejercicio={props.ejercicio} activo={props.activo} />}
-            {vista === 'consejos' && <Consejos ejercicio={props.fase === 'antes' ? props.ejercicio : props.lista[0]} />}
-            {vista === 'fallos' && props.fase === 'despues' && <Fallos lista={props.lista} respuestas={props.respuestas} />}
+            <div key={vista} className={MODO_CLASE ? 'ayudante-globazo-dentro' : 'ayudante-dentro'}>
+              {vista === 'menu' && <Menu {...props} conDiccionario={conDiccionario} ir={setVista} />}
+              {vista === 'hacer' && props.fase === 'antes' && (
+                <Bocadillo titulo="Qué hay que hacer">
+                  <ul>{queHayQueHacer(props.ejercicio).map((l) => <li key={l}>{l}</li>)}</ul>
+                </Bocadillo>
+              )}
+              {vista === 'pista' && props.fase === 'antes' && <Pistas ejercicio={props.ejercicio} activo={props.activo} />}
+              {vista === 'consejos' && <Consejos ejercicio={props.fase === 'antes' ? props.ejercicio : props.lista[0]} />}
+              {vista === 'fallos' && props.fase === 'despues' && <Fallos lista={props.lista} respuestas={props.respuestas} />}
+            </div>
           </div>
+          {MODO_CLASE && <div className="ayudante-suelo" onClick={(e) => e.stopPropagation()}><EscenarioAyudante /></div>}
         </div>,
         document.body,
       )}
     </div>
   );
+}
+
+function pregunta(props: Props): string {
+  if (props.fase === 'antes') return '¿En qué te ayudo?';
+  return fallosExplicados(props.lista, props.respuestas).length > 0 ? '¿Vemos qué ha pasado?' : '¿Qué quieres mirar?';
 }
 
 function Bocadillo({ titulo, children }: { titulo: string; children: ReactNode }) {
@@ -113,7 +121,7 @@ function Menu(props: Props & { conDiccionario: boolean; ir: (v: Vista) => void }
   const nFallos = props.fase === 'despues' ? fallosExplicados(props.lista, props.respuestas).length : 0;
   return (
     <>
-      <p className="ayudante-saludo">{props.fase === 'antes' ? '¿En qué te ayudo?' : nFallos > 0 ? 'Vamos a ver qué ha pasado.' : '¿Qué quieres mirar?'}</p>
+      {!MODO_CLASE && <p className="ayudante-saludo">{pregunta(props)}</p>}
       <div className="ayudante-opciones">
         {props.fase === 'antes' && <button type="button" className="btn sec" onClick={() => ir('hacer')}>¿Qué hay que hacer aquí?</button>}
         {props.fase === 'antes' && props.conPistas && <button type="button" className="btn sec" onClick={() => ir('pista')}>Dame una pista</button>}

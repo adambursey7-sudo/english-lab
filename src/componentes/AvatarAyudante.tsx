@@ -49,12 +49,13 @@ export function AvatarAyudante({ lado = 64 }: { lado?: number }) {
   );
 }
 
-/** Kate y Luke de cuerpo entero, arriba del panel. Cada toque les hace hacer una cosa distinta. */
+/** Kate y Luke de cuerpo entero y sin fondo, debajo del bocadillo. Cambian solos cada 15 segundos, y también al tocarlos. */
 export function EscenarioAyudante() {
   const { caja, escenario } = useEscenario('panel');
   if (!MODO_CLASE) return null;
   return (
-    <button type="button" className="ayudante-escenario" hidden={!escenario} onClick={() => escenario?.toca()} aria-label="Kate y Luke: toca para ver qué hacen">
+    <button type="button" className="ayudante-escenario" onClick={() => escenario?.toca()} aria-label="Kate y Luke: toca para ver qué hacen">
+      {!escenario && <span className="ayudante-avatar"><img src={`${import.meta.env.BASE_URL}img/logo-redondo.png`} alt="" /></span>}
       <div ref={caja} className="ayudante-3d" />
     </button>
   );
