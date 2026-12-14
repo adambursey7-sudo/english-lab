@@ -1,0 +1,77 @@
+REVISIÓN UNO A UNO · C1 examen 35 (nuevo, hecho con el generador afinado)
+Fecha: 14/12/2026, tanda 20. Resuelto entero sin ver la clave (por un revisor aparte) y comparado después.
+
+VEREDICTO: LISTO CON CAMBIOS (las seis transformaciones eran las de siempre o de nivel B2; dos extractos del Listening 1
+repetían los C1 33 y 34; una redacción repetía el C1 34; la lectura 1 tenía huecos de nivel bajo). Un audio
+regrabado. Lo nuevo lo escribió el mismo revisor: falta que otra sesión lo resuelva a ciegas (lista en PENDIENTE).
+
+CÓMO SE HIZO
+- Generador afinado (C:\dev\examenes-lab-afinador): salió con 7,9 porque diez explicaciones de los Listening 1, 2 y 3
+  eran solo la cita en inglés; arregladas a mano y admitido con 9,7. 11 llamadas (el tope). Su máquina acertó el 91 % a
+  ciegas: lectura 2 (75 %), lectura 3 (88 %) y Listening 4 (60 %). El servicio de voces falló varias veces.
+- Temas, uno por parte: rituales y superstición en deportistas, los ayudantes olvidados de descubrimientos famosos, el
+  efecto placebo, publicidad para niños, el lenguaje con el que hablamos del clima, el desorden y lo que cuesta tirar
+  cosas, voces artificiales y confianza, aficionados que apuntan el tiempo, liderazgo y culto a la seguridad en uno
+  mismo, la nostalgia como enfermedad olvidada, aprender del fracaso en la formación científica.
+
+RESULTADO A CIEGAS
+- 86 de 86 (Reading y Use of English 52 de 52, Listening 34 de 34), sobre el examen tal como llegó. Ninguna distinta.
+- Las tres partes que falló la máquina del generador, miradas pregunta a pregunta: en las lecturas 2 y 3 y en el
+  Listening 4 solo hay una respuesta defendible. No se sabe qué falló la máquina.
+- Ojo: salida\rev-c1-35.json tiene las respuestas de la versión de llegada; ya no sirve para comparar las lecturas 2, 3
+  (la 7) y 4, ni vale como prueba del Listening 1.
+
+LO QUE HE CAMBIADO
+- Lectura 1, huecos 1, 5 y 8: eran de nivel B1-B2 y con opciones imposibles («without of», «ended a flight»). Ahora:
+  regardless con otras tres opciones, «flatly refused» y «work wonders».
+- Lectura 2, huecos 4, 5, 6 y 7: la respuesta era «that» en dos huecos y «which» en otros dos, y «so» y «without» ya eran
+  respuestas de los C1 34 y 32. Ahora: Had, by, what y out.
+- Lectura 3, hueco 7: la respuesta (belief) se leía en las lecturas 1 y 8. Ahora PERCEIVE → perception.
+- Lectura 4: NUEVA ENTERA. WISH, SAID y SOONER salen casi siempre; SHOULD, ADVISED y PROVIDED eran de nivel B2. Ahora
+  TROUBLE, BLAME, KNOWLEDGE, VERGE, LED y GUARD; ninguna había salido como palabra clave en los C1 del generador.
+- Lectura 7: el doctor Sandhu hablaba de sí con «they explain» y se confundía con el «They point to studies» del hueco 3.
+  Ahora «he explains». Mismas letras.
+- Lectura 8, pregunta 10: decía que se rechazó trabajo por cómo se habrían conseguido las voces, pero el texto solo
+  hablaba del precio. Arreglada la frase del texto. Misma letra.
+- Listening 1 (regrabado): el extracto 1 era la compra de una lavadora con garantía y un hermano, como en el C1 33 → un
+  día de figurante en una película. En el 3, lo inesperado era la soledad, igual que en el C1 34 → no saber cuándo parar
+  de trabajar. En el 2, mismo asunto, pero ahora las respuestas falsas se oyen y se descartan. Mismas letras.
+- Listening 3, preguntas 1, 2, 3, 4 y 6: siete opciones falsas no tenían nada que ver con lo que se oye; ahora chocan con
+  algo que se dice. Audio y letras, iguales.
+- Listening 4, primera lista: cuatro opciones correctas copiaban el audio («handwriting», «accent»…) y la de las
+  celebraciones también valía para la boda de la cuarta persona. Reescritas. Audio y letras, iguales.
+- Writing 1: una de las tres ideas era prestar herramientas, el tema del essay del C1 34 → sala de ensayo. El modelo
+  copiaba dos opiniones del enunciado casi enteras; ahora las dice con otras palabras.
+- Writing 2, tarea 1: una antigua ruta de comerciantes a pie, como el Listening 1 del C1 34 → un intercambio de casas
+  (enunciado, modelo y criterios nuevos).
+- Speaking 1: tres preguntas que salían en casi todos. Speaking 2, segundas fotos: gente que actúa ante otros, como en el
+  C1 34 → gente que no sabe qué elegir. Speaking 3: la pregunta era cómo ayudar y una «ayuda» era la presión por
+  publicar; pregunta, una idea y decisión final nuevas.
+- Nombres repetidos (Gideon salía dos veces en este mismo examen): Rhiannon, Gideon Lamprecht, Mehmet, Emeka, Mbeki,
+  Verity, Edith, Nell e Isla → Jocasta, Winslow, Zeki, Tobiah, Vandersteen, Tabitha, Jessamy, Lowri y Junia.
+- Explicaciones: escritas las de todo lo anterior y las diez de la lectura 8, que eran casi solo una cita. En español,
+  comillas españolas en todo el examen y fuera el «Se escribe…» que parecía dar por bueno el error.
+
+LO QUE ESTÁ BIEN
+- Listening 2: una sola palabra posible en cada hueco; ninguna respuesta se lee en otra parte. Sin cambios en el audio.
+- Letras: lectura 1 D C B D B A A C; 5, A D C C B D; 6, B D C A; 7, E B G A D C; 8, B E A D C F E A C D;
+  Listening 1, B C A C B A; 3, A B D D C B; 4, E B H G C y C F B E H. Sin series entre partes.
+- Un solo examinador (Ms Ulverston). Fotos de la parte 2 distintas de la parte 3. Voces distintas en cada conversación.
+- Modelos del Writing entre 223 y 247 palabras.
+- Los cuatro audios se leen enteros con ffprobe y ffmpeg, sin errores: 229 s, 190 s, 197 s y 183 s.
+- citas-explicaciones: 0. repaso-banco: nada. 86 de 86 explicaciones en tres partes. npm test (602 de 602) y typecheck
+  en verde. ['c1', 35] añadido a EXIGIDOS.
+
+PENDIENTE
+- Volver a resolver a ciegas lo nuevo: lectura 1 (1, 5 y 8), lectura 2 (4, 5, 6 y 7), lectura 3 (7), lectura 4 entera,
+  lectura 7 (hueco 1), lectura 8 (10), Listening 1 entero, Listening 3 (1, 2, 3, 4 y 6) y Listening 4 (1 a 5).
+- Nadie ha escuchado el audio regrabado: g-c1-listening-1-x35.
+- Parecidos que se dejan: la propuesta de un club a mediodía (C1 29, con otro club); los timbres con cámara salen también
+  en el Listening 2 del C1 24 y en un B2; la lectura 2 y el Listening 2 del C1 33 (nombres olvidados) tocan el mismo
+  asunto con otra historia; en el Listening 2 pocas respuestas falsas se oyen, pero cambiarlo obligaba a regrabar.
+- Temas delicados: solo de pasada (una operación de garganta en la lectura 8, los cuadernos de quienes murieron en el
+  Listening 2). No hace falta cambiarlos.
+- Para el generador: siguen saliendo WISH, SAID y SOONER; y conviene pasarle las situaciones del Listening 1 anteriores.
+
+SEGUNDA LECTURA (sesión principal, después de los arreglos): Reading y Listening enteros resueltos a ciegas sin ver la
+clave ni esta ficha: 86 de 86. Writing, Speaking y todas las explicaciones leídos: bien. Sin cambios.
