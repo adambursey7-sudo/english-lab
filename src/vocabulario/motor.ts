@@ -9,17 +9,17 @@ export type TipoJuego = 'tarjetas' | 'emparejar' | 'dictado' | 'escuchar' | 'com
 export interface InfoJuego { id: TipoJuego; titulo: string; descripcion: string; icono: string; porRonda: number }
 
 export const JUEGOS: InfoJuego[] = [
-  { id: 'tarjetas', titulo: 'Tarjetas', descripcion: 'Oyes la palabra, piensas qué significa y das la vuelta.', icono: '🃏', porRonda: 10 },
-  { id: 'emparejar', titulo: 'Emparejar', descripcion: 'Une cada palabra con su significado.', icono: '🔗', porRonda: 6 },
-  { id: 'dictado', titulo: 'Escuchar y escribir', descripcion: 'Oyes una palabra y la escribes bien.', icono: '✍️', porRonda: 8 },
-  { id: 'escuchar', titulo: 'Escuchar y elegir', descripcion: 'Oyes una palabra y eliges cuál es.', icono: '👂', porRonda: 10 },
-  { id: 'completar', titulo: 'Completar la frase', descripcion: 'Elige lo que falta en la frase.', icono: '🧩', porRonda: 8 },
-  { id: 'parejas', titulo: 'Parejas', descripcion: 'Da la vuelta a las cartas y encuentra cada palabra con su traducción.', icono: '🧠', porRonda: 6 },
-  { id: 'contrarreloj', titulo: 'Contrarreloj', descripcion: 'Un minuto: ¿cuántas aciertas?', icono: '⏱️', porRonda: 40 },
-  { id: 'escalada', titulo: 'La escalada', descripcion: 'Cada acierto sube la montaña. Si fallas bajas, pero nunca por debajo del último campamento.', icono: '⛰️', porRonda: 14 },
-  { id: 'preposicion', titulo: '¿Qué preposición va?', descripcion: 'depend ___ → on', icono: '📍', porRonda: 10 },
-  { id: 'phrasal', titulo: 'Monta el phrasal verb', descripcion: 'call + off = cancelar', icono: '🧱', porRonda: 8 },
-  { id: 'familias', titulo: 'Familias de palabras', descripcion: 'forgive, forgiveness, unforgiving: elige la que encaja.', icono: '🌳', porRonda: 8 },
+  { id: 'tarjetas', titulo: 'Flashcards', descripcion: 'Hear the word, think of its meaning, then flip the card.', icono: '🃏', porRonda: 10 },
+  { id: 'emparejar', titulo: 'Match up', descripcion: 'Match each word with its meaning.', icono: '🔗', porRonda: 6 },
+  { id: 'dictado', titulo: 'Listen and write', descripcion: 'Hear a word and spell it correctly.', icono: '✍️', porRonda: 8 },
+  { id: 'escuchar', titulo: 'Listen and choose', descripcion: 'Hear a word and pick the right one.', icono: '👂', porRonda: 10 },
+  { id: 'completar', titulo: 'Complete the sentence', descripcion: 'Choose the missing word in the sentence.', icono: '🧩', porRonda: 8 },
+  { id: 'parejas', titulo: 'Memory', descripcion: 'Turn over the cards and find each word and its translation.', icono: '🧠', porRonda: 6 },
+  { id: 'contrarreloj', titulo: 'Beat the clock', descripcion: 'One minute: how many can you get right?', icono: '⏱️', porRonda: 40 },
+  { id: 'escalada', titulo: 'The climb', descripcion: 'Every right answer takes you up the mountain. Get one wrong and you slip down, but never below your last camp.', icono: '⛰️', porRonda: 14 },
+  { id: 'preposicion', titulo: 'Which preposition?', descripcion: 'depend ___ → on', icono: '📍', porRonda: 10 },
+  { id: 'phrasal', titulo: 'Build the phrasal verb', descripcion: 'call + off = cancel', icono: '🧱', porRonda: 8 },
+  { id: 'familias', titulo: 'Word families', descripcion: 'forgive, forgiveness, unforgiving: pick the one that fits.', icono: '🌳', porRonda: 8 },
 ];
 
 /** Todos los que tienen cuenta (sale al entrar en la PAU). El invitado no: no se le guarda el progreso. */

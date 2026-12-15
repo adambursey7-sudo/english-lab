@@ -60,9 +60,9 @@ async function contestar(p, bien) {
     const enunciado = txt('.voc-pregunta > .silencio');
     const todas = VOCABULARIO.palabras;
     const boton = (t) => [...document.querySelectorAll('.voc-opcion')].find((b) => b.textContent === t);
-    if (/dale la vuelta/.test(enunciado)) { document.querySelector('.voc-pregunta > .btn').click(); await new Promise((r) => setTimeout(r, 60)); document.querySelectorAll('.voc-pregunta .fila-botones .btn')[bien ? 1 : 0].click(); return { juego: 'tarjetas' }; }
-    if (/Escríbela/.test(enunciado)) { const es = txt('.voc-significado'); return { juego: 'dictado', escribir: bien ? todas.filter((q) => q.es === es).map((q) => q.dice) : ['zzz'] }; }
-    if (/Monta/.test(enunciado)) {
+    if (/flip the card/.test(enunciado)) { document.querySelector('.voc-pregunta > .btn').click(); await new Promise((r) => setTimeout(r, 60)); document.querySelectorAll('.voc-pregunta .fila-botones .btn')[bien ? 1 : 0].click(); return { juego: 'tarjetas' }; }
+    if (/Write it in English/.test(enunciado)) { const es = txt('.voc-significado'); return { juego: 'dictado', escribir: bien ? todas.filter((q) => q.es === es).map((q) => q.dice) : ['zzz'] }; }
+    if (/Build the phrasal/.test(enunciado)) {
       const es = txt('.voc-significado');
       const z = m.piezasPhrasal(todas.find((q) => q.tipo === 'pv' && q.es === es && boton(m.piezasPhrasal(q).verbo) && boton(m.piezasPhrasal(q).particula)));
       const [v, x] = document.querySelectorAll('.voc-columna');
@@ -71,13 +71,13 @@ async function contestar(p, bien) {
       [...x.children].find((b) => (b.textContent === z.particula) === bien).click();
       return { juego: 'phrasal' };
     }
-    if (/has oído/.test(enunciado)) { document.querySelector('.voc-pregunta .voc-opcion').click(); return { juego: 'escuchar', azar: true }; }
+    if (/did you hear/.test(enunciado)) { document.querySelector('.voc-pregunta .voc-opcion').click(); return { juego: 'escuchar', azar: true }; }
     const frase = txt('.voc-frase');
-    const prep = /preposición/.test(enunciado);
+    const prep = /preposition/.test(enunciado);
     const q = todas.find((x) => (prep ? x.tipo === 'prep' && m.fraseSinPreposicion(x) === frase : m.fraseConHueco(x) === frase));
     const buenas = prep ? m.preposicionesDe(q) : [q.dice];
     [...document.querySelectorAll('.voc-opcion')].find((b) => buenas.includes(b.textContent) === bien).click();
-    return { juego: prep ? 'preposicion' : /familia/.test(enunciado) ? 'familias' : 'completar' };
+    return { juego: prep ? 'preposicion' : /family/.test(enunciado) ? 'familias' : 'completar' };
   }, bien);
   if (que.escribir) { await p.locator('.voc-escribir input').fill(que.escribir[0]); await p.locator('.voc-escribir .btn[type=submit]').click(); }
   if (que.juego !== 'tarjetas') {
@@ -140,13 +140,13 @@ for (; vueltas < 30 && (await p.locator('.nota-grande').count()) === 0; vueltas+
 }
 const nota = (await p.locator('.cifra').innerText()).replace(/\s+/g, ' ');
 const buenas = Number(nota.split(' ')[0]);
-prueba('La ronda es de 10 y las falladas vuelven a salir', nota.includes('de 10') && vueltas === 20 - buenas, `${nota}, ${vueltas} preguntas, juegos: ${[...vistos].join(', ')}`);
+prueba('La ronda es de 10 y las falladas vuelven a salir', nota.includes('of 10') && vueltas === 20 - buenas, `${nota}, ${vueltas} preguntas, juegos: ${[...vistos].join(', ')}`);
 await foto(p, '3-fin-de-ronda');
-await p.getByRole('button', { name: 'Volver al inicio' }).click();
+await p.getByRole('button', { name: 'Back to home' }).click();
 await p.waitForFunction((n) => [...document.querySelectorAll('.voc-tabla li.yo')].some((x) => x.textContent.includes('Aroa') && x.textContent.endsWith(String(n))), buenas, { timeout: 10000 }).catch(() => {});
 f = await filas();
-prueba('Sus puntos suben a la clasificación', f.some((x) => /Aroa \(tú\)/.test(x) && x.trim().endsWith(String(buenas))), f.join(' | ').replace(/\n/g, ' '));
-prueba('El inicio cuenta las palabras vistas', /Has visto 10 de 395/.test(await p.locator('.voc-ronda').innerText()));
+prueba('Sus puntos suben a la clasificación', f.some((x) => /Aroa \(you\)/.test(x) && x.trim().endsWith(String(buenas))), f.join(' | ').replace(/\n/g, ' '));
+prueba('El inicio cuenta las palabras vistas', /You’ve seen 10 of 395/.test(await p.locator('.voc-ronda').innerText()));
 await foto(p, '4-inicio-despues');
 
 // ---- 2b. Cierra la app a media ronda ----
@@ -160,7 +160,7 @@ await p.waitForFunction((n) => document.querySelector('.voc-tabla li.yo b')?.tex
 prueba('Cerrar la app a media ronda no pierde los puntos', (await p.locator('.voc-tabla li.yo b').innerText()) === String(buenas + media), `${buenas} + ${media}`);
 
 // ---- 3. La sala: los once juegos ----
-await p.getByRole('button', { name: 'Ver los juegos' }).click();
+await p.getByRole('button', { name: 'See the games' }).click();
 await foto(p, '5-sala', true);
 prueba('La sala tiene los once juegos', (await p.locator('.lista .tarjeta').count()) === 11);
 const esperado = await p.evaluate(async () => { const { VOCABULARIO } = await import('/src/vocabulario/datos.ts'); const m = await import('/src/vocabulario/motor.ts'); return VOCABULARIO.listas.map((l) => [l.corto, m.JUEGOS.map((g) => l.palabras.filter((x) => m.sirve(g.id, x)).length < 4)]); });
@@ -169,14 +169,14 @@ for (const [corto, apagados] of esperado) {
   const hay = await p.locator('.lista .tarjeta').evaluateAll((bs) => bs.map((b) => b.disabled));
   prueba(`Juegos apagados en «${corto}» solo si no hay palabras`, JSON.stringify(hay) === JSON.stringify(apagados), `${hay.filter(Boolean).length} apagados`);
 }
-await p.getByRole('button', { name: 'Todas', exact: true }).click();
+await p.getByRole('button', { name: 'All', exact: true }).click();
 for (const titulo of await p.locator('.lista .tarjeta b').allInnerTexts()) {
   await p.locator('.lista .tarjeta', { has: p.getByText(titulo, { exact: true }) }).click();
   await p.waitForSelector('.voc-juego');
-  if (titulo === 'Emparejar' || titulo === 'Parejas') {
+  if (titulo === 'Match up' || titulo === 'Memory') {
     await foto(p, `6-${titulo}`);
     const pares = await p.evaluate(async () => { const { VOCABULARIO } = await import('/src/vocabulario/datos.ts'); const m = await import('/src/vocabulario/motor.ts'); return VOCABULARIO.palabras.map((q) => [q.dice, m.primera(q)]); });
-    if (titulo === 'Emparejar') {
+    if (titulo === 'Match up') {
       const en = p.locator('.voc-columna').nth(0).locator('button');
       const es = p.locator('.voc-columna').nth(1).locator('button');
       const textos = await es.allInnerTexts();
@@ -185,7 +185,7 @@ for (const titulo of await p.locator('.lista .tarjeta b').allInnerTexts()) {
       const cartas = p.locator('.voc-carta');
       const n = await cartas.count();
       const texto = [];
-      for (let i = 0; i < n; i += 2) { for (const k of [i, i + 1]) { await cartas.nth(k).click(); texto[k] = await cartas.nth(k).innerText(); } if (i === 2) await foto(p, '6-Parejas-abiertas'); await p.waitForTimeout(1250); }
+      for (let i = 0; i < n; i += 2) { for (const k of [i, i + 1]) { await cartas.nth(k).click(); texto[k] = await cartas.nth(k).innerText(); } if (i === 2) await foto(p, '6-Memory-abiertas'); await p.waitForTimeout(1250); }
       for (let i = 0; i < n; i++) {
         if ((await cartas.nth(i).getAttribute('class')).includes('ok')) continue;
         const k = texto.findIndex((x, y) => y !== i && pares.some(([a, b]) => (a === texto[i] && b === x) || (b === texto[i] && a === x)));
@@ -193,12 +193,12 @@ for (const titulo of await p.locator('.lista .tarjeta b').allInnerTexts()) {
       }
     }
     await seguir(p);
-  } else if (titulo === 'Contrarreloj') {
+  } else if (titulo === 'Beat the clock') {
     for (let i = 0; i < 3; i++) { await p.locator('.voc-opcion').first().click(); if (i === 1) await foto(p, '6-Contrarreloj'); await p.waitForTimeout(1150); }
     prueba('El contrarreloj baja', Number.parseInt(await p.locator('.voc-marcador b').innerText(), 10) < 60);
-    await p.getByRole('button', { name: 'Salir' }).click();
+    await p.getByRole('button', { name: 'Exit' }).click();
     continue;
-  } else if (titulo === 'La escalada') {
+  } else if (titulo === 'The climb') {
     // Elige la buena o una mala mirando las listas y espera a que salga la pregunta siguiente (o la cima).
     const responder = async (bien) => {
       await p.evaluate(async (bien) => {
@@ -221,14 +221,14 @@ for (const titulo of await p.locator('.lista .tarjeta b').allInnerTexts()) {
       await cabe(p, titulo);
     }
     prueba('La escalada sube con los aciertos y baja con los fallos, sin pasar del campamento', alturas.join() === '100,200,300,400,400,500,400,400', alturas.join(' '));
-    prueba('La escalada avisa de cuál era la buena', /^Era «.+»: .+\. El campamento te sujeta/.test(await p.locator('.voc-aviso').innerText()), await p.locator('.voc-aviso').innerText());
+    prueba('La escalada avisa de cuál era la buena', /^It was “.+”: .+\. Your camp holds you/.test(await p.locator('.voc-aviso').innerText()), await p.locator('.voc-aviso').innerText());
     for (let i = 0; i < 12 && (await p.locator('.voc-opcion').count()) > 0; i++) await responder(true);
-    prueba('La escalada llega a la cima', /Cima.*1000 metros/.test(await p.locator('.voc-respuesta').innerText().catch(() => '')) && /en 14 preguntas/.test(await p.locator('.voc-respuesta').innerText()));
+    prueba('La escalada llega a la cima', /Summit.*1000 metres/.test(await p.locator('.voc-respuesta').innerText().catch(() => '')) && /in 14 questions/.test(await p.locator('.voc-respuesta').innerText()));
     await foto(p, '6-La-escalada-cima');
     await seguir(p);
   } else {
     for (let i = 0; i < 25 && (await p.locator('.nota-grande').count()) === 0; i++) {
-      if (titulo === 'Tarjetas' && i === 0) await foto(p, '6-Tarjetas');
+      if (titulo === 'Flashcards' && i === 0) await foto(p, '6-Tarjetas');
       const j = await contestar(p, true);
       if (i === 0 && j !== 'tarjetas') await foto(p, `6-${j}`);
       await cabe(p, titulo);
@@ -236,8 +236,8 @@ for (const titulo of await p.locator('.lista .tarjeta b').allInnerTexts()) {
     }
   }
   const fin = (await p.locator('.cifra').innerText().catch(() => 'no termina')).replace(/\s+/g, ' ');
-  prueba(`Juego terminado: ${titulo}`, /^\d+ de \d+$/.test(fin), fin);
-  await p.getByRole('button', { name: 'Ver los juegos' }).click();
+  prueba(`Juego terminado: ${titulo}`, /^\d+ of \d+$/.test(fin), fin);
+  await p.getByRole('button', { name: 'See the games' }).click();
 }
 
 // ---- 4. El audio existe para todas ----
@@ -269,10 +269,10 @@ await foto(oscuro, '8-inicio-oscuro');
 // ---- 6. Con el PC de Adam apagado ----
 procesos[0].kill();
 const sinPc = await movil('maria');
-await sinPc.waitForFunction(() => /No se ha podido/.test(document.querySelector('.voc-tabla')?.textContent ?? ''), null, { timeout: 15000 }).catch(() => {});
+await sinPc.waitForFunction(() => /couldn’t load/.test(document.querySelector('.voc-tabla')?.textContent ?? ''), null, { timeout: 15000 }).catch(() => {});
 // Para entonces la app ya ha preguntado por el PIN y no le han contestado: no por eso se echa a nadie.
 prueba('Con el PC apagado, quien ya había entrado sigue dentro', (await sinPc.evaluate(() => localStorage.getItem('english-lab.sesion'))) === 'maria:1234' && (await sinPc.locator('#buscar-usuario').count()) === 0);
-prueba('Con el PC apagado lo dice y se puede jugar', /subirán solos/.test(await sinPc.locator('.voc-tabla').innerText()) && (await sinPc.locator('.voc-ronda .btn').first().isEnabled()));
+prueba('Con el PC apagado lo dice y se puede jugar', /upload on their own/.test(await sinPc.locator('.voc-tabla').innerText()) && (await sinPc.locator('.voc-ronda .btn').first().isEnabled()));
 
 const raros = errores.filter((e) => !/Failed to load resource|ERR_CONNECTION/.test(e));
 prueba('Sin errores en la página', raros.length === 0, [...new Set(raros)].join(' | ').slice(0, 600));

@@ -18,20 +18,20 @@ interface Avisos {
 function BotonesOir({ p }: { p: Ficha }) {
   return (
     <span className="voc-oir">
-      <button type="button" className="btn chico sec" onClick={() => decir(p)}>Oír</button>
-      <button type="button" className="btn chico sec" onClick={() => decir(p, true)}>Más lento</button>
+      <button type="button" className="btn chico sec" onClick={() => decir(p)}>Listen</button>
+      <button type="button" className="btn chico sec" onClick={() => decir(p, true)}>Slower</button>
     </span>
   );
 }
 
 const ENUNCIADO: Record<JuegoSuelto, string> = {
-  tarjetas: '¿Qué significa? Piénsalo y dale la vuelta.',
-  dictado: 'Escríbela en inglés',
-  escuchar: '¿Qué palabra has oído?',
-  completar: '¿Qué falta en la frase?',
-  preposicion: '¿Qué preposición va?',
-  phrasal: 'Monta el phrasal verb',
-  familias: '¿Qué palabra de la familia encaja?',
+  tarjetas: 'What does it mean? Think, then flip the card.',
+  dictado: 'Write it in English',
+  escuchar: 'Which word did you hear?',
+  completar: 'What is missing from the sentence?',
+  preposicion: 'Which preposition goes here?',
+  phrasal: 'Build the phrasal verb',
+  familias: 'Which word from the family fits?',
 };
 
 // ---- Preguntas sueltas, una detrás de otra ----
@@ -58,20 +58,20 @@ export function Serie({ pasos, onPalabra, onFin }: Avisos & { pasos: Paso[] }) {
   const { p, juego } = paso;
   return (
     <div className="voc-juego">
-      <div className="voc-avance" role="progressbar" aria-label="Preguntas" aria-valuemin={0} aria-valuemax={cola.length} aria-valuenow={i}>
+      <div className="voc-avance" role="progressbar" aria-label="Questions" aria-valuemin={0} aria-valuemax={cola.length} aria-valuenow={i}>
         <span style={{ width: `${(i / cola.length) * 100}%` }} />
       </div>
-      <p className="silencio pequeno">{i + 1} de {cola.length}{paso.repetida ? ' · Otra vez, para que se quede' : ''}</p>
+      <p className="silencio pequeno">{i + 1} of {cola.length}{paso.repetida ? ' · Once more, so it sticks' : ''}</p>
       <Pregunta key={i} p={p} juego={juego} hecho={hecho} onContestar={contestar} onSeguir={seguir} />
       {hecho !== null && juego !== 'tarjetas' && (
         <div className={`voc-respuesta ${hecho ? 'ok' : 'ko'}`} role="status">
-          <b>{hecho ? 'Bien' : <>Era <span lang="en">«{p.dice}»</span></>}</b>
+          <b>{hecho ? 'Correct!' : <>It was <span lang="en">“{p.dice}”</span></>}</b>
           <span><span lang="en">{p.dice}</span>: {p.es}</span>
           <span className="voc-ejemplo" lang="en">{fraseEntera(p)}</span>
           <BotonesOir p={p} />
         </div>
       )}
-      {hecho !== null && juego !== 'tarjetas' && <button type="button" className="btn" autoFocus onClick={seguir}>{i + 1 >= cola.length ? 'Terminar' : 'Seguir'}</button>}
+      {hecho !== null && juego !== 'tarjetas' && <button type="button" className="btn" autoFocus onClick={seguir}>{i + 1 >= cola.length ? 'Finish' : 'Next'}</button>}
     </div>
   );
 }
@@ -107,11 +107,11 @@ function Tarjeta({ p, hecho, onContestar, onSeguir }: Omit<PropsPregunta, 'juego
           <p className="silencio" lang="en">{p.def}</p>
           <p className="voc-ejemplo" lang="en">{fraseEntera(p)}</p>
           <div className="fila-botones">
-            <button type="button" className="btn sec" onClick={() => onContestar(false)}>No la sabía</button>
-            <button type="button" className="btn" onClick={() => onContestar(true)}>La sabía</button>
+            <button type="button" className="btn sec" onClick={() => onContestar(false)}>I didn't know it</button>
+            <button type="button" className="btn" onClick={() => onContestar(true)}>I knew it</button>
           </div>
         </>
-      ) : <button type="button" className="btn" autoFocus onClick={() => setVuelta(true)}>Dar la vuelta</button>}
+      ) : <button type="button" className="btn" autoFocus onClick={() => setVuelta(true)}>Flip the card</button>}
     </>
   );
 }
@@ -122,8 +122,8 @@ function Escribir({ p, hecho, onContestar }: Omit<PropsPregunta, 'juego' | 'onSe
     <form className="voc-escribir" onSubmit={(e) => { e.preventDefault(); if (valor.trim() && hecho === null) onContestar(aciertaEscrita(p, valor)); }}>
       <p className="voc-significado">{p.es}</p>
       <BotonesOir p={p} />
-      <input className={`campo${hecho === null ? '' : hecho ? ' voc-ok' : ' voc-ko'}`} lang="en" autoFocus autoComplete="off" autoCorrect="off" autoCapitalize="none" spellCheck={false} value={valor} readOnly={hecho !== null} onChange={(e) => setValor(e.target.value)} aria-label="Escribe la palabra en inglés" placeholder="Escribe lo que oyes" />
-      {hecho === null && <button type="submit" className="btn" disabled={!valor.trim()}>Comprobar</button>}
+      <input className={`campo${hecho === null ? '' : hecho ? ' voc-ok' : ' voc-ko'}`} lang="en" autoFocus autoComplete="off" autoCorrect="off" autoCapitalize="none" spellCheck={false} value={valor} readOnly={hecho !== null} onChange={(e) => setValor(e.target.value)} aria-label="Type the word in English" placeholder="Type what you hear" />
+      {hecho === null && <button type="submit" className="btn" disabled={!valor.trim()}>Check</button>}
     </form>
   );
 }
@@ -171,8 +171,8 @@ function Montar({ p, hecho, onContestar }: Omit<PropsPregunta, 'juego' | 'onSegu
       <p className="voc-significado">{p.es}</p>
       <p className="voc-montado" lang="en" aria-live="polite">{verbo ?? '…'} {particula ?? '…'}</p>
       <div className="voc-dos">
-        <div className="voc-columna" role="group" aria-label="Verbo">{verbos.map((v) => pieza(v, v === buena.verbo, v === verbo, () => elegir(v, particula)))}</div>
-        <div className="voc-columna" role="group" aria-label="Partícula">{particulas.map((x) => pieza(x, x === buena.particula, x === particula, () => elegir(verbo, x)))}</div>
+        <div className="voc-columna" role="group" aria-label="Verb">{verbos.map((v) => pieza(v, v === buena.verbo, v === verbo, () => elegir(v, particula)))}</div>
+        <div className="voc-columna" role="group" aria-label="Particle">{particulas.map((x) => pieza(x, x === buena.particula, x === particula, () => elegir(verbo, x)))}</div>
       </div>
     </>
   );
@@ -223,17 +223,17 @@ export function Emparejar({ palabras, onPalabra, onFin }: Avisos & { palabras: F
   );
   return (
     <div className="voc-juego">
-      <div className="voc-marcador"><span>Une cada palabra con su significado</span><b>{segundos} s</b></div>
+      <div className="voc-marcador"><span>Match each word with its meaning</span><b>{segundos} s</b></div>
       <div className="voc-dos">
         <div className="voc-columna">{palabras.map((p) => boton(p, 'en'))}</div>
         <div className="voc-columna">{derecha.map((p) => boton(p, 'es'))}</div>
       </div>
       {acabado ? (
         <>
-          <p className="voc-respuesta ok" role="status"><b>Hecho en {segundos} segundos</b></p>
-          <button type="button" className="btn" autoFocus onClick={onFin}>Terminar</button>
+          <p className="voc-respuesta ok" role="status"><b>Done in {segundos} seconds</b></p>
+          <button type="button" className="btn" autoFocus onClick={onFin}>Finish</button>
         </>
-      ) : <p className="silencio pequeno">Cada error suma un segundo.</p>}
+      ) : <p className="silencio pequeno">Each mistake adds one second.</p>}
     </div>
   );
 }
@@ -271,14 +271,14 @@ export function Parejas({ palabras, onPalabra, onFin }: Avisos & { palabras: Fic
   };
   return (
     <div className="voc-juego">
-      <p className="silencio">Encuentra cada palabra con su traducción.</p>
+      <p className="silencio">Find each word and its translation.</p>
       <div className="voc-cartas">
         {cartas.map((c, k) => {
           const visible = abiertas.includes(c.clave) || hechas.includes(c.p.id);
-          return <button key={c.clave} type="button" className={`voc-carta${visible ? ' abierta' : ''}${hechas.includes(c.p.id) ? ' ok' : ''}`} lang={visible && c.en ? 'en' : undefined} aria-label={visible ? undefined : `Carta ${k + 1}, boca abajo`} onClick={() => tocar(c)}>{visible ? (c.en ? c.p.dice : primera(c.p)) : '?'}</button>;
+          return <button key={c.clave} type="button" className={`voc-carta${visible ? ' abierta' : ''}${hechas.includes(c.p.id) ? ' ok' : ''}`} lang={visible && c.en ? 'en' : undefined} aria-label={visible ? undefined : `Card ${k + 1}, face down`} onClick={() => tocar(c)}>{visible ? (c.en ? c.p.dice : primera(c.p)) : '?'}</button>;
         })}
       </div>
-      {hechas.length === palabras.length && <button type="button" className="btn" autoFocus onClick={onFin}>Terminar</button>}
+      {hechas.length === palabras.length && <button type="button" className="btn" autoFocus onClick={onFin}>Finish</button>}
     </div>
   );
 }
@@ -305,8 +305,8 @@ export function Contrarreloj({ palabras, onPalabra, onFin }: Avisos & { palabras
   if (acabado) {
     return (
       <div className="voc-juego">
-        <p className="voc-respuesta ok" role="status"><b>{palabras[i] ? 'Se acabó el tiempo' : 'Las has hecho todas'}</b><span>{aciertos} {aciertos === 1 ? 'acierto' : 'aciertos'} en un minuto</span></p>
-        <button type="button" className="btn" autoFocus onClick={onFin}>Ver cómo ha ido</button>
+        <p className="voc-respuesta ok" role="status"><b>{palabras[i] ? 'Time is up!' : 'You did them all!'}</b><span>{aciertos} right {aciertos === 1 ? 'answer' : 'answers'} in one minute</span></p>
+        <button type="button" className="btn" autoFocus onClick={onFin}>See how you did</button>
       </div>
     );
   }
@@ -320,7 +320,7 @@ export function Contrarreloj({ palabras, onPalabra, onFin }: Avisos & { palabras
   };
   return (
     <div className="voc-juego">
-      <div className="voc-marcador"><span>{aciertos} {aciertos === 1 ? 'acierto' : 'aciertos'}</span><b className={quedan <= 10 ? 'poco' : ''}>{quedan} s</b></div>
+      <div className="voc-marcador"><span>{aciertos} right</span><b className={quedan <= 10 ? 'poco' : ''}>{quedan} s</b></div>
       <div className="hoja voc-pregunta">
         <p className="voc-significado">{primera(p)}</p>
         <div className="voc-opciones">
@@ -343,7 +343,7 @@ const FIGURA = 'M0 -10V-3M0 -3l-5 6M0 -3l5 6M-6 -10L6 -6';
 function Montana({ altura, campamento }: { altura: number; campamento: number }) {
   const [x, y] = RUTA[altura];
   return (
-    <svg className="voc-monte" viewBox="0 0 360 200" preserveAspectRatio="xMidYMax meet" role="img" aria-label={`Montaña: vas por ${altura * 100} de ${CIMA * 100} metros`}>
+    <svg className="voc-monte" viewBox="0 0 360 200" preserveAspectRatio="xMidYMax meet" role="img" aria-label={`Mountain: you are at ${altura * 100} of ${CIMA * 100} metres`}>
       <circle cx="52" cy="40" r="16" fill="#f3d27c" />
       <path d="M-400 200V186L-40 180 60 96 120 150 190 80 300 170 420 110 760 186V200Z" fill="#8fa98a" />
       <path d="M-400 200V192L40 186 130 140 250 22 340 150 760 190V200Z" fill="#46683a" />
@@ -364,7 +364,7 @@ export function Escalada({ palabras, onPalabra, onFin }: Avisos & { palabras: Fi
   const [e, setE] = useState(() => empezarEscalada(palabras));
   const [p, setP] = useState(palabras[0]);
   const [elegida, setElegida] = useState<string | null>(null);
-  const [aviso, setAviso] = useState<ReactNode>('Cada acierto sube 100 metros. Los campamentos guardan la altura.');
+  const [aviso, setAviso] = useState<ReactNode>('Each right answer climbs 100 metres. Camps keep your height safe.');
   const [preguntas, setPreguntas] = useState(0);
   const contestadas = useRef(new Set<string>());
   const luego = useLuego();
@@ -373,8 +373,8 @@ export function Escalada({ palabras, onPalabra, onFin }: Avisos & { palabras: Fi
     return (
       <div className="voc-juego">
         <Montana {...e} />
-        <p className="voc-respuesta ok" role="status"><b>¡Cima! {CIMA * 100} metros</b><span>Has llegado en {preguntas} preguntas.</span></p>
-        <button type="button" className="btn" autoFocus onClick={onFin}>Ver cómo ha ido</button>
+        <p className="voc-respuesta ok" role="status"><b>Summit! {CIMA * 100} metres</b><span>You made it in {preguntas} questions.</span></p>
+        <button type="button" className="btn" autoFocus onClick={onFin}>See how you did</button>
       </div>
     );
   }
@@ -387,15 +387,15 @@ export function Escalada({ palabras, onPalabra, onFin }: Avisos & { palabras: Fi
     setElegida(q.id);
     setPreguntas((n) => n + 1);
     setE(sigue);
-    if (bien) setAviso(sigue.altura >= CIMA ? '¡Cima!' : sigue.campamento > e.campamento ? 'Campamento: de aquí ya no bajas.' : 'Bien: 100 metros más.');
-    else setAviso(<>Era <span lang="en">«{p.dice}»</span>: {primera(p)}. {sigue.altura < e.altura ? 'Bajas 100 metros.' : e.altura === 0 ? 'Sigues en la salida.' : 'El campamento te sujeta: no bajas.'}</>);
+    if (bien) setAviso(sigue.altura >= CIMA ? 'Summit!' : sigue.campamento > e.campamento ? 'Camp reached: you can’t fall below here now.' : 'Correct: 100 metres higher.');
+    else setAviso(<>It was <span lang="en">“{p.dice}”</span>: {primera(p)}. {sigue.altura < e.altura ? 'You slip down 100 metres.' : e.altura === 0 ? 'You are still at the start.' : 'Your camp holds you: you don’t slip.'}</>);
     // Al fallar se queda un momento más, para que dé tiempo a ver la buena.
     luego(() => { setElegida(null); setP(sigue.cola[0]); }, bien ? 500 : 1300);
   };
   const meta = CAMPAMENTOS.find((k) => k > e.altura);
   return (
     <div className="voc-juego">
-      <div className="voc-marcador"><span>{meta ? `Próximo campamento: ${meta * 100} m` : `Cima: ${CIMA * 100} m`}</span><b>{e.altura * 100} m</b></div>
+      <div className="voc-marcador"><span>{meta ? `Next camp: ${meta * 100} m` : `Summit: ${CIMA * 100} m`}</span><b>{e.altura * 100} m</b></div>
       <Montana {...e} />
       <p className="silencio pequeno voc-aviso" aria-live="polite">{aviso}</p>
       <div className="hoja voc-pregunta">

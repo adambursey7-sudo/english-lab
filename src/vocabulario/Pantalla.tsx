@@ -74,15 +74,15 @@ export function Vocabulario({ perfil, empezarRonda = false, onSalir }: { perfil:
     try { localStorage.setItem(claveLista(perfil.id), id); } catch { /* vale para esta vez */ }
   };
 
-  const titulo = partida ? (partida.que === 'ronda' ? 'Ronda del día' : JUEGOS.find((j) => j.id === partida.que)!.titulo) : 'Vocabulario';
+  const titulo = partida ? (partida.que === 'ronda' ? 'Daily round' : JUEGOS.find((j) => j.id === partida.que)!.titulo) : 'Vocabulary';
   const cabecera = (
     <header className="cabecera aula compacta tono-prueba">
       <div className="cabecera-dentro">
         <div style={{ minWidth: 0 }}>
-          <div className="sub">{partida ? `Vocabulario · ${lista?.corto ?? 'Todas'}` : '2.º de Bachillerato'}</div>
+          <div className="sub">{partida ? `Vocabulary · ${lista?.corto ?? 'All'}` : '2.º de Bachillerato'}</div>
           <div className="titulo">{titulo}</div>
         </div>
-        <button type="button" className="btn chico sec claro mini" onClick={partida ? salir : onSalir}>{partida ? 'Salir' : 'Volver'}</button>
+        <button type="button" className="btn chico sec claro mini" onClick={partida ? salir : onSalir}>{partida ? 'Exit' : 'Back'}</button>
       </div>
     </header>
   );
@@ -95,18 +95,18 @@ export function Vocabulario({ perfil, empezarRonda = false, onSalir }: { perfil:
         {cabecera}
         <main className="contenido">
           <div className="hoja nota-grande">
-            <div className="cifra">{bien} <span>de {fin.length}</span></div>
-            <p className="silencio">{fin.length === 0 ? 'No has contestado ninguna.' : falladas.length === 0 ? 'Todas a la primera. Volverán dentro de unos días para que no se olviden.' : 'A la primera. Las falladas vuelven mañana.'}</p>
+            <div className="cifra">{bien} <span>of {fin.length}</span></div>
+            <p className="silencio">{fin.length === 0 ? 'You didn’t answer any.' : falladas.length === 0 ? 'All right first time! They’ll come back in a few days so you don’t forget them.' : 'Right first time. The ones you missed come back tomorrow.'}</p>
           </div>
           {falladas.length > 0 && (
             <div className="hoja voc-falladas">
-              <h3>Para repasar</h3>
+              <h3>To review</h3>
               <ul>{falladas.map(({ p }) => <li key={p.id}><b lang="en">{p.dice}</b> {primera(p)}</li>)}</ul>
             </div>
           )}
-          <button type="button" className="btn" onClick={() => jugar(partida.que)}>Otra ronda</button>
-          <button type="button" className="btn sec" onClick={salir}>Ver los juegos</button>
-          <button type="button" className="btn enlace" onClick={onSalir}>Volver al inicio</button>
+          <button type="button" className="btn" onClick={() => jugar(partida.que)}>Play again</button>
+          <button type="button" className="btn sec" onClick={salir}>See the games</button>
+          <button type="button" className="btn enlace" onClick={onSalir}>Back to home</button>
         </main>
       </div>
     );
@@ -133,27 +133,27 @@ export function Vocabulario({ perfil, empezarRonda = false, onSalir }: { perfil:
       {cabecera}
       <main className="contenido">
         <section className="bloque">
-          <h2>¿Qué palabras?</h2>
-          <div className="fichas" role="group" aria-label="Lista de palabras">
-            <button type="button" className="ficha" aria-pressed={!lista} onClick={() => cambiarLista(TODAS)}>Todas</button>
+          <h2>Which words?</h2>
+          <div className="fichas" role="group" aria-label="Word list">
+            <button type="button" className="ficha" aria-pressed={!lista} onClick={() => cambiarLista(TODAS)}>All</button>
             {VOCABULARIO.listas.map((l) => <button key={l.id} type="button" className="ficha" aria-pressed={l.id === listaId} onClick={() => cambiarLista(l.id)}>{l.corto}</button>)}
           </div>
         </section>
         <section className="voc-ronda">
-          <h2>Ronda del día</h2>
-          <p>10 palabras con juegos mezclados. Las que falles vuelven a salir.</p>
+          <h2>Daily round</h2>
+          <p>10 words with mixed games. The ones you miss come back.</p>
           <Avance {...pr} />
-          <button type="button" className="btn" onClick={() => jugar('ronda')}>Empezar</button>
+          <button type="button" className="btn" onClick={() => jugar('ronda')}>Start</button>
         </section>
         <section className="bloque">
-          <h2>Juegos</h2>
+          <h2>Games</h2>
           <div className="lista">
             {JUEGOS.map((j) => {
               const hay = palabras.filter((p) => sirve(j.id, p)).length >= 4;
               return (
                 <button key={j.id} type="button" className="tarjeta" disabled={!hay} onClick={() => jugar(j.id)}>
                   <b>{j.titulo}</b>
-                  <small>{hay ? j.descripcion : 'No hay bastantes palabras de este tipo en la lista elegida'}</small>
+                  <small>{hay ? j.descripcion : 'Not enough words of this type in the chosen list'}</small>
                   <span className="flecha" aria-hidden="true">›</span>
                 </button>
               );
@@ -169,7 +169,7 @@ function Avance({ vistas, aprendidas, paraHoy, total }: ReturnType<typeof progre
   return (
     <div className="voc-progreso">
       <div className="voc-avance" aria-hidden="true"><span style={{ width: `${total === 0 ? 0 : (vistas / total) * 100}%` }} /></div>
-      <small>Has visto {vistas} de {total}{aprendidas > 0 ? ` · ${aprendidas} aprendidas` : ''}{paraHoy > 0 ? ` · ${paraHoy} para repasar hoy` : ''}</small>
+      <small>You’ve seen {vistas} of {total}{aprendidas > 0 ? ` · ${aprendidas} learnt` : ''}{paraHoy > 0 ? ` · ${paraHoy} to review today` : ''}</small>
     </div>
   );
 }
@@ -180,13 +180,13 @@ export function TarjetaVocabulario({ perfil, onRonda, onJuegos }: { perfil: Perf
   const lista = VOCABULARIO.listas.find((l) => l.id === listaGuardada(perfil.id));
   const [pr] = useState(() => progreso(lista?.palabras ?? VOCABULARIO.palabras, leerTarjetas(perfil.id)));
   return (
-    <section className="voc-ronda" aria-label="Vocabulario">
-      <h2>Vocabulario: ronda del día</h2>
-      <p>10 palabras de 2.º de Bachillerato{lista ? ` (${lista.corto})` : ''}, con juegos mezclados.</p>
+    <section className="voc-ronda" aria-label="Vocabulary">
+      <h2>Vocabulary: daily round</h2>
+      <p>10 words from 2.º de Bachillerato{lista ? ` (${lista.corto})` : ''}, with mixed games.</p>
       <Avance {...pr} />
       <div className="fila-botones">
-        <button type="button" className="btn" onClick={onRonda}>Empezar</button>
-        <button type="button" className="btn sec" onClick={onJuegos}>Ver los juegos</button>
+        <button type="button" className="btn" onClick={onRonda}>Start</button>
+        <button type="button" className="btn sec" onClick={onJuegos}>See the games</button>
       </div>
     </section>
   );

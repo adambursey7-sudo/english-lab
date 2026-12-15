@@ -28,19 +28,19 @@ export function Clasificacion({ perfil, examen }: { perfil: Perfil; examen: Exam
   const yo = lista.find((p) => p.yo);
   const arriba = toda ? lista : lista.slice(0, VISIBLES);
   return (
-    <section className="voc-tabla" aria-label={`Clasificación de ${NOMBRES_EXAMEN[examen]}`}>
-      <h2>Clasificación · {NOMBRES_EXAMEN[examen]}</h2>
-      <p className="silencio pequeno">Esta semana, un punto por acierto. De cada ejercicio cuenta tu mejor vez{examen === 'pau' ? ' y el vocabulario suma hasta 60 al día' : ''}. El lunes empieza de cero.</p>
+    <section className="voc-tabla" aria-label={`Leaderboard: ${NOMBRES_EXAMEN[examen]}`}>
+      <h2>Leaderboard · {NOMBRES_EXAMEN[examen]}</h2>
+      <p className="silencio pequeno">This week: one point per right answer. Only your best try at each exercise counts{examen === 'pau' ? ', and vocabulary adds up to 60 a day' : ''}. It starts again from zero on Monday.</p>
       {lista.length > 0 ? (
         <ol>
           {arriba.map((p, i) => <Fila key={i} p={p} />)}
           {yo && !arriba.includes(yo) && <Fila p={yo} />}
         </ol>
       ) : (
-        <p className="silencio">{estado === 'cargando' ? 'Cargando…' : estado === 'lista' ? 'Aún no hay puntos esta semana. ¡Puedes ser el primer nombre de la lista!' : 'No se ha podido cargar ahora. Tus puntos se guardan y subirán solos.'}</p>
+        <p className="silencio">{estado === 'cargando' ? 'Loading…' : estado === 'lista' ? 'No points yet this week. You could be the first name on the list!' : 'It couldn’t load right now. Your points are saved and will upload on their own.'}</p>
       )}
-      {lista.length > VISIBLES && <button type="button" className="btn enlace" onClick={() => setToda(!toda)}>{toda ? 'Ver menos' : 'Ver todos'}</button>}
-      {lista.length > 0 && estado === 'sin-conexion' && <p className="silencio pequeno">Sin conexión con la clase: es la última que se guardó.</p>}
+      {lista.length > VISIBLES && <button type="button" className="btn enlace" onClick={() => setToda(!toda)}>{toda ? 'Show less' : 'Show all'}</button>}
+      {lista.length > 0 && estado === 'sin-conexion' && <p className="silencio pequeno">No connection: this is the last one saved.</p>}
     </section>
   );
 }
@@ -49,7 +49,7 @@ function Fila({ p }: { p: { nombre: string; puntos: number; yo: boolean; puesto:
   return (
     <li className={p.yo ? 'yo' : undefined}>
       <span className={`voc-puesto p${p.puesto}`}>{p.puesto}</span>
-      <span>{p.nombre}{p.yo ? ' (tú)' : ''}</span>
+      <span>{p.nombre}{p.yo ? ' (you)' : ''}</span>
       <b>{p.puntos}</b>
     </li>
   );
