@@ -1,0 +1,189 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Juegos nuevos de vocabulario: cinco propuestas</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600;700&family=Zilla+Slab:wght@600;700&display=swap">
+<style>
+:root{color-scheme:light;--bg:#fff;--ink:#26321f;--ink2:#59664f;--line:#d5dccb;--bosque:#34502b;--bosque2:#46683a;--claro:#fffaf0;--claro2:#d2dfbd;
+--hoja:#557f35;--hoja2:#e6eed9;--teja:#b4472b;--teja2:#f6e2d8;--papel:#fcfaf5;--sol:#f3d27c;--soltinta:#4a3300;--sobre:#fff}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 'Libre Franklin',system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:'Zilla Slab',Georgia,serif;line-height:1.1;margin:0;text-wrap:balance}
+h1{font-size:clamp(32px,5vw,46px)}h3{font-size:24px}p{margin:0}
+.w{max-width:1320px;margin:auto;padding-inline:16px}
+header{background:var(--bosque);color:var(--claro);padding:30px 0 150px}
+header p{max-width:70ch;color:var(--claro2);margin-top:10px}
+.todas{display:grid;gap:40px 24px;grid-template-columns:minmax(0,1fr);margin-top:-120px}
+@media(min-width:700px){.todas{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:1250px){.todas{grid-template-columns:repeat(3,minmax(0,1fr))}}
+article{display:grid;gap:12px;align-content:start}
+.num{font:700 14px 'Libre Franklin';letter-spacing:.06em;text-transform:uppercase;color:var(--hoja)}
+.movil{height:540px;width:100%;max-width:350px;margin-inline:auto;border:9px solid #10160d;border-radius:34px;background:var(--papel);overflow:hidden;display:flex;flex-direction:column;box-shadow:0 14px 30px #0003}
+.cab{background:var(--bosque2);color:var(--claro);padding:12px 14px;display:flex;justify-content:space-between;align-items:center;gap:8px;font-weight:600;min-height:52px}
+.cab span{font-size:14px;color:var(--claro2);font-variant-numeric:tabular-nums}
+.pan{flex:1;padding:12px;display:flex;flex-direction:column;gap:9px;overflow:hidden;position:relative}
+button{font:inherit;color:inherit;cursor:pointer;touch-action:manipulation}
+.b{border:1.5px solid var(--line);background:var(--sobre);border-radius:10px;min-height:44px;padding:6px 8px;font-weight:600;font-size:14.5px;line-height:1.2}
+.b.si{background:var(--hoja2);border-color:var(--hoja);color:var(--hoja)}.b.no{background:var(--teja2);border-color:var(--teja);color:var(--teja)}
+.b.el{background:var(--sol);border-color:var(--sol);color:var(--soltinta)}.b.p{background:var(--bosque2);border-color:var(--bosque2);color:var(--claro)}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.g4{display:grid;grid-template-columns:repeat(4,1fr);gap:4px}.g4 .b{font-size:12px;padding:2px;min-height:54px}
+.gr{font-family:'Zilla Slab',serif;font-weight:700;font-size:24px;line-height:1.15;text-align:center;margin:6px 0}
+.pq{font-size:14px;color:var(--ink2);text-align:center}
+.grupo{border-radius:10px;padding:7px;text-align:center;font-size:13px;background:var(--hoja2)}.grupo b{display:block;color:var(--hoja)}
+.abajo{margin-top:auto}
+dl{margin:0;display:grid;gap:8px;font-size:15.5px}dt{font-weight:700}dt.a{color:var(--hoja)}dt.c{color:var(--teja)}dd{margin:0}
+.como{color:var(--ink2);font-size:15px}
+/* Adivina */
+.rej{display:grid;gap:5px;justify-content:center}.rej div{display:flex;gap:5px}
+.l{width:32px;height:38px;flex:none;text-align:center;justify-content:center;border:1.5px solid var(--line);border-radius:6px;display:grid;place-items:center;font-weight:700;text-transform:uppercase;background:var(--sobre)}
+.l.v{background:var(--hoja);color:#fff;border-color:var(--hoja)}.l.a{background:var(--sol);border-color:var(--sol)}.l.g{background:#8b8f86;color:#fff;border-color:#8b8f86}
+.tec{display:grid;grid-template-columns:repeat(10,1fr);gap:3px}.tec button{border:0;border-radius:5px;background:var(--hoja2);min-height:36px;font-weight:700;font-size:13px;padding:0}
+/* Lluvia */
+.cielo{flex:1;position:relative;border-radius:10px;background:linear-gradient(#dfe9f0,#fcfaf5);overflow:hidden}
+.gota{position:absolute;left:50%;transform:translateX(-50%);background:var(--sobre);border:1.5px solid var(--bosque2);border-radius:20px;padding:5px 12px;font-weight:600;font-size:14px;white-space:nowrap}
+.suelo{position:absolute;bottom:0;left:0;right:0;height:10px;background:var(--bosque2)}
+input{font:16px 'Libre Franklin',sans-serif;width:100%;min-height:44px;border:1.5px solid var(--line);border-radius:10px;padding:6px 12px;background:var(--sobre)}
+/* Verdadero o falso */
+.carta{flex:1;border-radius:16px;background:var(--sobre);border:1.5px solid var(--line);display:grid;place-content:center;gap:10px;text-align:center;padding:16px;transition:transform .25s,opacity .25s}
+.carta.izq{transform:translateX(-120%) rotate(-12deg);opacity:0}.carta.der{transform:translateX(120%) rotate(12deg);opacity:0}
+.racha{font-size:28px;text-align:center}
+.rec{background:var(--sol);color:var(--soltinta);margin-top:56px;padding:36px 0}
+.rec .w{display:grid;gap:16px;max-width:900px}
+footer{background:var(--bosque);color:var(--claro);padding:30px 0}footer li+li{margin-top:6px}
+</style>
+</head>
+<body>
+<header><div class="w">
+  <h1>Juegos nuevos de vocabulario</h1>
+  <p>Cinco ideas sacadas de juegos que funcionan en otras apps (Wordle, Connections del New York Times, Gravity de Quizlet, el «desliza» de Tinder y los crucigramas exprés). Todo lo que ve el alumno ya está en inglés. Toca los móviles para probarlos: son bocetos con unas pocas palabras de la unidad 5, no el juego terminado. Elige los que quieras y los programo con las mismas palabras, el mismo repaso y la misma clasificación que los demás.</p>
+</div></header>
+
+<main class="w">
+<div class="todas">
+
+<!-- 1. Cuatro grupos -->
+<article>
+  <span class="num">Opción 1 · ya estaba en la lista</span>
+  <div class="movil"><div class="cab">Four groups <span id="g-vidas">Mistakes left: ●●●●</span></div>
+    <div class="pan"><p class="pq">Find four groups of four words.</p><div id="g-hechos" style="display:grid;gap:5px"></div><div class="g4" id="g-tab"></div>
+      <div class="g2 abajo"><button class="b" id="g-mez">Shuffle</button><button class="b p" id="g-env">Submit</button></div></div></div>
+  <h3>Four groups</h3>
+  <p class="como">16 palabras mezcladas. Hay que juntarlas de cuatro en cuatro (familias, phrasal verbs con la misma partícula, palabras del mismo tema). Cuatro fallos y se acaba.</p>
+  <dl><dt class="a">Ventajas</dt><dd>Engancha mucho (es Connections). Obliga a pensar en el significado y en las familias, no solo en la traducción.</dd>
+  <dt class="c">Inconvenientes</dt><dd>Los grupos hay que pensarlos a mano o apuntar cada palabra a un grupo en las listas. Es el que más trabajo lleva.</dd></dl>
+</article>
+
+<!-- 2. Adivina la palabra -->
+<article>
+  <span class="num">Opción 2</span>
+  <div class="movil"><div class="cab">Guess the word <span>6 tries</span></div>
+    <div class="pan"><p class="pq">Hint: <b>fecha límite</b></p><div class="rej" id="a-rej"></div><p class="pq" id="a-msg">Green: right place · Yellow: in the word, wrong place</p><div class="tec abajo" id="a-tec"></div></div></div>
+  <h3>Guess the word</h3>
+  <p class="como">Como Wordle, pero sabiendo la traducción. Las casillas dicen cuántas letras tiene. Cada intento colorea las letras. Pista: prueba «DEADLINE».</p>
+  <dl><dt class="a">Ventajas</dt><dd>Lo conocen todos. Trabaja la ortografía letra a letra, que es donde más fallan en el dictado.</dd>
+  <dt class="c">Inconvenientes</dt><dd>Solo vale para palabras sueltas de 4 a 9 letras (fuera phrasal verbs y expresiones). En el móvil, el teclado propio ocupa media pantalla.</dd></dl>
+</article>
+
+<!-- 3. Lluvia de palabras -->
+<article>
+  <span class="num">Opción 3</span>
+  <div class="movil"><div class="cab">Word rain <span id="l-pun">0 saved</span></div>
+    <div class="pan"><div class="cielo" id="l-cielo"><div class="suelo"></div></div>
+      <form id="l-form" style="display:flex;gap:6px"><input id="l-in" placeholder="Type it in English" autocomplete="off" autocapitalize="none"><button class="b p">Go</button></form>
+      <button class="b" id="l-emp">Start</button></div></div>
+  <h3>Word rain</h3>
+  <p class="como">Caen traducciones del cielo y hay que escribir la palabra en inglés antes de que toquen el suelo. Cada vez caen más rápido. Tres al suelo y se acaba.</p>
+  <dl><dt class="a">Ventajas</dt><dd>Mucha emoción y obliga a escribir, no a reconocer. Gravity de Quizlet es de lo más jugado de esa app.</dd>
+  <dt class="c">Inconvenientes</dt><dd>Con el teclado del móvil abierto queda poco cielo. A los que escriben despacio les puede frustrar (se puede bajar la velocidad).</dd></dl>
+</article>
+
+<!-- 4. Verdadero o falso -->
+<article>
+  <span class="num">Opción 4</span>
+  <div class="movil"><div class="cab">True or false? <span id="v-pun">Streak: 0</span></div>
+    <div class="pan"><div class="carta" id="v-carta"></div><p class="pq">Does the word match the meaning?</p>
+      <div class="g2"><button class="b no" id="v-no">✗ False</button><button class="b si" id="v-si">✓ True</button></div></div></div>
+  <h3>True or false?</h3>
+  <p class="como">Sale una palabra con una traducción. ¿Es la suya? Se contesta con un toque (o deslizando la carta). Cuenta la racha más larga sin fallar.</p>
+  <dl><dt class="a">Ventajas</dt><dd>El más rápido de todos: ideal para el autobús, con una mano. Las trampas salen de palabras que se confunden (apology / apologise).</dd>
+  <dt class="c">Inconvenientes</dt><dd>Con dos botones se acierta la mitad al azar. Por eso puntuaría solo la mitad de puntos, o solo las rachas.</dd></dl>
+</article>
+
+<!-- 5. Crucigrama exprés -->
+<article>
+  <span class="num">Opción 5</span>
+  <div class="movil"><div class="cab">Mini crossword <span>3 words</span></div>
+    <div class="pan"><svg id="c-svg" viewBox="0 0 230 200" style="width:100%"></svg>
+      <ol class="pq" style="text-align:left;margin:0;padding-left:20px"><li>Across: <b>llegada</b></li><li>Down: <b>breve</b></li><li>Down: <b>disculpa</b></li></ol>
+      <form id="c-form" style="display:flex;gap:6px" class="abajo"><input id="c-in" placeholder="Type any answer" autocomplete="off" autocapitalize="none"><button class="b p">Go</button></form></div></div>
+  <h3>Mini crossword</h3>
+  <p class="como">Un crucigrama pequeño de 3 a 5 palabras con las traducciones como pistas. Se escribe cada respuesta y se coloca sola. Respuestas: ARRIVAL, BRIEF, APOLOGY.</p>
+  <dl><dt class="a">Ventajas</dt><dd>Parece un juego «de verdad» y las letras que se cruzan ayudan a sacar la siguiente.</dd>
+  <dt class="c">Inconvenientes</dt><dd>Montar crucigramas solos con palabras al azar es lo más difícil de programar. A veces saldrán con pocas palabras cruzadas.</dd></dl>
+</article>
+
+</div>
+</main>
+
+<section class="rec"><div class="w">
+  <h2>Mi recomendación</h2>
+  <p><b>Empezar por la 4 (True or false) y la 2 (Guess the word).</b> Son rápidas de hacer, salen de las listas tal como están y cubren dos huecos que no tiene ningún juego actual: jugar muy rápido con una mano y escribir letra a letra. Después, la 1 (Four groups), que ya querías y es la más divertida, pero necesita que yo agrupe las palabras. La 3 y la 5 las dejaría para el final.</p>
+  <p>Dime qué números quieres (por ejemplo «2, 4 y 1») y los programo. No toco nada hasta que elijas.</p>
+</div></section>
+<footer><div class="w"><b>Cómo encajan con lo que hay</b><ol>
+  <li>Salen en la sala de juegos, debajo de los 11 actuales, y la ronda del día puede mezclarlos.</li>
+  <li>Un punto por acierto, con el mismo tope de 60 al día: la clasificación no cambia.</li>
+  <li>Las palabras falladas vuelven en el repaso, como ahora.</li>
+</ol></div></footer>
+
+<script>
+const $=(s)=>document.querySelector(s);
+const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
+// 1. Cuatro grupos
+const GRUPOS=[['Phrasal verbs with UP',['come up','show up','open up','catch up']],['About time',['ages','brief','deadline','at short notice']],['Saying sorry',['apology','apologise','apologetic','make amends']],['Getting there',['arrive','arrival','be due','get to']]];
+let gSel=[],gHech=[],gVid=4,gOrden=GRUPOS.flatMap(g=>g[1]).sort(()=>Math.random()-.5);
+function gPintar(){const t=$('#g-tab');t.innerHTML='';const h=$('#g-hechos');h.innerHTML='';
+  gHech.forEach(i=>{const d=el('div','grupo');d.append(el('b',null,GRUPOS[i][0]),GRUPOS[i][1].join(', '));h.append(d)});
+  gOrden.filter(w=>!gHech.some(i=>GRUPOS[i][1].includes(w))).forEach(w=>{const b=el('button','b'+(gSel.includes(w)?' el':''),w);b.onclick=()=>{gSel=gSel.includes(w)?gSel.filter(x=>x!==w):gSel.length<4?[...gSel,w]:gSel;gPintar()};t.append(b)});
+  $('#g-vidas').textContent=gHech.length===4?'Solved!':'Mistakes left: '+'●'.repeat(gVid)}
+$('#g-mez').onclick=()=>{gOrden.sort(()=>Math.random()-.5);gPintar()};
+$('#g-env').onclick=()=>{if(gSel.length<4||gVid===0)return;const i=GRUPOS.findIndex(g=>gSel.every(w=>g[1].includes(w)));if(i>=0)gHech.push(i);else gVid--;gSel=[];gPintar()};
+gPintar();
+// 2. Adivina
+const OBJ='deadline';let aInt=[],aAct='';
+function aPintar(){const r=$('#a-rej');r.innerHTML='';for(let f=0;f<6;f++){const fila=el('div');const pal=aInt[f]??(f===aInt.length?aAct:'');for(let k=0;k<OBJ.length;k++){const c=el('div','l',pal[k]??'');if(aInt[f]){const ch=pal[k];c.classList.add(ch===OBJ[k]?'v':OBJ.includes(ch)?'a':'g')}fila.append(c)}r.append(fila)}}
+const tec=$('#a-tec');[...'qwertyuiopasdfghjklzxcvbnm','⌫','↵'].forEach(k=>{const b=el('button',null,k);if(k==='↵')b.style.gridColumn='span 2';b.onclick=()=>{if(aInt.at(-1)===OBJ||aInt.length>=6)return;if(k==='⌫')aAct=aAct.slice(0,-1);else if(k==='↵'){if(aAct.length===OBJ.length){aInt.push(aAct);aAct='';$('#a-msg').textContent=aInt.at(-1)===OBJ?'Well done! deadline = fecha límite':aInt.length>=6?'It was DEADLINE':'Keep going!'}}else if(aAct.length<OBJ.length)aAct+=k;aPintar()};tec.append(b)});
+aPintar();
+// 3. Lluvia
+const LL=[['llegada','arrival'],['breve','brief'],['disculpa','apology'],['fecha límite','deadline'],['llegar','arrive'],['cancelar','call off'],['surgir','come up'],['una eternidad','ages']];
+let lGotas=[],lPun=0,lPerd=0,lRel=null,lVel=0.25;
+function lPaso(){const alto=$('#l-cielo').clientHeight;lGotas.forEach(g=>{g.y+=lVel;g.e.style.top=g.y+'px';if(g.y>alto-38){g.e.remove();g.muerta=true;lPerd++}});lGotas=lGotas.filter(g=>!g.muerta);
+  if(lPerd>=3){clearInterval(lRel);lRel=null;$('#l-pun').textContent=lPun+' saved · Game over'}}
+function lNueva(){if(!lRel)return;const [es,en]=LL[Math.floor(Math.random()*LL.length)];const e=el('div','gota',es);e.style.left=(20+Math.random()*60)+'%';$('#l-cielo').append(e);lGotas.push({e,en,y:-30});lVel+=0.02;setTimeout(lNueva,2600)}
+$('#l-emp').onclick=()=>{lGotas.forEach(g=>g.e.remove());lGotas=[];lPun=0;lPerd=0;lVel=0.25;$('#l-pun').textContent='0 saved';clearInterval(lRel);lRel=setInterval(lPaso,16);lNueva();$('#l-in').focus()};
+$('#l-form').onsubmit=(ev)=>{ev.preventDefault();const v=$('#l-in').value.trim().toLowerCase();const g=lGotas.find(x=>x.en===v);if(g){g.e.remove();lGotas=lGotas.filter(x=>x!==g);lPun++;$('#l-pun').textContent=lPun+' saved'}$('#l-in').value=''};
+// 4. Verdadero o falso
+const VF=[['apology','disculpa',true],['apologise','disculpa',false],['brief','breve',true],['ages','edades',false],['call off','cancelar',true],['come up','subir',false],['deadline','fecha límite',true],['arrival','llegar',false]];
+let vI=0,vRacha=0,vMejor=0;
+function vPintar(){const c=$('#v-carta');c.className='carta';c.innerHTML='';const [en,es]=VF[vI%VF.length];c.append(el('div','gr',en),el('div','pq','= '+es))}
+function vRes(si){const [en,,ok]=VF[vI%VF.length];const bien=si===ok;vRacha=bien?vRacha+1:0;vMejor=Math.max(vMejor,vRacha);$('#v-pun').textContent=bien?'Streak: '+vRacha:'Oops! Best: '+vMejor;$('#v-carta').classList.add(si?'der':'izq');vI++;setTimeout(vPintar,280)}
+$('#v-si').onclick=()=>vRes(true);$('#v-no').onclick=()=>vRes(false);vPintar();
+// 5. Crucigrama: ARRIVAL horizontal en fila 2; BRIEF baja por la R (col 1)... se cruzan en letras comunes
+const C=20,ox=50,oy=4;const PAL={arrival:{x:0,y:2,d:'h'},brief:{x:2,y:0,d:'v'},apology:{x:5,y:1,d:'v'}};
+// arrival: a r r i v a l en fila 2 cols 0-6 · brief en col 2 filas 0-4 (la R en fila 2? b,r,i,e,f -> fila1='r' no cruza) => ajustar: brief en col 3 desde fila 0: b(0) r(1) i(2)=arrival[3]='i' ✓
+PAL.brief={x:3,y:0,d:'v'};
+// apology en col 5 desde fila 2: a(2)=arrival[5]='a' ✓
+PAL.apology={x:5,y:2,d:'v'};
+const hechas=new Set();
+function cPintar(){const s=$('#c-svg');s.setAttribute('viewBox','0 0 240 '+(oy*2+C*9));s.innerHTML='';const ns='http://www.w3.org/2000/svg';const cel={};
+  for(const[w,p]of Object.entries(PAL))[...w].forEach((ch,k)=>{const x=p.d==='h'?p.x+k:p.x,y=p.d==='v'?p.y+k:p.y;const key=x+','+y;cel[key]=cel[key]||{x,y,ch,vis:false};if(hechas.has(w))cel[key].vis=true});
+  for(const c of Object.values(cel)){const r=document.createElementNS(ns,'rect');r.setAttribute('x',ox+c.x*C);r.setAttribute('y',oy+c.y*C);r.setAttribute('width',C-2);r.setAttribute('height',C-2);r.setAttribute('rx',4);r.setAttribute('fill',c.vis?'#e6eed9':'#fff');r.setAttribute('stroke','#46683a');s.append(r);
+    if(c.vis){const t=document.createElementNS(ns,'text');t.setAttribute('x',ox+c.x*C+9);t.setAttribute('y',oy+c.y*C+14);t.setAttribute('text-anchor','middle');t.setAttribute('font-weight','700');t.setAttribute('font-size','12');t.textContent=c.ch.toUpperCase();s.append(t)}}}
+$('#c-form').onsubmit=(ev)=>{ev.preventDefault();const v=$('#c-in').value.trim().toLowerCase();if(PAL[v])hechas.add(v);$('#c-in').value='';cPintar();if(hechas.size===3)$('#c-in').placeholder='Solved!'};
+cPintar();
+</script>
+</body>
+</html>
