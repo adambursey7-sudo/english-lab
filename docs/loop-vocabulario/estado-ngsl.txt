@@ -115,7 +115,8 @@ PUNTO 4 (16/12, commits ad1bbc4 y f4dbfb9): PROGRAMADO
   avisos, todos arreglados.
 - d771303: escalador más grande y nombre de la siguiente parada; el recorrido elige el dictado por el audio que suena
   (2 vueltas seguidas en verde). Entrada «Hecho» con 4 capturas en la página de bocetos (versión 1797440015-77fb).
-  App abierta a Adam en http://localhost:5393 (Vite de esta carpeta; el 5392 es otro servidor, no tocar).
+  App abierta a Adam en http://localhost:5173 (Vite de esta carpeta). OJO: en otro puerto el servidor rechaza la app
+  (solo acepta 5173/4173 y la web) y sale «no puedo comprobar tu PIN, el ordenador está apagado».
 SIGUIENTE
 - Boceto final con «Cambios» (antes/después) y «Mejoras para el próximo loop», /security-review, LEEME (NAWL entera),
   aviso final a Adam con el enlace de los bocetos.

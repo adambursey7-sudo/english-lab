@@ -5,6 +5,8 @@ ejecutar `python scripts/audios-vocabulario.py` (solo graba lo que falte).
 
 - Cabecera: `# id:`, `# titulo:`, `# corto:` (lo que sale en el botón) y `# orden:`. Con `# aparte: si` la lista solo sale
   cuando se elige: no entra en «All» y sus palabras no son opciones falsas de las demás (los verbos irregulares).
+  Con `# fila: everyday` el botón va en la fila «Everyday words» (sin la palabra «Everyday»); sin ella, en «Your course».
+  En «All», la ronda saca primero las de «Your course» y las del nivel de su examen (`NIVELES_EXAMEN` en `registro.ts`).
 - Una ficha por línea: `inglés | tipo | traducción | definición en inglés | frase de ejemplo | extras`.
   - tipo: `v`, `n`, `adj`, `adv`, `exp`, `pv` (phrasal verb) o `prep` (palabra + preposición).
   - En la traducción, lo primero (hasta la coma) es lo que sale en los juegos.
@@ -29,6 +31,6 @@ misma licencia.
 ## Lista «Academic words» (`nawl.txt`)
 
 Las palabras salen de la New Academic Word List 1.2 (Browne, C., Culligan, B. y Phillips, J., 2013,
-newgeneralservicelist.com), con licencia CC BY-SA 4.0. Solo se han escogido las útiles para 2.º de Bachillerato y la
-PAU; las muy técnicas de ciencias se quedan fuera. Las traducciones, definiciones y frases están escritas para English
-Lab y la lista se comparte con la misma licencia.
+newgeneralservicelist.com), con licencia CC BY-SA 4.0. Está entera, también las de ciencias; solo se quedan fuera los
+prefijos sueltos (anti, micro…), las gramaticales (whoever…) y las poco adecuadas para alumnos. Las traducciones,
+definiciones y frases están escritas para English Lab y la lista se comparte con la misma licencia.
