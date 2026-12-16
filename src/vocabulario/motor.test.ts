@@ -3,7 +3,7 @@ import { beforeEach, describe, expect, it, vi } from 'vitest';
 import { PERFILES } from '../motor/perfiles';
 import { leerListas, nombreAudio, vecinas, VOCABULARIO as V, type Ficha } from './datos';
 import {
-  aciertaEscrita, aciertaFormas, opcionesFormas, tapada, variantes, apuntar, barajar, cartaVerdad, cercania, colorear, enTablero, LETRAS_ADIVINA, montarGrupos, CAMPAMENTOS, CIMA, distractores, empezarEscalada, fraseConHueco, fraseEntera, fraseSinPreposicion, HUECO, JUEGOS, leerTarjetas, normaliza, opcionesFamilia, opcionesPhrasal, opcionesPreposicion,
+  aciertaEscrita, aciertaFormas, opcionesFormas, tapada, variantes, apuntar, barajar, caeSola, cartaVerdad, gotaAcertada, ritmoLluvia, cercania, colorear, enTablero, LETRAS_ADIVINA, montarGrupos, CAMPAMENTOS, CIMA, distractores, empezarEscalada, fraseConHueco, fraseEntera, fraseSinPreposicion, HUECO, JUEGOS, leerTarjetas, normaliza, opcionesFamilia, opcionesPhrasal, opcionesPreposicion,
   palabrasDeRonda, pasoEscalada, piezasPhrasal, preposicionesDe, primera, progreso, responder, rondaDelDia, seConfunden, sirve, sumarDias, veVocabulario, type Tarjetas,
 } from './motor';
 
@@ -460,5 +460,25 @@ describe('verbos irregulares', () => {
   it('todos los verbos nuevos tienen audio', () => {
     const faltan = irregulares.palabras.filter((p) => !existsSync(`public/vocab/${nombreAudio(p)}.mp3`));
     expect(faltan.map((p) => p.id)).toEqual([]);
+  });
+});
+
+describe('Word rain', () => {
+  it('cada vez caen más deprisa, con un tope', () => {
+    expect(ritmoLluvia(1).cae).toBeLessThan(ritmoLluvia(0).cae);
+    expect(ritmoLluvia(1).cada).toBeLessThan(ritmoLluvia(0).cada);
+    expect(ritmoLluvia(100)).toEqual({ cae: 6500, cada: 1900 });
+  });
+  it('no suelta a la vez dos que se confunden', () => {
+    const [a, b] = V.palabras.filter((p) => V.palabras.some((q) => q !== p && seConfunden(p, q))).slice(0, 1).flatMap((p) => [p, V.palabras.find((q) => q !== p && seConfunden(p, q))!]);
+    expect(caeSola(b, [a])).toBe(false);
+    expect(caeSola(b, [])).toBe(true);
+  });
+  it('lo escrito se lleva la gota que acierta, la más baja si hay dos', () => {
+    const p = V.palabras.find((x) => x.dice === 'deadline')!;
+    const q = V.palabras.find((x) => x.dice === 'brief')!;
+    const gotas = [{ p, y: 0.2, id: 1 }, { p: q, y: 0.5, id: 2 }, { p, y: 0.7, id: 3 }];
+    expect(gotaAcertada(gotas, 'Deadline ')?.id).toBe(3);
+    expect(gotaAcertada(gotas, 'brie')).toBeUndefined();
   });
 });

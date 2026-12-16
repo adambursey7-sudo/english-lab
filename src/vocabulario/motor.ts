@@ -4,7 +4,7 @@
 import type { Perfil } from '../motor/perfiles';
 import { sinParentesis, vecinas, VOCABULARIO, type Ficha, type TipoPalabra } from './datos';
 
-export type TipoJuego = 'tarjetas' | 'emparejar' | 'dictado' | 'escuchar' | 'completar' | 'parejas' | 'contrarreloj' | 'escalada' | 'verdad' | 'adivina' | 'grupos' | 'preposicion' | 'phrasal' | 'familias' | 'formas';
+export type TipoJuego = 'tarjetas' | 'emparejar' | 'dictado' | 'escuchar' | 'completar' | 'parejas' | 'contrarreloj' | 'escalada' | 'verdad' | 'adivina' | 'grupos' | 'lluvia' | 'preposicion' | 'phrasal' | 'familias' | 'formas';
 
 export interface InfoJuego { id: TipoJuego; titulo: string; descripcion: string; icono: string; porRonda: number }
 
@@ -20,6 +20,7 @@ export const JUEGOS: InfoJuego[] = [
   { id: 'verdad', titulo: 'True or false?', descripcion: 'A word and a meaning: do they match? Answer fast and keep your streak going.', icono: '✅', porRonda: 20 },
   { id: 'adivina', titulo: 'Guess the word', descripcion: 'Find the English word from its meaning. Six tries: the colours tell you which letters are right.', icono: '🔤', porRonda: 3 },
   { id: 'grupos', titulo: 'Four groups', descripcion: 'Sixteen words: sort them into four groups of four. Four mistakes and you are out.', icono: '🧩', porRonda: 16 },
+  { id: 'lluvia', titulo: 'Word rain', descripcion: 'Meanings fall from the sky: type the English word before they hit the ground. Three misses and it is over.', icono: '🌧️', porRonda: 16 },
   { id: 'preposicion', titulo: 'Which preposition?', descripcion: 'depend ___ → on', icono: '📍', porRonda: 10 },
   { id: 'phrasal', titulo: 'Build the phrasal verb', descripcion: 'call + off = cancel', icono: '🧱', porRonda: 8 },
   { id: 'familias', titulo: 'Word families', descripcion: 'forgive, forgiveness, unforgiving: pick the one that fits.', icono: '🌳', porRonda: 8 },
@@ -299,7 +300,7 @@ export function palabrasDeRonda(juego: TipoJuego, palabras: Ficha[], t: Tarjetas
 
 export const POR_RONDA_DIA = 10;
 /** Juegos de una sola pregunta: los únicos que se pueden mezclar en la ronda del día. */
-export type JuegoSuelto = Exclude<TipoJuego, 'emparejar' | 'parejas' | 'contrarreloj' | 'escalada' | 'verdad' | 'adivina' | 'grupos'>;
+export type JuegoSuelto = Exclude<TipoJuego, 'emparejar' | 'parejas' | 'contrarreloj' | 'escalada' | 'verdad' | 'adivina' | 'grupos' | 'lluvia'>;
 export interface Paso { p: Ficha; juego: JuegoSuelto }
 
 /**
@@ -464,4 +465,21 @@ export function montarGrupos(palabras: Ficha[], azar: Azar = Math.random, todas:
 /** Cuántas de las elegidas hay en el grupo donde más coinciden (3 = «One away…»). */
 export function cercania(grupos: Grupo[], elegidas: Ficha[]): number {
   return Math.max(...grupos.map((g) => elegidas.filter((p) => g.palabras.includes(p)).length));
+}
+
+// ---- Word rain ----
+
+export const VIDAS_LLUVIA = 3;
+
+/** Cuánto tarda en caer la gota número `n` (ms) y cuánto falta para la siguiente: cada vez más deprisa, con un tope. */
+export function ritmoLluvia(n: number): { cae: number; cada: number } {
+  return { cae: Math.max(6500, 12000 - n * 400), cada: Math.max(1900, 3600 - n * 120) };
+}
+
+/** ¿Se puede soltar esta palabra con esas en el aire? No si se confunde con alguna: saldría la misma traducción dos veces. */
+export const caeSola = (p: Ficha, enElAire: Ficha[]) => enElAire.every((q) => !seConfunden(p, q));
+
+/** La gota que acierta lo escrito, si hay alguna (la más baja primero, que es la que más prisa corre). */
+export function gotaAcertada<T extends { p: Ficha; y: number }>(gotas: T[], escrito: string): T | undefined {
+  return [...gotas].sort((a, b) => b.y - a.y).find((g) => aciertaEscrita(g.p, escrito));
 }

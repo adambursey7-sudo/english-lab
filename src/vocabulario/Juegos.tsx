@@ -1,12 +1,13 @@
 // Los juegos de vocabulario. `Serie` pasa preguntas sueltas una a una (la ronda del día y siete de los juegos) y vuelve
-// a sacar al final las falladas; `Emparejar`, `Parejas`, `Contrarreloj`, `Escalada`, `Verdad`, `Adivina` y `Grupos` van a su aire. Todos avisan palabra a palabra
+// a sacar al final las falladas; `Emparejar`, `Parejas`, `Contrarreloj`, `Escalada`, `Verdad`, `Adivina`, `Grupos` y `Lluvia` van a su aire. Todos avisan palabra a palabra
 // con `onPalabra` (solo la primera vez que se contesta) y terminan con `onFin`.
 
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
+import { flushSync } from 'react-dom';
 import { callar, decir } from './audio';
 import { vecinas, type Ficha, type Lista } from './datos';
 import {
-  aciertaEscrita, aciertaFormas, barajar, CAMPAMENTOS, cartaVerdad, cercania, CIMA, colorear, enTablero, FALLOS_GRUPOS, INTENTOS_ADIVINA, montarGrupos, POR_GRUPO, distractores, type Color, empezarEscalada, fraseConHueco, fraseEntera, fraseSinPreposicion, opcionesFamilia, opcionesPhrasal,
+  aciertaEscrita, aciertaFormas, barajar, caeSola, CAMPAMENTOS, cartaVerdad, cercania, CIMA, colorear, enTablero, FALLOS_GRUPOS, gotaAcertada, INTENTOS_ADIVINA, montarGrupos, POR_GRUPO, ritmoLluvia, VIDAS_LLUVIA, distractores, type Color, empezarEscalada, fraseConHueco, fraseEntera, fraseSinPreposicion, opcionesFamilia, opcionesPhrasal,
   opcionesFormas, opcionesPreposicion, pasoEscalada, tapada, verForma, piezasPhrasal, preposicionesDe, primera, type JuegoSuelto, type Paso,
 } from './motor';
 
@@ -699,6 +700,137 @@ export function Grupos({ palabras, onPalabra, onFin }: Avisos & { palabras: Fich
           <button type="button" className="btn" autoFocus onClick={onFin}>See how you did</button>
         </>
       )}
+    </div>
+  );
+}
+
+// ---- Word rain ----
+
+interface Gota { id: number; p: Ficha; x: number; nace: number; cae: number; y: number }
+interface Caida { id: number; p: Ficha; x: number }
+
+/**
+ * El reloj del juego solo corre con la pantalla a la vista: cada fotograma suma lo que ha pasado, con un tope, así que si
+ * el móvil se apaga o cambia de app la lluvia se para y no caen todas de golpe al volver.
+ */
+export function Lluvia({ palabras, onPalabra, onFin }: Avisos & { palabras: Ficha[] }) {
+  const [empezado, setEmpezado] = useState(false);
+  const [, setFotograma] = useState(0);
+  const [escrito, setEscrito] = useState('');
+  const [salvadas, setSalvadas] = useState(0);
+  const [vidas, setVidas] = useState(VIDAS_LLUVIA);
+  const [caidas, setCaidas] = useState<Caida[]>([]);
+  const [acabado, setAcabado] = useState(false);
+  const gotas = useRef<Gota[]>([]);
+  const cola = useRef<Ficha[]>([...palabras]);
+  const reloj = useRef({ t: 0, siguiente: 0, soltadas: 0, vidas: VIDAS_LLUVIA, id: 0 });
+  const campo = useRef<HTMLInputElement>(null);
+  const luego = useLuego();
+  // El bucle de la animación se monta una vez: que avise siempre con la última versión.
+  const avisar = useRef(onPalabra);
+  avisar.current = onPalabra;
+
+  useEffect(() => {
+    if (!empezado || acabado) return;
+    let antes = performance.now();
+    let pedido = 0;
+    const paso = (ahora: number) => {
+      const r = reloj.current;
+      r.t += Math.min(100, ahora - antes);
+      antes = ahora;
+      // Soltar la siguiente cuando toca, o ya si no hay ninguna en el aire.
+      if ((r.t >= r.siguiente || gotas.current.length === 0) && cola.current.length > 0) {
+        const k = cola.current.findIndex((p) => caeSola(p, gotas.current.map((g) => g.p)));
+        if (k >= 0) {
+          const [p] = cola.current.splice(k, 1);
+          const { cae, cada } = ritmoLluvia(r.soltadas++);
+          // Lejos de la última que cayó, para que no se tapen.
+          const ultima = gotas.current.at(-1)?.x ?? 50;
+          let x = 12 + Math.random() * 56;
+          if (Math.abs(x - ultima) < 22) x = x > 40 ? x - 30 : x + 30;
+          gotas.current.push({ id: ++r.id, p, x, nace: r.t, cae, y: 0 });
+          r.siguiente = r.t + cada;
+        }
+      }
+      const llegan: Gota[] = [];
+      for (const g of gotas.current) {
+        g.y = (r.t - g.nace) / g.cae;
+        if (g.y >= 1) llegan.push(g);
+      }
+      if (llegan.length > 0) {
+        gotas.current = gotas.current.filter((g) => !llegan.includes(g));
+        for (const g of llegan) avisar.current(g.p, false);
+        r.vidas = Math.max(0, r.vidas - llegan.length);
+        setVidas(r.vidas);
+        setCaidas((c) => [...c, ...llegan.map((g) => ({ id: g.id, p: g.p, x: g.x }))]);
+        for (const g of llegan) luego(() => setCaidas((c) => c.filter((x) => x.id !== g.id)), 1600);
+      }
+      if (r.vidas === 0 || (cola.current.length === 0 && gotas.current.length === 0)) {
+        // Las que seguían en el aire al perder cuentan como no sabidas, igual que en el total del final.
+        for (const g of gotas.current) avisar.current(g.p, false);
+        gotas.current = [];
+        setAcabado(true);
+        return;
+      }
+      setFotograma((n) => n + 1);
+      pedido = requestAnimationFrame(paso);
+    };
+    pedido = requestAnimationFrame(paso);
+    return () => cancelAnimationFrame(pedido);
+  }, [empezado, acabado]); // eslint-disable-line react-hooks/exhaustive-deps
+
+  const escribir = (v: string) => {
+    const g = gotaAcertada(gotas.current, v);
+    if (!g) return setEscrito(v);
+    // En cuanto está bien escrita se va, sin pulsar Enter.
+    gotas.current = gotas.current.filter((x) => x !== g);
+    avisar.current(g.p, true);
+    decir(g.p);
+    setSalvadas((n) => n + 1);
+    setEscrito('');
+  };
+  const empezar = () => {
+    // Ya activado y dentro del toque, para que el móvil abra el teclado.
+    flushSync(() => setEmpezado(true));
+    campo.current?.focus();
+  };
+
+  if (acabado) {
+    const total = palabras.length - cola.current.length;
+    return (
+      <div className="voc-juego">
+        <p className={`voc-respuesta ${vidas > 0 ? 'ok' : 'ko'}`} role="status">
+          <b>{vidas > 0 ? 'The rain has stopped!' : 'Out of lives!'}</b>
+          <span>You saved {salvadas} of {total} {total === 1 ? 'word' : 'words'}.</span>
+        </p>
+        <button type="button" className="btn" autoFocus onClick={onFin}>See how you did</button>
+      </div>
+    );
+  }
+  return (
+    <div className="voc-juego">
+      <div className="voc-marcador">
+        <span>{salvadas} saved</span>
+        <b aria-label={`${vidas} lives left`}>{'♥'.repeat(vidas)}<span className="voc-vida-perdida">{'♥'.repeat(VIDAS_LLUVIA - vidas)}</span></b>
+      </div>
+      <div className="voc-cielo">
+        {!empezado && (
+          <div className="voc-cielo-inicio">
+            <p>Meanings fall from the sky. Type each word in English before it hits the ground.</p>
+            <button type="button" className="btn" onClick={empezar}>Start</button>
+          </div>
+        )}
+        {gotas.current.map((g) => (
+          <span key={g.id} className="voc-gota" style={{ left: `${g.x}%`, top: `calc(${g.y} * (100% - 44px))` }}>{primera(g.p)}</span>
+        ))}
+        {caidas.map((c) => (
+          <span key={c.id} className="voc-gota caida" lang="en" style={{ left: `${c.x}%` }}>{c.p.dice}</span>
+        ))}
+        <div className="voc-suelo" />
+      </div>
+      <form className="voc-escribir-lluvia" onSubmit={(e) => { e.preventDefault(); if (escrito.trim()) { setEscrito(''); campo.current?.classList.add('mal'); luego(() => campo.current?.classList.remove('mal'), 400); } }}>
+        <input ref={campo} className="campo" lang="en" autoComplete="off" autoCorrect="off" autoCapitalize="none" spellCheck={false} enterKeyHint="go" aria-label="Type the word in English" placeholder="Type it in English" value={escrito} disabled={!empezado} onChange={(e) => escribir(e.target.value)} />
+      </form>
     </div>
   );
 }
