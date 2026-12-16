@@ -5,8 +5,12 @@ import { sonar } from '../motor/sonidos';
 import { VOCABULARIO, type Ficha } from './datos';
 import { cerrarAbierta, guardarAbierta, subirRondas } from './envio';
 import { Adivina, Contrarreloj, Emparejar, Escalada, Grupos, ListaEnJuego, Lluvia, Parejas, Serie, Verdad } from './Juegos';
-import { apuntar, JUEGOS, leerTarjetas, montarGrupos, palabrasDeRonda, primera, progreso, rondaDelDia, sirve, type JuegoSuelto, type Paso, type TipoJuego } from './motor';
+import { apuntar, JUEGOS, leerDias, leerTarjetas, montarGrupos, palabrasDeRonda, POR_RONDA_DIA, primera, rondaDelDia, sirve, type JuegoSuelto, type Paso, type TipoJuego } from './motor';
+import { CIMA_TEIDE, deHoy, METROS_ACIERTO, PARADAS, preferencia, registro, teide, type Acierto } from './registro';
 import './vocabulario.css';
+
+/** Por dónde se entra: la ronda del día ya empezada, la sala de juegos o el registro «My words». */
+export type QueAbrir = 'ronda' | 'juegos' | 'registro';
 
 const TODAS = 'todas';
 const claveLista = (id: string) => `english-lab.vocabulario-lista:${id}`;
@@ -20,27 +24,33 @@ function listaGuardada(perfilId: string): string {
   }
 }
 
-type QueJuega = TipoJuego | 'ronda';
-interface Partida { que: QueJuega; id: string; palabras: Ficha[]; pasos: Paso[] }
+/** «repaso»: la ronda con solo las que tocan hoy, desde «My words». */
+type QueJuega = TipoJuego | 'ronda' | 'repaso';
+interface Partida { que: QueJuega; id: string; palabras: Ficha[]; pasos: Paso[]; /** Metros del Teide al empezar. */ metros: number }
 interface Resultado { p: Ficha; bien: boolean }
 
 /** Vocabulario: la ronda del día arriba y, debajo, la sala con los dieciséis juegos. */
-export function Vocabulario({ perfil, empezarRonda = false, onSalir }: { perfil: Perfil; /** Entrar ya jugando la ronda (desde el botón del inicio). */ empezarRonda?: boolean; onSalir: () => void }) {
+export function Vocabulario({ perfil, abrir = 'juegos', onSalir }: { perfil: Perfil; abrir?: QueAbrir; onSalir: () => void }) {
   const [listaId, setListaId] = useState(() => listaGuardada(perfil.id));
   const lista = VOCABULARIO.listas.find((l) => l.id === listaId);
   const palabras = lista?.palabras ?? VOCABULARIO.general;
+  // En «All», primero lo de clase y lo del nivel de su examen; en una lista elegida, todas por igual.
+  const primero = lista ? undefined : preferencia(perfil, VOCABULARIO.listas);
   // Una vez por lista: el tablero se monta al azar y la tarjeta no debe encenderse y apagarse sola.
   const hayGrupos = useMemo(() => montarGrupos(palabras) !== null, [palabras]);
   const montar = (que: QueJuega): Partida => {
     const t = leerTarjetas(perfil.id);
     const id = nuevoId();
-    if (que === 'ronda') return { que, id, palabras: [], pasos: rondaDelDia(palabras, t) };
+    const metros = teide(leerDias(perfil.id)).metros;
+    if (que === 'ronda') return { que, id, palabras: [], pasos: rondaDelDia(palabras, t, undefined, undefined, primero), metros };
+    if (que === 'repaso') return { que, id, palabras: [], pasos: rondaDelDia(registro(VOCABULARIO.palabras, VOCABULARIO.listas, t).paraHoy, t), metros };
     // Four groups monta su tablero con toda la lista: necesita palabras que encajen unas con otras.
-    if (que === 'grupos') return { que, id, palabras, pasos: [] };
-    const suyas = palabrasDeRonda(que, palabras, t);
-    return { que, id, palabras: suyas, pasos: suyas.map((p) => ({ p, juego: que as JuegoSuelto })) };
+    if (que === 'grupos') return { que, id, palabras, pasos: [], metros };
+    const suyas = palabrasDeRonda(que, palabras, t, undefined, undefined, primero);
+    return { que, id, palabras: suyas, pasos: suyas.map((p) => ({ p, juego: que as JuegoSuelto })), metros };
   };
-  const [partida, setPartida] = useState<Partida | null>(() => (empezarRonda ? montar('ronda') : null));
+  const [partida, setPartida] = useState<Partida | null>(() => (abrir === 'ronda' ? montar('ronda') : null));
+  const [verRegistro, setVerRegistro] = useState(abrir === 'registro');
   const [fin, setFin] = useState<Resultado[] | null>(null);
   const resultados = useRef<Resultado[]>([]);
 
@@ -50,6 +60,7 @@ export function Vocabulario({ perfil, empezarRonda = false, onSalir }: { perfil:
     setPartida(montar(que));
     window.scrollTo(0, 0);
   };
+  const abrirRegistro = () => { setVerRegistro(true); window.scrollTo(0, 0); };
   // Lo contestado cuenta aunque se salga a medias.
   const cerrar = () => {
     cerrarAbierta(perfil.id);
@@ -78,15 +89,16 @@ export function Vocabulario({ perfil, empezarRonda = false, onSalir }: { perfil:
     try { localStorage.setItem(claveLista(perfil.id), id); } catch { /* vale para esta vez */ }
   };
 
-  const titulo = partida ? (partida.que === 'ronda' ? 'Daily round' : JUEGOS.find((j) => j.id === partida.que)!.titulo) : 'Vocabulary';
+  const titulo = partida ? (partida.que === 'ronda' ? 'Daily round' : partida.que === 'repaso' ? 'Review' : JUEGOS.find((j) => j.id === partida.que)!.titulo) : verRegistro ? 'My words' : 'Vocabulary';
+  const volver = partida ? salir : verRegistro && abrir !== 'registro' ? () => setVerRegistro(false) : onSalir;
   const cabecera = (
     <header className="cabecera aula compacta tono-prueba">
       <div className="cabecera-dentro">
         <div style={{ minWidth: 0 }}>
-          <div className="sub">{partida ? `Vocabulary · ${lista?.corto ?? 'All'}` : 'Words, phrasal verbs and prepositions'}</div>
+          <div className="sub">{partida ? `Vocabulary · ${partida.que === 'repaso' ? 'My words' : lista?.corto ?? 'All'}` : verRegistro ? 'Vocabulary' : 'Words, phrasal verbs and prepositions'}</div>
           <div className="titulo">{titulo}</div>
         </div>
-        <button type="button" className="btn chico sec claro mini" onClick={partida ? salir : onSalir}>{partida ? 'Exit' : 'Back'}</button>
+        <button type="button" className="btn chico sec claro mini" onClick={volver}>{partida ? 'Exit' : 'Back'}</button>
       </div>
     </header>
   );
@@ -94,6 +106,8 @@ export function Vocabulario({ perfil, empezarRonda = false, onSalir }: { perfil:
   if (partida && fin) {
     const bien = fin.filter((x) => x.bien).length;
     const falladas = fin.filter((x) => !x.bien);
+    const ahora = teide(leerDias(perfil.id));
+    const subidos = ahora.metros - partida.metros;
     return (
       <div className="app">
         {cabecera}
@@ -101,6 +115,7 @@ export function Vocabulario({ perfil, empezarRonda = false, onSalir }: { perfil:
           <div className="hoja nota-grande">
             <div className="cifra">{bien} <span>of {fin.length}</span></div>
             <p className="silencio">{fin.length === 0 ? 'You didn’t answer any.' : falladas.length === 0 ? 'All right first time! They’ll come back in a few days so you don’t forget them.' : 'Right first time. The ones you missed come back tomorrow.'}</p>
+            {subidos > 0 && <p className="voc-subida">⛰️ +{metros(subidos)} up the Teide: {ahora.metros >= CIMA_TEIDE ? 'you’re at the summit!' : `now at ${metros(ahora.metros)}, ${ahora.parada.nombre}.`}</p>}
           </div>
           {falladas.length > 0 && (
             <div className="hoja voc-falladas">
@@ -137,23 +152,39 @@ export function Vocabulario({ perfil, empezarRonda = false, onSalir }: { perfil:
     );
   }
 
-  const pr = progreso(palabras, leerTarjetas(perfil.id));
+  if (verRegistro) {
+    return (
+      <div className="app">
+        {cabecera}
+        <MisPalabras perfil={perfil} onRepasar={() => jugar('repaso')} />
+      </div>
+    );
+  }
+
+  const fila = (cual: 'curso' | 'everyday') => VOCABULARIO.listas.filter((l) => l.fila === cual).map((l) => (
+    <button key={l.id} type="button" className="ficha" aria-pressed={l.id === listaId} onClick={() => cambiarLista(l.id)}>{cual === 'everyday' ? l.corto.replace(/^Everyday /, '') : l.corto}</button>
+  ));
   return (
     <div className="app">
       {cabecera}
       <main className="contenido">
         <section className="bloque">
           <h2>Which words?</h2>
-          <div className="fichas" role="group" aria-label="Word list">
+          <div className="fichas" role="group" aria-label="All words">
             <button type="button" className="ficha" aria-pressed={!lista} onClick={() => cambiarLista(TODAS)}>All</button>
-            {VOCABULARIO.listas.map((l) => <button key={l.id} type="button" className="ficha" aria-pressed={l.id === listaId} onClick={() => cambiarLista(l.id)}>{l.corto}</button>)}
           </div>
+          <h3 className="voc-fila">Your course</h3>
+          <div className="fichas" role="group" aria-label="Your course">{fila('curso')}</div>
+          <h3 className="voc-fila">Everyday words</h3>
+          <div className="fichas" role="group" aria-label="Everyday words">{fila('everyday')}</div>
+          {!lista && <p className="silencio voc-nota">In All, your class words and the ones for your exam come first.</p>}
         </section>
         <section className="voc-ronda">
           <h2>Daily round</h2>
           <p>10 words with mixed games. The ones you miss come back.</p>
-          <Avance {...pr} />
+          <Hoy perfilId={perfil.id} />
           <button type="button" className="btn" onClick={() => jugar('ronda')}>Start</button>
+          <button type="button" className="btn sec" onClick={abrirRegistro}>My words</button>
         </section>
         <section className="bloque">
           <h2>Games</h2>
@@ -175,29 +206,163 @@ export function Vocabulario({ perfil, empezarRonda = false, onSalir }: { perfil:
   );
 }
 
-function Avance({ vistas, aprendidas, paraHoy, total }: ReturnType<typeof progreso>) {
+const metros = (m: number) => `${m.toLocaleString('en-GB')} m`;
+
+/** Lo de hoy (diez casillas que se llenan con los aciertos) y la subida de la semana al Teide. Sin el total de palabras. */
+function Hoy({ perfilId }: { perfilId: string }) {
+  const [dias] = useState(() => leerDias(perfilId));
+  const hoy = deHoy(dias);
+  const t = teide(dias);
   return (
     <div className="voc-progreso">
-      <div className="voc-avance" aria-hidden="true"><span style={{ width: `${total === 0 ? 0 : (vistas / total) * 100}%` }} /></div>
-      <small>You’ve seen {vistas} of {total}{aprendidas > 0 ? ` · ${aprendidas} learnt` : ''}{paraHoy > 0 ? ` · ${paraHoy} to review today` : ''}</small>
+      <div className="voc-hoy" role="img" aria-label={`Today: ${hoy} of ${POR_RONDA_DIA}`}>
+        {Array.from({ length: POR_RONDA_DIA }, (_, i) => <span key={i} className={i < hoy ? 'lleno' : undefined} />)}
+      </div>
+      <small><b>Today: {hoy} of {POR_RONDA_DIA}</b></small>
+      <Teide metros={t.metros} />
+      <small className="voc-teide-texto">
+        <b>{metros(t.metros)}</b> this week · {t.siguiente ? `${t.parada.nombre}. Next: ${t.siguiente.nombre}, ${metros(t.siguiente.metros)}` : 'Summit! See you on Monday at the coast.'}
+      </small>
+      <small>Every right answer: +{METROS_ACIERTO} m. Back to the coast on Monday.{t.cimas > 0 ? ` Summits: ${t.cimas}.` : ''}</small>
     </div>
   );
 }
 
-/** La tarjeta del inicio: la ronda en un toque y la entrada a los juegos. */
-export function TarjetaVocabulario({ perfil, onRonda, onJuegos }: { perfil: Perfil; onRonda: () => void; onJuegos: () => void }) {
+/** El perfil del Teide desde la costa, con las paradas del camino y el escalador donde va esta semana. */
+function Teide({ metros: m }: { metros: number }) {
+  const x = (i: number) => 10 + (i * 220) / (PARADAS.length - 1);
+  const y = (alto: number) => 108 - (alto / CIMA_TEIDE) * 92;
+  const puntos = PARADAS.map((p, i) => [x(i), y(p.metros)] as const);
+  const i = PARADAS.findLastIndex((p) => p.metros <= m);
+  const sig = PARADAS[i + 1];
+  const tramo = sig ? (m - PARADAS[i].metros) / (sig.metros - PARADAS[i].metros) : 0;
+  const yo = sig ? [puntos[i][0] + (puntos[i + 1][0] - puntos[i][0]) * tramo, y(m)] : puntos[i];
+  const subido = [...puntos.slice(0, i + 1), yo].map(([a, b]) => `${a},${b}`).join(' ');
+  return (
+    <svg className="voc-teide" viewBox="0 0 300 120" aria-hidden="true">
+      <polygon className="monte" points={`0,116 ${puntos.map(([a, b]) => `${a},${b}`).join(' ')} 262,44 300,116`} />
+      <polyline className="subido" points={subido} />
+      {puntos.map(([a, b], k) => <circle key={k} className={k <= i ? 'parada hecha' : 'parada'} cx={a} cy={b} r={k === PARADAS.length - 1 ? 4 : 3} />)}
+      <text className="cima" x={puntos.at(-1)![0] + 8} y={puntos.at(-1)![1] + 2}>3,715 m</text>
+      <g className="escalador" transform={`translate(${yo[0]} ${yo[1]})`}>
+        <line x1="0" y1="-4" x2="0" y2="-13" />
+        <circle cx="0" cy="-16" r="3" />
+        <rect x="-5" y="-12" width="4" height="6" rx="1" />
+        <line x1="0" y1="-10" x2="5" y2="-7" />
+        <line x1="5" y1="-7" x2="7" y2="0" />
+        <line x1="0" y1="-4" x2="-3" y2="0" /><line x1="0" y1="-4" x2="3" y2="0" />
+        {!sig && <><line x1="9" y1="0" x2="9" y2="-20" /><polygon className="bandera" points="9,-20 18,-17 9,-14" /></>}
+      </g>
+    </svg>
+  );
+}
+
+/** Lista de palabras en burbujas: las primeras y, si hay más, «+N». */
+function Burbujas({ palabras, max, clase }: { palabras: Ficha[]; max: number; clase: string }) {
+  return (
+    <div className="voc-burbujas">
+      {palabras.slice(0, max).map((p) => <span key={p.id} className={clase} lang="en" title={primera(p)}>{p.dice}</span>)}
+      {palabras.length > max && <span className={clase}>+{palabras.length - max}</span>}
+    </div>
+  );
+}
+
+function Barras({ filas }: { filas: Acierto[] }) {
+  return (
+    <ul className="voc-barras">
+      {filas.map((a) => (
+        <li key={a.id}>
+          <span className="nombre">{a.titulo}</span>
+          <span className="barra" aria-hidden="true"><span className={a.porcentaje >= 70 ? 'bien' : 'flojo'} style={{ width: `${a.porcentaje}%` }} /></span>
+          <span className="cifra-chica">{a.porcentaje}%</span>
+        </li>
+      ))}
+    </ul>
+  );
+}
+
+const semana = (lunes: string) => {
+  const [a, m, d] = lunes.split('-').map(Number);
+  return new Date(a, m - 1, d).toLocaleDateString('en-GB', { day: 'numeric', month: 'short' });
+};
+
+/** «My words»: el registro, para mirarlo con calma. Solo se abre con su botón. */
+function MisPalabras({ perfil, onRepasar }: { perfil: Perfil; onRepasar: () => void }) {
+  const [r] = useState(() => registro(VOCABULARIO.palabras, VOCABULARIO.listas, leerTarjetas(perfil.id)));
+  const [cimas] = useState(() => teide(leerDias(perfil.id)).cimas);
+  if (r.vistas === 0) {
+    return (
+      <main className="contenido voc-registro">
+        <div className="hoja"><p>Nothing here yet. Play the daily round and your words will start to appear here.</p></div>
+      </main>
+    );
+  }
+  const maxSemana = Math.max(...r.porSemana.map((s) => s.palabras.length), 1);
+  return (
+    <main className="contenido voc-registro">
+      <p className="silencio">{r.vistas} words seen · {r.aprendidas} learnt{cimas > 0 ? ` · Teide: ${cimas} ${cimas === 1 ? 'summit' : 'summits'}` : ''}</p>
+      <section className="hoja voc-reg-hoy">
+        <h3>Due today: {r.paraHoy.length}</h3>
+        {r.paraHoy.length > 0 ? <>
+          <Burbujas palabras={r.paraHoy} max={12} clase="voc-burbuja floja" />
+          <button type="button" className="btn" onClick={onRepasar}>Review them now</button>
+        </> : <p className="silencio">Nothing to review today.</p>}
+      </section>
+      {r.dificiles.length > 0 && (
+        <section className="hoja voc-reg-dificiles">
+          <h3>Hardest for you</h3>
+          <ul>{r.dificiles.map(({ p, fallos }) => <li key={p.id}><b lang="en">{p.dice}</b> <span>{primera(p)}</span> <small>missed {fallos} {fallos === 1 ? 'time' : 'times'}</small></li>)}</ul>
+        </section>
+      )}
+      {r.aLaPrimera.length > 0 && (
+        <section className="hoja voc-reg-primera">
+          <h3>Right from the start</h3>
+          <p className="silencio">Never missed.</p>
+          <Burbujas palabras={r.aLaPrimera} max={20} clase="voc-burbuja buena" />
+        </section>
+      )}
+      <section className="hoja voc-reg-tipos">
+        <h3>By type</h3>
+        <Barras filas={r.porTipo} />
+      </section>
+      <section className="hoja voc-reg-semanas">
+        <h3>Learnt per week</h3>
+        {r.porSemana.length === 0 ? <p className="silencio">A word counts as learnt when you get it right five times, days apart.</p> : (
+          <ul className="voc-barras">
+            {r.porSemana.slice(0, 8).map((s) => (
+              <li key={s.lunes}>
+                <span className="nombre">{semana(s.lunes)}</span>
+                <span className="barra" aria-hidden="true"><span className="bien" style={{ width: `${(s.palabras.length / maxSemana) * 100}%` }} /></span>
+                <span className="cifra-chica">{s.palabras.length}</span>
+              </li>
+            ))}
+          </ul>
+        )}
+        {r.aprendidasSinDia > 0 && <p className="silencio">And {r.aprendidasSinDia} learnt before this page existed.</p>}
+      </section>
+      <section className="hoja voc-reg-listas">
+        <h3>By list</h3>
+        <Barras filas={r.porLista} />
+      </section>
+    </main>
+  );
+}
+
+/** La tarjeta del inicio: la ronda en un toque, la entrada a los juegos y el registro. */
+export function TarjetaVocabulario({ perfil, onAbrir }: { perfil: Perfil; onAbrir: (que: QueAbrir) => void }) {
   // La misma lista que usará la ronda: la última que eligió en la sala.
   const lista = VOCABULARIO.listas.find((l) => l.id === listaGuardada(perfil.id));
-  const [pr] = useState(() => progreso(lista?.palabras ?? VOCABULARIO.general, leerTarjetas(perfil.id)));
+  const [empezada] = useState(() => deHoy(leerDias(perfil.id)) > 0);
   return (
     <section className="voc-ronda" aria-label="Vocabulary">
       <h2>Vocabulary: daily round</h2>
       <p>10 words{lista ? ` from ${lista.corto}` : ''}, with mixed games.</p>
-      <Avance {...pr} />
+      <Hoy perfilId={perfil.id} />
       <div className="fila-botones">
-        <button type="button" className="btn" onClick={onRonda}>Start</button>
-        <button type="button" className="btn sec" onClick={onJuegos}>See the games</button>
+        <button type="button" className="btn" onClick={() => onAbrir('ronda')}>{empezada ? 'Keep going' : 'Start'}</button>
+        <button type="button" className="btn sec" onClick={() => onAbrir('juegos')}>See the games</button>
       </div>
+      <button type="button" className="btn sec" onClick={() => onAbrir('registro')}>My words</button>
     </section>
   );
 }

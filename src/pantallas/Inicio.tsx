@@ -14,7 +14,7 @@ import { Cara } from '../componentes/Cara';
 import { etiquetaExamenes, examenesDe, type Perfil } from '../motor/perfiles';
 import { Clasificacion } from '../vocabulario/Clasificacion';
 import { veVocabulario } from '../vocabulario/motor';
-import { TarjetaVocabulario } from '../vocabulario/Pantalla';
+import { TarjetaVocabulario, type QueAbrir } from '../vocabulario/Pantalla';
 import { TarjetaGramatica } from '../gramatica/Pantalla';
 
 /** Una frase corta por destreza para la tarjeta. */
@@ -42,8 +42,8 @@ interface Props {
   onResultados: () => void;
   onCambiarPerfil: () => void;
   onConsejos: () => void;
-  /** Vocabulario: `true` = directo a la ronda del día; `false` = a la lista de juegos. */
-  onVocabulario: (ronda: boolean) => void;
+  /** Vocabulario: directo a la ronda del día, a la sala de juegos o al registro «My words». */
+  onVocabulario: (abrir: QueAbrir) => void;
   onGramatica: () => void;
   /** Un ejercicio que se dejó a medias (cerró la app): se ofrece seguir donde estaba o descartarlo. */
   borrador?: { titulo: string; i: number; total: number };
@@ -217,7 +217,7 @@ export function Inicio({ perfil, onEmpezar, onResultados, onCambiarPerfil, onCon
         {/* La clasificación, arriba (decisión de Adam del 16/12). Reglas en servidor/clasificacion.mjs. */}
         {perfil && <Clasificacion key={perfil.id} perfil={perfil} examen={examen} />}
         {/* El vocabulario y la gramática salen en todos los exámenes. Sus puntos suman en cada examen de la ficha del alumno (ver servidor). */}
-        {perfil && veVocabulario(perfil) && <TarjetaVocabulario perfil={perfil} onRonda={() => onVocabulario(true)} onJuegos={() => onVocabulario(false)} />}
+        {perfil && veVocabulario(perfil) && <TarjetaVocabulario perfil={perfil} onAbrir={onVocabulario} />}
         {perfil && veVocabulario(perfil) && <TarjetaGramatica onEntrar={onGramatica} />}
 
         <form className="buscar-codigo" onSubmit={buscarCodigo}>

@@ -55,6 +55,47 @@
 .voc-ronda .voc-avance span { background: #f3d27c; }
 .voc-ronda .btn { background: #f3d27c; border-color: #f3d27c; color: #3b2519; }
 .voc-ronda .btn.sec { background: transparent; border-color: var(--navy-ink2); color: var(--navy-ink); }
+.voc-ronda small b { color: var(--navy-ink); }
+
+/* Hoy: diez casillas que se llenan con los aciertos del día. */
+.voc-hoy { display: grid; grid-template-columns: repeat(10, minmax(0, 1fr)); gap: 5px; }
+.voc-hoy span { height: 10px; border-radius: 5px; background: var(--navy2); transition: background 0.3s; }
+.voc-hoy span.lleno { background: #f3d27c; }
+
+/* El Teide de la semana: monte, camino subido, paradas y escalador. */
+.voc-teide { width: 100%; height: auto; max-height: 150px; margin-top: 4px; }
+.voc-teide .monte { fill: var(--navy2); stroke: var(--navy-ink2); stroke-width: 1.5; stroke-linejoin: round; }
+.voc-teide .subido { fill: none; stroke: #f3d27c; stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; }
+.voc-teide .parada { fill: var(--navy); stroke: var(--navy-ink2); stroke-width: 1.5; }
+.voc-teide .parada.hecha { fill: #f3d27c; stroke: #f3d27c; }
+.voc-teide .cima { fill: var(--navy-ink); font-size: 11px; font-weight: 700; }
+.voc-teide .escalador { stroke: #fff; stroke-width: 2; stroke-linecap: round; fill: #fff; }
+.voc-teide .escalador rect { fill: #e0603a; stroke: none; }
+.voc-teide .bandera { fill: #e0603a; stroke: none; }
+.voc-subida { margin: 6px 0 0; font-weight: 700; color: var(--ok); }
+
+/* «Which words?» en dos filas. */
+.voc-fila { margin: 10px 0 4px; font-size: 13px; font-weight: 700; color: var(--ink2); text-transform: uppercase; letter-spacing: 0.04em; }
+.voc-nota { margin: 8px 0 0; font-size: 14px; }
+
+/* «My words». */
+.voc-registro .hoja { display: grid; gap: 8px; }
+.voc-registro h3 { margin: 0; font-family: var(--display); font-size: 19px; }
+.voc-registro p { margin: 0; }
+.voc-burbujas { display: flex; flex-wrap: wrap; gap: 6px; }
+.voc-burbuja { padding: 4px 10px; border-radius: 999px; font-size: 14px; font-weight: 600; }
+.voc-burbuja.buena { background: var(--ok-soft); color: var(--ok); }
+.voc-burbuja.floja { background: var(--pen-soft); color: var(--pen); }
+.voc-reg-dificiles ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.voc-reg-dificiles li { display: flex; flex-wrap: wrap; gap: 4px 8px; align-items: baseline; }
+.voc-reg-dificiles small { color: var(--pen); margin-left: auto; }
+.voc-barras { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.voc-barras li { display: grid; grid-template-columns: minmax(96px, 38%) 1fr 3.2em; gap: 8px; align-items: center; font-size: 14px; }
+.voc-barras .barra { height: 10px; border-radius: 5px; background: var(--line); overflow: hidden; }
+.voc-barras .barra span { display: block; height: 100%; }
+.voc-barras .bien { background: var(--ok); }
+.voc-barras .flojo { background: var(--pen); }
+.voc-barras .cifra-chica { text-align: right; font-variant-numeric: tabular-nums; font-weight: 700; }
 
 .voc-tabla { display: grid; gap: 10px; padding: 16px; border: 1px solid var(--line); border-radius: 14px; background: var(--paper2); }
 
@@ -134,7 +175,7 @@
 .voc-puesto.p1 { background: #f3d27c; color: #4a3300; }
 .voc-puesto.p2 { background: #d5d9d2; color: #30372c; }
 .voc-puesto.p3 { background: #dba57a; color: #3b2519; }
-@media (prefers-reduced-motion: reduce) { .voc-avance span { transition: none; } }
+@media (prefers-reduced-motion: reduce) { .voc-avance span, .voc-hoy span { transition: none; } }
 
 /* La escalada: la montaña con el montañero que sube y baja. */
 .voc-monte { display: block; width: 100%; aspect-ratio: 360 / 200; max-height: 200px; border-radius: 14px; background: #cfe3ea; }

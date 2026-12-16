@@ -216,7 +216,11 @@ export function sirve(juego: TipoJuego, p: Ficha): boolean {
 export const INTERVALOS = [1, 3, 7, 14, 30];
 export const APRENDIDA = INTERVALOS.length;
 
-export interface Tarjeta { caja: number; proxima: string; ultima: string; fallos: number; aciertos: number }
+/**
+ * Lo que el móvil sabe de cada palabra. `desde` (día en que la vio por primera vez) y `aprendida` (día en que llegó a la
+ * última caja) se añadieron en diciembre de 2026 para «My words»: las tarjetas de antes no los tienen.
+ */
+export interface Tarjeta { caja: number; proxima: string; ultima: string; fallos: number; aciertos: number; desde?: string; aprendida?: string }
 export type Tarjetas = Record<string, Tarjeta>;
 
 export function dia(d: Date = new Date()): string {
@@ -228,13 +232,16 @@ export function sumarDias(iso: string, n: number): string {
 }
 
 export function responder(t: Tarjeta | undefined, bien: boolean, hoy: string): Tarjeta {
-  if (!bien) return { caja: 0, proxima: sumarDias(hoy, INTERVALOS[0]), ultima: hoy, fallos: (t?.fallos ?? 0) + 1, aciertos: t?.aciertos ?? 0 };
+  // Lo que ya se sabía de la palabra se conserva siempre (también campos que pueda añadir otra versión).
+  const antes = { ...t, desde: t ? t.desde : hoy };
+  if (!bien) return { ...antes, caja: 0, proxima: sumarDias(hoy, INTERVALOS[0]), ultima: hoy, fallos: (t?.fallos ?? 0) + 1, aciertos: t?.aciertos ?? 0 };
   const aciertos = (t?.aciertos ?? 0) + 1;
-  if (!t) return { caja: 1, proxima: sumarDias(hoy, INTERVALOS[1]), ultima: hoy, fallos: 0, aciertos };
+  if (!t) return { ...antes, caja: 1, proxima: sumarDias(hoy, INTERVALOS[1]), ultima: hoy, fallos: 0, aciertos };
   // Acertarla otra vez antes de que toque no la da por aprendida: si no, cinco rondas el mismo día bastarían.
   if (t.caja >= APRENDIDA || t.proxima > hoy) return { ...t, ultima: hoy, aciertos };
   const caja = t.caja + 1;
-  return { caja, proxima: sumarDias(hoy, INTERVALOS[Math.min(caja, APRENDIDA - 1)]), ultima: hoy, fallos: t.fallos, aciertos };
+  const aprendida = caja >= APRENDIDA ? (t.aprendida ?? hoy) : t.aprendida;
+  return { ...t, caja, proxima: sumarDias(hoy, INTERVALOS[Math.min(caja, APRENDIDA - 1)]), ultima: hoy, fallos: t.fallos, aciertos, aprendida };
 }
 
 const clave = (perfilId: string) => `english-lab.vocabulario:${perfilId}`;
@@ -252,10 +259,40 @@ export function leerTarjetas(perfilId: string): Tarjetas {
 export function apuntar(perfilId: string, id: string, bien: boolean, hoy = dia()): void {
   const t = leerTarjetas(perfilId);
   t[id] = responder(t[id], bien, hoy);
+  const d = leerDias(perfilId);
+  d[hoy] = contarDia(d[hoy], bien);
   try {
     localStorage.setItem(clave(perfilId), JSON.stringify(t));
+    localStorage.setItem(claveDias(perfilId), JSON.stringify(podarDias(d, hoy)));
   } catch {
     // Sin almacenamiento se juega igual, pero no se recuerda.
+  }
+}
+
+// ---- Días jugados (para «hoy X de 10» y el Teide de la semana) ----
+
+/** Respuestas de vocabulario de un día, de cualquier lista y cualquier juego. */
+export interface Dia { bien: number; total: number }
+export type Dias = Record<string, Dia>;
+/** Clave aparte (diciembre de 2026): la de las tarjetas no se toca. */
+const claveDias = (perfilId: string) => `english-lab.vocabulario-dias:${perfilId}`;
+/** Días que se guardan: un curso entero y algo más, para el registro de cimas. */
+export const DIAS_GUARDADOS = 400;
+
+export const contarDia = (d: Dia | undefined, bien: boolean): Dia => ({ bien: (d?.bien ?? 0) + (bien ? 1 : 0), total: (d?.total ?? 0) + 1 });
+
+export function podarDias(d: Dias, hoy: string): Dias {
+  const corte = sumarDias(hoy, -DIAS_GUARDADOS);
+  return Object.fromEntries(Object.entries(d).filter(([k]) => k > corte));
+}
+
+export function leerDias(perfilId: string): Dias {
+  try {
+    const x: unknown = JSON.parse(localStorage.getItem(claveDias(perfilId)) ?? '{}');
+    if (!x || typeof x !== 'object' || Array.isArray(x)) return {};
+    return Object.fromEntries(Object.entries(x as Dias).filter(([k, v]) => /^\d{4}-\d{2}-\d{2}$/.test(k) && v && Number.isFinite(v.bien) && Number.isFinite(v.total)));
+  } catch {
+    return {};
   }
 }
 
@@ -269,16 +306,31 @@ export function progreso(palabras: Ficha[], t: Tarjetas, hoy = dia()): { vistas:
   };
 }
 
+/** Qué palabras nuevas salen antes en «All»: 0 = de clase, 1 = del nivel de su examen, 2 = las demás. */
+export type Preferencia = (p: Ficha) => 0 | 1 | 2;
+
+/** Las de clase y las de su nivel, una y una mientras queden de las dos; luego las demás. Dentro de cada grupo, el orden que traían. */
+export function alternar(nuevas: Ficha[], primero: Preferencia): Ficha[] {
+  const de = (n: 0 | 1 | 2) => nuevas.filter((p) => primero(p) === n);
+  const [clase, nivel, resto] = [de(0), de(1), de(2)];
+  const mezcla: Ficha[] = [];
+  for (let i = 0; i < Math.max(clase.length, nivel.length); i++) {
+    if (i < clase.length) mezcla.push(clase[i]);
+    if (i < nivel.length) mezcla.push(nivel[i]);
+  }
+  return [...mezcla, ...resto];
+}
+
 /**
  * Palabras de una ronda. La mitad de los sitios son para palabras nuevas aunque haya repasos pendientes (si no, con
  * muchos repasos nunca saldrían todas); el resto, repasos que tocan hoy y, si sobra sitio, las que hace más que no salen.
  * En los juegos de unir no entran dos que se confundan: la que se queda fuera sigue siendo nueva para la próxima.
  */
-export function palabrasDeRonda(juego: TipoJuego, palabras: Ficha[], t: Tarjetas, hoy = dia(), azar: Azar = Math.random): Ficha[] {
+export function palabrasDeRonda(juego: TipoJuego, palabras: Ficha[], t: Tarjetas, hoy = dia(), azar: Azar = Math.random, primero?: Preferencia): Ficha[] {
   const cuantas = JUEGOS.find((j) => j.id === juego)!.porRonda;
   const unir = juego === 'emparejar' || juego === 'parejas';
   const utiles = barajar(palabras.filter((p) => sirve(juego, p)), azar);
-  const nuevas = utiles.filter((p) => !t[p.id]);
+  const nuevas = primero ? alternar(utiles.filter((p) => !t[p.id]), primero) : utiles.filter((p) => !t[p.id]);
   const vistas = utiles.filter((p) => t[p.id]);
   const tocan = vistas.filter((p) => t[p.id].caja < APRENDIDA && t[p.id].proxima <= hoy).sort((a, b) => t[a.id].caja - t[b.id].caja || t[b.id].fallos - t[a.id].fallos);
   const resto = vistas.filter((p) => !tocan.includes(p)).sort((a, b) => t[a.id].ultima.localeCompare(t[b.id].ultima));
@@ -307,8 +359,8 @@ export interface Paso { p: Ficha; juego: JuegoSuelto }
  * La ronda del día: diez palabras con el reparto de siempre (nuevas y repasos) y un juego para cada una según lo que
  * sea y lo que sepa de ella. Siempre hay al menos dos para escribir, al final, y mejor de las que ya ha visto.
  */
-export function rondaDelDia(palabras: Ficha[], t: Tarjetas, hoy = dia(), azar: Azar = Math.random): Paso[] {
-  const elegidas = palabrasDeRonda('tarjetas', palabras, t, hoy, azar).slice(0, POR_RONDA_DIA);
+export function rondaDelDia(palabras: Ficha[], t: Tarjetas, hoy = dia(), azar: Azar = Math.random, primero?: Preferencia): Paso[] {
+  const elegidas = palabrasDeRonda('tarjetas', palabras, t, hoy, azar, primero).slice(0, POR_RONDA_DIA);
   const escribir = [...elegidas].sort((a, b) => (t[b.id]?.caja ?? -1) - (t[a.id]?.caja ?? -1)).slice(0, 2);
   const pasos = elegidas.filter((p) => !escribir.includes(p)).map((p, i): Paso => {
     if (sirve('preposicion', p)) return { p, juego: 'preposicion' };

@@ -56,14 +56,20 @@ const cabe = async (p, donde) => { const d = await p.evaluate(() => document.doc
 /** Contesta lo que haya en pantalla mirando las listas: bien o mal a propósito. */
 async function contestar(p, bien) {
   const que = await p.evaluate(async (bien) => {
-    const { VOCABULARIO } = await import('/src/vocabulario/datos.ts');
+    const { VOCABULARIO, nombreAudio } = await import('/src/vocabulario/datos.ts');
     const m = await import('/src/vocabulario/motor.ts');
     const txt = (s) => document.querySelector(s)?.textContent ?? '';
     const enunciado = txt('.voc-pregunta > .silencio');
     const todas = VOCABULARIO.palabras;
     const boton = (t) => [...document.querySelectorAll('.voc-opcion')].find((b) => b.textContent === t);
     if (/flip the card/.test(enunciado)) { document.querySelector('.voc-pregunta > .btn').click(); await new Promise((r) => setTimeout(r, 60)); document.querySelectorAll('.voc-pregunta .fila-botones .btn')[bien ? 1 : 0].click(); return { juego: 'tarjetas' }; }
-    if (/Write it in English/.test(enunciado)) { const es = txt('.voc-significado'); return { juego: 'dictado', escribir: bien ? todas.filter((q) => q.es === es).map((q) => q.dice) : ['zzz'] }; }
+    if (/Write it in English/.test(enunciado)) {
+      // Dos palabras pueden tener la misma traducción (pick up / collect: «recoger»): vale la del último audio que sonó.
+      const es = txt('.voc-significado');
+      const oido = performance.getEntriesByType('resource').map((r) => r.name).filter((n) => /\.mp3/.test(n)).at(-1) ?? '';
+      const suena = (q) => oido.includes(`/${nombreAudio(q)}.mp3`);
+      return { juego: 'dictado', escribir: bien ? todas.filter((q) => q.es === es).sort((a, b) => suena(b) - suena(a)).map((q) => q.dice) : ['zzz'] };
+    }
     if (/Build the phrasal/.test(enunciado)) {
       const es = txt('.voc-significado');
       const z = m.piezasPhrasal(todas.find((q) => q.tipo === 'pv' && q.es === es && boton(m.piezasPhrasal(q).verbo) && boton(m.piezasPhrasal(q).particula)));
@@ -171,6 +177,7 @@ for (; vueltas < 30 && (await p.locator('.nota-grande').count()) === 0; vueltas+
 const nota = (await p.locator('.cifra').innerText()).replace(/\s+/g, ' ');
 const buenas = Number(nota.split(' ')[0]);
 prueba('La ronda es de 10 y las falladas vuelven a salir', nota.includes('of 10') && vueltas === 20 - buenas, `${nota}, ${vueltas} preguntas, juegos: ${[...vistos].join(', ')}`);
+prueba('Al acabar la ronda dice cuánto ha subido el Teide', /^⛰️ \+\d[\d,]* m up the Teide/.test(await p.locator('.voc-subida').innerText().catch(() => '')));
 await foto(p, '3-fin-de-ronda');
 await p.getByRole('button', { name: 'Back to home' }).click();
 const misPuntos = async () => (await filas()).find((x) => x.endsWith(' yo'))?.split(' ').at(-2);
@@ -178,9 +185,25 @@ for (let i = 0; i < 40 && (await misPuntos()) !== String(buenas + BONO); i++) aw
 f = await filas();
 prueba('Sus puntos suben a la clasificación, con los 10 del día', f.some((x) => x.includes('Aroa') && x.endsWith(`${buenas + BONO} yo`)), f.join(' | '));
 prueba('Y le dice cuánto le falta o cuánto saca', /to pass|ahead of|first/.test(await p.locator('.clas-aviso').innerText()), await p.locator('.clas-aviso').innerText());
-const total = await p.evaluate(async () => (await import('/src/vocabulario/datos.ts')).VOCABULARIO.general.length);
-prueba('El inicio cuenta las palabras vistas', new RegExp(`You’ve seen 10 of ${total}`).test(await p.locator('.voc-ronda').innerText()), `${total}`);
+// Sin el total de palabras: lo de hoy (hasta 10) y los metros del Teide de la semana (25 por acierto, de cualquier lista).
+const tarjeta = await p.locator('.voc-ronda').innerText();
+const bienHoy = await p.evaluate(() => Object.values(JSON.parse(localStorage.getItem('english-lab.vocabulario-dias:aroa') ?? '{}')).reduce((s, d) => s + d.bien, 0));
+prueba('El inicio enseña lo de hoy y el Teide, sin el total de palabras',
+  bienHoy >= buenas && new RegExp(`Today: ${Math.min(10, bienHoy)} of 10`).test(tarjeta) && tarjeta.includes(`${(bienHoy * 25).toLocaleString('en-GB')} m this week`) && !/seen|of \d{3,}/.test(tarjeta) && (await p.locator('.voc-ronda .escalador').count()) === 1,
+  tarjeta.replace(/\n/g, ' · '));
+prueba('Con la ronda empezada, el botón dice «Keep going»', (await p.locator('.voc-ronda .btn').first().innerText()) === 'Keep going');
 await foto(p, '4-inicio-despues');
+
+// ---- 2a. «My words»: el registro, desde el inicio ----
+await p.locator('.voc-ronda').getByRole('button', { name: 'My words' }).click();
+await p.waitForSelector('.voc-registro');
+const reg = await p.locator('.voc-registro').innerText();
+prueba('«My words» enseña las que tocan, las difíciles y por tipo', /Due today/.test(reg) && /Hardest for you/.test(reg) && /missed 1 time/.test(reg) && /By type/.test(reg) && /By list/.test(reg) && /Learnt per week/.test(reg), reg.slice(0, 200).replace(/\n/g, ' · '));
+await foto(p, '4b-my-words', true);
+await cabe(p, 'My words');
+await p.getByRole('button', { name: 'Back' }).click();
+await p.waitForSelector('.contenido.inicio .voc-ronda');
+prueba('Desde «My words», «Back» vuelve al inicio', (await p.locator('.clas-escalon, .clas-montana').count()) > 0);
 
 // ---- 2b. Cierra la app a media ronda ----
 await p.locator('.voc-ronda .btn').first().click();
@@ -196,7 +219,9 @@ prueba('Cerrar la app a media ronda no pierde los puntos', (await misPuntos()) =
 await p.getByRole('button', { name: 'See the games' }).click();
 await foto(p, '5-sala', true);
 prueba('La sala tiene los dieciséis juegos', (await p.locator('.lista .tarjeta').count()) === 16);
-const esperado = await p.evaluate(async () => { const { VOCABULARIO } = await import('/src/vocabulario/datos.ts'); const m = await import('/src/vocabulario/motor.ts'); return VOCABULARIO.listas.map((l) => [l.corto, m.JUEGOS.map((g) => (g.id === 'grupos' ? m.montarGrupos(l.palabras) === null : l.palabras.filter((x) => m.sirve(g.id, x)).length < 4))]); });
+prueba('«Which words?» va en dos filas: tu curso y Everyday words', JSON.stringify(await p.locator('.voc-fila').allInnerTexts()) === JSON.stringify(['YOUR COURSE', 'EVERYDAY WORDS']) && (await p.getByRole('group', { name: 'Everyday words' }).locator('button').allInnerTexts()).join(' ') === 'A1 A2 B1 B2 Academic');
+// En la fila «Everyday words» el botón va sin «Everyday» (A1, B2…).
+const esperado = await p.evaluate(async () => { const { VOCABULARIO } = await import('/src/vocabulario/datos.ts'); const m = await import('/src/vocabulario/motor.ts'); return VOCABULARIO.listas.map((l) => [l.fila === 'everyday' ? l.corto.replace(/^Everyday /, '') : l.corto, m.JUEGOS.map((g) => (g.id === 'grupos' ? m.montarGrupos(l.palabras) === null : l.palabras.filter((x) => m.sirve(g.id, x)).length < 4))]); });
 for (const [corto, apagados] of esperado) {
   await p.getByRole('button', { name: corto, exact: true }).click();
   const hay = await p.locator('.lista .tarjeta').evaluateAll((bs) => bs.map((b) => b.disabled));

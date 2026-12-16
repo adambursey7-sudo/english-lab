@@ -11,7 +11,7 @@ import { comprobarPin, credencialesActivas, elegirPerfil, examenesDe, perfilActi
 import { Inicio } from './pantallas/Inicio';
 import { subirRondas } from './vocabulario/envio';
 import { veVocabulario } from './vocabulario/motor';
-import { Vocabulario } from './vocabulario/Pantalla';
+import { Vocabulario, type QueAbrir } from './vocabulario/Pantalla';
 import { Gramatica } from './gramatica/Pantalla';
 import { PantallaEjercicio } from './pantallas/Ejercicio';
 import { Resultado } from './pantallas/Resultado';
@@ -32,7 +32,7 @@ import { aplicarColor, ES_PRODUCTO, MODO_CLASE, marcaConfigurada } from './marca
 type Estado =
   | { pantalla: 'inicio' }
   | { pantalla: 'resultados' }
-  | { pantalla: 'vocabulario'; ronda: boolean }
+  | { pantalla: 'vocabulario'; abrir: QueAbrir }
   | { pantalla: 'gramatica' }
   | { pantalla: 'ejercicio'; lista: Ejercicio[]; i: number; respuestas: Record<string, Respuestas>; inicios: Record<string, number> }
   | { pantalla: 'resultado'; lista: Ejercicio[]; respuestas: Record<string, Respuestas>; /** Ya apuntado y con el pop-up visto (se vuelve de Consejos). */ visto?: boolean; /** Revisión de un intento guardado: de cuándo era. */ revision?: string; /** El profesor ve el intento de un alumno: su nombre. */ deQuien?: string; /** Segundos en cada ejercicio. */ tiempos?: Record<string, number> }
@@ -231,7 +231,7 @@ export function App() {
     return <Gramatica perfil={perfil} onSalir={() => setEstado({ pantalla: 'inicio' })} />;
   }
   if (estado.pantalla === 'vocabulario' && perfil && veVocabulario(perfil)) {
-    return <Vocabulario perfil={perfil} empezarRonda={estado.ronda} onSalir={() => setEstado({ pantalla: 'inicio' })} />;
+    return <Vocabulario perfil={perfil} abrir={estado.abrir} onSalir={() => setEstado({ pantalla: 'inicio' })} />;
   }
 
   // «Mi progreso» y el vocabulario son solo de quien tiene cuenta.
@@ -246,7 +246,7 @@ export function App() {
           setEstado({ pantalla: 'inicio' });
         }}
         onEmpezar={empezar} onResultados={() => setEstado({ pantalla: 'resultados' })}
-        onVocabulario={(ronda) => setEstado({ pantalla: 'vocabulario', ronda })}
+        onVocabulario={(abrir) => setEstado({ pantalla: 'vocabulario', abrir })}
         onGramatica={() => setEstado({ pantalla: 'gramatica' })}
         onCambiarPerfil={cambiarPerfil}
         onConsejos={() => setEstado({ pantalla: 'consejos', atras: { pantalla: 'inicio' } })}

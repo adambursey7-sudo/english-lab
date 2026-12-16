@@ -30,7 +30,12 @@ export interface Ficha {
 }
 
 /** «aparte» (cabecera `# aparte: si`): la lista solo sale cuando se elige; no entra en «All» (los verbos irregulares). */
-export interface Lista { id: string; titulo: string; corto: string; orden: number; aparte: boolean; palabras: Ficha[] }
+export interface Lista {
+  id: string; titulo: string; corto: string; orden: number; aparte: boolean;
+  /** Fila de «Which words?»: «curso» (lo de clase) o «everyday» (cabecera `# fila: everyday`: la NGSL por niveles y la académica). */
+  fila: 'curso' | 'everyday';
+  palabras: Ficha[];
+}
 
 export interface Vocabulario {
   listas: Lista[];
@@ -52,7 +57,7 @@ export const sinParentesis = (s: string) => s.replace(/\([^)]*\)/g, ' ').replace
 export function leerListas(textos: string[]): Vocabulario {
   const fichas = new Map<string, Ficha>();
   const errores: string[] = [];
-  const crudas: { id: string; titulo: string; corto: string; orden: number; aparte: boolean; ids: string[] }[] = [];
+  const crudas: (Omit<Lista, 'palabras'> & { ids: string[] })[] = [];
   const familias: string[][] = [];
   const confusos: string[][] = [];
   for (const texto of textos) {
@@ -87,7 +92,7 @@ export function leerListas(textos: string[]): Vocabulario {
       if (!es || !def || !frase || !TIPOS.includes(tipo)) { errores.push(`ficha incompleta: ${linea}`); continue; }
       fichas.set(id, { id, tipo: tipo as TipoPalabra, es, def, frase, dice: ex.dice ?? sinParentesis(id), vale: lista(ex.vale), noOfrecer: lista(ex.x), tts: ex.tts, formas: dos, listas: [] });
     }
-    crudas.push({ id: cab.id ?? '', titulo: cab.titulo ?? '', corto: cab.corto ?? cab.titulo ?? '', orden: Number(cab.orden ?? 99), aparte: /^s[ií]$/i.test(cab.aparte ?? ''), ids });
+    crudas.push({ id: cab.id ?? '', titulo: cab.titulo ?? '', corto: cab.corto ?? cab.titulo ?? '', orden: Number(cab.orden ?? 99), aparte: /^s[ií]$/i.test(cab.aparte ?? ''), fila: cab.fila === 'everyday' ? 'everyday' : 'curso', ids });
   }
   crudas.sort((a, b) => a.orden - b.orden);
   const busca = (id: string, donde: string) => {
