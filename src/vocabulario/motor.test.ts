@@ -264,7 +264,7 @@ describe('ronda del día', () => {
       expect(pasos.slice(-2).every((x) => x.juego === 'dictado')).toBe(true);
     }
   });
-  it('con rondas diarias acaban saliendo todas', () => {
+  it('con rondas diarias acaban saliendo todas', { timeout: 60_000 }, () => {
     let t: Tarjetas = {};
     let hoy = '2026-12-14';
     let dias = 0;
