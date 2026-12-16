@@ -1,7 +1,7 @@
 import { existsSync, readFileSync } from 'node:fs';
 import { beforeEach, describe, expect, it, vi } from 'vitest';
 import { PERFILES } from '../motor/perfiles';
-import { leerListas, nombreAudio, VOCABULARIO as V, type Ficha } from './datos';
+import { leerListas, nombreAudio, vecinas, VOCABULARIO as V, type Ficha } from './datos';
 import {
   aciertaEscrita, aciertaFormas, opcionesFormas, tapada, variantes, apuntar, barajar, cartaVerdad, cercania, colorear, enTablero, LETRAS_ADIVINA, montarGrupos, CAMPAMENTOS, CIMA, distractores, empezarEscalada, fraseConHueco, fraseEntera, fraseSinPreposicion, HUECO, JUEGOS, leerTarjetas, normaliza, opcionesFamilia, opcionesPhrasal, opcionesPreposicion,
   palabrasDeRonda, pasoEscalada, piezasPhrasal, preposicionesDe, primera, progreso, responder, rondaDelDia, seConfunden, sirve, sumarDias, veVocabulario, type Tarjetas,
@@ -449,6 +449,12 @@ describe('verbos irregulares', () => {
     const soloVerbos = new Set(irregulares.palabras.filter((p) => !V.general.includes(p)));
     for (const p of V.general.slice(0, 80)) expect(distractores(p).some((q) => soloVerbos.has(q)), p.id).toBe(false);
     expect(distractores(f('go')).every((q) => q.formas)).toBe(true);
+  });
+
+  it('jugando los verbos irregulares, forgive y quit sacan otros verbos', () => {
+    for (const id of ['forgive', 'quit']) {
+      expect(distractores(f(id), vecinas(f(id), V, irregulares)).every((q) => irregulares.palabras.includes(q)), id).toBe(true);
+    }
   });
 
   it('todos los verbos nuevos tienen audio', () => {

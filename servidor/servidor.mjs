@@ -44,9 +44,9 @@ function leerPerfiles() {
   // El profesor ve la clasificación, pero no compite.
   for (const [ficha, id] of fuente.matchAll(/\{\s*id:\s*'([a-z0-9-]+)'[^}]*\}/g)) {
     if (/profe:\s*true/.test(ficha)) PROFES.add(id);
-    // Sus exámenes (el principal y los demás que tenga): ahí le suma el vocabulario.
-    const suyos = new Set([...ficha.matchAll(/examen:\s*'([a-z0-9]+)'/g)].map((m) => m[1]));
-    for (const lista of ficha.matchAll(/examenes:\s*\[([^\]]*)\]/g)) for (const m of lista[1].matchAll(/'([a-z0-9]+)'/g)) suyos.add(m[1]);
+    // Sus exámenes, como `examenesPropios` de la app: `examenes` si lo tiene y, si no, `examen`. Ahí le suma el vocabulario.
+    const lista = ficha.match(/examenes:\s*\[([^\]]*)\]/);
+    const suyos = new Set(lista ? [...lista[1].matchAll(/'([a-z0-9]+)'/g)].map((m) => m[1]) : [...ficha.matchAll(/examen:\s*'([a-z0-9]+)'/g)].map((m) => m[1]));
     EXAMENES_DE.set(id, suyos);
   }
   return perfiles;

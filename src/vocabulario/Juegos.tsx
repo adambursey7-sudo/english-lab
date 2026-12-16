@@ -2,13 +2,20 @@
 // a sacar al final las falladas; `Emparejar`, `Parejas`, `Contrarreloj`, `Escalada`, `Verdad`, `Adivina` y `Grupos` van a su aire. Todos avisan palabra a palabra
 // con `onPalabra` (solo la primera vez que se contesta) y terminan con `onFin`.
 
-import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
+import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import { callar, decir } from './audio';
-import type { Ficha } from './datos';
+import { vecinas, type Ficha, type Lista } from './datos';
 import {
   aciertaEscrita, aciertaFormas, barajar, CAMPAMENTOS, cartaVerdad, cercania, CIMA, colorear, enTablero, FALLOS_GRUPOS, INTENTOS_ADIVINA, montarGrupos, POR_GRUPO, distractores, type Color, empezarEscalada, fraseConHueco, fraseEntera, fraseSinPreposicion, opcionesFamilia, opcionesPhrasal,
   opcionesFormas, opcionesPreposicion, pasoEscalada, tapada, verForma, piezasPhrasal, preposicionesDe, primera, type JuegoSuelto, type Paso,
 } from './motor';
+
+/** La lista que se está jugando: en una lista aparte (verbos irregulares) las opciones falsas salen de ella. */
+export const ListaEnJuego = createContext<Lista | undefined>(undefined);
+const useVecinas = () => {
+  const lista = useContext(ListaEnJuego);
+  return useCallback((p: Ficha) => vecinas(p, undefined, lista), [lista]);
+};
 
 interface Avisos {
   onPalabra: (p: Ficha, bien: boolean) => void;
@@ -132,13 +139,14 @@ function Escribir({ p, hecho, onContestar }: Omit<PropsPregunta, 'juego' | 'onSe
 
 function Elegir({ p, juego, hecho, onContestar }: Omit<PropsPregunta, 'onSeguir'>) {
   const [elegida, setElegida] = useState<string | null>(null);
+  const vecinasDe = useVecinas();
   const opciones = useMemo(() => {
     if (juego === 'preposicion') return opcionesPreposicion(p).opciones;
     if (juego === 'familias') return barajar([p.dice, ...barajar(opcionesFamilia(p).filter((d) => d !== p.dice)).slice(0, 3)]);
     // Un verbo irregular en su frase: se elige la forma que va (went), no el verbo.
     if (juego === 'completar' && p.formas) return opcionesFormas(p);
-    return barajar([p, ...distractores(p, undefined, undefined, juego === 'escuchar')]).map((q) => q.dice);
-  }, [p, juego]);
+    return barajar([p, ...distractores(p, vecinasDe(p), undefined, juego === 'escuchar')]).map((q) => q.dice);
+  }, [p, juego, vecinasDe]);
   const vale = (o: string) => (juego === 'preposicion' ? preposicionesDe(p).includes(o) : juego === 'completar' && p.formas ? o === tapada(p) : o === p.dice);
   return (
     <>
@@ -321,6 +329,7 @@ export function Parejas({ palabras, onPalabra, onFin }: Avisos & { palabras: Fic
 const SEGUNDOS = 60;
 
 export function Contrarreloj({ palabras, onPalabra, onFin }: Avisos & { palabras: Ficha[] }) {
+  const vecinasDe = useVecinas();
   const [i, setI] = useState(0);
   const [quedan, setQuedan] = useState(SEGUNDOS);
   const [aciertos, setAciertos] = useState(0);
@@ -334,7 +343,7 @@ export function Contrarreloj({ palabras, onPalabra, onFin }: Avisos & { palabras
     const r = window.setInterval(() => setQuedan(Math.max(0, Math.ceil((fin - Date.now()) / 1000))), 250);
     return () => window.clearInterval(r);
   }, []);
-  const opciones = useMemo(() => (p ? barajar([p, ...distractores(p)]) : []), [p]);
+  const opciones = useMemo(() => (p ? barajar([p, ...distractores(p, vecinasDe(p))]) : []), [p, vecinasDe]);
   if (acabado) {
     return (
       <div className="voc-juego">
@@ -394,6 +403,7 @@ function Montana({ altura, campamento }: { altura: number; campamento: number })
 }
 
 export function Escalada({ palabras, onPalabra, onFin }: Avisos & { palabras: Ficha[] }) {
+  const vecinasDe = useVecinas();
   const [e, setE] = useState(() => empezarEscalada(palabras));
   const [p, setP] = useState(palabras[0]);
   const [elegida, setElegida] = useState<string | null>(null);
@@ -401,7 +411,7 @@ export function Escalada({ palabras, onPalabra, onFin }: Avisos & { palabras: Fi
   const [preguntas, setPreguntas] = useState(0);
   const contestadas = useRef(new Set<string>());
   const luego = useLuego();
-  const opciones = useMemo(() => barajar([p, ...distractores(p)]), [p]);
+  const opciones = useMemo(() => barajar([p, ...distractores(p, vecinasDe(p))]), [p, vecinasDe]);
   if (e.altura >= CIMA && elegida === null) {
     return (
       <div className="voc-juego">
@@ -446,6 +456,7 @@ export function Escalada({ palabras, onPalabra, onFin }: Avisos & { palabras: Fi
 // ---- True or false ----
 
 export function Verdad({ palabras, onPalabra, onFin }: Avisos & { palabras: Ficha[] }) {
+  const vecinasDe = useVecinas();
   const [i, setI] = useState(0);
   const [racha, setRacha] = useState(0);
   const [mejor, setMejor] = useState(0);
@@ -453,7 +464,7 @@ export function Verdad({ palabras, onPalabra, onFin }: Avisos & { palabras: Fich
   const [dijo, setDijo] = useState<boolean | null>(null);
   const luego = useLuego();
   const p = palabras[i];
-  const carta = useMemo(() => (p ? cartaVerdad(p) : null), [p]);
+  const carta = useMemo(() => (p ? cartaVerdad(p, undefined, vecinasDe(p)) : null), [p, vecinasDe]);
   if (!p || !carta) {
     return (
       <div className="voc-juego">

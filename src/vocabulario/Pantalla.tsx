@@ -4,7 +4,7 @@ import { nuevoId } from '../motor/intentos';
 import { sonar } from '../motor/sonidos';
 import { VOCABULARIO, type Ficha } from './datos';
 import { cerrarAbierta, guardarAbierta, subirRondas } from './envio';
-import { Adivina, Contrarreloj, Emparejar, Escalada, Grupos, Parejas, Serie, Verdad } from './Juegos';
+import { Adivina, Contrarreloj, Emparejar, Escalada, Grupos, ListaEnJuego, Parejas, Serie, Verdad } from './Juegos';
 import { apuntar, JUEGOS, leerTarjetas, montarGrupos, palabrasDeRonda, primera, progreso, rondaDelDia, sirve, type JuegoSuelto, type Paso, type TipoJuego } from './motor';
 import './vocabulario.css';
 
@@ -121,6 +121,7 @@ export function Vocabulario({ perfil, empezarRonda = false, onSalir }: { perfil:
       <div className="app">
         {cabecera}
         <main className="contenido" key={partida.id}>
+          <ListaEnJuego.Provider value={lista}>
           {partida.que === 'emparejar' ? <Emparejar palabras={partida.palabras} {...avisos} />
             : partida.que === 'parejas' ? <Parejas palabras={partida.palabras} {...avisos} />
               : partida.que === 'contrarreloj' ? <Contrarreloj palabras={partida.palabras} {...avisos} />
@@ -129,6 +130,7 @@ export function Vocabulario({ perfil, empezarRonda = false, onSalir }: { perfil:
                     : partida.que === 'adivina' ? <Adivina palabras={partida.palabras} {...avisos} />
                       : partida.que === 'grupos' ? <Grupos palabras={partida.palabras} {...avisos} />
                   : <Serie pasos={partida.pasos} {...avisos} />}
+          </ListaEnJuego.Provider>
         </main>
       </div>
     );
