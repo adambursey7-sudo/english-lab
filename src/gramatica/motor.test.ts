@@ -6,8 +6,8 @@ const tema = (id: string) => TEMAS.find((t) => t.id === id)!;
 const palabras = (t: string) => t.toLowerCase().replace(/[’']/g, "'").split(/[\s,]+/).filter(Boolean);
 
 describe('Temas de gramática', () => {
-  it('los cuatro elegidos, con ids distintos', () => {
-    expect(TEMAS.map((t) => t.id)).toEqual(['condicionales', 'causativas', 'pasiva', 'estilo-indirecto']);
+  it('los siete elegidos, con ids distintos', () => {
+    expect(TEMAS.map((t) => t.id)).toEqual(['condicionales', 'causativas', 'pasiva', 'estilo-indirecto', 'wish', 'relativos', 'modales']);
   });
 
   for (const t of TEMAS) {
@@ -86,6 +86,15 @@ describe('Corregir lo escrito', () => {
   it('acepta ortografía americana y otras respuestas buenas', () => {
     expect(aciertaReescritura(p('causativas', 'HAD'), 'had my phone stolen')).toBe(true);
     expect(aciertaReescritura(p('estilo-indirecto', 'SUGGESTED'), 'suggested that we should eat')).toBe(true);
+    expect(aciertaReescritura(p('wish', 'WISH'), "wish I'd gone")).toBe(true);
+    expect(aciertaReescritura(p('modales', 'HAVE'), 'could not have seen')).toBe(true);
+    expect(aciertaReescritura(p('relativos', 'WHO'), 'who lives')).toBe(true);
+  });
+
+  it('wish, relativos y modales: rechaza los fallos típicos', () => {
+    expect(aciertaReescritura(p('wish', 'WISH'), 'wish I went')).toBe(false);
+    expect(aciertaReescritura(p('relativos', 'WHO'), 'that lives')).toBe(false);
+    expect(aciertaReescritura(p('modales', 'MUST'), 'must forgot')).toBe(false);
   });
 
   it('rechaza lo que no vale', () => {

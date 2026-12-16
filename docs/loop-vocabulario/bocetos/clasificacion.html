@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clasificación de English Lab: propuestas</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600;700&family=Zilla+Slab:wght@600;700&display=swap">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#fff,#151a12);--ink:light-dark(#26321f,#eef0e6);--ink2:light-dark(#59664f,#b3bda6);--line:light-dark(#d5dccb,#3a4532);
+--bosque:light-dark(#34502b,#1f2e19);--bosque2:light-dark(#46683a,#2d4325);--claro:#fffaf0;--claro2:#d2dfbd;
+--hoja:light-dark(#557f35,#a4cc82);--hoja2:light-dark(#e6eed9,#27331d);--teja:light-dark(#b4472b,#ec8c6c);--teja2:light-dark(#f6e2d8,#3a2519);
+--papel:light-dark(#fcfaf5,#24221b);--sol:#f3d27c;--soltinta:#4a3300;--sobre:light-dark(#fff,#15200f);
+--oro:#e2b13c;--plata:#b9bfc4;--bronce:#c98552}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 'Libre Franklin',system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:'Zilla Slab',Georgia,serif;line-height:1.1;margin:0;text-wrap:balance}
+h1{font-size:clamp(32px,5vw,46px)}h2{font-size:30px}h3{font-size:23px}p{margin:0}
+.w{max-width:1180px;margin:auto;padding-inline:16px}
+header{background:var(--bosque);color:var(--claro);padding:30px 0 40px}
+header p{max-width:70ch;color:var(--claro2);margin-top:10px}
+header ul{color:var(--claro2);max-width:70ch;margin:12px 0 0;padding-left:20px}
+nav{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+nav a{background:var(--bosque2);color:var(--claro);text-decoration:none;padding:6px 12px;border-radius:99px;font-weight:600;font-size:14.5px}
+section.ap{padding:44px 0 8px}
+section.ap>.w>p.como{max-width:72ch;margin-top:8px}
+.tres{display:grid;gap:32px 24px;grid-template-columns:minmax(0,1fr);margin-top:24px}
+@media(min-width:760px){.tres{grid-template-columns:repeat(3,minmax(0,1fr))}}
+article{display:grid;gap:10px;align-content:start}
+.letra{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--bosque2);color:var(--claro);font-weight:700;margin-right:8px;font-family:'Libre Franklin';font-size:16px;vertical-align:3px}
+.movil{height:440px;width:100%;max-width:310px;margin-inline:auto;border:8px solid #10160d;border-radius:30px;background:var(--papel);overflow:hidden;display:flex;flex-direction:column;box-shadow:0 12px 26px #0003}
+.cab{background:var(--bosque2);color:var(--claro);padding:10px 12px;font-weight:600;font-size:15px}
+.cab small{display:block;color:var(--claro2);font-weight:400;font-size:12.5px}
+.pan{flex:1;padding:10px;display:flex;flex-direction:column;gap:7px;overflow:hidden;font-size:14px}
+.pest{display:flex;gap:4px;flex-wrap:wrap}.pest span{border:1.5px solid var(--line);border-radius:99px;padding:2px 9px;font-size:12.5px;font-weight:600}
+.pest span.on{background:var(--bosque2);border-color:var(--bosque2);color:var(--claro)}
+ol.t{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+ol.t li{display:grid;grid-template-columns:24px 1fr auto;gap:8px;align-items:center;background:var(--sobre);border:1px solid var(--line);border-radius:9px;padding:5px 8px}
+ol.t li.yo{background:var(--hoja2);border-color:var(--hoja);font-weight:600}
+ol.t li b{font-variant-numeric:tabular-nums}
+ol.t li small{display:block;color:var(--ink2);font-size:11.5px;font-weight:400}
+.n{display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--line);font-size:12px;font-weight:700;color:var(--ink)}
+.n.o{background:var(--oro);color:#3d2a00}.n.p{background:var(--plata);color:#222}.n.b{background:var(--bronce);color:#2b1300}
+.sube{color:var(--hoja);font-size:12px;font-weight:700}.baja{color:var(--teja);font-size:12px;font-weight:700}
+.av{height:6px;background:var(--line);border-radius:9px;overflow:hidden;margin-top:3px}.av i{display:block;height:100%;background:var(--hoja)}
+.aviso{background:var(--sol);color:var(--soltinta);border-radius:10px;padding:8px 10px;font-size:13.5px;font-weight:600}
+.caja{background:var(--sobre);border:1px solid var(--line);border-radius:10px;padding:8px 10px;font-size:13px}
+.caja b{display:block;font-size:13.5px}
+.chapas{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.chapa{text-align:center;font-size:11.5px;line-height:1.2;color:var(--ink2)}
+.chapa i{display:grid;place-items:center;width:46px;height:46px;margin:0 auto 4px;border-radius:50%;background:var(--hoja2);border:2px solid var(--hoja);font-style:normal;font-weight:700;color:var(--hoja);font-size:15px}
+.chapa.no i{background:var(--line);border-color:var(--line);color:var(--ink2);opacity:.6}
+.podio{display:grid;grid-template-columns:1fr 1fr 1fr;align-items:end;gap:5px;text-align:center;margin-top:4px}
+.podio div{border-radius:9px 9px 0 0;color:#2b1d00;font-weight:700;padding:6px 2px 4px;font-size:13px}
+.podio small{display:block;font-weight:500;font-size:11.5px}
+.podio .c1{background:var(--oro);height:110px}.podio .c2{background:var(--plata);height:84px}.podio .c3{background:var(--bronce);height:64px}
+.podio .cara{width:34px;height:34px;border-radius:50%;background:var(--sobre);color:var(--ink);display:grid;place-items:center;margin:0 auto 4px;font-size:14px;border:2px solid #0002}
+svg{display:block;width:100%}
+.pq{font-size:12.5px;color:var(--ink2)}
+dl{margin:0;display:grid;gap:6px;font-size:15px}dt{font-weight:700}dt.a{color:var(--hoja)}dt.c{color:var(--teja)}dd{margin:0}
+.como{color:var(--ink2);font-size:15px}
+.rec{background:var(--sol);color:var(--soltinta);border-radius:14px;padding:18px 20px;margin-top:28px;max-width:80ch}
+.rec h3{font-size:21px}.rec p{margin-top:6px}
+footer{background:var(--bosque);color:var(--claro);padding:36px 0;margin-top:48px}footer ol{margin:14px 0 0;padding-left:22px;max-width:72ch}footer li+li{margin-top:8px}
+</style>
+</head>
+<body>
+<header><div class="w">
+<h1>Clasificación de English Lab: propuestas</h1>
+<p>Ahora mismo funciona así:</p>
+<ul><li>Hay una tabla por cada tipo de examen (PAU, B1, B2, C1…) y cada lunes vuelve a cero.</li>
+<li>Cada acierto vale un punto, y en cada ejercicio solo cuenta el mejor intento.</li>
+<li>El vocabulario y la gramática suman como mucho 60 al día.</li>
+<li>Se ven los cinco primeros y tu puesto.</li></ul>
+<p>Has pedido las cuatro mejoras. Para cada una hay tres formas: puedes elegir una por apartado, mezclar o decir «ninguna». Los nombres son inventados y los móviles son dibujos, así que no se pueden tocar.</p>
+<nav><a href="#justa">1. Más justa</a><a href="#motiva">2. Más motivadora</a><a href="#tablas">3. Otras tablas</a><a href="#bonita">4. Más bonita</a></nav>
+</div></header>
+<main>
+
+<!-- 1. MÁS JUSTA -->
+<section class="ap" id="justa"><div class="w">
+<h2>1. Más justa: cómo se ganan los puntos</h2>
+<p class="como">Ahora gana casi siempre quien más horas echa. Estas tres formas premian otra cosa.</p>
+<div class="tres">
+
+<article><div class="movil"><div class="cab">Leaderboard · PAU<small>This week</small></div><div class="pan">
+<p class="pq">Right answers + 10 for every day you practise</p>
+<ol class="t">
+<li><span class="n o">1</span><span>Lucía<small>248 + 6 days</small></span><b>308</b></li>
+<li><span class="n p">2</span><span>Pablo<small>270 + 3 days</small></span><b>300</b></li>
+<li class="yo"><span class="n b">3</span><span>Sara (you)<small>190 + 7 days</small></span><b>260</b></li>
+<li><span class="n">4</span><span>Hugo<small>205 + 4 days</small></span><b>245</b></li>
+<li><span class="n">5</span><span>Noa<small>150 + 5 days</small></span><b>200</b></li>
+</ol>
+<div class="aviso">You’ve practised all 7 days this week: +70. Nobody gets more days than you!</div>
+</div></div>
+<h3><span class="letra">A</span>Puntos y constancia</h3>
+<p class="como">Se queda todo como está y además cada día que practicas suma 10 puntos, hasta 70 a la semana.</p>
+<dl><dt class="a">A favor</dt><dd>Es lo más fácil de entender y de montar. Premia hacer un poco cada día en vez de darse un atracón el domingo.</dd>
+<dt class="c">En contra</dt><dd>Quien más juega sigue teniendo ventaja, aunque menos que ahora.</dd></dl></article>
+
+<article><div class="movil"><div class="cab">Most improved · PAU<small>You vs. your last 3 weeks</small></div><div class="pan">
+<ol class="t">
+<li><span class="n o">1</span><span>Noa<small>150 → usually 90</small></span><b class="sube">+67 %</b></li>
+<li class="yo"><span class="n p">2</span><span>Sara (you)<small>190 → usually 140</small></span><b class="sube">+36 %</b></li>
+<li><span class="n b">3</span><span>Hugo<small>205 → usually 180</small></span><b class="sube">+14 %</b></li>
+<li><span class="n">4</span><span>Lucía<small>248 → usually 240</small></span><b class="sube">+3 %</b></li>
+<li><span class="n">5</span><span>Pablo<small>270 → usually 290</small></span><b class="baja">−7 %</b></li>
+</ol>
+<p class="pq">Your first week doesn’t count here: we need something to compare with.</p>
+</div></div>
+<h3><span class="letra">B</span>Quién más mejora</h3>
+<p class="como">El puesto depende de cuánto has mejorado respecto a lo que sueles hacer tú, no de los puntos.</p>
+<dl><dt class="a">A favor</dt><dd>Puede ganar cualquiera, también quien va más flojo. Así nadie se descuelga.</dd>
+<dt class="c">En contra</dt><dd>Cuesta más de explicar. Quien flojea a propósito una semana gana la siguiente. Los nuevos no salen hasta su segunda semana.</dd></dl></article>
+
+<article><div class="movil"><div class="cab">Best accuracy · PAU<small>At least 50 questions this week</small></div><div class="pan">
+<ol class="t">
+<li><span class="n o">1</span><span>Hugo<small>205 of 228</small></span><b>90 %</b></li>
+<li class="yo"><span class="n p">2</span><span>Sara (you)<small>190 of 220</small></span><b>86 %</b></li>
+<li><span class="n b">3</span><span>Lucía<small>248 of 301</small></span><b>82 %</b></li>
+<li><span class="n">4</span><span>Pablo<small>270 of 355</small></span><b>76 %</b></li>
+</ol>
+<div class="caja"><b>Not on the list yet</b>Noa: 38 questions. 12 more to join.</div>
+</div></div>
+<h3><span class="letra">C</span>Mejor porcentaje</h3>
+<p class="como">Gana quien acierta más de lo que contesta, siempre que haya hecho un mínimo de 50 preguntas.</p>
+<dl><dt class="a">A favor</dt><dd>Premia hacerlo bien y no hacerlo mucho. Se acaba lo de contestar a boleo para sumar.</dd>
+<dt class="c">En contra</dt><dd>Hay quien solo repetirá lo que ya domina para no bajar. El mínimo de preguntas puede asustar a alguno.</dd></dl></article>
+</div>
+<div class="rec"><h3>Yo haría A y añadiría B como segunda tabla</h3><p>La tabla principal sería la de puntos y constancia (A). Al lado iría una pestaña «Most improved» (B), para que quien va por detrás también tenga algo que ganar. La C la dejaría fuera, porque invita a no arriesgar.</p></div>
+</div></section>
+
+<!-- 2. MÁS MOTIVADORA -->
+<section class="ap" id="motiva"><div class="w">
+<h2>2. Más motivadora</h2>
+<p class="como">Estas tres se pueden sumar entre sí. Marca las que quieras.</p>
+<div class="tres">
+
+<article><div class="movil"><div class="cab">Leaderboard · PAU<small>This week</small></div><div class="pan">
+<div class="caja"><b>Last week’s winners</b><span class="n o">1</span> Pablo &nbsp; <span class="n p">2</span> Lucía &nbsp; <span class="n b">3</span> Sara</div>
+<ol class="t">
+<li><span class="n o">1</span><span>Lucía<small>Gold ×2 · Silver ×3</small></span><b>308</b></li>
+<li><span class="n p">2</span><span>Pablo<small>Gold ×4</small></span><b>300</b></li>
+<li class="yo"><span class="n b">3</span><span>Sara (you)<small>Bronze ×1</small></span><b>260</b></li>
+<li><span class="n">4</span><span>Hugo<small>Silver ×1</small></span><b>245</b></li>
+</ol>
+<p class="pq">Hall of fame: every week’s top three, since September.</p>
+</div></div>
+<h3><span class="letra">A</span>Medallas y salón de la fama</h3>
+<p class="como">El lunes se guarda quién quedó primero, segundo y tercero. Cada alumno va juntando sus medallas.</p>
+<dl><dt class="a">A favor</dt><dd>Lo ganado no se pierde cuando la tabla vuelve a cero. Es fácil de montar, porque el servidor ya tiene los datos.</dd>
+<dt class="c">En contra</dt><dd>Si siempre ganan los mismos, las medallas se las llevan ellos. Va mejor junto a la tabla «Most improved».</dd></dl></article>
+
+<article><div class="movil"><div class="cab">Leaderboard · PAU<small>This week</small></div><div class="pan">
+<div class="aviso">40 points to pass Pablo. A round of the day gives you up to 10.</div>
+<ol class="t">
+<li><span class="n o">1</span><span>Lucía</span><b>308 <span class="sube">▲1</span></b></li>
+<li><span class="n p">2</span><span>Pablo</span><b>300 <span class="baja">▼1</span></b></li>
+<li class="yo"><span class="n b">3</span><span>Sara (you)</span><b>260 <span class="sube">▲2</span></b></li>
+<li><span class="n">4</span><span>Hugo</span><b>245 <span class="baja">▼1</span></b></li>
+<li><span class="n">5</span><span>Noa</span><b>200 <span class="baja">▼1</span></b></li>
+</ol>
+<p class="pq">Arrows: change since yesterday.</p>
+</div></div>
+<h3><span class="letra">B</span>Subidas y «te faltan X puntos»</h3>
+<p class="como">Una flecha enseña si has subido o bajado desde ayer. Arriba te dice cuánto te falta para pasar al de delante.</p>
+<dl><dt class="a">A favor</dt><dd>Da una meta pequeña y cercana: «solo 40 puntos». Es de lo que más engancha en Duolingo.</dd>
+<dt class="c">En contra</dt><dd>Señala a un compañero concreto, y puede picar mal entre amigos. Se puede escribir «the next place» sin dar el nombre.</dd></dl></article>
+
+<article><div class="movil"><div class="cab">My badges<small>Sara · 5 of 9</small></div><div class="pan">
+<div class="chapas">
+<div class="chapa"><i>5</i>5 days in a row</div>
+<div class="chapa"><i>100</i>100 right answers</div>
+<div class="chapa"><i>PAU</i>First full exam</div>
+<div class="chapa"><i>16</i>All 16 games</div>
+<div class="chapa"><i>G</i>4 grammar topics</div>
+<div class="chapa no"><i>30</i>30 days in a row</div>
+<div class="chapa no"><i>1k</i>1,000 right answers</div>
+<div class="chapa no"><i>1st</i>Win a week</div>
+<div class="chapa no"><i>4×</i>Four exams</div>
+</div>
+<div class="aviso">Next: 30 days in a row (you’re on 12).</div>
+</div></div>
+<h3><span class="letra">C</span>Logros personales</h3>
+<p class="como">Insignias que gana cada uno por su cuenta, sin compararse con nadie. Por ejemplo, cinco días seguidos o probar los 16 juegos.</p>
+<dl><dt class="a">A favor</dt><dd>Anima también a quien nunca va a ganar la tabla, y lleva a probar partes de la app que no conocen.</dd>
+<dt class="c">En contra</dt><dd>Es lo que más trabajo lleva: hay que decidir cada insignia y guardarlas. Con muchas, dejan de importar.</dd></dl></article>
+</div>
+<div class="rec"><h3>Yo haría A y B ya, y C más adelante</h3><p>Las medallas y las flechas salen de datos que el servidor ya tiene. En B pondría «the next place» en vez del nombre del compañero. Las insignias, cuando lo demás funcione.</p></div>
+</div></section>
+
+<!-- 3. OTRAS TABLAS -->
+<section class="ap" id="tablas"><div class="w">
+<h2>3. Otras tablas</h2>
+<p class="como">Ahora solo hay una tabla semanal por cada examen. Estas tablas irían en pestañas encima de la actual.</p>
+<div class="tres">
+
+<article><div class="movil"><div class="cab">Leaderboard<small>This week</small></div><div class="pan">
+<div class="pest"><span class="on">All exams</span><span>PAU</span><span>B2</span><span>C1</span></div>
+<ol class="t">
+<li><span class="n o">1</span><span>Pablo<small>PAU · B2</small></span><b>412</b></li>
+<li><span class="n p">2</span><span>Lucía<small>PAU</small></span><b>308</b></li>
+<li class="yo"><span class="n b">3</span><span>Sara (you)<small>PAU · C1</small></span><b>301</b></li>
+<li><span class="n">4</span><span>Leo<small>C1</small></span><b>280</b></li>
+<li><span class="n">5</span><span>Hugo<small>PAU</small></span><b>245</b></li>
+</ol>
+<p class="pq">Vocabulary counts once here, not once per exam.</p>
+</div></div>
+<h3><span class="letra">A</span>Tabla general</h3>
+<p class="como">Una tabla con toda la clase, sume lo que sume cada uno en cualquier examen. Sale la primera y las de cada examen siguen detrás.</p>
+<dl><dt class="a">A favor</dt><dd>Toda la clase compite en una misma tabla, y en la tabla de un examen no hay tres nombres sueltos.</dd>
+<dt class="c">En contra</dt><dd>Quien hace dos exámenes tiene ventaja. Hay que contar el vocabulario una sola vez, porque ahora suma en cada examen.</dd></dl></article>
+
+<article><div class="movil"><div class="cab">Leaderboard · PAU<small>This week</small></div><div class="pan">
+<div class="pest"><span>All</span><span>Reading</span><span class="on">Listening</span><span>Vocab</span><span>Grammar</span></div>
+<ol class="t">
+<li><span class="n o">1</span><span>Hugo</span><b>64</b></li>
+<li class="yo"><span class="n p">2</span><span>Sara (you)</span><b>58</b></li>
+<li><span class="n b">3</span><span>Lucía</span><b>41</b></li>
+<li><span class="n">4</span><span>Pablo</span><b>30</b></li>
+</ol>
+<div class="caja"><b>Your strongest: Listening</b>Your weakest: Reading (9th)</div>
+</div></div>
+<h3><span class="letra">B</span>Por destreza</h3>
+<p class="como">Dentro de cada examen hay pestañas para Reading, Listening, Vocabulary y Grammar. Writing y speaking siguen sin puntuar.</p>
+<dl><dt class="a">A favor</dt><dd>Cada uno puede destacar en algo. Además le dice al alumno, y a ti, qué parte flojea.</dd>
+<dt class="c">En contra</dt><dd>Son muchas tablas para 11 alumnos, y alguna tendrá dos nombres.</dd></dl></article>
+
+<article><div class="movil"><div class="cab">Leaderboard · PAU<small>Term 2 · since 8 Jan</small></div><div class="pan">
+<div class="pest"><span>This week</span><span class="on">This term</span></div>
+<ol class="t">
+<li><span class="n o">1</span><span>Pablo<small>6 weeks in top 3</small></span><b>2,140</b><div></div></li>
+<li><span class="n p">2</span><span>Lucía<div class="av"><i style="width:90%"></i></div></span><b>1,930</b></li>
+<li class="yo"><span class="n b">3</span><span>Sara (you)<div class="av"><i style="width:78%"></i></div></span><b>1,670</b></li>
+<li><span class="n">4</span><span>Hugo<div class="av"><i style="width:70%"></i></div></span><b>1,500</b></li>
+</ol>
+<svg viewBox="0 0 280 60" aria-label="Your points week by week"><polyline fill="none" stroke="var(--hoja)" stroke-width="3" points="5,50 45,44 85,46 125,30 165,34 205,20 245,12 275,8"/><text x="5" y="12" font-size="11" fill="currentColor">Your weeks</text></svg>
+</div></div>
+<h3><span class="letra">C</span>Del trimestre</h3>
+<p class="como">Además de la semanal, una tabla que suma todas las semanas del trimestre y enseña tu evolución semana a semana.</p>
+<dl><dt class="a">A favor</dt><dd>Premia el trabajo de meses, que es lo que de verdad sube la nota de la PAU. Encaja con las medallas.</dd>
+<dt class="c">En contra</dt><dd>A mitad de trimestre, quien va muy atrás sabe que no alcanza al primero. Por eso no debe sustituir a la semanal.</dd></dl></article>
+</div>
+<div class="rec"><h3>Yo haría A y C, y dejaría B para tu vista de profesor</h3><p>Arriba irían dos pestañas, «This week» y «This term». Debajo, la general seguida de cada examen. Con 11 alumnos, la tabla por destreza la enseñaría solo en tu vista de profesor y en «your strongest / weakest» de cada alumno, no como clasificación pública.</p></div>
+</div></section>
+
+<!-- 4. MÁS BONITA -->
+<section class="ap" id="bonita"><div class="w">
+<h2>4. Más visible y bonita</h2>
+<p class="como">Ahora es una lista sencilla al final de la pantalla principal. Estas son tres formas de dibujarla.</p>
+<div class="tres">
+
+<article><div class="movil"><div class="cab">Leaderboard · PAU<small>This week · 3 days left</small></div><div class="pan">
+<div class="podio">
+<div class="c2"><span class="cara">P</span>Pablo<small>300</small></div>
+<div class="c1"><span class="cara">L</span>Lucía<small>308</small></div>
+<div class="c3"><span class="cara">S</span>Sara<small>260</small></div>
+</div>
+<ol class="t">
+<li><span class="n">4</span><span>Hugo</span><b>245</b></li>
+<li><span class="n">5</span><span>Noa</span><b>200</b></li>
+<li><span class="n">6</span><span>Leo</span><b>182</b></li>
+</ol>
+</div></div>
+<h3><span class="letra">A</span>Podio</h3>
+<p class="como">Los tres primeros salen en un podio con su inicial, y el resto en lista debajo. Pondría «3 days left» para que se note que la semana se acaba.</p>
+<dl><dt class="a">A favor</dt><dd>Se entiende de un vistazo y luce mucho en el móvil. Subir al podio ya es una meta.</dd>
+<dt class="c">En contra</dt><dd>Ocupa más pantalla. Si solo hay dos alumnos con puntos, queda un hueco.</dd></dl></article>
+
+<article><div class="movil"><div class="cab">The climb · PAU<small>This week</small></div><div class="pan">
+<svg viewBox="0 0 280 300" aria-label="Students on a mountain">
+<polygon points="0,300 140,20 280,300" fill="var(--hoja2)" stroke="var(--hoja)" stroke-width="2"/>
+<polygon points="115,70 140,20 165,70 150,62 140,72 128,62" fill="var(--claro)"/>
+<line x1="40" y1="240" x2="240" y2="240" stroke="var(--line)" stroke-dasharray="4 4"/><text x="245" y="244" font-size="10" fill="currentColor">100</text>
+<line x1="75" y1="170" x2="205" y2="170" stroke="var(--line)" stroke-dasharray="4 4"/><text x="210" y="174" font-size="10" fill="currentColor">200</text>
+<line x1="105" y1="110" x2="175" y2="110" stroke="var(--line)" stroke-dasharray="4 4"/><text x="180" y="114" font-size="10" fill="currentColor">300</text>
+<g font-size="11" font-weight="700" text-anchor="middle">
+<circle cx="138" cy="104" r="11" fill="var(--oro)"/><text x="138" y="108" fill="#3d2a00">L</text>
+<circle cx="160" cy="112" r="11" fill="var(--plata)"/><text x="160" y="116" fill="#222">P</text>
+<circle cx="112" cy="140" r="13" fill="var(--teja)" stroke="var(--claro)" stroke-width="3"/><text x="112" y="144" fill="#fff">S</text>
+<circle cx="170" cy="150" r="11" fill="var(--bronce)"/><text x="170" y="154" fill="#2b1300">H</text>
+<circle cx="95" cy="180" r="11" fill="var(--line)"/><text x="95" y="184" fill="currentColor">N</text>
+<circle cx="190" cy="195" r="11" fill="var(--line)"/><text x="190" y="199" fill="currentColor">L</text>
+</g></svg>
+<p class="pq">You’re the red one. The summit is 400 points.</p>
+</div></div>
+<h3><span class="letra">B</span>La montaña</h3>
+<p class="como">Cada alumno es una bolita que sube por la montaña según sus puntos. Es la misma idea que el juego de la escalada.</p>
+<dl><dt class="a">A favor</dt><dd>Es la más vistosa y la que más parece un juego. Pega con «La escalada», que ya conocen.</dd>
+<dt class="c">En contra</dt><dd>Con puntos parecidos, las bolitas se tapan, y en un móvil pequeño se lee peor que una lista. Hay que poner la lista debajo de todos modos.</dd></dl></article>
+
+<article><div class="movil"><div class="cab">Leaderboard · PAU<small>This week</small></div><div class="pan">
+<ol class="t">
+<li><span class="n o">1</span><span>Lucía<div class="av"><i style="width:100%"></i></div></span><b>308</b></li>
+<li><span class="n p">2</span><span>Pablo<div class="av"><i style="width:97%"></i></div></span><b>300</b></li>
+<li class="yo"><span class="n b">3</span><span>Sara (you)<div class="av"><i style="width:84%"></i></div></span><b>260</b></li>
+<li><span class="n">4</span><span>Hugo<div class="av"><i style="width:80%"></i></div></span><b>245</b></li>
+<li><span class="n">5</span><span>Noa<div class="av"><i style="width:65%"></i></div></span><b>200</b></li>
+<li><span class="n">6</span><span>Leo<div class="av"><i style="width:59%"></i></div></span><b>182</b></li>
+</ol>
+<p class="pq">Gold, silver and bronze for the top three. Your row is always green.</p>
+</div></div>
+<h3><span class="letra">C</span>Lista con barras</h3>
+<p class="como">Es la misma lista de ahora, con los colores de las medallas y una barra que enseña lo cerca que estás de los demás.</p>
+<dl><dt class="a">A favor</dt><dd>Es el cambio más pequeño y la que mejor se lee en cualquier móvil. Las barras dejan ver que «Pablo está ahí al lado».</dd>
+<dt class="c">En contra</dt><dd>Llama menos la atención. Es una mejora y no un cambio de cara.</dd></dl></article>
+</div>
+<div class="rec"><h3>Yo haría A con la lista de C debajo</h3><p>Arriba el podio, y debajo la lista con barras para el resto. La subiría en la pantalla principal, justo debajo del examen, en vez de dejarla al final. La montaña quedaría bonita, pero se lee peor.</p></div>
+</div></section>
+</main>
+
+<footer><div class="w"><h2>Qué tienes que decidir</h2><ol>
+<li><b>Más justa:</b> A, B, C, una mezcla o ninguna. Yo propongo A, con B como segunda tabla.</li>
+<li><b>Más motivadora:</b> cuáles (se pueden sumar). Yo propongo A y B, y C más adelante. Y si en «te faltan X puntos» sale el nombre del compañero o «the next place».</li>
+<li><b>Otras tablas:</b> cuáles. Yo propongo la general y la del trimestre.</li>
+<li><b>Más bonita:</b> A, B o C. Yo propongo el podio con la lista de barras debajo.</li>
+<li>Si te vale todo lo que recomiendo, basta con que digas «lo recomendado».</li>
+</ol></div></footer>
+</body>
+</html>

@@ -53,5 +53,5 @@ export default defineConfig(({ mode }) => ({
   // `npm run preview` detrás de Tailscale Funnel (enlace público provisional mientras no esté en GitHub Pages).
   preview: { allowedHosts: ['.ts.net'] },
   // Sin caché de módulos: con ella, los exámenes nuevos de generados/ (import.meta.glob) no entraban en las pruebas.
-  test: { include: ['src/**/*.test.ts'], fsModuleCache: false },
+  test: { include: ['src/**/*.test.ts', 'servidor/**/*.test.mjs'], fsModuleCache: false },
 }));
