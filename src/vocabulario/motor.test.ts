@@ -233,11 +233,12 @@ describe('simulación de un alumno', () => {
     }
     return { vistas: palabras.filter((p) => t[p.id]).length, rondas };
   };
-  it('con todo mezclado y los once juegos salen las 395', () => {
+  it('con todo mezclado y todos los juegos salen todas', () => {
     const r = jugar(JUEGOS, V.palabras, 1);
     console.log(`Simulación: ${r.vistas} de ${V.palabras.length} palabras en ${r.rondas} rondas`);
     expect(r.vistas).toBe(V.palabras.length);
-    expect(r.rondas).toBeLessThan(300);
+    // Con 395 palabras bastaban menos de 300 rondas: el tope crece con las listas.
+    expect(r.rondas).toBeLessThan(Math.max(300, V.palabras.length * 0.75));
   });
   it('también con un solo juego de los ocho, y lista por lista', () => {
     for (const j of JUEGOS.slice(0, 8)) expect(jugar([j], V.palabras, 2).vistas, j.id).toBe(V.palabras.length);
@@ -471,7 +472,8 @@ describe('Word rain', () => {
     expect(ritmoLluvia(100)).toEqual({ cae: 6500, cada: 1900 });
   });
   it('no suelta a la vez dos que se confunden', () => {
-    const [a, b] = V.palabras.filter((p) => V.palabras.some((q) => q !== p && seConfunden(p, q))).slice(0, 1).flatMap((p) => [p, V.palabras.find((q) => q !== p && seConfunden(p, q))!]);
+    const a = V.palabras.find((p) => V.palabras.some((q) => q !== p && seConfunden(p, q)))!;
+    const b = V.palabras.find((q) => q !== a && seConfunden(a, q))!;
     expect(caeSola(b, [a])).toBe(false);
     expect(caeSola(b, [])).toBe(true);
   });

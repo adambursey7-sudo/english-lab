@@ -39,7 +39,11 @@ HECHO
   attachment. Fuera: lover, hello, alright, found, pregnancy, institutional, structural, compute, tender.
   faithfully -> «Yours faithfully»; situate -> situated; transportation -> transport; harbour, summarise.
   La version de venta deja fuera la lista sola (datos.ts: glob vacio en modo producto).
+- B1 tanda 1 (listas/ngsl-b1.txt, «Everyday words B1», orden 22): rangos 1001-1163, ~150 fichas. 14 solo ingles.
+  Fuera: sex, federal; wind (n) NO entra: el audio va por el ingles y ya esta «wind» (dar cuerda) en verbos irregulares.
+  Pruebas ajustadas al tamaño: simulacion (tope de rondas crece con las listas) y Word rain (busca la primera pareja
+  sin comparar todas). motor.test.ts ya tarda ~15 s: vigilar con toda la NGSL.
 SIGUIENTE
-- B1 (754 nuevas, rangos 1001-1800) en listas/ngsl-b1.txt, «Everyday words B1», corto «Everyday B1», orden 22. Tandas de ~150.
+- B1 tanda 2: desde el rango 1164.
 - Después B1, A2, A1; un commit por tanda, audios y npm test.
 - Programar 1a, 1b, 1c (ya elegidos) cuando acabe B2, o antes si Adam lo pide. Teide/Canarias/históricos: esperar su sí al boceto.
