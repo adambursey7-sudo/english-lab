@@ -60,7 +60,9 @@ HECHO
 - Recorrido flujo-vocabulario.mjs en verde (71 comprobaciones) con B2+B1: el audio se comprueba de 50 en 50 (2.200
   peticiones a la vez fallaban) y Three forms YA SE JUEGA en «All» (la NGSL trae verbos irregulares corrientes).
   CONTARSELO A ADAM por si prefiere que siga apagado en «All». Listas NGSL: 182 KB entre las dos.
+- A2 tanda 1 (listas/ngsl-a2.txt, orden 21): rangos 501-670, ~155 fichas. Solo ingles: couple, range, wear, teach, field, lie,
+  arrive, fight, forget, drink. Fuera: regard, round, accord, percent. due -> «due to» (prep). realise.
 SIGUIENTE
-- A2 (463 nuevas, rangos 501-1000) en listas/ngsl-a2.txt, «Everyday words A2», orden 21. Luego A1 (orden 20).
+- A2 tanda 2: desde el rango 671. Luego A1 (orden 20).
 - Después B1, A2, A1; un commit por tanda, audios y npm test.
 - Programar 1a, 1b, 1c (ya elegidos) cuando acabe B2, o antes si Adam lo pide. Teide/Canarias/históricos: esperar su sí al boceto.
