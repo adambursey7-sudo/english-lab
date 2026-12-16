@@ -22,7 +22,12 @@ HECHO
 - Tanda 1 de B2 (commit 9950057): rangos 1801-1981, 171 fichas (9 solo con el inglés: freeze, deserve, slide, breathe,
   split, swing, bet, spell, lean). Fuera: breast, self, presidential. «forth» va como «back and forth».
   Four groups: nuevo grupo «Adverbs» en motor.ts (las listas NGSL tienen pocas expresiones). 702 pruebas en verde.
+- Unido origin/master el 16/12 (11b06d6: clasificación nueva de la otra sesión, con trimestre, medallas e insignias).
+  Tenerlo en cuenta en la vuelta a Canarias y los históricos: puede que parte ya exista.
+- Tanda 2 de B2 (commit bfccda8): rangos 1982-2151, 159 fichas (5 solo inglés: upset, undertake, arrival, sink, sweep).
+  Fuera: gay, beer, pub, terrorist, beside (no es «palabra + preposición»). mom → mum, meter → metre.
+  ngsl-b2.txt pesa 40 KB con ~330 fichas: toda la NGSL rondará los 300 KB.
 SIGUIENTE
-- Tanda 2 de B2: desde el rango 1982 (premise ya hecho). Mirar con -Skip 180 en ngsl-pendientes.tsv filtrando B2 no gramatical.
+- Tanda 3 de B2: desde el rango 2152 (filtrar B2 no gramatical con rango >= 2152).
 - Después B1, A2, A1; un commit por tanda, audios y npm test.
 - Programar 1a, 1b, 1c (ya elegidos) cuando acabe B2, o antes si Adam lo pide. Teide/Canarias/históricos: esperar su sí al boceto.
