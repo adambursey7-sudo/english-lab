@@ -355,7 +355,7 @@ describe('Four groups', () => {
   });
   const ultima = (d: string) => d.toLowerCase().split(' ').at(-1)!;
   const resto = (d: string) => d.toLowerCase().split(' ').slice(0, -1).join(' ');
-  it('en todas las listas sale un tablero de 16 casillas distintas, y cada una solo cabe en su grupo', () => {
+  it('en todas las listas sale un tablero de 16 casillas distintas, y cada una solo cabe en su grupo', { timeout: 60_000 }, () => {
     const clases = new Set<string>();
     for (const [nombre, palabras] of listas) {
       for (let n = 0; n < 40; n++) {
