@@ -57,6 +57,9 @@ HECHO
   Fuera: wed, till, sexual. licence, honour, analyse, judgement. tts en suspect, export, import, permit (verbos).
 - B1 tanda 5: rangos 1648-1800; B1 TERMINADO. Solo ingles: rush (v), steal, attach, shut, smell.
   Fuera: folk, county, legislation, yield, estate, hell, latter. neighbourhood.
+- Recorrido flujo-vocabulario.mjs en verde (71 comprobaciones) con B2+B1: el audio se comprueba de 50 en 50 (2.200
+  peticiones a la vez fallaban) y Three forms YA SE JUEGA en «All» (la NGSL trae verbos irregulares corrientes).
+  CONTARSELO A ADAM por si prefiere que siga apagado en «All». Listas NGSL: 182 KB entre las dos.
 SIGUIENTE
 - A2 (463 nuevas, rangos 501-1000) en listas/ngsl-a2.txt, «Everyday words A2», orden 21. Luego A1 (orden 20).
 - Después B1, A2, A1; un commit por tanda, audios y npm test.

@@ -203,7 +203,8 @@ for (const [corto, apagados] of esperado) {
   prueba(`Juegos apagados en «${corto}» solo si no hay palabras`, JSON.stringify(hay) === JSON.stringify(apagados), `${hay.filter(Boolean).length} apagados`);
 }
 await p.getByRole('button', { name: 'All', exact: true }).click();
-prueba('En «All» no están los verbos irregulares: Three forms sale apagado', await p.locator('.lista .tarjeta', { has: p.getByText('Three forms', { exact: true }) }).isDisabled());
+// Las listas de la NGSL traen verbos irregulares corrientes (bet, freeze, swim…): con ellos Three forms ya se juega en «All».
+prueba('En «All» entran los verbos irregulares de la NGSL: Three forms se puede jugar', !(await p.locator('.lista .tarjeta', { has: p.getByText('Three forms', { exact: true }) }).isDisabled()));
 for (const titulo of await p.locator('.lista .tarjeta b').allInnerTexts()) {
   // Los juegos que en «All» salen apagados (Three forms) se juegan en la lista de verbos irregulares.
   const aparte = await p.locator('.lista .tarjeta', { has: p.getByText(titulo, { exact: true }) }).isDisabled();
@@ -404,7 +405,16 @@ for (const titulo of await p.locator('.lista .tarjeta b').allInnerTexts()) {
 }
 
 // ---- 4. El audio existe para todas ----
-const faltan = await p.evaluate(async () => { const { VOCABULARIO, nombreAudio } = await import('/src/vocabulario/datos.ts'); const n = [...new Set(VOCABULARIO.palabras.map(nombreAudio))]; const r = await Promise.all(n.map(async (x) => { const q = await fetch(`/vocab/${x}.mp3`, { method: 'HEAD' }); return (q.headers.get('content-type') ?? '').startsWith('audio') ? '' : x; })); return r.filter(Boolean); });
+// De 50 en 50: con miles de palabras, todas a la vez hacen fallar peticiones del navegador.
+const faltan = await p.evaluate(async () => {
+  const { VOCABULARIO, nombreAudio } = await import('/src/vocabulario/datos.ts');
+  const n = [...new Set(VOCABULARIO.palabras.map(nombreAudio))];
+  const r = [];
+  for (let i = 0; i < n.length; i += 50) {
+    r.push(...await Promise.all(n.slice(i, i + 50).map(async (x) => { const q = await fetch(`/vocab/${x}.mp3`, { method: 'HEAD' }); return (q.headers.get('content-type') ?? '').startsWith('audio') ? '' : x; })));
+  }
+  return r.filter(Boolean);
+});
 prueba('Todas las palabras tienen su audio', faltan.length === 0, faltan.join(', '));
 
 // ---- 4b. Gramática: la sala, la regla y una partida de Practice entera ----
