@@ -66,7 +66,19 @@ HECHO
   behaviour, recognise, organise. Simulaciones de motor.test.ts con 60 s de tope (con ~2.500 palabras pasaban de 5 s).
 - A2 tanda 3: rangos 841-1000; A2 TERMINADO. Solo ingles: throw, sing, fly, ring, screen, dream. Fuera: except, nor, yeah,
   mine. favourite. tts en object (nombre).
+- A1 tanda 1 (listas/ngsl-a1.txt, orden 20): rangos 41-270, ~150 fichas. Dobles: work, change, plan (n/v), kind (n/adj).
+  Fuera: another, every (determinantes). programme (vale:program). tts en use, live, close, increase.
+  OJO: la frase tts no debe acabar en «it» (con «Please [close] it.» el recorte salía «it»); se cambió.
+- A1 tanda 2: rangos 271-500; A1 TERMINADO, NGSL COMPLETA (4 listas, 250 KB de texto, ~2.970 audios).
+  Fuera: across, along, behind, near, outside (preposiciones sueltas). least -> «at least» (exp). centre, colour (vale:).
+  Test «con rondas diarias acaban saliendo todas» con 60 s de tope (en vitest 4 las opciones van como 2.º argumento).
+- FIN DEL PUNTO 2: npm test 726 en verde, tsc limpio, recorrido flujo-vocabulario «Todo bien», /code-review low sin fallos.
+- NAWL 1.2 descargada en C:\dev\vocabulario-ngsl\descarga (NAWL_12_stats.csv, NAWL_12_with_en_definitions.csv).
+  Licencia CC BY-SA 4.0 (Browne, Culligan y Phillips), la misma que la NGSL. 957 palabras, 4 ya en la app.
+  Es muy técnica (theorem, chromosome, enzyme...): se escogen las útiles para 2.º Bach/PAU y se dejan fuera las de ciencias.
 SIGUIENTE
-- A1 (333 nuevas, rangos 1-500) en listas/ngsl-a1.txt, «Everyday words A1», corto «Everyday A1», orden 20. Dos tandas.
+- Lista listas/nawl.txt, «Academic words», corto «Academic», orden 24. Tandas de ~150 por rango NAWL, solo las útiles.
+  Citar NAWL en LEEME.md. Luego buscar otras listas libres (si la licencia no está clara, preguntar a Adam).
+- Después: programar 1a, 1b, 1c y el Teide (aprobado).
 - Después B1, A2, A1; un commit por tanda, audios y npm test.
 - Programar 1a, 1b, 1c (ya elegidos) cuando acabe B2, o antes si Adam lo pide. Teide/Canarias/históricos: esperar su sí al boceto.
