@@ -3,7 +3,7 @@ import { beforeEach, describe, expect, it, vi } from 'vitest';
 import { PERFILES } from '../motor/perfiles';
 import { leerListas, nombreAudio, VOCABULARIO as V, type Ficha } from './datos';
 import {
-  aciertaEscrita, apuntar, barajar, cartaVerdad, colorear, LETRAS_ADIVINA, CAMPAMENTOS, CIMA, distractores, empezarEscalada, fraseConHueco, fraseEntera, fraseSinPreposicion, HUECO, JUEGOS, leerTarjetas, normaliza, opcionesFamilia, opcionesPhrasal, opcionesPreposicion,
+  aciertaEscrita, apuntar, barajar, cartaVerdad, cercania, colorear, enTablero, LETRAS_ADIVINA, montarGrupos, CAMPAMENTOS, CIMA, distractores, empezarEscalada, fraseConHueco, fraseEntera, fraseSinPreposicion, HUECO, JUEGOS, leerTarjetas, normaliza, opcionesFamilia, opcionesPhrasal, opcionesPreposicion,
   palabrasDeRonda, pasoEscalada, piezasPhrasal, preposicionesDe, primera, progreso, responder, rondaDelDia, seConfunden, sirve, sumarDias, veVocabulario, type Tarjetas,
 } from './motor';
 
@@ -340,5 +340,51 @@ describe('Guess the word', () => {
     // Solo hay una «e» en «brief»: la primera «e» del intento va en amarillo y las otras dos en gris.
     expect(colorear('brief', 'eerie')).toEqual(['otra', 'no', 'otra', 'otra', 'no']);
     expect(colorear('apology', 'xxxxxxx')).toEqual(Array(7).fill('no'));
+  });
+});
+
+describe('Four groups', () => {
+  // En la lista de phrasal verbs no hay tablero: solo tiene phrasal verbs, que no se agrupan por partícula (ver motor).
+  const listas = [['todas', V.palabras], ...V.listas.filter((l) => l.id !== 'phrasal-verbs').map((l) => [l.id, l.palabras] as const)] as const;
+  it('en la lista de phrasal verbs no se puede jugar', () => expect(montarGrupos(V.listas.find((l) => l.id === 'phrasal-verbs')!.palabras, semilla(2))).toBeNull());
+  const ultima = (d: string) => d.toLowerCase().split(' ').at(-1)!;
+  const resto = (d: string) => d.toLowerCase().split(' ').slice(0, -1).join(' ');
+  it('en todas las listas sale un tablero de 16 casillas distintas, y cada una solo cabe en su grupo', () => {
+    const clases = new Set<string>();
+    for (const [nombre, palabras] of listas) {
+      for (let n = 0; n < 40; n++) {
+        const t = montarGrupos(palabras, semilla(n + 1));
+        expect(t, nombre).not.toBeNull();
+        clases.add(t!.tipo);
+        const todas = t!.grupos.flatMap((g) => g.palabras);
+        expect(t!.grupos.every((g) => g.palabras.length === 4)).toBe(true);
+        expect(new Set(todas.map((p) => enTablero(t!, p))).size, nombre).toBe(16);
+        for (const p of todas) expect(palabras).toContain(p);
+        if (t!.tipo === 'finales') {
+          // Mirado desde lo que ve el alumno: con esa casilla, en las listas solo existe la combinación de su grupo.
+          const finales = t!.grupos.map((g) => g.titulo.slice(2));
+          for (const g of t!.grupos) for (const p of g.palabras) {
+            expect(enTablero(t!, p)).toBe(resto(p.dice));
+            const existen = finales.filter((x) => V.palabras.some((q) => q.dice.toLowerCase() === `${enTablero(t!, p)} ${x}`));
+            expect(existen, `${nombre}: ${p.dice} con ${finales.join(', ')}`).toEqual([ultima(p.dice)]);
+            expect(enTablero(t!, p).split(' ').some((x) => finales.includes(x)), p.dice).toBe(false);
+          }
+        } else {
+          const tipo: Record<string, string> = { Nouns: 'n', Verbs: 'v', Adjectives: 'adj', Expressions: 'exp', 'Phrasal verbs': 'pv' };
+          for (const g of t!.grupos) for (const p of g.palabras) {
+            expect(p.tipo).toBe(tipo[g.titulo]);
+            expect(p.dice.includes(' ')).toBe(g.titulo === 'Expressions' || g.titulo === 'Phrasal verbs');
+            expect(V.palabras.filter((q) => q.dice === p.dice).every((q) => q.tipo === p.tipo), p.dice).toBe(true);
+          }
+        }
+      }
+    }
+    expect([...clases].sort()).toEqual(['finales', 'tipos']);
+  });
+  it('con pocas palabras no se puede montar', () => expect(montarGrupos(V.palabras.slice(0, 6), semilla(1))).toBeNull());
+  it('dice cuándo se ha quedado a una', () => {
+    const g = montarGrupos(V.palabras, semilla(3))!.grupos;
+    expect(cercania(g, [...g[0].palabras.slice(0, 3), g[1].palabras[0]])).toBe(3);
+    expect(cercania(g, g[2].palabras)).toBe(4);
   });
 });

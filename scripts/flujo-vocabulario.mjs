@@ -1,5 +1,5 @@
 // Recorre el vocabulario en un móvil de 390 px: inicio con la ronda y la clasificación, la ronda del día con fallos, los
-// trece juegos y los permisos. Arranca él solo un servidor de entregas con datos de mentira y la app en desarrollo.
+// catorce juegos y los permisos. Arranca él solo un servidor de entregas con datos de mentira y la app en desarrollo.
 // Uso: node scripts/flujo-vocabulario.mjs <carpeta-capturas>     (PLAYWRIGHT_CORE = carpeta de playwright-core)
 import { spawn } from 'node:child_process';
 import { mkdirSync, mkdtempSync, readFileSync } from 'node:fs';
@@ -159,11 +159,11 @@ await p.getByRole('button', { name: /saltar/i }).first().click({ timeout: 8000 }
 await p.waitForFunction((n) => document.querySelector('.voc-tabla li.yo b')?.textContent === String(n), buenas + media, { timeout: 10000 }).catch(() => {});
 prueba('Cerrar la app a media ronda no pierde los puntos', (await p.locator('.voc-tabla li.yo b').innerText()) === String(buenas + media), `${buenas} + ${media}`);
 
-// ---- 3. La sala: los trece juegos ----
+// ---- 3. La sala: los catorce juegos ----
 await p.getByRole('button', { name: 'See the games' }).click();
 await foto(p, '5-sala', true);
-prueba('La sala tiene los trece juegos', (await p.locator('.lista .tarjeta').count()) === 13);
-const esperado = await p.evaluate(async () => { const { VOCABULARIO } = await import('/src/vocabulario/datos.ts'); const m = await import('/src/vocabulario/motor.ts'); return VOCABULARIO.listas.map((l) => [l.corto, m.JUEGOS.map((g) => l.palabras.filter((x) => m.sirve(g.id, x)).length < 4)]); });
+prueba('La sala tiene los catorce juegos', (await p.locator('.lista .tarjeta').count()) === 14);
+const esperado = await p.evaluate(async () => { const { VOCABULARIO } = await import('/src/vocabulario/datos.ts'); const m = await import('/src/vocabulario/motor.ts'); return VOCABULARIO.listas.map((l) => [l.corto, m.JUEGOS.map((g) => (g.id === 'grupos' ? m.montarGrupos(l.palabras) === null : l.palabras.filter((x) => m.sirve(g.id, x)).length < 4))]); });
 for (const [corto, apagados] of esperado) {
   await p.getByRole('button', { name: corto, exact: true }).click();
   const hay = await p.locator('.lista .tarjeta').evaluateAll((bs) => bs.map((b) => b.disabled));
@@ -245,6 +245,50 @@ for (const titulo of await p.locator('.lista .tarjeta b').allInnerTexts()) {
     }
     await p.waitForSelector('.voc-respuesta', { timeout: 5000 });
     prueba('True or false cuenta aciertos y racha', /19 of 20 right.*Best streak: 17/s.test(await p.locator('.voc-respuesta').innerText()), await p.locator('.voc-respuesta').innerText());
+    await seguir(p);
+  } else if (titulo === 'Four groups') {
+    // Saca los grupos mirando las listas, como lo haría quien se las sabe: por tipo, o buscando los cuatro finales con los
+    // que cada casilla va con uno solo.
+    const resolver = () => p.evaluate(async () => {
+      const { VOCABULARIO } = await import('/src/vocabulario/datos.ts');
+      const todas = VOCABULARIO.palabras;
+      const casillas = [...document.querySelectorAll('.voc-casilla')].map((b) => b.textContent);
+      if (!/ending/.test(document.querySelector('.voc-marcador span').textContent)) {
+        const clase = (t) => { const q = todas.find((x) => x.dice === t); return `${q.tipo}${t.includes(' ') ? '+' : ''}`; };
+        return Object.values(Object.groupBy(casillas, clase));
+      }
+      const finales = (t) => todas.filter((q) => q.dice.toLowerCase().startsWith(`${t} `) && q.dice.split(' ').length === t.split(' ').length + 1).map((q) => q.dice.split(' ').at(-1));
+      const de = Object.fromEntries(casillas.map((t) => [t, finales(t)]));
+      const posibles = [...new Set(Object.values(de).flat())];
+      const n = casillas.length / 4;
+      const elegir = (desde, llevo) => {
+        if (llevo.length === n) return casillas.every((t) => de[t].filter((x) => llevo.includes(x)).length === 1) && llevo.every((x) => casillas.filter((t) => de[t].includes(x)).length === 4) ? llevo : null;
+        for (let i = desde; i < posibles.length; i++) { const r = elegir(i + 1, [...llevo, posibles[i]]); if (r) return r; }
+        return null;
+      };
+      const f = elegir(0, []);
+      return f.map((x) => casillas.filter((t) => de[t].includes(x)));
+    });
+    const marcar = async (textos) => { for (const t of textos) await p.locator('.voc-casilla', { hasText: new RegExp(`^${t}$`) }).click(); await p.getByRole('button', { name: 'Submit' }).click();
+      // Si falla, siguen marcadas (como en Connections): se desmarcan para el siguiente intento.
+      const quitar = p.getByRole('button', { name: 'Deselect' });
+      if (await quitar.isVisible() && await quitar.isEnabled()) await quitar.click(); };
+    let g = await resolver();
+    await foto(p, '6-Four-groups');
+    await cabe(p, titulo);
+    await marcar([...g[0].slice(0, 3), g[1][0]]);
+    prueba('Four groups avisa de «One away…»', /One away/.test(await p.locator('.voc-aviso').innerText()));
+    for (const grupo of g) await marcar(grupo);
+    await foto(p, '6-Four-groups-resuelto');
+    prueba('Four groups se resuelve y cuenta el fallo', /Solved with 1 mistake/.test(await p.locator('.voc-respuesta').innerText()) && (await p.locator('.voc-grupo').count()) === 4);
+    await seguir(p);
+    prueba('Las cuatro del fallo no cuentan como sabidas', (await p.locator('.cifra').innerText()).replace(/\s+/g, ' ') === '12 of 16');
+    // Otra partida, perdiendo: cuatro grupos mal y se enseñan todos.
+    await p.getByRole('button', { name: 'Play again' }).click();
+    g = await resolver();
+    for (let i = 0; i < 4; i++) await marcar([g[0][i], g[1][i], g[2][i], g[3][i]].map((x, k) => (k === 0 ? x : g[k][(i + k) % 4])));
+    prueba('Four groups: con cuatro fallos se acaba y enseña los grupos', /Out of mistakes/.test(await p.locator('.voc-respuesta').innerText()) && (await p.locator('.voc-grupo.perdido').count()) === 4);
+    await foto(p, '6-Four-groups-perdido');
     await seguir(p);
   } else if (titulo === 'Guess the word') {
     const objetivo = () => p.evaluate(async () => {

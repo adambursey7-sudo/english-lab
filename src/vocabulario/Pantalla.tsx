@@ -1,11 +1,11 @@
-import { useRef, useState } from 'react';
+import { useMemo, useRef, useState } from 'react';
 import type { Perfil } from '../motor/perfiles';
 import { nuevoId } from '../motor/intentos';
 import { sonar } from '../motor/sonidos';
 import { VOCABULARIO, type Ficha } from './datos';
 import { cerrarAbierta, guardarAbierta, subirRondas } from './envio';
-import { Adivina, Contrarreloj, Emparejar, Escalada, Parejas, Serie, Verdad } from './Juegos';
-import { apuntar, JUEGOS, leerTarjetas, palabrasDeRonda, primera, progreso, rondaDelDia, sirve, type JuegoSuelto, type Paso, type TipoJuego } from './motor';
+import { Adivina, Contrarreloj, Emparejar, Escalada, Grupos, Parejas, Serie, Verdad } from './Juegos';
+import { apuntar, JUEGOS, leerTarjetas, montarGrupos, palabrasDeRonda, primera, progreso, rondaDelDia, sirve, type JuegoSuelto, type Paso, type TipoJuego } from './motor';
 import './vocabulario.css';
 
 const TODAS = 'todas';
@@ -24,15 +24,19 @@ type QueJuega = TipoJuego | 'ronda';
 interface Partida { que: QueJuega; id: string; palabras: Ficha[]; pasos: Paso[] }
 interface Resultado { p: Ficha; bien: boolean }
 
-/** Vocabulario: la ronda del día arriba y, debajo, la sala con los trece juegos. */
+/** Vocabulario: la ronda del día arriba y, debajo, la sala con los catorce juegos. */
 export function Vocabulario({ perfil, empezarRonda = false, onSalir }: { perfil: Perfil; /** Entrar ya jugando la ronda (desde el botón del inicio). */ empezarRonda?: boolean; onSalir: () => void }) {
   const [listaId, setListaId] = useState(() => listaGuardada(perfil.id));
   const lista = VOCABULARIO.listas.find((l) => l.id === listaId);
   const palabras = lista?.palabras ?? VOCABULARIO.palabras;
+  // Una vez por lista: el tablero se monta al azar y la tarjeta no debe encenderse y apagarse sola.
+  const hayGrupos = useMemo(() => montarGrupos(palabras) !== null, [palabras]);
   const montar = (que: QueJuega): Partida => {
     const t = leerTarjetas(perfil.id);
     const id = nuevoId();
     if (que === 'ronda') return { que, id, palabras: [], pasos: rondaDelDia(palabras, t) };
+    // Four groups monta su tablero con toda la lista: necesita palabras que encajen unas con otras.
+    if (que === 'grupos') return { que, id, palabras, pasos: [] };
     const suyas = palabrasDeRonda(que, palabras, t);
     return { que, id, palabras: suyas, pasos: suyas.map((p) => ({ p, juego: que as JuegoSuelto })) };
   };
@@ -123,6 +127,7 @@ export function Vocabulario({ perfil, empezarRonda = false, onSalir }: { perfil:
                 : partida.que === 'escalada' ? <Escalada palabras={partida.palabras} {...avisos} />
                   : partida.que === 'verdad' ? <Verdad palabras={partida.palabras} {...avisos} />
                     : partida.que === 'adivina' ? <Adivina palabras={partida.palabras} {...avisos} />
+                      : partida.que === 'grupos' ? <Grupos palabras={partida.palabras} {...avisos} />
                   : <Serie pasos={partida.pasos} {...avisos} />}
         </main>
       </div>
@@ -151,7 +156,7 @@ export function Vocabulario({ perfil, empezarRonda = false, onSalir }: { perfil:
           <h2>Games</h2>
           <div className="lista">
             {JUEGOS.map((j) => {
-              const hay = palabras.filter((p) => sirve(j.id, p)).length >= 4;
+              const hay = j.id === 'grupos' ? hayGrupos : palabras.filter((p) => sirve(j.id, p)).length >= 4;
               return (
                 <button key={j.id} type="button" className="tarjeta" disabled={!hay} onClick={() => jugar(j.id)}>
                   <b>{j.titulo}</b>

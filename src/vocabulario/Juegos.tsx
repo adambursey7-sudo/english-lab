@@ -1,12 +1,12 @@
 // Los juegos de vocabulario. `Serie` pasa preguntas sueltas una a una (la ronda del día y siete de los juegos) y vuelve
-// a sacar al final las falladas; `Emparejar`, `Parejas`, `Contrarreloj`, `Escalada`, `Verdad` y `Adivina` van a su aire. Todos avisan palabra a palabra
+// a sacar al final las falladas; `Emparejar`, `Parejas`, `Contrarreloj`, `Escalada`, `Verdad`, `Adivina` y `Grupos` van a su aire. Todos avisan palabra a palabra
 // con `onPalabra` (solo la primera vez que se contesta) y terminan con `onFin`.
 
 import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import { callar, decir } from './audio';
 import type { Ficha } from './datos';
 import {
-  aciertaEscrita, barajar, CAMPAMENTOS, cartaVerdad, CIMA, colorear, INTENTOS_ADIVINA, distractores, type Color, empezarEscalada, fraseConHueco, fraseEntera, fraseSinPreposicion, opcionesFamilia, opcionesPhrasal,
+  aciertaEscrita, barajar, CAMPAMENTOS, cartaVerdad, cercania, CIMA, colorear, enTablero, FALLOS_GRUPOS, INTENTOS_ADIVINA, montarGrupos, POR_GRUPO, distractores, type Color, empezarEscalada, fraseConHueco, fraseEntera, fraseSinPreposicion, opcionesFamilia, opcionesPhrasal,
   opcionesPreposicion, pasoEscalada, piezasPhrasal, preposicionesDe, primera, type JuegoSuelto, type Paso,
 } from './motor';
 
@@ -550,6 +550,109 @@ export function Adivina({ palabras, onPalabra, onFin }: Avisos & { palabras: Fic
               </div>
             ))}
           </div>
+        </>
+      )}
+    </div>
+  );
+}
+
+// ---- Four groups ----
+
+export function Grupos({ palabras, onPalabra, onFin }: Avisos & { palabras: Ficha[] }) {
+  const [tablero] = useState(() => montarGrupos(palabras));
+  const [orden, setOrden] = useState(() => barajar(tablero?.grupos.flatMap((g) => g.palabras) ?? []));
+  const [elegidas, setElegidas] = useState<Ficha[]>([]);
+  const [resueltos, setResueltos] = useState<number[]>([]);
+  const [fallos, setFallos] = useState(0);
+  const [aviso, setAviso] = useState('');
+  const [mal, setMal] = useState(false);
+  // Las que han estado en un intento fallado no cuentan como sabidas, aunque luego salga su grupo.
+  const dudosas = useRef(new Set<string>());
+  const probados = useRef(new Set<string>());
+  const luego = useLuego();
+  if (!tablero) {
+    return (
+      <div className="voc-juego">
+        <p className="voc-respuesta ko" role="status"><b>Not enough words in this list for four groups.</b></p>
+        <button type="button" className="btn" autoFocus onClick={onFin}>Back</button>
+      </div>
+    );
+  }
+  const { grupos } = tablero;
+  const perdido = fallos >= FALLOS_GRUPOS;
+  const acabado = perdido || resueltos.length === grupos.length;
+  const resuelto = (p: Ficha) => resueltos.some((k) => grupos[k].palabras.includes(p));
+  const tocar = (p: Ficha) => {
+    if (acabado) return;
+    setAviso('');
+    if (elegidas.includes(p)) return setElegidas(elegidas.filter((q) => q !== p));
+    if (elegidas.length >= POR_GRUPO) return;
+    if (tablero.tipo === 'tipos') decir(p);
+    setElegidas([...elegidas, p]);
+  };
+  const enviar = () => {
+    if (elegidas.length !== POR_GRUPO || acabado) return;
+    const clave = elegidas.map((p) => p.id).sort().join('|');
+    if (probados.current.has(clave)) return setAviso('You already tried that group.');
+    probados.current.add(clave);
+    const k = grupos.findIndex((g) => elegidas.every((p) => g.palabras.includes(p)));
+    if (k >= 0) {
+      for (const p of grupos[k].palabras) onPalabra(p, !dudosas.current.has(p.id));
+      setResueltos([...resueltos, k]);
+      setElegidas([]);
+      setAviso(resueltos.length + 1 === grupos.length ? '' : 'Correct!');
+      return;
+    }
+    for (const p of elegidas) dudosas.current.add(p.id);
+    const quedan = FALLOS_GRUPOS - fallos - 1;
+    setFallos(fallos + 1);
+    setMal(true);
+    luego(() => setMal(false), 500);
+    if (quedan === 0) {
+      // Se acabó: lo que no ha salido cuenta como no sabido y se enseñan todos los grupos.
+      for (const [n, g] of grupos.entries()) if (!resueltos.includes(n)) for (const p of g.palabras) onPalabra(p, false);
+      setElegidas([]);
+      setAviso('');
+      return;
+    }
+    setAviso(cercania(grupos, elegidas) === POR_GRUPO - 1 ? 'One away…' : 'Not a group.');
+  };
+  // Los resueltos arriba, en el orden en que salieron; al perder, también los que faltaban.
+  const arriba = acabado ? [...resueltos, ...grupos.map((_, n) => n).filter((n) => !resueltos.includes(n))] : resueltos;
+  return (
+    <div className="voc-juego">
+      <div className="voc-marcador">
+        <span>{tablero.tipo === 'finales' ? 'Which ending goes with each word?' : 'Sort the words into four groups.'}</span>
+        <b aria-label={`${FALLOS_GRUPOS - fallos} mistakes left`}>{'●'.repeat(FALLOS_GRUPOS - fallos)}{'○'.repeat(fallos)}</b>
+      </div>
+      {arriba.map((k) => (
+        <div key={k} className={`voc-grupo${resueltos.includes(k) ? '' : ' perdido'}`}>
+          <b>{grupos[k].titulo}</b>
+          <span lang="en">{grupos[k].palabras.map((p) => p.dice).join(', ')}</span>
+        </div>
+      ))}
+      {!acabado && (
+        <>
+          <div className={`voc-tablero${mal ? ' mal' : ''}`} role="group" aria-label="Words">
+            {orden.filter((p) => !resuelto(p)).map((p) => (
+              <button key={p.id} type="button" lang="en" aria-pressed={elegidas.includes(p)} className="voc-casilla" onClick={() => tocar(p)}>{enTablero(tablero, p)}</button>
+            ))}
+          </div>
+          <p className="silencio pequeno voc-aviso" aria-live="polite">{aviso || (fallos > 0 ? `${FALLOS_GRUPOS - fallos} ${FALLOS_GRUPOS - fallos === 1 ? 'mistake' : 'mistakes'} left` : 'Pick four words and press Submit.')}</p>
+          <div className="voc-botones-grupos">
+            <button type="button" className="btn sec" onClick={() => setOrden(barajar(orden))}>Shuffle</button>
+            <button type="button" className="btn sec" disabled={elegidas.length === 0} onClick={() => setElegidas([])}>Deselect</button>
+            <button type="button" className="btn" disabled={elegidas.length !== POR_GRUPO} onClick={enviar}>Submit</button>
+          </div>
+        </>
+      )}
+      {acabado && (
+        <>
+          <p className={`voc-respuesta ${perdido ? 'ko' : 'ok'}`} role="status">
+            <b>{perdido ? 'Out of mistakes!' : fallos === 0 ? 'Perfect! No mistakes.' : `Solved with ${fallos} ${fallos === 1 ? 'mistake' : 'mistakes'}.`}</b>
+            <span>{perdido ? 'Here are the four groups.' : 'Well done!'}</span>
+          </p>
+          <button type="button" className="btn" autoFocus onClick={onFin}>See how you did</button>
         </>
       )}
     </div>

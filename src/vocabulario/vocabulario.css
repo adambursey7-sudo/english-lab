@@ -92,3 +92,17 @@
 .voc-teclado > div { display: flex; gap: 4px; justify-content: center; }
 .voc-teclado button { flex: 1 1 0; max-width: 40px; min-height: 48px; padding: 0; border: 0; border-radius: 6px; background: var(--line); color: inherit; font: inherit; font-weight: 700; text-transform: uppercase; cursor: pointer; touch-action: manipulation; }
 .voc-teclado button.ancha { flex: 1.6 1 0; max-width: 64px; font-size: .78rem; }
+
+/* Four groups */
+.voc-grupo { display: grid; gap: 2px; text-align: center; padding: 10px; border-radius: var(--radio); background: var(--ok-soft); }
+.voc-grupo b { color: var(--ok); font-size: 1.05rem; }
+.voc-grupo.perdido { background: var(--pen-soft); }
+.voc-grupo.perdido b { color: var(--pen); }
+.voc-tablero { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px; }
+.voc-tablero.mal { animation: voc-temblor .4s; }
+@keyframes voc-temblor { 20%, 60% { transform: translateX(-5px); } 40%, 80% { transform: translateX(5px); } }
+@media (prefers-reduced-motion: reduce) { .voc-tablero.mal { animation: none; } }
+.voc-casilla { min-height: 64px; padding: 4px 2px; border: 1.5px solid var(--line); border-radius: 8px; background: var(--paper2); color: var(--ink); font: inherit; font-weight: 700; font-size: .86rem; line-height: 1.15; overflow-wrap: anywhere; cursor: pointer; touch-action: manipulation; }
+.voc-casilla[aria-pressed='true'] { background: var(--ink); border-color: var(--ink); color: var(--paper); }
+.voc-botones-grupos { display: grid; grid-template-columns: 1fr 1fr 1.3fr; gap: 6px; }
+.voc-botones-grupos .btn { margin: 0; padding-inline: 4px; }

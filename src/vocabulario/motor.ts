@@ -2,9 +2,9 @@
 // progreso de cada alumno (guardado en su móvil). Sin React: todo se prueba en motor.test.ts.
 
 import type { Perfil } from '../motor/perfiles';
-import { sinParentesis, VOCABULARIO, type Ficha } from './datos';
+import { sinParentesis, VOCABULARIO, type Ficha, type TipoPalabra } from './datos';
 
-export type TipoJuego = 'tarjetas' | 'emparejar' | 'dictado' | 'escuchar' | 'completar' | 'parejas' | 'contrarreloj' | 'escalada' | 'verdad' | 'adivina' | 'preposicion' | 'phrasal' | 'familias';
+export type TipoJuego = 'tarjetas' | 'emparejar' | 'dictado' | 'escuchar' | 'completar' | 'parejas' | 'contrarreloj' | 'escalada' | 'verdad' | 'adivina' | 'grupos' | 'preposicion' | 'phrasal' | 'familias';
 
 export interface InfoJuego { id: TipoJuego; titulo: string; descripcion: string; icono: string; porRonda: number }
 
@@ -19,6 +19,7 @@ export const JUEGOS: InfoJuego[] = [
   { id: 'escalada', titulo: 'The climb', descripcion: 'Every right answer takes you up the mountain. Get one wrong and you slip down, but never below your last camp.', icono: '⛰️', porRonda: 14 },
   { id: 'verdad', titulo: 'True or false?', descripcion: 'A word and a meaning: do they match? Answer fast and keep your streak going.', icono: '✅', porRonda: 20 },
   { id: 'adivina', titulo: 'Guess the word', descripcion: 'Find the English word from its meaning. Six tries: the colours tell you which letters are right.', icono: '🔤', porRonda: 3 },
+  { id: 'grupos', titulo: 'Four groups', descripcion: 'Sixteen words: sort them into four groups of four. Four mistakes and you are out.', icono: '🧩', porRonda: 16 },
   { id: 'preposicion', titulo: 'Which preposition?', descripcion: 'depend ___ → on', icono: '📍', porRonda: 10 },
   { id: 'phrasal', titulo: 'Build the phrasal verb', descripcion: 'call + off = cancel', icono: '🧱', porRonda: 8 },
   { id: 'familias', titulo: 'Word families', descripcion: 'forgive, forgiveness, unforgiving: pick the one that fits.', icono: '🌳', porRonda: 8 },
@@ -267,7 +268,7 @@ export function palabrasDeRonda(juego: TipoJuego, palabras: Ficha[], t: Tarjetas
 
 export const POR_RONDA_DIA = 10;
 /** Juegos de una sola pregunta: los únicos que se pueden mezclar en la ronda del día. */
-export type JuegoSuelto = Exclude<TipoJuego, 'emparejar' | 'parejas' | 'contrarreloj' | 'escalada' | 'verdad' | 'adivina'>;
+export type JuegoSuelto = Exclude<TipoJuego, 'emparejar' | 'parejas' | 'contrarreloj' | 'escalada' | 'verdad' | 'adivina' | 'grupos'>;
 export interface Paso { p: Ficha; juego: JuegoSuelto }
 
 /**
@@ -337,4 +338,98 @@ export function colorear(objetivo: string, intento: string): Color[] {
     if (k >= 0) { colores[i] = 'otra'; quedan.splice(k, 1); }
   });
   return colores;
+}
+
+// ---- Four groups ----
+
+export interface Grupo { titulo: string; palabras: Ficha[] }
+/** «finales»: se ve la palabra sin su preposición (depend, afraid) y se agrupa por la que le va (on, of). «tipos»: nombres, verbos… */
+export interface Tablero { tipo: 'finales' | 'tipos'; grupos: Grupo[] }
+export const POR_GRUPO = 4;
+export const FALLOS_GRUPOS = 4;
+
+/** Preposiciones con las que acaban las palabras con preposición: «depend on», «afraid of». */
+const FINALES = ['on', 'in', 'of', 'to', 'for', 'with', 'at', 'from', 'about', 'into', 'by', 'over'];
+const TIPOS_TABLERO: { tipo: TipoPalabra; titulo: string; varias: boolean }[] = [
+  { tipo: 'n', titulo: 'Nouns', varias: false }, { tipo: 'v', titulo: 'Verbs', varias: false },
+  { tipo: 'adj', titulo: 'Adjectives', varias: false }, { tipo: 'exp', titulo: 'Expressions', varias: true },
+  { tipo: 'pv', titulo: 'Phrasal verbs', varias: true },
+];
+
+const trozos = (p: Pick<Ficha, 'dice'>) => p.dice.toLowerCase().split(/\s+/).filter(Boolean);
+/** Lo que se ve en el tablero de finales: todo menos la última palabra. «count someone in» → «count someone». */
+export const cabeza = (p: Pick<Ficha, 'dice'>) => trozos(p).slice(0, -1).join(' ');
+const fin = (p: Pick<Ficha, 'dice'>) => trozos(p).at(-1) ?? '';
+/** Lo que se enseña en cada casilla del tablero. */
+export const enTablero = (t: Tablero, p: Ficha) => (t.tipo === 'finales' ? cabeza(p) : p.dice);
+
+/** Cuatro de las que valen, sin dos que se vean igual en el tablero ni ya usadas en otro grupo. */
+function cuatroDe(suyas: Ficha[], usadas: Set<string>, vista: (p: Ficha) => string): Ficha[] | null {
+  const cuatro: Ficha[] = [];
+  for (const p of suyas) {
+    const v = vista(p);
+    if (cuatro.length < POR_GRUPO && !usadas.has(v)) { cuatro.push(p); usadas.add(v); }
+  }
+  return cuatro.length === POR_GRUPO ? cuatro : null;
+}
+
+/**
+ * Finales: cada palabra solo puede ir con uno de los cuatro finales del tablero. Fuera las que llevan dentro otro final
+ * del tablero («come up with» si también está «up») y las que en las listas también van con otro (si están «on» y «in»,
+ * «interest» no sale: hay «interest in» e «interested in», pero también podría haber «interest on»).
+ */
+function tableroFinales(palabras: Ficha[], todas: Ficha[], azar: Azar): Grupo[] | null {
+  // Solo palabras con preposición (afraid of, benefit from): los phrasal verbs van con demasiadas partículas en inglés
+  // de verdad (wear off, wear out) aunque en las listas salga una sola, y habría varias respuestas.
+  const valen = palabras.filter((p) => p.tipo === 'prep' && trozos(p).length > 1 && !p.dice.includes('/') && FINALES.includes(fin(p)));
+  const dan = FINALES.filter((x) => new Set(valen.filter((p) => fin(p) === x).map(cabeza)).size >= POR_GRUPO);
+  if (dan.length < 4) return null;
+  const finalesDe = new Map<string, Set<string>>();
+  for (const q of todas) if (trozos(q).length > 1) finalesDe.set(cabeza(q), (finalesDe.get(cabeza(q)) ?? new Set()).add(fin(q)));
+  for (let intento = 0; intento < 100; intento++) {
+    const elegidos = barajar(dan, azar).slice(0, 4);
+    const usadas = new Set<string>();
+    const grupos: Grupo[] = [];
+    for (const x of elegidos) {
+      const suyas = valen.filter((p) => fin(p) === x && trozos(p).slice(0, -1).every((t) => !elegidos.includes(t)) && [...finalesDe.get(cabeza(p))!].every((y) => y === x || !elegidos.includes(y)));
+      const cuatro = cuatroDe(barajar(suyas, azar), usadas, cabeza);
+      if (!cuatro) break;
+      grupos.push({ titulo: `+ ${x}`, palabras: cuatro });
+    }
+    if (grupos.length === 4) return grupos;
+  }
+  return null;
+}
+
+/**
+ * Tipos: cuatro de nombres, verbos y adjetivos de una sola palabra, expresiones y phrasal verbs, sin las que salen con dos
+ * tipos en las listas («envy»).
+ */
+function tableroTipos(palabras: Ficha[], todas: Ficha[], azar: Azar): Grupo[] | null {
+  const tipos = new Map<string, Set<TipoPalabra>>();
+  for (const q of todas) tipos.set(normaliza(q.dice), (tipos.get(normaliza(q.dice)) ?? new Set()).add(q.tipo));
+  const usadas = new Set<string>();
+  const grupos: Grupo[] = [];
+  for (const r of barajar(TIPOS_TABLERO, azar)) {
+    const suyas = palabras.filter((p) => p.tipo === r.tipo && (trozos(p).length > 1) === r.varias && tipos.get(normaliza(p.dice))!.size === 1);
+    const cuatro = grupos.length < 4 ? cuatroDe(barajar(suyas, azar), new Set(usadas), (p) => normaliza(p.dice)) : null;
+    if (!cuatro) continue;
+    for (const p of cuatro) usadas.add(normaliza(p.dice));
+    grupos.push({ titulo: r.titulo, palabras: cuatro });
+  }
+  return grupos.length === 4 ? grupos : null;
+}
+
+/** Un tablero de cuatro grupos de cuatro con palabras de la lista elegida, de una clase o de la otra. Si no da, null. */
+export function montarGrupos(palabras: Ficha[], azar: Azar = Math.random, todas: Ficha[] = VOCABULARIO.palabras): Tablero | null {
+  for (const tipo of barajar(['finales', 'tipos'] as const, azar)) {
+    const grupos = tipo === 'finales' ? tableroFinales(palabras, todas, azar) : tableroTipos(palabras, todas, azar);
+    if (grupos) return { tipo, grupos };
+  }
+  return null;
+}
+
+/** Cuántas de las elegidas hay en el grupo donde más coinciden (3 = «One away…»). */
+export function cercania(grupos: Grupo[], elegidas: Ficha[]): number {
+  return Math.max(...grupos.map((g) => elegidas.filter((p) => g.palabras.includes(p)).length));
 }
