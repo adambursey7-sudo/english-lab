@@ -17,3 +17,11 @@ ejecutar `python scripts/audios-vocabulario.py` (solo graba lo que falte).
 - Una palabra que ya está en otra lista: solo el inglés, sin nada más. Se guarda una vez y cuenta en las dos.
 - `~ a, b, c`: familia de palabras. `= a, b, c`: se confunden o valen igual; nunca salen juntas como opciones.
 - Las líneas `//` son comentarios.
+
+## Listas «Everyday words» (`ngsl-*.txt`)
+
+Las palabras salen de la New General Service List 1.2 (Browne, C., Culligan, B. y Phillips, J., 2013,
+newgeneralservicelist.com), con licencia Creative Commons Attribution-ShareAlike 4.0 (CC BY-SA 4.0). El nivel de cada
+lista es aproximado, por su rango de frecuencia (A1 hasta el 500, A2 hasta el 1000, B1 hasta el 1800, B2 el resto).
+Las traducciones, definiciones y frases de ejemplo están escritas para English Lab; estas listas se comparten con la
+misma licencia.

@@ -1,0 +1,16 @@
+VOCABULARIO NGSL - estado (16/12/2026). Rama loop/ngsl, carpeta C:/dev/english-lab-t-ngsl (copia aparte desde origin/master 1842078).
+Encargo: C:/dev/vocabulario-ngsl/PROMPT-LOOP.txt
+Bocetos: https://claude.ai/artifact/AgfgVFkw3g944VK4j5wXZW
+
+VUELTA 1 (16/12)
+- Copia creada, node_modules enlazado al de english-lab-t-vocabulario.
+- Bocetos del punto 1 publicados: 1a inicio sin el total (recomiendo A: hoy 6 de 10 y racha), 1b registro «My words»
+  (recomiendo A: una sola página), 1c listas (recomiendo dos filas «Your course» / «Everyday words» y, en «All», primero
+  lo de clase y el nivel de su examen). NO programar nada de esto hasta que Adam elija.
+- Muestra de 10 fichas de B2 en listas/ngsl-b2.txt (sin commit: con 10 palabras no sale tablero de Four groups y falla
+  esa prueba; se une al primer commit de la tanda de 150). Audios grabados (9).
+- Cita de la NGSL (CC BY-SA 4.0) en listas/LEEME.md. Falta en la pantalla de créditos, si la hay.
+ESPERANDO A ADAM
+- Que elija en 1a, 1b y 1c, y que dé el visto bueno a la muestra (y si angry/breakfast bajan de nivel).
+SIGUIENTE
+- Tandas de ~150 fichas de B2 (después B1, A2, A1), un commit por tanda, audios y npm test.
