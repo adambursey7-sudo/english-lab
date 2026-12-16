@@ -1,5 +1,5 @@
 // Recorre el vocabulario en un móvil de 390 px: inicio con la ronda y la clasificación, la ronda del día con fallos, los
-// catorce juegos y los permisos. Arranca él solo un servidor de entregas con datos de mentira y la app en desarrollo.
+// quince juegos y los permisos. Arranca él solo un servidor de entregas con datos de mentira y la app en desarrollo.
 // Uso: node scripts/flujo-vocabulario.mjs <carpeta-capturas>     (PLAYWRIGHT_CORE = carpeta de playwright-core)
 import { spawn } from 'node:child_process';
 import { mkdirSync, mkdtempSync, readFileSync } from 'node:fs';
@@ -159,10 +159,10 @@ await p.getByRole('button', { name: /saltar/i }).first().click({ timeout: 8000 }
 await p.waitForFunction((n) => document.querySelector('.voc-tabla li.yo b')?.textContent === String(n), buenas + media, { timeout: 10000 }).catch(() => {});
 prueba('Cerrar la app a media ronda no pierde los puntos', (await p.locator('.voc-tabla li.yo b').innerText()) === String(buenas + media), `${buenas} + ${media}`);
 
-// ---- 3. La sala: los catorce juegos ----
+// ---- 3. La sala: los quince juegos ----
 await p.getByRole('button', { name: 'See the games' }).click();
 await foto(p, '5-sala', true);
-prueba('La sala tiene los catorce juegos', (await p.locator('.lista .tarjeta').count()) === 14);
+prueba('La sala tiene los quince juegos', (await p.locator('.lista .tarjeta').count()) === 15);
 const esperado = await p.evaluate(async () => { const { VOCABULARIO } = await import('/src/vocabulario/datos.ts'); const m = await import('/src/vocabulario/motor.ts'); return VOCABULARIO.listas.map((l) => [l.corto, m.JUEGOS.map((g) => (g.id === 'grupos' ? m.montarGrupos(l.palabras) === null : l.palabras.filter((x) => m.sirve(g.id, x)).length < 4))]); });
 for (const [corto, apagados] of esperado) {
   await p.getByRole('button', { name: corto, exact: true }).click();
@@ -289,6 +289,32 @@ for (const titulo of await p.locator('.lista .tarjeta b').allInnerTexts()) {
     for (let i = 0; i < 4; i++) await marcar([g[0][i], g[1][i], g[2][i], g[3][i]].map((x, k) => (k === 0 ? x : g[k][(i + k) % 4])));
     prueba('Four groups: con cuatro fallos se acaba y enseña los grupos', /Out of mistakes/.test(await p.locator('.voc-respuesta').innerText()) && (await p.locator('.voc-grupo.perdido').count()) === 4);
     await foto(p, '6-Four-groups-perdido');
+    await seguir(p);
+  } else if (titulo === 'Word rain') {
+    await p.getByRole('button', { name: 'Start', exact: true }).click();
+    prueba('Word rain: al empezar, el cuadro de escribir ya tiene el foco', await p.evaluate(() => document.activeElement?.matches('.voc-escribir-lluvia input') ?? false));
+    // La primera se deja caer: quita una vida y enseña cuál era.
+    await p.waitForSelector('.voc-gota.caida', { timeout: 20000 });
+    await foto(p, '6-Word-rain-caida');
+    prueba('Word rain: la que llega al suelo quita una vida y dice cuál era', (await p.locator('.voc-marcador b').getAttribute('aria-label')) === '2 lives left' && (await p.locator('.voc-gota.caida').innerText()).length > 0);
+    // Las demás se escriben bien, sin Enter: se van en cuanto la palabra está bien.
+    for (let i = 0; i < 400 && (await p.locator('.voc-respuesta').count()) === 0; i++) {
+      const t = await p.locator('.voc-gota:not(.caida)').first().innerText({ timeout: 300 }).catch(() => null);
+      if (!t) { await p.waitForTimeout(200); continue; }
+      const candidatas = await p.evaluate(async (t) => {
+        const { VOCABULARIO } = await import('/src/vocabulario/datos.ts');
+        const m = await import('/src/vocabulario/motor.ts');
+        return VOCABULARIO.palabras.filter((q) => m.primera(q) === t).map((q) => q.dice);
+      }, t);
+      for (const c of candidatas) {
+        await p.locator('.voc-escribir-lluvia input').fill(c);
+        if ((await p.locator('.voc-escribir-lluvia input').inputValue()) === '') break;
+      }
+      if (i === 1) await foto(p, '6-Word-rain');
+      await cabe(p, titulo);
+    }
+    const r = await p.locator('.voc-respuesta').innerText();
+    prueba('Word rain: se salvan todas las demás', /rain has stopped.*You saved 15 of 16 words/s.test(r), r.replace(/\n/g, ' '));
     await seguir(p);
   } else if (titulo === 'Guess the word') {
     const objetivo = () => p.evaluate(async () => {

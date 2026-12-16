@@ -106,3 +106,14 @@
 .voc-casilla[aria-pressed='true'] { background: var(--ink); border-color: var(--ink); color: var(--paper); }
 .voc-botones-grupos { display: grid; grid-template-columns: 1fr 1fr 1.3fr; gap: 6px; }
 .voc-botones-grupos .btn { margin: 0; padding-inline: 4px; }
+
+/* Word rain */
+.voc-cielo { position: relative; height: clamp(230px, 44vh, 380px); border-radius: var(--radio); overflow: hidden; background: linear-gradient(#d6e3ea, var(--paper2)); border: 1.5px solid var(--line); }
+@media (prefers-color-scheme: dark) { .voc-cielo { background: linear-gradient(#1f2a30, var(--paper2)); } }
+.voc-cielo-inicio { position: absolute; inset: 0; display: grid; place-content: center; gap: 12px; padding: 18px; text-align: center; z-index: 2; }
+.voc-gota { position: absolute; transform: translateX(-50%); padding: 6px 12px; border-radius: 20px; background: var(--paper2); border: 1.5px solid var(--ok); color: var(--ink); font-weight: 700; font-size: .92rem; white-space: nowrap; max-width: 62%; overflow: hidden; text-overflow: ellipsis; box-shadow: 0 2px 6px #0002; }
+.voc-gota.caida { top: auto; bottom: 14px; border-color: var(--pen); background: var(--pen-soft); color: var(--pen); }
+.voc-suelo { position: absolute; left: 0; right: 0; bottom: 0; height: 10px; background: var(--ok); }
+.voc-vida-perdida { opacity: .25; }
+.voc-escribir-lluvia .campo { width: 100%; font-size: 1.05rem; }
+.voc-escribir-lluvia .campo.mal { animation: voc-temblor .4s; }
