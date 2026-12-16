@@ -343,7 +343,7 @@ prueba('Todas las palabras tienen su audio', faltan.length === 0, faltan.join(',
 // ---- 5. Quién ve qué ----
 const c1 = await movil('eduardo');
 await c1.waitForTimeout(800);
-prueba('Un alumno de C1 entra en C1, con su clasificación', (await c1.locator('.voc-ronda').count()) === 0 && /C1/.test(await c1.locator('.voc-tabla h2').innerText()));
+prueba('Un alumno de C1 entra en C1, con el vocabulario y su clasificación', (await c1.locator('.voc-ronda').count()) === 1 && /C1/.test(await c1.locator('.voc-tabla h2').innerText()));
 const examenes = await c1.locator('.fichas[aria-label="Examen"] .ficha').allInnerTexts();
 prueba('Puede entrar en todos los exámenes, el suyo primero', examenes.length === 6 && /C1/.test(examenes[0]), examenes.join(' | '));
 await cabe(c1, 'inicio con todos los exámenes');

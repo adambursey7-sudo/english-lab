@@ -25,7 +25,7 @@ export const JUEGOS: InfoJuego[] = [
   { id: 'familias', titulo: 'Word families', descripcion: 'forgive, forgiveness, unforgiving: pick the one that fits.', icono: '🌳', porRonda: 8 },
 ];
 
-/** Todos los que tienen cuenta (sale al entrar en la PAU). El invitado no: no se le guarda el progreso. */
+/** Todos los que tienen cuenta, en cualquier examen. El invitado no: no se le guarda el progreso. */
 export function veVocabulario(perfil: Perfil | undefined): boolean {
   return perfil !== undefined;
 }

@@ -212,7 +212,8 @@ export function Inicio({ perfil, onEmpezar, onResultados, onCambiarPerfil, onCon
           </div>
         )}
 
-        {perfil && examen === 'pau' && veVocabulario(perfil) && <TarjetaVocabulario perfil={perfil} onRonda={() => onVocabulario(true)} onJuegos={() => onVocabulario(false)} />}
+        {/* El vocabulario sale en todos los exámenes: las palabras valen para todos. Los puntos solo suman en la PAU (ver servidor). */}
+        {perfil && veVocabulario(perfil) && <TarjetaVocabulario perfil={perfil} onRonda={() => onVocabulario(true)} onJuegos={() => onVocabulario(false)} />}
         {perfil && <Clasificacion key={perfil.id} perfil={perfil} examen={examen} />}
 
         <form className="buscar-codigo" onSubmit={buscarCodigo}>

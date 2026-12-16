@@ -83,7 +83,7 @@ export function Vocabulario({ perfil, empezarRonda = false, onSalir }: { perfil:
     <header className="cabecera aula compacta tono-prueba">
       <div className="cabecera-dentro">
         <div style={{ minWidth: 0 }}>
-          <div className="sub">{partida ? `Vocabulary · ${lista?.corto ?? 'All'}` : '2.º de Bachillerato'}</div>
+          <div className="sub">{partida ? `Vocabulary · ${lista?.corto ?? 'All'}` : 'Words, phrasal verbs and prepositions'}</div>
           <div className="titulo">{titulo}</div>
         </div>
         <button type="button" className="btn chico sec claro mini" onClick={partida ? salir : onSalir}>{partida ? 'Exit' : 'Back'}</button>
@@ -189,7 +189,7 @@ export function TarjetaVocabulario({ perfil, onRonda, onJuegos }: { perfil: Perf
   return (
     <section className="voc-ronda" aria-label="Vocabulary">
       <h2>Vocabulary: daily round</h2>
-      <p>10 words from 2.º de Bachillerato{lista ? ` (${lista.corto})` : ''}, with mixed games.</p>
+      <p>10 words{lista ? ` from ${lista.corto}` : ''}, with mixed games.</p>
       <Avance {...pr} />
       <div className="fila-botones">
         <button type="button" className="btn" onClick={onRonda}>Start</button>
