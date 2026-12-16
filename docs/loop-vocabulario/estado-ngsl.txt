@@ -76,9 +76,39 @@ HECHO
 - NAWL 1.2 descargada en C:\dev\vocabulario-ngsl\descarga (NAWL_12_stats.csv, NAWL_12_with_en_definitions.csv).
   Licencia CC BY-SA 4.0 (Browne, Culligan y Phillips), la misma que la NGSL. 957 palabras, 4 ya en la app.
   Es muy técnica (theorem, chromosome, enzyme...): se escogen las útiles para 2.º Bach/PAU y se dejan fuera las de ciencias.
+- NAWL tanda 1 (listas/nawl.txt, «Academic words», orden 24): ~145 escogidas de los rangos NAWL 1-400 aprox.
+  Cita en LEEME.md hecha. generalise/utilise/minimise (vale: con z). tts en overlap.
+- NAWL tanda 2: ~130 escogidas (equality ... elementary). tts en approximate, elaborate, insert, articulate.
 SIGUIENTE
-- Lista listas/nawl.txt, «Academic words», corto «Academic», orden 24. Tandas de ~150 por rango NAWL, solo las útiles.
-  Citar NAWL en LEEME.md. Luego buscar otras listas libres (si la licencia no está clara, preguntar a Adam).
+- NAWL tanda 3 (última): desde «flexibility» en adelante. Escogidas: flexibility, realistic, horizon, ruler, freely,
+  trivial, stance, profound, ancestor, gravity, puzzle, corruption, obscure, contradict, interfere, trauma, continent,
+  viable, stereotype, slavery, artistic, chemistry, goods, shortly, epidemic, irrelevant, dissolve, fatigue, nonetheless,
+  bargain, diary, treaty, illusion, paradox, shallow, sustainable, leisure, clue, wisdom, deliberately, surplus,
+  globalisation, lifestyle, thread, tribe, damp, prejudice, interrupt, undergraduate, innate, competent, fabric, container,
+  vague, toxic, punish, legend, tempt, sensible, destination, seminar, tutor, liable, tremendous, ghost, instinct, cinema,
+  statistics, lecturer, campus, clever, recipe, syllabus, neat, bonus, cheat, memorise, incredible, halfway, homework,
+  ridiculous, tricky, cheer, calculator, stadium, nasty, handout. Familias: contradict/contradiction, punish/punishment;
+  = myth, legend; = sensible, sensitive (si sensitive existe).
+- DECISIÓN DE ADAM (16/12): «sí a las dos» -> Three forms SE QUEDA encendido en «All»; y la NAWL ENTERA, también las de
+  ciencias. Tras la tanda 3, seguir con TODAS las que faltan de NAWL_12_stats.csv por rango (unas 680), tandas de ~150,
+  en el mismo nawl.txt (o nawl-ciencias.txt si pesa mucho: vigilar el peso). Palabras inapropiadas (sperm, urine,
+  sexuality, suicide...) se siguen dejando fuera.
+- NAWL tanda 3 (40f2151): las ~150 primeras que faltaban por rango (repertoire ... closure), ciencias incluidas.
+  Fuera: par, ion, ex, sperm, non, pre, mid, amino. Four groups «16 casillas» con 60 s de tope. Listas: 372 KB de texto
+  (comprimido ~1/3). Las pruebas tardan ~78 s. Si pasa de ~500 KB, proponer a Adam cargar las listas por partes.
+- NAWL tanda 4 (9392d05): ~155 (availability ... consultation). Fuera: suicide. amongst como exp (prep suelta no vale).
+- NAWL tanda 5: ~157 (flexibility ... footnote). Fuera: sexuality, trans, anti. = fabric/factory, illusion/hope.
+- NAWL tanda 6 (42dcb7c): las ~190 últimas; NAWL TERMINADA: 929 fichas en nawl.txt. Fuera solo prefijos, gramática y
+  no aptas (urine, sperm, sexuality, suicide, naked...). = sensible/sensitive, fabric/factory, illusion/hope.
+- Recorrido flujo en verde. Listas: 420 KB de texto. Medida de la app compilada: index.js 11,6 MB (3,3 MB comprimido);
+  las listas son solo ~0,13 MB comprimido de eso: el peso grande viene de otras partes (no tocar, contárselo a Adam).
+- Otras listas libres (mismo sitio, CC BY-SA 4.0): NGSL-Spoken, BSL (negocios), TSL (TOEIC). Ninguna hace falta para
+  2.º Bach; PROPONER a Adam, no hacer sin su sí.
+SIGUIENTE
+- PUNTO 4: programar 1a (Main: hoy X de 10 + Teide en vez de racha), 1b (registro «My words»), 1c (dos filas
+  «Your course» / «Everyday words» y «All» con clase y nivel primero) y el Teide semanal. Con pruebas y en el recorrido.
+  Empezar leyendo la pantalla actual de vocabulario (src/vocabulario/*.tsx) y motor.ts.
+- Luego: buscar otras listas libres; programar 1a, 1b, 1c y el Teide. Luego buscar otras listas libres (si la licencia no está clara, preguntar a Adam).
 - Después: programar 1a, 1b, 1c y el Teide (aprobado).
 - Después B1, A2, A1; un commit por tanda, audios y npm test.
 - Programar 1a, 1b, 1c (ya elegidos) cuando acabe B2, o antes si Adam lo pide. Teide/Canarias/históricos: esperar su sí al boceto.
