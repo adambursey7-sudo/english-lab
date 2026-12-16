@@ -25,3 +25,10 @@ newgeneralservicelist.com), con licencia Creative Commons Attribution-ShareAlike
 lista es aproximado, por su rango de frecuencia (A1 hasta el 500, A2 hasta el 1000, B1 hasta el 1800, B2 el resto).
 Las traducciones, definiciones y frases de ejemplo están escritas para English Lab; estas listas se comparten con la
 misma licencia.
+
+## Lista «Academic words» (`nawl.txt`)
+
+Las palabras salen de la New Academic Word List 1.2 (Browne, C., Culligan, B. y Phillips, J., 2013,
+newgeneralservicelist.com), con licencia CC BY-SA 4.0. Solo se han escogido las útiles para 2.º de Bachillerato y la
+PAU; las muy técnicas de ciencias se quedan fuera. Las traducciones, definiciones y frases están escritas para English
+Lab y la lista se comparte con la misma licencia.
