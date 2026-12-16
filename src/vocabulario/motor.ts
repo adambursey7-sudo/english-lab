@@ -386,7 +386,7 @@ const FINALES = ['on', 'in', 'of', 'to', 'for', 'with', 'at', 'from', 'about', '
 const TIPOS_TABLERO: { tipo: TipoPalabra; titulo: string; varias: boolean }[] = [
   { tipo: 'n', titulo: 'Nouns', varias: false }, { tipo: 'v', titulo: 'Verbs', varias: false },
   { tipo: 'adj', titulo: 'Adjectives', varias: false }, { tipo: 'exp', titulo: 'Expressions', varias: true },
-  { tipo: 'pv', titulo: 'Phrasal verbs', varias: true },
+  { tipo: 'pv', titulo: 'Phrasal verbs', varias: true }, { tipo: 'adv', titulo: 'Adverbs', varias: false },
 ];
 
 const trozos = (p: Pick<Ficha, 'dice'>) => p.dice.toLowerCase().split(/\s+/).filter(Boolean);

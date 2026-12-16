@@ -373,7 +373,7 @@ describe('Four groups', () => {
             expect(enTablero(t!, p).split(' ').some((x) => finales.includes(x)), p.dice).toBe(false);
           }
         } else {
-          const tipo: Record<string, string> = { Nouns: 'n', Verbs: 'v', Adjectives: 'adj', Expressions: 'exp', 'Phrasal verbs': 'pv' };
+          const tipo: Record<string, string> = { Nouns: 'n', Verbs: 'v', Adjectives: 'adj', Expressions: 'exp', 'Phrasal verbs': 'pv', Adverbs: 'adv' };
           for (const g of t!.grupos) for (const p of g.palabras) {
             expect(p.tipo).toBe(tipo[g.titulo]);
             expect(p.dice.includes(' ')).toBe(g.titulo === 'Expressions' || g.titulo === 'Phrasal verbs');
