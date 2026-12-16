@@ -6,8 +6,8 @@ import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import { callar, decir } from './audio';
 import type { Ficha } from './datos';
 import {
-  aciertaEscrita, barajar, CAMPAMENTOS, cartaVerdad, cercania, CIMA, colorear, enTablero, FALLOS_GRUPOS, INTENTOS_ADIVINA, montarGrupos, POR_GRUPO, distractores, type Color, empezarEscalada, fraseConHueco, fraseEntera, fraseSinPreposicion, opcionesFamilia, opcionesPhrasal,
-  opcionesPreposicion, pasoEscalada, piezasPhrasal, preposicionesDe, primera, type JuegoSuelto, type Paso,
+  aciertaEscrita, aciertaFormas, barajar, CAMPAMENTOS, cartaVerdad, cercania, CIMA, colorear, enTablero, FALLOS_GRUPOS, INTENTOS_ADIVINA, montarGrupos, POR_GRUPO, distractores, type Color, empezarEscalada, fraseConHueco, fraseEntera, fraseSinPreposicion, opcionesFamilia, opcionesPhrasal,
+  opcionesFormas, opcionesPreposicion, pasoEscalada, tapada, verForma, piezasPhrasal, preposicionesDe, primera, type JuegoSuelto, type Paso,
 } from './motor';
 
 interface Avisos {
@@ -32,6 +32,7 @@ const ENUNCIADO: Record<JuegoSuelto, string> = {
   preposicion: 'Which preposition goes here?',
   phrasal: 'Build the phrasal verb',
   familias: 'Which word from the family fits?',
+  formas: 'Write the past and the past participle',
 };
 
 // ---- Preguntas sueltas, una detrás de otra ----
@@ -65,8 +66,8 @@ export function Serie({ pasos, onPalabra, onFin }: Avisos & { pasos: Paso[] }) {
       <Pregunta key={i} p={p} juego={juego} hecho={hecho} onContestar={contestar} onSeguir={seguir} />
       {hecho !== null && juego !== 'tarjetas' && (
         <div className={`voc-respuesta ${hecho ? 'ok' : 'ko'}`} role="status">
-          <b>{hecho ? 'Correct!' : <>It was <span lang="en">“{p.dice}”</span></>}</b>
-          <span><span lang="en">{p.dice}</span>: {p.es}</span>
+          <b>{hecho ? 'Correct!' : <>It was <span lang="en">“{juego === 'completar' && p.formas ? tapada(p) : juego === 'formas' && p.formas ? p.formas.map(verForma).join(', ') : p.dice}”</span></>}</b>
+          <span><span lang="en">{p.formas ? [p.dice, ...p.formas.map(verForma)].join(' → ') : p.dice}</span>: {p.es}</span>
           <span className="voc-ejemplo" lang="en">{fraseEntera(p)}</span>
           <BotonesOir p={p} />
         </div>
@@ -88,6 +89,7 @@ function Pregunta({ p, juego, hecho, onContestar, onSeguir }: PropsPregunta) {
       {juego === 'tarjetas' && <Tarjeta p={p} onContestar={(bien) => { onContestar(bien); }} hecho={hecho} onSeguir={onSeguir} />}
       {juego === 'dictado' && <Escribir p={p} hecho={hecho} onContestar={contestar} />}
       {juego === 'phrasal' && <Montar p={p} hecho={hecho} onContestar={contestar} />}
+      {juego === 'formas' && <TresFormas p={p} hecho={hecho} onContestar={contestar} />}
       {(juego === 'escuchar' || juego === 'completar' || juego === 'preposicion' || juego === 'familias') && <Elegir p={p} juego={juego} hecho={hecho} onContestar={contestar} />}
     </div>
   );
@@ -133,9 +135,11 @@ function Elegir({ p, juego, hecho, onContestar }: Omit<PropsPregunta, 'onSeguir'
   const opciones = useMemo(() => {
     if (juego === 'preposicion') return opcionesPreposicion(p).opciones;
     if (juego === 'familias') return barajar([p.dice, ...barajar(opcionesFamilia(p).filter((d) => d !== p.dice)).slice(0, 3)]);
+    // Un verbo irregular en su frase: se elige la forma que va (went), no el verbo.
+    if (juego === 'completar' && p.formas) return opcionesFormas(p);
     return barajar([p, ...distractores(p, undefined, undefined, juego === 'escuchar')]).map((q) => q.dice);
   }, [p, juego]);
-  const vale = (o: string) => (juego === 'preposicion' ? preposicionesDe(p).includes(o) : o === p.dice);
+  const vale = (o: string) => (juego === 'preposicion' ? preposicionesDe(p).includes(o) : juego === 'completar' && p.formas ? o === tapada(p) : o === p.dice);
   return (
     <>
       {juego === 'escuchar' ? <BotonesOir p={p} /> : (
@@ -175,6 +179,35 @@ function Montar({ p, hecho, onContestar }: Omit<PropsPregunta, 'juego' | 'onSegu
         <div className="voc-columna" role="group" aria-label="Particle">{particulas.map((x) => pieza(x, x === buena.particula, x === particula, () => elegir(verbo, x)))}</div>
       </div>
     </>
+  );
+}
+
+/** Three forms: se ve el verbo y se escriben el pasado y el participio. Bien solo si están bien los dos. */
+function TresFormas({ p, hecho, onContestar }: Omit<PropsPregunta, 'juego' | 'onSeguir'>) {
+  const [pasado, setPasado] = useState('');
+  const [participio, setParticipio] = useState('');
+  const [nota, setNota] = useState<{ pasado: boolean; participio: boolean } | null>(null);
+  const listo = pasado.trim() !== '' && participio.trim() !== '';
+  const clase = (bien: boolean | undefined) => `campo${bien === undefined ? '' : bien ? ' voc-ok' : ' voc-ko'}`;
+  const comprobar = () => {
+    if (!listo || hecho !== null) return;
+    const n = aciertaFormas(p, pasado, participio);
+    setNota(n);
+    onContestar(n.pasado && n.participio);
+  };
+  const campo = (valor: string, cambiar: (v: string) => void, bien: boolean | undefined, etiqueta: string, foco: boolean) => (
+    <input className={clase(bien)} lang="en" autoFocus={foco} autoComplete="off" autoCorrect="off" autoCapitalize="none" spellCheck={false} value={valor} readOnly={hecho !== null} onChange={(e) => cambiar(e.target.value)} aria-label={etiqueta} placeholder={etiqueta} />
+  );
+  return (
+    <form className="voc-escribir" onSubmit={(e) => { e.preventDefault(); comprobar(); }}>
+      <p className="voc-grande" lang="en">{p.dice}</p>
+      <p className="voc-significado">{primera(p)}</p>
+      <div className="voc-formas">
+        {campo(pasado, setPasado, nota?.pasado, 'Past simple', true)}
+        {campo(participio, setParticipio, nota?.participio, 'Past participle', false)}
+      </div>
+      {hecho === null && <button type="submit" className="btn" disabled={!listo}>Check</button>}
+    </form>
   );
 }
 

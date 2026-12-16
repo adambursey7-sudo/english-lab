@@ -106,3 +106,7 @@
 .voc-casilla[aria-pressed='true'] { background: var(--ink); border-color: var(--ink); color: var(--paper); }
 .voc-botones-grupos { display: grid; grid-template-columns: 1fr 1fr 1.3fr; gap: 6px; }
 .voc-botones-grupos .btn { margin: 0; padding-inline: 4px; }
+
+/* Three forms */
+.voc-formas { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.voc-formas .campo { min-width: 0; }

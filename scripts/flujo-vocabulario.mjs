@@ -1,5 +1,5 @@
 // Recorre el vocabulario en un móvil de 390 px: inicio con la ronda y la clasificación, la ronda del día con fallos, los
-// catorce juegos y los permisos. Arranca él solo un servidor de entregas con datos de mentira y la app en desarrollo.
+// quince juegos y los permisos. Arranca él solo un servidor de entregas con datos de mentira y la app en desarrollo.
 // Uso: node scripts/flujo-vocabulario.mjs <carpeta-capturas>     (PLAYWRIGHT_CORE = carpeta de playwright-core)
 import { spawn } from 'node:child_process';
 import { mkdirSync, mkdtempSync, readFileSync } from 'node:fs';
@@ -71,14 +71,16 @@ async function contestar(p, bien) {
       [...x.children].find((b) => (b.textContent === z.particula) === bien).click();
       return { juego: 'phrasal' };
     }
+    if (/past participle/.test(enunciado)) { const q = todas.find((x) => x.formas && x.dice === txt('.voc-grande')); return { juego: 'formas', formas: bien ? q.formas.map((f) => m.variantes(f).at(-1)) : [m.variantes(q.formas[0])[0], 'zzz'] }; }
     if (/did you hear/.test(enunciado)) { document.querySelector('.voc-pregunta .voc-opcion').click(); return { juego: 'escuchar', azar: true }; }
     const frase = txt('.voc-frase');
     const prep = /preposition/.test(enunciado);
     const q = todas.find((x) => (prep ? x.tipo === 'prep' && m.fraseSinPreposicion(x) === frase : m.fraseConHueco(x) === frase));
-    const buenas = prep ? m.preposicionesDe(q) : [q.dice];
+    const buenas = prep ? m.preposicionesDe(q) : q.formas ? [m.tapada(q)] : [q.dice];
     [...document.querySelectorAll('.voc-opcion')].find((b) => buenas.includes(b.textContent) === bien).click();
     return { juego: prep ? 'preposicion' : /family/.test(enunciado) ? 'familias' : 'completar' };
   }, bien);
+  if (que.formas) { const [a, b] = await p.locator('.voc-formas input').all(); await a.fill(que.formas[0]); await b.fill(que.formas[1]); await p.locator('.voc-escribir .btn[type=submit]').click(); }
   if (que.escribir) { await p.locator('.voc-escribir input').fill(que.escribir[0]); await p.locator('.voc-escribir .btn[type=submit]').click(); }
   if (que.juego !== 'tarjetas') {
     const estado = await p.locator('.voc-respuesta').getAttribute('class');
@@ -146,7 +148,8 @@ await p.getByRole('button', { name: 'Back to home' }).click();
 await p.waitForFunction((n) => [...document.querySelectorAll('.voc-tabla li.yo')].some((x) => x.textContent.includes('Aroa') && x.textContent.endsWith(String(n))), buenas, { timeout: 10000 }).catch(() => {});
 f = await filas();
 prueba('Sus puntos suben a la clasificación', f.some((x) => /Aroa \(you\)/.test(x) && x.trim().endsWith(String(buenas))), f.join(' | ').replace(/\n/g, ' '));
-prueba('El inicio cuenta las palabras vistas', /You’ve seen 10 of 395/.test(await p.locator('.voc-ronda').innerText()));
+const total = await p.evaluate(async () => (await import('/src/vocabulario/datos.ts')).VOCABULARIO.palabras.length);
+prueba('El inicio cuenta las palabras vistas', new RegExp(`You’ve seen 10 of ${total}`).test(await p.locator('.voc-ronda').innerText()), `${total}`);
 await foto(p, '4-inicio-despues');
 
 // ---- 2b. Cierra la app a media ronda ----
@@ -159,10 +162,10 @@ await p.getByRole('button', { name: /saltar/i }).first().click({ timeout: 8000 }
 await p.waitForFunction((n) => document.querySelector('.voc-tabla li.yo b')?.textContent === String(n), buenas + media, { timeout: 10000 }).catch(() => {});
 prueba('Cerrar la app a media ronda no pierde los puntos', (await p.locator('.voc-tabla li.yo b').innerText()) === String(buenas + media), `${buenas} + ${media}`);
 
-// ---- 3. La sala: los catorce juegos ----
+// ---- 3. La sala: los quince juegos ----
 await p.getByRole('button', { name: 'See the games' }).click();
 await foto(p, '5-sala', true);
-prueba('La sala tiene los catorce juegos', (await p.locator('.lista .tarjeta').count()) === 14);
+prueba('La sala tiene los quince juegos', (await p.locator('.lista .tarjeta').count()) === 15);
 const esperado = await p.evaluate(async () => { const { VOCABULARIO } = await import('/src/vocabulario/datos.ts'); const m = await import('/src/vocabulario/motor.ts'); return VOCABULARIO.listas.map((l) => [l.corto, m.JUEGOS.map((g) => (g.id === 'grupos' ? m.montarGrupos(l.palabras) === null : l.palabras.filter((x) => m.sirve(g.id, x)).length < 4))]); });
 for (const [corto, apagados] of esperado) {
   await p.getByRole('button', { name: corto, exact: true }).click();

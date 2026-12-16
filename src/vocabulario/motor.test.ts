@@ -3,7 +3,7 @@ import { beforeEach, describe, expect, it, vi } from 'vitest';
 import { PERFILES } from '../motor/perfiles';
 import { leerListas, nombreAudio, VOCABULARIO as V, type Ficha } from './datos';
 import {
-  aciertaEscrita, apuntar, barajar, cartaVerdad, cercania, colorear, enTablero, LETRAS_ADIVINA, montarGrupos, CAMPAMENTOS, CIMA, distractores, empezarEscalada, fraseConHueco, fraseEntera, fraseSinPreposicion, HUECO, JUEGOS, leerTarjetas, normaliza, opcionesFamilia, opcionesPhrasal, opcionesPreposicion,
+  aciertaEscrita, aciertaFormas, opcionesFormas, tapada, variantes, apuntar, barajar, cartaVerdad, cercania, colorear, enTablero, LETRAS_ADIVINA, montarGrupos, CAMPAMENTOS, CIMA, distractores, empezarEscalada, fraseConHueco, fraseEntera, fraseSinPreposicion, HUECO, JUEGOS, leerTarjetas, normaliza, opcionesFamilia, opcionesPhrasal, opcionesPreposicion,
   palabrasDeRonda, pasoEscalada, piezasPhrasal, preposicionesDe, primera, progreso, responder, rondaDelDia, seConfunden, sirve, sumarDias, veVocabulario, type Tarjetas,
 } from './motor';
 
@@ -262,11 +262,11 @@ describe('ronda del día', () => {
       expect(pasos.slice(-2).every((x) => x.juego === 'dictado')).toBe(true);
     }
   });
-  it('con rondas diarias acaban saliendo las 395', () => {
+  it('con rondas diarias acaban saliendo todas', () => {
     let t: Tarjetas = {};
     let hoy = '2026-12-14';
     let dias = 0;
-    while (Object.keys(t).length < V.palabras.length && dias < 100) {
+    while (Object.keys(t).length < V.palabras.length && dias < 200) {
       for (const { p } of rondaDelDia(V.palabras, t, hoy)) t = { ...t, [p.id]: responder(t[p.id], true, hoy) };
       hoy = sumarDias(hoy, 1);
       dias++;
@@ -345,8 +345,11 @@ describe('Guess the word', () => {
 
 describe('Four groups', () => {
   // En la lista de phrasal verbs no hay tablero: solo tiene phrasal verbs, que no se agrupan por partícula (ver motor).
-  const listas = [['todas', V.palabras], ...V.listas.filter((l) => l.id !== 'phrasal-verbs').map((l) => [l.id, l.palabras] as const)] as const;
-  it('en la lista de phrasal verbs no se puede jugar', () => expect(montarGrupos(V.listas.find((l) => l.id === 'phrasal-verbs')!.palabras, semilla(2))).toBeNull());
+  // En la de verbos irregulares tampoco: todo son verbos de una palabra.
+  const listas = [['todas', V.palabras], ...V.listas.filter((l) => l.id !== 'phrasal-verbs' && l.id !== 'verbos-irregulares').map((l) => [l.id, l.palabras] as const)] as const;
+  it('en las listas de phrasal verbs y de verbos irregulares no se puede jugar', () => {
+    for (const id of ['phrasal-verbs', 'verbos-irregulares']) expect(montarGrupos(V.listas.find((l) => l.id === id)!.palabras, semilla(2)), id).toBeNull();
+  });
   const ultima = (d: string) => d.toLowerCase().split(' ').at(-1)!;
   const resto = (d: string) => d.toLowerCase().split(' ').slice(0, -1).join(' ');
   it('en todas las listas sale un tablero de 16 casillas distintas, y cada una solo cabe en su grupo', () => {
@@ -386,5 +389,61 @@ describe('Four groups', () => {
     const g = montarGrupos(V.palabras, semilla(3))!.grupos;
     expect(cercania(g, [...g[0].palabras.slice(0, 3), g[1].palabras[0]])).toBe(3);
     expect(cercania(g, g[2].palabras)).toBe(4);
+  });
+});
+
+describe('verbos irregulares', () => {
+  const irregulares = V.listas.find((l) => l.id === 'verbos-irregulares')!;
+
+  it('la lista entra entera, cada verbo con pasado y participio', () => {
+    expect(irregulares.palabras.length).toBeGreaterThanOrEqual(140);
+    expect(irregulares.palabras.every((p) => p.formas?.length === 2 && p.formas.every((x) => x.trim() !== ''))).toBe(true);
+    expect(f('go').formas).toEqual(['went', 'gone']);
+  });
+
+  it('forgive y quit siguen siendo las de las unidades, ahora con sus formas', () => {
+    expect(f('forgive').listas).toEqual(expect.arrayContaining(['unidad-4', 'verbos-irregulares']));
+    expect(f('forgive').formas).toEqual(['forgave', 'forgiven']);
+    expect(f('quit').formas).toEqual(['quit', 'quit']);
+    // tear sigue siendo «lágrima»: el verbo no se mete (se pronuncia distinto y comparte audio).
+    expect(f('tear').formas).toBeUndefined();
+  });
+
+  it('cada frase tapa una de sus tres formas', () => {
+    const mal = irregulares.palabras.filter((p) => ![p.dice, ...p.formas!.flatMap(variantes)].includes(tapada(p)));
+    expect(mal.map((p) => p.id)).toEqual([]);
+  });
+
+  it('formas mal escritas: error', () => {
+    const v = leerListas(['# id: x\nfoo | v | algo | a thing | A [foo] here. | formas:fooed']);
+    expect(v.errores.join()).toMatch(/formas mal escritas/);
+  });
+
+  it('acepta cualquiera de las variantes y dice cuál falla', () => {
+    expect(aciertaFormas(f('burn'), 'burned', ' Burnt ')).toEqual({ pasado: true, participio: true });
+    expect(aciertaFormas(f('go'), 'went', 'went')).toEqual({ pasado: true, participio: false });
+    expect(aciertaFormas(f('be'), 'were', 'been')).toEqual({ pasado: true, participio: true });
+  });
+
+  it('«Complete the sentence»: una sola buena, sin repetidas', () => {
+    for (const p of irregulares.palabras) {
+      const o = opcionesFormas(p);
+      expect(new Set(o).size, p.id).toBe(o.length);
+      expect(o.filter((x) => x === tapada(p)), p.id).toHaveLength(1);
+      expect(o.length, p.id).toBeGreaterThanOrEqual(2);
+    }
+    expect(opcionesFormas(f('go'))).toEqual(expect.arrayContaining(['went', 'goed']));
+  });
+
+  it('Three forms solo con verbos irregulares, y sale en la ronda del día', () => {
+    expect(sirve('formas', f('go'))).toBe(true);
+    expect(sirve('formas', f('attach'))).toBe(false);
+    const pasos = rondaDelDia(irregulares.palabras, {});
+    expect(pasos.some((x) => x.juego === 'formas')).toBe(true);
+  });
+
+  it('todos los verbos nuevos tienen audio', () => {
+    const faltan = irregulares.palabras.filter((p) => !existsSync(`public/vocab/${nombreAudio(p)}.mp3`));
+    expect(faltan.map((p) => p.id)).toEqual([]);
   });
 });

@@ -4,7 +4,7 @@
 import type { Perfil } from '../motor/perfiles';
 import { sinParentesis, VOCABULARIO, type Ficha, type TipoPalabra } from './datos';
 
-export type TipoJuego = 'tarjetas' | 'emparejar' | 'dictado' | 'escuchar' | 'completar' | 'parejas' | 'contrarreloj' | 'escalada' | 'verdad' | 'adivina' | 'grupos' | 'preposicion' | 'phrasal' | 'familias';
+export type TipoJuego = 'tarjetas' | 'emparejar' | 'dictado' | 'escuchar' | 'completar' | 'parejas' | 'contrarreloj' | 'escalada' | 'verdad' | 'adivina' | 'grupos' | 'preposicion' | 'phrasal' | 'familias' | 'formas';
 
 export interface InfoJuego { id: TipoJuego; titulo: string; descripcion: string; icono: string; porRonda: number }
 
@@ -23,6 +23,7 @@ export const JUEGOS: InfoJuego[] = [
   { id: 'preposicion', titulo: 'Which preposition?', descripcion: 'depend ___ → on', icono: '📍', porRonda: 10 },
   { id: 'phrasal', titulo: 'Build the phrasal verb', descripcion: 'call + off = cancel', icono: '🧱', porRonda: 8 },
   { id: 'familias', titulo: 'Word families', descripcion: 'forgive, forgiveness, unforgiving: pick the one that fits.', icono: '🌳', porRonda: 8 },
+  { id: 'formas', titulo: 'Three forms', descripcion: 'go → went → gone: write the past and the past participle.', icono: '🔁', porRonda: 10 },
 ];
 
 /** Todos los que tienen cuenta, en cualquier examen. El invitado no: no se le guarda el progreso. */
@@ -57,6 +58,35 @@ const CORCHETES = /\[([^\]]+)\]/g;
 export const HUECO = '_____';
 export const fraseEntera = (p: Ficha) => p.frase.replace(CORCHETES, '$1');
 export const fraseConHueco = (p: Ficha) => p.frase.replace(CORCHETES, HUECO);
+
+// ---- Verbos irregulares ----
+
+/** «burnt/burned» → ['burnt', 'burned']. */
+export const variantes = (forma: string) => forma.split('/').map((s) => s.trim()).filter(Boolean);
+/** Lo que se ve de las formas: «went», «burnt / burned». */
+export const verForma = (forma: string) => variantes(forma).join(' / ');
+
+/** ¿Están bien el pasado y el participio? Vale cualquiera de las variantes de cada uno. */
+export function aciertaFormas(p: Ficha, pasado: string, participio: string): { pasado: boolean; participio: boolean } {
+  const bien = (forma: string, dada: string) => dada.trim() !== '' && variantes(forma).some((v) => normaliza(v) === normaliza(dada));
+  return { pasado: bien(p.formas?.[0] ?? '', pasado), participio: bien(p.formas?.[1] ?? '', participio) };
+}
+
+/** Lo que tapa la frase de un verbo irregular: «went» en «We [went] to the beach». */
+export const tapada = (p: Ficha) => [...p.frase.matchAll(CORCHETES)].map((m) => m[1]).join(' ');
+
+/** «Complete the sentence» con un verbo irregular: sus formas y una inventada con -ed (goed), sin repetir. */
+export function opcionesFormas(p: Ficha, azar: Azar = Math.random): string[] {
+  const buena = tapada(p);
+  const [pasado, participio] = p.formas!;
+  const base = p.dice;
+  const regular = base.endsWith('e') && base.length > 2 ? `${base}d` : `${base}ed`;
+  const todas = [buena, base, ...variantes(pasado), ...variantes(participio), regular];
+  // Sin dos iguales y sin otra que también valdría en ese hueco (las dos variantes de un participio).
+  const valen = new Set([buena, ...[pasado, participio].filter((f) => variantes(f).includes(buena)).flatMap(variantes)]);
+  const malas = [...new Set(todas.filter((o) => !valen.has(o)))];
+  return barajar([buena, ...barajar(malas, azar).slice(0, 3)], azar);
+}
 
 /** La frase con solo la preposición tapada (la última palabra del último corchete). */
 export function fraseSinPreposicion(p: Ficha): string {
@@ -174,6 +204,7 @@ export function sirve(juego: TipoJuego, p: Ficha): boolean {
   if (juego === 'preposicion') return p.tipo === 'prep';
   if (juego === 'phrasal') return p.tipo === 'pv';
   if (juego === 'familias') return opcionesFamilia(p).length >= 2;
+  if (juego === 'formas') return p.formas !== undefined;
   if (juego === 'adivina') return LETRAS_ADIVINA.test(p.dice);
   return true;
 }
@@ -282,6 +313,7 @@ export function rondaDelDia(palabras: Ficha[], t: Tarjetas, hoy = dia(), azar: A
     if (sirve('preposicion', p)) return { p, juego: 'preposicion' };
     if (sirve('phrasal', p) && i % 3 !== 2) return { p, juego: 'phrasal' };
     if (sirve('familias', p) && i % 2 === 0) return { p, juego: 'familias' };
+    if (sirve('formas', p) && i % 3 !== 2) return { p, juego: 'formas' };
     if ((t[p.id]?.caja ?? 0) >= 2) return { p, juego: 'dictado' };
     return { p, juego: i % 2 === 0 ? 'completar' : 'escuchar' };
   });

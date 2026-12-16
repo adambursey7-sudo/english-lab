@@ -23,6 +23,8 @@ export interface Ficha {
   noOfrecer: string[];
   /** Frase de la que se recorta el audio (solo para grabarlo). */
   tts?: string;
+  /** Verbos irregulares: [pasado, participio]; con «/» si valen dos («burnt/burned»). */
+  formas?: [string, string];
   /** Listas en las que sale. */
   listas: string[];
 }
@@ -63,16 +65,24 @@ export function leerListas(textos: string[]): Vocabulario {
       const [id, tipo, es, def, frase, extras] = linea.split('|').map((s) => s.trim());
       if (ids.includes(id)) errores.push(`«${id}» está dos veces en ${cab.id}`);
       else ids.push(id);
-      // Solo el inglés: está entera en otra lista. Si la ficha ya se leyó, vale la primera.
-      if (tipo === undefined || fichas.has(id)) continue;
-      if (!es || !def || !frase || !TIPOS.includes(tipo)) { errores.push(`ficha incompleta: ${linea}`); continue; }
       const ex: Record<string, string> = {};
       for (const e of (extras ?? '').split(';')) {
         const k = e.indexOf(':');
         if (k > 0) ex[e.slice(0, k).trim()] = e.slice(k + 1).trim();
       }
       const lista = (v?: string) => (v ? v.split(',').map((s) => s.trim()) : []);
-      fichas.set(id, { id, tipo: tipo as TipoPalabra, es, def, frase, dice: ex.dice ?? sinParentesis(id), vale: lista(ex.vale), noOfrecer: lista(ex.x), tts: ex.tts, listas: [] });
+      const formas = lista(ex.formas);
+      if (ex.formas !== undefined && (formas.length !== 2 || formas.some((f) => !f))) { errores.push(`formas mal escritas: ${linea}`); continue; }
+      const dos = formas.length === 2 ? (formas as [string, string]) : undefined;
+      // Solo el inglés: está entera en otra lista. Si la ficha ya se leyó, vale la primera; solo se le añaden las formas
+      // del verbo (forgive y quit ya estaban en las unidades: así no cambia la palabra ni el progreso guardado).
+      if (tipo === undefined || fichas.has(id)) {
+        const ya = fichas.get(id);
+        if (ya && dos && !ya.formas) ya.formas = dos;
+        continue;
+      }
+      if (!es || !def || !frase || !TIPOS.includes(tipo)) { errores.push(`ficha incompleta: ${linea}`); continue; }
+      fichas.set(id, { id, tipo: tipo as TipoPalabra, es, def, frase, dice: ex.dice ?? sinParentesis(id), vale: lista(ex.vale), noOfrecer: lista(ex.x), tts: ex.tts, formas: dos, listas: [] });
     }
     crudas.push({ id: cab.id ?? '', titulo: cab.titulo ?? '', corto: cab.corto ?? cab.titulo ?? '', orden: Number(cab.orden ?? 99), ids });
   }
