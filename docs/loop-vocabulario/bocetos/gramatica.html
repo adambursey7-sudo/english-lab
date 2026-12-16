@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Juegos de gramática: cuatro propuestas</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600;700&family=Zilla+Slab:wght@600;700&display=swap">
+<style>
+:root{color-scheme:light;--bg:#fff;--ink:#26321f;--ink2:#59664f;--line:#d5dccb;--bosque:#34502b;--bosque2:#46683a;--claro:#fffaf0;--claro2:#d2dfbd;
+--hoja:#557f35;--hoja2:#e6eed9;--teja:#b4472b;--teja2:#f6e2d8;--papel:#fcfaf5;--sol:#f3d27c;--soltinta:#4a3300;--sobre:#fff}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 'Libre Franklin',system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:'Zilla Slab',Georgia,serif;line-height:1.1;margin:0;text-wrap:balance}
+h1{font-size:clamp(32px,5vw,46px)}h2{font-size:30px}h3{font-size:24px}p{margin:0}
+.w{max-width:1320px;margin:auto;padding-inline:16px}
+header{background:var(--bosque);color:var(--claro);padding:30px 0 150px}
+header p{max-width:72ch;color:var(--claro2);margin-top:10px}
+.todas{display:grid;gap:40px 24px;grid-template-columns:minmax(0,1fr);margin-top:-120px}
+@media(min-width:700px){.todas{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:1250px){.todas{grid-template-columns:repeat(4,minmax(0,1fr))}}
+article{display:grid;gap:12px;align-content:start}
+.num{font:700 14px 'Libre Franklin';letter-spacing:.06em;text-transform:uppercase;color:var(--hoja)}
+.movil{height:560px;width:100%;max-width:330px;margin-inline:auto;border:9px solid #10160d;border-radius:34px;background:var(--papel);overflow:hidden;display:flex;flex-direction:column;box-shadow:0 14px 30px #0003}
+.cab{background:var(--bosque2);color:var(--claro);padding:12px 14px;display:flex;justify-content:space-between;align-items:center;gap:8px;font-weight:600;min-height:52px}
+.cab span{font-size:13px;color:var(--claro2)}
+.pan{flex:1;padding:12px;display:flex;flex-direction:column;gap:9px;overflow:auto}
+button{font:inherit;color:inherit;cursor:pointer;touch-action:manipulation}
+.b{border:1.5px solid var(--line);background:var(--sobre);border-radius:10px;min-height:44px;padding:6px 8px;font-weight:600;font-size:14.5px;line-height:1.2}
+.b.si{background:var(--hoja2);border-color:var(--hoja);color:var(--hoja)}.b.no{background:var(--teja2);border-color:var(--teja);color:var(--teja)}
+.b.el{background:var(--sol);border-color:var(--sol);color:var(--soltinta)}.b.p{background:var(--bosque2);border-color:var(--bosque2);color:var(--claro)}
+.g1{display:grid;gap:7px}.g2{display:grid;grid-template-columns:1fr 1fr;gap:7px}
+.pq{font-size:13.5px;color:var(--ink2)}
+.frase{font-size:17px;line-height:1.45;background:var(--sobre);border:1.5px solid var(--line);border-radius:12px;padding:10px}
+.clave{display:inline-block;background:var(--bosque);color:var(--claro);font-weight:700;letter-spacing:.08em;border-radius:6px;padding:2px 10px;font-size:14px}
+.hueco{border-bottom:2px solid var(--ink2);padding:0 4px}
+input{font:16px 'Libre Franklin',sans-serif;width:100%;min-height:44px;border:1.5px solid var(--line);border-radius:10px;padding:6px 12px;background:var(--sobre)}
+input.si{border-color:var(--hoja);background:var(--hoja2)}input.no{border-color:var(--teja);background:var(--teja2)}
+.res{border-radius:12px;padding:9px 11px;font-size:14px;display:none}.res.si{display:block;background:var(--hoja2)}.res.no{display:block;background:var(--teja2)}
+.res b{display:block}
+.pal{display:flex;flex-wrap:wrap;gap:5px;font-size:16px}.pal button{border:1.5px dashed transparent;background:none;border-radius:6px;padding:3px 4px}
+.pal button:hover{border-color:var(--line)}.pal button.no{background:var(--teja2);border-color:var(--teja);color:var(--teja)}.pal button.si{background:var(--hoja2);border-color:var(--hoja)}
+.regla{background:var(--hoja2);border-radius:12px;padding:10px;font-size:13.5px}.regla b{color:var(--hoja)}
+.mitad{font-size:13.5px;text-align:left;min-height:52px}
+.abajo{margin-top:auto}
+dl{margin:0;display:grid;gap:8px;font-size:15.5px}dt{font-weight:700}dt.a{color:var(--hoja)}dt.c{color:var(--teja)}dd{margin:0}
+.como{color:var(--ink2);font-size:15px}
+section.bloque{margin-top:56px}
+.temas{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));margin-top:16px}
+.tema{border:1.5px solid var(--line);border-radius:12px;padding:12px;display:grid;gap:4px}
+.tema b{font-size:16px}.tema small{color:var(--ink2);font-size:14px}
+.et{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;border-radius:20px;padding:2px 8px;justify-self:start}
+.et.pau{background:var(--hoja2);color:var(--hoja)}.et.c1{background:var(--teja2);color:var(--teja)}.et.nuevo{background:var(--sol);color:var(--soltinta)}
+.rec{background:var(--sol);color:var(--soltinta);margin-top:56px;padding:36px 0}
+.rec .w{display:grid;gap:14px;max-width:900px}.rec li+li{margin-top:6px}
+footer{background:var(--bosque);color:var(--claro);padding:30px 0}footer li+li{margin-top:6px}
+</style>
+</head>
+<body>
+<header><div class="w">
+  <h1>Juegos de gramática: cuatro formas</h1>
+  <p>Una sala nueva, «Grammar», al lado de la de vocabulario. Se elige un tema (condicionales, causativas, pasiva…), se lee una explicación corta y se juega. Los mismos puntos y la misma clasificación. Aquí van cuatro formas de juego, que se pueden tocar, con condicionales y causativas de ejemplo. Abajo está la lista de temas. Dime cuáles quieres y no programo nada hasta que elijas.</p>
+</div></header>
+
+<main class="w">
+<div class="todas">
+
+<!-- 1. Rewrite it -->
+<article>
+  <div class="num">Forma 1 · Rewrite it</div>
+  <div class="movil"><div class="cab">Conditionals <span>1 of 8</span></div><div class="pan" id="r">
+    <p class="pq">Complete the second sentence so it means the same. Use the word given.</p>
+    <p class="frase">I didn't study, so I failed the exam.</p>
+    <span class="clave">HAD</span>
+    <p class="frase">If I <span class="hueco">&nbsp;?&nbsp;</span>, I wouldn't have failed the exam.</p>
+    <input id="r-in" placeholder="Type 2–5 words" autocomplete="off">
+    <button class="b p" id="r-ok">Check</button>
+    <div class="res" id="r-res"></div>
+  </div></div>
+  <h3>Reescribe la frase</h3>
+  <p class="como">Es la pregunta de transformación de los exámenes: una frase, una palabra clave y un hueco. Se escribe lo que falta. Acepta todas las respuestas buenas (<i>had studied</i>, <i>had studied for it</i>…).</p>
+  <dl><dt class="a">Ventajas</dt><dd>Es exactamente lo que cae en la PAU, el B2 y el C1. Obliga a producir, no a adivinar. Ya tenemos el corrector de estas preguntas en los exámenes.</dd>
+  <dt class="c">Inconvenientes</dt><dd>Es lento y difícil para empezar. Hay que pensar bien todas las respuestas que valen en cada frase.</dd></dl>
+</article>
+
+<!-- 2. Pick the form -->
+<article>
+  <div class="num">Forma 2 · Pick the form</div>
+  <div class="movil"><div class="cab">Causatives <span>3 of 10</span></div><div class="pan" id="e">
+    <p class="pq">Choose the right form.</p>
+    <p class="frase">My car broke down, so I <span class="hueco">&nbsp;?&nbsp;</span> at the garage yesterday.</p>
+    <div class="g1" id="e-op"></div>
+    <div class="res" id="e-res"></div>
+  </div></div>
+  <h3>Elige la forma</h3>
+  <p class="como">Una frase con hueco y cuatro formas parecidas. Al contestar sale la regla en una línea. Es rápido y puede entrar en la ronda del día, mezclado con el vocabulario.</p>
+  <dl><dt class="a">Ventajas</dt><dd>Rápido, en el móvil va muy bien y sirve para todos los temas. Se pueden escribir muchas preguntas en poco tiempo.</dd>
+  <dt class="c">Inconvenientes</dt><dd>Se puede acertar al azar (una de cuatro). Practica reconocer la forma, no escribirla.</dd></dl>
+</article>
+
+<!-- 3. Spot the mistake -->
+<article>
+  <div class="num">Forma 3 · Spot the mistake</div>
+  <div class="movil"><div class="cab">Conditionals <span>2 of 8</span></div><div class="pan" id="m">
+    <p class="pq">One part of this sentence is wrong. Tap it.</p>
+    <div class="frase pal" id="m-pal"></div>
+    <div class="res" id="m-res"></div>
+    <div class="g2 abajo" id="m-arr" hidden></div>
+  </div></div>
+  <h3>Encuentra el error</h3>
+  <p class="como">Una frase con un fallo típico de alumno (<i>If I would have known…</i>). Primero se toca la parte mal y después se elige cómo arreglarla. Son los errores que la profesora tacha en las redacciones.</p>
+  <dl><dt class="a">Ventajas</dt><dd>Entrena justo lo que se corrige en el writing. Tiene dos pasos (encontrar y arreglar), así que no basta con adivinar.</dd>
+  <dt class="c">Inconvenientes</dt><dd>Cada frase lleva más trabajo de preparar: el error tiene que ser creíble y solo puede haber uno.</dd></dl>
+</article>
+
+<!-- 4. Match the halves -->
+<article>
+  <div class="num">Forma 4 · Match the halves</div>
+  <div class="movil"><div class="cab">Conditionals <span id="h-t">0 of 4</span></div><div class="pan" id="h">
+    <p class="pq">Join each beginning with its ending.</p>
+    <div class="g2"><div class="g1" id="h-a"></div><div class="g1" id="h-b"></div></div>
+    <div class="res" id="h-res"></div>
+  </div></div>
+  <h3>Une las mitades</h3>
+  <p class="como">Cuatro comienzos y cuatro finales mezclados. Se tocan de dos en dos, como «Match up» del vocabulario. Con los condicionales obliga a fijarse en el tiempo verbal de cada mitad.</p>
+  <dl><dt class="a">Ventajas</dt><dd>Divertido y muy visual. Va de maravilla para condicionales, <i>wish</i> y relativos. Se parece a un juego que ya conocen.</dd>
+  <dt class="c">Inconvenientes</dt><dd>Al final, la última pareja sale sola. Sirve para pocos temas (la pasiva o el estilo indirecto no se parten bien en dos).</dd></dl>
+</article>
+
+</div>
+
+<section class="bloque">
+  <h2>Los temas</h2>
+  <p class="como" style="margin-top:8px">Cada tema tendría una explicación de una pantalla (regla y dos ejemplos) y unas 15 o 20 preguntas propias. Los que llevan «PAU» son los que más caen en 2.º de Bachillerato; los de «C1» son más para B2 y C1. Los marcados como «nuevo» son los que he añadido yo además de los que dijiste.</p>
+  <div class="temas">
+    <div class="tema"><span class="et pau">PAU · B2 · C1</span><b>Conditionals</b><small>0, 1, 2, 3 y mixtos; unless, provided that, as long as</small></div>
+    <div class="tema"><span class="et pau">PAU · B2 · C1</span><b>Causatives</b><small>have / get something done; have someone do</small></div>
+    <div class="tema"><span class="et pau">PAU · B2 · C1</span><b>The passive</b><small>todos los tiempos; it is said that… / he is said to…</small></div>
+    <div class="tema"><span class="et pau">PAU · B2 · C1</span><b>Reported speech</b><small>cambios de tiempo; preguntas; verbos como suggest, warn, deny</small></div>
+    <div class="tema"><span class="et pau">PAU · B2 · C1</span><b>Wishes and regrets</b><small>wish / if only + pasado y pluscuamperfecto; I'd rather; it's time</small></div>
+    <div class="tema"><span class="et pau">PAU · B2 · C1</span><b>Relative clauses</b><small>who, which, whose, where; defining y non-defining; las comas</small></div>
+    <div class="tema"><span class="et pau">PAU · B2 · C1</span><b>Modals of deduction</b><small>must / might / can't (have); should have, needn't have</small></div>
+    <div class="tema"><span class="et nuevo">Nuevo</span><b>Gerund or infinitive</b><small>stop doing / stop to do, remember, regret, try…</small></div>
+    <div class="tema"><span class="et nuevo">Nuevo</span><b>Used to</b><small>used to / be used to / get used to</small></div>
+    <div class="tema"><span class="et nuevo">Nuevo</span><b>Connectors</b><small>although, despite, in spite of, however, whereas (también para el writing)</small></div>
+    <div class="tema"><span class="et c1">C1</span><b>Inversion</b><small>Never have I…, Not only… but, Hardly had… when</small></div>
+    <div class="tema"><span class="et c1">C1</span><b>Cleft sentences</b><small>What I need is…, It was Ana who…</small></div>
+  </div>
+</section>
+</main>
+
+<section class="rec"><div class="w">
+  <h2>Lo que recomiendo</h2>
+  <ul>
+    <li><b>Empezar por la forma 2 (Pick the form) y la forma 1 (Rewrite it), juntas.</b> La 2 para coger la regla rápido y que entre en la ronda del día; la 1 porque es la pregunta del examen.</li>
+    <li><b>Primeros temas: condicionales, causativas, pasiva y estilo indirecto.</b> Son los cuatro que más caen en las transformaciones de la PAU y del B2. Luego, el resto de la lista.</li>
+    <li><b>La forma 3 (Spot the mistake) en una segunda vuelta</b>, con los errores típicos de las redacciones.</li>
+    <li>La forma 4 queda como juego extra solo para condicionales y <i>wish</i>, si te gusta.</li>
+  </ul>
+</div></section>
+
+<footer><div class="w">
+  <p><b>Qué tienes que decirme</b></p>
+  <ul>
+    <li>Qué formas de juego quieres (puedes elegir varias).</li>
+    <li>Qué temas, y si quitas o añades alguno.</li>
+    <li>Si la gramática suma puntos en la clasificación como el vocabulario (con el mismo tope de 60 al día o uno propio).</li>
+  </ul>
+</div></footer>
+
+<script>
+// 1. Rewrite it
+const rIn = document.getElementById('r-in'), rRes = document.getElementById('r-res');
+document.getElementById('r-ok').onclick = () => {
+  const v = rIn.value.toLowerCase().replace(/\s+/g, ' ').trim();
+  const bien = ['had studied', 'had studied for it', 'had studied for the exam', 'had studied harder', 'had studied more'].includes(v);
+  rIn.className = bien ? 'si' : 'no';
+  rRes.className = 'res ' + (bien ? 'si' : 'no');
+  rRes.innerHTML = (bien ? '<b>Correct!</b>' : '<b>Not quite. Answer: had studied</b>') + 'Third conditional: if + past perfect, would have + participle. It talks about a past that did not happen.';
+};
+rIn.onkeydown = (e) => { if (e.key === 'Enter') document.getElementById('r-ok').click(); };
+
+// 2. Pick the form
+const eOp = document.getElementById('e-op'), eRes = document.getElementById('e-res');
+const opE = ['had it repaired', 'have it repaired', 'had repaired it', 'had it repair'];
+opE.sort(() => Math.random() - .5).forEach((t) => {
+  const b = document.createElement('button'); b.className = 'b'; b.textContent = t;
+  b.onclick = () => {
+    if (eRes.className.includes('si') || eRes.className.includes('no')) return;
+    const bien = t === 'had it repaired';
+    [...eOp.children].forEach((x) => { if (x.textContent === 'had it repaired') x.classList.add('si'); });
+    if (!bien) b.classList.add('no');
+    eRes.className = 'res ' + (bien ? 'si' : 'no');
+    eRes.innerHTML = (bien ? '<b>Correct!</b>' : '<b>It was “had it repaired”</b>') + 'Causative: have + object + past participle. Someone else did it for me.';
+  };
+  eOp.appendChild(b);
+});
+
+// 3. Spot the mistake
+const mPal = document.getElementById('m-pal'), mRes = document.getElementById('m-res'), mArr = document.getElementById('m-arr');
+const trozos = ['If', 'I', 'would have known', 'about the party,', 'I', 'would have come.'];
+trozos.forEach((t, i) => {
+  const b = document.createElement('button'); b.textContent = t;
+  b.onclick = () => {
+    if (!mArr.hidden) return;
+    if (i === 2) {
+      b.className = 'no';
+      mRes.className = 'res si'; mRes.innerHTML = '<b>Yes, that part is wrong.</b>How do you fix it?';
+      mArr.hidden = false;
+    } else {
+      b.className = 'no'; setTimeout(() => (b.className = ''), 500);
+      mRes.className = 'res no'; mRes.innerHTML = '<b>That part is fine.</b>Look again: what goes after “if”?';
+    }
+  };
+  mPal.appendChild(b);
+});
+['had known', 'knew', 'would know', 'have known'].forEach((t) => {
+  const b = document.createElement('button'); b.className = 'b'; b.textContent = t;
+  b.onclick = () => {
+    const bien = t === 'had known';
+    b.classList.add(bien ? 'si' : 'no');
+    mRes.className = 'res ' + (bien ? 'si' : 'no');
+    mRes.innerHTML = bien ? '<b>Correct! If I had known about the party, I would have come.</b>Never use “would” right after “if”.' : '<b>Not that one. Try again.</b>Third conditional: if + past perfect.';
+  };
+  mArr.appendChild(b);
+});
+
+// 4. Match the halves
+const pares = [
+  ['If you heat ice,', 'it melts.'],
+  ['If it rains tomorrow,', 'we will stay in.'],
+  ['If I had more time,', 'I would learn Japanese.'],
+  ['If she had left earlier,', 'she would have caught the bus.'],
+];
+const hA = document.getElementById('h-a'), hB = document.getElementById('h-b'), hRes = document.getElementById('h-res'), hT = document.getElementById('h-t');
+let marcada = null, hechas = 0;
+const tocar = (b, lado, k) => {
+  if (b.classList.contains('si')) return;
+  if (!marcada || marcada.lado === lado) { if (marcada) marcada.b.classList.remove('el'); marcada = { b, lado, k }; b.classList.add('el'); return; }
+  const otra = marcada; marcada = null; otra.b.classList.remove('el');
+  if (otra.k === k) {
+    b.classList.add('si'); otra.b.classList.add('si'); hechas++; hT.textContent = hechas + ' of 4';
+    if (hechas === 4) { hRes.className = 'res si'; hRes.innerHTML = '<b>All matched!</b>Zero, first, second and third conditional.'; }
+  } else {
+    b.classList.add('no'); otra.b.classList.add('no');
+    setTimeout(() => { b.classList.remove('no'); otra.b.classList.remove('no'); }, 450);
+  }
+};
+pares.forEach(([a], k) => { const b = document.createElement('button'); b.className = 'b mitad'; b.textContent = a; b.onclick = () => tocar(b, 'a', k); hA.appendChild(b); });
+pares.map((p, k) => [p[1], k]).sort(() => Math.random() - .5).forEach(([t, k]) => { const b = document.createElement('button'); b.className = 'b mitad'; b.textContent = t; b.onclick = () => tocar(b, 'b', k); hB.appendChild(b); });
+</script>
+</body>
+</html>

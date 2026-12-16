@@ -25,6 +25,16 @@ ENTRADA CON PIN (14/12, tarde; decision de Adam)
   GET /api/entrar, scripts/pin.mjs). PIN nuevos para todos. Pruebas en probar-servidor.mjs, perfiles.test.ts y flujo-vocabulario.mjs.
 - Sin el PC de Adam encendido no se entra por primera vez en un movil; quien ya estaba dentro sigue.
 
+VOCABULARIO PARA TODOS, VERBOS IRREGULARES Y BOCETOS DE GRAMATICA (16/12, commits locales, SIN PUBLICAR)
+- La ronda y la sala salen ya en B1, B2 y C1, no solo en la PAU (Inicio.tsx). Los puntos siguen sumando solo en la PAU:
+  falta que Adam diga si suman tambien en la clasificacion de su examen (servidor.mjs, puntosDe... examen === 'pau').
+- Lista nueva listas/verbos-irregulares.txt: 148 verbos propios con «formas: pasado, participio». forgive y quit ya
+  estaban en las unidades: conservan su ficha y ganan las formas. tear se queda solo como «lagrima» (audio distinto).
+- Juego 15 «Three forms» (se escriben pasado y participio; entra en la ronda del dia). Complete the sentence con un
+  verbo irregular ofrece sus formas y una inventada (goed). Four groups sale apagado en la lista de verbos.
+- 146 audios nuevos. 677 pruebas y flujo-vocabulario.mjs en verde.
+- Bocetos de gramatica: bocetos/gramatica.html (4 formas: Rewrite it, Pick the form, Spot the mistake, Match the
+  halves; 12 temas). No programar nada hasta que Adam elija formas, temas y si la gramatica puntua.
 FALTA
 - /security-review automatico, abriendo la sesion en esta carpeta (opcional: la revision a mano ya esta hecha).
 - Escuchar row, tear, object to, present with, increase in, use of.
