@@ -16,8 +16,13 @@ ELEGIDO POR ADAM (16/12)
   «vuelta a Canarias» (8 islas, mismos puntos sumados en el mes) e HISTÓRICOS. Boceto en el tablero «Teide semanal...».
   La vuelta y los históricos tocan la clasificación (otra sesión): solo AÑADIR tablas con los mismos puntos, coordinar antes.
 - Muestra de 10 fichas: dada por buena con «lo recomendado». angry/breakfast se quedan en B2 salvo que diga lo contrario.
-ESPERANDO A ADAM
-- Visto bueno al boceto del Teide, la vuelta a Canarias y los históricos (y si el Teide sustituye a la racha).
+TEIDE APROBADO POR ADAM (16/12, 11:47): «el teide genial, lo haremos mejor cada vez».
+- SUSTITUYE a la racha en el inicio (la barra de hoy X de 10 se queda).
+- Solo vocabulario, pero TODO el vocabulario: cualquier lista (verbos irregulares, phrasal verbs, todo), sea cual sea el examen.
+- Figuras de escaladores, lugares reales del camino y metros reales hasta la cima (3.715 m). Idea de paradas con altitud
+  aproximada: costa 0 m, La Orotava ~390, Aguamansa ~1.050, El Portillo ~2.050, Montaña Blanca ~2.750, Refugio de
+  Altavista ~3.270, La Rambleta ~3.555, Pico 3.715 (comprobar cifras antes de programar). +25 m por acierto.
+- Vuelta a Canarias e históricos: el boceto le vale («1»); coordinar con la sesión de la clasificación antes de programar.
 HECHO
 - Tanda 1 de B2 (commit 9950057): rangos 1801-1981, 171 fichas (9 solo con el inglés: freeze, deserve, slide, breathe,
   split, swing, bet, spell, lean). Fuera: breast, self, presidential. «forth» va como «back and forth».
@@ -45,7 +50,10 @@ HECHO
   sin comparar todas). motor.test.ts ya tarda ~15 s: vigilar con toda la NGSL.
 - B1 tanda 2: rangos 1164-1324, ~150 fichas (solo ingles: shift, spread, transport, failure, hide, brief, burn,
   delay (n), commit). Fuera: plus. defence, neighbour. tts en refuse.
+- B1 tanda 3: rangos 1325-1486, ~150 fichas (solo ingles: spring, blow, swim, bind, decrease, hurt, tear, shake).
+  Fuera: tire, revenue, onto, gun, bomb, troop, corporate, wine. «Dear» como expresion. theatre.
+  Prueba de distractores: 60 s de tope (recorre todo el vocabulario dos veces).
 SIGUIENTE
-- B1 tanda 3: desde el rango 1325.
+- B1 tanda 4: desde el rango 1487.
 - Después B1, A2, A1; un commit por tanda, audios y npm test.
 - Programar 1a, 1b, 1c (ya elegidos) cuando acabe B2, o antes si Adam lo pide. Teide/Canarias/históricos: esperar su sí al boceto.

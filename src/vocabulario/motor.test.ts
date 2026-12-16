@@ -82,7 +82,8 @@ describe('nunca dos opciones correctas', () => {
     }
     expect(seConfunden(f('call off'), f('call on'))).toBe(false);
   });
-  it('distractores: tres, distintos y sin confusión, para las 395', () => {
+  // Recorre todo el vocabulario dos veces: con la NGSL tarda más de cinco segundos.
+  it('distractores: tres, distintos y sin confusión, para todas', { timeout: 60_000 }, () => {
     const azar = semilla(7);
     for (const p of V.palabras) for (const oido of [false, true]) {
       const d = distractores(p, V.palabras, azar, oido);
