@@ -240,7 +240,8 @@ export function responder(t: Tarjeta | undefined, bien: boolean, hoy: string): T
   // Acertarla otra vez antes de que toque no la da por aprendida: si no, cinco rondas el mismo día bastarían.
   if (t.caja >= APRENDIDA || t.proxima > hoy) return { ...t, ultima: hoy, aciertos };
   const caja = t.caja + 1;
-  const aprendida = caja >= APRENDIDA ? (t.aprendida ?? hoy) : t.aprendida;
+  // Si la falló y la vuelve a aprender, cuenta en la semana de ahora.
+  const aprendida = caja >= APRENDIDA ? hoy : t.aprendida;
   return { ...t, caja, proxima: sumarDias(hoy, INTERVALOS[Math.min(caja, APRENDIDA - 1)]), ultima: hoy, fallos: t.fallos, aciertos, aprendida };
 }
 

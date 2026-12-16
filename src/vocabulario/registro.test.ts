@@ -28,6 +28,15 @@ describe('lo que se apunta de más (sin tocar lo de antes)', () => {
     const fallada = responder(t, false, '2027-03-01');
     expect(fallada).toMatchObject({ caja: 0, desde: '2026-12-01', aprendida: t.aprendida });
   });
+  it('si la falla y la vuelve a aprender, cuenta en la semana nueva', () => {
+    let t = responder(undefined, true, '2026-12-01');
+    while (t.caja < APRENDIDA) t = responder(t, true, t.proxima);
+    const primeraVez = t.aprendida!;
+    t = responder(t, false, '2027-02-01');
+    while (t.caja < APRENDIDA) t = responder(t, true, t.proxima);
+    expect(t.aprendida).not.toBe(primeraVez);
+    expect(t.aprendida).toBe(t.ultima);
+  });
   it('una tarjeta de antes del cambio sigue igual y no se inventa el día en que se vio', () => {
     const vieja = { caja: 2, proxima: '2026-12-10', ultima: '2026-12-03', fallos: 1, aciertos: 2 };
     const r = responder(vieja, true, '2026-12-10');

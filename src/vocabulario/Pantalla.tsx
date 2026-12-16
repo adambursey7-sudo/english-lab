@@ -26,7 +26,7 @@ function listaGuardada(perfilId: string): string {
 
 /** «repaso»: la ronda con solo las que tocan hoy, desde «My words». */
 type QueJuega = TipoJuego | 'ronda' | 'repaso';
-interface Partida { que: QueJuega; id: string; palabras: Ficha[]; pasos: Paso[]; /** Metros del Teide al empezar. */ metros: number }
+interface Partida { que: QueJuega; id: string; palabras: Ficha[]; pasos: Paso[] }
 interface Resultado { p: Ficha; bien: boolean }
 
 /** Vocabulario: la ronda del día arriba y, debajo, la sala con los dieciséis juegos. */
@@ -41,13 +41,12 @@ export function Vocabulario({ perfil, abrir = 'juegos', onSalir }: { perfil: Per
   const montar = (que: QueJuega): Partida => {
     const t = leerTarjetas(perfil.id);
     const id = nuevoId();
-    const metros = teide(leerDias(perfil.id)).metros;
-    if (que === 'ronda') return { que, id, palabras: [], pasos: rondaDelDia(palabras, t, undefined, undefined, primero), metros };
-    if (que === 'repaso') return { que, id, palabras: [], pasos: rondaDelDia(registro(VOCABULARIO.palabras, VOCABULARIO.listas, t).paraHoy, t), metros };
+    if (que === 'ronda') return { que, id, palabras: [], pasos: rondaDelDia(palabras, t, undefined, undefined, primero) };
+    if (que === 'repaso') return { que, id, palabras: [], pasos: rondaDelDia(registro(VOCABULARIO.palabras, VOCABULARIO.listas, t).paraHoy, t) };
     // Four groups monta su tablero con toda la lista: necesita palabras que encajen unas con otras.
-    if (que === 'grupos') return { que, id, palabras, pasos: [], metros };
+    if (que === 'grupos') return { que, id, palabras, pasos: [] };
     const suyas = palabrasDeRonda(que, palabras, t, undefined, undefined, primero);
-    return { que, id, palabras: suyas, pasos: suyas.map((p) => ({ p, juego: que as JuegoSuelto })), metros };
+    return { que, id, palabras: suyas, pasos: suyas.map((p) => ({ p, juego: que as JuegoSuelto })) };
   };
   const [partida, setPartida] = useState<Partida | null>(() => (abrir === 'ronda' ? montar('ronda') : null));
   const [verRegistro, setVerRegistro] = useState(abrir === 'registro');
@@ -80,7 +79,8 @@ export function Vocabulario({ perfil, abrir = 'juegos', onSalir }: { perfil: Per
       const r = resultados.current;
       r.push({ p, bien });
       apuntar(perfil.id, p.id, bien);
-      if (partida) guardarAbierta(perfil.id, { id: partida.id, fecha: new Date().toISOString(), juego: partida.que, aciertos: r.filter((x) => x.bien).length, total: r.length });
+      // El repaso de «My words» es una ronda del día más: no cuenta como juego distinto para las insignias.
+      if (partida) guardarAbierta(perfil.id, { id: partida.id, fecha: new Date().toISOString(), juego: partida.que === 'repaso' ? 'ronda' : partida.que, aciertos: r.filter((x) => x.bien).length, total: r.length });
     },
     onFin: terminar,
   };
@@ -107,7 +107,8 @@ export function Vocabulario({ perfil, abrir = 'juegos', onSalir }: { perfil: Per
     const bien = fin.filter((x) => x.bien).length;
     const falladas = fin.filter((x) => !x.bien);
     const ahora = teide(leerDias(perfil.id));
-    const subidos = ahora.metros - partida.metros;
+    // Por los aciertos de esta partida, no restando metros: en la cima, o si la partida cruza el lunes, la resta daría 0.
+    const subidos = bien * METROS_ACIERTO;
     return (
       <div className="app">
         {cabecera}
@@ -115,7 +116,7 @@ export function Vocabulario({ perfil, abrir = 'juegos', onSalir }: { perfil: Per
           <div className="hoja nota-grande">
             <div className="cifra">{bien} <span>of {fin.length}</span></div>
             <p className="silencio">{fin.length === 0 ? 'You didn’t answer any.' : falladas.length === 0 ? 'All right first time! They’ll come back in a few days so you don’t forget them.' : 'Right first time. The ones you missed come back tomorrow.'}</p>
-            {subidos > 0 && <p className="voc-subida">⛰️ +{metros(subidos)} up the Teide: {ahora.metros >= CIMA_TEIDE ? 'you’re at the summit!' : `now at ${metros(ahora.metros)}, ${ahora.parada.nombre}.`}</p>}
+            {subidos > 0 && <p className="voc-subida">⛰️ +{metros(subidos)} up the Teide: {ahora.metros >= CIMA_TEIDE ? 'you’re at the summit this week!' : `now at ${metros(ahora.metros)}, ${ahora.parada.nombre}.`}</p>}
           </div>
           {falladas.length > 0 && (
             <div className="hoja voc-falladas">
@@ -210,7 +211,8 @@ const metros = (m: number) => `${m.toLocaleString('en-GB')} m`;
 
 /** Lo de hoy (diez casillas que se llenan con los aciertos) y la subida de la semana al Teide. Sin el total de palabras. */
 function Hoy({ perfilId }: { perfilId: string }) {
-  const [dias] = useState(() => leerDias(perfilId));
+  // Se lee en cada pintada (es poco): con la app abierta pasada la medianoche o el lunes, el día y la semana cambian.
+  const dias = leerDias(perfilId);
   const hoy = deHoy(dias);
   const t = teide(dias);
   return (
@@ -352,7 +354,9 @@ function MisPalabras({ perfil, onRepasar }: { perfil: Perfil; onRepasar: () => v
 export function TarjetaVocabulario({ perfil, onAbrir }: { perfil: Perfil; onAbrir: (que: QueAbrir) => void }) {
   // La misma lista que usará la ronda: la última que eligió en la sala.
   const lista = VOCABULARIO.listas.find((l) => l.id === listaGuardada(perfil.id));
-  const [empezada] = useState(() => deHoy(leerDias(perfil.id)) > 0);
+  // «Keep going» solo con la barra de hoy a medias; llena (10 de 10) o vacía, «Start».
+  const hoy = deHoy(leerDias(perfil.id));
+  const empezada = hoy > 0 && hoy < POR_RONDA_DIA;
   return (
     <section className="voc-ronda" aria-label="Vocabulary">
       <h2>Vocabulary: daily round</h2>

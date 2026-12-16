@@ -41,6 +41,8 @@ const errores = [];
 async function movil(alumno, opciones = {}) {
   const c = await navegador.newContext({ viewport: { width: 390, height: 844 }, deviceScaleFactor: 1.5, isMobile: true, hasTouch: true, ...opciones });
   if (alumno) await c.addInitScript((a) => localStorage.setItem('english-lab.sesion', `${a}:1234`), alumno);
+  // El dictado mira qué mp3 sonó: que la lista de descargas del navegador no se llene con los módulos de Vite.
+  await c.addInitScript(() => performance.setResourceTimingBufferSize(100000));
   const p = await c.newPage();
   p.on('pageerror', (e) => errores.push(e.message));
   p.on('console', (m) => { if (m.type() === 'error') errores.push(m.text()); });
@@ -191,7 +193,7 @@ const bienHoy = await p.evaluate(() => Object.values(JSON.parse(localStorage.get
 prueba('El inicio enseña lo de hoy y el Teide, sin el total de palabras',
   bienHoy >= buenas && new RegExp(`Today: ${Math.min(10, bienHoy)} of 10`).test(tarjeta) && tarjeta.includes(`${(bienHoy * 25).toLocaleString('en-GB')} m this week`) && !/seen|of \d{3,}/.test(tarjeta) && (await p.locator('.voc-ronda .escalador').count()) === 1,
   tarjeta.replace(/\n/g, ' · '));
-prueba('Con la ronda empezada, el botón dice «Keep going»', (await p.locator('.voc-ronda .btn').first().innerText()) === 'Keep going');
+prueba('Con la barra de hoy a medias dice «Keep going»; llena, «Start»', (await p.locator('.voc-ronda .btn').first().innerText()) === (bienHoy < 10 ? 'Keep going' : 'Start'));
 await foto(p, '4-inicio-despues');
 
 // ---- 2a. «My words»: el registro, desde el inicio ----
