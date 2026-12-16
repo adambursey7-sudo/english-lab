@@ -172,5 +172,129 @@ const ESTILO_INDIRECTO: Tema = {
   ],
 };
 
+// Wish, relativos y modales: pedidos por Adam el 16/12, después de los cuatro primeros.
+
+const WISH: Tema = {
+  id: 'wish',
+  titulo: 'Wish and if only',
+  resumen: 'Wishes and regrets; would rather, it’s time.',
+  reglas: [
+    'wish / if only + past: you want the present to be different. I wish I had more time. I wish I were taller.',
+    'wish / if only + had + participle: a regret about the past. I wish I hadn’t said that.',
+    'wish + someone + would: you want someone (or something) to change. Not about yourself: never “I wish I would”.',
+    'wish + could: an ability you don’t have. I wish I could swim.',
+    'would rather + base verb (same person); would rather + another person + past: I’d rather you didn’t smoke.',
+    'It’s (high) time + person + past: It’s time we went home.',
+  ],
+  ejemplos: [
+    'I wish I had studied harder.',
+    'I wish you would stop shouting.',
+  ],
+  preguntas: [
+    { tipo: 'elegir', frase: 'I don’t have a car. I wish I ___ one.', opciones: ['had', 'have', 'would have', 'will have'], regla: 'wish + past for the present: I wish I had…' },
+    { tipo: 'elegir', frase: 'I failed the exam. I wish I ___ harder.', opciones: ['had studied', 'studied', 'would study', 'have studied'], regla: 'A regret about the past: wish + had + participle.' },
+    { tipo: 'elegir', frase: 'My neighbour plays loud music every night. I wish he ___ it down.', opciones: ['would turn', 'turns', 'has turned', 'is turning'], regla: 'wish + someone + would: you want another person to change.' },
+    { tipo: 'elegir', frase: 'I wish I ___ taller. I could play basketball better.', opciones: ['were', 'am', 'would be', 'will be'], regla: 'wish + past for the present. With be, “were” for every person.' },
+    { tipo: 'elegir', frase: 'If only I ___ that email! Now my boss is angry.', opciones: ['hadn’t sent', 'didn’t send', 'wouldn’t send', 'haven’t sent'], regla: 'If only + had + participle: a regret about the past.' },
+    { tipo: 'elegir', frase: 'I wish I ___ speak Chinese. It would help me at work.', opciones: ['could', 'can', 'will', 'would'], regla: 'wish + could for an ability you don’t have.' },
+    { tipo: 'elegir', frase: 'It’s been raining all week. I wish it ___.', opciones: ['would stop', 'stops', 'will stop', 'has stopped'], regla: 'wish + would: you want something to change.' },
+    { tipo: 'elegir', frase: 'You’re 25! It’s high time you ___ a job.', opciones: ['got', 'will get', 'have got', 'getting'], regla: 'It’s (high) time + person + past.' },
+    { tipo: 'elegir', frase: 'I’d rather you ___ smoke in the house.', opciones: ['didn’t', 'won’t', 'wouldn’t', 'not to'], regla: 'would rather + another person + past.' },
+    { tipo: 'elegir', frase: 'She wishes she ___ to the party last night, but she was ill.', opciones: ['had gone', 'went', 'would go', 'has gone'], regla: 'A regret about the past: wish + had + participle.' },
+    { tipo: 'elegir', frase: 'I wish you ___ leaving your clothes on the floor!', opciones: ['would stop', 'stop', 'will stop', 'had stopped'], regla: 'wish + someone + would: a habit of someone else that annoys you.' },
+    { tipo: 'elegir', frase: 'Do you ever wish you ___ in a big city instead of a village?', opciones: ['lived', 'live', 'will live', 'would live'], regla: 'wish + past for the present. Same person: never “you wish you would”.' },
+    { tipo: 'elegir', frase: 'If only we ___ more time! The exam starts in five minutes.', opciones: ['had', 'have', 'will have', 'would have'], regla: 'If only + past for the present.' },
+    { tipo: 'elegir', frase: 'I wish I ___ to him like that yesterday. Now he won’t speak to me.', opciones: ['hadn’t spoken', 'didn’t speak', 'wouldn’t speak', 'haven’t spoken'], regla: 'A regret about the past: wish + hadn’t + participle.' },
+    { tipo: 'elegir', frase: 'I’d rather ___ at home tonight, if you don’t mind.', opciones: ['stay', 'to stay', 'stayed', 'staying'], regla: 'would rather + base verb when it is the same person.' },
+    { tipo: 'reescribir', frase: 'I’m sorry I didn’t go to your party.', clave: 'WISH', inicio: 'I', fin: 'to your party.', correctas: ['wish I had gone', 'wish I’d gone'], regla: 'A regret about the past: wish + had + participle.' },
+    { tipo: 'reescribir', frase: 'It’s a pity I can’t drive.', clave: 'ONLY', inicio: 'If', fin: 'drive.', correctas: ['only I could'], regla: 'If only + could for an ability you don’t have.' },
+    { tipo: 'reescribir', frase: 'My brother keeps taking my things. It’s so annoying.', clave: 'WOULD', inicio: 'I wish my brother', fin: 'taking my things.', correctas: ['would stop'], regla: 'wish + someone + would: you want another person to change.' },
+    { tipo: 'reescribir', frase: 'It’s late: you should go to bed now.', clave: 'TIME', inicio: 'It’s', fin: 'to bed.', correctas: ['time you went', 'high time you went', 'time for you to go'], regla: 'It’s (high) time + person + past.' },
+    { tipo: 'reescribir', frase: 'I’d prefer you not to tell anyone.', clave: 'RATHER', inicio: 'I’d', fin: 'anyone.', correctas: ['rather you didn’t tell', 'rather you did not tell'], regla: 'would rather + another person + past.' },
+    { tipo: 'reescribir', frase: 'I regret not taking that job.', clave: 'WISH', inicio: 'I', fin: 'that job.', correctas: ['wish I had taken', 'wish I’d taken'], regla: 'A regret about the past: wish + had + participle.' },
+  ],
+};
+
+const RELATIVOS: Tema = {
+  id: 'relativos',
+  titulo: 'Relative clauses',
+  resumen: 'who, which, whose, where, when; with and without commas.',
+  reglas: [
+    'who for people, which for things, whose for possession, where for places, when for times, why after “the reason”.',
+    'Without commas (defining): the information is needed. You can use that, and leave out the pronoun when it is the object: the film (that) we saw.',
+    'With commas (non-defining): extra information. Never that, and never leave the pronoun out.',
+    'which after a comma can refer to the whole sentence: He passed, which surprised everyone.',
+    'what = the thing that: What I need is a holiday.',
+    'Prepositions: the house (which) I grew up in, or more formal, the house in which I grew up; to whom.',
+  ],
+  ejemplos: [
+    'The woman who lives next door is a doctor.',
+    'My sister, who lives in Madrid, is coming tomorrow.',
+  ],
+  preguntas: [
+    { tipo: 'elegir', frase: 'The woman ___ lives next door is a nurse.', opciones: ['who', 'which', 'whose', 'where'], regla: 'who for people.' },
+    { tipo: 'elegir', frase: 'That’s the boy ___ father is a famous chef.', opciones: ['whose', 'who', 'who’s', 'which'], regla: 'whose for possession: his father → whose father.' },
+    { tipo: 'elegir', frase: 'This is the village ___ my grandparents were born.', opciones: ['where', 'which', 'when', 'who'], regla: 'where for places (= in which).' },
+    { tipo: 'elegir', frase: 'I’ll never forget the day ___ I met your mother.', opciones: ['when', 'where', 'which', 'whose'], regla: 'when for times.' },
+    { tipo: 'elegir', frase: 'My laptop, ___ I bought last year, has already broken.', opciones: ['which', 'that', 'what', 'who'], regla: 'With commas: which, never that.' },
+    { tipo: 'elegir', frase: 'Madrid, ___ is the capital of Spain, has more than three million people.', opciones: ['which', 'that', 'where', 'what'], regla: 'With commas: which for things, never that.' },
+    { tipo: 'elegir', frase: 'He failed the exam, ___ surprised everyone.', opciones: ['which', 'that', 'what', 'who'], regla: 'which after a comma for the whole sentence.' },
+    { tipo: 'elegir', frase: '___ I need now is a long holiday.', opciones: ['What', 'That', 'Which', 'Who'], regla: 'what = the thing that.' },
+    { tipo: 'elegir', frase: 'The film ___ last night was really boring.', opciones: ['we saw', 'what we saw', 'we saw it', 'which we saw it'], regla: 'Without commas you can leave out the pronoun when it is the object. Never repeat “it”.' },
+    { tipo: 'elegir', frase: 'This is the house ___ I grew up.', opciones: ['in which', 'which', 'in that', 'where in'], regla: 'Preposition + which (formal) = where. Never “in that”.' },
+    { tipo: 'elegir', frase: 'My brother, ___ you met at my party, is getting married.', opciones: ['who', 'that', 'which', 'whose'], regla: 'With commas: who for people, never that.' },
+    { tipo: 'elegir', frase: 'The person to ___ I spoke was very helpful.', opciones: ['whom', 'who', 'that', 'which'], regla: 'After a preposition, whom for people.' },
+    { tipo: 'elegir', frase: 'Is there a shop near here ___ sells stamps?', opciones: ['that', 'where', 'what', 'who'], regla: 'that (or which) for things, without commas. The shop is the subject: not where.' },
+    { tipo: 'elegir', frase: 'The reason ___ I called is to invite you to dinner.', opciones: ['why', 'which', 'what', 'where'], regla: 'the reason why.' },
+    { tipo: 'reescribir', frase: 'I met a girl. Her brother plays for Real Madrid.', clave: 'WHOSE', inicio: 'I met a girl', fin: 'plays for Real Madrid.', correctas: ['whose brother'], regla: 'whose for possession: her brother → whose brother.' },
+    { tipo: 'reescribir', frase: 'That’s the hotel. We stayed there last summer.', clave: 'WHERE', inicio: 'That’s the hotel', fin: 'last summer.', correctas: ['where we stayed'], regla: 'where for places.' },
+    { tipo: 'reescribir', frase: 'My aunt is a doctor. She lives in Paris.', clave: 'WHO', inicio: 'My aunt,', fin: 'in Paris, is a doctor.', correctas: ['who lives'], regla: 'With commas: who for people, never that.' },
+    { tipo: 'reescribir', frase: 'She didn’t call me, and that made me angry.', clave: 'WHICH', inicio: 'She didn’t call me,', fin: 'me angry.', correctas: ['which made'], regla: 'which after a comma for the whole sentence.' },
+    { tipo: 'reescribir', frase: 'I want some peace and quiet.', clave: 'WHAT', inicio: 'Some peace and quiet is', fin: '.', correctas: ['what I want', 'what I need'], regla: 'what = the thing that.' },
+    { tipo: 'reescribir', frase: 'I spoke to a man. He was very kind.', clave: 'WHOM', inicio: 'The man to', fin: 'was very kind.', correctas: ['whom I spoke'], regla: 'After a preposition, whom for people.' },
+  ],
+};
+
+const MODALES: Tema = {
+  id: 'modales',
+  titulo: 'Modal verbs',
+  resumen: 'Obligation, advice and deduction; must have, can’t have, should have.',
+  reglas: [
+    'must / have to: it is necessary. mustn’t: it is not allowed. don’t have to / needn’t: it is not necessary.',
+    'should / ought to: advice. should have + participle: it was a good idea, but you didn’t do it.',
+    'Deduction now: must (sure it is true), can’t (sure it isn’t), might / may / could (maybe).',
+    'Deduction about the past: must have, can’t have / couldn’t have, might have + participle.',
+    'could: general ability in the past. For one success: managed to / was able to.',
+    'needn’t have + participle: you did it, but it wasn’t necessary.',
+  ],
+  ejemplos: [
+    'You mustn’t use your phone in the exam.',
+    'She must have forgotten about the meeting.',
+  ],
+  preguntas: [
+    { tipo: 'elegir', frase: 'You ___ use your phone during the exam. It’s forbidden.', opciones: ['mustn’t', 'don’t have to', 'needn’t', 'shouldn’t have'], regla: 'mustn’t: it is not allowed.' },
+    { tipo: 'elegir', frase: 'Tomorrow is Sunday, so I ___ get up early.', opciones: ['don’t have to', 'mustn’t', 'can’t', 'shouldn’t have'], regla: 'don’t have to: it is not necessary.' },
+    { tipo: 'elegir', frase: 'He’s been working all day. He ___ be exhausted.', opciones: ['must', 'can’t', 'mustn’t', 'should have'], regla: 'Deduction: must when you are sure it is true.' },
+    { tipo: 'elegir', frase: 'That ___ be Laura. She’s in London this week.', opciones: ['can’t', 'must', 'mustn’t', 'has to'], regla: 'Deduction: can’t when you are sure it isn’t true. Never mustn’t.' },
+    { tipo: 'elegir', frase: 'You look ill. You ___ see a doctor.', opciones: ['should', 'mustn’t', 'can’t', 'needn’t'], regla: 'should for advice.' },
+    { tipo: 'elegir', frase: 'I failed. I ___ studied more.', opciones: ['should have', 'must have', 'can’t have', 'might'], regla: 'should have + participle: a good idea that you didn’t follow.' },
+    { tipo: 'elegir', frase: 'She didn’t answer the phone. She ___ been asleep.', opciones: ['might have', 'should have', 'can’t be', 'must'], regla: 'Maybe, in the past: might have + participle.' },
+    { tipo: 'elegir', frase: 'The streets are wet. It ___ rained last night.', opciones: ['must have', 'can’t have', 'should have', 'must'], regla: 'Sure about the past: must have + participle.' },
+    { tipo: 'elegir', frase: 'He ___ stolen the money. He was with me all evening.', opciones: ['can’t have', 'must have', 'should have', 'mustn’t have'], regla: 'Sure it didn’t happen: can’t have + participle.' },
+    { tipo: 'elegir', frase: 'The fire spread quickly, but everyone ___ escape.', opciones: ['managed to', 'could', 'can', 'might'], regla: 'One success in the past: managed to / was able to, not could.' },
+    { tipo: 'elegir', frase: 'You ___ have bought bread. We already had some.', opciones: ['needn’t', 'mustn’t', 'can’t', 'couldn’t'], regla: 'needn’t have + participle: you did it, but it wasn’t necessary.' },
+    { tipo: 'elegir', frase: 'When I was five, I ___ swim.', opciones: ['could', 'must', 'was able', 'managed'], regla: 'could: general ability in the past.' },
+    { tipo: 'elegir', frase: 'In my school we ___ wear a uniform. It’s the rule.', opciones: ['have to', 'mustn’t', 'don’t have to', 'should have'], regla: 'have to: a rule, it is necessary.' },
+    { tipo: 'elegir', frase: 'I’m not sure where Tom is. He ___ be at the gym.', opciones: ['might', 'must', 'can’t', 'should have'], regla: 'might / may / could when you are not sure.' },
+    { tipo: 'elegir', frase: 'You ___ to apologise. It wasn’t your fault.', opciones: ['don’t need', 'mustn’t', 'needn’t', 'shouldn’t'], regla: 'don’t need to + verb = it is not necessary. needn’t goes without “to”.' },
+    { tipo: 'reescribir', frase: 'I’m sure she forgot about the meeting.', clave: 'MUST', inicio: 'She', fin: 'about the meeting.', correctas: ['must have forgotten'], regla: 'Sure about the past: must have + participle.' },
+    { tipo: 'reescribir', frase: 'It’s impossible that he saw us. It was too dark.', clave: 'HAVE', inicio: 'He', fin: 'us. It was too dark.', correctas: ['can’t have seen', 'cannot have seen', 'couldn’t have seen', 'could not have seen'], regla: 'Sure it didn’t happen: can’t / couldn’t have + participle.' },
+    { tipo: 'reescribir', frase: 'It was a mistake to shout at him, but you did.', clave: 'HAVE', inicio: 'You', fin: 'at him.', correctas: ['shouldn’t have shouted', 'should not have shouted', 'ought not to have shouted'], regla: 'shouldn’t have + participle: a criticism of the past.' },
+    { tipo: 'reescribir', frase: 'It isn’t necessary to wear a tie.', clave: 'HAVE', inicio: 'You', fin: 'wear a tie.', correctas: ['don’t have to', 'do not have to'], regla: 'don’t have to: it is not necessary.' },
+    { tipo: 'reescribir', frase: 'Perhaps they missed the bus.', clave: 'MIGHT', inicio: 'They', fin: 'the bus.', correctas: ['might have missed'], regla: 'Maybe, in the past: might have + participle.' },
+    { tipo: 'reescribir', frase: 'It is forbidden to take photos in the museum.', clave: 'ALLOWED', inicio: 'You', fin: 'take photos in the museum.', correctas: ['aren’t allowed to', 'are not allowed to', '’re not allowed to'], regla: 'not allowed to = mustn’t.' },
+  ],
+};
+
 /** En la versión de venta no hay gramática (como el vocabulario). */
-export const TEMAS: readonly Tema[] = import.meta.env.MODE === 'producto' ? [] : [CONDICIONALES, CAUSATIVAS, PASIVA, ESTILO_INDIRECTO];
+export const TEMAS: readonly Tema[] = import.meta.env.MODE === 'producto' ? [] : [CONDICIONALES, CAUSATIVAS, PASIVA, ESTILO_INDIRECTO, WISH, RELATIVOS, MODALES];

@@ -382,7 +382,7 @@ prueba('Todas las palabras tienen su audio', faltan.length === 0, faltan.join(',
 // ---- 4b. Gramática: la sala, la regla y una partida de Practice entera ----
 await p.getByRole('button', { name: 'Back', exact: true }).click();
 await p.locator('.gra-tarjeta .btn').click();
-prueba('La sala de gramática tiene los cuatro temas', (await p.locator('.lista .tarjeta').count()) === 4);
+prueba('La sala de gramática tiene los siete temas', (await p.locator('.lista .tarjeta').count()) === 7);
 await foto(p, '9-gramatica');
 await cabe(p, 'gramática');
 await p.locator('.lista .tarjeta', { hasText: 'Conditionals' }).click();
