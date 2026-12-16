@@ -4,7 +4,7 @@
 import type { Perfil } from '../motor/perfiles';
 import { sinParentesis, VOCABULARIO, type Ficha } from './datos';
 
-export type TipoJuego = 'tarjetas' | 'emparejar' | 'dictado' | 'escuchar' | 'completar' | 'parejas' | 'contrarreloj' | 'escalada' | 'preposicion' | 'phrasal' | 'familias';
+export type TipoJuego = 'tarjetas' | 'emparejar' | 'dictado' | 'escuchar' | 'completar' | 'parejas' | 'contrarreloj' | 'escalada' | 'verdad' | 'adivina' | 'preposicion' | 'phrasal' | 'familias';
 
 export interface InfoJuego { id: TipoJuego; titulo: string; descripcion: string; icono: string; porRonda: number }
 
@@ -17,6 +17,8 @@ export const JUEGOS: InfoJuego[] = [
   { id: 'parejas', titulo: 'Memory', descripcion: 'Turn over the cards and find each word and its translation.', icono: '🧠', porRonda: 6 },
   { id: 'contrarreloj', titulo: 'Beat the clock', descripcion: 'One minute: how many can you get right?', icono: '⏱️', porRonda: 40 },
   { id: 'escalada', titulo: 'The climb', descripcion: 'Every right answer takes you up the mountain. Get one wrong and you slip down, but never below your last camp.', icono: '⛰️', porRonda: 14 },
+  { id: 'verdad', titulo: 'True or false?', descripcion: 'A word and a meaning: do they match? Answer fast and keep your streak going.', icono: '✅', porRonda: 20 },
+  { id: 'adivina', titulo: 'Guess the word', descripcion: 'Find the English word from its meaning. Six tries: the colours tell you which letters are right.', icono: '🔤', porRonda: 3 },
   { id: 'preposicion', titulo: 'Which preposition?', descripcion: 'depend ___ → on', icono: '📍', porRonda: 10 },
   { id: 'phrasal', titulo: 'Build the phrasal verb', descripcion: 'call + off = cancel', icono: '🧱', porRonda: 8 },
   { id: 'familias', titulo: 'Word families', descripcion: 'forgive, forgiveness, unforgiving: pick the one that fits.', icono: '🌳', porRonda: 8 },
@@ -171,6 +173,7 @@ export function sirve(juego: TipoJuego, p: Ficha): boolean {
   if (juego === 'preposicion') return p.tipo === 'prep';
   if (juego === 'phrasal') return p.tipo === 'pv';
   if (juego === 'familias') return opcionesFamilia(p).length >= 2;
+  if (juego === 'adivina') return LETRAS_ADIVINA.test(p.dice);
   return true;
 }
 
@@ -264,7 +267,7 @@ export function palabrasDeRonda(juego: TipoJuego, palabras: Ficha[], t: Tarjetas
 
 export const POR_RONDA_DIA = 10;
 /** Juegos de una sola pregunta: los únicos que se pueden mezclar en la ronda del día. */
-export type JuegoSuelto = Exclude<TipoJuego, 'emparejar' | 'parejas' | 'contrarreloj' | 'escalada'>;
+export type JuegoSuelto = Exclude<TipoJuego, 'emparejar' | 'parejas' | 'contrarreloj' | 'escalada' | 'verdad' | 'adivina'>;
 export interface Paso { p: Ficha; juego: JuegoSuelto }
 
 /**
@@ -307,4 +310,31 @@ export function pasoEscalada(e: Escalada, bien: boolean): Escalada {
   }
   resto.splice(3, 0, p);
   return { altura: Math.max(e.campamento, e.altura - 1), campamento: e.campamento, cola: resto };
+}
+
+// ---- True or false ----
+
+/** Una carta: la palabra con su significado o, la mitad de las veces, con el de otra que no se confunde con ella. */
+export function cartaVerdad(p: Ficha, azar: Azar = Math.random, todas: Ficha[] = VOCABULARIO.palabras): { es: string; verdad: boolean } {
+  const otra = azar() < 0.5 ? distractores(p, todas, azar)[0] : undefined;
+  return otra ? { es: primera(otra), verdad: false } : { es: primera(p), verdad: true };
+}
+
+// ---- Guess the word ----
+
+/** Palabras sueltas de 4 a 9 letras, sin espacios ni guiones: las únicas que caben en las casillas. */
+export const LETRAS_ADIVINA = /^[a-z]{4,9}$/;
+export const INTENTOS_ADIVINA = 6;
+export type Color = 'bien' | 'otra' | 'no';
+
+/** Colores de un intento como en Wordle: primero las que están en su sitio y luego, sin repetir letras de más, las que están en otro. */
+export function colorear(objetivo: string, intento: string): Color[] {
+  const colores: Color[] = [...intento].map((c, i) => (c === objetivo[i] ? 'bien' : 'no'));
+  const quedan = [...objetivo].filter((c, i) => intento[i] !== c);
+  [...intento].forEach((c, i) => {
+    if (colores[i] === 'bien') return;
+    const k = quedan.indexOf(c);
+    if (k >= 0) { colores[i] = 'otra'; quedan.splice(k, 1); }
+  });
+  return colores;
 }

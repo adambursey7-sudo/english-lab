@@ -1,5 +1,5 @@
 // Recorre el vocabulario en un móvil de 390 px: inicio con la ronda y la clasificación, la ronda del día con fallos, los
-// once juegos y los permisos. Arranca él solo un servidor de entregas con datos de mentira y la app en desarrollo.
+// trece juegos y los permisos. Arranca él solo un servidor de entregas con datos de mentira y la app en desarrollo.
 // Uso: node scripts/flujo-vocabulario.mjs <carpeta-capturas>     (PLAYWRIGHT_CORE = carpeta de playwright-core)
 import { spawn } from 'node:child_process';
 import { mkdirSync, mkdtempSync, readFileSync } from 'node:fs';
@@ -159,10 +159,10 @@ await p.getByRole('button', { name: /saltar/i }).first().click({ timeout: 8000 }
 await p.waitForFunction((n) => document.querySelector('.voc-tabla li.yo b')?.textContent === String(n), buenas + media, { timeout: 10000 }).catch(() => {});
 prueba('Cerrar la app a media ronda no pierde los puntos', (await p.locator('.voc-tabla li.yo b').innerText()) === String(buenas + media), `${buenas} + ${media}`);
 
-// ---- 3. La sala: los once juegos ----
+// ---- 3. La sala: los trece juegos ----
 await p.getByRole('button', { name: 'See the games' }).click();
 await foto(p, '5-sala', true);
-prueba('La sala tiene los once juegos', (await p.locator('.lista .tarjeta').count()) === 11);
+prueba('La sala tiene los trece juegos', (await p.locator('.lista .tarjeta').count()) === 13);
 const esperado = await p.evaluate(async () => { const { VOCABULARIO } = await import('/src/vocabulario/datos.ts'); const m = await import('/src/vocabulario/motor.ts'); return VOCABULARIO.listas.map((l) => [l.corto, m.JUEGOS.map((g) => l.palabras.filter((x) => m.sirve(g.id, x)).length < 4)]); });
 for (const [corto, apagados] of esperado) {
   await p.getByRole('button', { name: corto, exact: true }).click();
@@ -226,6 +226,58 @@ for (const titulo of await p.locator('.lista .tarjeta b').allInnerTexts()) {
     prueba('La escalada llega a la cima', /Summit.*1000 metres/.test(await p.locator('.voc-respuesta').innerText().catch(() => '')) && /in 14 questions/.test(await p.locator('.voc-respuesta').innerText()));
     await foto(p, '6-La-escalada-cima');
     await seguir(p);
+  } else if (titulo === 'True or false?') {
+    // Contesta bien todas menos la tercera, mirando si ese significado es el de esa palabra.
+    for (let i = 0; i < 20; i++) {
+      await p.waitForSelector('.voc-vf .btn:not(:disabled)', { timeout: 5000 });
+      await p.evaluate(async (bien) => {
+        const { VOCABULARIO } = await import('/src/vocabulario/datos.ts');
+        const m = await import('/src/vocabulario/motor.ts');
+        const en = document.querySelector('.voc-verdad .voc-grande').textContent;
+        const es = document.querySelector('.voc-verdad .voc-significado').textContent.replace(/^= /, '');
+        const cierto = VOCABULARIO.palabras.some((q) => q.dice === en && m.primera(q) === es);
+        document.querySelector(cierto === bien ? '.voc-cierto' : '.voc-falso').click();
+      }, i !== 2);
+      if (i === 0) await foto(p, '6-True-or-false');
+      if (i === 2) { await p.waitForTimeout(200); await foto(p, '6-True-or-false-fallo'); prueba('True or false corrige el fallo', /^Wrong: .+ = .+/.test(await p.locator('.voc-verdad .silencio').innerText())); }
+      await cabe(p, titulo);
+      await p.waitForFunction((n) => !document.querySelector('.voc-marcador') || document.querySelector('.voc-marcador span').textContent.startsWith(`${n + 2} of`) || n === 19, i, { timeout: 5000 }).catch(() => {});
+    }
+    await p.waitForSelector('.voc-respuesta', { timeout: 5000 });
+    prueba('True or false cuenta aciertos y racha', /19 of 20 right.*Best streak: 17/s.test(await p.locator('.voc-respuesta').innerText()), await p.locator('.voc-respuesta').innerText());
+    await seguir(p);
+  } else if (titulo === 'Guess the word') {
+    const objetivo = () => p.evaluate(async () => {
+      const { VOCABULARIO } = await import('/src/vocabulario/datos.ts');
+      const m = await import('/src/vocabulario/motor.ts');
+      const es = document.querySelector('.voc-pista').textContent;
+      const n = document.querySelector('.voc-fila-letras').children.length;
+      return VOCABULARIO.palabras.find((q) => m.primera(q) === es && m.sirve('adivina', q) && q.dice.length === n).dice;
+    });
+    for (let w = 0; w < 3; w++) {
+      const o = await objetivo();
+      // Un intento corto (avisa), uno malo, y luego la buena; la última palabra, seis malos.
+      await p.keyboard.type(o.slice(0, 2)); await p.keyboard.press('Enter');
+      if (w === 0) prueba('Guess the word avisa si faltan letras', /has \d+ letters/.test(await p.locator('.voc-juego > .silencio').innerText()));
+      for (let k = 0; k < 2; k++) await p.keyboard.press('Backspace');
+      const mala = [...o].reverse().join('') === o ? 'z'.repeat(o.length) : [...o].reverse().join('');
+      for (let k = 0; k < (w === 2 ? 6 : 1); k++) { await p.keyboard.type(mala); await p.keyboard.press('Enter'); }
+      if (w === 0) {
+        await foto(p, '6-Guess-the-word');
+        prueba('Guess the word colorea las letras y el teclado', (await p.locator('.voc-letra.bien, .voc-letra.otra, .voc-letra.no').count()) === o.length && (await p.locator('.voc-teclado .no, .voc-teclado .otra, .voc-teclado .bien').count()) > 0);
+      }
+      if (w < 2) {
+        // Con el teclado de la pantalla, como en el móvil.
+        for (const c of o) await p.locator('.voc-teclado button', { hasText: new RegExp(`^${c}$`) }).click();
+        // La segunda, con las teclas de la pantalla y el Enter del ordenador: no debe volver a pulsar la última tecla.
+        if (w === 0) await p.locator('.voc-teclado button', { hasText: 'Enter' }).click(); else await p.keyboard.press('Enter');
+      }
+      await cabe(p, titulo);
+      const r = await p.locator('.voc-respuesta').innerText();
+      prueba(`Guess the word, palabra ${w + 1}`, w < 2 ? /Got it in 2 tries/.test(r) : /^It was/.test(r), r.split('\n')[0]);
+      if (w === 2) await foto(p, '6-Guess-the-word-fallo');
+      await seguir(p);
+    }
   } else {
     for (let i = 0; i < 25 && (await p.locator('.nota-grande').count()) === 0; i++) {
       if (titulo === 'Flashcards' && i === 0) await foto(p, '6-Tarjetas');

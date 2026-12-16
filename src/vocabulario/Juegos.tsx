@@ -1,12 +1,12 @@
 // Los juegos de vocabulario. `Serie` pasa preguntas sueltas una a una (la ronda del día y siete de los juegos) y vuelve
-// a sacar al final las falladas; `Emparejar`, `Parejas`, `Contrarreloj` y `Escalada` van a su aire. Todos avisan palabra a palabra
+// a sacar al final las falladas; `Emparejar`, `Parejas`, `Contrarreloj`, `Escalada`, `Verdad` y `Adivina` van a su aire. Todos avisan palabra a palabra
 // con `onPalabra` (solo la primera vez que se contesta) y terminan con `onFin`.
 
 import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import { callar, decir } from './audio';
 import type { Ficha } from './datos';
 import {
-  aciertaEscrita, barajar, CAMPAMENTOS, CIMA, distractores, empezarEscalada, fraseConHueco, fraseEntera, fraseSinPreposicion, opcionesFamilia, opcionesPhrasal,
+  aciertaEscrita, barajar, CAMPAMENTOS, cartaVerdad, CIMA, colorear, INTENTOS_ADIVINA, distractores, type Color, empezarEscalada, fraseConHueco, fraseEntera, fraseSinPreposicion, opcionesFamilia, opcionesPhrasal,
   opcionesPreposicion, pasoEscalada, piezasPhrasal, preposicionesDe, primera, type JuegoSuelto, type Paso,
 } from './motor';
 
@@ -406,6 +406,152 @@ export function Escalada({ palabras, onPalabra, onFin }: Avisos & { palabras: Fi
           ))}
         </div>
       </div>
+    </div>
+  );
+}
+
+// ---- True or false ----
+
+export function Verdad({ palabras, onPalabra, onFin }: Avisos & { palabras: Ficha[] }) {
+  const [i, setI] = useState(0);
+  const [racha, setRacha] = useState(0);
+  const [mejor, setMejor] = useState(0);
+  const [aciertos, setAciertos] = useState(0);
+  const [dijo, setDijo] = useState<boolean | null>(null);
+  const luego = useLuego();
+  const p = palabras[i];
+  const carta = useMemo(() => (p ? cartaVerdad(p) : null), [p]);
+  if (!p || !carta) {
+    return (
+      <div className="voc-juego">
+        <p className="voc-respuesta ok" role="status"><b>{aciertos} of {palabras.length} right</b><span>Best streak: {mejor}</span></p>
+        <button type="button" className="btn" autoFocus onClick={onFin}>See how you did</button>
+      </div>
+    );
+  }
+  const bien = dijo !== null && dijo === carta.verdad;
+  const contestar = (si: boolean) => {
+    if (dijo !== null) return;
+    const ok = si === carta.verdad;
+    setDijo(si);
+    decir(p);
+    onPalabra(p, ok);
+    if (ok) { setAciertos((a) => a + 1); setRacha((r) => { setMejor((m) => Math.max(m, r + 1)); return r + 1; }); } else setRacha(0);
+    // Al fallar se queda un momento más, para que dé tiempo a leer la buena.
+    luego(() => { setDijo(null); setI((n) => n + 1); }, ok ? 650 : 1800);
+  };
+  return (
+    <div className="voc-juego">
+      <div className="voc-marcador"><span>{i + 1} of {palabras.length}</span><b>{racha > 0 ? `🔥 ${racha}` : 'Streak: 0'}</b></div>
+      <div className={`hoja voc-pregunta voc-verdad${dijo === null ? '' : bien ? ' ok' : ' ko'}`}>
+        <p className="voc-grande" lang="en">{p.dice}</p>
+        <p className="voc-significado">= {carta.es}</p>
+        <p className="silencio" aria-live="polite">
+          {dijo === null ? 'Does the word match the meaning?' : bien ? 'Correct!' : <>Wrong: <span lang="en">{p.dice}</span> = {primera(p)}</>}
+        </p>
+      </div>
+      <div className="fila-botones voc-vf">
+        <button type="button" className="btn sec voc-falso" disabled={dijo !== null} onClick={() => contestar(false)}>✗ False</button>
+        <button type="button" className="btn voc-cierto" disabled={dijo !== null} onClick={() => contestar(true)}>✓ True</button>
+      </div>
+    </div>
+  );
+}
+
+// ---- Guess the word ----
+
+const TECLADO = ['qwertyuiop', 'asdfghjkl', 'zxcvbnm'];
+const PESO: Record<Color, number> = { no: 1, otra: 2, bien: 3 };
+
+export function Adivina({ palabras, onPalabra, onFin }: Avisos & { palabras: Ficha[] }) {
+  const [i, setI] = useState(0);
+  const [intentos, setIntentos] = useState<string[]>([]);
+  const [actual, setActual] = useState('');
+  const [aviso, setAviso] = useState('');
+  const p = palabras[i];
+  const objetivo = p.dice.toLowerCase();
+  const acertada = intentos.at(-1) === objetivo;
+  const acabada = acertada || intentos.length >= INTENTOS_ADIVINA;
+  const ultima = i + 1 >= palabras.length;
+  // El mejor color que ha salido de cada letra, para pintar el teclado.
+  const teclas = useMemo(() => {
+    const m: Record<string, Color> = {};
+    for (const x of intentos) colorear(objetivo, x).forEach((c, k) => { if (!m[x[k]] || PESO[c] > PESO[m[x[k]]]) m[x[k]] = c; });
+    return m;
+  }, [intentos, objetivo]);
+  const pulsar = (k: string) => {
+    if (acabada) return;
+    setAviso('');
+    if (k === 'borrar') return setActual((a) => a.slice(0, -1));
+    if (k === 'enter') {
+      if (actual.length < objetivo.length) return setAviso(`The word has ${objetivo.length} letters.`);
+      const todos = [...intentos, actual];
+      setIntentos(todos);
+      setActual('');
+      if (actual === objetivo || todos.length >= INTENTOS_ADIVINA) { decir(p); onPalabra(p, actual === objetivo); }
+      return;
+    }
+    if (/^[a-z]$/.test(k)) setActual((a) => (a.length < objetivo.length ? a + k : a));
+  };
+  // También con el teclado del ordenador.
+  const ref = useRef(pulsar);
+  ref.current = pulsar;
+  useEffect(() => {
+    const tecla = (e: KeyboardEvent) => {
+      if (e.ctrlKey || e.metaKey || e.altKey) return;
+      const k = e.key === 'Backspace' ? 'borrar' : e.key === 'Enter' ? 'enter' : e.key.toLowerCase();
+      if (k === 'borrar' || k === 'enter' || /^[a-z]$/.test(k)) { if (k === 'enter' && (e.target as HTMLElement).tagName === 'BUTTON') return; e.preventDefault(); ref.current(k); }
+    };
+    window.addEventListener('keydown', tecla);
+    return () => window.removeEventListener('keydown', tecla);
+  }, []);
+  useEffect(() => callar, []);
+  const seguir = () => {
+    if (ultima) return onFin();
+    setIntentos([]);
+    setActual('');
+    setI(i + 1);
+  };
+  const filas = Array.from({ length: INTENTOS_ADIVINA }, (_, f) => intentos[f] ?? (f === intentos.length ? actual : ''));
+  return (
+    <div className="voc-juego">
+      <div className="voc-marcador"><span>Word {i + 1} of {palabras.length}</span><b>{Math.min(intentos.length + (acabada ? 0 : 1), INTENTOS_ADIVINA)}/{INTENTOS_ADIVINA}</b></div>
+      <p className="voc-significado voc-pista">{primera(p)}</p>
+      <div className="voc-rejilla" role="grid" aria-label={`${objetivo.length} letters`} style={{ ['--letras' as string]: objetivo.length }}>
+        {filas.map((x, f) => {
+          const colores = intentos[f] ? colorear(objetivo, intentos[f]) : [];
+          return (
+            <div key={f} className="voc-fila-letras" role="row">
+              {Array.from({ length: objetivo.length }, (_, k) => <span key={k} role="gridcell" className={`voc-letra${colores[k] ? ` ${colores[k]}` : ''}`}>{x[k] ?? ''}</span>)}
+            </div>
+          );
+        })}
+      </div>
+      {acabada ? (
+        <>
+          <div className={`voc-respuesta ${acertada ? 'ok' : 'ko'}`} role="status">
+            <b>{acertada ? (intentos.length === 1 ? 'First try!' : `Got it in ${intentos.length} tries!`) : <>It was <span lang="en">“{p.dice}”</span></>}</b>
+            <span><span lang="en">{p.dice}</span>: {p.es}</span>
+            <span className="voc-ejemplo" lang="en">{fraseEntera(p)}</span>
+            <BotonesOir p={p} />
+          </div>
+          <button type="button" className="btn" autoFocus onClick={seguir}>{ultima ? 'Finish' : 'Next word'}</button>
+        </>
+      ) : (
+        <>
+          <p className="silencio pequeno" aria-live="polite">{aviso || 'Green: right place · Yellow: in the word, wrong place · Grey: not in the word'}</p>
+          <div className="voc-teclado">
+            {TECLADO.map((fila, n) => (
+              <div key={fila}>
+                {/* Las teclas no se quedan con el foco: si no, un Enter del teclado del ordenador volvería a pulsar la última. */}
+                {n === 2 && <button type="button" className="ancha" onMouseDown={(e) => e.preventDefault()} onClick={() => pulsar('enter')}>Enter</button>}
+                {[...fila].map((k) => <button key={k} type="button" className={teclas[k] ?? ''} onMouseDown={(e) => e.preventDefault()} onClick={() => pulsar(k)}>{k}</button>)}
+                {n === 2 && <button type="button" className="ancha" aria-label="Delete" onMouseDown={(e) => e.preventDefault()} onClick={() => pulsar('borrar')}>⌫</button>}
+              </div>
+            ))}
+          </div>
+        </>
+      )}
     </div>
   );
 }

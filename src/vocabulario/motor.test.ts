@@ -3,7 +3,7 @@ import { beforeEach, describe, expect, it, vi } from 'vitest';
 import { PERFILES } from '../motor/perfiles';
 import { leerListas, nombreAudio, VOCABULARIO as V, type Ficha } from './datos';
 import {
-  aciertaEscrita, apuntar, barajar, CAMPAMENTOS, CIMA, distractores, empezarEscalada, fraseConHueco, fraseEntera, fraseSinPreposicion, HUECO, JUEGOS, leerTarjetas, normaliza, opcionesFamilia, opcionesPhrasal, opcionesPreposicion,
+  aciertaEscrita, apuntar, barajar, cartaVerdad, colorear, LETRAS_ADIVINA, CAMPAMENTOS, CIMA, distractores, empezarEscalada, fraseConHueco, fraseEntera, fraseSinPreposicion, HUECO, JUEGOS, leerTarjetas, normaliza, opcionesFamilia, opcionesPhrasal, opcionesPreposicion,
   palabrasDeRonda, pasoEscalada, piezasPhrasal, preposicionesDe, primera, progreso, responder, rondaDelDia, seConfunden, sirve, sumarDias, veVocabulario, type Tarjetas,
 } from './motor';
 
@@ -308,5 +308,37 @@ describe('la escalada', () => {
     expect(r.length).toBeGreaterThan(CIMA);
     expect(r.length).toBeLessThanOrEqual(40);
     expect(new Set(r).size).toBe(r.length);
+  });
+});
+
+describe('True or false', () => {
+  it('la mitad de las cartas dicen la verdad y las falsas llevan el significado de otra que no se confunde', () => {
+    const azar = semilla(7);
+    let verdades = 0;
+    for (const p of V.palabras) {
+      const c = cartaVerdad(p, azar);
+      if (c.verdad) { verdades++; expect(c.es).toBe(primera(p)); continue; }
+      const de = V.palabras.find((q) => primera(q) === c.es && !seConfunden(p, q));
+      expect(de, `${p.id}: ${c.es}`).toBeDefined();
+      expect(c.es).not.toBe(primera(p));
+    }
+    expect(verdades / V.palabras.length).toBeGreaterThan(0.35);
+    expect(verdades / V.palabras.length).toBeLessThan(0.65);
+  });
+});
+
+describe('Guess the word', () => {
+  it('solo palabras sueltas de 4 a 9 letras, y hay bastantes', () => {
+    const suyas = V.palabras.filter((p) => sirve('adivina', p));
+    for (const p of suyas) expect(LETRAS_ADIVINA.test(p.dice)).toBe(true);
+    expect(sirve('adivina', V.palabras.find((p) => p.dice.includes(' '))!)).toBe(false);
+    expect(suyas.length).toBeGreaterThan(60);
+  });
+  it('colorea como Wordle, también con letras repetidas', () => {
+    expect(colorear('deadline', 'deadline').every((c) => c === 'bien')).toBe(true);
+    expect(colorear('brief', 'fibre')).toEqual(['otra', 'otra', 'otra', 'otra', 'otra']);
+    // Solo hay una «e» en «brief»: la primera «e» del intento va en amarillo y las otras dos en gris.
+    expect(colorear('brief', 'eerie')).toEqual(['otra', 'no', 'otra', 'otra', 'no']);
+    expect(colorear('apology', 'xxxxxxx')).toEqual(Array(7).fill('no'));
   });
 });

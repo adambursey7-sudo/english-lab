@@ -72,3 +72,23 @@
 .voc-montanero { transition: transform 0.45s ease-out; }
 .voc-aviso { min-height: 2.9em; text-align: center; }
 @media (prefers-color-scheme: dark) { .voc-monte { background: #1d2b33; } }
+
+/* True or false */
+.voc-verdad { text-align: center; transition: background-color .2s, border-color .2s; }
+.voc-verdad.ok { background: var(--ok-soft); border-color: var(--ok); }
+.voc-verdad.ko { background: var(--pen-soft); border-color: var(--pen); }
+.voc-vf { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.voc-vf .btn { min-height: 56px; font-size: 1.1rem; margin: 0; }
+
+/* Guess the word */
+.voc-pista { text-align: center; }
+.voc-rejilla { display: grid; gap: 5px; justify-content: center; margin: 4px 0; }
+.voc-fila-letras { display: grid; grid-template-columns: repeat(var(--letras), minmax(0, 38px)); gap: 5px; }
+.voc-letra { aspect-ratio: 1; display: grid; place-items: center; border: 2px solid var(--line); border-radius: 6px; font-weight: 700; font-size: 1.15rem; text-transform: uppercase; background: var(--paper2); }
+.voc-letra.bien, .voc-teclado .bien { background: #4e7a2e; border-color: #4e7a2e; color: #fff; }
+.voc-letra.otra, .voc-teclado .otra { background: #e9b949; border-color: #e9b949; color: #2c2100; }
+.voc-letra.no, .voc-teclado .no { background: #7d766b; border-color: #7d766b; color: #fff; }
+.voc-teclado { display: grid; gap: 6px; margin-top: 4px; }
+.voc-teclado > div { display: flex; gap: 4px; justify-content: center; }
+.voc-teclado button { flex: 1 1 0; max-width: 40px; min-height: 48px; padding: 0; border: 0; border-radius: 6px; background: var(--line); color: inherit; font: inherit; font-weight: 700; text-transform: uppercase; cursor: pointer; touch-action: manipulation; }
+.voc-teclado button.ancha { flex: 1.6 1 0; max-width: 64px; font-size: .78rem; }

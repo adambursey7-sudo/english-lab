@@ -4,7 +4,7 @@ import { nuevoId } from '../motor/intentos';
 import { sonar } from '../motor/sonidos';
 import { VOCABULARIO, type Ficha } from './datos';
 import { cerrarAbierta, guardarAbierta, subirRondas } from './envio';
-import { Contrarreloj, Emparejar, Escalada, Parejas, Serie } from './Juegos';
+import { Adivina, Contrarreloj, Emparejar, Escalada, Parejas, Serie, Verdad } from './Juegos';
 import { apuntar, JUEGOS, leerTarjetas, palabrasDeRonda, primera, progreso, rondaDelDia, sirve, type JuegoSuelto, type Paso, type TipoJuego } from './motor';
 import './vocabulario.css';
 
@@ -24,7 +24,7 @@ type QueJuega = TipoJuego | 'ronda';
 interface Partida { que: QueJuega; id: string; palabras: Ficha[]; pasos: Paso[] }
 interface Resultado { p: Ficha; bien: boolean }
 
-/** Vocabulario: la ronda del día arriba y, debajo, la sala con los once juegos. */
+/** Vocabulario: la ronda del día arriba y, debajo, la sala con los trece juegos. */
 export function Vocabulario({ perfil, empezarRonda = false, onSalir }: { perfil: Perfil; /** Entrar ya jugando la ronda (desde el botón del inicio). */ empezarRonda?: boolean; onSalir: () => void }) {
   const [listaId, setListaId] = useState(() => listaGuardada(perfil.id));
   const lista = VOCABULARIO.listas.find((l) => l.id === listaId);
@@ -121,6 +121,8 @@ export function Vocabulario({ perfil, empezarRonda = false, onSalir }: { perfil:
             : partida.que === 'parejas' ? <Parejas palabras={partida.palabras} {...avisos} />
               : partida.que === 'contrarreloj' ? <Contrarreloj palabras={partida.palabras} {...avisos} />
                 : partida.que === 'escalada' ? <Escalada palabras={partida.palabras} {...avisos} />
+                  : partida.que === 'verdad' ? <Verdad palabras={partida.palabras} {...avisos} />
+                    : partida.que === 'adivina' ? <Adivina palabras={partida.palabras} {...avisos} />
                   : <Serie pasos={partida.pasos} {...avisos} />}
         </main>
       </div>
