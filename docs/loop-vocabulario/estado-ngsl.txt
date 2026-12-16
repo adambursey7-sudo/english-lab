@@ -104,8 +104,21 @@ SIGUIENTE
   las listas son solo ~0,13 MB comprimido de eso: el peso grande viene de otras partes (no tocar, contárselo a Adam).
 - Otras listas libres (mismo sitio, CC BY-SA 4.0): NGSL-Spoken, BSL (negocios), TSL (TOEIC). Ninguna hace falta para
   2.º Bach; PROPONER a Adam, no hacer sin su sí.
+PUNTO 4 (16/12, commits ad1bbc4 y f4dbfb9): PROGRAMADO
+- Inicio y sala: «Today: X of 10» (aciertos de hoy) + Teide semanal (registro.ts: 25 m por acierto, paradas reales, lunes a
+  la costa, cimas contadas). Sin el total de palabras. «Keep going» solo con la barra a medias.
+- «My words» (botón en el inicio y en la sala): para hoy + «Review them now», difíciles, nunca falladas, por tipo, por semana,
+  por lista. Tarjetas con `desde` y `aprendida` (campos nuevos, misma clave); días en english-lab.vocabulario-dias:<perfil>.
+- «Which words?» en dos filas (cabecera `# fila: everyday` en NGSL y NAWL); en «All», lo de clase y su nivel primero
+  (NIVELES_EXAMEN en registro.ts).
+- 745 pruebas y recorrido en verde (validar.test y el PIN fallan solo con el PC cargado: pasan solos). /code-review medium: 6
+  avisos, todos arreglados.
 SIGUIENTE
-- PUNTO 4: programar 1a (Main: hoy X de 10 + Teide en vez de racha), 1b (registro «My words»), 1c (dos filas
+- Entrada en la página de bocetos con capturas (4-inicio-despues no enseña la tarjeta: hacer una de la tarjeta), abrir la
+  app en el PC a Adam, boceto final con Cambios/Mejoras, /security-review, LEEME (NAWL entera).
+- Mejorable: escalador pequeño; nombres de paradas en el dibujo.
+- Vuelta a Canarias e históricos: coordinar con la sesión de la clasificación.
+- (viejo) PUNTO 4: programar 1a (Main: hoy X de 10 + Teide en vez de racha), 1b (registro «My words»), 1c (dos filas
   «Your course» / «Everyday words» y «All» con clase y nivel primero) y el Teide semanal. Con pruebas y en el recorrido.
   Empezar leyendo la pantalla actual de vocabulario (src/vocabulario/*.tsx) y motor.ts.
 - Luego: buscar otras listas libres; programar 1a, 1b, 1c y el Teide. Luego buscar otras listas libres (si la licencia no está clara, preguntar a Adam).
