@@ -41,8 +41,8 @@ const errores = [];
 async function movil(alumno, opciones = {}) {
   const c = await navegador.newContext({ viewport: { width: 390, height: 844 }, deviceScaleFactor: 1.5, isMobile: true, hasTouch: true, ...opciones });
   if (alumno) await c.addInitScript((a) => localStorage.setItem('english-lab.sesion', `${a}:1234`), alumno);
-  // El dictado mira qué mp3 sonó: que la lista de descargas del navegador no se llene con los módulos de Vite.
-  await c.addInitScript(() => performance.setResourceTimingBufferSize(100000));
+  // El dictado mira qué mp3 sonó: se apunta cada vez que la app manda sonar un audio.
+  await c.addInitScript(() => { const tocar = HTMLMediaElement.prototype.play; HTMLMediaElement.prototype.play = function () { window.__ultimoAudio = this.src; return tocar.call(this); }; });
   const p = await c.newPage();
   p.on('pageerror', (e) => errores.push(e.message));
   p.on('console', (m) => { if (m.type() === 'error') errores.push(m.text()); });
@@ -68,7 +68,7 @@ async function contestar(p, bien) {
     if (/Write it in English/.test(enunciado)) {
       // Dos palabras pueden tener la misma traducción (pick up / collect: «recoger»): vale la del último audio que sonó.
       const es = txt('.voc-significado');
-      const oido = performance.getEntriesByType('resource').map((r) => r.name).filter((n) => /\.mp3/.test(n)).at(-1) ?? '';
+      const oido = window.__ultimoAudio ?? '';
       const suena = (q) => oido.includes(`/${nombreAudio(q)}.mp3`);
       return { juego: 'dictado', escribir: bien ? todas.filter((q) => q.es === es).sort((a, b) => suena(b) - suena(a)).map((q) => q.dice) : ['zzz'] };
     }
@@ -194,6 +194,7 @@ prueba('El inicio enseña lo de hoy y el Teide, sin el total de palabras',
   bienHoy >= buenas && new RegExp(`Today: ${Math.min(10, bienHoy)} of 10`).test(tarjeta) && tarjeta.includes(`${(bienHoy * 25).toLocaleString('en-GB')} m this week`) && !/seen|of \d{3,}/.test(tarjeta) && (await p.locator('.voc-ronda .escalador').count()) === 1,
   tarjeta.replace(/\n/g, ' · '));
 prueba('Con la barra de hoy a medias dice «Keep going»; llena, «Start»', (await p.locator('.voc-ronda .btn').first().innerText()) === (bienHoy < 10 ? 'Keep going' : 'Start'));
+await p.locator('.voc-ronda').scrollIntoViewIfNeeded();
 await foto(p, '4-inicio-despues');
 
 // ---- 2a. «My words»: el registro, desde el inicio ----

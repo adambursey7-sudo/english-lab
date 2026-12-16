@@ -246,7 +246,8 @@ function Teide({ metros: m }: { metros: number }) {
       <polyline className="subido" points={subido} />
       {puntos.map(([a, b], k) => <circle key={k} className={k <= i ? 'parada hecha' : 'parada'} cx={a} cy={b} r={k === PARADAS.length - 1 ? 4 : 3} />)}
       <text className="cima" x={puntos.at(-1)![0] + 8} y={puntos.at(-1)![1] + 2}>3,715 m</text>
-      <g className="escalador" transform={`translate(${yo[0]} ${yo[1]})`}>
+      {sig && i + 1 < PARADAS.length - 1 && <text className="meta" x={puntos[i + 1][0] + 6} y={puntos[i + 1][1] + 14}>{sig.nombre}</text>}
+      <g className="escalador" transform={`translate(${yo[0]} ${yo[1]}) scale(1.6)`}>
         <line x1="0" y1="-4" x2="0" y2="-13" />
         <circle cx="0" cy="-16" r="3" />
         <rect x="-5" y="-12" width="4" height="6" rx="1" />

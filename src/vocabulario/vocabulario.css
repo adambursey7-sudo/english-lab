@@ -69,7 +69,8 @@
 .voc-teide .parada { fill: var(--navy); stroke: var(--navy-ink2); stroke-width: 1.5; }
 .voc-teide .parada.hecha { fill: #f3d27c; stroke: #f3d27c; }
 .voc-teide .cima { fill: var(--navy-ink); font-size: 11px; font-weight: 700; }
-.voc-teide .escalador { stroke: #fff; stroke-width: 2; stroke-linecap: round; fill: #fff; }
+.voc-teide .meta { fill: #f3d27c; font-size: 10px; font-weight: 700; }
+.voc-teide .escalador { stroke: #fff; stroke-width: 1.6; stroke-linecap: round; fill: #fff; }
 .voc-teide .escalador rect { fill: #e0603a; stroke: none; }
 .voc-teide .bandera { fill: #e0603a; stroke: none; }
 .voc-subida { margin: 6px 0 0; font-weight: 700; color: var(--ok); }
