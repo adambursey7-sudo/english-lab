@@ -15,6 +15,7 @@ import { etiquetaExamenes, examenesDe, type Perfil } from '../motor/perfiles';
 import { Clasificacion } from '../vocabulario/Clasificacion';
 import { veVocabulario } from '../vocabulario/motor';
 import { TarjetaVocabulario } from '../vocabulario/Pantalla';
+import { TarjetaGramatica } from '../gramatica/Pantalla';
 
 /** Una frase corta por destreza para la tarjeta. */
 const LEMA: Record<Destreza, string> = {
@@ -43,13 +44,14 @@ interface Props {
   onConsejos: () => void;
   /** Vocabulario: `true` = directo a la ronda del día; `false` = a la lista de juegos. */
   onVocabulario: (ronda: boolean) => void;
+  onGramatica: () => void;
   /** Un ejercicio que se dejó a medias (cerró la app): se ofrece seguir donde estaba o descartarlo. */
   borrador?: { titulo: string; i: number; total: number };
   onContinuar?: () => void;
   onDescartar?: () => void;
 }
 
-export function Inicio({ perfil, onEmpezar, onResultados, onCambiarPerfil, onConsejos, onVocabulario, borrador, onContinuar, onDescartar }: Props) {
+export function Inicio({ perfil, onEmpezar, onResultados, onCambiarPerfil, onConsejos, onVocabulario, onGramatica, borrador, onContinuar, onDescartar }: Props) {
   const marca = leerMarca();
   const examenes = examenesDe(perfil);
   const [examen, setExamen] = useState<Examen>(perfil?.examen ?? 'c1');
@@ -212,8 +214,9 @@ export function Inicio({ perfil, onEmpezar, onResultados, onCambiarPerfil, onCon
           </div>
         )}
 
-        {/* El vocabulario sale en todos los exámenes: las palabras valen para todos. Los puntos solo suman en la PAU (ver servidor). */}
+        {/* El vocabulario y la gramática salen en todos los exámenes. Sus puntos suman en cada examen de la ficha del alumno (ver servidor). */}
         {perfil && veVocabulario(perfil) && <TarjetaVocabulario perfil={perfil} onRonda={() => onVocabulario(true)} onJuegos={() => onVocabulario(false)} />}
+        {perfil && veVocabulario(perfil) && <TarjetaGramatica onEntrar={onGramatica} />}
         {perfil && <Clasificacion key={perfil.id} perfil={perfil} examen={examen} />}
 
         <form className="buscar-codigo" onSubmit={buscarCodigo}>

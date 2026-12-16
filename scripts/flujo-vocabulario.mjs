@@ -315,9 +315,12 @@ for (const titulo of await p.locator('.lista .tarjeta b').allInnerTexts()) {
         const m = await import('/src/vocabulario/motor.ts');
         return VOCABULARIO.palabras.filter((q) => m.primera(q) === t).map((q) => q.dice);
       }, t);
+      // Con la última palabra se acaba el juego y el cuadro desaparece: entonces no se busca más.
+      const cuadro = p.locator('.voc-escribir-lluvia input');
       for (const c of candidatas) {
-        await p.locator('.voc-escribir-lluvia input').fill(c);
-        if ((await p.locator('.voc-escribir-lluvia input').inputValue()) === '') break;
+        if ((await cuadro.count()) === 0) break;
+        await cuadro.fill(c, { timeout: 2000 }).catch(() => {});
+        if ((await cuadro.count()) === 0 || (await cuadro.inputValue({ timeout: 1000 }).catch(() => '')) === '') break;
       }
       if (i === 1) await foto(p, '6-Word-rain');
       await cabe(p, titulo);
@@ -376,6 +379,36 @@ for (const titulo of await p.locator('.lista .tarjeta b').allInnerTexts()) {
 const faltan = await p.evaluate(async () => { const { VOCABULARIO, nombreAudio } = await import('/src/vocabulario/datos.ts'); const n = [...new Set(VOCABULARIO.palabras.map(nombreAudio))]; const r = await Promise.all(n.map(async (x) => { const q = await fetch(`/vocab/${x}.mp3`, { method: 'HEAD' }); return (q.headers.get('content-type') ?? '').startsWith('audio') ? '' : x; })); return r.filter(Boolean); });
 prueba('Todas las palabras tienen su audio', faltan.length === 0, faltan.join(', '));
 
+// ---- 4b. Gramática: la sala, la regla y una partida de Practice entera ----
+await p.getByRole('button', { name: 'Back', exact: true }).click();
+await p.locator('.gra-tarjeta .btn').click();
+prueba('La sala de gramática tiene los cuatro temas', (await p.locator('.lista .tarjeta').count()) === 4);
+await foto(p, '9-gramatica');
+await cabe(p, 'gramática');
+await p.locator('.lista .tarjeta', { hasText: 'Conditionals' }).click();
+prueba('Cada tema empieza con la regla y sus dos juegos', (await p.locator('.gra-regla li').count()) >= 4 && (await p.locator('.lista .tarjeta').count()) === 2);
+await foto(p, '9-gramatica-regla');
+await p.locator('.lista .tarjeta', { hasText: 'Practice' }).click();
+let escritas = 0;
+for (let i = 0; i < 30 && (await p.locator('.nota-grande').count()) === 0; i++) {
+  if (await p.locator('.gra-reescribir').count()) {
+    if (escritas === 0) await foto(p, '9-gramatica-reescribir');
+    escritas++;
+    await p.locator('.gra-reescribir input').fill('had studied');
+    await p.getByRole('button', { name: 'Check' }).click();
+  } else {
+    if (i === 0) await foto(p, '9-gramatica-elegir');
+    await p.locator('.gra-opciones .voc-opcion').first().click();
+  }
+  await p.locator('.voc-respuesta').waitFor();
+  if (i === 1) await foto(p, '9-gramatica-respuesta');
+  await cabe(p, 'gramática');
+  await p.getByRole('button', { name: /^(Next|Finish)$/ }).click();
+}
+const finGramatica = (await p.locator('.cifra').innerText().catch(() => 'no termina')).replace(/\s+/g, ' ');
+prueba('Practice termina: 10 preguntas, con alguna de escribir', /^\d+ of 10$/.test(finGramatica) && escritas >= 2, `${finGramatica}, ${escritas} escritas`);
+await foto(p, '9-gramatica-fin');
+
 // ---- 5. Quién ve qué ----
 const c1 = await movil('eduardo');
 await c1.waitForTimeout(800);
@@ -389,7 +422,7 @@ await c1.waitForSelector('.voc-tabla li');
 prueba('Y en la PAU ve el vocabulario y su clasificación', (await c1.locator('.voc-ronda').count()) === 1 && /Josito/.test(await c1.locator('.voc-tabla').innerText()));
 await foto(c1, '7-c1-en-pau');
 const invitado = await movil(null);
-prueba('El invitado no ve ni vocabulario ni clasificación', (await invitado.locator('.voc-ronda, .voc-tabla').count()) === 0);
+prueba('El invitado no ve ni vocabulario, ni gramática, ni clasificación', (await invitado.locator('.voc-ronda, .gra-tarjeta, .voc-tabla').count()) === 0);
 const profe = await movil('adam');
 await profe.locator('.fichas .ficha', { hasText: 'PAU' }).first().click();
 await profe.waitForSelector('.voc-tabla li');
