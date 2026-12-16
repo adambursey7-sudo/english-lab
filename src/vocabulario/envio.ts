@@ -94,16 +94,49 @@ async function vaciar(enviar: typeof fetch): Promise<void> {
 
 // ---- Clasificación ----
 
+// Las reglas y los cálculos están en servidor/clasificacion.mjs; aquí solo se comprueba lo que llega.
+
 export interface Puesto { nombre: string; puntos: number; yo: boolean }
-export interface Clasificacion { desde: string; grupos: Partial<Record<Examen, Puesto[]>> }
+export interface Medallas { oro: number; plata: number; bronce: number }
+/** Una fila de la semana: puntos (con el bono de constancia), días con práctica, % de aciertos y cambio desde ayer. */
+export interface FilaSemana extends Puesto { dias: number; acierto: number; cambio: number | 'nuevo' | null; medallas: Medallas }
+export interface FilaMejora { nombre: string; yo: boolean; mejora: number; ahora: number; antes: number }
+export interface FilaTrimestre extends Puesto { podios: number }
+export interface FilaPasada extends Puesto { puesto: number }
+export type Categoria = 'reading' | 'listening' | 'vocab' | 'grammar';
+export const CATEGORIAS: Categoria[] = ['reading', 'listening', 'vocab', 'grammar'];
+export interface TablaExamen { semana: FilaSemana[]; porDestreza: Record<Categoria, Puesto[]>; mejora: FilaMejora[]; trimestre: FilaTrimestre[]; pasada: FilaPasada[] }
+export interface Insignia { id: string; nombre: string; hecha: boolean; llevo: number; meta: number }
+/** `todo` es la tabla general (todos los exámenes juntos). */
+export type ClaveTabla = Examen | 'todo';
+export interface Clasificacion {
+  desde: string;
+  hasta: string;
+  hoy: string;
+  trimestre: { nombre: string; desde: string };
+  tablas: Partial<Record<ClaveTabla, TablaExamen>>;
+  yo: { semanas: { desde: string; puntos: number }[]; racha: number; mejorRacha: number; insignias: Insignia[] };
+}
+
+const esObj = (x: unknown): x is Record<string, unknown> => !!x && typeof x === 'object' && !Array.isArray(x);
+const num = (x: unknown) => typeof x === 'number' && Number.isFinite(x);
+const lista = (x: unknown, fila: (p: Record<string, unknown>) => boolean) => Array.isArray(x) && x.every((p) => esObj(p) && fila(p));
+const puesto = (p: Record<string, unknown>) => typeof p.nombre === 'string' && num(p.puntos) && typeof p.yo === 'boolean';
+const filaSemana = (p: Record<string, unknown>) => puesto(p) && num(p.dias) && num(p.acierto) && (p.cambio === null || p.cambio === 'nuevo' || num(p.cambio)) && esObj(p.medallas) && num(p.medallas.oro) && num(p.medallas.plata) && num(p.medallas.bronce);
+const tablaBien = (t: unknown) => esObj(t) && lista(t.semana, filaSemana) && esObj(t.porDestreza) && CATEGORIAS.every((c) => lista((t.porDestreza as Record<string, unknown>)[c], puesto))
+  && lista(t.mejora, (p) => typeof p.nombre === 'string' && typeof p.yo === 'boolean' && num(p.mejora) && num(p.ahora) && num(p.antes))
+  && lista(t.trimestre, (p) => puesto(p) && num(p.podios)) && lista(t.pasada, (p) => puesto(p) && num(p.puesto));
 
 /** Lo que llega del servidor o del móvil, comprobado: si no tiene la forma esperada, no hay clasificación. */
 export function validarClasificacion(x: unknown): Clasificacion | null {
-  if (!x || typeof x !== 'object') return null;
-  const { desde, grupos } = x as { desde?: unknown; grupos?: unknown };
-  if (typeof desde !== 'string' || !grupos || typeof grupos !== 'object') return null;
-  const bien = Object.values(grupos).every((g) => Array.isArray(g) && g.every((p: Partial<Puesto> | null) => p && typeof p.nombre === 'string' && typeof p.puntos === 'number' && typeof p.yo === 'boolean'));
-  return bien ? { desde, grupos: grupos as Clasificacion['grupos'] } : null;
+  if (!esObj(x) || x.version !== 2) return null;
+  const { desde, hasta, hoy, trimestre, tablas, yo } = x;
+  if (typeof desde !== 'string' || typeof hasta !== 'string' || typeof hoy !== 'string') return null;
+  if (!esObj(trimestre) || typeof trimestre.nombre !== 'string' || typeof trimestre.desde !== 'string') return null;
+  if (!esObj(tablas) || !Object.values(tablas).every(tablaBien)) return null;
+  if (!esObj(yo) || !num(yo.racha) || !num(yo.mejorRacha) || !lista(yo.semanas, (s) => typeof s.desde === 'string' && num(s.puntos))) return null;
+  if (!lista(yo.insignias, (i) => typeof i.id === 'string' && typeof i.nombre === 'string' && typeof i.hecha === 'boolean' && num(i.llevo) && num(i.meta))) return null;
+  return x as unknown as Clasificacion;
 }
 
 /** El lunes de la semana de `d`, en la hora del móvil: «2026-12-14». */
@@ -146,6 +179,6 @@ export async function pedirClasificacion(enviar: typeof fetch = fetch): Promise<
 }
 
 /** Puestos con los empates en el mismo número: 1, 2, 2, 4. */
-export function conPuesto(lista: Puesto[]): (Puesto & { puesto: number })[] {
+export function conPuesto<T extends Puesto>(lista: T[]): (T & { puesto: number })[] {
   return lista.map((p) => ({ ...p, puesto: 1 + lista.filter((q) => q.puntos > p.puntos).length }));
 }

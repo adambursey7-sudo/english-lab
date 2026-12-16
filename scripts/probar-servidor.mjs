@@ -71,26 +71,27 @@ prueba('Cada alumno recibe solo sus notas', (await (await fetch(`${base}/api/not
 // --- Vocabulario y clasificación (antes de bloquear a luis) ---
 const luis = alumno('luis', '4321');
 const ronda = (id, aciertos, extra = {}) => post('/api/vocabulario', JSON.stringify({ id, fecha: new Date().toISOString(), juego: 'ronda', aciertos, total: 10, ...extra }), json(luis));
+const BONO = 10; // 10 puntos por cada día con 5 preguntas o más
 const tabla = async (h) => (await fetch(`${base}/api/clasificacion`, { headers: h })).json();
 prueba('Sin puntos, todas las tablas salen vacías', Object.values((await tabla(luis)).grupos).every((g) => g.length === 0));
 prueba('Ronda de vocabulario: 201', (await ronda('ronda00001', 8)).status === 201);
-prueba('La misma ronda otra vez no cuenta doble: 200', (await ronda('ronda00001', 8)).status === 200 && (await tabla(luis)).grupos.pau[0].puntos === 8);
+prueba('La misma ronda otra vez no cuenta doble: 200', (await ronda('ronda00001', 8)).status === 200 && (await tabla(luis)).grupos.pau[0].puntos === 8 + BONO);
 prueba('Ronda sin id o vacía: 400', (await ronda('', 8)).status === 400 && (await ronda('ronda00002', 0, { total: 0 })).status === 400);
-prueba('Aciertos inflados se recortan al total', (await ronda('ronda00003', 9999)).status === 201 && (await tabla(luis)).grupos.pau[0].puntos === 18);
+prueba('Aciertos inflados se recortan al total', (await ronda('ronda00003', 9999)).status === 201 && (await tabla(luis)).grupos.pau[0].puntos === 18 + BONO);
 for (let i = 0; i < 6; i++) await ronda(`rondatope${i}`, 10);
-prueba('Tope de 60 puntos de vocabulario al día', (await tabla(luis)).grupos.pau[0].puntos === 60);
+prueba('Tope de 60 puntos de vocabulario al día (más 10 por haber practicado hoy)', (await tabla(luis)).grupos.pau[0].puntos === 60 + BONO);
 await ronda('rondavieja1', 10, { fecha: new Date(Date.now() - 8 * 86_400_000).toISOString() });
-prueba('Lo de hace más de una semana no suma', (await tabla(luis)).grupos.pau[0].puntos === 60);
+prueba('Lo de hace más de una semana no suma', (await tabla(luis)).grupos.pau[0].puntos === 60 + BONO);
 prueba('El vocabulario de Luis (PAU) no sale en las tablas de otros exámenes', Object.entries((await tabla(luis)).grupos).every(([e, g]) => e === 'pau' || g.length === 0));
 await post('/api/vocabulario', JSON.stringify({ id: 'rondaeva001', fecha: new Date().toISOString(), juego: 'ronda', aciertos: 6, total: 10 }), json(alumno('eva', '7777')));
-{ const g = (await tabla(luis)).grupos; prueba('El vocabulario suma en cada uno de los exámenes de su ficha, y solo en esos', g.b2[0]?.puntos === 6 && g.b1can[0]?.puntos === 6 && g.pau.length === 1 && g.c1.length === 0 && g.b1.length === 0, JSON.stringify(g)); }
+{ const g = (await tabla(luis)).grupos; prueba('El vocabulario suma en cada uno de los exámenes de su ficha, y solo en esos', g.b2[0]?.puntos === 6 + BONO && g.b1can[0]?.puntos === 6 + BONO && g.pau.length === 1 && g.c1.length === 0 && g.b1.length === 0, JSON.stringify(g)); }
 // Un móvil con el reloj adelantado: la ronda se guarda con la hora del servidor (si no, el domingo a medianoche contaría en dos semanas).
 await ronda('rondafutura1', 1, { fecha: new Date(Date.now() + 45_000).toISOString() });
 prueba('Una fecha adelantada se guarda como «ahora», nunca en el futuro', JSON.parse(readFileSync(join(datos, 'vocabulario', 'luis.json'), 'utf8')).every((r) => Date.parse(r.fecha) <= Date.now()));
 const intentoC1 = (id, aciertos) => post('/api/intento', JSON.stringify({ id, fecha: new Date().toISOString(), segundos: 60, partes: [{ ejercicio: 'c1-x', examen: 'c1', destreza: 'listening', numero: 1, parte: 1, nombreParte: 'x', aciertos, total: 8, vacias: 0, segundos: 60, respuestas: {} }] }), json());
 await intentoC1('intentoaaa1', 5); await intentoC1('intentoaaa2', 7); await intentoC1('intentoaaa3', 3);
 const deAna = await tabla(alumno());
-prueba('Del mismo ejercicio cuenta solo la mejor vez', deAna.grupos.c1[0].puntos === 7 && deAna.grupos.c1[0].yo === true);
+prueba('Del mismo ejercicio cuenta solo la mejor vez', deAna.grupos.c1[0].puntos === 7 + BONO && deAna.grupos.c1[0].yo === true);
 prueba('Todos ven todas las tablas, sin más datos que nombre y puntos', deAna.grupos.pau.length === 1 && Object.keys(deAna.grupos.pau[0]).join() === 'nombre,puntos,yo' && deAna.grupos.pau[0].yo === false);
 const deProfe = await tabla(alumno('profe', '9999'));
 prueba('El profesor ve todos los exámenes y no compite', deProfe.grupos.c1.length === 1 && deProfe.grupos.pau.length === 1 && !JSON.stringify(deProfe).includes('Profe'));
@@ -99,8 +100,14 @@ prueba('Clasificación sin PIN: 401', (await fetch(`${base}/api/clasificacion`))
 await tabla(luis);
 prueba('Otro intento de Ana: 201', (await intentoC1('intentoaaa4', 8)).status === 201);
 const trasOtro = await tabla(luis);
-prueba('La tabla guardada se rehace al entrar puntos nuevos', trasOtro.grupos.c1[0].puntos === 8);
+prueba('La tabla guardada se rehace al entrar puntos nuevos', trasOtro.grupos.c1[0].puntos === 8 + BONO);
 prueba('«Tú» depende de quién pide la tabla, no de quién la pidió antes', trasOtro.grupos.c1[0].yo === false && trasOtro.grupos.pau[0].yo === true && (await tabla(alumno())).grupos.c1[0].yo === true);
+{
+  const v = await tabla(alumno());
+  const general = v.tablas?.todo?.semana ?? [];
+  prueba('Tabla general con todos, porcentaje y días, sin ids de alumnos', v.version === 2 && general.length === 3 && general.every((p) => typeof p.acierto === 'number' && typeof p.dias === 'number') && !/"(ana|luis|eva)"/.test(JSON.stringify(v.tablas)), JSON.stringify(general));
+  prueba('Cada uno recibe sus insignias y sus semanas', Array.isArray(v.yo?.insignias) && v.yo.insignias.some((i) => i.id === 'racha5') && v.yo.semanas.at(-1)?.puntos > 0);
+}
 
 // --- Bloqueo por fallos (con luis) ---
 const codigos = [];

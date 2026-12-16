@@ -15,6 +15,7 @@ import { fileURLToPath } from 'node:url';
 import { consultar, limpiaContexto, limpiaPalabra } from './diccionario.mjs';
 import { avisarPorCorreo, correoAviso, correoIntento, enlaceApp, reintentarPendientes, unaLinea } from './correo.mjs';
 import { archivoPines, leerPines, pinVale } from './pines.mjs';
+import { calcular as calcularClasificacion, diaDe as diaClasificacion, hechosDe, vistaPara as vistaClasificacion } from './clasificacion.mjs';
 
 const AQUI = dirname(fileURLToPath(import.meta.url));
 const PUERTO = Number(process.env.PUERTO ?? 4180);
@@ -281,8 +282,6 @@ const resumenIntento = (i) => ({ id: i.id, alumno: i.alumno, nombre: nombreDe(i.
 // ---- vocabulario y clasificación de la semana ----
 const carpetaVocabulario = join(RAIZ, 'vocabulario');
 const MAX_RONDAS = 3000;
-/** Puntos de vocabulario que cuentan al día: jugar mucho suma, pero no se gana la semana repitiendo rondas. */
-const TOPE_VOCABULARIO_DIA = 60;
 const rondas = new Map();
 /** Las rondas de vocabulario de un alumno (en memoria después de leerlas: solo este servidor escribe ahí). */
 function rondasDe(alumno) {
@@ -302,51 +301,21 @@ function rondasDe(alumno) {
   rondas.set(alumno, lista);
   return lista;
 }
-const dosCifras = (n) => String(n).padStart(2, '0');
-const diaDe = (d) => `${d.getFullYear()}-${dosCifras(d.getMonth() + 1)}-${dosCifras(d.getDate())}`;
-const lunesDe = (d) => new Date(d.getFullYear(), d.getMonth(), d.getDate() - ((d.getDay() + 6) % 7));
+/** Todo lo que ha hecho un alumno (partes de examen y rondas), en el formato de `clasificacion.mjs`. */
+const hechosAlumno = (alumno) => hechosDe(intentosDe(alumno), rondasDe(alumno));
 
-/** Puntos de un alumno en un examen desde el lunes: sus aciertos, contando solo la mejor vez de cada ejercicio. El
- *  vocabulario suma en la tabla de cada uno de sus exámenes (los de su ficha), con el mismo tope al día en cada una. */
-function puntosDe(alumno, examen, desde) {
-  const mejor = new Map();
-  for (const i of intentosDe(alumno)) {
-    if (Date.parse(i.fecha) < desde) continue;
-    for (const p of i.partes) if (p.examen === examen) mejor.set(p.ejercicio, Math.max(mejor.get(p.ejercicio) ?? 0, p.aciertos));
-  }
-  let puntos = [...mejor.values()].reduce((s, n) => s + n, 0);
-  if (EXAMENES_DE.get(alumno)?.has(examen)) {
-    const dias = new Map();
-    for (const r of rondasDe(alumno)) {
-      const cuando = new Date(r.fecha);
-      if (cuando.getTime() >= desde) dias.set(diaDe(cuando), (dias.get(diaDe(cuando)) ?? 0) + r.aciertos);
-    }
-    for (const n of dias.values()) puntos += Math.min(TOPE_VOCABULARIO_DIA, n);
-  }
-  return puntos;
-}
-
-/** La clasificación de cada examen: solo nombres de pila y solo quien tiene puntos. Todos pueden hacer todos los exámenes,
- *  así que todos ven todas las tablas; hace falta el PIN. */
+/** La clasificación que ve un alumno (ver `clasificacion.mjs`): nombres de pila, puntos y sus propias insignias.
+ *  Todos pueden hacer todos los exámenes, así que todos ven todas las tablas; hace falta el PIN. */
 function clasificacionPara(alumno) {
-  const lunes = lunesDe(new Date());
-  const desde = diaDe(lunes);
-  if (tablaHecha?.desde !== desde) {
-    const alumnos = [...PERFILES.keys()].filter((a) => !PROFES.has(a));
-    const grupos = {};
-    for (const e of EXAMENES) {
-      grupos[e] = alumnos
-        .map((a) => ({ alumno: a, nombre: nombreDe(a), puntos: puntosDe(a, e, lunes.getTime()) }))
-        .filter((p) => p.puntos > 0)
-        .sort((a, b) => b.puntos - a.puntos || a.nombre.localeCompare(b.nombre, 'es'));
-    }
-    tablaHecha = { desde, grupos };
+  const ahora = Date.now();
+  const hoy = diaClasificacion(ahora);
+  if (tablaHecha?.hoy !== hoy) {
+    const alumnos = [...PERFILES.keys()].filter((a) => !PROFES.has(a)).map((a) => ({ id: a, nombre: nombreDe(a), suyos: EXAMENES_DE.get(a) ?? new Set(), hechos: hechosAlumno(a) }));
+    tablaHecha = calcularClasificacion(alumnos, EXAMENES, ahora);
   }
-  const grupos = {};
-  for (const e of EXAMENES) grupos[e] = tablaHecha.grupos[e].map((p) => ({ nombre: p.nombre, puntos: p.puntos, yo: p.alumno === alumno }));
-  return { desde, grupos };
+  return vistaClasificacion(tablaHecha, alumno, hechosAlumno(alumno), EXAMENES_DE.get(alumno) ?? new Set(), ahora);
 }
-/** La tabla ya calculada: vale hasta que entra un intento o una ronda, o cambia la semana. Recorre todo lo de todos los
+/** La tabla ya calculada: vale hasta que entra un intento o una ronda, o cambia el día. Recorre todo lo de todos los
  *  alumnos, y pedirla no tiene límite por hora: sin esto, pedirla sin parar dejaría el servidor sin atender a nadie más. */
 let tablaHecha = null;
 

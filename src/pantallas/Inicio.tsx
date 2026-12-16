@@ -214,10 +214,11 @@ export function Inicio({ perfil, onEmpezar, onResultados, onCambiarPerfil, onCon
           </div>
         )}
 
+        {/* La clasificación, arriba (decisión de Adam del 16/12). Reglas en servidor/clasificacion.mjs. */}
+        {perfil && <Clasificacion key={perfil.id} perfil={perfil} examen={examen} />}
         {/* El vocabulario y la gramática salen en todos los exámenes. Sus puntos suman en cada examen de la ficha del alumno (ver servidor). */}
         {perfil && veVocabulario(perfil) && <TarjetaVocabulario perfil={perfil} onRonda={() => onVocabulario(true)} onJuegos={() => onVocabulario(false)} />}
         {perfil && veVocabulario(perfil) && <TarjetaGramatica onEntrar={onGramatica} />}
-        {perfil && <Clasificacion key={perfil.id} perfil={perfil} examen={examen} />}
 
         <form className="buscar-codigo" onSubmit={buscarCodigo}>
           <input type="text" inputMode="text" autoCapitalize="characters" autoComplete="off" spellCheck={false} placeholder="Buscar examen por código: C1-003" aria-label="Código del examen" value={codigoTexto} onChange={(e) => { setCodigoTexto(e.target.value); setAvisoCodigo(''); }} />

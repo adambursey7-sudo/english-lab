@@ -34,11 +34,18 @@ describe('rondas que esperan para subir', () => {
   });
 });
 
+/** Una tabla con la forma que manda el servidor (versión 2). */
+const tablaV2 = (desde = lunesDe()) => {
+  const fila = { nombre: 'Ana', puntos: 22, yo: true, dias: 1, acierto: 80, cambio: null, medallas: { oro: 0, plata: 0, bronce: 0 } };
+  const t = { semana: [fila], porDestreza: { reading: [], listening: [], vocab: [{ nombre: 'Ana', puntos: 12, yo: true }], grammar: [] }, mejora: [], trimestre: [{ nombre: 'Ana', puntos: 22, yo: true, podios: 0 }], pasada: [] };
+  return { version: 2, desde, hasta: desde, hoy: desde, trimestre: { nombre: 'Term 1', desde }, tablas: { todo: t, pau: t }, grupos: { pau: [{ nombre: 'Ana', puntos: 22, yo: true }] }, yo: { semanas: [{ desde, puntos: 22 }], racha: 1, mejorRacha: 1, insignias: [{ id: 'racha5', nombre: '5 days in a row', hecha: false, llevo: 1, meta: 5 }] } };
+};
+
 describe('clasificación', () => {
   it('la ronda que se quedó abierta al cerrar la app sube antes de pedir la tabla, una sola vez', async () => {
     guardarAbierta('ana', { id: 'abierta1', fecha: new Date().toISOString(), juego: 'ronda', aciertos: 3, total: 4 });
     guardarAbierta('ana', { id: 'abierta1', fecha: new Date().toISOString(), juego: 'ronda', aciertos: 4, total: 5 });
-    const enviar = contesta(200, { desde: lunesDe(), grupos: {} });
+    const enviar = contesta(200, tablaV2());
     await pedirClasificacion(enviar);
     await pedirClasificacion(enviar);
     const subidas = vi.mocked(enviar).mock.calls.filter(([u]) => String(u).endsWith('/api/vocabulario'));
@@ -46,14 +53,17 @@ describe('clasificación', () => {
     expect(JSON.parse(String(subidas[0][1]?.body))).toMatchObject({ id: 'abierta1', aciertos: 4, total: 5 });
   });
   it('guarda la de esta semana y olvida la de la anterior', async () => {
-    const desde = lunesDe();
-    const tabla = { desde, grupos: { pau: [{ nombre: 'Ana', puntos: 12, yo: true }] } };
+    const tabla = tablaV2();
     expect(await pedirClasificacion(contesta(200, tabla))).toEqual(tabla);
     expect(clasificacionGuardada('ana')).toEqual(tabla);
     expect(clasificacionGuardada('ana', new Date(Date.now() + 7 * 86_400_000))).toBeNull();
   });
-  it('rechaza lo que no tiene la forma esperada', () => {
-    for (const x of [null, {}, { desde: 'x' }, { desde: 'x', grupos: { pau: [null] } }, { desde: 'x', grupos: { pau: [{ nombre: 1 }] } }]) expect(validarClasificacion(x)).toBeNull();
+  it('rechaza lo que no tiene la forma esperada, también la tabla antigua', () => {
+    const rota = tablaV2();
+    rota.tablas.pau = { ...rota.tablas.pau, semana: [{ ...rota.tablas.pau.semana[0], cambio: 'x' as never }] };
+    const sinInsignias = { ...tablaV2(), yo: { ...tablaV2().yo, insignias: [null] } };
+    for (const x of [null, {}, { desde: 'x' }, { desde: 'x', grupos: { pau: [] } }, rota, sinInsignias]) expect(validarClasificacion(x)).toBeNull();
+    expect(validarClasificacion(tablaV2())).not.toBeNull();
   });
   it('los empates comparten puesto', () => {
     const p = (puntos: number) => ({ nombre: 'x', puntos, yo: false });

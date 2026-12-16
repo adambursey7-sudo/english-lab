@@ -56,11 +56,80 @@
 .voc-ronda .btn { background: #f3d27c; border-color: #f3d27c; color: #3b2519; }
 .voc-ronda .btn.sec { background: transparent; border-color: var(--navy-ink2); color: var(--navy-ink); }
 
-.voc-tabla { display: grid; gap: 8px; padding: 16px; border: 1px solid var(--line); border-radius: 14px; background: var(--paper2); }
-.voc-tabla ol { list-style: none; margin: 4px 0 0; padding: 0; display: grid; }
-.voc-tabla li { display: grid; grid-template-columns: 32px 1fr auto; align-items: center; gap: 10px; min-height: 46px; padding: 4px 8px; border-top: 1px solid var(--line); }
-.voc-tabla li b { font-family: var(--display); font-size: 20px; font-variant-numeric: tabular-nums; }
-.voc-tabla li.yo { background: var(--ok-soft); border-radius: 8px; font-weight: 600; }
+.voc-tabla { display: grid; gap: 10px; padding: 16px; border: 1px solid var(--line); border-radius: 14px; background: var(--paper2); }
+
+/* Clasificación (Clasificacion.tsx). Lo único llamativo es el podio; lo demás, tranquilo. */
+.clas-cab { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+.clas-quedan { font-size: 14px; font-weight: 600; color: var(--pen); }
+.clas-vistas { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border: 1.5px solid var(--line); border-radius: 12px; overflow: hidden; }
+.clas-vistas button { font: inherit; font-size: 13.5px; font-weight: 600; line-height: 1.2; color: var(--ink2); background: transparent; border: 0; border-left: 1.5px solid var(--line); min-height: 44px; padding: 4px 2px; cursor: pointer; }
+.clas-vistas button:first-child { border-left: 0; }
+.clas-vistas button[aria-pressed='true'] { background: var(--navy2); color: var(--navy-ink); }
+.clas-pildoras.clas-fichas button[aria-pressed='true'] { border-color: var(--ink); background: var(--ink); color: var(--paper2); }
+.clas-pildoras { display: flex; gap: 6px; overflow-x: auto; padding-bottom: 2px; }
+.clas-pildoras button { font: inherit; font-size: 13.5px; font-weight: 600; color: var(--ink); background: transparent; border: 1.5px solid var(--line); border-radius: 999px; min-height: 36px; padding: 2px 12px; white-space: nowrap; cursor: pointer; }
+.clas-pildoras button[aria-pressed='true'] { border-color: var(--ok); background: var(--ok-soft); color: var(--ok); }
+.clas-aviso { margin: 0; background: var(--marker); color: var(--marker-ink); border-radius: 10px; padding: 10px 12px; font-weight: 600; }
+.clas-pasada { margin: 0; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; font-size: 14.5px; }
+.clas-pasada > span { display: inline-flex; align-items: center; gap: 5px; }
+.clas-pasada > span.yo { font-weight: 700; }
+.clas-forma { justify-self: end; font-size: 14px; }
+
+.clas-med { display: inline-grid; place-items: center; min-width: 20px; height: 20px; padding: 0 4px; border-radius: 999px; font-size: 11.5px; font-weight: 700; }
+.clas-med.m1 { background: #f3d27c; color: #4a3300; }
+.clas-med.m2 { background: #d5d9d2; color: #30372c; }
+.clas-med.m3 { background: #dba57a; color: #3b2519; }
+.clas-medallas { display: inline-flex; gap: 3px; margin-left: 6px; vertical-align: 1px; }
+
+/* El podio: el primero en el centro y más alto. */
+.clas-podio { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: end; gap: 6px; margin-top: 4px; }
+.clas-escalon { display: grid; justify-items: center; align-content: end; gap: 2px; padding: 8px 4px 0; border-radius: 12px 12px 0 0; text-align: center; font-variant-numeric: tabular-nums; }
+.clas-escalon b { font-size: 15px; line-height: 1.15; overflow-wrap: anywhere; }
+.clas-escalon .clas-num { font-family: var(--display); font-size: 34px; font-weight: 700; line-height: 1; opacity: .55; margin-top: 4px; padding-bottom: 6px; }
+.clas-escalon.e1 { background: #f3d27c; color: #4a3300; min-height: 168px; }
+.clas-escalon.e2 { background: #d5d9d2; color: #30372c; min-height: 136px; }
+.clas-escalon.e3 { background: #dba57a; color: #3b2519; min-height: 116px; }
+.clas-escalon.yo { box-shadow: inset 0 0 0 3px var(--ok); }
+.clas-cara { display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; background: var(--paper2); color: var(--ink); font-family: var(--display); font-size: 19px; font-weight: 700; margin-bottom: 2px; }
+
+.clas-montana { width: 100%; max-width: 360px; justify-self: center; }
+.clas-montana .m-ladera { fill: var(--ok-soft); stroke: var(--ok); stroke-width: 2; }
+.clas-montana .m-nieve { fill: var(--paper2); }
+.clas-montana circle { fill: var(--line); stroke: var(--paper2); stroke-width: 2; }
+.clas-montana text { font: 700 12px var(--body); text-anchor: middle; fill: var(--ink); }
+.clas-montana .m-yo circle { fill: var(--pen); stroke-width: 3; }
+.clas-montana .m-yo text { fill: #fff; }
+
+.clas-lista { list-style: none; margin: 0; padding: 0; display: grid; }
+.clas-lista li { display: grid; grid-template-columns: 32px minmax(0, 1fr) auto; align-items: center; gap: 10px; min-height: 52px; padding: 6px 8px; border-top: 1px solid var(--line); }
+.clas-lista li.yo { background: var(--ok-soft); border-radius: 8px; border-top-color: transparent; }
+.clas-lista li.yo .clas-nombre { font-weight: 700; }
+.clas-quien { display: grid; gap: 2px; }
+.clas-quien small { color: var(--ink2); font-size: 12.5px; }
+.clas-barra { display: block; height: 5px; border-radius: 999px; background: var(--line); overflow: hidden; margin-top: 2px; }
+.clas-barra i { display: block; height: 100%; background: var(--ok); border-radius: 999px; }
+.clas-derecha { display: grid; justify-items: end; }
+.clas-derecha b { font-family: var(--display); font-size: 20px; font-variant-numeric: tabular-nums; }
+.clas-derecha small { font-size: 12px; font-weight: 700; }
+.clas-sube { color: var(--ok); }
+.clas-baja { color: var(--pen); }
+.clas-nuevo { color: var(--ink2); }
+
+.clas-evolucion { margin: 0; display: grid; gap: 2px; }
+.clas-evolucion polyline { fill: none; stroke: var(--ok); stroke-width: 3; stroke-linejoin: round; }
+.clas-evolucion circle { fill: var(--ok); }
+
+.clas-insignias { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(92px, 1fr)); gap: 12px 8px; }
+.clas-insignias li { display: grid; justify-items: center; gap: 4px; text-align: center; font-size: 13px; line-height: 1.2; color: var(--ink2); }
+.clas-insignias li b { font-weight: 600; }
+.clas-insignias small { font-size: 12px; }
+.clas-chapa { display: grid; place-items: center; width: 52px; height: 52px; border-radius: 50%; border: 2px dashed var(--line); font-size: 13px; font-weight: 700; }
+.clas-insignias li.hecha { color: var(--ink); }
+.clas-insignias li.hecha .clas-chapa { border: 2px solid var(--ok); background: var(--ok-soft); color: var(--ok); font-size: 22px; }
+
+.clas-reglas { font-size: 14px; color: var(--ink2); }
+.clas-reglas summary { cursor: pointer; font-weight: 600; min-height: 32px; }
+.clas-reglas ul { margin: 6px 0 0; padding-left: 20px; display: grid; gap: 4px; }
 .voc-puesto { display: grid; place-items: center; width: 30px; height: 30px; border-radius: 50%; font-family: var(--display); font-weight: 700; color: var(--ink2); }
 .voc-puesto.p1 { background: #f3d27c; color: #4a3300; }
 .voc-puesto.p2 { background: #d5d9d2; color: #30372c; }
