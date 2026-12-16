@@ -234,18 +234,18 @@ describe('simulación de un alumno', () => {
     }
     return { vistas: palabras.filter((p) => t[p.id]).length, rondas };
   };
-  it('con todo mezclado y todos los juegos salen todas', () => {
+  it('con todo mezclado y todos los juegos salen todas', { timeout: 60_000 }, () => {
     const r = jugar(JUEGOS, V.palabras, 1);
     console.log(`Simulación: ${r.vistas} de ${V.palabras.length} palabras en ${r.rondas} rondas`);
     expect(r.vistas).toBe(V.palabras.length);
     // Con 395 palabras bastaban menos de 300 rondas: el tope crece con las listas.
     expect(r.rondas).toBeLessThan(Math.max(300, V.palabras.length * 0.75));
   });
-  it('también con un solo juego de los ocho, y lista por lista', () => {
+  it('también con un solo juego de los ocho, y lista por lista', { timeout: 60_000 }, () => {
     for (const j of JUEGOS.slice(0, 8)) expect(jugar([j], V.palabras, 2).vistas, j.id).toBe(V.palabras.length);
     for (const l of V.listas) expect(jugar(JUEGOS, l.palabras, 3).vistas, l.id).toBe(l.palabras.length);
   });
-  it('en los tres de un solo tipo de palabra salen todas las que pueden', () => {
+  it('en los tres de un solo tipo de palabra salen todas las que pueden', { timeout: 60_000 }, () => {
     for (const j of JUEGOS.slice(8)) {
       const suyas = V.palabras.filter((p) => sirve(j.id, p));
       expect(jugar([j], suyas, 4).vistas, j.id).toBe(suyas.length);

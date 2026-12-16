@@ -62,7 +62,9 @@ HECHO
   CONTARSELO A ADAM por si prefiere que siga apagado en «All». Listas NGSL: 182 KB entre las dos.
 - A2 tanda 1 (listas/ngsl-a2.txt, orden 21): rangos 501-670, ~155 fichas. Solo ingles: couple, range, wear, teach, field, lie,
   arrive, fight, forget, drink. Fuera: regard, round, accord, percent. due -> «due to» (prep). realise.
+- A2 tanda 2: rangos 671-840, ~160 fichas. Solo ingles: catch, hit, fail, strike, seek, degree, sleep. Fuera: stock.
+  behaviour, recognise, organise. Simulaciones de motor.test.ts con 60 s de tope (con ~2.500 palabras pasaban de 5 s).
 SIGUIENTE
-- A2 tanda 2: desde el rango 671. Luego A1 (orden 20).
+- A2 tanda 3 (la ultima de A2): desde el rango 841. Luego A1 (orden 20).
 - Después B1, A2, A1; un commit por tanda, audios y npm test.
 - Programar 1a, 1b, 1c (ya elegidos) cuando acabe B2, o antes si Adam lo pide. Teide/Canarias/históricos: esperar su sí al boceto.
