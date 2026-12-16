@@ -11,7 +11,7 @@ const PUERTO = 4190 + Math.floor(Math.random() * 500);
 const base = `http://127.0.0.1:${PUERTO}`;
 const dir = mkdtempSync(join(tmpdir(), 'elab-servidor-'));
 const perfiles = join(dir, 'perfiles.ts');
-writeFileSync(perfiles, `export const PERFILES = [\n  { id: 'ana', nombre: 'Ana', examen: 'c1' },\n  { id: 'luis', nombre: 'Luis', examen: 'pau' },\n  { id: 'profe', nombre: 'Profe', examen: 'c1', profe: true },\n  { id: 'nuevo', nombre: 'Nuevo', examen: 'b1' },\n  { id: 'eva', nombre: 'Eva', examen: 'b2' },\n  { id: 'teo', nombre: 'Teo', examen: 'b2' },\n];\n`);
+writeFileSync(perfiles, `export const PERFILES = [\n  { id: 'ana', nombre: 'Ana', examen: 'c1' },\n  { id: 'luis', nombre: 'Luis', examen: 'pau' },\n  { id: 'profe', nombre: 'Profe', examen: 'c1', profe: true },\n  { id: 'nuevo', nombre: 'Nuevo', examen: 'b1' },\n  { id: 'eva', nombre: 'Eva', examen: 'b2', examenes: ['b2', 'b1can'] },\n  { id: 'teo', nombre: 'Teo', examen: 'b2' },\n];\n`);
 const datos = join(dir, 'datos');
 // Los PIN, donde los tiene el servidor de verdad: en su carpeta de datos, no en la lista de alumnos. «nuevo» aún no tiene.
 mkdirSync(datos, { recursive: true });
@@ -81,6 +81,9 @@ for (let i = 0; i < 6; i++) await ronda(`rondatope${i}`, 10);
 prueba('Tope de 60 puntos de vocabulario al día', (await tabla(luis)).grupos.pau[0].puntos === 60);
 await ronda('rondavieja1', 10, { fecha: new Date(Date.now() - 8 * 86_400_000).toISOString() });
 prueba('Lo de hace más de una semana no suma', (await tabla(luis)).grupos.pau[0].puntos === 60);
+prueba('El vocabulario de Luis (PAU) no sale en las tablas de otros exámenes', Object.entries((await tabla(luis)).grupos).every(([e, g]) => e === 'pau' || g.length === 0));
+await post('/api/vocabulario', JSON.stringify({ id: 'rondaeva001', fecha: new Date().toISOString(), juego: 'ronda', aciertos: 6, total: 10 }), json(alumno('eva', '7777')));
+{ const g = (await tabla(luis)).grupos; prueba('El vocabulario suma en cada uno de los exámenes de su ficha, y solo en esos', g.b2[0]?.puntos === 6 && g.b1can[0]?.puntos === 6 && g.pau.length === 1 && g.c1.length === 0 && g.b1.length === 0, JSON.stringify(g)); }
 // Un móvil con el reloj adelantado: la ronda se guarda con la hora del servidor (si no, el domingo a medianoche contaría en dos semanas).
 await ronda('rondafutura1', 1, { fecha: new Date(Date.now() + 45_000).toISOString() });
 prueba('Una fecha adelantada se guarda como «ahora», nunca en el futuro', JSON.parse(readFileSync(join(datos, 'vocabulario', 'luis.json'), 'utf8')).every((r) => Date.parse(r.fecha) <= Date.now()));

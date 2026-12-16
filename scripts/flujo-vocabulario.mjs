@@ -12,8 +12,10 @@ const salida = process.argv[2];
 if (!salida) throw new Error('Falta la carpeta de las capturas.');
 mkdirSync(salida, { recursive: true });
 const { chromium } = createRequire(import.meta.url)(process.env.PLAYWRIGHT_CORE);
-const API = 'http://127.0.0.1:4391';
-const APP = 'http://127.0.0.1:5391';
+// Otros puertos con FLUJO_PUERTO=<n> (servidor en n, app en n+1000): para que dos copias se puedan probar a la vez.
+const PUERTO = Number(process.env.FLUJO_PUERTO ?? 4391);
+const API = `http://127.0.0.1:${PUERTO}`;
+const APP = `http://127.0.0.1:${PUERTO + 1000}`;
 const espera = (ms) => new Promise((r) => setTimeout(r, ms));
 let fallos = 0;
 const prueba = (nombre, ok, detalle = '') => { if (!ok) fallos++; console.log(`${ok ? '✔' : '✘'} ${nombre}${detalle ? ' — ' + detalle : ''}`); };
@@ -24,8 +26,8 @@ mkdirSync(join(dir, 'datos'), { recursive: true });
 const alumnos = [...readFileSync('src/motor/perfiles.ts', 'utf8').matchAll(/\{ id: '([a-z0-9-]+)'/g)].map((m) => m[1]);
 guardarPines(join(dir, 'datos'), Object.fromEntries(alumnos.map((id) => [id, fichaPin(id, '1234')])));
 const procesos = [
-  spawn(process.execPath, ['servidor/servidor.mjs'], { env: { ...process.env, PUERTO: '4391', ENTREGAS_DIR: join(dir, 'datos'), ORIGENES_EXTRA: APP, DICCIONARIO_PRUEBA: '1' }, stdio: 'ignore' }),
-  spawn(process.execPath, ['node_modules/vite/bin/vite.js', '--host', '127.0.0.1', '--port', '5391', '--strictPort'], { env: { ...process.env, VITE_URL_SERVIDOR: API }, stdio: 'ignore' }),
+  spawn(process.execPath, ['servidor/servidor.mjs'], { env: { ...process.env, PUERTO: String(PUERTO), ENTREGAS_DIR: join(dir, 'datos'), ORIGENES_EXTRA: APP, DICCIONARIO_PRUEBA: '1' }, stdio: 'ignore' }),
+  spawn(process.execPath, ['node_modules/vite/bin/vite.js', '--host', '127.0.0.1', '--port', String(PUERTO + 1000), '--strictPort'], { env: { ...process.env, VITE_URL_SERVIDOR: API }, stdio: 'ignore' }),
 ];
 const acabar = (codigo) => { for (const p of procesos) p.kill(); process.exit(codigo); };
 process.on('unhandledRejection', (e) => { console.error(e); acabar(1); });
@@ -148,7 +150,7 @@ await p.getByRole('button', { name: 'Back to home' }).click();
 await p.waitForFunction((n) => [...document.querySelectorAll('.voc-tabla li.yo')].some((x) => x.textContent.includes('Aroa') && x.textContent.endsWith(String(n))), buenas, { timeout: 10000 }).catch(() => {});
 f = await filas();
 prueba('Sus puntos suben a la clasificación', f.some((x) => /Aroa \(you\)/.test(x) && x.trim().endsWith(String(buenas))), f.join(' | ').replace(/\n/g, ' '));
-const total = await p.evaluate(async () => (await import('/src/vocabulario/datos.ts')).VOCABULARIO.palabras.length);
+const total = await p.evaluate(async () => (await import('/src/vocabulario/datos.ts')).VOCABULARIO.general.length);
 prueba('El inicio cuenta las palabras vistas', new RegExp(`You’ve seen 10 of ${total}`).test(await p.locator('.voc-ronda').innerText()), `${total}`);
 await foto(p, '4-inicio-despues');
 
@@ -173,7 +175,11 @@ for (const [corto, apagados] of esperado) {
   prueba(`Juegos apagados en «${corto}» solo si no hay palabras`, JSON.stringify(hay) === JSON.stringify(apagados), `${hay.filter(Boolean).length} apagados`);
 }
 await p.getByRole('button', { name: 'All', exact: true }).click();
+prueba('En «All» no están los verbos irregulares: Three forms sale apagado', await p.locator('.lista .tarjeta', { has: p.getByText('Three forms', { exact: true }) }).isDisabled());
 for (const titulo of await p.locator('.lista .tarjeta b').allInnerTexts()) {
+  // Los juegos que en «All» salen apagados (Three forms) se juegan en la lista de verbos irregulares.
+  const aparte = await p.locator('.lista .tarjeta', { has: p.getByText(titulo, { exact: true }) }).isDisabled();
+  if (aparte) await p.getByRole('button', { name: 'Irregular verbs', exact: true }).click();
   await p.locator('.lista .tarjeta', { has: p.getByText(titulo, { exact: true }) }).click();
   await p.waitForSelector('.voc-juego');
   if (titulo === 'Match up' || titulo === 'Memory') {
@@ -337,6 +343,7 @@ for (const titulo of await p.locator('.lista .tarjeta b').allInnerTexts()) {
   const fin = (await p.locator('.cifra').innerText().catch(() => 'no termina')).replace(/\s+/g, ' ');
   prueba(`Juego terminado: ${titulo}`, /^\d+ of \d+$/.test(fin), fin);
   await p.getByRole('button', { name: 'See the games' }).click();
+  if (aparte) await p.getByRole('button', { name: 'All', exact: true }).click();
 }
 
 // ---- 4. El audio existe para todas ----

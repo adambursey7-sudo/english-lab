@@ -30,7 +30,7 @@ export function Clasificacion({ perfil, examen }: { perfil: Perfil; examen: Exam
   return (
     <section className="voc-tabla" aria-label={`Leaderboard: ${NOMBRES_EXAMEN[examen]}`}>
       <h2>Leaderboard · {NOMBRES_EXAMEN[examen]}</h2>
-      <p className="silencio pequeno">This week: one point per right answer. Only your best try at each exercise counts{examen === 'pau' ? ', and vocabulary adds up to 60 a day' : ''}. It starts again from zero on Monday.</p>
+      <p className="silencio pequeno">This week: one point per right answer. Only your best try at each exercise counts, and vocabulary adds up to 60 a day in the tables of your own exams. It starts again from zero on Monday.</p>
       {lista.length > 0 ? (
         <ol>
           {arriba.map((p, i) => <Fila key={i} p={p} />)}

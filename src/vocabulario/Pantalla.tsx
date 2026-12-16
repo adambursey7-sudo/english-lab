@@ -28,7 +28,7 @@ interface Resultado { p: Ficha; bien: boolean }
 export function Vocabulario({ perfil, empezarRonda = false, onSalir }: { perfil: Perfil; /** Entrar ya jugando la ronda (desde el botón del inicio). */ empezarRonda?: boolean; onSalir: () => void }) {
   const [listaId, setListaId] = useState(() => listaGuardada(perfil.id));
   const lista = VOCABULARIO.listas.find((l) => l.id === listaId);
-  const palabras = lista?.palabras ?? VOCABULARIO.palabras;
+  const palabras = lista?.palabras ?? VOCABULARIO.general;
   // Una vez por lista: el tablero se monta al azar y la tarjeta no debe encenderse y apagarse sola.
   const hayGrupos = useMemo(() => montarGrupos(palabras) !== null, [palabras]);
   const montar = (que: QueJuega): Partida => {
@@ -185,7 +185,7 @@ function Avance({ vistas, aprendidas, paraHoy, total }: ReturnType<typeof progre
 export function TarjetaVocabulario({ perfil, onRonda, onJuegos }: { perfil: Perfil; onRonda: () => void; onJuegos: () => void }) {
   // La misma lista que usará la ronda: la última que eligió en la sala.
   const lista = VOCABULARIO.listas.find((l) => l.id === listaGuardada(perfil.id));
-  const [pr] = useState(() => progreso(lista?.palabras ?? VOCABULARIO.palabras, leerTarjetas(perfil.id)));
+  const [pr] = useState(() => progreso(lista?.palabras ?? VOCABULARIO.general, leerTarjetas(perfil.id)));
   return (
     <section className="voc-ronda" aria-label="Vocabulary">
       <h2>Vocabulary: daily round</h2>

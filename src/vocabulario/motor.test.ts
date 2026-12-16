@@ -442,6 +442,15 @@ describe('verbos irregulares', () => {
     expect(pasos.some((x) => x.juego === 'formas')).toBe(true);
   });
 
+  it('solo salen en su lista: ni en «All» ni como opción falsa de otras palabras', () => {
+    expect(irregulares.aparte).toBe(true);
+    expect(V.general).not.toContain(f('go'));
+    expect(V.general).toContain(f('forgive'));
+    const soloVerbos = new Set(irregulares.palabras.filter((p) => !V.general.includes(p)));
+    for (const p of V.general.slice(0, 80)) expect(distractores(p).some((q) => soloVerbos.has(q)), p.id).toBe(false);
+    expect(distractores(f('go')).every((q) => q.formas)).toBe(true);
+  });
+
   it('todos los verbos nuevos tienen audio', () => {
     const faltan = irregulares.palabras.filter((p) => !existsSync(`public/vocab/${nombreAudio(p)}.mp3`));
     expect(faltan.map((p) => p.id)).toEqual([]);

@@ -42,9 +42,16 @@ function leerPerfiles() {
   // El nombre de pila de cada alumno (lo único suyo que sale en los correos).
   for (const m of fuente.matchAll(/\{\s*id:\s*'([a-z0-9-]+)',\s*nombre:\s*'([^'\\]{1,40})'/g)) NOMBRES.set(m[1], m[2]);
   // El profesor ve la clasificación, pero no compite.
-  for (const [ficha, id] of fuente.matchAll(/\{\s*id:\s*'([a-z0-9-]+)'[^}]*\}/g)) if (/profe:\s*true/.test(ficha)) PROFES.add(id);
+  for (const [ficha, id] of fuente.matchAll(/\{\s*id:\s*'([a-z0-9-]+)'[^}]*\}/g)) {
+    if (/profe:\s*true/.test(ficha)) PROFES.add(id);
+    // Sus exámenes (el principal y los demás que tenga): ahí le suma el vocabulario.
+    const suyos = new Set([...ficha.matchAll(/examen:\s*'([a-z0-9]+)'/g)].map((m) => m[1]));
+    for (const lista of ficha.matchAll(/examenes:\s*\[([^\]]*)\]/g)) for (const m of lista[1].matchAll(/'([a-z0-9]+)'/g)) suyos.add(m[1]);
+    EXAMENES_DE.set(id, suyos);
+  }
   return perfiles;
 }
+const EXAMENES_DE = new Map();
 const PROFES = new Set();
 const NOMBRES = new Map();
 const PERFILES = leerPerfiles();
@@ -300,7 +307,7 @@ const diaDe = (d) => `${d.getFullYear()}-${dosCifras(d.getMonth() + 1)}-${dosCif
 const lunesDe = (d) => new Date(d.getFullYear(), d.getMonth(), d.getDate() - ((d.getDay() + 6) % 7));
 
 /** Puntos de un alumno en un examen desde el lunes: sus aciertos, contando solo la mejor vez de cada ejercicio. El
- *  vocabulario es de 2.º de Bachillerato y suma en la PAU. */
+ *  vocabulario suma en la tabla de cada uno de sus exámenes (los de su ficha), con el mismo tope al día en cada una. */
 function puntosDe(alumno, examen, desde) {
   const mejor = new Map();
   for (const i of intentosDe(alumno)) {
@@ -308,7 +315,7 @@ function puntosDe(alumno, examen, desde) {
     for (const p of i.partes) if (p.examen === examen) mejor.set(p.ejercicio, Math.max(mejor.get(p.ejercicio) ?? 0, p.aciertos));
   }
   let puntos = [...mejor.values()].reduce((s, n) => s + n, 0);
-  if (examen === 'pau') {
+  if (EXAMENES_DE.get(alumno)?.has(examen)) {
     const dias = new Map();
     for (const r of rondasDe(alumno)) {
       const cuando = new Date(r.fecha);

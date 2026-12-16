@@ -2,7 +2,7 @@
 // progreso de cada alumno (guardado en su móvil). Sin React: todo se prueba en motor.test.ts.
 
 import type { Perfil } from '../motor/perfiles';
-import { sinParentesis, VOCABULARIO, type Ficha, type TipoPalabra } from './datos';
+import { sinParentesis, vecinas, VOCABULARIO, type Ficha, type TipoPalabra } from './datos';
 
 export type TipoJuego = 'tarjetas' | 'emparejar' | 'dictado' | 'escuchar' | 'completar' | 'parejas' | 'contrarreloj' | 'escalada' | 'verdad' | 'adivina' | 'grupos' | 'preposicion' | 'phrasal' | 'familias' | 'formas';
 
@@ -124,7 +124,7 @@ export function barajar<T>(lista: readonly T[], azar: Azar = Math.random): T[] {
 // ---- Opciones ----
 
 /** Tres palabras falsas que no se confunden con la buena ni entre sí; mejor del mismo tipo (y, al oír, parecidas). */
-export function distractores(p: Ficha, todas: Ficha[] = VOCABULARIO.palabras, azar: Azar = Math.random, parecidas = false): Ficha[] {
+export function distractores(p: Ficha, todas: Ficha[] = vecinas(p), azar: Azar = Math.random, parecidas = false): Ficha[] {
   const puntos = (q: Ficha) => {
     let s = azar() * 2;
     if (q.tipo === p.tipo) s += 2;
@@ -348,7 +348,7 @@ export function pasoEscalada(e: Escalada, bien: boolean): Escalada {
 // ---- True or false ----
 
 /** Una carta: la palabra con su significado o, la mitad de las veces, con el de otra que no se confunde con ella. */
-export function cartaVerdad(p: Ficha, azar: Azar = Math.random, todas: Ficha[] = VOCABULARIO.palabras): { es: string; verdad: boolean } {
+export function cartaVerdad(p: Ficha, azar: Azar = Math.random, todas: Ficha[] = vecinas(p)): { es: string; verdad: boolean } {
   const otra = azar() < 0.5 ? distractores(p, todas, azar)[0] : undefined;
   return otra ? { es: primera(otra), verdad: false } : { es: primera(p), verdad: true };
 }

@@ -29,12 +29,15 @@ export interface Ficha {
   listas: string[];
 }
 
-export interface Lista { id: string; titulo: string; corto: string; orden: number; palabras: Ficha[] }
+/** «aparte» (cabecera `# aparte: si`): la lista solo sale cuando se elige; no entra en «All» (los verbos irregulares). */
+export interface Lista { id: string; titulo: string; corto: string; orden: number; aparte: boolean; palabras: Ficha[] }
 
 export interface Vocabulario {
   listas: Lista[];
   /** Todas, sin repetir. */
   palabras: Ficha[];
+  /** Las de «All»: todas menos las que solo están en listas aparte. */
+  general: Ficha[];
   familias: Ficha[][];
   /** Grupos de ids que nunca salen juntos como opciones. */
   confusos: string[][];
@@ -49,7 +52,7 @@ export const sinParentesis = (s: string) => s.replace(/\([^)]*\)/g, ' ').replace
 export function leerListas(textos: string[]): Vocabulario {
   const fichas = new Map<string, Ficha>();
   const errores: string[] = [];
-  const crudas: { id: string; titulo: string; corto: string; orden: number; ids: string[] }[] = [];
+  const crudas: { id: string; titulo: string; corto: string; orden: number; aparte: boolean; ids: string[] }[] = [];
   const familias: string[][] = [];
   const confusos: string[][] = [];
   for (const texto of textos) {
@@ -84,7 +87,7 @@ export function leerListas(textos: string[]): Vocabulario {
       if (!es || !def || !frase || !TIPOS.includes(tipo)) { errores.push(`ficha incompleta: ${linea}`); continue; }
       fichas.set(id, { id, tipo: tipo as TipoPalabra, es, def, frase, dice: ex.dice ?? sinParentesis(id), vale: lista(ex.vale), noOfrecer: lista(ex.x), tts: ex.tts, formas: dos, listas: [] });
     }
-    crudas.push({ id: cab.id ?? '', titulo: cab.titulo ?? '', corto: cab.corto ?? cab.titulo ?? '', orden: Number(cab.orden ?? 99), ids });
+    crudas.push({ id: cab.id ?? '', titulo: cab.titulo ?? '', corto: cab.corto ?? cab.titulo ?? '', orden: Number(cab.orden ?? 99), aparte: cab.aparte === 'si', ids });
   }
   crudas.sort((a, b) => a.orden - b.orden);
   const busca = (id: string, donde: string) => {
@@ -99,6 +102,7 @@ export function leerListas(textos: string[]): Vocabulario {
   return {
     listas,
     palabras: [...new Set(listas.flatMap((l) => l.palabras))],
+    general: [...new Set(listas.filter((l) => !l.aparte).flatMap((l) => l.palabras))],
     familias: familias.map((g) => g.map((id) => busca(id, 'familia ~')).filter(hay)),
     confusos,
     errores,
@@ -111,3 +115,9 @@ export const VOCABULARIO = leerListas(Object.values(TEXTOS));
 
 /** Nombre del mp3: el mismo cálculo que `scripts/audios-vocabulario.py`. Va por id: «envy (n)» y «envy (v)» comparten grabación. */
 export const nombreAudio = (p: Pick<Ficha, 'dice'>) => p.dice.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+
+/** Las palabras entre las que se buscan opciones falsas para `p`: las de «All» o, si solo está en una lista aparte, las de esa lista. */
+export function vecinas(p: Ficha, v: Vocabulario = VOCABULARIO): Ficha[] {
+  if (v.general.includes(p)) return v.general;
+  return [...new Set(v.listas.filter((l) => p.listas.includes(l.id)).flatMap((l) => l.palabras))];
+}
