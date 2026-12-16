@@ -113,10 +113,12 @@ PUNTO 4 (16/12, commits ad1bbc4 y f4dbfb9): PROGRAMADO
   (NIVELES_EXAMEN en registro.ts).
 - 745 pruebas y recorrido en verde (validar.test y el PIN fallan solo con el PC cargado: pasan solos). /code-review medium: 6
   avisos, todos arreglados.
+- d771303: escalador más grande y nombre de la siguiente parada; el recorrido elige el dictado por el audio que suena
+  (2 vueltas seguidas en verde). Entrada «Hecho» con 4 capturas en la página de bocetos (versión 1797440015-77fb).
+  App abierta a Adam en http://localhost:5393 (Vite de esta carpeta; el 5392 es otro servidor, no tocar).
 SIGUIENTE
-- Entrada en la página de bocetos con capturas (4-inicio-despues no enseña la tarjeta: hacer una de la tarjeta), abrir la
-  app en el PC a Adam, boceto final con Cambios/Mejoras, /security-review, LEEME (NAWL entera).
-- Mejorable: escalador pequeño; nombres de paradas en el dibujo.
+- Boceto final con «Cambios» (antes/después) y «Mejoras para el próximo loop», /security-review, LEEME (NAWL entera),
+  aviso final a Adam con el enlace de los bocetos.
 - Vuelta a Canarias e históricos: coordinar con la sesión de la clasificación.
 - (viejo) PUNTO 4: programar 1a (Main: hoy X de 10 + Teide en vez de racha), 1b (registro «My words»), 1c (dos filas
   «Your course» / «Everyday words» y «All» con clase y nivel primero) y el Teide semanal. Con pruebas y en el recorrido.
