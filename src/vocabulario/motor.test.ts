@@ -266,7 +266,8 @@ describe('ronda del día', () => {
     let t: Tarjetas = {};
     let hoy = '2026-12-14';
     let dias = 0;
-    while (Object.keys(t).length < V.palabras.length && dias < 200) {
+    // Al menos cinco nuevas al día: el tope crece con las listas.
+    while (Object.keys(t).length < V.palabras.length && dias < V.palabras.length / 5 + 10) {
       for (const { p } of rondaDelDia(V.palabras, t, hoy)) t = { ...t, [p.id]: responder(t[p.id], true, hoy) };
       hoy = sumarDias(hoy, 1);
       dias++;

@@ -27,7 +27,11 @@ HECHO
 - Tanda 2 de B2 (commit bfccda8): rangos 1982-2151, 159 fichas (5 solo inglés: upset, undertake, arrival, sink, sweep).
   Fuera: gay, beer, pub, terrorist, beside (no es «palabra + preposición»). mom → mum, meter → metre.
   ngsl-b2.txt pesa 40 KB con ~330 fichas: toda la NGSL rondará los 300 KB.
+- Tanda 3 de B2: rangos 2152-2321, ~160 fichas (8 solo ingles: withdraw, remarkable, breed, overcome, broadcast, bend,
+  lend, apologise). Fuera: bloody, god, vice. criticize -> criticise. tts en wound y desert.
+  Prueba «acaban saliendo todas»: el tope de 200 dias ya no llegaba (1.031 palabras); ahora crece con las listas.
+  OJO para 1c: con 5 nuevas al dia, ver todo «All» costaria ~200 dias ahora y ~600 con toda la NGSL.
 SIGUIENTE
-- Tanda 3 de B2: desde el rango 2152 (filtrar B2 no gramatical con rango >= 2152).
+- Tanda 4 de B2: desde el rango 2322.
 - Después B1, A2, A1; un commit por tanda, audios y npm test.
 - Programar 1a, 1b, 1c (ya elegidos) cuando acabe B2, o antes si Adam lo pide. Teide/Canarias/históricos: esperar su sí al boceto.
