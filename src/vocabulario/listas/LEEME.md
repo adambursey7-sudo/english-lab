@@ -34,3 +34,11 @@ Las palabras salen de la New Academic Word List 1.2 (Browne, C., Culligan, B. y 
 newgeneralservicelist.com), con licencia CC BY-SA 4.0. Está entera, también las de ciencias; solo se quedan fuera los
 prefijos sueltos (anti, micro…), las gramaticales (whoever…) y las poco adecuadas para alumnos. Las traducciones,
 definiciones y frases están escritas para English Lab y la lista se comparte con la misma licencia.
+
+## Lista «Everyday words 3,001-3,500» (`frecuencia-3500.txt`)
+
+El orden de las palabras sale de FrequencyWords (Hermit Dave, 2018), una lista de frecuencias hecha con los subtítulos de
+OpenSubtitles; el contenido va con licencia CC BY-SA 4.0 (https://github.com/hermitdave/FrequencyWords). Como trae formas
+sueltas («goes», «went»), se juntaron a mano en una sola palabra, y se quitaron nombres propios, tacos, interjecciones y
+lo que ya estaba en otras listas. Las traducciones, definiciones y frases están escritas para English Lab y la lista se
+comparte con la misma licencia (CC BY-SA 4.0).

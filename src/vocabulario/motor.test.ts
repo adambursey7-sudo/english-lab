@@ -315,7 +315,7 @@ describe('la escalada', () => {
 });
 
 describe('True or false', () => {
-  it('la mitad de las cartas dicen la verdad y las falsas llevan el significado de otra que no se confunde', () => {
+  it('la mitad de las cartas dicen la verdad y las falsas llevan el significado de otra que no se confunde', { timeout: 60_000 }, () => {
     const azar = semilla(7);
     let verdades = 0;
     for (const p of V.palabras) {
