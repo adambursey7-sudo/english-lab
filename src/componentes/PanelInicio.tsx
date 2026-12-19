@@ -1,4 +1,5 @@
 // Lo visual del inicio: cifras del alumno, gráfico de la semana y novedades. Sin lógica propia: todo llega calculado.
+import type { ReactNode } from 'react';
 import type { DiaActividad } from '../motor/actividad';
 import { NOVEDADES } from '../nuevo/novedades';
 import type { Seccion } from './BarraInferior';
@@ -67,4 +68,37 @@ export function Novedades({ onIr }: { onIr: (s: Seccion) => void }) {
       </div>
     </section>
   );
+}
+
+/** Marcas de agua de las baldosas: un dibujo grande y suave en la esquina, no un icono suelto. */
+export function IconoMarca({ tipo }: { tipo: 'diana' | 'birrete' | 'nota' | 'lapiz' }) {
+  const c = { viewBox: '0 0 64 64', fill: 'none', stroke: 'currentColor', strokeWidth: 3.5, strokeLinecap: 'round' as const, strokeLinejoin: 'round' as const };
+  switch (tipo) {
+    case 'diana':
+      return <svg {...c}><circle cx="30" cy="34" r="22" /><circle cx="30" cy="34" r="13" /><circle cx="30" cy="34" r="4" fill="currentColor" /><path d="M30 34L56 8M48 8h8v8" /></svg>;
+    case 'birrete':
+      return <svg {...c}><path d="M32 10L4 24l28 14 28-14z" /><path d="M14 31v13c0 5 8 9 18 9s18-4 18-9V31" /><path d="M58 25v18" /></svg>;
+    case 'nota':
+      return <svg {...c}><path d="M24 48V14l28-6v34" /><circle cx="17" cy="48" r="7" fill="currentColor" /><circle cx="45" cy="42" r="7" fill="currentColor" /></svg>;
+    case 'lapiz':
+      return <svg {...c}><path d="M10 54l4-14L42 12l10 10-28 28z" /><path d="M36 18l10 10M14 40l10 10" /></svg>;
+  }
+}
+
+/** Una baldosa de media anchura: la etiqueta, un título corto, una pastilla opcional y la marca de agua. */
+export function Baldosa({ tono, etiqueta, titulo, pastilla, marca, onClick, href }: { tono: string; etiqueta: string; titulo: string; pastilla?: string; marca: ReactNode; onClick?: () => void; href?: string }) {
+  const dentro = (
+    <>
+      <span className="bal-marca" aria-hidden="true">{marca}</span>
+      <small>{etiqueta}</small>
+      <b>{titulo}</b>
+      <span className="bal-pie">
+        {pastilla && <span className="bal-pastilla">{pastilla}</span>}
+        <span className="bal-flecha" aria-hidden="true">›</span>
+      </span>
+    </>
+  );
+  return href
+    ? <a className={`baldosa ${tono}`} href={href}>{dentro}</a>
+    : <button type="button" className={`baldosa ${tono}`} onClick={onClick}>{dentro}</button>;
 }

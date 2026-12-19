@@ -17,7 +17,7 @@ import type { QueAbrir } from '../vocabulario/Pantalla';
 import { grupoAHoy } from '../nuevo/Nuevo';
 import '../nuevo/nuevo.css';
 import type { Seccion } from '../componentes/BarraInferior';
-import { Cifras, GraficoSemana, Novedades } from '../componentes/PanelInicio';
+import { Baldosa, Cifras, GraficoSemana, IconoMarca, Novedades } from '../componentes/PanelInicio';
 import { actividadSemana } from '../motor/actividad';
 import { leerDias, POR_RONDA_DIA } from '../vocabulario/motor';
 import { deHoy, teide } from '../vocabulario/registro';
@@ -200,43 +200,24 @@ export function Inicio({ perfil, onEmpezar, onResultados, onCambiarPerfil, onCon
             </div>
           </section>
         )}
-        {vista === 'inicio' && perfil && (toca || ultimaNota || verbosHoy) && (
-          <section className="panel-alumno">
+        {/* Lo de hoy en baldosas de media anchura, con poco texto y una marca de agua (decisión de Adam del 19/12). */}
+        {vista === 'inicio' && perfil && (toca || ultimaNota || verbosHoy || (perfil.profe && !ES_PRODUCTO)) && (
+          <section className="baldosas" aria-label="Today">
             {toca && (
-              <button type="button" className={`hoy-toca tono-${toca.destreza}`} onClick={() => onEmpezar(practicarParte(toca.examen, toca.destreza, toca.parte))}>
-                <small>Hoy te toca</small>
-                <b>{NOMBRES_DESTREZA[toca.destreza]} · {etiquetaParte(toca.examen, toca.parte)}</b>
-                <span className="silencio">
-                  {toca.nombreParte} · {toca.mejor ? `tu mejor: ${toca.mejor.aciertos}/${toca.mejor.total}` : 'aún no la has hecho'}
-                </span>
-                <span className="btn chico">Empezar</span>
-              </button>
+              <Baldosa tono={`tono-${toca.destreza}`} etiqueta="Today" titulo={`${NOMBRES_DESTREZA[toca.destreza]} · ${etiquetaParte(toca.examen, toca.parte)}`} pastilla={toca.mejor ? `Best ${toca.mejor.aciertos}/${toca.mejor.total}` : 'New'} marca={<IconoMarca tipo="diana" />} onClick={() => onEmpezar(practicarParte(toca.examen, toca.destreza, toca.parte))} />
+            )}
+            {perfil.profe && !ES_PRODUCTO && (
+              <Baldosa tono="t-profe" etiqueta="Teacher" titulo="Your students" pastilla="Attempts" marca={<IconoMarca tipo="birrete" />} href="#/profe" />
             )}
             {verbosHoy && (
-              <button type="button" className="hoy-toca tono-prueba" onClick={() => onNuevo(verbosHoy.id)}>
-                <small>Time to review</small>
-                <b>Irregular verbs · {verbosHoy.titulo}</b>
-                <span className="silencio">Six verbs, two minutes, so they stay.</span>
-                <span className="btn chico">Review</span>
-              </button>
+              <Baldosa tono="t-verbos" etiqueta="Review" titulo={verbosHoy.titulo} pastilla="6 verbs" marca={<IconoMarca tipo="nota" />} onClick={() => onNuevo(verbosHoy.id)} />
             )}
             {ultimaNota && (
-              <button type="button" className={`nota-reciente tono-${ultimaNota.destreza}`} onClick={onResultados}>
-                <small>{misNotas.length === 1 ? 'Nota de Adam' : `Notas de Adam (${misNotas.length})`}</small>
-                <b>{NOMBRES_DESTREZA[ultimaNota.destreza]}: {textoNota(sobreDiez(ultimaNota))}/10</b>
-                <span className="flecha" aria-hidden="true">›</span>
-              </button>
+              <Baldosa tono={`tono-${ultimaNota.destreza}`} etiqueta={misNotas.length === 1 ? 'Adam’s note' : `Adam’s notes · ${misNotas.length}`} titulo={`${NOMBRES_DESTREZA[ultimaNota.destreza]} ${textoNota(sobreDiez(ultimaNota))}/10`} marca={<IconoMarca tipo="lapiz" />} onClick={onResultados} />
             )}
           </section>
         )}
 
-        {vista === 'inicio' && perfil?.profe && !ES_PRODUCTO && (
-          <a className="tarjeta" href="#/profe">
-            <b>Parte de profesor</b>
-            <small>Los intentos de tus alumnos, los nuevos arriba</small>
-            <span className="flecha" aria-hidden="true">›</span>
-          </a>
-        )}
 
         {vista === 'examenes' && examenes.length > 1 && (
           <div className="fichas" role="group" aria-label="Examen">
