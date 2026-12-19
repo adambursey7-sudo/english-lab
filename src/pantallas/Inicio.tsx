@@ -296,6 +296,12 @@ export function Inicio({ perfil, onEmpezar, onResultados, onCambiarPerfil, onCon
         )}
 
         {/* El inicio es visual y cada alumno ordena sus cuadros (decisión de Adam del 19/12); las secciones van en la barra de abajo. */}
+        {vista === 'inicio' && perfil && editando && (
+          <div className="barra-edicion" role="status">
+            <span>Hold ⠿ and drag the blocks</span>
+            <button type="button" className="btn chico" onClick={() => setEditando(false)}>Done</button>
+          </div>
+        )}
         {vista === 'inicio' && perfil && (
           <>
             {visibles.map((c) => (
