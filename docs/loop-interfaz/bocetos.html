@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>English Lab · bocetos de la navegación</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,sans-serif;background:#ece6d8;color:#2a2118;padding:24px}
+h1{margin:0 0 4px}p.sub{margin:0 0 24px;color:#6b5a48}
+.fila{display:flex;gap:28px;flex-wrap:wrap;align-items:flex-start}
+.op{max-width:330px}.op h2{margin:0 0 4px;font-size:18px}.op p{margin:0 0 10px;font-size:14px;line-height:1.4}
+.tel{width:300px;height:600px;background:#1b1a14;border-radius:34px;padding:10px;box-shadow:0 8px 24px #0003}
+.pant{background:#1d1b15;color:#f3ecdc;border-radius:26px;height:100%;overflow:hidden;position:relative;font-size:12px}
+.cab{background:#2f4a2a;padding:14px 14px 10px;border-bottom:2px solid #b08a2e}
+.cab b{display:block;font-size:16px}.cab small{opacity:.8}
+.cuerpo{padding:10px;display:grid;gap:8px}
+.hoy{background:#2a2720;border-left:3px solid #d98a2b;border-radius:10px;padding:8px 10px}
+.hoy small{color:#e0a458;font-size:10px;letter-spacing:.06em}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.bot{border-radius:12px;padding:10px;color:#2a2118;min-height:64px}.bot b{display:block;font-size:13px}.bot small{font-size:10px;color:#54483a}
+.e{background:#dbeaf7}.j{background:#e0f0dc}.p{background:#f3e1f1}.n{background:#fde9c9}
+.clas{background:#2a2720;border-radius:10px;padding:8px 10px}
+.clas i{display:block;height:8px;border-radius:4px;background:#4a4636;margin-top:6px;overflow:hidden}.clas i s{display:block;height:100%;background:#d98a2b}
+.barra{position:absolute;left:0;right:0;bottom:0;background:#26231b;border-top:1px solid #3c372d;display:flex;justify-content:space-around;padding:8px 0 12px}
+.barra span{display:grid;justify-items:center;gap:2px;font-size:10px;color:#b8aa94}.barra span.on{color:#f3ecdc;font-weight:700}.barra em{font-style:normal;font-size:18px}
+.mas{margin-top:12px;font-size:13px}.mas li{margin:3px 0}
+.ok{color:#1e6a30}.ko{color:#8a3a1a}
+.nota{background:#fff8;border:1px solid #cdbf9f;border-radius:10px;padding:10px 14px;margin:0 0 20px;max-width:900px;font-size:14px}
+</style></head><body>
+<h1>Cómo se navega English Lab</h1>
+<p class="sub">Tres formas de la misma idea (19/12/2026). La A es la que está montada ahora en tu iPhone.</p>
+<div class="nota"><b>Lo que cambia entre ellas:</b> cuántos toques hay hasta cada sección, y si desde dentro de una sección se puede saltar a otra sin volver al inicio.</div>
+<div class="fila">
+
+<div class="op"><h2>A · Cuatro botones en el inicio</h2><p>Lo que pediste. Entras a una sección y vuelves con «Back».</p>
+<div class="tel"><div class="pant">
+<div class="cab"><small>ENGLISH LAB · C1</small><b>Hola, Adam</b><small>🔥 4 días seguidos</small></div>
+<div class="cuerpo">
+<div class="hoy"><small>HOY TE TOCA</small><div><b>Irregular verbs · I – A – U</b></div></div>
+<div class="grid"><div class="bot e"><span>📝</span><b>Exams</b><small>Cambridge C1</small></div><div class="bot j"><span>🎮</span><b>Games</b><small>Vocabulary</small></div><div class="bot p"><span>📒</span><b>My words</b><small>Words you learn</small></div><div class="bot n"><span>✨</span><b>Something new</b><small>Kate explains</small></div></div>
+<div class="clas"><b>Weekly ranking</b><div>1. Gabriela 340 pts<br>2. Adam 295 pts</div><i><s style="width:70%"></s></i></div>
+</div></div></div>
+<ul class="mas"><li class="ok">Es lo que pediste y ya funciona.</li><li class="ok">El inicio es corto y se ve todo de un vistazo.</li><li class="ko">Para pasar de Games a Something new hay que volver al inicio.</li></ul></div>
+
+<div class="op"><h2>B · Cuatro botones + barra fija abajo</h2><p>El inicio igual, pero dentro de cada sección la barra sigue abajo.</p>
+<div class="tel"><div class="pant">
+<div class="cab"><small>ENGLISH LAB · C1</small><b>Hola, Adam</b><small>🔥 4 días seguidos</small></div>
+<div class="cuerpo">
+<div class="hoy"><small>HOY TE TOCA</small><div><b>Irregular verbs · I – A – U</b></div></div>
+<div class="grid"><div class="bot e"><span>📝</span><b>Exams</b><small>Cambridge C1</small></div><div class="bot j"><span>🎮</span><b>Games</b><small>Vocabulary</small></div><div class="bot p"><span>📒</span><b>My words</b><small>Words you learn</small></div><div class="bot n"><span>✨</span><b>Something new</b><small>Kate explains</small></div></div>
+<div class="clas"><b>Weekly ranking</b><div>1. Gabriela 340 pts<br>2. Adam 295 pts</div></div>
+</div>
+<div class="barra"><span class="on"><em>🏠</em>Home</span><span><em>📝</em>Exams</span><span><em>🎮</em>Games</span><span><em>✨</em>New</span></div>
+</div></div>
+<ul class="mas"><li class="ok">Saltas de una sección a otra con un toque, con el pulgar.</li><li class="ok">Es lo que usan Duolingo y Babbel.</li><li class="ko">Come un poco de pantalla y repite los botones del inicio.</li><li class="ko">My words queda dentro de Games (no cabe en la barra).</li></ul></div>
+
+<div class="op"><h2>C · Solo la barra fija</h2><p>El inicio pasa a ser «Home»: «Hoy te toca» y la clasificación, sin botones grandes.</p>
+<div class="tel"><div class="pant">
+<div class="cab"><small>ENGLISH LAB · C1</small><b>Hola, Adam</b><small>🔥 4 días seguidos</small></div>
+<div class="cuerpo">
+<div class="hoy"><small>HOY TE TOCA</small><div><b>Irregular verbs · I – A – U</b></div></div>
+<div class="hoy"><small>NOTA DE ADAM</small><div><b>Writing: 7,5/10</b></div></div>
+<div class="clas"><b>Weekly ranking</b><div>1. Gabriela 340 pts<br>2. Adam 295 pts<br>3. María 250 pts<br>4. Aroa 210 pts</div><i><s style="width:70%"></s></i></div>
+<div class="clas"><b>Your progress</b><div>12 exercises this week</div></div>
+</div>
+<div class="barra"><span class="on"><em>🏠</em>Home</span><span><em>📝</em>Exams</span><span><em>🎮</em>Games</span><span><em>✨</em>New</span></div>
+</div></div>
+<ul class="mas"><li class="ok">El inicio queda ligero y limpio, con más sitio para la clasificación.</li><li class="ok">Un solo sitio para navegar.</li><li class="ko">No hay botones grandes y coloridos: parece menos «juego».</li><li class="ko">Es lo que menos se parece a lo que pediste.</li></ul></div>
+
+</div></body></html>
