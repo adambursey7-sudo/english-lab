@@ -19,7 +19,7 @@
   color-scheme: light;
 }
 @media (prefers-color-scheme: dark) {
-  :root {
+:root:not([data-tema="light"]) {
     --paper: #1b1a15;
     --paper2: #24221b;
     --ink: #f0e8d9;
@@ -34,6 +34,21 @@
     color-scheme: dark;
   }
 }
+:root[data-tema="dark"] {
+    --paper: #1b1a15;
+    --paper2: #24221b;
+    --ink: #f0e8d9;
+    --ink2: #b8aa94;
+    --line: #3c372d;
+    --pen: #ec8c6c;
+    --pen-soft: #3a2519;
+    --ok: #9cc879;
+    --ok-soft: #26321c;
+    --marker: #8a6d1e;
+    --marker-ink: #fff2c9;
+    color-scheme: dark;
+  }
+
 
 * { box-sizing: border-box; }
 html, body, #root { height: 100%; }
@@ -310,7 +325,7 @@ input { font: inherit; color: inherit; }
   --navy: #34502b; --navy2: #46683a; --navy-ink: #fffaf0; --navy-ink2: #d2dfbd;
 }
 @media (prefers-color-scheme: dark) {
-  :root {
+:root:not([data-tema="light"]) {
     --tono-reading-use: #a4cc82; --tono-reading-use-soft: #27331d;
     --tono-writing: #dba57a; --tono-writing-soft: #36271a;
     --tono-listening: #f0a46e; --tono-listening-soft: #3b2818;
@@ -319,6 +334,15 @@ input { font: inherit; color: inherit; }
     --navy: #1f2e19; --navy2: #2d4325;
   }
 }
+:root[data-tema="dark"] {
+    --tono-reading-use: #a4cc82; --tono-reading-use-soft: #27331d;
+    --tono-writing: #dba57a; --tono-writing-soft: #36271a;
+    --tono-listening: #f0a46e; --tono-listening-soft: #3b2818;
+    --tono-speaking: #cfa3c8; --tono-speaking-soft: #33232f;
+    --tono-prueba: #86c4ae; --tono-prueba-soft: #1a3029;
+    --navy: #1f2e19; --navy2: #2d4325;
+  }
+
 .tono-reading-use { --tono: var(--tono-reading-use); --tono-soft: var(--tono-reading-use-soft); }
 .tono-writing { --tono: var(--tono-writing); --tono-soft: var(--tono-writing-soft); }
 .tono-listening { --tono: var(--tono-listening); --tono-soft: var(--tono-listening-soft); }
@@ -620,12 +644,18 @@ button:focus-visible, [role='button']:focus-visible { outline: 2px solid var(--t
   --vez-rojo: #f8dcd3; --vez-rojo-fuerte: #b4472b; --vez-rojo-vivo: #cf4f2e;
 }
 @media (prefers-color-scheme: dark) {
-  :root {
+:root:not([data-tema="light"]) {
     --vez-verde: #1f2d17; --vez-verde-fuerte: #9cc879; --vez-verde-vivo: #8fc463;
     --vez-amarillo: #3a3114; --vez-amarillo-fuerte: #e8c75a; --vez-amarillo-vivo: #eec23a;
     --vez-rojo: #3a2118; --vez-rojo-fuerte: #ec8c6c; --vez-rojo-vivo: #e8714c;
   }
 }
+:root[data-tema="dark"] {
+    --vez-verde: #1f2d17; --vez-verde-fuerte: #9cc879; --vez-verde-vivo: #8fc463;
+    --vez-amarillo: #3a3114; --vez-amarillo-fuerte: #e8c75a; --vez-amarillo-vivo: #eec23a;
+    --vez-rojo: #3a2118; --vez-rojo-fuerte: #ec8c6c; --vez-rojo-vivo: #e8714c;
+  }
+
 .est-verde { --est: var(--vez-verde-fuerte); --est-soft: var(--vez-verde); --est-vivo: var(--vez-verde-vivo); }
 .est-amarillo { --est: var(--vez-amarillo-fuerte); --est-soft: var(--vez-amarillo); --est-vivo: var(--vez-amarillo-vivo); }
 .est-rojo { --est: var(--vez-rojo-fuerte); --est-soft: var(--vez-rojo); --est-vivo: var(--vez-rojo-vivo); }
@@ -823,7 +853,11 @@ details[open] > :not(summary) { animation: aparecer 0.2s ease-out; }
 .ayudante-3d { width: 100%; height: 100%; overflow: hidden; pointer-events: none; }
 /* Abierto: Kate y Luke de pie sobre la página, sin recuadro, y encima el bocadillo con la pregunta. La página se aclara para que se vean bien. */
 .ayudante-velo { --velo: rgba(243,238,228,.78); position: fixed; inset: 0; z-index: 40; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; gap: 14px; padding: calc(12px + env(safe-area-inset-top, 0px)) 12px env(safe-area-inset-bottom, 0px); background: var(--velo); -webkit-backdrop-filter: blur(3px); backdrop-filter: blur(3px); animation: ayudante-aparece 0.2s ease-out; }
-@media (prefers-color-scheme: dark) { .ayudante-velo { --velo: rgba(104,98,84,.82); } }
+@media (prefers-color-scheme: dark) {
+:root:not([data-tema="light"]) .ayudante-velo { --velo: rgba(104,98,84,.82); }
+}
+:root[data-tema="dark"] .ayudante-velo { --velo: rgba(104,98,84,.82); }
+
 @keyframes ayudante-aparece { from { opacity: 0; } }
 .ayudante-globazo { position: relative; flex: 0 1 auto; min-height: 120px; width: 100%; max-width: 440px; display: flex; flex-direction: column; background: var(--paper2); border: 2px solid var(--ink); border-radius: 22px; box-shadow: 0 6px 20px rgba(0,0,0,.18); }
 .ayudante-globazo > * { margin: 0 14px 10px; flex: none; }

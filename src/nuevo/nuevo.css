@@ -10,7 +10,14 @@
 .nue-tema.t-verbos { background: #fde9c9; border-color: #e5b66d; }
 .nue-tema.t-gramatica { background: #dbeaf7; border-color: #8fb7da; }
 .nue-tema.pronto { opacity: .55; cursor: default; }
-@media (prefers-color-scheme: dark) { .nue-tema.t-verbos, .nue-tema.t-gramatica { color: #2a2118; } .nue-tema.t-verbos small, .nue-tema.t-gramatica small { color: #54483a; } }
+@media (prefers-color-scheme: dark) {
+:root:not([data-tema="light"]) .nue-tema.t-verbos, :root:not([data-tema="light"]) .nue-tema.t-gramatica { color: #2a2118; }
+:root:not([data-tema="light"]) .nue-tema.t-verbos small, :root:not([data-tema="light"]) .nue-tema.t-gramatica small { color: #54483a; }
+}
+
+:root[data-tema="dark"] .nue-tema.t-verbos, :root[data-tema="dark"] .nue-tema.t-gramatica { color: #2a2118; }
+:root[data-tema="dark"] .nue-tema.t-verbos small, :root[data-tema="dark"] .nue-tema.t-gramatica small { color: #54483a; }
+
 .nue-icono { font-size: 28px; }
 .nue-grupo.toca { border-color: #d98a2b; }
 .nue-grupo .nue-estado { grid-column: 2; grid-row: 1 / span 2; font-size: 12px; font-weight: 700; padding: 3px 10px; border-radius: 999px; background: var(--line); color: var(--ink); align-self: center; }
@@ -87,7 +94,16 @@ body:has(.voc-juego) .contenido { padding-bottom: 24px; }
 .bal-flecha { margin-left: auto; font-size: 22px; color: var(--tono, var(--ink2)); line-height: 1; }
 .baldosa.t-profe { --tono: #5b4a9e; --tono-soft: #e6e0f6; }
 .baldosa.t-verbos { --tono: #c27a14; --tono-soft: #fde9c9; }
-@media (prefers-color-scheme: dark) { .baldosa.t-profe { --tono: #b3a2f0; --tono-soft: #2e2848; } .baldosa.t-verbos { --tono: #f0b45c; --tono-soft: #3a2c14; } .baldosa .bal-pastilla { color: #1b1a15; } }
+@media (prefers-color-scheme: dark) {
+:root:not([data-tema="light"]) .baldosa.t-profe { --tono: #b3a2f0; --tono-soft: #2e2848; }
+:root:not([data-tema="light"]) .baldosa.t-verbos { --tono: #f0b45c; --tono-soft: #3a2c14; }
+:root:not([data-tema="light"]) .baldosa .bal-pastilla { color: #1b1a15; }
+}
+
+:root[data-tema="dark"] .baldosa.t-profe { --tono: #b3a2f0; --tono-soft: #2e2848; }
+:root[data-tema="dark"] .baldosa.t-verbos { --tono: #f0b45c; --tono-soft: #3a2c14; }
+:root[data-tema="dark"] .baldosa .bal-pastilla { color: #1b1a15; }
+
 
 /* ---- Personalizar el inicio ---- */
 .personalizar { display: flex; justify-content: center; gap: 8px; }
@@ -121,3 +137,29 @@ body:has(.voc-juego) .contenido { padding-bottom: 24px; }
 .tam-grande .baldosas { grid-template-columns: 1fr; }
 .cuadro.tam-grande, .cuadro-edit.tam-grande .ce-contenido { max-height: none; }
 @media (min-width: 700px) { .tam-grande .baldosas { grid-template-columns: 1fr 1fr; } .tam-grande .nov-fila { grid-template-columns: 1fr 1fr 1fr; } }
+
+/* ---- Cabecera más pequeña y menú ---- */
+.cabecera.aula.con-cuenta { padding-block: 10px 12px; }
+.cabecera.aula.con-cuenta .avatar-grande { width: 46px; height: 46px; font-size: 22px; }
+.cabecera.aula.con-cuenta .titulo { font-size: 19px; }
+.cabecera.aula.con-cuenta .racha { font-size: 12px; margin-top: 0; }
+.cabecera.aula.con-cuenta::after { width: 130px; height: 130px; top: -60px; right: -40px; }
+.cabecera.aula.con-cuenta .cifras { margin-top: 8px; gap: 6px; }
+.cabecera.aula.con-cuenta .cifra-chip { padding: 5px 2px; border-radius: 12px; }
+.cabecera.aula.con-cuenta .cifra-chip b { font-size: 15px; }
+.cabecera.aula.con-cuenta .cifra-chip small { font-size: 9.5px; }
+.menu-app { position: relative; z-index: 60; }
+.menu-boton { width: 44px; height: 44px; border-radius: 12px; border: 1.5px solid rgba(255,255,255,.35); background: rgba(255,255,255,.12); color: inherit; font-size: 20px; cursor: pointer; }
+.menu-panel { position: fixed; right: 12px; top: 62px; width: 250px; display: grid; gap: 2px; padding: 8px; border-radius: 16px; background: var(--paper2); color: var(--ink); border: 1.5px solid var(--line); box-shadow: 0 12px 32px rgba(0,0,0,.3); }
+.menu-panel > button, .menu-tema { display: flex; align-items: center; gap: 10px; min-height: 46px; padding: 8px 10px; border: none; border-radius: 10px; background: none; color: inherit; font: inherit; text-align: left; cursor: pointer; }
+.menu-panel > button:active { background: var(--line); }
+.menu-panel em { margin-left: auto; font-style: normal; color: var(--ink2); font-size: 13px; }
+.menu-tema { flex-wrap: wrap; cursor: default; }
+.menu-segmentos { margin-left: auto; display: flex; border: 1.5px solid var(--line); border-radius: 999px; overflow: hidden; }
+.menu-segmentos button { border: none; background: none; color: inherit; font: inherit; font-size: 13px; padding: 6px 10px; cursor: pointer; }
+.menu-segmentos button[aria-pressed='true'] { background: var(--ink); color: var(--paper2); }
+/* Al personalizar, cada bloque se ve pequeño (con un degradado) para que quepan varios y sea fácil moverlos */
+.ce-contenido { max-height: 110px; position: relative; }
+.ce-contenido::after { content: ''; position: absolute; inset: auto 0 0 0; height: 50px; background: linear-gradient(transparent, var(--paper)); }
+.cuadro-edit { transition: none; will-change: transform; touch-action: none; }
+.cuadro-edit.arrastrando { z-index: 40; position: relative; background: var(--paper2); }

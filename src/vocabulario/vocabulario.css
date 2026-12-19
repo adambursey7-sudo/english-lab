@@ -182,7 +182,11 @@
 .voc-monte { display: block; width: 100%; aspect-ratio: 360 / 200; max-height: 200px; border-radius: 14px; background: #cfe3ea; }
 .voc-montanero { transition: transform 0.45s ease-out; }
 .voc-aviso { min-height: 2.9em; text-align: center; }
-@media (prefers-color-scheme: dark) { .voc-monte { background: #1d2b33; } }
+@media (prefers-color-scheme: dark) {
+:root:not([data-tema="light"]) .voc-monte { background: #1d2b33; }
+}
+:root[data-tema="dark"] .voc-monte { background: #1d2b33; }
+
 
 /* True or false */
 .voc-verdad { text-align: center; transition: background-color .2s, border-color .2s; }
@@ -224,7 +228,11 @@
 
 /* Word rain */
 .voc-cielo { position: relative; height: clamp(230px, 44vh, 380px); border-radius: var(--radio); overflow: hidden; background: linear-gradient(#d6e3ea, var(--paper2)); border: 1.5px solid var(--line); }
-@media (prefers-color-scheme: dark) { .voc-cielo { background: linear-gradient(#1f2a30, var(--paper2)); } }
+@media (prefers-color-scheme: dark) {
+:root:not([data-tema="light"]) .voc-cielo { background: linear-gradient(#1f2a30, var(--paper2)); }
+}
+:root[data-tema="dark"] .voc-cielo { background: linear-gradient(#1f2a30, var(--paper2)); }
+
 .voc-cielo-inicio { position: absolute; inset: 0; display: grid; place-content: center; gap: 12px; padding: 18px; text-align: center; z-index: 2; }
 .voc-gota { position: absolute; transform: translateX(-50%); padding: 6px 12px; border-radius: 20px; background: var(--paper2); border: 1.5px solid var(--ok); color: var(--ink); font-weight: 700; font-size: .92rem; white-space: nowrap; max-width: 62%; overflow: hidden; text-overflow: ellipsis; box-shadow: 0 2px 6px #0002; }
 .voc-gota.caida { top: auto; bottom: 14px; border-color: var(--pen); background: var(--pen-soft); color: var(--pen); }
