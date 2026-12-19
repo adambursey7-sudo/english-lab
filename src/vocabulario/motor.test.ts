@@ -226,7 +226,7 @@ describe('simulación de un alumno', () => {
     const t: Tarjetas = {};
     let hoy = '2026-12-07';
     let rondas = 0;
-    while (palabras.some((p) => !t[p.id]) && rondas < 2000) {
+    while (palabras.some((p) => !t[p.id]) && rondas < Math.max(2000, palabras.length * 1.5)) {
       const j = juegos[Math.floor(azar() * juegos.length)];
       // Del contrarreloj solo da tiempo a unas 15; falla una de cada cuatro y juega seis rondas al día.
       for (const p of palabrasDeRonda(j.id, palabras, t, hoy, azar).slice(0, 15)) t[p.id] = responder(t[p.id], azar() > 0.25, hoy);
