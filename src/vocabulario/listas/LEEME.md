@@ -54,3 +54,11 @@ diccionario. Los verbos con preposición (look at, wait for…) van en la misma 
 Colocaciones (make, do, take, have, get…), expresiones de conversación y conectores hablados, más unas pocas palabras
 sueltas de uso informal. Escritas para English Lab. Si la definición empieza por «informal:» o «formal:», es la pista de
 cuándo se dice; sin etiqueta, vale en cualquier situación.
+
+## Lista «Everyday words 3,001-3,500» (`frecuencia-3500.txt`)
+
+El orden de las palabras sale de FrequencyWords (Hermit Dave, 2018), una lista de frecuencias hecha con los subtítulos de
+OpenSubtitles; el contenido va con licencia CC BY-SA 4.0 (https://github.com/hermitdave/FrequencyWords). Como trae formas
+sueltas («goes», «went»), se juntaron a mano en una sola palabra, y se quitaron nombres propios, tacos, interjecciones y
+lo que ya estaba en otras listas. Las traducciones, definiciones y frases están escritas para English Lab y la lista se
+comparte con la misma licencia (CC BY-SA 4.0).

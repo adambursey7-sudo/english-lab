@@ -106,7 +106,7 @@ describe('«All»: lo de clase y lo de su nivel primero', () => {
     for (const ids of Object.values(NIVELES_EXAMEN)) for (const id of ids) expect(V.listas.some((l) => l.id === id), id).toBe(true);
   });
   it('las listas nuevas van en la fila «Everyday words» y las de clase en la suya', () => {
-    expect(V.listas.filter((l) => l.fila === 'everyday').map((l) => l.id).sort()).toEqual(['expresiones-habla', 'nawl', 'ngsl-a1', 'ngsl-a2', 'ngsl-b1', 'ngsl-b2', 'ngsl-spoken', 'phrasal-habla']);
+    expect(V.listas.filter((l) => l.fila === 'everyday').map((l) => l.id).sort()).toEqual(['expresiones-habla', 'frecuencia-3500', 'nawl', 'ngsl-a1', 'ngsl-a2', 'ngsl-b1', 'ngsl-b2', 'ngsl-spoken', 'phrasal-habla']);
     expect(V.listas.find((l) => l.id === 'unidad-6')!.fila).toBe('curso');
   });
   it('una PAU: clase = 0, B2 o B1 = 1, A1 = 2', () => {

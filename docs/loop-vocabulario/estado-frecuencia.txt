@@ -1,0 +1,9 @@
+LOOP B — Palabras 3.001 a 6.000 por frecuencia (rama loop/frecuencia)
+
+Fuente elegida (decisión de Adam, 19/12): FrequencyWords en_50k (subtítulos, CC BY-SA 4.0). Formas juntadas a mano.
+Archivo de trabajo fuera del repo: C:\dev\vocabulario-10000\descarga\en_50k.txt y \trabajo\final500.txt
+
+BLOQUE 1 (3.001-3.500): HECHO — 500 palabras en listas/frecuencia-3500.txt (5 tandas de 100, un commit cada una).
+  Audio: 498 grabados nuevos (4.400 distintos en total). public/vocab: 18 MB -> 20 MB.
+  Pruebas: ver último commit. Falta: revisar en el navegador y /code-review low. NO publicado.
+SIGUIENTE: bloque 2 (3.501-4.000), lista frecuencia-4000.txt. El loop se para tras cada bloque.
