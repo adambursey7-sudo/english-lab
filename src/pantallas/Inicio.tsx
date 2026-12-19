@@ -1,5 +1,6 @@
 import { ES_PRODUCTO, leerMarca, urlLogo } from '../marca';
-import { InterruptorSonido } from '../componentes/InterruptorSonido';
+import { MenuApp } from '../componentes/MenuApp';
+import { flushSync } from 'react-dom';
 import { useEffect, useMemo, useState, type FormEvent, type ReactNode } from 'react';
 import { destrezasDe, partesDe } from '../banco';
 import { DESTREZAS_DE as DESTREZAS, NOMBRES_DESTREZA, NOMBRES_EXAMEN, etiquetaParte, nombreDestreza, type Destreza, type Ejercicio, type Examen } from '../banco/tipos';
@@ -11,7 +12,7 @@ import { FilasParte, Punto, claseEstado, textoGrupo } from '../componentes/Estad
 import { codigoExamen, leerCodigo } from '../motor/codigos';
 import { cargarNotas, leerNotasGuardadas, mediaNotas, notasDe, sobreDiez, textoNota, type NotasProfe } from '../motor/notas';
 import { Cara } from '../componentes/Cara';
-import { etiquetaExamenes, examenesDe, type Perfil } from '../motor/perfiles';
+import { examenesDe, type Perfil } from '../motor/perfiles';
 import { Clasificacion } from '../vocabulario/Clasificacion';
 import type { QueAbrir } from '../vocabulario/Pantalla';
 import { grupoAHoy } from '../nuevo/Nuevo';
@@ -132,28 +133,68 @@ export function Inicio({ perfil, onEmpezar, onResultados, onCambiarPerfil, onCon
   const [disposicion, setDisposicion] = useState(() => (perfil ? leerDisposicion(perfil.id) : PREDETERMINADA));
   const [editando, setEditando] = useState(false);
   const cambiarDisposicion = (d: Disposicion) => { setDisposicion(d); if (perfil) guardarDisposicion(perfil.id, d); };
-  // Arrastrar: se escucha en la ventana (si no, al recolocar el cuadro el dedo se «suelta»); el cuadro que queda bajo el dedo cambia de sitio con el arrastrado.
+  // Arrastrar: el bloque sigue al dedo y los demás se apartan con una animación. Se escucha en la ventana (si no, al
+  // recolocar el bloque el dedo se «suelta»).
   const [arrastrando, setArrastrando] = useState<Cuadro | null>(null);
   const arrastrar = (c: Cuadro, ev: React.PointerEvent) => {
     ev.preventDefault();
-    setArrastrando(c);
+    const buscar = (id: string) => document.querySelector<HTMLElement>(`[data-cuadro="${id}"]`);
+    const r0 = buscar(c)?.getBoundingClientRect();
+    if (!r0) return;
+    const agarre = ev.clientY - r0.top;
+    let y = ev.clientY;
     let actual = disposicion;
+    setArrastrando(c);
+    // Pone el bloque bajo el dedo, pase lo que pase con el resto de la lista.
+    const sigue = () => {
+      const el = buscar(c);
+      if (!el) return;
+      el.style.transform = 'none';
+      const arriba = el.getBoundingClientRect().top;
+      el.style.transform = `translateY(${y - agarre - arriba}px) scale(1.02)`;
+    };
     const mueve = (e: PointerEvent) => {
-      if (e.clientY < 90) window.scrollBy(0, -14); else if (e.clientY > window.innerHeight - 110) window.scrollBy(0, 14);
-      const sobre = [...document.querySelectorAll<HTMLElement>('[data-cuadro]')].find((el) => { const r = el.getBoundingClientRect(); return e.clientY >= r.top && e.clientY <= r.bottom; });
-      const destino = sobre?.dataset.cuadro as Cuadro | undefined;
-      if (destino && destino !== c) { actual = colocar(actual, c, destino); setDisposicion(actual); }
+      y = e.clientY;
+      if (y < 90) window.scrollBy(0, -14); else if (y > window.innerHeight - 110) window.scrollBy(0, 14);
+      const ids = actual.orden.filter((x) => visibles.includes(x));
+      const iPropio = ids.indexOf(c);
+      const destino = ids.find((x, k) => {
+        if (x === c) return false;
+        const r = buscar(x)?.getBoundingClientRect();
+        if (!r) return false;
+        const medio = r.top + r.height / 2;
+        return k < iPropio ? y < medio && y > r.top - 4 : y > medio && y < r.bottom + 4;
+      });
+      if (destino) {
+        const antes = new Map(ids.filter((x) => x !== c).map((x) => [x, buscar(x)?.getBoundingClientRect().top ?? 0]));
+        actual = colocar(actual, c, destino);
+        flushSync(() => setDisposicion(actual));
+        // Los demás bloques se deslizan de su sitio viejo al nuevo.
+        for (const [x, top] of antes) {
+          const el = buscar(x);
+          const dy = el ? top - el.getBoundingClientRect().top : 0;
+          if (el && Math.abs(dy) > 1) el.animate([{ transform: `translateY(${dy}px)` }, { transform: 'translateY(0)' }], { duration: 180, easing: 'ease-out' });
+        }
+      }
+      sigue();
     };
     const suelta = () => {
       window.removeEventListener('pointermove', mueve);
       window.removeEventListener('pointerup', suelta);
       window.removeEventListener('pointercancel', suelta);
+      const el = buscar(c);
+      if (el) {
+        const dy = parseFloat(/translateY\((-?[\d.]+)px/.exec(el.style.transform)?.[1] ?? '0');
+        el.style.transform = '';
+        if (Math.abs(dy) > 1) el.animate([{ transform: `translateY(${dy}px) scale(1.02)` }, { transform: 'none' }], { duration: 160, easing: 'ease-out' });
+      }
       setArrastrando(null);
       if (perfil) guardarDisposicion(perfil.id, actual);
     };
     window.addEventListener('pointermove', mueve);
     window.addEventListener('pointerup', suelta);
     window.addEventListener('pointercancel', suelta);
+    sigue();
   };
   // Lo de hoy en baldosas de media anchura, con poco texto y una marca de agua (decisión de Adam del 19/12).
   const hoyNodo = perfil && (toca || ultimaNota || verbosHoy || (perfil.profe && !ES_PRODUCTO)) && perfil ? (
@@ -203,7 +244,6 @@ export function Inicio({ perfil, onEmpezar, onResultados, onCambiarPerfil, onCon
                 <span className="insignia">★</span>
               </span>
               <div>
-                <div className="sub">English Lab · {etiquetaExamenes(perfil)}</div>
                 <div className="titulo">Hola, {perfil.nombre}</div>
                 <button type="button" className="racha" onClick={onResultados}>
                   {historial.length === 0 ? 'Your progress will show up here.' : 'My progress'}
@@ -211,12 +251,7 @@ export function Inicio({ perfil, onEmpezar, onResultados, onCambiarPerfil, onCon
                 </button>
               </div>
             </div>
-            <div className="cabecera-botones">
-              <button type="button" className="btn chico sec claro cambiar-perfil mini" onClick={onCambiarPerfil} aria-label={`Salir del perfil de ${perfil.nombre}`}>
-                Salir
-              </button>
-              <InterruptorSonido />
-            </div>
+            <MenuApp onPersonalizar={vista === 'inicio' ? () => { setEditando(true); window.scrollTo(0, 0); } : undefined} onProgreso={onResultados} onSalir={onCambiarPerfil} />
           </div>
           <Cifras c={cifras} />
         </header>
@@ -231,12 +266,7 @@ export function Inicio({ perfil, onEmpezar, onResultados, onCambiarPerfil, onCon
                 {!ES_PRODUCTO && <div className="racha">Lo que hagas aquí no se guarda</div>}
               </div>
             </div>
-            <div className="cabecera-botones">
-              {!ES_PRODUCTO && <button type="button" className="btn chico sec claro cambiar-perfil mini" onClick={onCambiarPerfil}>
-                Entrar
-              </button>}
-              <InterruptorSonido />
-            </div>
+            <MenuApp onSalir={ES_PRODUCTO ? undefined : onCambiarPerfil} textoSalir="Sign in" />
           </div>
         </header>
       )}
