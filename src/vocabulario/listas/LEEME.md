@@ -34,3 +34,23 @@ Las palabras salen de la New Academic Word List 1.2 (Browne, C., Culligan, B. y 
 newgeneralservicelist.com), con licencia CC BY-SA 4.0. Está entera, también las de ciencias; solo se quedan fuera los
 prefijos sueltos (anti, micro…), las gramaticales (whoever…) y las poco adecuadas para alumnos. Las traducciones,
 definiciones y frases están escritas para English Lab y la lista se comparte con la misma licencia.
+
+## Lista «Spoken words» (`ngsl-spoken.txt`)
+
+Las palabras salen de la NGSL-Spoken 1.2 (Browne, C., Culligan, B. y Phillips, J., 2013, newgeneralservicelist.com),
+licencia CC BY-SA 4.0. De sus 721 palabras, 560 ya estaban en las demás listas; aquí solo van las que faltaban y se
+enseñan (pronombres compuestos, conectores, modales, números grandes) más unas expresiones de conversación. Fuera
+quedan artículos, preposiciones y números sueltos (the, of, one…) y las poco adecuadas (bloody). Traducciones,
+definiciones y frases escritas para English Lab; la lista se comparte con la misma licencia.
+
+## Lista «Spoken phrasal verbs» (`phrasal-habla.txt`)
+
+La elección de los phrasal verbs se parte de la lista PHaVE (Garnier, M. y Schmitt, N., 2015) solo como referencia de
+frecuencia. Los sentidos, definiciones, traducciones y frases están escritos para English Lab, sin copiar de ningún
+diccionario. Los verbos con preposición (look at, wait for…) van en la misma lista.
+
+## Lista «Spoken expressions» (`expresiones-habla.txt`)
+
+Colocaciones (make, do, take, have, get…), expresiones de conversación y conectores hablados, más unas pocas palabras
+sueltas de uso informal. Escritas para English Lab. Si la definición empieza por «informal:» o «formal:», es la pista de
+cuándo se dice; sin etiqueta, vale en cualquier situación.

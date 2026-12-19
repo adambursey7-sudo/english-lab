@@ -1,0 +1,28 @@
+VOCABULARIO HABLADO (loop A) - estado (19/12/2026). Rama loop/hablado, carpeta C:/dev/english-lab-t-hablado (copia desde origin/master 1ffc684).
+Encargo: C:/dev/vocabulario-10000/PROMPT-LOOP-A-HABLADO.txt. node_modules enlazado al de english-lab-t-vocabulario.
+
+PUNTO 1 (NGSL-S) HECHO
+- Descargada en C:/dev/vocabulario-10000/descarga (NGSLS_stats.csv, NGSLS_def.csv): 721 palabras. 560 ya estaban en la app.
+  Faltaban 161: casi todas palabras gramaticales (the, of, one...). Entran ~65 en listas/ngsl-spoken.txt («Spoken words»,
+  fila Everyday, orden 25); una sola lista porque no hay para más niveles. Audio grabado (60, +0,24 MB: 17,86 -> 18,10 MB).
+- Pruebas de vocabulario 85 en verde.
+SIGUIENTE
+- Punto 2: phrasal verbs PHaVE (sentidos y ejemplos propios) + verbos con preposicion. Mirar antes phrasal-verbs.txt y
+  preposiciones.txt para no duplicar.
+- Punto 3: ~300 colocaciones y expresiones.
+- Puntos 4 y 5 (audio, peso, My words) y /code-review low al final.
+
+PUNTO 2 EN CURSO (19/12)
+- listas/phrasal-habla.txt («Spoken phrasal verbs», fila Everyday, orden 26): 134 fichas hasta ahora. Los phrasal separables
+  llevan pronombre en medio en la frase (turn it off); los inseparables, juntos. Verbos con preposición mezclados en la misma
+  lista (hace falta al menos 4 con preposición para que salga el tablero de Four groups).
+- Hechas tandas 1 (come, get, give, go, put...), 1b (30 con preposición) y 2 (put, run, take, turn, write...).
+- Faltan: más PHaVE (back, bring, call, carry, cut, do, hold, keep, look, make, pick, set, show, stand...) hasta ~150 y
+  más verbos con preposición. Un sentido por ficha: el 2.º sentido va con (sentido) entre paréntesis en el id.
+- Audio grabado de todo (la app pasa de 17,86 MB de audio a unos 18,3 MB). 85 pruebas de vocabulario en verde.
+
+== PUNTOS 2 Y 3 HECHOS (19/12) ==
+Punto 2: phrasal-habla tiene ~190 fichas (tandas 1, 1b, 2 y 3: unos 150 phrasal verbs y ~46 verbos con preposicion).
+Punto 3: expresiones-habla (orden 27) con ~310 fichas: colocaciones, conversacion, conectores y 12 palabras sueltas informales.
+Audio: 4477 distintos; 85 pruebas en verde. Peso de public/vocab: 17,9 MB al empezar.
+Pendiente: puntos 4-5 (probar en navegador: Which words?, My words, registro), /code-review low, resumen. Nada subido.
