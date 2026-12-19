@@ -13,9 +13,9 @@ import { cargarNotas, leerNotasGuardadas, mediaNotas, notasDe, sobreDiez, textoN
 import { Cara } from '../componentes/Cara';
 import { etiquetaExamenes, examenesDe, type Perfil } from '../motor/perfiles';
 import { Clasificacion } from '../vocabulario/Clasificacion';
-import { veVocabulario } from '../vocabulario/motor';
-import { TarjetaVocabulario, type QueAbrir } from '../vocabulario/Pantalla';
-import { TarjetaGramatica } from '../gramatica/Pantalla';
+import type { QueAbrir } from '../vocabulario/Pantalla';
+import { grupoAHoy } from '../nuevo/Nuevo';
+import '../nuevo/nuevo.css';
 
 /** Una frase corta por destreza para la tarjeta. */
 const LEMA: Record<Destreza, string> = {
@@ -44,15 +44,22 @@ interface Props {
   onConsejos: () => void;
   /** Vocabulario: directo a la ronda del día, a la sala de juegos o al registro «My words». */
   onVocabulario: (abrir: QueAbrir) => void;
-  onGramatica: () => void;
+  /** Something new: temas nuevos de Kate (verbos irregulares, gramática…). `abrir` = una familia de verbos concreta. */
+  onNuevo: (abrir?: string) => void;
+  /** Qué se ve: el inicio con los cuatro botones o la sala de exámenes. */
+  vista: 'inicio' | 'examenes';
+  onVista: (v: 'inicio' | 'examenes') => void;
   /** Un ejercicio que se dejó a medias (cerró la app): se ofrece seguir donde estaba o descartarlo. */
   borrador?: { titulo: string; i: number; total: number };
   onContinuar?: () => void;
   onDescartar?: () => void;
 }
 
-export function Inicio({ perfil, onEmpezar, onResultados, onCambiarPerfil, onConsejos, onVocabulario, onGramatica, borrador, onContinuar, onDescartar }: Props) {
+export function Inicio({ perfil, onEmpezar, onResultados, onCambiarPerfil, onConsejos, onVocabulario, onNuevo, vista: vistaPedida, onVista, borrador, onContinuar, onDescartar }: Props) {
   const marca = leerMarca();
+  // Sin cuenta (invitado o versión de venta) solo hay exámenes: no hay botones que repartir.
+  const vista = perfil ? vistaPedida : 'examenes';
+  const verbosHoy = useMemo(() => (perfil ? grupoAHoy(perfil.id) : undefined), [perfil]);
   const examenes = examenesDe(perfil);
   const [examen, setExamen] = useState<Examen>(perfil?.examen ?? 'c1');
   const [destrezaElegida, setDestreza] = useState<Destreza>(DESTREZAS[perfil?.examen ?? 'c1'][0]);
@@ -113,7 +120,17 @@ export function Inicio({ perfil, onEmpezar, onResultados, onCambiarPerfil, onCon
 
   return (
     <div className="app">
-      {perfil ? (
+      {perfil && vista === 'examenes' ? (
+        <header className="cabecera aula compacta tono-reading-use">
+          <div className="cabecera-dentro">
+            <div style={{ minWidth: 0 }}>
+              <div className="sub">English Lab</div>
+              <div className="titulo">Exams</div>
+            </div>
+            <button type="button" className="btn chico sec claro mini" onClick={() => onVista('inicio')}>Back</button>
+          </div>
+        </header>
+      ) : perfil ? (
         <header className="cabecera aula con-cuenta">
           <div className="cabecera-dentro">
             <div className="marca">
@@ -161,7 +178,7 @@ export function Inicio({ perfil, onEmpezar, onResultados, onCambiarPerfil, onCon
       )}
 
       <main className="contenido inicio">
-        {borrador && (
+        {vista === 'inicio' && borrador && (
           <section className="panel-alumno" aria-label="Ejercicio a medias">
             <div className="retomar">
               <small>Lo dejaste a medias</small>
@@ -174,7 +191,7 @@ export function Inicio({ perfil, onEmpezar, onResultados, onCambiarPerfil, onCon
             </div>
           </section>
         )}
-        {perfil && (toca || ultimaNota) && (
+        {vista === 'inicio' && perfil && (toca || ultimaNota || verbosHoy) && (
           <section className="panel-alumno">
             {toca && (
               <button type="button" className={`hoy-toca tono-${toca.destreza}`} onClick={() => onEmpezar(practicarParte(toca.examen, toca.destreza, toca.parte))}>
@@ -184,6 +201,14 @@ export function Inicio({ perfil, onEmpezar, onResultados, onCambiarPerfil, onCon
                   {toca.nombreParte} · {toca.mejor ? `tu mejor: ${toca.mejor.aciertos}/${toca.mejor.total}` : 'aún no la has hecho'}
                 </span>
                 <span className="btn chico">Empezar</span>
+              </button>
+            )}
+            {verbosHoy && (
+              <button type="button" className="hoy-toca tono-prueba" onClick={() => onNuevo(verbosHoy.id)}>
+                <small>Time to review</small>
+                <b>Irregular verbs · {verbosHoy.titulo}</b>
+                <span className="silencio">Six verbs, two minutes, so they stay.</span>
+                <span className="btn chico">Review</span>
               </button>
             )}
             {ultimaNota && (
@@ -196,7 +221,7 @@ export function Inicio({ perfil, onEmpezar, onResultados, onCambiarPerfil, onCon
           </section>
         )}
 
-        {perfil?.profe && !ES_PRODUCTO && (
+        {vista === 'inicio' && perfil?.profe && !ES_PRODUCTO && (
           <a className="tarjeta" href="#/profe">
             <b>Parte de profesor</b>
             <small>Los intentos de tus alumnos, los nuevos arriba</small>
@@ -204,7 +229,7 @@ export function Inicio({ perfil, onEmpezar, onResultados, onCambiarPerfil, onCon
           </a>
         )}
 
-        {examenes.length > 1 && (
+        {vista === 'examenes' && examenes.length > 1 && (
           <div className="fichas" role="group" aria-label="Examen">
             {examenes.map((e) => (
               <button key={e} className="ficha" aria-pressed={examen === e} onClick={() => setExamen(e)}>
@@ -214,12 +239,30 @@ export function Inicio({ perfil, onEmpezar, onResultados, onCambiarPerfil, onCon
           </div>
         )}
 
-        {/* La clasificación, arriba (decisión de Adam del 16/12). Reglas en servidor/clasificacion.mjs. */}
-        {perfil && <Clasificacion key={perfil.id} perfil={perfil} examen={examen} />}
-        {/* El vocabulario y la gramática salen en todos los exámenes. Sus puntos suman en cada examen de la ficha del alumno (ver servidor). */}
-        {perfil && veVocabulario(perfil) && <TarjetaVocabulario perfil={perfil} onAbrir={onVocabulario} />}
-        {perfil && veVocabulario(perfil) && <TarjetaGramatica onEntrar={onGramatica} />}
+        {/* Las cuatro secciones, encima de la clasificación (decisión de Adam del 19/12). Los exámenes ya no salen sueltos en el inicio. */}
+        {vista === 'inicio' && perfil && (
+          <>
+            <nav className="secciones" aria-label="Sections">
+              <button type="button" className="seccion s-examenes" onClick={() => { onVista('examenes'); window.scrollTo(0, 0); }}>
+                <span className="nue-icono" aria-hidden="true">📝</span><b>Exams</b><small>{etiquetaExamenes(perfil)}</small>
+              </button>
+              <button type="button" className="seccion s-juegos" onClick={() => onVocabulario('juegos')}>
+                <span className="nue-icono" aria-hidden="true">🎮</span><b>Games</b><small>Vocabulary and daily round</small>
+              </button>
+              <button type="button" className="seccion s-palabras" onClick={() => onVocabulario('registro')}>
+                <span className="nue-icono" aria-hidden="true">📒</span><b>My words</b><small>The words you are learning</small>
+              </button>
+              <button type="button" className="seccion s-nuevo" onClick={() => onNuevo()}>
+                <span className="nue-icono" aria-hidden="true">✨</span><b>Something new</b><small>Kate explains, you try</small>
+              </button>
+            </nav>
+            {/* Reglas de la clasificación en servidor/clasificacion.mjs. */}
+            <Clasificacion key={perfil.id} perfil={perfil} examen={examen} />
+          </>
+        )}
 
+        {vista === 'examenes' && (
+          <>
         <form className="buscar-codigo" onSubmit={buscarCodigo}>
           <input type="text" inputMode="text" autoCapitalize="characters" autoComplete="off" spellCheck={false} placeholder="Buscar examen por código: C1-003" aria-label="Código del examen" value={codigoTexto} onChange={(e) => { setCodigoTexto(e.target.value); setAvisoCodigo(''); }} />
           <button type="submit" className="btn chico sec">Buscar</button>
@@ -344,7 +387,10 @@ export function Inicio({ perfil, onEmpezar, onResultados, onCambiarPerfil, onCon
           </button>
         )}
 
-        <Instalar />
+          </>
+        )}
+
+        {vista === 'inicio' && <Instalar />}
       </main>
     </div>
   );

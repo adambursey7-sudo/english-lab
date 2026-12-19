@@ -13,6 +13,7 @@ import { subirRondas } from './vocabulario/envio';
 import { veVocabulario } from './vocabulario/motor';
 import { Vocabulario, type QueAbrir } from './vocabulario/Pantalla';
 import { Gramatica } from './gramatica/Pantalla';
+import { Nuevo } from './nuevo/Nuevo';
 import { PantallaEjercicio } from './pantallas/Ejercicio';
 import { Resultado } from './pantallas/Resultado';
 import { MisResultados } from './pantallas/MisResultados';
@@ -33,7 +34,8 @@ type Estado =
   | { pantalla: 'inicio' }
   | { pantalla: 'resultados' }
   | { pantalla: 'vocabulario'; abrir: QueAbrir }
-  | { pantalla: 'gramatica' }
+  | { pantalla: 'gramatica'; /** Desde dónde se entró, para volver ahí. */ desde?: 'nuevo' }
+  | { pantalla: 'nuevo'; abrir?: string }
   | { pantalla: 'ejercicio'; lista: Ejercicio[]; i: number; respuestas: Record<string, Respuestas>; inicios: Record<string, number> }
   | { pantalla: 'resultado'; lista: Ejercicio[]; respuestas: Record<string, Respuestas>; /** Ya apuntado y con el pop-up visto (se vuelve de Consejos). */ visto?: boolean; /** Revisión de un intento guardado: de cuándo era. */ revision?: string; /** El profesor ve el intento de un alumno: su nombre. */ deQuien?: string; /** Segundos en cada ejercicio. */ tiempos?: Record<string, number> }
   | { pantalla: 'consejos'; destreza?: Destreza; parte?: number; atras: Estado };
@@ -63,6 +65,8 @@ export function rutaDe(hash: string): Ruta | null {
 
 export function App() {
   const [estado, setEstado] = useState<Estado>({ pantalla: 'inicio' });
+  // El inicio (cuatro botones) o la sala de exámenes; se recuerda al volver de hacer una parte.
+  const [vista, setVista] = useState<'inicio' | 'examenes'>('inicio');
   const [ruta, setRuta] = useState<Ruta | null>(() => rutaDe(window.location.hash));
   // Quién practica en este móvil (cada alumno entra con su PIN y tiene su progreso); si no ha dicho quién es, se le
   // pregunta. El modo invitado no se recuerda: la próxima vez vuelve a salir «¿Quién eres?».
@@ -228,14 +232,17 @@ export function App() {
   }
 
   if (estado.pantalla === 'gramatica' && perfil && veVocabulario(perfil)) {
-    return <Gramatica perfil={perfil} onSalir={() => setEstado({ pantalla: 'inicio' })} />;
+    return <Gramatica perfil={perfil} onSalir={() => setEstado(estado.desde === 'nuevo' ? { pantalla: 'nuevo' } : { pantalla: 'inicio' })} />;
+  }
+  if (estado.pantalla === 'nuevo' && perfil && veVocabulario(perfil)) {
+    return <Nuevo perfil={perfil} abrir={estado.abrir} onSalir={() => setEstado({ pantalla: 'inicio' })} onGramatica={() => setEstado({ pantalla: 'gramatica', desde: 'nuevo' })} />;
   }
   if (estado.pantalla === 'vocabulario' && perfil && veVocabulario(perfil)) {
     return <Vocabulario perfil={perfil} abrir={estado.abrir} onSalir={() => setEstado({ pantalla: 'inicio' })} />;
   }
 
   // «Mi progreso» y el vocabulario son solo de quien tiene cuenta.
-  if (estado.pantalla === 'inicio' || estado.pantalla === 'vocabulario' || estado.pantalla === 'gramatica' || (estado.pantalla === 'resultados' && !perfil)) {
+  if (estado.pantalla === 'inicio' || estado.pantalla === 'vocabulario' || estado.pantalla === 'gramatica' || estado.pantalla === 'nuevo' || (estado.pantalla === 'resultados' && !perfil)) {
     return (
       <Inicio
         perfil={perfil}
@@ -247,7 +254,9 @@ export function App() {
         }}
         onEmpezar={empezar} onResultados={() => setEstado({ pantalla: 'resultados' })}
         onVocabulario={(abrir) => setEstado({ pantalla: 'vocabulario', abrir })}
-        onGramatica={() => setEstado({ pantalla: 'gramatica' })}
+        onNuevo={(abrir) => setEstado({ pantalla: 'nuevo', abrir })}
+        vista={vista}
+        onVista={setVista}
         onCambiarPerfil={cambiarPerfil}
         onConsejos={() => setEstado({ pantalla: 'consejos', atras: { pantalla: 'inicio' } })}
       />
