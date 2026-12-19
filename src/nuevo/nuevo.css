@@ -139,7 +139,7 @@ body:has(.voc-juego) .contenido { padding-bottom: 24px; }
 @media (min-width: 700px) { .tam-grande .baldosas { grid-template-columns: 1fr 1fr; } .tam-grande .nov-fila { grid-template-columns: 1fr 1fr 1fr; } }
 
 /* ---- Cabecera más pequeña y menú ---- */
-.cabecera.aula.con-cuenta { padding-block: 10px 12px; }
+.cabecera.aula.con-cuenta, .cabecera.aula.invitado { padding-top: calc(12px + env(safe-area-inset-top, 0px)); padding-bottom: 12px; }
 .cabecera.aula.con-cuenta .avatar-grande { width: 46px; height: 46px; font-size: 22px; }
 .cabecera.aula.con-cuenta .titulo { font-size: 19px; }
 .cabecera.aula.con-cuenta .racha { font-size: 12px; margin-top: 0; }
@@ -150,7 +150,7 @@ body:has(.voc-juego) .contenido { padding-bottom: 24px; }
 .cabecera.aula.con-cuenta .cifra-chip small { font-size: 9.5px; }
 .menu-app { position: relative; z-index: 60; }
 .menu-boton { width: 44px; height: 44px; border-radius: 12px; border: 1.5px solid rgba(255,255,255,.35); background: rgba(255,255,255,.12); color: inherit; font-size: 20px; cursor: pointer; }
-.menu-panel { position: fixed; right: 12px; top: 62px; width: 250px; display: grid; gap: 2px; padding: 8px; border-radius: 16px; background: var(--paper2); color: var(--ink); border: 1.5px solid var(--line); box-shadow: 0 12px 32px rgba(0,0,0,.3); }
+.menu-panel { position: fixed; right: 12px; top: calc(66px + env(safe-area-inset-top, 0px)); width: 250px; display: grid; gap: 2px; padding: 8px; border-radius: 16px; background: var(--paper2); color: var(--ink); border: 1.5px solid var(--line); box-shadow: 0 12px 32px rgba(0,0,0,.3); }
 .menu-panel > button, .menu-tema { display: flex; align-items: center; gap: 10px; min-height: 46px; padding: 8px 10px; border: none; border-radius: 10px; background: none; color: inherit; font: inherit; text-align: left; cursor: pointer; }
 .menu-panel > button:active { background: var(--line); }
 .menu-panel em { margin-left: auto; font-style: normal; color: var(--ink2); font-size: 13px; }
