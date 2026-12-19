@@ -13,4 +13,5 @@ BLOQUE 3 (4.001-4.500): fichas HECHAS (500, frecuencia-4500.txt, 5 tandas; inclu
   Trabajo fuera del repo: C:\dev\vocabulario-10000\trabajo\pick3.txt. Aviso: la lista de candidatas ya filtradas va quedando corta (nombres propios); para el bloque 4 hay que mirar más allá del puesto 9.000 de en_50k (cand2.py/cand2.json llegan al 15.000).
 BLOQUE 4 (4.501-5.000): HECHO y en verde (500, frecuencia-5000.txt, 5 tandas; 25 adverbios). Última palabra: raisin. Audio: 500 grabados (6.473 distintos); public/vocab 27 MB -> 29 MB. Pruebas: 761 verdes + tsc limpio. Sin publicar.
   Candidatas: ya no quedan en la lista antigua; se buscaron más allá del puesto 11.600 de en_50k con diccionario (words_alpha) y se eligieron a mano. Trabajo fuera del repo: C:\dev\vocabulario-10000\trabajo\pool2.txt, p1.txt, p2.txt, b4/b5/b6.txt y rest.txt.
-SIGUIENTE: bloque 5 (5.001-5.500), lista frecuencia-5500.txt (# orden: 33).
+BLOQUE 5 (5.001-5.500): HECHO (500, frecuencia-5500.txt, 5 tandas; 31 adverbios). Última palabra: seasonal no; ver el archivo. Audio: 500 grabados (6.973 distintos); public/vocab 29 MB -> 31 MB.
+SIGUIENTE: bloque 6 (5.501-6.000), lista frecuencia-6000.txt (# orden: 34).
