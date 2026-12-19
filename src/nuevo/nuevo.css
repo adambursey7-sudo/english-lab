@@ -97,3 +97,27 @@ body:has(.voc-juego) .contenido { padding-bottom: 24px; }
 .ce-barra span { display: flex; gap: 6px; }
 .ce-barra .btn { min-width: 44px; }
 .ce-contenido { pointer-events: none; max-height: 220px; overflow: hidden; border-radius: 14px; }
+
+/* Arrastrar, agrandar y proponer */
+.ce-asa { flex: 1; display: flex; align-items: center; gap: 8px; min-height: 48px; padding: 4px 10px; border: 1.5px solid var(--line); border-radius: 12px; background: var(--paper2); color: var(--ink); font: inherit; text-align: left; cursor: grab; touch-action: none; user-select: none; -webkit-user-select: none; }
+.ce-asa span { font-size: 22px; line-height: 1; color: var(--ink2); }
+.cuadro-edit.arrastrando { border-color: var(--ink); box-shadow: 0 8px 24px rgba(0,0,0,.25); transform: scale(1.01); }
+.cuadro-edit.arrastrando .ce-asa { cursor: grabbing; }
+.cuadro-edit { transition: transform .12s; }
+.ce-barra { align-items: stretch; flex-wrap: wrap; }
+.proponer { display: grid; gap: 8px; width: 100%; padding: 12px; border-radius: 14px; border: 1.5px solid var(--line); background: var(--paper2); }
+.proponer textarea { width: 100%; font: inherit; padding: 8px; border-radius: 10px; border: 1.5px solid var(--line); background: var(--paper); color: var(--ink); resize: vertical; }
+/* Tamaño grande de cada cuadro */
+.tam-grande .gs-barras { height: 230px; }
+.tam-grande .gs-barras + .gs-leyenda { font-size: 14px; }
+.tam-grande .grafico-semana h2 { font-size: 21px; }
+.tam-grande .nov-fila { display: grid; grid-template-columns: 1fr; overflow: visible; }
+.tam-grande .nov-tarjeta { flex: none; max-width: none; padding: 20px; }
+.tam-grande .nov-tarjeta b { font-size: 19px; }
+.tam-grande .nov-tarjeta small { font-size: 15px; }
+.tam-grande .baldosa { min-height: 190px; padding: 18px; }
+.tam-grande .baldosa b { font-size: 23px; }
+.tam-grande .baldosa .bal-marca { width: 140px; height: 140px; }
+.tam-grande .baldosas { grid-template-columns: 1fr; }
+.cuadro.tam-grande, .cuadro-edit.tam-grande .ce-contenido { max-height: none; }
+@media (min-width: 700px) { .tam-grande .baldosas { grid-template-columns: 1fr 1fr; } .tam-grande .nov-fila { grid-template-columns: 1fr 1fr 1fr; } }

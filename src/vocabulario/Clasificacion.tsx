@@ -28,14 +28,14 @@ function diasQuedan(hasta: string, ahora = new Date()): number {
 }
 
 /** La clasificación del inicio. `examen` es el que está mirando: la tabla de ese examen sale junto a la general. */
-export function Clasificacion({ perfil, examen }: { perfil: Perfil; examen: Examen }) {
+export function Clasificacion({ perfil, examen, grande = false }: { perfil: Perfil; examen: Examen; grande?: boolean }) {
   const [tabla, setTabla] = useState<Tabla | null>(() => clasificacionGuardada(perfil.id));
   const [estado, setEstado] = useState<'cargando' | 'lista' | 'sin-conexion'>('cargando');
   const [vista, setVista] = useState<Vista>('semana');
   const [clave, setClave] = useState<ClaveTabla>('todo');
   const [cat, setCat] = useState<Categoria | null>(null);
   const [montana, setMontana] = useState(false);
-  const [toda, setToda] = useState(false);
+  const [toda, setToda] = useState(grande);
 
   useEffect(() => {
     let vivo = true;

@@ -115,3 +115,14 @@ export async function enviarAviso(ejercicio: Ejercicio, n: number, motivo: Motiv
   await mandarPendientes();
   return leerAvisos().some((a) => mismo(a, nuevo) && a.fecha === nuevo.fecha && a.enviado);
 }
+
+/** Una idea para el inicio («quiero ver esto»): viaja como un aviso más, con el ejercicio `idea-inicio`, y Adam la ve junto a los avisos. */
+export async function enviarIdea(texto: string): Promise<boolean> {
+  const alumno = credencialesActivas()?.id;
+  const propias = leerAvisos().filter((a) => a.ejercicio === 'idea-inicio' && esDe(a, alumno));
+  const n = (propias.reduce((m, a) => Math.max(m, a.n), 0) % 99) + 1;
+  const nuevo: Aviso = { ejercicio: 'idea-inicio', n, numero: 0, parte: 0, motivo: 'otro', comentario: texto.trim().slice(0, 500), respuesta: '', fecha: new Date().toISOString(), enviado: false, alumno };
+  guardar([...leerAvisos().filter((a) => !(a.ejercicio === nuevo.ejercicio && a.n === n && esDe(a, alumno))), nuevo]);
+  await mandarPendientes();
+  return leerAvisos().some((a) => mismo(a, nuevo) && a.fecha === nuevo.fecha && a.enviado);
+}

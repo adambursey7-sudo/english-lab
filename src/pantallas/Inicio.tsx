@@ -17,8 +17,8 @@ import type { QueAbrir } from '../vocabulario/Pantalla';
 import { grupoAHoy } from '../nuevo/Nuevo';
 import '../nuevo/nuevo.css';
 import type { Seccion } from '../componentes/BarraInferior';
-import { Baldosa, Cifras, CuadroEditable, GraficoSemana, IconoMarca, Novedades } from '../componentes/PanelInicio';
-import { alternarOculto, guardarDisposicion, leerDisposicion, mover, NOMBRE_CUADRO, PREDETERMINADA, type Cuadro, type Disposicion } from '../motor/disposicion';
+import { Baldosa, Cifras, CuadroEditable, GraficoSemana, IconoMarca, Novedades, ProponerCuadro } from '../componentes/PanelInicio';
+import { alternarGrande, alternarOculto, colocar, guardarDisposicion, leerDisposicion, mover, NOMBRE_CUADRO, PREDETERMINADA, type Cuadro, type Disposicion } from '../motor/disposicion';
 import { actividadSemana } from '../motor/actividad';
 import { leerDias, POR_RONDA_DIA } from '../vocabulario/motor';
 import { deHoy, teide } from '../vocabulario/registro';
@@ -132,6 +132,29 @@ export function Inicio({ perfil, onEmpezar, onResultados, onCambiarPerfil, onCon
   const [disposicion, setDisposicion] = useState(() => (perfil ? leerDisposicion(perfil.id) : PREDETERMINADA));
   const [editando, setEditando] = useState(false);
   const cambiarDisposicion = (d: Disposicion) => { setDisposicion(d); if (perfil) guardarDisposicion(perfil.id, d); };
+  // Arrastrar: se escucha en la ventana (si no, al recolocar el cuadro el dedo se «suelta»); el cuadro que queda bajo el dedo cambia de sitio con el arrastrado.
+  const [arrastrando, setArrastrando] = useState<Cuadro | null>(null);
+  const arrastrar = (c: Cuadro, ev: React.PointerEvent) => {
+    ev.preventDefault();
+    setArrastrando(c);
+    let actual = disposicion;
+    const mueve = (e: PointerEvent) => {
+      if (e.clientY < 90) window.scrollBy(0, -14); else if (e.clientY > window.innerHeight - 110) window.scrollBy(0, 14);
+      const sobre = [...document.querySelectorAll<HTMLElement>('[data-cuadro]')].find((el) => { const r = el.getBoundingClientRect(); return e.clientY >= r.top && e.clientY <= r.bottom; });
+      const destino = sobre?.dataset.cuadro as Cuadro | undefined;
+      if (destino && destino !== c) { actual = colocar(actual, c, destino); setDisposicion(actual); }
+    };
+    const suelta = () => {
+      window.removeEventListener('pointermove', mueve);
+      window.removeEventListener('pointerup', suelta);
+      window.removeEventListener('pointercancel', suelta);
+      setArrastrando(null);
+      if (perfil) guardarDisposicion(perfil.id, actual);
+    };
+    window.addEventListener('pointermove', mueve);
+    window.addEventListener('pointerup', suelta);
+    window.addEventListener('pointercancel', suelta);
+  };
   // Lo de hoy en baldosas de media anchura, con poco texto y una marca de agua (decisión de Adam del 19/12).
   const hoyNodo = perfil && (toca || ultimaNota || verbosHoy || (perfil.profe && !ES_PRODUCTO)) && perfil ? (
     <section className="baldosas" aria-label="Today">
@@ -154,7 +177,7 @@ export function Inicio({ perfil, onEmpezar, onResultados, onCambiarPerfil, onCon
     semana: <GraficoSemana dias={actividad} />,
     novedades: <Novedades onIr={onIr} />,
     // Reglas de la clasificación en servidor/clasificacion.mjs.
-    clasificacion: perfil ? <Clasificacion key={perfil.id} perfil={perfil} examen={examen} /> : null,
+    clasificacion: perfil ? <Clasificacion key={perfil.id} perfil={perfil} examen={examen} grande={disposicion.grandes.includes('clasificacion')} /> : null,
   };
   // Fuera del modo de editar, los escondidos y los vacíos no salen.
   const visibles = disposicion.orden.filter((c) => nodos[c] !== null && (editando || !disposicion.ocultos.includes(c)));
@@ -246,7 +269,7 @@ export function Inicio({ perfil, onEmpezar, onResultados, onCambiarPerfil, onCon
         {vista === 'inicio' && perfil && (
           <>
             {visibles.map((c) => (
-              <CuadroEditable key={c} nombre={NOMBRE_CUADRO[c]} editando={editando} oculto={disposicion.ocultos.includes(c)} primero={visibles[0] === c} ultimo={visibles[visibles.length - 1] === c} onMover={(p) => cambiarDisposicion(mover(disposicion, c, p, visibles))} onOculto={() => cambiarDisposicion(alternarOculto(disposicion, c))}>
+              <CuadroEditable key={c} id={c} nombre={NOMBRE_CUADRO[c]} editando={editando} oculto={disposicion.ocultos.includes(c)} grande={disposicion.grandes.includes(c)} arrastrando={arrastrando === c} onArrastrar={(ev) => arrastrar(c, ev)} onMover={(p) => cambiarDisposicion(mover(disposicion, c, p, visibles))} onGrande={() => cambiarDisposicion(alternarGrande(disposicion, c))} onOculto={() => cambiarDisposicion(alternarOculto(disposicion, c))}>
                 {nodos[c]}
               </CuadroEditable>
             ))}
@@ -254,6 +277,7 @@ export function Inicio({ perfil, onEmpezar, onResultados, onCambiarPerfil, onCon
               {editando && <button type="button" className="btn chico sec" onClick={() => cambiarDisposicion(PREDETERMINADA)}>Reset</button>}
               <button type="button" className="btn chico sec" onClick={() => setEditando((e) => !e)}>{editando ? 'Done' : 'Customize'}</button>
             </div>
+            {editando && <div className="personalizar"><ProponerCuadro /></div>}
           </>
         )}
 

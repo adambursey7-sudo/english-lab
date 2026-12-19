@@ -1,5 +1,6 @@
 // Lo visual del inicio: cifras del alumno, gráfico de la semana y novedades. Sin lógica propia: todo llega calculado.
-import type { ReactNode } from 'react';
+import { useState, type ReactNode } from 'react';
+import { enviarIdea } from '../motor/avisos';
 import type { DiaActividad } from '../motor/actividad';
 import { NOVEDADES } from '../nuevo/novedades';
 import type { Seccion } from './BarraInferior';
@@ -103,20 +104,48 @@ export function Baldosa({ tono, etiqueta, titulo, pastilla, marca, onClick, href
     : <button type="button" className={`baldosa ${tono}`} onClick={onClick}>{dentro}</button>;
 }
 
-/** Envuelve un cuadro del inicio: al personalizar, enseña subir, bajar y esconder. Si no, lo deja tal cual. */
-export function CuadroEditable({ nombre, editando, oculto, primero, ultimo, onMover, onOculto, children }: { nombre: string; editando: boolean; oculto: boolean; primero: boolean; ultimo: boolean; onMover: (p: -1 | 1) => void; onOculto: () => void; children: ReactNode }) {
-  if (!editando) return <>{children}</>;
+/** Envuelve un cuadro del inicio: al personalizar, enseña el asa para arrastrar, el tamaño y esconder. Si no, lo deja tal cual. */
+export function CuadroEditable({ id, nombre, editando, oculto, grande, arrastrando, onArrastrar, onMover, onGrande, onOculto, children }: { id: string; nombre: string; editando: boolean; oculto: boolean; grande: boolean; arrastrando: boolean; onArrastrar: (ev: React.PointerEvent) => void; onMover: (p: -1 | 1) => void; onGrande: () => void; onOculto: () => void; children: ReactNode }) {
+  const clase = grande ? 'cuadro tam-grande' : 'cuadro';
+  if (!editando) return <div className={clase}>{children}</div>;
   return (
-    <div className={`cuadro-edit${oculto ? ' oculto' : ''}`}>
+    <div className={`cuadro-edit ${grande ? 'tam-grande' : ''}${oculto ? ' oculto' : ''}${arrastrando ? ' arrastrando' : ''}`} data-cuadro={id}>
       <div className="ce-barra">
-        <b>{nombre}</b>
+        <button type="button" className="ce-asa" onPointerDown={onArrastrar} onKeyDown={(e) => { if (e.key === 'ArrowUp') { e.preventDefault(); onMover(-1); } else if (e.key === 'ArrowDown') { e.preventDefault(); onMover(1); } }} aria-label={`Drag ${nombre}. Arrow keys also move it.`}>
+          <span aria-hidden="true">⠿</span> <b>{nombre}</b>
+        </button>
         <span>
-          <button type="button" className="btn chico sec" onClick={() => onMover(-1)} disabled={primero} aria-label={`Move ${nombre} up`}>↑</button>
-          <button type="button" className="btn chico sec" onClick={() => onMover(1)} disabled={ultimo} aria-label={`Move ${nombre} down`}>↓</button>
+          <button type="button" className="btn chico sec" onClick={onGrande} aria-pressed={grande}>{grande ? 'Smaller' : 'Bigger'}</button>
           <button type="button" className="btn chico sec" onClick={onOculto} aria-pressed={oculto}>{oculto ? 'Show' : 'Hide'}</button>
         </span>
       </div>
       <div className="ce-contenido" inert>{children}</div>
+    </div>
+  );
+}
+
+/** «Quiero ver esto»: el alumno propone un cuadro nuevo y le llega a Adam. */
+export function ProponerCuadro() {
+  const [abierto, setAbierto] = useState(false);
+  const [texto, setTexto] = useState('');
+  const [estado, setEstado] = useState<'' | 'enviando' | 'llegado' | 'pendiente'>('');
+  const enviar = async () => {
+    if (!texto.trim() || estado === 'enviando') return;
+    setEstado('enviando');
+    setEstado((await enviarIdea(texto)) ? 'llegado' : 'pendiente');
+    setTexto('');
+  };
+  if (!abierto) return <button type="button" className="btn chico enlace" onClick={() => setAbierto(true)}>Suggest a box</button>;
+  return (
+    <div className="proponer">
+      <label htmlFor="idea-inicio">What would you like to see on your home screen?</label>
+      <textarea id="idea-inicio" rows={3} maxLength={500} value={texto} onChange={(e) => { setTexto(e.target.value); setEstado(''); }} placeholder="e.g. my mistakes of the week, a verb of the day…" />
+      <div className="fila-botones">
+        <button type="button" className="btn chico" disabled={!texto.trim() || estado === 'enviando'} onClick={() => void enviar()}>Send to Adam</button>
+        <button type="button" className="btn chico sec" onClick={() => { setAbierto(false); setEstado(''); }}>Close</button>
+      </div>
+      {estado === 'llegado' && <p className="silencio pequeno" role="status">Sent. Thank you!</p>}
+      {estado === 'pendiente' && <p className="silencio pequeno" role="status">Saved. It will go as soon as there is a connection.</p>}
     </div>
   );
 }
