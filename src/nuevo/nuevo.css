@@ -88,3 +88,12 @@ body:has(.voc-juego) .contenido { padding-bottom: 24px; }
 .baldosa.t-profe { --tono: #5b4a9e; --tono-soft: #e6e0f6; }
 .baldosa.t-verbos { --tono: #c27a14; --tono-soft: #fde9c9; }
 @media (prefers-color-scheme: dark) { .baldosa.t-profe { --tono: #b3a2f0; --tono-soft: #2e2848; } .baldosa.t-verbos { --tono: #f0b45c; --tono-soft: #3a2c14; } .baldosa .bal-pastilla { color: #1b1a15; } }
+
+/* ---- Personalizar el inicio ---- */
+.personalizar { display: flex; justify-content: center; gap: 8px; }
+.cuadro-edit { border: 2px dashed var(--line); border-radius: 18px; padding: 8px; display: grid; gap: 8px; background: var(--paper); }
+.cuadro-edit.oculto .ce-contenido { opacity: .35; filter: grayscale(.6); }
+.ce-barra { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.ce-barra span { display: flex; gap: 6px; }
+.ce-barra .btn { min-width: 44px; }
+.ce-contenido { pointer-events: none; max-height: 220px; overflow: hidden; border-radius: 14px; }

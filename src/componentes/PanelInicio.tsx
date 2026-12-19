@@ -102,3 +102,21 @@ export function Baldosa({ tono, etiqueta, titulo, pastilla, marca, onClick, href
     ? <a className={`baldosa ${tono}`} href={href}>{dentro}</a>
     : <button type="button" className={`baldosa ${tono}`} onClick={onClick}>{dentro}</button>;
 }
+
+/** Envuelve un cuadro del inicio: al personalizar, enseña subir, bajar y esconder. Si no, lo deja tal cual. */
+export function CuadroEditable({ nombre, editando, oculto, primero, ultimo, onMover, onOculto, children }: { nombre: string; editando: boolean; oculto: boolean; primero: boolean; ultimo: boolean; onMover: (p: -1 | 1) => void; onOculto: () => void; children: ReactNode }) {
+  if (!editando) return <>{children}</>;
+  return (
+    <div className={`cuadro-edit${oculto ? ' oculto' : ''}`}>
+      <div className="ce-barra">
+        <b>{nombre}</b>
+        <span>
+          <button type="button" className="btn chico sec" onClick={() => onMover(-1)} disabled={primero} aria-label={`Move ${nombre} up`}>↑</button>
+          <button type="button" className="btn chico sec" onClick={() => onMover(1)} disabled={ultimo} aria-label={`Move ${nombre} down`}>↓</button>
+          <button type="button" className="btn chico sec" onClick={onOculto} aria-pressed={oculto}>{oculto ? 'Show' : 'Hide'}</button>
+        </span>
+      </div>
+      <div className="ce-contenido" inert>{children}</div>
+    </div>
+  );
+}

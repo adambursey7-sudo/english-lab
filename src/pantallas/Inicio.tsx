@@ -1,6 +1,6 @@
 import { ES_PRODUCTO, leerMarca, urlLogo } from '../marca';
 import { InterruptorSonido } from '../componentes/InterruptorSonido';
-import { useEffect, useMemo, useState, type FormEvent } from 'react';
+import { useEffect, useMemo, useState, type FormEvent, type ReactNode } from 'react';
 import { destrezasDe, partesDe } from '../banco';
 import { DESTREZAS_DE as DESTREZAS, NOMBRES_DESTREZA, NOMBRES_EXAMEN, etiquetaParte, nombreDestreza, type Destreza, type Ejercicio, type Examen } from '../banco/tipos';
 import { Instalar } from '../componentes/Instalar';
@@ -17,7 +17,8 @@ import type { QueAbrir } from '../vocabulario/Pantalla';
 import { grupoAHoy } from '../nuevo/Nuevo';
 import '../nuevo/nuevo.css';
 import type { Seccion } from '../componentes/BarraInferior';
-import { Baldosa, Cifras, GraficoSemana, IconoMarca, Novedades } from '../componentes/PanelInicio';
+import { Baldosa, Cifras, CuadroEditable, GraficoSemana, IconoMarca, Novedades } from '../componentes/PanelInicio';
+import { alternarOculto, guardarDisposicion, leerDisposicion, mover, NOMBRE_CUADRO, PREDETERMINADA, type Cuadro, type Disposicion } from '../motor/disposicion';
 import { actividadSemana } from '../motor/actividad';
 import { leerDias, POR_RONDA_DIA } from '../vocabulario/motor';
 import { deHoy, teide } from '../vocabulario/registro';
@@ -127,6 +128,37 @@ export function Inicio({ perfil, onEmpezar, onResultados, onCambiarPerfil, onCon
     };
   }, [perfil]);
 
+  // Cada alumno ordena su inicio: qué cuadros salen y en qué orden (se guarda en su móvil).
+  const [disposicion, setDisposicion] = useState(() => (perfil ? leerDisposicion(perfil.id) : PREDETERMINADA));
+  const [editando, setEditando] = useState(false);
+  const cambiarDisposicion = (d: Disposicion) => { setDisposicion(d); if (perfil) guardarDisposicion(perfil.id, d); };
+  // Lo de hoy en baldosas de media anchura, con poco texto y una marca de agua (decisión de Adam del 19/12).
+  const hoyNodo = perfil && (toca || ultimaNota || verbosHoy || (perfil.profe && !ES_PRODUCTO)) && perfil ? (
+    <section className="baldosas" aria-label="Today">
+            {toca && (
+              <Baldosa tono={`tono-${toca.destreza}`} etiqueta="Today" titulo={`${NOMBRES_DESTREZA[toca.destreza]} · ${etiquetaParte(toca.examen, toca.parte)}`} pastilla={toca.mejor ? `Best ${toca.mejor.aciertos}/${toca.mejor.total}` : 'New'} marca={<IconoMarca tipo="diana" />} onClick={() => onEmpezar(practicarParte(toca.examen, toca.destreza, toca.parte))} />
+            )}
+            {perfil.profe && !ES_PRODUCTO && (
+              <Baldosa tono="t-profe" etiqueta="Teacher" titulo="Your students" pastilla="Attempts" marca={<IconoMarca tipo="birrete" />} href="#/profe" />
+            )}
+            {verbosHoy && (
+              <Baldosa tono="t-verbos" etiqueta="Review" titulo={verbosHoy.titulo} pastilla="6 verbs" marca={<IconoMarca tipo="nota" />} onClick={() => onNuevo(verbosHoy.id)} />
+            )}
+            {ultimaNota && (
+              <Baldosa tono={`tono-${ultimaNota.destreza}`} etiqueta={misNotas.length === 1 ? 'Adam’s note' : `Adam’s notes · ${misNotas.length}`} titulo={`${NOMBRES_DESTREZA[ultimaNota.destreza]} ${textoNota(sobreDiez(ultimaNota))}/10`} marca={<IconoMarca tipo="lapiz" />} onClick={onResultados} />
+            )}
+          </section>
+  ) : null;
+  const nodos: Record<Cuadro, ReactNode> = {
+    hoy: hoyNodo,
+    semana: <GraficoSemana dias={actividad} />,
+    novedades: <Novedades onIr={onIr} />,
+    // Reglas de la clasificación en servidor/clasificacion.mjs.
+    clasificacion: perfil ? <Clasificacion key={perfil.id} perfil={perfil} examen={examen} /> : null,
+  };
+  // Fuera del modo de editar, los escondidos y los vacíos no salen.
+  const visibles = disposicion.orden.filter((c) => nodos[c] !== null && (editando || !disposicion.ocultos.includes(c)));
+
   return (
     <div className="app">
       {perfil && vista === 'examenes' ? (
@@ -200,25 +232,6 @@ export function Inicio({ perfil, onEmpezar, onResultados, onCambiarPerfil, onCon
             </div>
           </section>
         )}
-        {/* Lo de hoy en baldosas de media anchura, con poco texto y una marca de agua (decisión de Adam del 19/12). */}
-        {vista === 'inicio' && perfil && (toca || ultimaNota || verbosHoy || (perfil.profe && !ES_PRODUCTO)) && (
-          <section className="baldosas" aria-label="Today">
-            {toca && (
-              <Baldosa tono={`tono-${toca.destreza}`} etiqueta="Today" titulo={`${NOMBRES_DESTREZA[toca.destreza]} · ${etiquetaParte(toca.examen, toca.parte)}`} pastilla={toca.mejor ? `Best ${toca.mejor.aciertos}/${toca.mejor.total}` : 'New'} marca={<IconoMarca tipo="diana" />} onClick={() => onEmpezar(practicarParte(toca.examen, toca.destreza, toca.parte))} />
-            )}
-            {perfil.profe && !ES_PRODUCTO && (
-              <Baldosa tono="t-profe" etiqueta="Teacher" titulo="Your students" pastilla="Attempts" marca={<IconoMarca tipo="birrete" />} href="#/profe" />
-            )}
-            {verbosHoy && (
-              <Baldosa tono="t-verbos" etiqueta="Review" titulo={verbosHoy.titulo} pastilla="6 verbs" marca={<IconoMarca tipo="nota" />} onClick={() => onNuevo(verbosHoy.id)} />
-            )}
-            {ultimaNota && (
-              <Baldosa tono={`tono-${ultimaNota.destreza}`} etiqueta={misNotas.length === 1 ? 'Adam’s note' : `Adam’s notes · ${misNotas.length}`} titulo={`${NOMBRES_DESTREZA[ultimaNota.destreza]} ${textoNota(sobreDiez(ultimaNota))}/10`} marca={<IconoMarca tipo="lapiz" />} onClick={onResultados} />
-            )}
-          </section>
-        )}
-
-
         {vista === 'examenes' && examenes.length > 1 && (
           <div className="fichas" role="group" aria-label="Examen">
             {examenes.map((e) => (
@@ -229,13 +242,18 @@ export function Inicio({ perfil, onEmpezar, onResultados, onCambiarPerfil, onCon
           </div>
         )}
 
-        {/* El inicio es visual (cifras, gráfico, novedades, clasificación); las secciones van en la barra de abajo (decisión de Adam del 19/12). */}
+        {/* El inicio es visual y cada alumno ordena sus cuadros (decisión de Adam del 19/12); las secciones van en la barra de abajo. */}
         {vista === 'inicio' && perfil && (
           <>
-            <GraficoSemana dias={actividad} />
-            <Novedades onIr={onIr} />
-            {/* Reglas de la clasificación en servidor/clasificacion.mjs. */}
-            <Clasificacion key={perfil.id} perfil={perfil} examen={examen} />
+            {visibles.map((c) => (
+              <CuadroEditable key={c} nombre={NOMBRE_CUADRO[c]} editando={editando} oculto={disposicion.ocultos.includes(c)} primero={visibles[0] === c} ultimo={visibles[visibles.length - 1] === c} onMover={(p) => cambiarDisposicion(mover(disposicion, c, p, visibles))} onOculto={() => cambiarDisposicion(alternarOculto(disposicion, c))}>
+                {nodos[c]}
+              </CuadroEditable>
+            ))}
+            <div className="personalizar">
+              {editando && <button type="button" className="btn chico sec" onClick={() => cambiarDisposicion(PREDETERMINADA)}>Reset</button>}
+              <button type="button" className="btn chico sec" onClick={() => setEditando((e) => !e)}>{editando ? 'Done' : 'Customize'}</button>
+            </div>
           </>
         )}
 
