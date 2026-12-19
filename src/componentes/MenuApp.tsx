@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
+import { createPortal } from 'react-dom';
 import { activarSonidos, sonar, sonidosActivos } from '../motor/sonidos';
 import { guardarTema, leerTema, TEMAS_APP, type Tema } from '../motor/tema';
 
@@ -8,9 +9,11 @@ export function MenuApp({ onPersonalizar, onProgreso, onSalir, textoSalir = 'Sig
   const [sonido, setSonido] = useState(sonidosActivos);
   const [tema, setTema] = useState<Tema>(leerTema);
   const caja = useRef<HTMLDivElement>(null);
+  const panel = useRef<HTMLDivElement>(null);
+  const [abajo, setAbajo] = useState(70);
   useEffect(() => {
     if (!abierto) return;
-    const fuera = (e: PointerEvent) => { if (!caja.current?.contains(e.target as Node)) setAbierto(false); };
+    const fuera = (e: PointerEvent) => { const t = e.target as Node; if (!caja.current?.contains(t) && !panel.current?.contains(t)) setAbierto(false); };
     const tecla = (e: KeyboardEvent) => { if (e.key === 'Escape') setAbierto(false); };
     document.addEventListener('pointerdown', fuera);
     document.addEventListener('keydown', tecla);
@@ -19,11 +22,11 @@ export function MenuApp({ onPersonalizar, onProgreso, onSalir, textoSalir = 'Sig
   const elegir = (f?: () => void) => () => { setAbierto(false); f?.(); };
   return (
     <div className="menu-app" ref={caja}>
-      <button type="button" className="menu-boton" aria-label="Menu" aria-expanded={abierto} onClick={() => setAbierto((a) => !a)}>
+      <button type="button" className="menu-boton" aria-label="Menu" aria-expanded={abierto} onClick={(e) => { setAbajo(e.currentTarget.getBoundingClientRect().bottom + 8); setAbierto((a) => !a); }}>
         <span aria-hidden="true">☰</span>
       </button>
-      {abierto && (
-        <div className="menu-panel" role="menu">
+      {abierto && createPortal(
+        <div className="menu-panel" role="menu" ref={panel} style={{ top: abajo }}>
           <button type="button" role="menuitemcheckbox" aria-checked={sonido} onClick={() => { const si = !sonido; activarSonidos(si); setSonido(si); if (si) sonar('guardar'); }}>
             <span aria-hidden="true">{sonido ? '🔊' : '🔇'}</span> Sound <em>{sonido ? 'On' : 'Off'}</em>
           </button>
@@ -38,7 +41,8 @@ export function MenuApp({ onPersonalizar, onProgreso, onSalir, textoSalir = 'Sig
           {onPersonalizar && <button type="button" role="menuitem" onClick={elegir(onPersonalizar)}><span aria-hidden="true">🧩</span> Customize home</button>}
           {onProgreso && <button type="button" role="menuitem" onClick={elegir(onProgreso)}><span aria-hidden="true">📈</span> My progress</button>}
           {onSalir && <button type="button" role="menuitem" onClick={elegir(onSalir)}><span aria-hidden="true">🚪</span> {textoSalir}</button>}
-        </div>
+        </div>,
+        document.body,
       )}
     </div>
   );

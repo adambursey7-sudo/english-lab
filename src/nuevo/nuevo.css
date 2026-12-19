@@ -150,7 +150,7 @@ body:has(.voc-juego) .contenido { padding-bottom: 24px; }
 .cabecera.aula.con-cuenta .cifra-chip small { font-size: 9.5px; }
 .menu-app { position: relative; z-index: 60; }
 .menu-boton { width: 44px; height: 44px; border-radius: 12px; border: 1.5px solid rgba(255,255,255,.35); background: rgba(255,255,255,.12); color: inherit; font-size: 20px; cursor: pointer; }
-.menu-panel { position: fixed; right: 12px; top: calc(66px + env(safe-area-inset-top, 0px)); width: 250px; display: grid; gap: 2px; padding: 8px; border-radius: 16px; background: var(--paper2); color: var(--ink); border: 1.5px solid var(--line); box-shadow: 0 12px 32px rgba(0,0,0,.3); }
+.menu-panel { position: fixed; right: 12px; z-index: 1000; max-height: calc(100vh - 90px); overflow-y: auto; width: 250px; display: grid; gap: 2px; padding: 8px; border-radius: 16px; background: var(--paper2); color: var(--ink); border: 1.5px solid var(--line); box-shadow: 0 12px 32px rgba(0,0,0,.3); }
 .menu-panel > button, .menu-tema { display: flex; align-items: center; gap: 10px; min-height: 46px; padding: 8px 10px; border: none; border-radius: 10px; background: none; color: inherit; font: inherit; text-align: left; cursor: pointer; }
 .menu-panel > button:active { background: var(--line); }
 .menu-panel em { margin-left: auto; font-style: normal; color: var(--ink2); font-size: 13px; }
@@ -163,3 +163,6 @@ body:has(.voc-juego) .contenido { padding-bottom: 24px; }
 .ce-contenido::after { content: ''; position: absolute; inset: auto 0 0 0; height: 50px; background: linear-gradient(transparent, var(--paper)); }
 .cuadro-edit { transition: none; will-change: transform; touch-action: none; }
 .cuadro-edit.arrastrando { z-index: 40; position: relative; background: var(--paper2); }
+
+.barra-edicion { position: sticky; top: calc(8px + env(safe-area-inset-top, 0px)); z-index: 45; display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 8px 8px 8px 14px; border-radius: 14px; background: var(--ink); color: var(--paper2); box-shadow: 0 6px 18px rgba(0,0,0,.3); font-size: 14px; }
+.barra-edicion .btn { background: var(--paper2); color: var(--ink); width: auto; }
