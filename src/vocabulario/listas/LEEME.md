@@ -34,3 +34,11 @@ Las palabras salen de la New Academic Word List 1.2 (Browne, C., Culligan, B. y 
 newgeneralservicelist.com), con licencia CC BY-SA 4.0. Está entera, también las de ciencias; solo se quedan fuera los
 prefijos sueltos (anti, micro…), las gramaticales (whoever…) y las poco adecuadas para alumnos. Las traducciones,
 definiciones y frases están escritas para English Lab y la lista se comparte con la misma licencia.
+
+## Lista «Spoken words» (`ngsl-spoken.txt`)
+
+Las palabras salen de la NGSL-Spoken 1.2 (Browne, C., Culligan, B. y Phillips, J., 2013, newgeneralservicelist.com),
+licencia CC BY-SA 4.0. De sus 721 palabras, 560 ya estaban en las demás listas; aquí solo van las que faltaban y se
+enseñan (pronombres compuestos, conectores, modales, números grandes) más unas expresiones de conversación. Fuera
+quedan artículos, preposiciones y números sueltos (the, of, one…) y las poco adecuadas (bloody). Traducciones,
+definiciones y frases escritas para English Lab; la lista se comparte con la misma licencia.

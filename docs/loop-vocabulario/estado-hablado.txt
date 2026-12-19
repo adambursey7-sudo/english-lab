@@ -1,0 +1,13 @@
+VOCABULARIO HABLADO (loop A) - estado (19/12/2026). Rama loop/hablado, carpeta C:/dev/english-lab-t-hablado (copia desde origin/master 1ffc684).
+Encargo: C:/dev/vocabulario-10000/PROMPT-LOOP-A-HABLADO.txt. node_modules enlazado al de english-lab-t-vocabulario.
+
+PUNTO 1 (NGSL-S) HECHO
+- Descargada en C:/dev/vocabulario-10000/descarga (NGSLS_stats.csv, NGSLS_def.csv): 721 palabras. 560 ya estaban en la app.
+  Faltaban 161: casi todas palabras gramaticales (the, of, one...). Entran ~65 en listas/ngsl-spoken.txt («Spoken words»,
+  fila Everyday, orden 25); una sola lista porque no hay para más niveles. Audio grabado (60, +0,24 MB: 17,86 -> 18,10 MB).
+- Pruebas de vocabulario 85 en verde.
+SIGUIENTE
+- Punto 2: phrasal verbs PHaVE (sentidos y ejemplos propios) + verbos con preposicion. Mirar antes phrasal-verbs.txt y
+  preposiciones.txt para no duplicar.
+- Punto 3: ~300 colocaciones y expresiones.
+- Puntos 4 y 5 (audio, peso, My words) y /code-review low al final.
