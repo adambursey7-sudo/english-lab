@@ -16,6 +16,11 @@ import { Clasificacion } from '../vocabulario/Clasificacion';
 import type { QueAbrir } from '../vocabulario/Pantalla';
 import { grupoAHoy } from '../nuevo/Nuevo';
 import '../nuevo/nuevo.css';
+import type { Seccion } from '../componentes/BarraInferior';
+import { Cifras, GraficoSemana, Novedades } from '../componentes/PanelInicio';
+import { actividadSemana } from '../motor/actividad';
+import { leerDias, POR_RONDA_DIA } from '../vocabulario/motor';
+import { deHoy, teide } from '../vocabulario/registro';
 
 /** Una frase corta por destreza para la tarjeta. */
 const LEMA: Record<Destreza, string> = {
@@ -48,14 +53,15 @@ interface Props {
   onNuevo: (abrir?: string) => void;
   /** Qué se ve: el inicio con los cuatro botones o la sala de exámenes. */
   vista: 'inicio' | 'examenes';
-  onVista: (v: 'inicio' | 'examenes') => void;
+  /** Saltar a otra sección (la barra de abajo y las tarjetas de novedades usan lo mismo). */
+  onIr: (s: Seccion) => void;
   /** Un ejercicio que se dejó a medias (cerró la app): se ofrece seguir donde estaba o descartarlo. */
   borrador?: { titulo: string; i: number; total: number };
   onContinuar?: () => void;
   onDescartar?: () => void;
 }
 
-export function Inicio({ perfil, onEmpezar, onResultados, onCambiarPerfil, onConsejos, onVocabulario, onNuevo, vista: vistaPedida, onVista, borrador, onContinuar, onDescartar }: Props) {
+export function Inicio({ perfil, onEmpezar, onResultados, onCambiarPerfil, onConsejos, onNuevo, vista: vistaPedida, onIr, borrador, onContinuar, onDescartar }: Props) {
   const marca = leerMarca();
   // Sin cuenta (invitado o versión de venta) solo hay exámenes: no hay botones que repartir.
   const vista = perfil ? vistaPedida : 'examenes';
@@ -88,6 +94,9 @@ export function Inicio({ perfil, onEmpezar, onResultados, onCambiarPerfil, onCon
   const estado = numero === 'azar' ? undefined : estados.get(numero);
   const papel = estado?.papeles.find((p) => p.destreza === destreza);
   const racha = rachaDias(historial);
+  const dias = useMemo(() => (perfil ? leerDias(perfil.id) : {}), [perfil]);
+  const actividad = useMemo(() => actividadSemana(historial, dias), [historial, dias]);
+  const cifras = { racha, semana, palabrasHoy: deHoy(dias), metrosTeide: teide(dias).metros, objetivoPalabras: POR_RONDA_DIA };
   // Lo primero de «Para mejorar» que no vaya ya bien: lo que toca hoy.
   const toca = perfil ? paraMejorar(historial, examen).find((p) => p.estado !== 'bien') : undefined;
   const ultimaNota = misNotas[0]; // vienen de la más nueva a la más vieja
@@ -127,7 +136,7 @@ export function Inicio({ perfil, onEmpezar, onResultados, onCambiarPerfil, onCon
               <div className="sub">English Lab</div>
               <div className="titulo">Exams</div>
             </div>
-            <button type="button" className="btn chico sec claro mini" onClick={() => onVista('inicio')}>Back</button>
+            <button type="button" className="btn chico sec claro mini" onClick={() => onIr('home')}>Back</button>
           </div>
         </header>
       ) : perfil ? (
@@ -142,9 +151,8 @@ export function Inicio({ perfil, onEmpezar, onResultados, onCambiarPerfil, onCon
                 <div className="sub">English Lab · {etiquetaExamenes(perfil)}</div>
                 <div className="titulo">Hola, {perfil.nombre}</div>
                 <button type="button" className="racha" onClick={onResultados}>
-                  {racha >= 2 ? <span className="fuego">🔥 {racha} días seguidos</span> : null}
-                  {historial.length === 0 ? 'Aquí irá apareciendo tu progreso. Empieza cuando quieras.' : semana === 0 ? 'Nada hecho esta semana todavía' : `${semana} ${semana === 1 ? 'ejercicio' : 'ejercicios'} esta semana`}
-                  <span className="racha-enlace">Mi progreso ›</span>
+                  {historial.length === 0 ? 'Your progress will show up here.' : 'My progress'}
+                  <span className="racha-enlace">›</span>
                 </button>
               </div>
             </div>
@@ -155,6 +163,7 @@ export function Inicio({ perfil, onEmpezar, onResultados, onCambiarPerfil, onCon
               <InterruptorSonido />
             </div>
           </div>
+          <Cifras c={cifras} />
         </header>
       ) : (
         <header className="cabecera aula invitado">
@@ -239,23 +248,11 @@ export function Inicio({ perfil, onEmpezar, onResultados, onCambiarPerfil, onCon
           </div>
         )}
 
-        {/* Las cuatro secciones, encima de la clasificación (decisión de Adam del 19/12). Los exámenes ya no salen sueltos en el inicio. */}
+        {/* El inicio es visual (cifras, gráfico, novedades, clasificación); las secciones van en la barra de abajo (decisión de Adam del 19/12). */}
         {vista === 'inicio' && perfil && (
           <>
-            <nav className="secciones" aria-label="Sections">
-              <button type="button" className="seccion s-examenes" onClick={() => { onVista('examenes'); window.scrollTo(0, 0); }}>
-                <span className="nue-icono" aria-hidden="true">📝</span><b>Exams</b><small>{etiquetaExamenes(perfil)}</small>
-              </button>
-              <button type="button" className="seccion s-juegos" onClick={() => onVocabulario('juegos')}>
-                <span className="nue-icono" aria-hidden="true">🎮</span><b>Games</b><small>Vocabulary and daily round</small>
-              </button>
-              <button type="button" className="seccion s-palabras" onClick={() => onVocabulario('registro')}>
-                <span className="nue-icono" aria-hidden="true">📒</span><b>My words</b><small>The words you are learning</small>
-              </button>
-              <button type="button" className="seccion s-nuevo" onClick={() => onNuevo()}>
-                <span className="nue-icono" aria-hidden="true">✨</span><b>Something new</b><small>Kate explains, you try</small>
-              </button>
-            </nav>
+            <GraficoSemana dias={actividad} />
+            <Novedades onIr={onIr} />
             {/* Reglas de la clasificación en servidor/clasificacion.mjs. */}
             <Clasificacion key={perfil.id} perfil={perfil} examen={examen} />
           </>

@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useMemo, useState, type ReactNode } from 'react';
 import { reintentarAvisos } from './motor/avisos';
 import { subirPendientes } from './motor/intentos';
 import { Profesor } from './pantallas/Profesor';
@@ -14,6 +14,7 @@ import { veVocabulario } from './vocabulario/motor';
 import { Vocabulario, type QueAbrir } from './vocabulario/Pantalla';
 import { Gramatica } from './gramatica/Pantalla';
 import { Nuevo } from './nuevo/Nuevo';
+import { BarraInferior, type Seccion } from './componentes/BarraInferior';
 import { PantallaEjercicio } from './pantallas/Ejercicio';
 import { Resultado } from './pantallas/Resultado';
 import { MisResultados } from './pantallas/MisResultados';
@@ -67,6 +68,7 @@ export function App() {
   const [estado, setEstado] = useState<Estado>({ pantalla: 'inicio' });
   // El inicio (cuatro botones) o la sala de exámenes; se recuerda al volver de hacer una parte.
   const [vista, setVista] = useState<'inicio' | 'examenes'>('inicio');
+  const [toques, setToques] = useState(0);
   const [ruta, setRuta] = useState<Ruta | null>(() => rutaDe(window.location.hash));
   // Quién practica en este móvil (cada alumno entra con su PIN y tiene su progreso); si no ha dicho quién es, se le
   // pregunta. El modo invitado no se recuerda: la próxima vez vuelve a salir «¿Quién eres?».
@@ -231,19 +233,29 @@ export function App() {
     );
   }
 
+  // Cada toque en la barra empieza la sección desde su primera pantalla (también si ya se estaba en ella).
+  const ir = (s: Seccion) => {
+    setToques((n) => n + 1);
+    setVista(s === 'examenes' ? 'examenes' : 'inicio');
+    setEstado(s === 'juegos' ? { pantalla: 'vocabulario', abrir: 'juegos' } : s === 'palabras' ? { pantalla: 'vocabulario', abrir: 'registro' } : s === 'nuevo' ? { pantalla: 'nuevo' } : { pantalla: 'inicio' });
+    window.scrollTo(0, 0);
+  };
+  const activa: Seccion = estado.pantalla === 'vocabulario' ? (estado.abrir === 'registro' ? 'palabras' : 'juegos') : estado.pantalla === 'nuevo' || estado.pantalla === 'gramatica' ? 'nuevo' : vista === 'examenes' ? 'examenes' : 'home';
+  const conBarra = (pantalla: ReactNode) => (perfil ? <>{pantalla}<BarraInferior activa={activa} onIr={ir} /></> : pantalla);
+
   if (estado.pantalla === 'gramatica' && perfil && veVocabulario(perfil)) {
-    return <Gramatica perfil={perfil} onSalir={() => setEstado(estado.desde === 'nuevo' ? { pantalla: 'nuevo' } : { pantalla: 'inicio' })} />;
+    return conBarra(<Gramatica key={toques} perfil={perfil} onSalir={() => setEstado(estado.desde === 'nuevo' ? { pantalla: 'nuevo' } : { pantalla: 'inicio' })} />);
   }
   if (estado.pantalla === 'nuevo' && perfil && veVocabulario(perfil)) {
-    return <Nuevo perfil={perfil} abrir={estado.abrir} onSalir={() => setEstado({ pantalla: 'inicio' })} onGramatica={() => setEstado({ pantalla: 'gramatica', desde: 'nuevo' })} />;
+    return conBarra(<Nuevo key={toques} perfil={perfil} abrir={estado.abrir} onSalir={() => setEstado({ pantalla: 'inicio' })} onGramatica={() => setEstado({ pantalla: 'gramatica', desde: 'nuevo' })} />);
   }
   if (estado.pantalla === 'vocabulario' && perfil && veVocabulario(perfil)) {
-    return <Vocabulario perfil={perfil} abrir={estado.abrir} onSalir={() => setEstado({ pantalla: 'inicio' })} />;
+    return conBarra(<Vocabulario key={`${toques}-${estado.abrir}`} perfil={perfil} abrir={estado.abrir} onSalir={() => setEstado({ pantalla: 'inicio' })} />);
   }
 
   // «Mi progreso» y el vocabulario son solo de quien tiene cuenta.
   if (estado.pantalla === 'inicio' || estado.pantalla === 'vocabulario' || estado.pantalla === 'gramatica' || estado.pantalla === 'nuevo' || (estado.pantalla === 'resultados' && !perfil)) {
-    return (
+    return conBarra(
       <Inicio
         perfil={perfil}
         borrador={borrador ? { titulo: BANCO.find((e) => e.id === borrador.ids[borrador.i])?.nombreParte ?? '', i: borrador.i + 1, total: borrador.ids.length } : undefined}
@@ -256,10 +268,10 @@ export function App() {
         onVocabulario={(abrir) => setEstado({ pantalla: 'vocabulario', abrir })}
         onNuevo={(abrir) => setEstado({ pantalla: 'nuevo', abrir })}
         vista={vista}
-        onVista={setVista}
+        onIr={ir}
         onCambiarPerfil={cambiarPerfil}
         onConsejos={() => setEstado({ pantalla: 'consejos', atras: { pantalla: 'inicio' } })}
-      />
+      />,
     );
   }
 
