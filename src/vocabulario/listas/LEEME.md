@@ -76,3 +76,11 @@ Continúa la anterior, con la misma fuente (FrequencyWords, Hermit Dave, 2018, C
 https://github.com/hermitdave/FrequencyWords) y el mismo tratamiento: formas juntadas a mano, sin nombres propios, tacos ni
 lo que ya estaba en otras listas. Traducciones, definiciones y frases escritas para English Lab; la lista se comparte con la
 misma licencia (CC BY-SA 4.0).
+
+## Lista «Everyday words 4,501-5,000» (`frecuencia-5000.txt`)
+
+Continúa la anterior, con la misma fuente (FrequencyWords, Hermit Dave, 2018, CC BY-SA 4.0,
+https://github.com/hermitdave/FrequencyWords) y el mismo tratamiento: formas juntadas a mano, sin nombres propios, tacos ni
+lo que ya estaba en otras listas. A partir de aquí las candidatas se buscan más allá del puesto 9.000 de la fuente, porque
+casi todo lo anterior eran nombres propios. Traducciones, definiciones y frases escritas para English Lab; la lista se comparte con la
+misma licencia (CC BY-SA 4.0).
