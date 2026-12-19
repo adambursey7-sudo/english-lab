@@ -83,7 +83,7 @@ describe('nunca dos opciones correctas', () => {
     expect(seConfunden(f('call off'), f('call on'))).toBe(false);
   });
   // Recorre todo el vocabulario dos veces: con la NGSL tarda más de cinco segundos.
-  it('distractores: tres, distintos y sin confusión, para todas', { timeout: 60_000 }, () => {
+  it('distractores: tres, distintos y sin confusión, para todas', { timeout: 240_000 }, () => {
     const azar = semilla(7);
     for (const p of V.palabras) for (const oido of [false, true]) {
       const d = distractores(p, V.palabras, azar, oido);
@@ -127,7 +127,7 @@ describe('monta el phrasal verb', () => {
     expect(piezasPhrasal(f('come up with'))).toEqual({ verbo: 'come', particula: 'up with' });
     expect(piezasPhrasal(f('count someone in'))).toEqual({ verbo: 'count', particula: 'in' });
   });
-  it('cuatro y cuatro, y ninguna otra combinación significa lo mismo', { timeout: 60_000 }, () => {
+  it('cuatro y cuatro, y ninguna otra combinación significa lo mismo', { timeout: 240_000 }, () => {
     const pvs = V.palabras.filter((p) => sirve('phrasal', p));
     const azar = semilla(11);
     for (const p of pvs) for (let k = 0; k < 5; k++) {
@@ -234,18 +234,18 @@ describe('simulación de un alumno', () => {
     }
     return { vistas: palabras.filter((p) => t[p.id]).length, rondas };
   };
-  it('con todo mezclado y todos los juegos salen todas', { timeout: 60_000 }, () => {
+  it('con todo mezclado y todos los juegos salen todas', { timeout: 240_000 }, () => {
     const r = jugar(JUEGOS, V.palabras, 1);
     console.log(`Simulación: ${r.vistas} de ${V.palabras.length} palabras en ${r.rondas} rondas`);
     expect(r.vistas).toBe(V.palabras.length);
     // Con 395 palabras bastaban menos de 300 rondas: el tope crece con las listas.
     expect(r.rondas).toBeLessThan(Math.max(300, V.palabras.length * 0.75));
   });
-  it('también con un solo juego de los ocho, y lista por lista', { timeout: 60_000 }, () => {
+  it('también con un solo juego de los ocho, y lista por lista', { timeout: 240_000 }, () => {
     for (const j of JUEGOS.slice(0, 8)) expect(jugar([j], V.palabras, 2).vistas, j.id).toBe(V.palabras.length);
     for (const l of V.listas) expect(jugar(JUEGOS, l.palabras, 3).vistas, l.id).toBe(l.palabras.length);
   });
-  it('en los tres de un solo tipo de palabra salen todas las que pueden', { timeout: 60_000 }, () => {
+  it('en los tres de un solo tipo de palabra salen todas las que pueden', { timeout: 240_000 }, () => {
     for (const j of JUEGOS.slice(8)) {
       const suyas = V.palabras.filter((p) => sirve(j.id, p));
       expect(jugar([j], suyas, 4).vistas, j.id).toBe(suyas.length);
@@ -264,7 +264,7 @@ describe('ronda del día', () => {
       expect(pasos.slice(-2).every((x) => x.juego === 'dictado')).toBe(true);
     }
   });
-  it('con rondas diarias acaban saliendo todas', { timeout: 60_000 }, () => {
+  it('con rondas diarias acaban saliendo todas', { timeout: 240_000 }, () => {
     let t: Tarjetas = {};
     let hoy = '2026-12-14';
     let dias = 0;
@@ -315,7 +315,7 @@ describe('la escalada', () => {
 });
 
 describe('True or false', () => {
-  it('la mitad de las cartas dicen la verdad y las falsas llevan el significado de otra que no se confunde', { timeout: 60_000 }, () => {
+  it('la mitad de las cartas dicen la verdad y las falsas llevan el significado de otra que no se confunde', { timeout: 240_000 }, () => {
     const azar = semilla(7);
     let verdades = 0;
     for (const p of V.palabras) {
@@ -355,7 +355,7 @@ describe('Four groups', () => {
   });
   const ultima = (d: string) => d.toLowerCase().split(' ').at(-1)!;
   const resto = (d: string) => d.toLowerCase().split(' ').slice(0, -1).join(' ');
-  it('en todas las listas sale un tablero de 16 casillas distintas, y cada una solo cabe en su grupo', { timeout: 60_000 }, () => {
+  it('en todas las listas sale un tablero de 16 casillas distintas, y cada una solo cabe en su grupo', { timeout: 240_000 }, () => {
     const clases = new Set<string>();
     for (const [nombre, palabras] of listas) {
       for (let n = 0; n < 40; n++) {

@@ -62,3 +62,10 @@ OpenSubtitles; el contenido va con licencia CC BY-SA 4.0 (https://github.com/her
 sueltas («goes», «went»), se juntaron a mano en una sola palabra, y se quitaron nombres propios, tacos, interjecciones y
 lo que ya estaba en otras listas. Las traducciones, definiciones y frases están escritas para English Lab y la lista se
 comparte con la misma licencia (CC BY-SA 4.0).
+
+## Lista «Everyday words 3,501-4,000» (`frecuencia-4000.txt`)
+
+Continúa la anterior, con la misma fuente (FrequencyWords, Hermit Dave, 2018, CC BY-SA 4.0,
+https://github.com/hermitdave/FrequencyWords) y el mismo tratamiento: formas juntadas a mano, sin nombres propios, tacos ni
+lo que ya estaba en otras listas. Traducciones, definiciones y frases escritas para English Lab; la lista se comparte con la
+misma licencia (CC BY-SA 4.0).

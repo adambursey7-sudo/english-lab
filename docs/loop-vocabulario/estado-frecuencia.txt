@@ -6,4 +6,7 @@ Archivo de trabajo fuera del repo: C:\dev\vocabulario-10000\descarga\en_50k.txt 
 BLOQUE 1 (3.001-3.500): HECHO — 500 palabras en listas/frecuencia-3500.txt (5 tandas de 100, un commit cada una).
   Audio: 498 grabados nuevos (4.400 distintos en total). public/vocab: 18 MB -> 20 MB.
   Pruebas: ver último commit. Falta: revisar en el navegador y /code-review low. NO publicado.
-SIGUIENTE: bloque 2 (3.501-4.000), lista frecuencia-4000.txt. El loop se para tras cada bloque.
+BLOQUE 2 (3.501-4.000): fichas HECHAS (500, frecuencia-4000.txt, 5 tandas). Última palabra: gorilla. Audio: 500 grabados (5.475 distintos); public/vocab 23 MB -> 25 MB. Pruebas: 761 verdes (subido el tope de 60 s a 240 s en motor.test.ts, tardan más con más palabras). Sin publicar.
+  Las 31 palabras que sobraron de la selección (empiezan por dynasty, countless, barracks, distort...) van al bloque 3.
+  Trabajo fuera del repo: C:\dev\vocabulario-10000\trabajo\pick2c.txt (todas las candidatas ya filtradas) y final500_b2.txt.
+SIGUIENTE: bloque 3 (4.001-4.500), lista frecuencia-4500.txt (# orden: 31). El loop se para tras cada bloque.
