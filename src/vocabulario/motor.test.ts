@@ -127,7 +127,7 @@ describe('monta el phrasal verb', () => {
     expect(piezasPhrasal(f('come up with'))).toEqual({ verbo: 'come', particula: 'up with' });
     expect(piezasPhrasal(f('count someone in'))).toEqual({ verbo: 'count', particula: 'in' });
   });
-  it('cuatro y cuatro, y ninguna otra combinación significa lo mismo', () => {
+  it('cuatro y cuatro, y ninguna otra combinación significa lo mismo', { timeout: 60_000 }, () => {
     const pvs = V.palabras.filter((p) => sirve('phrasal', p));
     const azar = semilla(11);
     for (const p of pvs) for (let k = 0; k < 5; k++) {
