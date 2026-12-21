@@ -88,7 +88,15 @@ export function aciertaFormas(p: Ficha, pasado: string, participio: string): { p
 /** Lo que tapa la frase de un verbo irregular: «went» en «We [went] to the beach». */
 export const tapada = (p: Ficha) => [...p.frase.matchAll(CORCHETES)].map((m) => m[1]).join(' ');
 
-/** «Complete the sentence» con un verbo irregular: sus formas y una inventada con -ed (goed), sin repetir. */
+/** «run» → running, «make» → making, «lie» → lying. Solo para los verbos irregulares de la lista. */
+export function conIng(v: string): string {
+  if (/ie$/.test(v)) return `${v.slice(0, -2)}ying`;
+  if (v.length > 2 && /[^eoy]e$/.test(v)) return `${v.slice(0, -1)}ing`;
+  const corto = /^[^aeiou]*(qu)?[aeiou][bdgmnpt]$/.test(v);
+  return corto || /^(begin|forget|forbid|upset|reset|input|babysit|outrun|rerun|unzip)$/.test(v) ? `${v}${v.at(-1)}ing` : `${v}ing`;
+}
+
+/** «Complete the sentence» con un verbo irregular: sus formas, una inventada con -ed (goed) y, si faltan, la de -ing. */
 export function opcionesFormas(p: Ficha, azar: Azar = Math.random): string[] {
   const buena = tapada(p);
   const [pasado, participio] = p.formas!;
@@ -98,6 +106,8 @@ export function opcionesFormas(p: Ficha, azar: Azar = Math.random): string[] {
   // Sin dos iguales y sin otra que también valdría en ese hueco (las dos variantes de un participio).
   const valen = new Set([buena, ...[pasado, participio].filter((f) => variantes(f).includes(buena)).flatMap(variantes)]);
   const malas = [...new Set(todas.filter((o) => !valen.has(o)))];
+  if (malas.length < 3) malas.push(conIng(base));
+  if (malas.length < 3) malas.push(`${base}s`);
   return barajar([buena, ...barajar(malas, azar).slice(0, 3)], azar);
 }
 

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mejoras de English Lab</title>
+<meta name="claude:search" content="Diario de mejoras de una app para aprender inglés: una entrada por vuelta de trabajo, con capturas reales del móvil del antes y el después, lo hecho y lo mejorable. Fondo crema y verde como la app.">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fffefa,#161c13);--ink:light-dark(#2b2118,#f1eee4);--verde:light-dark(#34502b,#23381c);--suave:light-dark(#e4ecd9,#25311f);--rojo:light-dark(#b0432a,#f0937a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Segoe UI",system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:Georgia,serif;line-height:1.1;text-wrap:balance}
+.w{max-width:1160px;margin:auto;padding:0 20px}
+header{background:var(--verde);color:#fffdf5;padding:44px 0 36px}
+h1{font-size:clamp(32px,6vw,50px);margin:0 0 12px}header p{margin:0;max-width:62ch}
+article{padding:44px 0}article:nth-of-type(even){background:var(--suave)}
+h2{font-size:clamp(25px,4vw,34px);margin:0 0 10px}
+.fotos{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:22px;margin:24px 0;align-items:start}
+figure{margin:0}img{width:100%;height:auto;display:block;border-radius:14px;outline:1px solid color-mix(in srgb,var(--ink) 18%,transparent)}
+figcaption{padding-top:8px;font-size:15px}
+.dos{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:8px 40px}
+h3{margin:12px 0 4px}h3.m{color:var(--rojo)}ul{margin:0;padding-left:1.2em}li{margin:6px 0}p{max-width:68ch}
+</style></head><body>
+<header><div class="w"><h1>Mejoras de English Lab</h1>
+<p>Errores fuera, más conectores y juegos que se parecen al examen. Lo último, arriba. Nada de esto está publicado todavía: falta que Adam lo pruebe y diga que sí.</p></div></header>
+<!-- ENTRADAS -->
+<article><div class="w"><h2>Avisar de un error desde cualquier juego</h2>
+<p>Hasta ahora solo se podía avisar desde los exámenes. Ahora la bandera sale al contestar en los juegos, la gramática y los verbos, y también en la lista de palabras falladas.</p>
+<div class="fotos">
+<figure><img src="2-antes.jpg" alt="Juego de completar la frase antes: tres opciones y sin bandera"><figcaption>Antes: sin forma de avisar y solo tres opciones.</figcaption></figure>
+<figure><img src="2-bandera.jpg" alt="El mismo juego con la bandera abierta y sus cuatro motivos"><figcaption>Ahora: se toca la bandera y se elige qué está mal.</figcaption></figure>
+<figure><img src="2-falladas.jpg" alt="Lista de falladas con una bandera por palabra"><figcaption>Al terminar, cada palabra fallada tiene la suya.</figcaption></figure>
+<figure><img src="2-profe.jpg" alt="Parte de profesor con los avisos recibidos"><figcaption>En la parte de profesor llega con la pregunta, las opciones y lo contestado.</figcaption></figure></div>
+<div class="dos"><div><h3>Hecho</h3><ul><li>Bandera en todos los juegos, probada de principio a fin en tamaño de móvil.</li><li>Botón «Ya revisado» para quitar el aviso.</li><li>Los verbos irregulares ofrecen siempre cuatro opciones.</li></ul></div>
+<div><h3 class="m">Mejorable</h3><ul><li>Los avisos no llegan por correo: hay que entrar en la parte de profesor.</li><li>Falta probarlo en un teléfono de verdad.</li></ul></div></div></div></article>
+<article><div class="w"><h2>Repaso de errores en los ejercicios</h2>
+<p>Se han revisado las casi 7.500 palabras de los juegos y la gramática buscando preguntas con dos respuestas buenas o con pistas que delataban la solución.</p>
+<div class="dos"><div><h3>Hecho</h3><ul><li>137 phrasal verbs con sinónimos apuntados, para que no se dé por mala una respuesta que también vale.</li><li>Las opciones van en la misma forma que pide la frase: ya no se acierta por la terminación.</li><li>El «a» o «an» antes del hueco ya no da la pista.</li><li>Gramática: 7 opciones corregidas y más respuestas aceptadas en 14 frases para reescribir.</li><li>Dos preguntas de examen aceptan ahora otra respuesta correcta.</li></ul></div>
+<div><h3 class="m">Mejorable</h3><ul><li>«Word families» sigue con dos o tres opciones en casi todas: tiene su propia vuelta.</li><li>Falta saber qué errores concretos vio Adam.</li></ul></div></div></div></article>
+</body></html>

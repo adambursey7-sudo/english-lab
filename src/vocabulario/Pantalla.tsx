@@ -1,3 +1,4 @@
+import { AvisoJuego } from '../componentes/AvisoJuego';
 import { useMemo, useRef, useState } from 'react';
 import type { Perfil } from '../motor/perfiles';
 import { nuevoId } from '../motor/intentos';
@@ -121,7 +122,7 @@ export function Vocabulario({ perfil, abrir = 'juegos', onSalir }: { perfil: Per
           {falladas.length > 0 && (
             <div className="hoja voc-falladas">
               <h3>To review</h3>
-              <ul>{falladas.map(({ p }) => <li key={p.id}><b lang="en">{p.dice}</b> {primera(p)}</li>)}</ul>
+              <ul>{falladas.map(({ p }) => <li key={p.id} className="con-aviso"><span><b lang="en">{p.dice}</b> {primera(p)}</span><AvisoJuego corta vista={{ juego: partida.que, clave: p.id, pregunta: `${p.dice} = ${p.es}`, buena: p.dice }} /></li>)}</ul>
             </div>
           )}
           <button type="button" className="btn" onClick={() => jugar(partida.que)}>Play again</button>

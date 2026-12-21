@@ -2,6 +2,7 @@
 // a sacar al final las falladas; `Emparejar`, `Parejas`, `Contrarreloj`, `Escalada`, `Verdad`, `Adivina`, `Grupos` y `Lluvia` van a su aire. Todos avisan palabra a palabra
 // con `onPalabra` (solo la primera vez que se contesta) y terminan con `onFin`.
 
+import { AvisoJuego } from '../componentes/AvisoJuego';
 import { opcionesFrase, respuesta } from './formas';
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import { flushSync } from 'react-dom';
@@ -50,11 +51,13 @@ export function Serie({ pasos, onPalabra, onFin }: Avisos & { pasos: Paso[] }) {
   const [cola, setCola] = useState<(Paso & { repetida?: boolean })[]>(pasos);
   const [i, setI] = useState(0);
   const [hecho, setHecho] = useState<boolean | null>(null);
+  const [dada, setDada] = useState<Dada>({});
   const paso = cola[i];
   useEffect(() => callar, []);
-  const contestar = (bien: boolean) => {
+  const contestar = (bien: boolean, d: Dada = {}) => {
     if (hecho !== null) return;
     setHecho(bien);
+    setDada(d);
     if (!paso.repetida) {
       onPalabra(paso.p, bien);
       if (!bien) setCola((c) => [...c, { ...paso, repetida: true }]);
@@ -66,6 +69,7 @@ export function Serie({ pasos, onPalabra, onFin }: Avisos & { pasos: Paso[] }) {
     setI(i + 1);
   };
   const { p, juego } = paso;
+  const buena = juego === 'completar' ? (p.formas ? tapada(p) : respuesta(p)) : juego === 'formas' && p.formas ? p.formas.map(verForma).join(', ') : p.dice;
   return (
     <div className="voc-juego">
       <div className="voc-avance" role="progressbar" aria-label="Questions" aria-valuemin={0} aria-valuemax={cola.length} aria-valuenow={i}>
@@ -75,10 +79,11 @@ export function Serie({ pasos, onPalabra, onFin }: Avisos & { pasos: Paso[] }) {
       <Pregunta key={i} p={p} juego={juego} hecho={hecho} onContestar={contestar} onSeguir={seguir} />
       {hecho !== null && juego !== 'tarjetas' && (
         <div className={`voc-respuesta ${hecho ? 'ok' : 'ko'}`} role="status">
-          <b>{hecho ? 'Correct!' : <>It was <span lang="en">“{juego === 'completar' ? (p.formas ? tapada(p) : respuesta(p)) : juego === 'formas' && p.formas ? p.formas.map(verForma).join(', ') : p.dice}”</span></>}</b>
+          <b>{hecho ? 'Correct!' : <>It was <span lang="en">“{buena}”</span></>}</b>
           <span><span lang="en">{p.formas ? [p.dice, ...p.formas.map(verForma)].join(' → ') : p.dice}</span>: {p.es}</span>
           <span className="voc-ejemplo" lang="en">{fraseEntera(p)}</span>
           <BotonesOir p={p} />
+          <AvisoJuego key={i} vista={{ juego, clave: p.id, pregunta: `${ENUNCIADO[juego]} ${juego === 'completar' || juego === 'familias' || juego === 'preposicion' ? p.frase : ''} (${p.es})`, buena, ...dada }} />
         </div>
       )}
       {hecho !== null && juego !== 'tarjetas' && <button type="button" className="btn" autoFocus onClick={seguir}>{i + 1 >= cola.length ? 'Finish' : 'Next'}</button>}
@@ -86,12 +91,15 @@ export function Serie({ pasos, onPalabra, onFin }: Avisos & { pasos: Paso[] }) {
   );
 }
 
-interface PropsPregunta { p: Ficha; juego: JuegoSuelto; hecho: boolean | null; onContestar: (bien: boolean) => void; onSeguir: () => void }
+/** Lo que se ofrecía y lo que se contestó, para el aviso de error. */
+interface Dada { opciones?: readonly string[]; respuesta?: string }
+
+interface PropsPregunta { p: Ficha; juego: JuegoSuelto; hecho: boolean | null; onContestar: (bien: boolean, dada?: Dada) => void; onSeguir: () => void }
 
 function Pregunta({ p, juego, hecho, onContestar, onSeguir }: PropsPregunta) {
   const alAire = juego === 'tarjetas' || juego === 'escuchar' || juego === 'dictado';
   useEffect(() => { if (alAire) decir(p); else callar(); }, [p, alAire]);
-  const contestar = (bien: boolean) => { if (!alAire) decir(p); onContestar(bien); };
+  const contestar = (bien: boolean, dada?: Dada) => { if (!alAire) decir(p); onContestar(bien, dada); };
   return (
     <div className="hoja voc-pregunta">
       <p className="silencio">{ENUNCIADO[juego]}</p>
@@ -130,7 +138,7 @@ function Tarjeta({ p, hecho, onContestar, onSeguir }: Omit<PropsPregunta, 'juego
 function Escribir({ p, hecho, onContestar }: Omit<PropsPregunta, 'juego' | 'onSeguir'>) {
   const [valor, setValor] = useState('');
   return (
-    <form className="voc-escribir" onSubmit={(e) => { e.preventDefault(); if (valor.trim() && hecho === null) onContestar(aciertaEscrita(p, valor)); }}>
+    <form className="voc-escribir" onSubmit={(e) => { e.preventDefault(); if (valor.trim() && hecho === null) onContestar(aciertaEscrita(p, valor), { respuesta: valor }); }}>
       <p className="voc-significado">{p.es}</p>
       <BotonesOir p={p} />
       <input className={`campo${hecho === null ? '' : hecho ? ' voc-ok' : ' voc-ko'}`} lang="en" autoFocus autoComplete="off" autoCorrect="off" autoCapitalize="none" spellCheck={false} value={valor} readOnly={hecho !== null} onChange={(e) => setValor(e.target.value)} aria-label="Type the word in English" placeholder="Type what you hear" />
@@ -161,7 +169,7 @@ function Elegir({ p, juego, hecho, onContestar }: Omit<PropsPregunta, 'onSeguir'
       )}
       <div className="voc-opciones">
         {opciones.map((o) => (
-          <button key={o} type="button" lang="en" className={`voc-opcion${hecho !== null && vale(o) ? ' ok' : ''}${elegida === o && !vale(o) ? ' ko' : ''}`} disabled={hecho !== null} onClick={() => { setElegida(o); onContestar(vale(o)); }}>{o}</button>
+          <button key={o} type="button" lang="en" className={`voc-opcion${hecho !== null && vale(o) ? ' ok' : ''}${elegida === o && !vale(o) ? ' ko' : ''}`} disabled={hecho !== null} onClick={() => { setElegida(o); onContestar(vale(o), { opciones, respuesta: o }); }}>{o}</button>
         ))}
       </div>
     </>
@@ -176,7 +184,7 @@ function Montar({ p, hecho, onContestar }: Omit<PropsPregunta, 'juego' | 'onSegu
   const elegir = (v: string | null, x: string | null) => {
     setVerbo(v);
     setParticula(x);
-    if (v && x) onContestar(v === buena.verbo && x === buena.particula);
+    if (v && x) onContestar(v === buena.verbo && x === buena.particula, { opciones: [...verbos, ...particulas], respuesta: `${v} ${x}` });
   };
   const pieza = (texto: string, suya: boolean, marcada: boolean, alTocar: () => void) => (
     <button key={texto} type="button" lang="en" aria-pressed={marcada} disabled={hecho !== null} onClick={alTocar} className={`voc-opcion${hecho !== null && suya ? ' ok' : ''}${hecho !== null && marcada && !suya ? ' ko' : ''}`}>{texto}</button>
@@ -204,7 +212,7 @@ function TresFormas({ p, hecho, onContestar }: Omit<PropsPregunta, 'juego' | 'on
     if (!listo || hecho !== null) return;
     const n = aciertaFormas(p, pasado, participio);
     setNota(n);
-    onContestar(n.pasado && n.participio);
+    onContestar(n.pasado && n.participio, { respuesta: `${pasado}, ${participio}` });
   };
   const campo = (valor: string, cambiar: (v: string) => void, bien: boolean | undefined, etiqueta: string, foco: boolean) => (
     <input className={clase(bien)} lang="en" autoFocus={foco} autoComplete="off" autoCorrect="off" autoCapitalize="none" spellCheck={false} value={valor} readOnly={hecho !== null} onChange={(e) => cambiar(e.target.value)} aria-label={etiqueta} placeholder={etiqueta} />

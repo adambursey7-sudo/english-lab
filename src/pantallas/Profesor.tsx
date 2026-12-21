@@ -3,8 +3,11 @@ import { NOMBRES_DESTREZA, etiquetaParte } from '../banco/tipos';
 import { Punto, claseEstado } from '../componentes/EstadoExamen';
 import { codigoExamen } from '../motor/codigos';
 import { colorDeNota } from '../motor/marcas';
-import { claveRecordada, guardarClaveProfe, leerClaveProfe, notaDe, pedirIntento, pedirIntentos, textoDuracion, type IntentoEntero, type IntentoResumen } from '../motor/profe';
+import { MOTIVOS } from '../motor/avisos';
+import { perfilDe } from '../motor/perfiles';
+import { avisoRevisado, claveRecordada, guardarClaveProfe, leerClaveProfe, notaDe, pedirAvisos, pedirIntento, pedirIntentos, textoDuracion, type AvisoRecibido, type IntentoEntero, type IntentoResumen } from '../motor/profe';
 import type { Perfil } from '../motor/perfiles';
+import { JUEGOS } from '../vocabulario/motor';
 
 interface Props {
   perfil: Perfil;
@@ -28,6 +31,14 @@ function tituloDe(i: IntentoResumen): string {
   return i.partes.length === 1 ? `${examen} · ${destrezas} · ${etiquetaParte(p.examen, p.parte)}` : `${examen} · ${destrezas} · ${i.partes.length} partes`;
 }
 
+/** «juego-completar-tell» → «Juego: Complete the sentence». */
+function nombreJuego(id: string): string {
+  const que = id.split('-')[1];
+  if (que === 'gramatica') return 'Gramática';
+  if (que === 'verbos') return 'Verbos irregulares';
+  return `Juego: ${JUEGOS.find((j) => j.id === que)?.titulo ?? que}`;
+}
+
 function cuando(iso: string): string {
   const d = new Date(iso);
   if (Number.isNaN(d.getTime())) return '';
@@ -41,6 +52,7 @@ export function Profesor({ perfil, abrir, onInicio, onVer, hayEjercicio }: Props
   const [estado, setEstado] = useState<Estado>(() => (leerClaveProfe() ? 'cargando' : 'pide-clave'));
   const [aviso, setAviso] = useState('');
   const [intentos, setIntentos] = useState<IntentoResumen[]>([]);
+  const [avisos, setAvisos] = useState<AvisoRecibido[]>([]);
   const [alumno, setAlumno] = useState('');
   const [abierto, setAbierto] = useState(false);
   const [recordar, setRecordar] = useState(claveRecordada);
@@ -76,7 +88,15 @@ export function Profesor({ perfil, abrir, onInicio, onVer, hayEjercicio }: Props
     guardarClaveProfe(c, guardarla);
     setIntentos(r);
     setEstado('lista');
+    const a = await pedirAvisos(c);
+    if (typeof a !== 'string') setAvisos(a);
   }, [recordar]);
+
+  const revisado = async (id: string) => {
+    const r = await avisoRevisado(clave, id);
+    if (typeof r === 'string' && r !== 'no-existe') return setAviso('No se ha podido quitar el aviso. Prueba en un momento.');
+    setAvisos((l) => l.filter((a) => a.id !== id));
+  };
 
   useEffect(() => {
     if (clave) void cargar(clave);
@@ -141,6 +161,23 @@ export function Profesor({ perfil, abrir, onInicio, onVer, hayEjercicio }: Props
         {estado === 'lista' && (
           <>
             {aviso && <p className="aviso-revision" role="status">{aviso}</p>}
+            {avisos.length > 0 && (
+              <section className="bloque">
+                <h2>⚑ Posibles errores · {avisos.length}</h2>
+                <div className="lista">
+                  {avisos.map((a) => (
+                    <article key={a.id} className="hoja aviso-recibido">
+                      <b>{a.ejercicio.startsWith('juego-') ? nombreJuego(a.ejercicio) : a.ejercicio === 'idea-inicio' ? 'Idea para el inicio' : `Examen ${a.numero || ''} · parte ${a.parte} · pregunta ${a.n}`}</b>
+                      <small className="silencio">{perfilDe(a.alumno)?.nombre ?? a.alumno} · {cuando(a.fecha)}{a.ejercicio !== 'idea-inicio' && ` · ${MOTIVOS.find((m) => m.id === a.motivo)?.texto ?? a.motivo}`}</small>
+                      {a.comentario && a.comentario.split(' · ').map((t, k) => <p key={k}>{t}</p>)}
+                      {a.respuesta && <p>Contestó: <b lang="en">{a.respuesta}</b></p>}
+                      {!a.ejercicio.startsWith('juego-') && a.ejercicio !== 'idea-inicio' && <small className="silencio">{a.ejercicio}</small>}
+                      <button type="button" className="btn chico sec" onClick={() => void revisado(a.id)}>Ya revisado</button>
+                    </article>
+                  ))}
+                </div>
+              </section>
+            )}
             {intentos.length === 0 ? (
               <div className="hoja vacio">
                 <h3>Todavía no hay intentos</h3>

@@ -8,7 +8,7 @@ vi.mock('./perfiles', () => ({
 
 import { encolarIntento, leerCola, montarIntento, nuevoId, subirPendientes, trasSubir, vaciasDe } from './intentos';
 import { apuntarResultado, fichasDeEjercicios, leerHistorial } from './historial';
-import { enviarAviso, estadoAviso, reintentarAvisos } from './avisos';
+import { enviarAviso, enviarAvisoJuego, idAvisoJuego, estadoAviso, reintentarAvisos } from './avisos';
 
 const memoria = new Map<string, string>();
 let lleno = 0;
@@ -145,6 +145,20 @@ describe('el historial del móvil guarda lo contestado en todos los intentos', (
 });
 
 describe('avisos de error que no llegaron', () => {
+  it('un aviso de juego lleva la pregunta con su hueco, las opciones y lo contestado, y un id que admite el servidor', async () => {
+    const real = globalThis.fetch;
+    let cuerpo = { ejercicio: '', comentario: '', respuesta: '' };
+    try {
+      globalThis.fetch = (async (_: string, o: { body: string }) => { cuerpo = JSON.parse(o.body); return { ok: true }; }) as unknown as typeof fetch;
+      const id = idAvisoJuego('completar', 'get / have got (someone’s) café');
+      expect(id).toMatch(/^[a-z0-9-]{1,80}$/);
+      expect(await enviarAvisoJuego(id, { pregunta: 'A dog [approached] us', opciones: ['approached', 'ate'], buena: 'approached', respuesta: 'ate' }, 'otro', 'raro')).toBe(true);
+      expect(cuerpo).toMatchObject({ ejercicio: id, respuesta: 'ate', comentario: 'raro · Pregunta: A dog (hueco) us · Opciones: approached, ate · Da por buena: approached' });
+      expect(estadoAviso(id, 1)).toBe('llegado');
+    } finally {
+      globalThis.fetch = real;
+    }
+  });
   it('un aviso sin enviar no se da por enviado y se reintenta', async () => {
     const real = globalThis.fetch;
     try {

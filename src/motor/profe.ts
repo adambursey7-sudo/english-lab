@@ -68,12 +68,12 @@ export function guardarClaveProfe(clave: string, recordar = false): void {
   }
 }
 
-async function pedir<T>(ruta: string, clave: string, metodo: 'GET' | 'POST' = 'GET'): Promise<T | Fallo> {
+async function pedir<T>(ruta: string, clave: string, metodo: 'GET' | 'POST' = 'GET', cuerpo?: unknown): Promise<T | Fallo> {
   if (!URL_SERVIDOR) return 'sin-servidor';
   const control = new AbortController();
   const t = setTimeout(() => control.abort(), ESPERA_MS);
   try {
-    const r = await fetch(`${URL_SERVIDOR}${ruta}`, { method: metodo, headers: { Authorization: `Bearer ${clave}` }, signal: control.signal });
+    const r = await fetch(`${URL_SERVIDOR}${ruta}`, { method: metodo, headers: { Authorization: `Bearer ${clave}`, ...(cuerpo ? { 'Content-Type': 'application/json' } : {}) }, body: cuerpo ? JSON.stringify(cuerpo) : undefined, signal: control.signal });
     if (r.status === 401) return 'clave-mala';
     if (r.status === 404) return 'no-existe';
     if (!r.ok) return 'sin-servidor';
@@ -94,6 +94,13 @@ export function pedirIntentos(clave: string): Promise<IntentoResumen[] | Fallo> 
 export function pedirIntento(clave: string, alumno: string, id: string): Promise<IntentoEntero | Fallo> {
   return pedir<IntentoEntero>(`/api/admin/intento/${encodeURIComponent(alumno)}/${encodeURIComponent(id)}`, clave, 'POST');
 }
+
+/** Un aviso de «esto parece mal», de un examen o de un juego (los de juego traen la pregunta entera en el comentario). */
+export interface AvisoRecibido { id: string; alumno: string; fecha: string; ejercicio: string; n: number; numero: number; parte: number; motivo: string; comentario: string; respuesta: string }
+
+export const pedirAvisos = (clave: string) => pedir<AvisoRecibido[]>('/api/admin/avisos', clave);
+/** Lo quita de la lista. */
+export const avisoRevisado = (clave: string, id: string) => pedir<{ ok: boolean }>('/api/admin/aviso-resuelto', clave, 'POST', { id });
 
 /** La nota sumada de un intento (lo que se corrige solo). */
 export function notaDe(i: { partes: { aciertos: number; total: number }[] }): { aciertos: number; total: number } {

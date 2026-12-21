@@ -3,6 +3,7 @@
 
 import { useEffect, useRef, useState } from 'react';
 import type { Perfil } from '../motor/perfiles';
+import { AvisoJuego } from '../componentes/AvisoJuego';
 import { nuevoId } from '../motor/intentos';
 import { sonar } from '../motor/sonidos';
 import { cerrarAbierta, guardarAbierta, subirRondas } from '../vocabulario/envio';
@@ -87,7 +88,7 @@ export function Gramatica({ perfil, onSalir }: { perfil: Perfil; onSalir: () => 
       <div className="app">
         {cabecera}
         <main className="contenido" key={partida.id}>
-          <SerieGramatica pasos={partida.pasos} onContestada={contestada} onFin={terminar} />
+          <SerieGramatica tema={partida.tema.id} pasos={partida.pasos} onContestada={contestada} onFin={terminar} />
         </main>
       </div>
     );
@@ -143,13 +144,15 @@ export function Gramatica({ perfil, onSalir }: { perfil: Perfil; onSalir: () => 
 }
 
 /** Una pregunta detrás de otra; las falladas vuelven al final una vez (sin volver a contar). */
-function SerieGramatica({ pasos, onContestada, onFin }: { pasos: Paso[]; onContestada: (p: Paso, bien: boolean) => void; onFin: () => void }) {
+function SerieGramatica({ tema, pasos, onContestada, onFin }: { tema: string; pasos: Paso[]; onContestada: (p: Paso, bien: boolean) => void; onFin: () => void }) {
   const [cola, setCola] = useState<{ paso: Paso; repetida?: boolean }[]>(() => pasos.map((paso) => ({ paso })));
   const [i, setI] = useState(0);
   const [hecho, setHecho] = useState<boolean | null>(null);
+  const [dada, setDada] = useState('');
   const { paso, repetida } = cola[i];
-  const contestar = (bien: boolean) => {
+  const contestar = (bien: boolean, respuesta: string) => {
     if (hecho !== null) return;
+    setDada(respuesta);
     setHecho(bien);
     if (!repetida) {
       onContestada(paso, bien);
@@ -175,6 +178,7 @@ function SerieGramatica({ pasos, onContestada, onFin }: { pasos: Paso[]; onConte
           <b>{hecho ? 'Correct!' : paso.tipo === 'elegir' ? <>It was <span lang="en">“{buena(paso)}”</span></> : <>It was <span lang="en">“{paso.correctas[0]}”</span></>}</b>
           {paso.tipo === 'reescribir' && paso.correctas.length > 1 && <span lang="en">Also right: {paso.correctas.slice(1).map((c) => `“${c}”`).join(', ')}</span>}
           <span lang="en">{paso.regla}</span>
+          <AvisoJuego key={i} vista={{ juego: `gramatica-${tema}`, clave: paso.frase, pregunta: paso.tipo === 'elegir' ? paso.frase : `${paso.frase} ${paso.clave}: ${paso.inicio} ___ ${paso.fin}`, opciones: paso.tipo === 'elegir' ? paso.barajadas : undefined, buena: paso.tipo === 'elegir' ? buena(paso) : paso.correctas[0], respuesta: dada }} />
         </div>
       )}
       {hecho !== null && <button type="button" className="btn" autoFocus onClick={seguir}>{i + 1 >= cola.length ? 'Finish' : 'Next'}</button>}
@@ -187,7 +191,7 @@ function Hueco({ frase, relleno }: { frase: string; relleno?: string }) {
   return <p className="voc-frase" lang="en">{antes}<span className={`gra-hueco${relleno ? ' lleno' : ''}`}>{relleno ?? '?'}</span>{despues}</p>;
 }
 
-function PreguntaElegir({ p, hecho, onContestar }: { p: Elegir & { barajadas: string[] }; hecho: boolean | null; onContestar: (bien: boolean) => void }) {
+function PreguntaElegir({ p, hecho, onContestar }: { p: Elegir & { barajadas: string[] }; hecho: boolean | null; onContestar: (bien: boolean, respuesta: string) => void }) {
   const [elegida, setElegida] = useState<string | null>(null);
   const opciones = p.barajadas;
   const vale = (o: string) => o === buena(p);
@@ -197,19 +201,19 @@ function PreguntaElegir({ p, hecho, onContestar }: { p: Elegir & { barajadas: st
       <Hueco frase={p.frase} relleno={hecho !== null ? buena(p) : undefined} />
       <div className="voc-opciones gra-opciones">
         {opciones.map((o) => (
-          <button key={o} type="button" lang="en" className={`voc-opcion${hecho !== null && vale(o) ? ' ok' : ''}${elegida === o && !vale(o) ? ' ko' : ''}`} disabled={hecho !== null} onClick={() => { setElegida(o); onContestar(vale(o)); }}>{o}</button>
+          <button key={o} type="button" lang="en" className={`voc-opcion${hecho !== null && vale(o) ? ' ok' : ''}${elegida === o && !vale(o) ? ' ko' : ''}`} disabled={hecho !== null} onClick={() => { setElegida(o); onContestar(vale(o), o); }}>{o}</button>
         ))}
       </div>
     </div>
   );
 }
 
-function PreguntaReescribir({ p, hecho, onContestar }: { p: Reescribir; hecho: boolean | null; onContestar: (bien: boolean) => void }) {
+function PreguntaReescribir({ p, hecho, onContestar }: { p: Reescribir; hecho: boolean | null; onContestar: (bien: boolean, respuesta: string) => void }) {
   const [valor, setValor] = useState('');
   const campo = useRef<HTMLInputElement>(null);
   useEffect(() => { campo.current?.focus(); }, []);
   return (
-    <form className="hoja voc-pregunta gra-reescribir" onSubmit={(e) => { e.preventDefault(); if (valor.trim() && hecho === null) onContestar(aciertaReescritura(p, valor)); }}>
+    <form className="hoja voc-pregunta gra-reescribir" onSubmit={(e) => { e.preventDefault(); if (valor.trim() && hecho === null) onContestar(aciertaReescritura(p, valor), valor); }}>
       <p className="silencio">Complete the second sentence so it means the same. Use the word given.</p>
       <p className="voc-frase" lang="en">{p.frase}</p>
       <p className="gra-clave" lang="en">{p.clave}</p>

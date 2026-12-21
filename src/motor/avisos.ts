@@ -110,10 +110,29 @@ export async function enviarAviso(ejercicio: Ejercicio, n: number, motivo: Motiv
     ejercicio: ejercicio.id, n, numero: ejercicio.examenNumero ?? 0, parte: ejercicio.parte, motivo,
     comentario: comentario.trim().slice(0, 500), respuesta: respuesta.slice(0, 300), fecha: new Date().toISOString(), enviado: false, alumno,
   };
-  // Primero se guarda (sustituye al que este alumno tuviera en esa pregunta) y después se envía lo pendiente.
-  guardar([...leerAvisos().filter((a) => !(a.ejercicio === nuevo.ejercicio && a.n === n && esDe(a, alumno))), nuevo]);
+  return guardarYMandar(nuevo);
+}
+
+/** Primero se guarda (sustituye al que este alumno tuviera en esa pregunta) y después se envía lo pendiente. */
+async function guardarYMandar(nuevo: Aviso): Promise<boolean> {
+  guardar([...leerAvisos().filter((a) => !(a.ejercicio === nuevo.ejercicio && a.n === nuevo.n && esDe(a, nuevo.alumno))), nuevo]);
   await mandarPendientes();
   return leerAvisos().some((a) => mismo(a, nuevo) && a.fecha === nuevo.fecha && a.enviado);
+}
+
+/** Id con el que viaja el aviso de una pregunta de juego: letras, números y guiones, como el de un ejercicio (tope 80). */
+export function idAvisoJuego(juego: string, clave: string): string {
+  const limpio = clave.toLowerCase().normalize('NFD').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+  return `juego-${juego}-${limpio}`.slice(0, 80);
+}
+
+/** Aviso desde un juego: la pregunta entera va en el comentario, porque las opciones cambian en cada partida. */
+export async function enviarAvisoJuego(id: string, v: { pregunta: string; opciones?: readonly string[]; buena: string; respuesta?: string }, motivo: MotivoAviso, comentario: string): Promise<boolean> {
+  const alumno = credencialesActivas()?.id;
+  // El servidor quita «/» y «?»: los trozos se separan con « · ».
+  const trozos = [comentario.trim().slice(0, 180), `Pregunta: ${v.pregunta}`, v.opciones?.length ? `Opciones: ${v.opciones.join(', ')}` : '', `Da por buena: ${v.buena}`];
+  const nuevo: Aviso = { ejercicio: id, n: 1, numero: 0, parte: 0, motivo, comentario: trozos.filter(Boolean).join(' · ').replace(/_{3,}|\[[^\]]+\]/g, '(hueco)').slice(0, 500), respuesta: (v.respuesta ?? '').slice(0, 300), fecha: new Date().toISOString(), enviado: false, alumno };
+  return guardarYMandar(nuevo);
 }
 
 /** Una idea para el inicio («quiero ver esto»): viaja como un aviso más, con el ejercicio `idea-inicio`, y Adam la ve junto a los avisos. */
@@ -122,7 +141,5 @@ export async function enviarIdea(texto: string): Promise<boolean> {
   const propias = leerAvisos().filter((a) => a.ejercicio === 'idea-inicio' && esDe(a, alumno));
   const n = (propias.reduce((m, a) => Math.max(m, a.n), 0) % 99) + 1;
   const nuevo: Aviso = { ejercicio: 'idea-inicio', n, numero: 0, parte: 0, motivo: 'otro', comentario: texto.trim().slice(0, 500), respuesta: '', fecha: new Date().toISOString(), enviado: false, alumno };
-  guardar([...leerAvisos().filter((a) => !(a.ejercicio === nuevo.ejercicio && a.n === n && esDe(a, alumno))), nuevo]);
-  await mandarPendientes();
-  return leerAvisos().some((a) => mismo(a, nuevo) && a.fecha === nuevo.fecha && a.enviado);
+  return guardarYMandar(nuevo);
 }

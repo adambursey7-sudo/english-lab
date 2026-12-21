@@ -1,0 +1,136 @@
+// Recorre en un móvil de 390 px lo que añade el loop de mejoras de los ejercicios. Arranca él solo un servidor de entregas
+// con datos de mentira y la app en desarrollo.
+// Uso: node scripts/flujo-mejoras.mjs <carpeta-capturas>     (PLAYWRIGHT_CORE = carpeta de playwright-core)
+import { spawn } from 'node:child_process';
+import { existsSync, mkdirSync, mkdtempSync, readdirSync, readFileSync } from 'node:fs';
+import { createRequire } from 'node:module';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
+import { fichaPin, guardarPines } from '../servidor/pines.mjs';
+
+const salida = process.argv[2];
+if (!salida) throw new Error('Falta la carpeta de las capturas.');
+mkdirSync(salida, { recursive: true });
+const { chromium } = createRequire(import.meta.url)(process.env.PLAYWRIGHT_CORE);
+// Otros puertos con FLUJO_PUERTO=<n> (servidor en n, app en n+1000): para que dos copias se puedan probar a la vez.
+const PUERTO = Number(process.env.FLUJO_PUERTO ?? 4491);
+const API = `http://127.0.0.1:${PUERTO}`;
+const APP = `http://127.0.0.1:${PUERTO + 1000}`;
+const espera = (ms) => new Promise((r) => setTimeout(r, ms));
+let fallos = 0;
+const prueba = (nombre, ok, detalle = '') => { if (!ok) fallos++; console.log(`${ok ? '✔' : '✘'} ${nombre}${detalle ? ' — ' + detalle : ''}`); };
+
+// Todos los alumnos con PIN 1234, solo aquí: los PIN van en la carpeta de datos del servidor de mentira, como en el de verdad.
+const dir = mkdtempSync(join(tmpdir(), 'elab-vocab-'));
+mkdirSync(join(dir, 'datos'), { recursive: true });
+const alumnos = [...readFileSync('src/motor/perfiles.ts', 'utf8').matchAll(/\{ id: '([a-z0-9-]+)'/g)].map((m) => m[1]);
+guardarPines(join(dir, 'datos'), Object.fromEntries(alumnos.map((id) => [id, fichaPin(id, '1234')])));
+const procesos = [
+  spawn(process.execPath, ['servidor/servidor.mjs'], { env: { ...process.env, PUERTO: String(PUERTO), ENTREGAS_DIR: join(dir, 'datos'), ORIGENES_EXTRA: APP, DICCIONARIO_PRUEBA: '1' }, stdio: 'ignore' }),
+  spawn(process.execPath, ['node_modules/vite/bin/vite.js', '--host', '127.0.0.1', '--port', String(PUERTO + 1000), '--strictPort'], { env: { ...process.env, VITE_URL_SERVIDOR: API }, stdio: 'ignore' }),
+];
+const acabar = (codigo) => { for (const p of procesos) p.kill(); process.exit(codigo); };
+for (const e of ['unhandledRejection', 'uncaughtException']) process.on(e, (x) => { console.error(x); acabar(1); });
+for (const u of [`${API}/api/ping`, APP]) for (let i = 0; i < 80; i++) { try { if ((await fetch(u)).ok) break; } catch { /* aún no */ } await espera(250); }
+
+const navegador = await chromium.launch({ channel: 'chrome', headless: true });
+const errores = [];
+async function movil(alumno, opciones = {}) {
+  const c = await navegador.newContext({ viewport: { width: 390, height: 844 }, deviceScaleFactor: 1.5, isMobile: true, hasTouch: true, ...opciones });
+  if (alumno) await c.addInitScript((a) => localStorage.setItem('english-lab.sesion', `${a}:1234`), alumno);
+  // El dictado mira qué mp3 sonó: se apunta cada vez que la app manda sonar un audio.
+  await c.addInitScript(() => { const tocar = HTMLMediaElement.prototype.play; HTMLMediaElement.prototype.play = function () { window.__ultimoAudio = this.src; return tocar.call(this); }; });
+  const p = await c.newPage();
+  p.on('pageerror', (e) => errores.push(e.message));
+  p.on('console', (m) => { if (m.type() === 'error' && !/Failed to load resource/.test(m.text())) errores.push(m.text()); });
+  // Las fuentes dan 403 solo aquí: node_modules es un enlace a otra carpeta y el servidor de Vite no sirve fuera de la suya.
+  p.on('response', (r) => { if (r.status() >= 400 && !/\/@fs\/.*@fontsource/.test(r.url())) errores.push(`${r.status()} ${r.url()}`); });
+  await p.goto(APP, { waitUntil: 'domcontentloaded' });
+  await p.getByRole('button', { name: /saltar/i }).first().click({ timeout: 8000 }).catch(() => {});
+  if (!alumno) await p.getByRole('button', { name: /sin cuenta|invitado/i }).first().click();
+  await p.waitForSelector('nav, .contenido.inicio', { timeout: 20000 });
+  return p;
+}
+const foto = async (p, n, entera = false) => { await p.waitForTimeout(450); await p.screenshot({ path: join(salida, `${n}.jpg`), type: 'jpeg', quality: 80, fullPage: entera }); };
+const cabe = async (p, donde) => { const d = await p.evaluate(() => document.documentElement.scrollWidth - innerWidth); if (d > 1) prueba(`Cabe en el móvil (${donde})`, false, `${d} px de más`); };
+
+const pestana = (p, texto) => p.locator('nav button', { hasText: texto }).click();
+const lista = (p, nombre) => p.getByRole('button', { name: nombre, exact: true }).click();
+const juego = (p, titulo) => p.locator('.lista .tarjeta', { has: p.getByText(titulo, { exact: true }) }).click();
+const avisosDe = () => { const d = join(dir, 'datos', 'avisos'); return existsSync(d) ? readdirSync(d).flatMap((f) => { try { return [JSON.parse(readFileSync(join(d, f), 'utf8'))]; } catch { return []; } }) : []; };
+const hasta = async (cond, ms = 6000) => { for (let t = 0; t < ms; t += 200) { if (await cond()) return true; await espera(200); } return false; };
+const fallar = (p) => p.evaluate(async () => {
+  const { VOCABULARIO } = await import('/src/vocabulario/datos.ts');
+  const m = await import('/src/vocabulario/motor.ts');
+  const f = await import('/src/vocabulario/formas.ts').catch(() => null);
+  const frase = document.querySelector('.voc-frase').textContent;
+  const q = VOCABULARIO.palabras.find((x) => m.fraseConHueco(x) === frase);
+  const buena = q.formas ? m.tapada(q) : f ? f.respuesta(q) : q.dice;
+  [...document.querySelectorAll('.voc-opcion')].find((b) => b.textContent !== buena).click();
+  return { buena, cambia: m.normaliza(m.tapada(q)) !== m.normaliza(q.dice) };
+});
+
+// ---- 1. Bandera en un juego de preguntas ----
+const p = await movil('adam');
+await pestana(p, 'Games');
+await p.waitForTimeout(600);
+if ((await p.locator('.voc-fila').count()) === 0) await p.getByRole('button', { name: 'See the games' }).click();
+await foto(p, '1-sala', true);
+await lista(p, 'A1');
+await juego(p, 'Complete the sentence');
+for (let i = 0; i < 40; i++) {
+  if ((await p.locator('.nota-grande').count()) > 0) { await p.getByRole('button', { name: 'Play again' }).click(); await p.waitForSelector('.voc-opcion'); }
+  const r = await fallar(p);
+  if (r.cambia) { console.log('frase con otra forma:', r.buena); break; }
+  await p.locator('.voc-juego > .btn').click();
+}
+await foto(p, '2-completar', true);
+if (process.env.SOLO_ANTES) acabar(0);
+await p.getByRole('button', { name: /Report a mistake/ }).click();
+await p.getByLabel('Tell us more (optional)').fill('I think two answers are right');
+await foto(p, '3-bandera-abierta', true);
+await cabe(p, 'bandera');
+await p.getByRole('button', { name: 'Send', exact: true }).click();
+prueba('El aviso de un juego llega al servidor', await hasta(() => avisosDe().length === 1), JSON.stringify(avisosDe()[0]));
+prueba('Lleva la pregunta, las opciones y lo contestado', /Pregunta: .*Opciones: .*Da por buena: /.test(avisosDe()[0]?.comentario ?? '') && avisosDe()[0]?.respuesta !== '');
+prueba('Y se lo dice al alumno', await hasta(async () => /Sent. Thank you/.test(await p.locator('.aviso-juego').innerText())));
+await foto(p, '4-bandera-enviada', true);
+await p.getByRole('button', { name: 'Exit' }).click();
+
+// ---- 2. En un juego con prisa: en la lista de falladas ----
+await juego(p, 'True or false?');
+for (let i = 0; i < 20; i++) { await p.waitForSelector('.voc-vf .btn:not(:disabled)', { timeout: 5000 }).catch(() => {}); await p.locator('.voc-cierto').click({ timeout: 3000 }).catch(() => {}); await p.waitForTimeout(150); }
+await p.locator('.voc-juego > .btn').click({ timeout: 8000 });
+await p.waitForSelector('.voc-falladas');
+await p.locator('.voc-falladas .bandera').first().click();
+await foto(p, '5-falladas', true);
+await cabe(p, 'falladas');
+await p.getByRole('button', { name: 'Send', exact: true }).click();
+prueba('También desde la lista de falladas', await hasta(() => avisosDe().length === 2));
+
+// ---- 3. Gramática ----
+await p.getByRole('button', { name: 'Back to home' }).click();
+await pestana(p, 'New');
+await p.locator('.nue-tema.t-gramatica').click();
+await p.locator('.lista .tarjeta').first().click();
+await juego(p, 'Practice');
+await p.locator('.voc-opcion').first().click();
+await p.getByRole('button', { name: /Report a mistake/ }).click();
+await p.getByRole('button', { name: 'Send', exact: true }).click();
+prueba('Y desde la gramática', await hasta(() => avisosDe().some((a) => a.ejercicio.startsWith('juego-gramatica'))));
+await foto(p, '6-gramatica', true);
+await cabe(p, 'gramática');
+
+// ---- 4. Lo que ve Adam ----
+const clave = readFileSync(join(dir, 'datos', 'clave-adam.txt'), 'utf8').match(/[A-Za-z0-9_-]{12,}/)[0];
+await p.evaluate((c) => { sessionStorage.setItem('english-lab.clave-profe', c); location.hash = '#/profe'; }, clave);
+await p.waitForSelector('.aviso-recibido', { timeout: 10000 }).catch(() => {});
+await foto(p, '7-profe', true);
+prueba('La parte de profesor enseña los avisos', (await p.locator('.aviso-recibido').count()) === 3);
+await cabe(p, 'profesor');
+await p.getByRole('button', { name: 'Ya revisado' }).first().click();
+prueba('«Ya revisado» lo quita', await hasta(async () => avisosDe().length === 2 && (await p.locator('.aviso-recibido').count()) === 2));
+
+prueba('Sin errores en la consola', errores.length === 0, errores.slice(0, 5).join(' | '));
+console.log(fallos ? `${fallos} fallos` : 'Todo bien');
+acabar(fallos ? 1 : 0);

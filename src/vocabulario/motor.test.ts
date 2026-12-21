@@ -3,7 +3,7 @@ import { beforeEach, describe, expect, it, vi } from 'vitest';
 import { PERFILES } from '../motor/perfiles';
 import { leerListas, nombreAudio, vecinas, VOCABULARIO as V, type Ficha } from './datos';
 import {
-  aciertaEscrita, aciertaFormas, opcionesFormas, tapada, variantes, apuntar, barajar, caeSola, cartaVerdad, gotaAcertada, ritmoLluvia, cercania, colorear, enTablero, LETRAS_ADIVINA, montarGrupos, CAMPAMENTOS, CIMA, distractores, empezarEscalada, fraseConHueco, fraseEntera, fraseSinPreposicion, HUECO, JUEGOS, leerTarjetas, normaliza, opcionesFamilia, opcionesPhrasal, opcionesPreposicion,
+  aciertaEscrita, aciertaFormas, conIng, opcionesFormas, tapada, variantes, apuntar, barajar, caeSola, cartaVerdad, gotaAcertada, ritmoLluvia, cercania, colorear, enTablero, LETRAS_ADIVINA, montarGrupos, CAMPAMENTOS, CIMA, distractores, empezarEscalada, fraseConHueco, fraseEntera, fraseSinPreposicion, HUECO, JUEGOS, leerTarjetas, normaliza, opcionesFamilia, opcionesPhrasal, opcionesPreposicion,
   palabrasDeRonda, pasoEscalada, piezasPhrasal, preposicionesDe, primera, progreso, responder, rondaDelDia, seConfunden, sirve, veVocabulario, type Tarjetas,
 } from './motor';
 import { opcionesFrase, respuesta } from './formas';
@@ -392,8 +392,9 @@ describe('verbos irregulares', () => {
       const o = opcionesFormas(p);
       expect(new Set(o).size, p.id).toBe(o.length);
       expect(o.filter((x) => x === tapada(p)), p.id).toHaveLength(1);
-      expect(o.length, p.id).toBeGreaterThanOrEqual(2);
+      expect(o.length, p.id).toBe(4);
     }
+    expect(['go', 'be', 'run', 'make', 'lie', 'quit', 'begin', 'eat', 'see'].map(conIng)).toEqual(['going', 'being', 'running', 'making', 'lying', 'quitting', 'beginning', 'eating', 'seeing']);
     expect(opcionesFormas(f('go'))).toEqual(expect.arrayContaining(['went', 'goed']));
   });
 

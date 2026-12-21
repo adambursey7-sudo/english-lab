@@ -1,6 +1,7 @@
 // Something new: temas nuevos que explica Kate. Ahora mismo, los verbos irregulares por familias que riman (ver, decir el
 // estribillo, probarse) y la entrada a la gramática. Suma puntos a la clasificación como la gramática (juego «g-vb-…»).
 
+import { AvisoJuego } from '../componentes/AvisoJuego';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import type { Perfil } from '../motor/perfiles';
 import { nuevoId } from '../motor/intentos';
@@ -284,9 +285,11 @@ function Serie({ preguntas, onContestada, onFin }: { preguntas: Pregunta[]; onCo
   const [cola, setCola] = useState<{ p: Pregunta; repetida?: boolean }[]>(() => preguntas.map((p) => ({ p })));
   const [i, setI] = useState(0);
   const [hecho, setHecho] = useState<boolean | null>(null);
+  const [dada, setDada] = useState('');
   const { p, repetida } = cola[i];
-  const contestar = (bien: boolean) => {
+  const contestar = (bien: boolean, respuesta: string) => {
     if (hecho !== null) return;
+    setDada(respuesta);
     setHecho(bien);
     if (!repetida) {
       onContestada(p, bien);
@@ -309,6 +312,7 @@ function Serie({ preguntas, onContestada, onFin }: { preguntas: Pregunta[]; onCo
         <div className={`voc-respuesta ${hecho ? 'ok' : 'ko'}`} role="status">
           <b>{hecho ? 'Correct!' : <>It was <span lang="en">“{p.verbo[p.forma].split('/').join(' / ')}”</span></>}</b>
           <span lang="en">{p.verbo.inf} – {p.verbo.pasado} – {p.verbo.participio}</span>
+          <AvisoJuego key={i} vista={{ juego: 'verbos', clave: `${p.verbo.inf} ${p.forma}`, pregunta: `${NOMBRE_FORMA[p.forma]} of ${p.verbo.inf}`, opciones: p.tipo === 'elegir' ? p.opciones : undefined, buena: p.verbo[p.forma], respuesta: dada }} />
         </div>
       )}
       {hecho !== null && <button type="button" className="btn" autoFocus onClick={seguir}>{i + 1 >= cola.length ? 'Finish' : 'Next'}</button>}
@@ -316,7 +320,7 @@ function Serie({ preguntas, onContestada, onFin }: { preguntas: Pregunta[]; onCo
   );
 }
 
-function PreguntaVerbo({ p, hecho, onContestar }: { p: Pregunta; hecho: boolean | null; onContestar: (bien: boolean) => void }) {
+function PreguntaVerbo({ p, hecho, onContestar }: { p: Pregunta; hecho: boolean | null; onContestar: (bien: boolean, respuesta: string) => void }) {
   const [valor, setValor] = useState('');
   const [elegida, setElegida] = useState<string | null>(null);
   const campo = useRef<HTMLInputElement>(null);
@@ -336,7 +340,7 @@ function PreguntaVerbo({ p, hecho, onContestar }: { p: Pregunta; hecho: boolean 
           {p.opciones.map((o) => {
             const vale = acierta(buena, o);
             return (
-              <button key={o} type="button" lang="en" className={`voc-opcion${hecho !== null && vale ? ' ok' : ''}${elegida === o && !vale ? ' ko' : ''}`} disabled={hecho !== null} onClick={() => { setElegida(o); onContestar(vale); }}>{o}</button>
+              <button key={o} type="button" lang="en" className={`voc-opcion${hecho !== null && vale ? ' ok' : ''}${elegida === o && !vale ? ' ko' : ''}`} disabled={hecho !== null} onClick={() => { setElegida(o); onContestar(vale, o); }}>{o}</button>
             );
           })}
         </div>
@@ -344,7 +348,7 @@ function PreguntaVerbo({ p, hecho, onContestar }: { p: Pregunta; hecho: boolean 
     );
   }
   return (
-    <form className="hoja voc-pregunta gra-reescribir" onSubmit={(e) => { e.preventDefault(); if (valor.trim() && hecho === null) onContestar(acierta(buena, valor)); }}>
+    <form className="hoja voc-pregunta gra-reescribir" onSubmit={(e) => { e.preventDefault(); if (valor.trim() && hecho === null) onContestar(acierta(buena, valor), valor); }}>
       {cabecera}
       <input ref={campo} className={`campo${hecho === null ? '' : hecho ? ' voc-ok' : ' voc-ko'}`} lang="en" autoComplete="off" autoCorrect="off" autoCapitalize="none" spellCheck={false} value={valor} readOnly={hecho !== null} onChange={(e) => setValor(e.target.value)} aria-label={`${NOMBRE_FORMA[p.forma]} of ${p.verbo.inf}`} placeholder="type it here" />
       {hecho === null && <button type="submit" className="btn" disabled={!valor.trim()}>Check</button>}

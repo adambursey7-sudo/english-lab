@@ -28,7 +28,7 @@ function mirar(juego, p, opciones, buena, frase) {
   if (opciones.length !== 4) apunta(`${juego}: ${opciones.length} opciones`, donde);
   if (opciones.filter((o) => o === buena).length !== 1) apunta(`${juego}: la buena no sale una vez`, donde);
   const vale = (q) => q !== p && q.tipo === p.tipo && M.seConfunden(p, q);
-  for (const o of opciones) if (o !== buena && (porTexto.get(n(o)) ?? []).some((q) => vale(q) && n(q.dice) !== n(p.dice))) apunta(`${juego}: otra opción también vale`, `${donde} -> ${o}`);
+  for (const o of opciones) if (o !== buena && !(p.formas && n(o) === n(p.dice)) && (porTexto.get(n(o)) ?? []).some((q) => vale(q) && n(q.dice) !== n(p.dice))) apunta(`${juego}: otra opción también vale`, `${donde} -> ${o}`);
   if (frase) {
     if (!frase.includes(M.HUECO)) apunta(`${juego}: frase sin hueco`, donde);
     if (/(?<!\/)\ban? _____/i.test(frase)) apunta(`${juego}: a/an delata la respuesta`, `${donde}: ${frase}`);
@@ -38,6 +38,7 @@ function mirar(juego, p, opciones, buena, frase) {
 
 const general = V.general.filter((p) => !p.formas);
 for (const p of general) mirar('Complete the sentence', p, F.opcionesFrase(p, azar), F.respuesta(p), M.fraseConHueco(p));
+for (const p of V.palabras.filter((x) => x.formas)) mirar('Complete the sentence (irregulares)', p, M.opcionesFormas(p, azar), M.tapada(p), M.fraseConHueco(p));
 for (const p of V.palabras.filter((x) => M.sirve('preposicion', x))) mirar('Which preposition?', p, M.opcionesPreposicion(p, azar).opciones, M.preposicionesDe(p)[0]);
 for (const p of V.palabras.filter((x) => M.sirve('familias', x))) {
   const o = M.opcionesFamilia(p);
