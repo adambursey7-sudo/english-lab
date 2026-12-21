@@ -140,4 +140,8 @@ Vuelta 4: HECHA. src/formacion (familias.ts con 250 familias, frases.ts, motor.t
   Recorridos del móvil: PARTE=avisos, conectores o formacion en scripts/flujo-mejoras.mjs.
 Vuelta 5: HECHA. src/estilo (textos.ts, motor.ts, Pantalla.tsx): «Exam style» en «Games». Tabla de partes en docs/formatos.md.
   Textos revisados a ciegas por otro agente (salida/ciego-*.txt). Recorrido: PARTE=examen. 785 pruebas en verde.
-SIGUIENTE: vuelta 6 (cierre): pruebas, auditar-juegos, recorrido móvil entero, tres compilaciones, revisión de código, página final, nota de voz.
+Vuelta 6: HECHA. 786 pruebas, tres compilaciones y test:producto bien, recorridos avisos/conectores/formacion/examen «Todo bien»,
+  auditar-juegos sin errores (quedan 7 avisos de phrasal sin sinónimos, de antes). /code-review medium: 3 fallos arreglados (d8c0162).
+  validar.test.ts puede pasar del tiempo si se compila a la vez: pasarlo solo.
+LOOP TERMINADO. Pendiente: /security-review (no se pudo lanzar: la sesión no estaba dentro del repositorio), que Adam lo pruebe,
+  preguntarle qué errores vio él y publicar solo con su sí.
