@@ -118,6 +118,10 @@ DECISIONES TOMADAS SIN ADAM
 
 - 21/12: los conectores van también en la ronda de «All», como los de su nivel, y en la fila «Everyday words».
 - 21/12: los tres conectores propuestos salen en cualquier writing, también dentro de un examen de práctica.
+- 21/12: los juegos del examen van en «Games», sección «Exam style» (no en «New»), y cada alumno ve primero su examen.
+- 21/12: la PAU usa textos propios con la misma forma (no los de los exámenes reales). La pregunta 4 (conversación) se practica eligiendo;
+  la 2 y la 5 se quedan sin juego.
+- 21/12: en la palabra clave, si se pasa del límite de palabras no se deja corregir (en el examen sería un cero).
 
 ================================================================================
 ESTADO
@@ -134,4 +138,6 @@ Vuelta 3: HECHA. Lista conectores.txt (119), uso de cada uno en src/vocabulario/
 Vuelta 4: HECHA. src/formacion (familias.ts con 250 familias, frases.ts, motor.ts, Pantalla.tsx): «Word formation» en «New» con tres juegos.
   «Word families» usa la misma tabla: 660 palabras, siempre 4 opciones. Las formas falsas se comprueban con scripts/comprobar-familias.mjs.
   Recorridos del móvil: PARTE=avisos, conectores o formacion en scripts/flujo-mejoras.mjs.
-SIGUIENTE: vuelta 5 (juegos como el examen). «Word formation» y «Fill the paragraph» ya cubren dos partes: empezar por la tabla.
+Vuelta 5: HECHA. src/estilo (textos.ts, motor.ts, Pantalla.tsx): «Exam style» en «Games». Tabla de partes en docs/formatos.md.
+  Textos revisados a ciegas por otro agente (salida/ciego-*.txt). Recorrido: PARTE=examen. 785 pruebas en verde.
+SIGUIENTE: vuelta 6 (cierre): pruebas, auditar-juegos, recorrido móvil entero, tres compilaciones, revisión de código, página final, nota de voz.

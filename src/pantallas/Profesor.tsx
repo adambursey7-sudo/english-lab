@@ -35,6 +35,7 @@ function tituloDe(i: IntentoResumen): string {
 function nombreJuego(id: string): string {
   const que = id.split('-')[1];
   if (que === 'gramatica') return 'Gramática';
+  if (que === 'examen') return `Exam style: ${id.split('-')[2] ?? ''}`;
   if (que === 'formacion') return 'Word formation';
   if (que === 'verbos') return 'Verbos irregulares';
   return `Juego: ${JUEGOS.find((j) => j.id === que)?.titulo ?? que}`;

@@ -9,6 +9,7 @@ import { Adivina, Contrarreloj, Emparejar, Escalada, Grupos, ListaEnJuego, Lluvi
 import { apuntar, JUEGOS, leerDias, leerTarjetas, montarGrupos, palabrasDeRonda, POR_RONDA_DIA, primera, rondaDelDia, sirve, type JuegoSuelto, type Paso, type TipoJuego } from './motor';
 import { CIMA_TEIDE, deHoy, METROS_ACIERTO, PARADAS, preferencia, registro, teide, type Acierto } from './registro';
 import './vocabulario.css';
+import { Estilo, TarjetaEstilo } from '../estilo/Pantalla';
 
 /** Por dónde se entra: la ronda del día ya empezada, la sala de juegos o el registro «My words». */
 export type QueAbrir = 'ronda' | 'juegos' | 'registro';
@@ -51,6 +52,7 @@ export function Vocabulario({ perfil, abrir = 'juegos', onSalir }: { perfil: Per
   };
   const [partida, setPartida] = useState<Partida | null>(() => (abrir === 'ronda' ? montar('ronda') : null));
   const [verRegistro, setVerRegistro] = useState(abrir === 'registro');
+  const [verEstilo, setVerEstilo] = useState(false);
   const [fin, setFin] = useState<Resultado[] | null>(null);
   const resultados = useRef<Resultado[]>([]);
 
@@ -154,6 +156,8 @@ export function Vocabulario({ perfil, abrir = 'juegos', onSalir }: { perfil: Per
     );
   }
 
+  if (verEstilo) return <Estilo perfil={perfil} onSalir={() => { setVerEstilo(false); window.scrollTo(0, 0); }} />;
+
   if (verRegistro) {
     return (
       <div className="app">
@@ -170,6 +174,7 @@ export function Vocabulario({ perfil, abrir = 'juegos', onSalir }: { perfil: Per
     <div className="app">
       {cabecera}
       <main className="contenido">
+        <TarjetaEstilo perfil={perfil} onEntrar={() => { setVerEstilo(true); window.scrollTo(0, 0); }} />
         <section className="bloque">
           <h2>Which words?</h2>
           <div className="fichas" role="group" aria-label="All words">

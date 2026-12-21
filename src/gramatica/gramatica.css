@@ -22,3 +22,14 @@
 
 .for-escribir { display: grid; gap: 12px; width: 100%; }
 .for-escribir .campo { width: 100%; text-align: center; }
+
+/* Exam style */
+.est-tarjeta { background: #e8e2f4; border-color: #b7a6d9; color: #2a2118; }
+.est-tarjeta p { color: #4b4060; }
+.est-pregunta .gra-parrafo { white-space: pre-line; }
+.est-fuera { color: var(--pen); font-weight: 700; }
+.est-texto { display: grid; gap: 6px; width: 100%; text-align: left; }
+.est-frase { font: inherit; font-size: 16px; line-height: 1.45; text-align: left; padding: 8px 10px; border-radius: 10px; border: 1.5px solid var(--line); background: var(--paper2); color: var(--ink); cursor: pointer; }
+.est-frase:disabled { cursor: default; }
+.est-frase.ok { border-color: var(--ok); background: var(--ok-soft); }
+.est-frase.ko { border-color: var(--pen); background: var(--pen-soft); color: var(--pen); }

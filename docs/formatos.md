@@ -185,3 +185,25 @@ Fuentes (leídas el 02/11/2026, investigación en `C:\dev\loops-diarios\ingles-b
   `speaking` (4). PAU: una sola destreza `prueba` con 6 partes (preguntas 1–6); «examen completo» = las 6 sobre el
   mismo texto (las preguntas 1–3 comparten texto, así que van en un único ejercicio con tres bloques).
 - Cada ejercicio lleva el número de examen (`examenNumero`) para poder montar «el examen 1 de C1» entero en PDF.
+
+## Qué juego practica cada parte (21/12/2026)
+
+Los juegos están en la sala «Games»: la ronda y los juegos de vocabulario, la gramática, «Word formation» (en «New») y la
+sección «Exam style» (arriba de la sala), que enseña primero el examen del alumno.
+
+| Examen | Parte | Juego que la practica |
+|---|---|---|
+| B1 | Reading 5 · Multiple-choice cloze | Exam style · Multiple-choice cloze (6 huecos) |
+| B1 | Reading 6 · Open cloze | Exam style · Open cloze (6 huecos) |
+| B2 y C1 | Part 1 · Multiple-choice cloze | Exam style · Multiple-choice cloze (8 huecos) |
+| B2 y C1 | Part 2 · Open cloze | Exam style · Open cloze (8 huecos) |
+| B2 y C1 | Part 3 · Word formation | Word formation: paso a paso, sin ayuda y el texto de 8 huecos; también Word families |
+| B2 | Part 4 · Key word transformation (2–5 palabras) | Exam style · Key word transformation; Grammar · Rewrite it |
+| C1 | Part 4 · Key word transformation (3–6 palabras) | Exam style · Key word transformation; Grammar · Rewrite it |
+| PAU | 1 · True/False con prueba | Exam style · True or false, with evidence (se toca la frase que lo prueba) |
+| PAU | 3 · Find a word in the text | Exam style · True or false, with evidence (tres palabras al final) |
+| PAU | 4 · Complete a conversation | Exam style · Complete the conversation (se elige; en el examen se escribe) |
+| Todos | Conectores del writing | Linking words: lista, tema de gramática, Fill the paragraph y tres propuestos en el writing |
+
+Sin juego propio (se practican con los exámenes del banco): las partes de lectura larga (multiple choice, gapped text,
+multiple matching), la PAU 2 (respuestas cortas copiando del texto) y la 5 (situaciones), el listening y el speaking.

@@ -219,8 +219,57 @@ async function formacion() {
   await foto(p, '4-familias', true);
 }
 
+async function examen() {
+  const p = await movil('maria');
+  await pestana(p, 'Games');
+  await p.waitForTimeout(500);
+  if ((await p.locator('.voc-fila').count()) === 0) await p.getByRole('button', { name: 'See the games' }).click();
+  await foto(p, '5-sala');
+  await p.getByRole('button', { name: 'Practise like the exam' }).click();
+  prueba('Una alumna de la PAU ve primero la PAU', (await p.locator('.fichas .ficha[aria-pressed="true"]').innerText()) === 'PAU');
+  await foto(p, '5-entrada', true);
+  await juego(p, 'True or false, with evidence');
+  const pistas = await p.evaluate(async () => {
+    const { PAU } = await import('/src/estilo/textos.ts');
+    return PAU.flatMap((t) => [...t.verdades.map(([a, v, pr]) => [a, `${v}:${pr[0]}`]), ...t.palabras.map(([d, w]) => [d, w])]);
+  });
+  const sol = new Map(pistas);
+  for (let k = 0; k < 9 && (await p.locator('.nota-grande').count()) === 0; k++) {
+    const pregunta = (await p.locator('.voc-pregunta .voc-frase, .voc-pregunta .gra-parrafo').last().innerText()).trim();
+    const clave = [...sol.keys()].find((x) => pregunta.includes(x));
+    const r = sol.get(clave);
+    if (/^(true|false):/.test(r)) {
+      const [v, n] = r.split(':');
+      await p.getByRole('button', { name: v.toUpperCase(), exact: true }).click();
+      if (k === 0) await foto(p, '5-verdad', true);
+      await p.locator('.est-frase').nth(k === 1 ? (Number(n) + 1) % 8 : Number(n)).click();
+      if (k === 1) await foto(p, '5-verdad-mal', true);
+    } else { await p.locator('.for-escribir input').fill(r); await p.getByRole('button', { name: 'Check' }).click(); }
+    await p.locator('.voc-juego > .btn').click();
+  }
+  prueba('PAU: la prueba mal tocada cuenta como fallo', /^5 of 6/.test((await p.locator('.nota-grande .cifra').innerText()).replace(/\s+/g, ' ')));
+  await p.getByRole('button', { name: 'Back to Exam style' }).click();
+  for (const [ex, j, n] of [['B2', 'Multiple-choice cloze', 8], ['C1', 'Key word transformation', 6], ['B1', 'Open cloze', 6]]) {
+    await p.locator('.fichas .ficha', { hasText: new RegExp(`^${ex}$`) }).click();
+    await juego(p, j);
+    await p.waitForSelector('.voc-pregunta');
+    prueba(`${ex} ${j}: ${n} preguntas`, (await p.locator('.voc-juego > .silencio.pequeno').innerText()).startsWith(`1 of ${n}`));
+    if ((await p.locator('.voc-opcion').count()) > 0) await p.locator('.voc-opcion').first().click();
+    else if (j.startsWith('Key')) {
+      await p.locator('.for-escribir input').fill('one two three four five six seven');
+      await foto(p, '5-clave-limite', true);
+      prueba('Con palabras de más no deja corregir', await p.getByRole('button', { name: 'Check' }).isDisabled());
+      await p.locator('.for-escribir input').fill('one two three');
+      await p.getByRole('button', { name: 'Check' }).click();
+    } else { await p.locator('.for-escribir input').fill('the'); await p.getByRole('button', { name: 'Check' }).click(); }
+    await foto(p, `5-${ex.toLowerCase()}`, true);
+    await cabe(p, j);
+    await p.getByRole('button', { name: 'Exit' }).click();
+  }
+}
+
 // Cada parte, en su propio proceso si se quiere ir más rápido: PARTE=conectores FLUJO_PUERTO=4691 node scripts/flujo-mejoras.mjs
-const PARTES = { avisos, conectores, formacion };
+const PARTES = { avisos, conectores, formacion, examen };
 for (const nombre of process.env.PARTE ? [process.env.PARTE] : Object.keys(PARTES)) await PARTES[nombre]();
 
 prueba('Sin errores en la consola', errores.length === 0, errores.slice(0, 5).join(' | '));
