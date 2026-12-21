@@ -2,6 +2,7 @@
 // estribillo, probarse) y la entrada a la gramática. Suma puntos a la clasificación como la gramática (juego «g-vb-…»).
 
 import { AvisoJuego } from '../componentes/AvisoJuego';
+import { Formacion } from '../formacion/Pantalla';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import type { Perfil } from '../motor/perfiles';
 import { nuevoId } from '../motor/intentos';
@@ -41,7 +42,7 @@ function decirEstribillo(lineas: readonly string[], alLinea: (i: number) => void
 export function Nuevo({ perfil, onSalir, onGramatica, abrir }: { perfil: Perfil; onSalir: () => void; onGramatica: () => void; abrir?: string }) {
   const [repaso, setRepaso] = useState<Repaso>(() => leerRepaso(perfil.id));
   const [grupo, setGrupo] = useState<GrupoVerbos | null>(() => (abrir ? grupoPorId(abrir) ?? null : null));
-  const [seccion, setSeccion] = useState<'inicio' | 'verbos'>(abrir ? 'verbos' : 'inicio');
+  const [seccion, setSeccion] = useState<'inicio' | 'verbos' | 'formacion'>(abrir ? 'verbos' : 'inicio');
 
   const atras = grupo ? () => { setGrupo(null); arriba(); } : seccion === 'verbos' ? () => { setSeccion('inicio'); arriba(); } : onSalir;
   const cabecera = (
@@ -66,6 +67,8 @@ export function Nuevo({ perfil, onSalir, onGramatica, abrir }: { perfil: Perfil;
       </div>
     );
   }
+
+  if (seccion === 'formacion') return <Formacion perfil={perfil} onSalir={() => { setSeccion('inicio'); arriba(); }} />;
 
   if (seccion === 'verbos') {
     const hoy = aRepasar(repaso);
@@ -116,18 +119,19 @@ export function Nuevo({ perfil, onSalir, onGramatica, abrir }: { perfil: Perfil;
           <button type="button" className="nue-tema t-gramatica" onClick={onGramatica}>
             <span className="nue-icono" aria-hidden="true">✏️</span>
             <b>Grammar</b>
-            <small>Conditionals, wish, relatives, modals</small>
+            <small>Conditionals, wish, relatives, modals, linking words</small>
+          </button>
+          <button type="button" className="nue-tema t-formacion" onClick={() => { setSeccion('formacion'); arriba(); }}>
+            <span className="nue-icono" aria-hidden="true">🧱</span>
+            <b>Word formation</b>
+            <small>DECIDE → decision, as in the exam</small>
           </button>
           <div className="nue-tema pronto" aria-disabled="true">
             <span className="nue-icono" aria-hidden="true">🔗</span>
             <b>Phrasal verbs</b>
             <small>Coming soon</small>
           </div>
-          <div className="nue-tema pronto" aria-disabled="true">
-            <span className="nue-icono" aria-hidden="true">🧱</span>
-            <b>Word formation</b>
-            <small>Coming soon</small>
-          </div>
+
         </div>
       </main>
     </div>

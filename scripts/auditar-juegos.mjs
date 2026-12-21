@@ -40,9 +40,10 @@ const general = V.general.filter((p) => !p.formas);
 for (const p of general) mirar('Complete the sentence', p, F.opcionesFrase(p, azar), F.respuesta(p), M.fraseConHueco(p));
 for (const p of V.palabras.filter((x) => x.formas)) mirar('Complete the sentence (irregulares)', p, M.opcionesFormas(p, azar), M.tapada(p), M.fraseConHueco(p));
 for (const p of V.palabras.filter((x) => M.sirve('preposicion', x))) mirar('Which preposition?', p, M.opcionesPreposicion(p, azar).opciones, M.preposicionesDe(p)[0]);
+for (const p of V.familias.flat()) if (!M.sirve('familias', p)) apunta('Word families: sin cuatro opciones', p.id);
 for (const p of V.palabras.filter((x) => M.sirve('familias', x))) {
-  const o = M.opcionesFamilia(p);
-  if (o.length < 4) apunta(`Word families: ${o.length} opciones`, `${p.id}: ${o.join(' / ')}`);
+  const o = M.opcionesFamilia(p, azar);
+  mirar('Word families', p, o, p.dice);
 }
 // Un phrasal verb sin nada apuntado en `x:` casi siempre tiene un sinónimo que no se ha mirado.
 for (const p of V.palabras.filter((x) => x.tipo === 'pv')) if (/[,;]/.test(p.es) && p.noOfrecer.length === 0 && !V.confusos.some((g) => g.includes(p.id))) apunta('phrasal sin sinónimos apuntados (aviso)', `${p.id}: ${p.es}`);

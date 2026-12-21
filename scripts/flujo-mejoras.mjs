@@ -177,8 +177,50 @@ async function conectores() {
   await cabe(p, 'writing');
 }
 
+async function formacion() {
+  const p = await movil('adam');
+  await pestana(p, 'New');
+  await p.waitForTimeout(500);
+  await foto(p, '4-nuevo', true);
+  await p.locator('.nue-tema.t-formacion').click();
+  await foto(p, '4-entrada', true);
+  await cabe(p, 'word formation');
+  const buenaAhora = () => p.evaluate(async () => {
+    const m = await import('/src/formacion/motor.ts');
+    const { TEXTOS } = await import('/src/formacion/frases.ts');
+    const v = document.querySelector('.voc-pregunta .voc-frase, .voc-pregunta .gra-parrafo').textContent.replace('?', '___').trim();
+    const x = [...m.ITEMS, ...TEXTOS.flatMap(m.itemsDeTexto)].find((i) => i.frase === v || i.frase.replace('?', '') === v || i.frase.replace('?', '___').replace('___', '?') === v || i.frase.split('___')[0] === v.split('___')[0] && i.base === document.querySelector('.gra-clave').textContent);
+    return m.buena(x);
+  });
+  for (const [juego_, fallar_] of [['Step by step', 1], ['The exam text', 2]]) {
+    await juego(p, juego_);
+    let paso = 0;
+    while ((await p.locator('.nota-grande').count()) === 0 && paso < 24) {
+      const b = await buenaAhora();
+      const mal = paso === fallar_;
+      if ((await p.locator('.voc-opcion').count()) > 0) await p.locator('.voc-opcion').filter(mal ? { hasNotText: new RegExp(`^${b}$`) } : { hasText: new RegExp(`^${b}$`) }).first().click();
+      else { await p.locator('.for-escribir input').fill(mal ? 'decidement' : b); if (paso === 6) await foto(p, '4-pista', true); await p.getByRole('button', { name: 'Check' }).click(); }
+      if (mal) { await foto(p, `4-${juego_ === 'Step by step' ? 'elegir' : 'texto'}`, true); await cabe(p, juego_); }
+      await p.locator('.voc-juego > .btn').click();
+      paso++;
+    }
+    const nota = (await p.locator('.nota-grande .cifra').innerText()).replace(/\s+/g, ' ');
+    prueba(`${juego_}: una mal y las demás bien`, nota === (juego_ === 'Step by step' ? '9 of 10' : '7 of 8'), nota);
+    await foto(p, '4-final', true);
+    await p.getByRole('button', { name: 'Back to Word formation' }).click();
+  }
+  await pestana(p, 'Games');
+  await p.waitForTimeout(500);
+  if ((await p.locator('.voc-fila').count()) === 0) await p.getByRole('button', { name: 'See the games' }).click();
+  await p.getByRole('button', { name: 'All', exact: true }).click();
+  await juego(p, 'Word families');
+  prueba('Word families: cuatro opciones', (await p.locator('.voc-opcion').count()) === 4);
+  await p.locator('.voc-opcion').first().click();
+  await foto(p, '4-familias', true);
+}
+
 // Cada parte, en su propio proceso si se quiere ir más rápido: PARTE=conectores FLUJO_PUERTO=4691 node scripts/flujo-mejoras.mjs
-const PARTES = { avisos, conectores };
+const PARTES = { avisos, conectores, formacion };
 for (const nombre of process.env.PARTE ? [process.env.PARTE] : Object.keys(PARTES)) await PARTES[nombre]();
 
 prueba('Sin errores en la consola', errores.length === 0, errores.slice(0, 5).join(' | '));

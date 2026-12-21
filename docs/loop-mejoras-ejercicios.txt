@@ -131,4 +131,7 @@ Vuelta 2: HECHA. Bandera «Report a mistake» en los juegos, la gramática, los 
 Vuelta 3: HECHA. Lista conectores.txt (119), uso de cada uno en src/vocabulario/conectores.ts, tema «Linking words» (src/gramatica/conectores.ts)
   con «Fill the paragraph», «Four groups» por función y tres conectores que salen encima del cuadro del writing. 47 audios nuevos.
   La pieza de párrafo con huecos (pasosDeParrafo) sirve para el multiple-choice cloze de la vuelta 5.
-SIGUIENTE: vuelta 4 (transformar palabras).
+Vuelta 4: HECHA. src/formacion (familias.ts con 250 familias, frases.ts, motor.ts, Pantalla.tsx): «Word formation» en «New» con tres juegos.
+  «Word families» usa la misma tabla: 660 palabras, siempre 4 opciones. Las formas falsas se comprueban con scripts/comprobar-familias.mjs.
+  Recorridos del móvil: PARTE=avisos, conectores o formacion en scripts/flujo-mejoras.mjs.
+SIGUIENTE: vuelta 5 (juegos como el examen). «Word formation» y «Fill the paragraph» ya cubren dos partes: empezar por la tabla.

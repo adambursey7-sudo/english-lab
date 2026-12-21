@@ -19,3 +19,6 @@
 .gra-escribir h3, .gra-escribir p, .gra-escribir ul { margin: 0; }
 .gra-escribir ul { padding: 0; list-style: none; display: grid; gap: 8px; }
 .gra-escribir li { display: grid; padding: 10px 12px; border-radius: 10px; background: var(--paper2); }
+
+.for-escribir { display: grid; gap: 12px; width: 100%; }
+.for-escribir .campo { width: 100%; text-align: center; }

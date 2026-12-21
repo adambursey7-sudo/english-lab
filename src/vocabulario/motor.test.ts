@@ -150,13 +150,19 @@ describe('monta el phrasal verb', () => {
 
 describe('familias', () => {
   it('opciones de forgive y sin despair / desperation a la vez', () => {
-    expect(opcionesFamilia(f('forgiveness')).sort()).toEqual(['forgive', 'forgiveness', 'forgiving', 'unforgiving']);
+    expect(opcionesFamilia(f('forgiveness'))).toHaveLength(4);
     expect(opcionesFamilia(f('desperation'))).not.toContain('despair');
     expect(opcionesFamilia(f('despair (n)'))).not.toContain('desperation');
     expect(opcionesFamilia(f('row'))).toEqual([]);
   });
   it('la buena siempre está', () => {
-    for (const p of V.palabras.filter((x) => sirve('familias', x))) expect(opcionesFamilia(p)).toContain(p.dice);
+    for (const p of V.palabras.filter((x) => sirve('familias', x))) {
+      const o = opcionesFamilia(p);
+      expect(o.filter((x) => x === p.dice), p.id).toHaveLength(1);
+      expect(new Set(o).size, p.id).toBe(4);
+    }
+    // Todas las que tienen familia en las listas se pueden jugar.
+    for (const p of V.familias.flat()) expect(sirve('familias', p), p.id).toBe(true);
   });
 });
 

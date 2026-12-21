@@ -2,6 +2,7 @@
 // progreso de cada alumno (guardado en su móvil). Sin React: todo se prueba en motor.test.ts.
 
 import type { Perfil } from '../motor/perfiles';
+import { FAMILIAS, type Clase, type Familia } from '../formacion/familias';
 import { conector, FUNCIONES, type Funcion } from './conectores';
 import { sinParentesis, vecinas, VOCABULARIO, type Ficha, type TipoPalabra } from './datos';
 
@@ -250,18 +251,60 @@ export function opcionesPhrasal(p: Ficha, azar: Azar = Math.random): { verbos: s
 }
 
 /** Formas de su familia para elegir (sin dos que valgan a la vez: despair / desperation). Menos de dos = no se puede jugar. */
-export function opcionesFamilia(p: Ficha, familias: Ficha[][] = VOCABULARIO.familias): string[] {
-  const suya = familias.find((g) => g.includes(p));
-  if (!suya) return [];
-  const prohibidas = suya.filter((q) => q !== p && q.dice !== p.dice && q.tipo === p.tipo && seConfunden(p, q)).map((q) => q.dice);
-  return [...new Set(suya.map((q) => q.dice))].filter((d) => !prohibidas.includes(d));
+export function opcionesFamilia(p: Ficha, azar: Azar = Math.random, familias: Ficha[][] = VOCABULARIO.familias): string[] {
+  const suya = familias.find((g) => g.includes(p)) ?? [];
+  const tabla = tablaDe(p, suya);
+  const clases = CLASES_TIPO[p.tipo] ?? [];
+  // Las de la lista que se confunden con ella (despair / desperation) y las de la tabla de su misma clase, fuera: valdrían.
+  const lista = suya.map((q) => q.dice);
+  const valdrian = new Set(suya.filter((q) => q.tipo === p.tipo && seConfunden(p, q)).map((q) => q.dice));
+  const mismas = new Set(tabla?.formas.filter((x) => x.clase === clases[0]).map((x) => x.dice));
+  const reales = [...new Set([...lista, ...(tabla?.formas.map((x) => x.dice).filter((d) => !mismas.has(d)) ?? [])])].filter((d) => d !== p.dice && !valdrian.has(d));
+  const falsas = barajar(FALSAS_PREPOSICION[p.id] ?? tabla?.falsas ?? [], azar);
+  const orden = barajar(reales, azar);
+  const malas = [...orden.slice(0, 2), ...falsas.slice(0, 1), ...orden.slice(2), ...falsas.slice(1)].slice(0, 3);
+  return malas.length === 0 ? [] : barajar([p.dice, ...malas], azar);
+}
+
+/** Las palabras de la tabla de familias que cabrían en la frase por su clase; la primera es la que se quita. */
+const CLASES_TIPO: Partial<Record<TipoPalabra, Clase[]>> = { n: ['n', 'per'], v: ['v'], adj: ['adj', 'neg'], adv: ['adv'] };
+/** Las que llevan preposición no están en la tabla: sus errores típicos, aquí. */
+const FALSAS_PREPOSICION: Record<string, string[]> = {
+  'interest in': ['interesting in', 'interestment in'], 'interested in': ['interesting in', 'interestment in'],
+  'benefit from': ['beneficial from', 'benefitment from'], 'beneficial for / to': ['benefit for', 'benefitful for'],
+  'react to': ['reactment to', 'reactive at'], 'reaction to': ['reactment to', 'reacting at'],
+  'relate to': ['relatement to', 'relationship to'], 'relationship with': ['relatement with', 'relationness with'],
+  'succeed in': ['success in', 'succeedful in'], 'successful at': ['success at', 'succeedful at'],
+  'apologise for': ['apologisement for', 'apology to'], 'apologise to': ['apologisement to', 'apology for'],
+  'congratulate on': ['congratulament on', 'congratulance on'],
+};
+const tablas = new Map<Ficha, Familia | undefined>();
+/** Su familia en la tabla: si la palabra está en una lista «~» vale por cualquiera de ellas; si no, por ella misma y su clase. */
+function tablaDe(p: Ficha, suya: Ficha[]): Familia | undefined {
+  if (!tablas.has(p)) {
+    const clases = CLASES_TIPO[p.tipo] ?? [];
+    const propia = FAMILIAS.find((f) => f.formas.some((x) => x.dice === p.dice && clases.includes(x.clase)));
+    tablas.set(p, propia ?? (suya.length > 0 ? FAMILIAS.find((f) => suya.some((q) => f.formas.some((x) => x.dice === q.dice))) : undefined));
+  }
+  return tablas.get(p);
+}
+const conFamilia = new Map<Ficha, boolean>();
+/** ¿Se puede jugar? Hacen falta cuatro opciones y que la frase lleve la palabra tal cual (no «decisions»). */
+function sirveFamilia(p: Ficha): boolean {
+  let v = conFamilia.get(p);
+  if (v === undefined) {
+    const enLista = VOCABULARIO.familias.some((g) => g.includes(p));
+    v = (enLista || (!p.formas && normaliza(tapada(p)) === normaliza(p.dice))) && opcionesFamilia(p).length === 4;
+    conFamilia.set(p, v);
+  }
+  return v;
 }
 
 /** ¿Puede salir esta palabra en ese juego? */
 export function sirve(juego: TipoJuego, p: Ficha): boolean {
   if (juego === 'preposicion') return p.tipo === 'prep';
   if (juego === 'phrasal') return p.tipo === 'pv';
-  if (juego === 'familias') return opcionesFamilia(p).length >= 2;
+  if (juego === 'familias') return sirveFamilia(p);
   if (juego === 'formas') return p.formas !== undefined;
   if (juego === 'adivina') return LETRAS_ADIVINA.test(p.dice);
   return true;

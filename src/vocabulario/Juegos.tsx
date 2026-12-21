@@ -154,7 +154,7 @@ function Elegir({ p, juego, hecho, onContestar }: Omit<PropsPregunta, 'onSeguir'
   const vecinasDe = useVecinas();
   const opciones = useMemo(() => {
     if (juego === 'preposicion') return opcionesPreposicion(p).opciones;
-    if (juego === 'familias') return barajar([p.dice, ...barajar(opcionesFamilia(p).filter((d) => d !== p.dice)).slice(0, 3)]);
+    if (juego === 'familias') return opcionesFamilia(p);
     // Un verbo irregular en su frase: se elige la forma que va (went), no el verbo.
     if (juego === 'completar' && p.formas) return opcionesFormas(p);
     if (juego === 'completar') return opcionesFrase(p, undefined, vecinasDe(p));
