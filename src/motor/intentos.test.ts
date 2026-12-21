@@ -152,6 +152,10 @@ describe('avisos de error que no llegaron', () => {
       globalThis.fetch = (async (_: string, o: { body: string }) => { cuerpo = JSON.parse(o.body); return { ok: true }; }) as unknown as typeof fetch;
       const id = idAvisoJuego('completar', 'get / have got (someone’s) café');
       expect(id).toMatch(/^[a-z0-9-]{1,80}$/);
+      const largo = 'Most of the visitors who came to the town last summer said that the food ';
+      const a = idAvisoJuego('examen-cloze', `${largo} ___ was good (5)`), b = idAvisoJuego('examen-cloze', `${largo} (4) was ___`);
+      expect(a).not.toBe(b);
+      expect(a).toMatch(/^[a-z0-9-]{1,80}$/);
       expect(await enviarAvisoJuego(id, { pregunta: 'A dog [approached] us', opciones: ['approached', 'ate'], buena: 'approached', respuesta: 'ate' }, 'otro', 'raro')).toBe(true);
       expect(cuerpo).toMatchObject({ ejercicio: id, respuesta: 'ate', comentario: 'raro · Pregunta: A dog (hueco) us · Opciones: approached, ate · Da por buena: approached' });
       expect(estadoAviso(id, 1)).toBe('llegado');

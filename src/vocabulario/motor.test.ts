@@ -448,6 +448,13 @@ describe('Word rain', () => {
     expect(gotaAcertada([g], 'nevertheless')).toBe(g);
     expect(gotaAcertada([g], 'therefore')).toBeUndefined();
   });
+  it('un sinónimo a medias de otra respuesta no se lleva la gota', () => {
+    const tambien = { p: f('also'), y: 2 };
+    const asi = { p: f('as well as'), y: 1 };
+    expect(gotaAcertada([tambien, asi], 'as well')).toBeUndefined();
+    expect(gotaAcertada([tambien, asi], 'as well as')).toBe(asi);
+    expect(gotaAcertada([tambien], 'as well')).toBe(tambien);
+  });
   it('no suelta a la vez dos que se confunden', () => {
     const a = V.palabras.find((p) => V.palabras.some((q) => q !== p && seConfunden(p, q)))!;
     const b = V.palabras.find((q) => q !== a && seConfunden(a, q))!;

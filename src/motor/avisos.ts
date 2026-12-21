@@ -120,10 +120,15 @@ async function guardarYMandar(nuevo: Aviso): Promise<boolean> {
   return leerAvisos().some((a) => mismo(a, nuevo) && a.fecha === nuevo.fecha && a.enviado);
 }
 
-/** Id con el que viaja el aviso de una pregunta de juego: letras, números y guiones, como el de un ejercicio (tope 80). */
+/** Id con el que viaja el aviso de una pregunta de juego: letras, números y guiones, como el de un ejercicio (tope 80).
+ *  Si no cabe, se corta y se le pone al final una huella de la clave entera: dos preguntas que empiezan igual no se pisan. */
 export function idAvisoJuego(juego: string, clave: string): string {
   const limpio = clave.toLowerCase().normalize('NFD').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
-  return `juego-${juego}-${limpio}`.slice(0, 80);
+  const id = `juego-${juego}-${limpio}`;
+  if (id.length <= 80) return id;
+  let h = 0x811c9dc5;
+  for (let k = 0; k < clave.length; k++) h = Math.imul(h ^ clave.charCodeAt(k), 0x01000193) >>> 0;
+  return `${id.slice(0, 72).replace(/-$/, '')}-${h.toString(36)}`;
 }
 
 /** Aviso desde un juego: la pregunta entera va en el comentario, porque las opciones cambian en cada partida. */

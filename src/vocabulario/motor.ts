@@ -653,7 +653,12 @@ export const caeSola = (p: Ficha, enElAire: Ficha[]) => enElAire.every((q) => !s
 export function gotaAcertada<T extends { p: Ficha; y: number }>(gotas: T[], escrito: string): T | undefined {
   const orden = [...gotas].sort((a, b) => b.y - a.y);
   // Se ve «sin embargo»: vale la palabra de la ficha y cualquier otra de las listas que se traduzca igual.
-  return orden.find((g) => aciertaEscrita(g.p, escrito)) ?? orden.find((g) => traducidasComo(primera(g.p)).some((q) => aciertaEscrita(q, escrito)));
+  const propia = orden.find((g) => aciertaEscrita(g.p, escrito));
+  if (propia) return propia;
+  // El sinónimo solo vale si no está a medias de otra respuesta: «as well» no se lleva la gota de «also» si se va a escribir «as well as».
+  const n = normaliza(escrito);
+  const aMedias = orden.some((g) => [g.p, ...traducidasComo(primera(g.p))].some((q) => [q.dice, sinParentesis(q.id), ...q.vale].some((b) => { const m = normaliza(b); return m.length > n.length && m.startsWith(n); })));
+  return aMedias ? undefined : orden.find((g) => traducidasComo(primera(g.p)).some((q) => aciertaEscrita(q, escrito)));
 }
 
 let porTraduccion: Map<string, Ficha[]> | null = null;

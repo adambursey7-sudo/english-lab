@@ -147,7 +147,7 @@ function Serie({ pasos, onContestada, onFin }: { pasos: Paso[]; onContestada: (p
           <b>{hecho ? 'Correct!' : <>It was <span lang="en">“{buena(item)}”</span></>}</b>
           <span>{pista(item)}</span>
           <small lang="en">{familiaEntera(item)}</small>
-          <AvisoJuego key={i} vista={{ juego: 'formacion', clave: `${item.base} ${item.correctas[0]}`, pregunta: `${fraseSuelta(item)} ${item.base}`, opciones: paso.opciones.length > 0 ? paso.opciones : undefined, buena: buena(item), respuesta: dada ?? '' }} />
+          <AvisoJuego key={i} vista={{ juego: 'formacion', clave: `${item.titulo ?? ''} ${item.base} ${item.frase}`, pregunta: `${item.titulo ? `${item.titulo}: ` : ''}${fraseSuelta(item)} ${item.base}`, opciones: paso.opciones.length > 0 ? paso.opciones : undefined, buena: buena(item), respuesta: dada ?? '' }} />
         </div>
       )}
       {hecho !== null && <button type="button" className="btn" autoFocus onClick={seguir}>{i + 1 >= cola.length ? 'Finish' : 'Next'}</button>}

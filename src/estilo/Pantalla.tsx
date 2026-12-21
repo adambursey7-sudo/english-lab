@@ -152,7 +152,7 @@ function Serie({ juego, pasos, onContestada, onFin }: { juego: Jugable; pasos: P
           <b>{hecho ? 'Correct!' : paso.tipo === 'verdad' && dada?.startsWith(String(paso.verdadera)) ? `${buena(paso)} is right, but that sentence doesn’t prove it. In the exam, no evidence means no marks.` : <>It was <span lang="en">“{buena(paso)}”</span></>}</b>
           {paso.tipo === 'escribir' && paso.correctas.length > 1 && <span lang="en">Also right: {paso.correctas.slice(1).map((c) => `“${c}”`).join(', ')}</span>}
           <span lang="en">{paso.regla}</span>
-          <AvisoJuego key={i} vista={{ juego: `examen-${juego}`, clave: fraseSuelta(paso), pregunta: paso.tipo === 'escribir' && paso.arriba ? `${paso.arriba} ${paso.clave}: ${paso.frase}` : fraseSuelta(paso), opciones: paso.tipo === 'elegir' ? paso.opciones : undefined, buena: buena(paso), respuesta: dada ?? '' }} />
+          <AvisoJuego key={i} vista={{ juego: `examen-${juego}`, clave: `${paso.titulo} ${paso.frase}`, pregunta: paso.tipo === 'escribir' && paso.arriba ? `${paso.arriba} ${paso.clave}: ${paso.frase}` : `${paso.titulo}: ${fraseSuelta(paso)}`, opciones: paso.tipo === 'elegir' ? paso.opciones : undefined, buena: buena(paso), respuesta: dada ?? '' }} />
         </div>
       )}
       {hecho !== null && <button type="button" className="btn" autoFocus onClick={seguir}>{i + 1 >= cola.length ? 'Finish' : 'Next'}</button>}
