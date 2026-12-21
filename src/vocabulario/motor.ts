@@ -2,6 +2,7 @@
 // progreso de cada alumno (guardado en su móvil). Sin React: todo se prueba en motor.test.ts.
 
 import type { Perfil } from '../motor/perfiles';
+import { conector, FUNCIONES, type Funcion } from './conectores';
 import { sinParentesis, vecinas, VOCABULARIO, type Ficha, type TipoPalabra } from './datos';
 
 export type TipoJuego = 'tarjetas' | 'emparejar' | 'dictado' | 'escuchar' | 'completar' | 'parejas' | 'contrarreloj' | 'escalada' | 'verdad' | 'adivina' | 'grupos' | 'lluvia' | 'preposicion' | 'phrasal' | 'familias' | 'formas';
@@ -174,9 +175,11 @@ export function barajar<T>(lista: readonly T[], azar: Azar = Math.random): T[] {
 
 /** Tres palabras falsas que no se confunden con la buena ni entre sí; mejor del mismo tipo (y, al oír, parecidas). */
 export function distractores(p: Ficha, todas: Ficha[] = vecinas(p), azar: Azar = Math.random, parecidas = false): Ficha[] {
+  // Entre conectores, primero los que llevan lo mismo detrás: así decide el significado y no «lo que suena».
+  const detras = conector(p.id)?.detras;
   const puntos = (q: Ficha) => {
     let s = azar() * 2;
-    if (q.tipo === p.tipo) s += 2;
+    if (detras ? conector(q.id)?.detras === detras : q.tipo === p.tipo) s += 2;
     if (parecidas) {
       if (q.dice[0] === p.dice[0]) s += 2;
       if (q.dice.slice(-3) === p.dice.slice(-3)) s += 1;
@@ -483,8 +486,8 @@ export function colorear(objetivo: string, intento: string): Color[] {
 // ---- Four groups ----
 
 export interface Grupo { titulo: string; palabras: Ficha[] }
-/** «finales»: se ve la palabra sin su preposición (depend, afraid) y se agrupa por la que le va (on, of). «tipos»: nombres, verbos… */
-export interface Tablero { tipo: 'finales' | 'tipos'; grupos: Grupo[] }
+/** «finales»: se ve la palabra sin su preposición (depend, afraid) y se agrupa por la que le va (on, of). «tipos»: nombres, verbos… «usos»: conectores por lo que hacen. */
+export interface Tablero { tipo: 'finales' | 'tipos' | 'usos'; grupos: Grupo[] }
 export const POR_GRUPO = 4;
 export const FALLOS_GRUPOS = 4;
 
@@ -560,8 +563,25 @@ function tableroTipos(palabras: Ficha[], todas: Ficha[], azar: Azar): Grupo[] | 
   return grupos.length === 4 ? grupos : null;
 }
 
+/** Los que hacen dos cosas (since: causa y tiempo; finally: orden, tiempo y cierre): cabrían en dos grupos. */
+const DOS_USOS = new Set(['since', 'while', 'in case', 'otherwise', 'even if', 'whether', 'then', 'finally', 'lastly', 'above all', 'on the one hand', 'according to', 'as for', 'regarding', 'with regard to', 'indeed', 'namely', 'unfortunately', 'fortunately', 'apart from', 'instead', 'instead of', 'rather than', 'unlike', 'similarly', 'likewise', 'not only', 'until', 'though', 'in the end', 'eventually']);
+
+/** Conectores: cuatro funciones distintas. Orden y tiempo nunca juntos (first of all / at first). */
+function tableroUsos(palabras: Ficha[], azar: Azar): Grupo[] | null {
+  const deUso = (f: Funcion) => palabras.filter((p) => !DOS_USOS.has(p.id) && conector(p.id)?.hace === f);
+  const usos: Funcion[] = [];
+  for (const f of barajar(Object.keys(FUNCIONES) as Funcion[], azar)) {
+    if (usos.length < 4 && deUso(f).length >= POR_GRUPO && !(f === 'time' && usos.includes('order')) && !(f === 'order' && usos.includes('time'))) usos.push(f);
+  }
+  return usos.length === 4 ? usos.map((f) => ({ titulo: FUNCIONES[f], palabras: barajar(deUso(f), azar).slice(0, POR_GRUPO) })) : null;
+}
+
 /** Un tablero de cuatro grupos de cuatro con palabras de la lista elegida, de una clase o de la otra. Si no da, null. */
 export function montarGrupos(palabras: Ficha[], azar: Azar = Math.random, todas: Ficha[] = VOCABULARIO.palabras): Tablero | null {
+  if (palabras.length > 0 && palabras.every((p) => conector(p.id))) {
+    const grupos = tableroUsos(palabras, azar);
+    return grupos && { tipo: 'usos', grupos };
+  }
   for (const tipo of barajar(['finales', 'tipos'] as const, azar)) {
     const grupos = tipo === 'finales' ? tableroFinales(palabras, todas, azar) : tableroTipos(palabras, todas, azar);
     if (grupos) return { tipo, grupos };

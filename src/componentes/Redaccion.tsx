@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { sonar } from '../motor/sonidos';
+import { leerParaEscribir, usado } from '../vocabulario/conectores';
 import type { Ejercicio, ItemRedaccion } from '../banco/tipos';
 import { palabrasRedaccion } from '../motor/corregir';
 import { avisoPalabras, bandaPalabras, compartir, textoParaCompartir } from '../motor/entregas';
@@ -63,6 +64,7 @@ export function EntradaRedaccion({ item, valor, onCambia, elegible = false, abie
   const banda = bandaPalabras(palabras, item.minPalabras, item.maxPalabras);
   const corta = CORTAS.has(item.tipoTexto);
   const replica = item.tipoTexto === 'dialogue';
+  const [conectores] = useState(() => (corta ? [] : leerParaEscribir(perfilActivo()?.id ?? '')));
   return (
     <div className={`redaccion${replica ? ' replica-item' : ''}`}>
       <div className="cabeza">
@@ -80,6 +82,12 @@ export function EntradaRedaccion({ item, valor, onCambia, elegible = false, abie
         </button>
       ) : (
         <>
+          {conectores.length > 0 && (
+            <p className="para-escribir" lang="en">
+              <span>Try to use:</span>
+              {conectores.map((c) => { const ya = usado(c.id, valor); return <span key={c.id} className={ya ? 'ya' : undefined}>{ya ? '✓ ' : ''}{c.id}</span>; })}
+            </p>
+          )}
           <textarea
             id={`respuesta-${item.n}`}
             className={`campo ${corta ? 'replica' : 'texto-largo'}`}

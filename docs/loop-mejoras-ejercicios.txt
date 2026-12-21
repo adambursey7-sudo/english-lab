@@ -116,6 +116,9 @@ DECISIONES TOMADAS SIN ADAM
 - 21/12: «el de word transformation» = «Word families» + el «Word formation» que faltaba. La transformación de frases con palabra clave
   (key word transformation) entra también, en la vuelta 5, por si se refería a esa.
 
+- 21/12: los conectores van también en la ronda de «All», como los de su nivel, y en la fila «Everyday words».
+- 21/12: los tres conectores propuestos salen en cualquier writing, también dentro de un examen de práctica.
+
 ================================================================================
 ESTADO
 ================================================================================
@@ -125,4 +128,7 @@ Vuelta 1: HECHA. Detalle en docs/loop-mejoras/errores.txt. Queda Word families, 
 Vuelta 2: HECHA. Bandera «Report a mistake» en los juegos, la gramática, los verbos y la lista de falladas; los avisos salen arriba en la
   parte de profesor con «Ya revisado». Los verbos irregulares dan siempre 4 opciones. Recorrido del móvil: scripts/flujo-mejoras.mjs (con
   PLAYWRIGHT_CORE). Página de bocetos: carpeta docs/loop-mejoras/bocetos (index.html y capturas).
-SIGUIENTE: vuelta 3 (conectores).
+Vuelta 3: HECHA. Lista conectores.txt (119), uso de cada uno en src/vocabulario/conectores.ts, tema «Linking words» (src/gramatica/conectores.ts)
+  con «Fill the paragraph», «Four groups» por función y tres conectores que salen encima del cuadro del writing. 47 audios nuevos.
+  La pieza de párrafo con huecos (pasosDeParrafo) sirve para el multiple-choice cloze de la vuelta 5.
+SIGUIENTE: vuelta 4 (transformar palabras).

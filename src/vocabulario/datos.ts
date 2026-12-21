@@ -125,6 +125,9 @@ export const nombreAudio = (p: Pick<Ficha, 'dice'>) => p.dice.toLowerCase().repl
  * los verbos irregulares saca otros verbos), las de «All» o, si solo está en una lista aparte, las de esa lista. */
 export function vecinas(p: Ficha, v: Vocabulario = VOCABULARIO, enJuego?: Lista): Ficha[] {
   if (enJuego?.aparte && enJuego.palabras.includes(p)) return enJuego.palabras;
+  // Un conector se elige entre conectores (however / therefore / for example), no entre palabras sueltas.
+  const enlaces = p.listas.includes('conectores') && v.listas.find((l) => l.id === 'conectores');
+  if (enlaces) return enlaces.palabras;
   if (v.general.includes(p)) return v.general;
   return [...new Set(v.listas.filter((l) => p.listas.includes(l.id)).flatMap((l) => l.palabras))];
 }

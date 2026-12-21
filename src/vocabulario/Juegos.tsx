@@ -7,6 +7,7 @@ import { opcionesFrase, respuesta } from './formas';
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import { flushSync } from 'react-dom';
 import { callar, decir } from './audio';
+import { usoConector } from './conectores';
 import { vecinas, type Ficha, type Lista } from './datos';
 import {
   aciertaEscrita, aciertaFormas, barajar, caeSola, CAMPAMENTOS, cartaVerdad, cercania, CIMA, colorear, enTablero, FALLOS_GRUPOS, gotaAcertada, INTENTOS_ADIVINA, montarGrupos, POR_GRUPO, ritmoLluvia, VIDAS_LLUVIA, distractores, type Color, empezarEscalada, fraseConHueco, fraseEntera, fraseSinPreposicion, opcionesFamilia, opcionesPhrasal,
@@ -82,6 +83,7 @@ export function Serie({ pasos, onPalabra, onFin }: Avisos & { pasos: Paso[] }) {
           <b>{hecho ? 'Correct!' : <>It was <span lang="en">“{buena}”</span></>}</b>
           <span><span lang="en">{p.formas ? [p.dice, ...p.formas.map(verForma)].join(' → ') : p.dice}</span>: {p.es}</span>
           <span className="voc-ejemplo" lang="en">{fraseEntera(p)}</span>
+          {usoConector(p.id) && <small lang="en">{usoConector(p.id)}</small>}
           <BotonesOir p={p} />
           <AvisoJuego key={i} vista={{ juego, clave: p.id, pregunta: `${ENUNCIADO[juego]} ${juego === 'completar' || juego === 'familias' || juego === 'preposicion' ? p.frase : ''} (${p.es})`, buena, ...dada }} />
         </div>
@@ -642,7 +644,7 @@ export function Grupos({ palabras, onPalabra, onFin }: Avisos & { palabras: Fich
     setAviso('');
     if (elegidas.includes(p)) return setElegidas(elegidas.filter((q) => q !== p));
     if (elegidas.length >= POR_GRUPO) return;
-    if (tablero.tipo === 'tipos') decir(p);
+    if (tablero.tipo !== 'finales') decir(p);
     setElegidas([...elegidas, p]);
   };
   const enviar = () => {
@@ -677,7 +679,7 @@ export function Grupos({ palabras, onPalabra, onFin }: Avisos & { palabras: Fich
   return (
     <div className="voc-juego">
       <div className="voc-marcador">
-        <span>{tablero.tipo === 'finales' ? 'Which ending goes with each word?' : 'Sort the words into four groups.'}</span>
+        <span>{tablero.tipo === 'finales' ? 'Which ending goes with each word?' : tablero.tipo === 'usos' ? 'Sort them by what they do: contrast, give a reason…' : 'Sort the words into four groups.'}</span>
         <b aria-label={`${FALLOS_GRUPOS - fallos} mistakes left`}>{'●'.repeat(FALLOS_GRUPOS - fallos)}{'○'.repeat(fallos)}</b>
       </div>
       {arriba.map((k) => (
@@ -690,7 +692,7 @@ export function Grupos({ palabras, onPalabra, onFin }: Avisos & { palabras: Fich
         <>
           <div className={`voc-tablero${mal ? ' mal' : ''}`} role="group" aria-label="Words">
             {orden.filter((p) => !resuelto(p)).map((p) => (
-              <button key={p.id} type="button" lang="en" aria-pressed={elegidas.includes(p)} className="voc-casilla" onClick={() => tocar(p)}>{enTablero(tablero, p)}</button>
+              <button key={p.id} type="button" lang="en" aria-pressed={elegidas.includes(p)} className={`voc-casilla${enTablero(tablero, p).split(' ').some((x) => x.length > 9) ? ' larga' : ''}`} onClick={() => tocar(p)}>{enTablero(tablero, p)}</button>
             ))}
           </div>
           <p className="silencio pequeno voc-aviso" aria-live="polite">{aviso || (fallos > 0 ? `${FALLOS_GRUPOS - fallos} ${FALLOS_GRUPOS - fallos === 1 ? 'mistake' : 'mistakes'} left` : 'Pick four words and press Submit.')}</p>

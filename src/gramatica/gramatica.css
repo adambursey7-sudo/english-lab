@@ -13,3 +13,9 @@
 .gra-tarjeta { display: grid; gap: 12px; padding: 18px 16px; border-radius: 14px; background: var(--paper2); color: var(--ink); border: 1.5px solid var(--line); }
 .gra-tarjeta h2, .gra-tarjeta p { margin: 0; }
 .gra-tarjeta p { color: var(--ink2); }
+
+.gra-parrafo { margin: 0; font-size: 17px; line-height: 1.75; text-align: left; }
+.gra-escribir { display: grid; gap: 8px; }
+.gra-escribir h3, .gra-escribir p, .gra-escribir ul { margin: 0; }
+.gra-escribir ul { padding: 0; list-style: none; display: grid; gap: 8px; }
+.gra-escribir li { display: grid; padding: 10px 12px; border-radius: 10px; background: var(--paper2); }

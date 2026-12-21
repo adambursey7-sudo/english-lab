@@ -3,9 +3,14 @@
 // En «elegir», la primera opción es la buena (la app las baraja) y «___» marca el hueco.
 // En «reescribir», `correctas` lleva todas las respuestas que valen; la primera es la que se enseña.
 
+import { CONECTORES } from './conectores';
+
 export interface Elegir { tipo: 'elegir'; frase: string; opciones: readonly [string, string, string, string]; regla: string }
 export interface Reescribir { tipo: 'reescribir'; frase: string; clave: string; inicio: string; fin: string; correctas: readonly string[]; regla: string }
 export type PreguntaGramatica = Elegir | Reescribir;
+
+/** Un texto con varios «___»; cada hueco, con su buena la primera. */
+export interface Parrafo { titulo: string; texto: string; huecos: readonly Pick<Elegir, 'opciones' | 'regla'>[] }
 
 export interface Tema {
   id: string;
@@ -16,6 +21,8 @@ export interface Tema {
   reglas: readonly string[];
   ejemplos: readonly string[];
   preguntas: readonly PreguntaGramatica[];
+  /** Los del juego «Fill the paragraph», si el tema lo tiene. */
+  parrafos?: readonly Parrafo[];
 }
 
 const CONDICIONALES: Tema = {
@@ -297,4 +304,4 @@ const MODALES: Tema = {
 };
 
 /** En la versión de venta no hay gramática (como el vocabulario). */
-export const TEMAS: readonly Tema[] = import.meta.env.MODE === 'producto' ? [] : [CONDICIONALES, CAUSATIVAS, PASIVA, ESTILO_INDIRECTO, WISH, RELATIVOS, MODALES];
+export const TEMAS: readonly Tema[] = import.meta.env.MODE === 'producto' ? [] : [CONDICIONALES, CAUSATIVAS, PASIVA, ESTILO_INDIRECTO, WISH, RELATIVOS, MODALES, CONECTORES];

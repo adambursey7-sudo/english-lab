@@ -55,6 +55,12 @@ Colocaciones (make, do, take, have, get…), expresiones de conversación y cone
 sueltas de uso informal. Escritas para English Lab. Si la definición empieza por «informal:» o «formal:», es la pista de
 cuándo se dice; sin etiqueta, vale en cualquier situación.
 
+## Lista «Linking words» (`conectores.txt`)
+
+Conectores por lo que hacen (añadir, contrastar, causa…). Escritos para English Lab; los que ya estaban en otra lista van
+solo con el inglés. Cada uno tiene que estar también en `../conectores.ts`, con su función, su nivel, si es formal y qué
+lleva detrás. Las opciones falsas de un conector salen de esta misma lista y «Four groups» los agrupa por función.
+
 ## Lista «Everyday words 3,001-3,500» (`frecuencia-3500.txt`)
 
 El orden de las palabras sale de FrequencyWords (Hermit Dave, 2018), una lista de frecuencias hecha con los subtítulos de

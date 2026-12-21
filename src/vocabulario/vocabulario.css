@@ -240,3 +240,6 @@
 .voc-vida-perdida { opacity: .25; }
 .voc-escribir-lluvia .campo { width: 100%; font-size: 1.05rem; }
 .voc-escribir-lluvia .campo.mal { animation: voc-temblor .4s; }
+
+/* Palabras de más de nueve letras (nevertheless, consequence): caben enteras en un móvil de 360 px. */
+.voc-casilla.larga { font-size: clamp(10.5px, 3.1vw, 14px); letter-spacing: -.02em; }

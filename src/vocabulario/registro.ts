@@ -73,10 +73,10 @@ export function teide(dias: Dias, hoy = dia()): Teide {
 
 /** Listas de la NGSL (y la académica) que van con cada examen. */
 export const NIVELES_EXAMEN: Record<Examen, string[]> = {
-  b1: ['ngsl-a2', 'ngsl-b1'], b1can: ['ngsl-a2', 'ngsl-b1'],
-  b2: ['ngsl-b1', 'ngsl-b2'], b2can: ['ngsl-b1', 'ngsl-b2'],
-  pau: ['ngsl-b2', 'ngsl-b1'],
-  c1: ['ngsl-b2', 'nawl'],
+  b1: ['ngsl-a2', 'ngsl-b1', 'conectores'], b1can: ['ngsl-a2', 'ngsl-b1', 'conectores'],
+  b2: ['ngsl-b1', 'ngsl-b2', 'conectores'], b2can: ['ngsl-b1', 'ngsl-b2', 'conectores'],
+  pau: ['ngsl-b2', 'ngsl-b1', 'conectores'],
+  c1: ['ngsl-b2', 'nawl', 'conectores'],
 };
 
 /** Para la ronda de «All»: 0 si sale en una lista de clase, 1 si es del nivel de alguno de sus exámenes, 2 si no. */

@@ -1,13 +1,15 @@
 import { describe, expect, it } from 'vitest';
-import { aciertaReescritura, ELEGIR_POR_PRACTICA, ESCRIBIR_POR_PRACTICA, fraseCompleta, juegoDeRonda, montarPartida, POR_REESCRIBIR } from './motor';
+import { CONECTORES, tresParaEscribir, usado, usoConector } from '../vocabulario/conectores';
+import { VOCABULARIO } from '../vocabulario/datos';
+import { aciertaReescritura, ELEGIR_POR_PRACTICA, ESCRIBIR_POR_PRACTICA, fraseCompleta, juegoDeRonda, juegosDe, montarPartida, pasosDeParrafo, POR_REESCRIBIR } from './motor';
 import { TEMAS, type Reescribir } from './temas';
 
 const tema = (id: string) => TEMAS.find((t) => t.id === id)!;
 const palabras = (t: string) => t.toLowerCase().replace(/[’']/g, "'").split(/[\s,]+/).filter(Boolean);
 
 describe('Temas de gramática', () => {
-  it('los siete elegidos, con ids distintos', () => {
-    expect(TEMAS.map((t) => t.id)).toEqual(['condicionales', 'causativas', 'pasiva', 'estilo-indirecto', 'wish', 'relativos', 'modales']);
+  it('los ocho, con ids distintos', () => {
+    expect(TEMAS.map((t) => t.id)).toEqual(['condicionales', 'causativas', 'pasiva', 'estilo-indirecto', 'wish', 'relativos', 'modales', 'conectores']);
   });
 
   for (const t of TEMAS) {
@@ -70,6 +72,47 @@ describe('Partidas', () => {
 
   it('id de ronda corto y aceptado por el servidor', () => {
     for (const t of TEMAS) expect(juegoDeRonda(t)).toMatch(/^[\w-]{1,20}$/);
+  });
+});
+
+describe('Conectores', () => {
+  it('cada párrafo: un hueco por solución, cuatro opciones distintas y los demás huecos a la vista', () => {
+    const t = tema('conectores');
+    expect(juegosDe(t).map((j) => j.id)).toContain('parrafo');
+    expect(juegosDe(tema('wish')).map((j) => j.id)).not.toContain('parrafo');
+    for (const p of t.parrafos!) {
+      expect(p.texto.split('___').length - 1, p.titulo).toBe(p.huecos.length);
+      const pasos = pasosDeParrafo(p);
+      pasos.forEach((x, k) => {
+        if (x.tipo !== 'elegir') throw new Error();
+        expect(new Set(x.opciones.map((o) => o.toLowerCase())).size, x.frase).toBe(4);
+        expect(x.frase.split('___'), x.frase).toHaveLength(2);
+        // Mayúscula en las opciones solo si el hueco abre frase.
+        const abre = /(^|[.!?] )$/.test(x.frase.split('___')[0]);
+        for (const o of x.opciones) expect(/^[A-Z]/.test(o), `${p.titulo}: ${o}`).toBe(abre);
+        expect(fraseCompleta(x), x.frase).toContain(x.opciones[0]);
+        if (k < pasos.length - 1) expect(x.frase).toContain(`(${pasos.length})`);
+      });
+    }
+    expect(montarPartida(t, 'parrafo')).toHaveLength(5);
+  });
+
+  it('todos los de la lista tienen su uso, y al revés', () => {
+    const lista = VOCABULARIO.listas.find((l) => l.id === 'conectores')!;
+    expect(CONECTORES.map((c) => c.id).sort()).toEqual(lista.palabras.map((p) => p.id).sort());
+    expect(usoConector('despite')).toBe('Contrast: despite + noun or -ing');
+    expect(usoConector('house')).toBeUndefined();
+  });
+
+  it('tres para escribir, de funciones distintas y sin pasar del nivel; los reconoce en el texto', () => {
+    for (let i = 0; i < 50; i++) {
+      const tres = tresParaEscribir('B1');
+      expect(new Set(tres.map((c) => c.hace)).size).toBe(3);
+      expect(tres.every((c) => c.nivel === 'B1')).toBe(true);
+    }
+    expect(usado("that's why", 'It rained. That’s why we left.')).toBe(true);
+    expect(usado('however', 'It was late. However, we stayed.')).toBe(true);
+    expect(usado('instead', 'We went insteadily')).toBe(false);
   });
 });
 

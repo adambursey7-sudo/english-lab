@@ -9,8 +9,12 @@ import { sonar } from '../motor/sonidos';
 import { cerrarAbierta, guardarAbierta, subirRondas } from '../vocabulario/envio';
 import '../vocabulario/vocabulario.css';
 import './gramatica.css';
-import { aciertaReescritura, buena, fraseCompleta, JUEGOS_GRAMATICA, juegoDeRonda, montarPartida, type JuegoGramatica, type Paso } from './motor';
+import { DETRAS, FUNCIONES, guardarParaEscribir, tresParaEscribir, type Conector } from '../vocabulario/conectores';
+import { aciertaReescritura, buena, fraseCompleta, fraseSuelta, JUEGOS_GRAMATICA, juegoDeRonda, juegosDe, montarPartida, type JuegoGramatica, type Paso } from './motor';
 import { TEMAS, type Elegir, type Reescribir, type Tema } from './temas';
+
+/** Hasta qué nivel de conector se le propone para escribir. */
+const NIVEL_EXAMEN: Record<Perfil['examen'], Conector['nivel']> = { b1: 'B1', b1can: 'B1', b2: 'B2', b2can: 'B2', pau: 'B2', c1: 'C1' };
 
 interface Partida { tema: Tema; juego: JuegoGramatica; id: string; pasos: Paso[] }
 interface Resultado { paso: Paso; bien: boolean }
@@ -19,6 +23,7 @@ export function Gramatica({ perfil, onSalir }: { perfil: Perfil; onSalir: () => 
   const [tema, setTema] = useState<Tema | null>(null);
   const [partida, setPartida] = useState<Partida | null>(null);
   const [fin, setFin] = useState<Resultado[] | null>(null);
+  const [paraEscribir, setParaEscribir] = useState<Conector[]>([]);
   const resultados = useRef<Resultado[]>([]);
 
   const arriba = () => window.scrollTo(0, 0);
@@ -34,6 +39,11 @@ export function Gramatica({ perfil, onSalir }: { perfil: Perfil; onSalir: () => 
   const terminar = () => {
     const r = resultados.current;
     cerrar();
+    if (partida?.tema.id === 'conectores') {
+      const tres = tresParaEscribir(NIVEL_EXAMEN[perfil.examen]);
+      guardarParaEscribir(perfil.id, tres.map((c) => c.id));
+      setParaEscribir(tres);
+    }
     setFin(r);
     sonar(r.length > 0 && r.every((x) => x.bien) ? 'perfecto' : 'terminar');
     arriba();
@@ -75,6 +85,13 @@ export function Gramatica({ perfil, onSalir }: { perfil: Perfil; onSalir: () => 
               <ul>{falladas.map(({ paso }, k) => <li key={k} lang="en">{paso.tipo === 'elegir' ? fraseCompleta(paso) : `${paso.inicio} ${paso.correctas[0]} ${paso.fin}`.replace(/\s+([.,])/g, '$1')}</li>)}</ul>
             </div>
           )}
+          {partida.tema.id === 'conectores' && paraEscribir.length > 0 && (
+            <div className="hoja gra-escribir">
+              <h3>Use it in your writing</h3>
+              <p>Try these three in your next one. You’ll see them above the text box.</p>
+              <ul>{paraEscribir.map((c) => <li key={c.id} lang="en"><b>{c.id}</b><span>{FUNCIONES[c.hace]}{c.formal ? ' (formal)' : ''} · {DETRAS[c.detras]}</span></li>)}</ul>
+            </div>
+          )}
           <button type="button" className="btn" onClick={() => jugar(partida.tema, partida.juego)}>Play again</button>
           <button type="button" className="btn sec" onClick={() => { setFin(null); setPartida(null); setTema(partida.tema); arriba(); }}>Back to {partida.tema.titulo}</button>
           <button type="button" className="btn enlace" onClick={onSalir}>Back to home</button>
@@ -108,7 +125,7 @@ export function Gramatica({ perfil, onSalir }: { perfil: Perfil; onSalir: () => 
           <section className="bloque">
             <h2>Games</h2>
             <div className="lista">
-              {JUEGOS_GRAMATICA.map((j) => (
+              {juegosDe(tema).map((j) => (
                 <button key={j.id} type="button" className="tarjeta" onClick={() => jugar(tema, j.id)}>
                   <b>{j.titulo}</b>
                   <small>{j.descripcion}</small>
@@ -178,7 +195,7 @@ function SerieGramatica({ tema, pasos, onContestada, onFin }: { tema: string; pa
           <b>{hecho ? 'Correct!' : paso.tipo === 'elegir' ? <>It was <span lang="en">“{buena(paso)}”</span></> : <>It was <span lang="en">“{paso.correctas[0]}”</span></>}</b>
           {paso.tipo === 'reescribir' && paso.correctas.length > 1 && <span lang="en">Also right: {paso.correctas.slice(1).map((c) => `“${c}”`).join(', ')}</span>}
           <span lang="en">{paso.regla}</span>
-          <AvisoJuego key={i} vista={{ juego: `gramatica-${tema}`, clave: paso.frase, pregunta: paso.tipo === 'elegir' ? paso.frase : `${paso.frase} ${paso.clave}: ${paso.inicio} ___ ${paso.fin}`, opciones: paso.tipo === 'elegir' ? paso.barajadas : undefined, buena: paso.tipo === 'elegir' ? buena(paso) : paso.correctas[0], respuesta: dada }} />
+          <AvisoJuego key={i} vista={{ juego: `gramatica-${tema}`, clave: paso.tipo === 'elegir' ? fraseSuelta(paso) : paso.frase, pregunta: paso.tipo === 'elegir' ? fraseSuelta(paso) : `${paso.frase} ${paso.clave}: ${paso.inicio} ___ ${paso.fin}`, opciones: paso.tipo === 'elegir' ? paso.barajadas : undefined, buena: paso.tipo === 'elegir' ? buena(paso) : paso.correctas[0], respuesta: dada }} />
         </div>
       )}
       {hecho !== null && <button type="button" className="btn" autoFocus onClick={seguir}>{i + 1 >= cola.length ? 'Finish' : 'Next'}</button>}
@@ -186,19 +203,19 @@ function SerieGramatica({ tema, pasos, onContestada, onFin }: { tema: string; pa
   );
 }
 
-function Hueco({ frase, relleno }: { frase: string; relleno?: string }) {
+function Hueco({ frase, relleno, largo = false }: { frase: string; relleno?: string; largo?: boolean }) {
   const [antes, despues = ''] = frase.split('___');
-  return <p className="voc-frase" lang="en">{antes}<span className={`gra-hueco${relleno ? ' lleno' : ''}`}>{relleno ?? '?'}</span>{despues}</p>;
+  return <p className={largo ? 'gra-parrafo' : 'voc-frase'} lang="en">{antes}<span className={`gra-hueco${relleno ? ' lleno' : ''}`}>{relleno ?? '?'}</span>{despues}</p>;
 }
 
-function PreguntaElegir({ p, hecho, onContestar }: { p: Elegir & { barajadas: string[] }; hecho: boolean | null; onContestar: (bien: boolean, respuesta: string) => void }) {
+function PreguntaElegir({ p, hecho, onContestar }: { p: Elegir & { barajadas: string[]; titulo?: string }; hecho: boolean | null; onContestar: (bien: boolean, respuesta: string) => void }) {
   const [elegida, setElegida] = useState<string | null>(null);
   const opciones = p.barajadas;
   const vale = (o: string) => o === buena(p);
   return (
     <div className="hoja voc-pregunta">
-      <p className="silencio">Choose the right form.</p>
-      <Hueco frase={p.frase} relleno={hecho !== null ? buena(p) : undefined} />
+      <p className="silencio">{p.titulo ?? 'Choose the right form.'}</p>
+      <Hueco frase={p.frase} largo={!!p.titulo} relleno={hecho !== null ? buena(p) : undefined} />
       <div className="voc-opciones gra-opciones">
         {opciones.map((o) => (
           <button key={o} type="button" lang="en" className={`voc-opcion${hecho !== null && vale(o) ? ' ok' : ''}${elegida === o && !vale(o) ? ' ko' : ''}`} disabled={hecho !== null} onClick={() => { setElegida(o); onContestar(vale(o), o); }}>{o}</button>

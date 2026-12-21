@@ -6,6 +6,7 @@ import {
   aciertaEscrita, aciertaFormas, conIng, opcionesFormas, tapada, variantes, apuntar, barajar, caeSola, cartaVerdad, gotaAcertada, ritmoLluvia, cercania, colorear, enTablero, LETRAS_ADIVINA, montarGrupos, CAMPAMENTOS, CIMA, distractores, empezarEscalada, fraseConHueco, fraseEntera, fraseSinPreposicion, HUECO, JUEGOS, leerTarjetas, normaliza, opcionesFamilia, opcionesPhrasal, opcionesPreposicion,
   palabrasDeRonda, pasoEscalada, piezasPhrasal, preposicionesDe, primera, progreso, responder, rondaDelDia, seConfunden, sirve, veVocabulario, type Tarjetas,
 } from './motor';
+import { usoConector } from './conectores';
 import { opcionesFrase, respuesta } from './formas';
 
 const f = (id: string): Ficha => {
@@ -336,6 +337,10 @@ describe('Four groups', () => {
           }
         } else {
           const tipo: Record<string, string> = { Nouns: 'n', Verbs: 'v', Adjectives: 'adj', Expressions: 'exp', 'Phrasal verbs': 'pv', Adverbs: 'adv' };
+          if (t!.tipo === 'usos') {
+            for (const g of t!.grupos) for (const p of g.palabras) expect(usoConector(p.id)).toContain(g.titulo);
+            continue;
+          }
           for (const g of t!.grupos) for (const p of g.palabras) {
             expect(p.tipo).toBe(tipo[g.titulo]);
             expect(p.dice.includes(' ')).toBe(g.titulo === 'Expressions' || g.titulo === 'Phrasal verbs');
@@ -344,7 +349,7 @@ describe('Four groups', () => {
         }
       }
     }
-    expect([...clases].sort()).toEqual(['finales', 'tipos']);
+    expect([...clases].sort()).toEqual(['finales', 'tipos', 'usos']);
   });
   it('con pocas palabras no se puede montar', () => expect(montarGrupos(V.palabras.slice(0, 6), semilla(1))).toBeNull());
   it('dice cuándo se ha quedado a una', () => {

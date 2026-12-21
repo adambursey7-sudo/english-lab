@@ -70,66 +70,116 @@ const fallar = (p) => p.evaluate(async () => {
   return { buena, cambia: m.normaliza(m.tapada(q)) !== m.normaliza(q.dice) };
 });
 
-// ---- 1. Bandera en un juego de preguntas ----
-const p = await movil('adam');
-await pestana(p, 'Games');
-await p.waitForTimeout(600);
-if ((await p.locator('.voc-fila').count()) === 0) await p.getByRole('button', { name: 'See the games' }).click();
-await foto(p, '1-sala', true);
-await lista(p, 'A1');
-await juego(p, 'Complete the sentence');
-for (let i = 0; i < 40; i++) {
-  if ((await p.locator('.nota-grande').count()) > 0) { await p.getByRole('button', { name: 'Play again' }).click(); await p.waitForSelector('.voc-opcion'); }
-  const r = await fallar(p);
-  if (r.cambia) { console.log('frase con otra forma:', r.buena); break; }
-  await p.locator('.voc-juego > .btn').click();
+async function avisos() {
+  // ---- 1. Bandera en un juego de preguntas ----
+  const p = await movil('adam');
+  await pestana(p, 'Games');
+  await p.waitForTimeout(600);
+  if ((await p.locator('.voc-fila').count()) === 0) await p.getByRole('button', { name: 'See the games' }).click();
+  await foto(p, '1-sala', true);
+  await lista(p, 'A1');
+  await juego(p, 'Complete the sentence');
+  for (let i = 0; i < 40; i++) {
+    if ((await p.locator('.nota-grande').count()) > 0) { await p.getByRole('button', { name: 'Play again' }).click(); await p.waitForSelector('.voc-opcion'); }
+    const r = await fallar(p);
+    if (r.cambia) { console.log('frase con otra forma:', r.buena); break; }
+    await p.locator('.voc-juego > .btn').click();
+  }
+  await foto(p, '2-completar', true);
+  if (process.env.SOLO_ANTES) acabar(0);
+  await p.getByRole('button', { name: /Report a mistake/ }).click();
+  await p.getByLabel('Tell us more (optional)').fill('I think two answers are right');
+  await foto(p, '3-bandera-abierta', true);
+  await cabe(p, 'bandera');
+  await p.getByRole('button', { name: 'Send', exact: true }).click();
+  prueba('El aviso de un juego llega al servidor', await hasta(() => avisosDe().length === 1), JSON.stringify(avisosDe()[0]));
+  prueba('Lleva la pregunta, las opciones y lo contestado', /Pregunta: .*Opciones: .*Da por buena: /.test(avisosDe()[0]?.comentario ?? '') && avisosDe()[0]?.respuesta !== '');
+  prueba('Y se lo dice al alumno', await hasta(async () => /Sent. Thank you/.test(await p.locator('.aviso-juego').innerText())));
+  await foto(p, '4-bandera-enviada', true);
+  await p.getByRole('button', { name: 'Exit' }).click();
+
+  // ---- 2. En un juego con prisa: en la lista de falladas ----
+  await juego(p, 'True or false?');
+  for (let i = 0; i < 20; i++) { await p.waitForSelector('.voc-vf .btn:not(:disabled)', { timeout: 5000 }).catch(() => {}); await p.locator('.voc-cierto').click({ timeout: 3000 }).catch(() => {}); await p.waitForTimeout(150); }
+  await p.locator('.voc-juego > .btn').click({ timeout: 8000 });
+  await p.waitForSelector('.voc-falladas');
+  await p.locator('.voc-falladas .bandera').first().click();
+  await foto(p, '5-falladas', true);
+  await cabe(p, 'falladas');
+  await p.getByRole('button', { name: 'Send', exact: true }).click();
+  prueba('También desde la lista de falladas', await hasta(() => avisosDe().length === 2));
+
+  // ---- 3. Gramática ----
+  await p.getByRole('button', { name: 'Back to home' }).click();
+  await pestana(p, 'New');
+  await p.locator('.nue-tema.t-gramatica').click();
+  await p.locator('.lista .tarjeta').first().click();
+  await juego(p, 'Practice');
+  await p.locator('.voc-opcion').first().click();
+  await p.getByRole('button', { name: /Report a mistake/ }).click();
+  await p.getByRole('button', { name: 'Send', exact: true }).click();
+  prueba('Y desde la gramática', await hasta(() => avisosDe().some((a) => a.ejercicio.startsWith('juego-gramatica'))));
+  await foto(p, '6-gramatica', true);
+  await cabe(p, 'gramática');
+
+  // ---- 4. Lo que ve Adam ----
+  const clave = readFileSync(join(dir, 'datos', 'clave-adam.txt'), 'utf8').match(/[A-Za-z0-9_-]{12,}/)[0];
+  await p.evaluate((c) => { sessionStorage.setItem('english-lab.clave-profe', c); location.hash = '#/profe'; }, clave);
+  await p.waitForSelector('.aviso-recibido', { timeout: 10000 }).catch(() => {});
+  await foto(p, '7-profe', true);
+  prueba('La parte de profesor enseña los avisos', (await p.locator('.aviso-recibido').count()) === 3);
+  await cabe(p, 'profesor');
+  await p.getByRole('button', { name: 'Ya revisado' }).first().click();
+  prueba('«Ya revisado» lo quita', await hasta(async () => avisosDe().length === 2 && (await p.locator('.aviso-recibido').count()) === 2));
 }
-await foto(p, '2-completar', true);
-if (process.env.SOLO_ANTES) acabar(0);
-await p.getByRole('button', { name: /Report a mistake/ }).click();
-await p.getByLabel('Tell us more (optional)').fill('I think two answers are right');
-await foto(p, '3-bandera-abierta', true);
-await cabe(p, 'bandera');
-await p.getByRole('button', { name: 'Send', exact: true }).click();
-prueba('El aviso de un juego llega al servidor', await hasta(() => avisosDe().length === 1), JSON.stringify(avisosDe()[0]));
-prueba('Lleva la pregunta, las opciones y lo contestado', /Pregunta: .*Opciones: .*Da por buena: /.test(avisosDe()[0]?.comentario ?? '') && avisosDe()[0]?.respuesta !== '');
-prueba('Y se lo dice al alumno', await hasta(async () => /Sent. Thank you/.test(await p.locator('.aviso-juego').innerText())));
-await foto(p, '4-bandera-enviada', true);
-await p.getByRole('button', { name: 'Exit' }).click();
 
-// ---- 2. En un juego con prisa: en la lista de falladas ----
-await juego(p, 'True or false?');
-for (let i = 0; i < 20; i++) { await p.waitForSelector('.voc-vf .btn:not(:disabled)', { timeout: 5000 }).catch(() => {}); await p.locator('.voc-cierto').click({ timeout: 3000 }).catch(() => {}); await p.waitForTimeout(150); }
-await p.locator('.voc-juego > .btn').click({ timeout: 8000 });
-await p.waitForSelector('.voc-falladas');
-await p.locator('.voc-falladas .bandera').first().click();
-await foto(p, '5-falladas', true);
-await cabe(p, 'falladas');
-await p.getByRole('button', { name: 'Send', exact: true }).click();
-prueba('También desde la lista de falladas', await hasta(() => avisosDe().length === 2));
+async function conectores() {
+  const p = await movil('adam');
+  await pestana(p, 'Games');
+  await p.waitForTimeout(600);
+  if ((await p.locator('.voc-fila').count()) === 0) await p.getByRole('button', { name: 'See the games' }).click();
+  await lista(p, 'Linking words');
+  await juego(p, 'Complete the sentence');
+  await p.locator('.voc-opcion').first().click();
+  prueba('El juego dice qué lleva detrás', /\+ |goes inside|starts a new/.test(await p.locator('.voc-respuesta').innerText()));
+  await foto(p, '3-completar', true);
+  await cabe(p, 'completar conectores');
+  await p.getByRole('button', { name: 'Exit' }).click();
+  await juego(p, 'Four groups');
+  await p.waitForSelector('.voc-casilla');
+  await foto(p, '3-grupos', true);
+  await cabe(p, 'grupos de conectores');
+  await p.getByRole('button', { name: 'Exit' }).click();
+  await pestana(p, 'New');
+  await p.locator('.nue-tema.t-gramatica').click();
+  await p.locator('.lista .tarjeta', { hasText: 'Linking words' }).click();
+  await foto(p, '3-tema', true);
+  await cabe(p, 'tema');
+  await juego(p, 'Fill the paragraph');
+  await foto(p, '3-parrafo', true);
+  await cabe(p, 'párrafo');
+  for (let i = 0; i < 12 && (await p.locator('.nota-grande').count()) === 0; i++) { await p.locator('.voc-opcion').nth(i % 4).click(); if (i === 1) await foto(p, '3-parrafo-hecho', true); await p.locator('.voc-juego > .btn').click(); }
+  prueba('Al terminar propone tres para escribir', (await p.locator('.gra-escribir li').count()) === 3);
+  await foto(p, '3-final', true);
+  await cabe(p, 'final');
+  const tres = await p.locator('.gra-escribir li b').allInnerTexts();
+  await p.getByRole('button', { name: 'Back to home' }).click();
+  await pestana(p, 'Exams');
+  await p.waitForTimeout(500);
+  await p.locator('.ficha', { hasText: 'Writing' }).first().click();
+  await p.locator('.lista .tarjeta').first().click();
+  await p.getByRole('button', { name: /^Elegir esta/ }).first().click({ timeout: 3000 }).catch(() => {});
+  await p.waitForSelector('.para-escribir, textarea', { timeout: 10000 }).catch(() => {});
+  await p.locator('textarea').first().fill(`It rained a lot. ${tres[0]} we went out.`);
+  prueba('Salen con el writing y se marcan al usarlos', (await p.locator('.para-escribir .ya').count()) === 1);
+  await p.locator('.para-escribir').scrollIntoViewIfNeeded();
+  await foto(p, '3-writing');
+  await cabe(p, 'writing');
+}
 
-// ---- 3. Gramática ----
-await p.getByRole('button', { name: 'Back to home' }).click();
-await pestana(p, 'New');
-await p.locator('.nue-tema.t-gramatica').click();
-await p.locator('.lista .tarjeta').first().click();
-await juego(p, 'Practice');
-await p.locator('.voc-opcion').first().click();
-await p.getByRole('button', { name: /Report a mistake/ }).click();
-await p.getByRole('button', { name: 'Send', exact: true }).click();
-prueba('Y desde la gramática', await hasta(() => avisosDe().some((a) => a.ejercicio.startsWith('juego-gramatica'))));
-await foto(p, '6-gramatica', true);
-await cabe(p, 'gramática');
-
-// ---- 4. Lo que ve Adam ----
-const clave = readFileSync(join(dir, 'datos', 'clave-adam.txt'), 'utf8').match(/[A-Za-z0-9_-]{12,}/)[0];
-await p.evaluate((c) => { sessionStorage.setItem('english-lab.clave-profe', c); location.hash = '#/profe'; }, clave);
-await p.waitForSelector('.aviso-recibido', { timeout: 10000 }).catch(() => {});
-await foto(p, '7-profe', true);
-prueba('La parte de profesor enseña los avisos', (await p.locator('.aviso-recibido').count()) === 3);
-await cabe(p, 'profesor');
-await p.getByRole('button', { name: 'Ya revisado' }).first().click();
-prueba('«Ya revisado» lo quita', await hasta(async () => avisosDe().length === 2 && (await p.locator('.aviso-recibido').count()) === 2));
+// Cada parte, en su propio proceso si se quiere ir más rápido: PARTE=conectores FLUJO_PUERTO=4691 node scripts/flujo-mejoras.mjs
+const PARTES = { avisos, conectores };
+for (const nombre of process.env.PARTE ? [process.env.PARTE] : Object.keys(PARTES)) await PARTES[nombre]();
 
 prueba('Sin errores en la consola', errores.length === 0, errores.slice(0, 5).join(' | '));
 console.log(fallos ? `${fallos} fallos` : 'Todo bien');

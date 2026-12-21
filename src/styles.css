@@ -906,3 +906,8 @@ details[open] > :not(summary) { animation: aparecer 0.2s ease-out; }
 .con-aviso .aviso-juego:has(.aviso-panel) { flex-basis: 100%; }
 .aviso-recibido { display: grid; gap: 6px; justify-items: start; }
 .aviso-recibido p { margin: 0; overflow-wrap: anywhere; }
+
+/* Los tres conectores de «Use it in your writing», encima del cuadro de la redacción. */
+.para-escribir { display: flex; flex-wrap: wrap; gap: 6px 8px; align-items: center; margin: 8px 0; font-size: 15px; }
+.para-escribir span + span { padding: 3px 10px; border-radius: 99px; border: 1.5px solid var(--line); }
+.para-escribir .ya { color: var(--ok); border-color: var(--ok); font-weight: 700; }
