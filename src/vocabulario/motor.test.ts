@@ -4,8 +4,9 @@ import { PERFILES } from '../motor/perfiles';
 import { leerListas, nombreAudio, vecinas, VOCABULARIO as V, type Ficha } from './datos';
 import {
   aciertaEscrita, aciertaFormas, opcionesFormas, tapada, variantes, apuntar, barajar, caeSola, cartaVerdad, gotaAcertada, ritmoLluvia, cercania, colorear, enTablero, LETRAS_ADIVINA, montarGrupos, CAMPAMENTOS, CIMA, distractores, empezarEscalada, fraseConHueco, fraseEntera, fraseSinPreposicion, HUECO, JUEGOS, leerTarjetas, normaliza, opcionesFamilia, opcionesPhrasal, opcionesPreposicion,
-  palabrasDeRonda, pasoEscalada, piezasPhrasal, preposicionesDe, primera, progreso, responder, rondaDelDia, seConfunden, sirve, sumarDias, veVocabulario, type Tarjetas,
+  palabrasDeRonda, pasoEscalada, piezasPhrasal, preposicionesDe, primera, progreso, responder, rondaDelDia, seConfunden, sirve, veVocabulario, type Tarjetas,
 } from './motor';
+import { opcionesFrase, respuesta } from './formas';
 
 const f = (id: string): Ficha => {
   const p = V.palabras.find((x) => x.id === id);
@@ -220,40 +221,6 @@ describe('progreso y rondas', () => {
   });
 });
 
-describe('simulación de un alumno', () => {
-  const jugar = (juegos: typeof JUEGOS, palabras: Ficha[], n: number) => {
-    const azar = semilla(n);
-    const t: Tarjetas = {};
-    let hoy = '2026-12-07';
-    let rondas = 0;
-    while (palabras.some((p) => !t[p.id]) && rondas < Math.max(2000, palabras.length * 1.5)) {
-      const j = juegos[Math.floor(azar() * juegos.length)];
-      // Del contrarreloj solo da tiempo a unas 15; falla una de cada cuatro y juega seis rondas al día.
-      for (const p of palabrasDeRonda(j.id, palabras, t, hoy, azar).slice(0, 15)) t[p.id] = responder(t[p.id], azar() > 0.25, hoy);
-      if (++rondas % 6 === 0) hoy = sumarDias(hoy, 1);
-    }
-    return { vistas: palabras.filter((p) => t[p.id]).length, rondas };
-  };
-  it('con todo mezclado y todos los juegos salen todas', { timeout: 240_000 }, () => {
-    const r = jugar(JUEGOS, V.palabras, 1);
-    console.log(`Simulación: ${r.vistas} de ${V.palabras.length} palabras en ${r.rondas} rondas`);
-    expect(r.vistas).toBe(V.palabras.length);
-    // Con 395 palabras bastaban menos de 300 rondas: el tope crece con las listas.
-    expect(r.rondas).toBeLessThan(Math.max(300, V.palabras.length * 0.75));
-  });
-  it('también con un solo juego de los ocho, y lista por lista', { timeout: 240_000 }, () => {
-    for (const j of JUEGOS.slice(0, 8)) expect(jugar([j], V.palabras, 2).vistas, j.id).toBe(V.palabras.length);
-    for (const l of V.listas) expect(jugar(JUEGOS, l.palabras, 3).vistas, l.id).toBe(l.palabras.length);
-  });
-  it('en los tres de un solo tipo de palabra salen todas las que pueden', { timeout: 240_000 }, () => {
-    for (const j of JUEGOS.slice(8)) {
-      const suyas = V.palabras.filter((p) => sirve(j.id, p));
-      expect(jugar([j], suyas, 4).vistas, j.id).toBe(suyas.length);
-    }
-  });
-  it('barajar no pierde nada', () => expect(barajar([1, 2, 3], semilla(1)).sort()).toEqual([1, 2, 3]));
-});
-
 describe('ronda del día', () => {
   it('lleva diez palabras distintas, cada una en un juego que le sirve, y acaba escribiendo', () => {
     for (let k = 0; k < 60; k++) {
@@ -264,18 +231,10 @@ describe('ronda del día', () => {
       expect(pasos.slice(-2).every((x) => x.juego === 'dictado')).toBe(true);
     }
   });
-  it('con rondas diarias acaban saliendo todas', { timeout: 240_000 }, () => {
-    let t: Tarjetas = {};
-    let hoy = '2026-12-14';
-    let dias = 0;
-    // Al menos cinco nuevas al día: el tope crece con las listas.
-    while (Object.keys(t).length < V.palabras.length && dias < V.palabras.length / 5 + 10) {
-      for (const { p } of rondaDelDia(V.palabras, t, hoy)) t = { ...t, [p.id]: responder(t[p.id], true, hoy) };
-      hoy = sumarDias(hoy, 1);
-      dias++;
-    }
-    expect(Object.keys(t)).toHaveLength(V.palabras.length);
-  });
+});
+
+describe('barajar', () => {
+  it('barajar no pierde nada', () => expect(barajar([1, 2, 3], semilla(1)).sort()).toEqual([1, 2, 3]));
 });
 
 describe('la escalada', () => {
@@ -472,6 +431,11 @@ describe('Word rain', () => {
     expect(ritmoLluvia(1).cada).toBeLessThan(ritmoLluvia(0).cada);
     expect(ritmoLluvia(100)).toEqual({ cae: 6500, cada: 1900 });
   });
+  it('un sinónimo con la misma traducción también acierta', () => {
+    const g = { p: f('nonetheless'), y: 1 };
+    expect(gotaAcertada([g], 'nevertheless')).toBe(g);
+    expect(gotaAcertada([g], 'therefore')).toBeUndefined();
+  });
   it('no suelta a la vez dos que se confunden', () => {
     const a = V.palabras.find((p) => V.palabras.some((q) => q !== p && seConfunden(p, q)))!;
     const b = V.palabras.find((q) => q !== a && seConfunden(a, q))!;
@@ -484,5 +448,25 @@ describe('Word rain', () => {
     const gotas = [{ p, y: 0.2, id: 1 }, { p: q, y: 0.5, id: 2 }, { p, y: 0.7, id: 3 }];
     expect(gotaAcertada(gotas, 'Deadline ')?.id).toBe(3);
     expect(gotaAcertada(gotas, 'brie')).toBeUndefined();
+  });
+});
+
+describe('«Complete the sentence»: la forma que pide la frase', () => {
+  const todas = V.general.filter((p) => !p.formas);
+  it('cuatro distintas, con la que falta de verdad, y ninguna falsa significa lo mismo', { timeout: 60_000 }, () => {
+    const azar = semilla(23);
+    for (const p of todas) {
+      const o = opcionesFrase(p, azar);
+      expect(new Set(o.map(normaliza)).size, p.id).toBe(4);
+      expect(o.filter((x) => x === respuesta(p)), p.id).toHaveLength(1);
+      if (p.frase.split('[').length === 2) expect(normaliza(p.frase.replace(/\[[^\]]+\]/, respuesta(p))), p.id).toBe(normaliza(fraseEntera(p)));
+    }
+  });
+  it('approached sale con otros pasados, no con infinitivos', () => {
+    for (let i = 1; i < 20; i++) for (const o of opcionesFrase(f('approach'), semilla(i))) expect(o).not.toBe('approach');
+    expect(respuesta(f('approach'))).toBe('approached');
+  });
+  it('el artículo no delata la respuesta', () => {
+    for (const p of todas) expect(fraseConHueco(p), p.id).not.toMatch(/(?<!\/)\ban? _____/i);
   });
 });

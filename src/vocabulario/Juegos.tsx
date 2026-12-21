@@ -2,6 +2,7 @@
 // a sacar al final las falladas; `Emparejar`, `Parejas`, `Contrarreloj`, `Escalada`, `Verdad`, `Adivina`, `Grupos` y `Lluvia` van a su aire. Todos avisan palabra a palabra
 // con `onPalabra` (solo la primera vez que se contesta) y terminan con `onFin`.
 
+import { opcionesFrase, respuesta } from './formas';
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import { flushSync } from 'react-dom';
 import { callar, decir } from './audio';
@@ -74,7 +75,7 @@ export function Serie({ pasos, onPalabra, onFin }: Avisos & { pasos: Paso[] }) {
       <Pregunta key={i} p={p} juego={juego} hecho={hecho} onContestar={contestar} onSeguir={seguir} />
       {hecho !== null && juego !== 'tarjetas' && (
         <div className={`voc-respuesta ${hecho ? 'ok' : 'ko'}`} role="status">
-          <b>{hecho ? 'Correct!' : <>It was <span lang="en">“{juego === 'completar' && p.formas ? tapada(p) : juego === 'formas' && p.formas ? p.formas.map(verForma).join(', ') : p.dice}”</span></>}</b>
+          <b>{hecho ? 'Correct!' : <>It was <span lang="en">“{juego === 'completar' ? (p.formas ? tapada(p) : respuesta(p)) : juego === 'formas' && p.formas ? p.formas.map(verForma).join(', ') : p.dice}”</span></>}</b>
           <span><span lang="en">{p.formas ? [p.dice, ...p.formas.map(verForma)].join(' → ') : p.dice}</span>: {p.es}</span>
           <span className="voc-ejemplo" lang="en">{fraseEntera(p)}</span>
           <BotonesOir p={p} />
@@ -146,9 +147,10 @@ function Elegir({ p, juego, hecho, onContestar }: Omit<PropsPregunta, 'onSeguir'
     if (juego === 'familias') return barajar([p.dice, ...barajar(opcionesFamilia(p).filter((d) => d !== p.dice)).slice(0, 3)]);
     // Un verbo irregular en su frase: se elige la forma que va (went), no el verbo.
     if (juego === 'completar' && p.formas) return opcionesFormas(p);
-    return barajar([p, ...distractores(p, vecinasDe(p), undefined, juego === 'escuchar')]).map((q) => q.dice);
+    if (juego === 'completar') return opcionesFrase(p, undefined, vecinasDe(p));
+    return barajar([p, ...distractores(p, vecinasDe(p), undefined, true)]).map((q) => q.dice);
   }, [p, juego, vecinasDe]);
-  const vale = (o: string) => (juego === 'preposicion' ? preposicionesDe(p).includes(o) : juego === 'completar' && p.formas ? o === tapada(p) : o === p.dice);
+  const vale = (o: string) => (juego === 'preposicion' ? preposicionesDe(p).includes(o) : juego === 'completar' ? o === (p.formas ? tapada(p) : respuesta(p)) : o === p.dice);
   return (
     <>
       {juego === 'escuchar' ? <BotonesOir p={p} /> : (

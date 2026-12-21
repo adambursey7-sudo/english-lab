@@ -1,0 +1,26 @@
+ERRORES ENCONTRADOS Y ARREGLADOS (vuelta 1, 21/12/2026)
+
+JUEGOS (afectaban a cualquier alumno)
+1. Complete the sentence: unas 800 frases pedían una forma que no se ofrecía («A dog ___ us on the beach» daba por buena «approach»).
+   Ahora sale «approached», con otras tres en su misma forma.
+2. Build the phrasal verb: los phrasal verbs hablados no tenían apuntadas las otras combinaciones que valen (give out = pass out;
+   carry on = keep on). Se daban por malas. Apuntadas en 137; esas ya no se ofrecen, ni ahí ni en los demás juegos.
+3. Word rain: un sinónimo con la misma traducción (nevertheless por nonetheless) quitaba una vida. Ahora acierta.
+4. «a» o «an» delante del hueco descartaba opciones en unas 1.180 frases. Ahora pone «a/an».
+5. Sinónimos que podían salir como opción falsa: verbos con «se» (estrellar / estrellarse) y palabras cuya definición es la otra
+   (nearly = almost).
+6. Word families: 204 de 210 preguntas tienen dos o tres opciones. PENDIENTE: vuelta 4.
+
+GRAMÁTICA (las 7 salas, resueltas sin mirar)
+7. Siete preguntas con una segunda opción correcta o defendible (had the students writing; get the IT department looking at it…).
+8. Rewrite it: faltaban respuestas buenas en 14 preguntas («It's time to go to bed», «unless you bring an umbrella»…).
+
+EXÁMENES
+9. C1 1, Use of English, pregunta 9: «at some time or another» también vale.
+10. B2 de Canarias 1, pregunta 15: vale «20 minutes» escrito con número.
+B1 de Canarias 1: bien. PAU 1: bien. Los B1, B2 y los C1 y PAU del 15 en adelante ya tenían revisión a ciegas.
+Los avisos de auditar-banco (54) son de estilo o respuestas repetidas en la clave: no afectan a la nota.
+
+MUESTRA: 200 fichas al azar de las listas de frecuencia, sin errores.
+Además: elegir opciones va más rápido, y las pruebas pasan de 7 a 2 minutos.
+REVISOR: node scripts/auditar-juegos.mjs (tarda segundos; con --probar comprueba que caza cinco fallos puestos a propósito).

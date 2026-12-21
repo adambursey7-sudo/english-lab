@@ -39,6 +39,17 @@ export const primera = (p: Pick<Ficha, 'es'>) => p.es.split(/[,;]/)[0].trim();
 
 /** Para comparar lo que se escribe: sin mayúsculas, apóstrofo curvo = recto, guion = espacio, -ize = -ise. */
 export function normaliza(s: string): string {
+  let n = normalizadas.get(s);
+  if (n === undefined) {
+    n = normalizar(s);
+    // Lo que escribe el alumno también pasa por aquí: con tope, para que no crezca sin fin.
+    if (normalizadas.size < 30_000) normalizadas.set(s, n);
+  }
+  return n;
+}
+const normalizadas = new Map<string, string>();
+
+function normalizar(s: string): string {
   return s.toLowerCase()
     .replace(/[‘’ʼ`´]/g, "'")
     .replace(/[-‐-―]/g, ' ')
@@ -58,7 +69,8 @@ export function aciertaEscrita(p: Ficha, dada: string): boolean {
 const CORCHETES = /\[([^\]]+)\]/g;
 export const HUECO = '_____';
 export const fraseEntera = (p: Ficha) => p.frase.replace(CORCHETES, '$1');
-export const fraseConHueco = (p: Ficha) => p.frase.replace(CORCHETES, HUECO);
+/** Con «a/an» delante del hueco: «She is a _____ player» ya descartaba todo lo que empieza por vocal. */
+export const fraseConHueco = (p: Ficha) => p.frase.replace(CORCHETES, HUECO).replace(/\b([Aa])n? (?=_____)/g, (_, a: string) => (a === 'A' ? 'A/An ' : 'a/an '));
 
 // ---- Verbos irregulares ----
 
@@ -100,14 +112,40 @@ export function fraseSinPreposicion(p: Ficha): string {
 
 // ---- Palabras que se confunden ----
 
-const significados = (p: Ficha) => p.es.toLowerCase().replace(/\([^)]*\)/g, '').split(/[,;]/).map((s) => s.replace(/\s+/g, ' ').trim()).filter(Boolean);
+// Guardados: elegir opciones compara una palabra con las 7.500 de las listas.
+const sabidos = new WeakMap<Ficha, string[]>();
+const significados = (p: Ficha) => {
+  let s = sabidos.get(p);
+  if (!s) sabidos.set(p, s = p.es.toLowerCase().replace(/\([^)]*\)/g, '').split(/[,;]/).map((x) => x.replace(/\s+/g, ' ').trim().replace(/^(\S+[aeiíáé]r)se\b/, '$1')).filter(Boolean));
+  return s;
+};
+/** Lo que dice la definición, trozo a trozo: «almost» en «nearly» ya es otra palabra de las listas. */
+const definidas = new WeakMap<Ficha, string[]>();
+const definicion = (p: Ficha) => {
+  let d = definidas.get(p);
+  if (!d) definidas.set(p, d = normaliza(p.def.replace(/^(in)?formal: /, '').replace(/[,;]| or /g, '|').replace(/\|/g, ' ¦ ')).split('¦').map((x) => x.trim().replace(/^to /, '')));
+  return d;
+};
+/** Los grupos «=» en los que está cada palabra. */
+const indices = new WeakMap<string[][], Map<string, string[][]>>();
+const gruposDe = (id: string, grupos: string[][]): string[][] => {
+  let m = indices.get(grupos);
+  if (!m) {
+    indices.set(grupos, m = new Map());
+    for (const g of grupos) for (const x of g) m.set(x, [...(m.get(x) ?? []), g]);
+  }
+  return m.get(id) ?? [];
+};
 
 /** ¿Podrían valer las dos como respuesta? Mismo texto, algún significado igual o en un grupo «=» de las listas. */
 export function seConfunden(a: Ficha, b: Ficha, grupos: string[][] = VOCABULARIO.confusos): boolean {
   if (a.id === b.id || normaliza(a.dice) === normaliza(b.dice)) return true;
   const de = significados(a);
   if (significados(b).some((s) => de.includes(s))) return true;
-  return grupos.some((g) => g.includes(a.id) && g.includes(b.id));
+  if (definicion(a).includes(normaliza(b.dice)) || definicion(b).includes(normaliza(a.dice))) return true;
+  // Lo apuntado en `x:` (give out ~ pass out) vale para todos los juegos, no solo para montar el phrasal verb.
+  if (a.noOfrecer.includes(b.dice) || b.noOfrecer.includes(a.dice)) return true;
+  return gruposDe(a.id, grupos).some((g) => g.includes(b.id));
 }
 
 // ---- Azar ----
@@ -136,11 +174,17 @@ export function distractores(p: Ficha, todas: Ficha[] = vecinas(p), azar: Azar =
     }
     return s;
   };
+  // De más a menos puntos, pero sin ordenar la lista entera: casi siempre bastan las tres o cuatro primeras.
+  const nota = todas.map(puntos);
   const fuera: Ficha[] = [];
-  for (const { q } of todas.map((x) => ({ q: x, s: puntos(x) })).sort((a, b) => b.s - a.s)) {
+  while (fuera.length < 3) {
+    let k = -1;
+    for (let i = 0; i < nota.length; i++) if (nota[i] >= 0 && (k < 0 || nota[i] > nota[k])) k = i;
+    if (k < 0) break;
+    nota[k] = -1;
+    const q = todas[k];
     if (seConfunden(p, q) || fuera.some((f) => normaliza(f.dice) === normaliza(q.dice) || primera(f) === primera(q))) continue;
     fuera.push(q);
-    if (fuera.length === 3) break;
   }
   return fuera;
 }
@@ -534,5 +578,16 @@ export const caeSola = (p: Ficha, enElAire: Ficha[]) => enElAire.every((q) => !s
 
 /** La gota que acierta lo escrito, si hay alguna (la más baja primero, que es la que más prisa corre). */
 export function gotaAcertada<T extends { p: Ficha; y: number }>(gotas: T[], escrito: string): T | undefined {
-  return [...gotas].sort((a, b) => b.y - a.y).find((g) => aciertaEscrita(g.p, escrito));
+  const orden = [...gotas].sort((a, b) => b.y - a.y);
+  // Se ve «sin embargo»: vale la palabra de la ficha y cualquier otra de las listas que se traduzca igual.
+  return orden.find((g) => aciertaEscrita(g.p, escrito)) ?? orden.find((g) => traducidasComo(primera(g.p)).some((q) => aciertaEscrita(q, escrito)));
+}
+
+let porTraduccion: Map<string, Ficha[]> | null = null;
+function traducidasComo(es: string): Ficha[] {
+  if (!porTraduccion) {
+    porTraduccion = new Map();
+    for (const q of VOCABULARIO.palabras) for (const s of new Set(significados(q))) porTraduccion.set(s, [...(porTraduccion.get(s) ?? []), q]);
+  }
+  return porTraduccion.get(significados({ es } as Ficha)[0]) ?? [];
 }

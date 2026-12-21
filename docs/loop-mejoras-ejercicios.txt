@@ -1,0 +1,125 @@
+LOOP: EJERCICIOS SIN ERRORES, CONECTORES Y JUEGOS COMO EN EL EXAMEN (21/12/2026)
+
+PARA SEGUIRLO:  /loop sigue C:\dev\english-lab-t-mejoras\docs\loop-mejoras-ejercicios.txt
+En cada vuelta: leer este archivo entero (con el ESTADO del final) y hacer UNA vuelta, la siguiente sin cerrar.
+
+================================================================================
+LO QUE PIDIÓ ADAM (21/12)
+================================================================================
+1. Se ha encontrado varios errores en los ejercicios: hay que buscarlos y arreglarlos.
+2. Más vocabulario de conectores, y poder usarlos (no solo saber qué significan).
+3. Que los juegos se parezcan más a los ejercicios del examen.
+4. Que el juego de transformar palabras dé más opciones.
+
+LO QUE SE SABE
+- Al servidor no ha llegado ningún aviso de error, así que NO hay lista de los que vio Adam. Se busca en todo, empezando por lo que
+  ha usado él. Si al volver dice cuáles eran, van los primeros.
+- El 21/12 por la tarde Adam jugó a Complete the sentence, Word families, Build the phrasal verb, The climb, Three forms y Match up.
+  Lo más probable es que los errores que vio estén ahí: en la vuelta 1, esos juegos van primero.
+- La bandera de avisar solo existe en los ejercicios de examen (Ejercicio.tsx). En juegos, gramática y verbos no hay.
+- «Word families» saca las opciones de la familia de la palabra, y muchas familias solo tienen dos (classify / classification).
+  Se toma como «el de word transformation» que dice Adam.
+- Conectores que ya hay: unos 45 en expresiones-habla.txt y algunos sueltos en ngsl-*, ngsl-spoken y nawl.
+- «Word formation» sale como «Coming soon» en Something new.
+
+================================================================================
+DÓNDE SE TRABAJA
+================================================================================
+- C:\dev\english-lab-t-mejoras, rama loop/mejoras-ejercicios, sacada de origin/master el 21/12.
+- node_modules es un enlace a C:\dev\english-lab-t-vocabulario: no hacer npm install aquí ni borrar la carpeta con él dentro.
+- NO tocar C:\dev\english-lab-t-vocabulario (de ahí sale el servidor de los alumnos, puerto 4180) ni C:\dev\english-lab-entregas
+  (datos de alumnos; leer sí). Para probar: otros puertos y datos de mentira.
+
+================================================================================
+VUELTAS
+================================================================================
+0 PUNTO DE PARTIDA
+  - npm test, npm run typecheck, node scripts/auditar-banco.mjs. Apuntar qué falla ANTES de cambiar nada.
+  - Capturas a 390 px de los juegos y la gramática, para el «antes». Página de bocetos creada.
+  - Con un servidor de mentira, mandar un aviso desde un ejercicio y ver que llega: que no se pierdan por un fallo nuestro.
+
+1 CAZAR ERRORES
+  a) Juegos (script nuevo scripts/auditar-juegos.mjs, que use las funciones de verdad de la app): recorrer todas las palabras en todos los
+     juegos donde sirven, varias veces, y sacar: dos opciones válidas a la vez, opciones repetidas, menos de cuatro opciones, la buena que
+     no encaja en el hueco, a/an que delata la respuesta, frases sin hueco, traducción que no corresponde, sinónimos ofrecidos como error.
+     Plantar tres fallos a propósito y comprobar que los encuentra.
+  b) Lo que un script no ve: leer las frases con hueco buscando las que admiten más de una opción. Prioridad: conectores, preposiciones,
+     phrasal verbs y las listas del curso; de las de frecuencia, una muestra de 200, y si falla más del 3 %, la lista entera.
+  c) Gramática (7 temas) y verbos: resolver cada pregunta sin mirar la respuesta y comparar. En «Rewrite it», añadir respuestas buenas que
+     falten: marcar mal una respuesta correcta es el peor error.
+  d) Exámenes: lo que avise auditar-banco; B1 y B2 de Canarias enteros a mano (Adam hizo uno y no pasaron por la revisión a ciegas); y de
+     los demás, resolver a ciegas uno por nivel. Si en alguno salen dos fallos o más, seguir con ese nivel; tope 8 exámenes en este loop.
+  - Lista en docs/loop-mejoras/errores.txt: dónde, qué pasaba, cómo queda. Ante la duda sobre si algo es error, comprobarlo en dos
+    diccionarios o gramáticas serias; si sigue la duda, cambiar la pregunta por una sin discusión.
+
+2 AVISAR DE UN ERROR DESDE CUALQUIER SITIO
+  - La misma bandera en juegos, gramática y verbos, al salir la solución (en juegos con prisa, al final, sobre las palabras falladas).
+  - Guarda qué juego, qué palabra, qué opciones salían y qué se contestó. Usa /api/aviso como está, sin cambiar el servidor.
+  - En la parte de profesor, que los avisos se lean de un vistazo y se vea la pregunta.
+
+3 CONECTORES
+  - Lista nueva «Linking words», unos 120, por lo que hacen: añadir, contrastar, causa, consecuencia, finalidad, condición, ejemplo, orden,
+    tiempo, aclarar y resumir. Nivel de cada uno y si es formal o informal. Los que ya están en otra lista van solo con el inglés (así
+    lo pide el LEEME). Grupos «=» para que dos que valen igual nunca salgan juntos.
+  - Para USARLOS, que cada uno diga qué lleva detrás: frase (although), nombre o -ing (despite, because of) o punto y coma (however).
+  - Tema «Linking words» en la sala de gramática, con regla, ejemplos y preguntas: elegir el conector; elegir por la estructura (despite /
+    although / however); unir dos frases con el conector dado; y completar un párrafo de writing con cuatro o cinco huecos.
+  - Al terminar, «Use it in your writing»: tres conectores para el próximo writing.
+  - Audios con python scripts/audios-vocabulario.py.
+
+4 TRANSFORMAR PALABRAS
+  - «Word families» con cuatro opciones SIEMPRE: las de la familia y, si faltan, las formas que un alumno pondría por error (unpossible,
+    decisionment). Una forma falsa nunca puede existir de verdad en inglés: comprobarla contra un diccionario grande al preparar los datos.
+  - Completar familias: nombre, verbo, adjetivo, adverbio, contrario y persona. Objetivo, unas 150 familias de 4 formas o más.
+  - «Word formation» deja de ser «Coming soon»: como en el examen, una frase con hueco y la palabra base en mayúsculas (DECIDE). Tres
+    pasos: elegir entre cuatro, escribir con pista (qué clase de palabra hace falta) y escribir sin ayuda. Que salgan plurales, contrarios y
+    cambios de ortografía, que es donde se falla. Y un texto corto con ocho huecos.
+
+5 JUEGOS COMO EL EXAMEN
+  - Primero una tabla: cada parte de C1, B2, B1 y PAU, qué juego la practica ya y cuáles no tienen ninguno (docs/formatos.md).
+  - Sección «Exam style» en la sala, con partidas de 3 a 5 minutos hechas con las palabras y conectores del alumno:
+      Multiple-choice cloze: texto corto con ocho huecos y cuatro opciones de significado parecido.
+      Open cloze: escribir la palabrita que falta, sin opciones.
+      Key word transformation: segunda frase con la palabra clave, según el límite de palabras de su examen.
+      Los de la PAU (sinónimos en el texto, verdadero o falso con prueba) si la tabla dice que faltan.
+  - Cada alumno ve primero lo de su examen. Los textos, escritos de cero y resueltos a ciegas antes de entrar.
+  - Los juegos de siempre se quedan. No se quita ninguno.
+
+6 CIERRE
+  - Todas las pruebas, auditar-juegos a cero, recorrido del móvil a 390 px y las tres compilaciones (normal, pages, producto).
+  - /code-review low (medium si se tocan datos de alumnos) y arreglar lo que salga.
+  - Página final con antes y después, y mejoras para el próximo loop. Nota de voz a Adam.
+
+TERMINADO CUANDO: el revisor de juegos no encuentra nada; todo lo de elegir ofrece cuatro opciones (salvo verdadero o falso y los de
+relacionar); hay bandera en todos los ejercicios; los conectores se practican por significado y por estructura; y cada parte del examen que
+se corrige sola tiene un juego parecido.
+
+================================================================================
+REGLAS
+================================================================================
+1. NO publicar, ni subir a GitHub, ni reiniciar el servidor 4180, sin el sí de Adam. Commits locales, uno por vuelta como mínimo.
+2. No borrar el progreso de nadie: no cambiar el inglés que identifica una palabra ya publicada, los ids ni las claves del móvil.
+3. No cambiar las reglas de la clasificación: tope de 60 al día y lo nuevo puntúa como el vocabulario y la gramática.
+4. Repositorio público: sin nombres de alumnos, PIN, correos ni marcas de libros. Todo escrito de cero, sin copiar exámenes ni
+   diccionarios.
+5. Lo nuevo va en inglés, como el resto de la sala; la traducción se queda como pista. Lo nuevo no entra en la versión de venta.
+6. Mejor elegir que escribir, pero que siempre haya algo que escribir (Adam, 16/12).
+7. Página de bocetos: una entrada arriba por vuelta, con capturas reales, «Hecho» y «Mejorable». Sin nombres ni datos de alumnos.
+8. Gastar poco: un solo proceso pesado, sin tandas de subagentes; lo que se resuelve a ciegas, de uno en uno.
+9. Adam está fuera de casa (21/12): no preguntar, elegir lo recomendado y apuntarlo en DECISIONES. Nota de voz por Telegram al cerrar las
+   vueltas 1, 3 y 6, o si algo se atasca de verdad; en frases normales, sin archivos ni cifras técnicas.
+10. Si algo falla dos veces por la misma causa: ese problema a un subagente con Fable, una vez; si no sale, apuntarlo y seguir.
+
+================================================================================
+DECISIONES TOMADAS SIN ADAM
+================================================================================
+- 21/12: «el de word transformation» = «Word families» + el «Word formation» que faltaba. La transformación de frases con palabra clave
+  (key word transformation) entra también, en la vuelta 5, por si se refería a esa.
+
+================================================================================
+ESTADO
+================================================================================
+Vuelta 0: HECHA. Todo en verde al empezar (761 pruebas, tipos limpios, 0 errores y 54 avisos en el banco). Faltan las capturas del «antes»: sacarlas
+  de C:\dev\english-lab-t-frecuencia (mismo punto de partida) al hacer la página de bocetos en la vuelta 2, y probar allí también el envío de avisos.
+Vuelta 1: HECHA. Detalle en docs/loop-mejoras/errores.txt. Queda Word families, que es la vuelta 4.
+SIGUIENTE: vuelta 2 (bandera en todos los juegos, página de bocetos con antes y después, aviso de prueba con servidor de mentira).

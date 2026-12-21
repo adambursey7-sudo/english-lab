@@ -211,7 +211,7 @@ export const READING_B2_1: Ejercicio[] = [
         n: 15,
         tipo: 'palabra',
         pregunta: 'How long did the volunteers copy numbers before the creativity test?',
-        correctas: ['twenty minutes'],
+        correctas: ['twenty minutes', '20 minutes', 'for twenty minutes', 'for 20 minutes'],
         maxPalabras: 3,
         explicacion: '«Copied numbers from a phone book for twenty minutes». Se admite «twenty minutes».',
       },
