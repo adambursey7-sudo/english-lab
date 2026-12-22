@@ -286,7 +286,24 @@ VUELTA 1 HECHA (22/12): CONECTORES. Cuaderno: A 119/638, D 38/186, nada por mira
 - Al marcar a mano: cuaderno.mjs --marcar con un JSON {id: {estado, nota, huella, por}} (ver tandas/conectores-a-mano.json).
 - Pendiente del bloque 1 para conectores: jugarlos en móvil (va con la vuelta de «jugar cada actividad nueva»).
 
-SIGUIENTE: bloque 1, segunda vuelta: JUEGOS CON FRASES (Complete the sentence, Which preposition?, Build the phrasal
+VUELTA 2 HECHA (22/12): JUEGOS CON FRASES de las listas de cada día. Cuaderno: C 913/7.546 (271 arregladas), nada por mirar.
+- scripts/tanda-frases.mjs <listas> [salida]: #frase (6 partidas), #prep (todas las falsas), #familia, #phrasal (tablero
+  entero, 1 partida), #def (con candidatas = todas las palabras). Las líneas C.palabra quedan revisadas de frase y
+  definición; EL AUDIO SIGUE PENDIENTE (bloque 4) para todas.
+- Para filtrar definiciones: solo importa si la otra palabra está en las listas y no se confunde ya (salida/filtrar-def.mjs
+  es el modelo; no está en el repo). Para parejas de frases: salida/pares-frases.mjs (mismo aviso).
+- Arreglos: ver ERRORES.txt vuelta 2. 180 frases reescritas, «over» fuera de PREPOSICIONES (motor.ts), x: nuevos,
+  11+11 definiciones, 124 + 66 parejas «=» al final de expresiones-habla.txt. Prueba nueva revision-frases.test.ts.
+- OJO: las listas tienen saltos de línea CRLF. Al editar con scripts, conservar el \r al final de la línea (en la vuelta 2
+  se rompieron 6 líneas por esto y se arreglaron). Comprobar con salida/errores-listas.mjs (V.errores e ids de grupos).
+- 814 pruebas OK, typecheck OK, auditar-juegos limpio.
+
+SIGUIENTE: bloque 1, EXAM STYLE entero (cloze B1/B2/C1, abierto, palabra clave B2/C1, textos de la PAU, conversaciones):
+cada texto y cada hueco a ciegas; en palabra clave y huecos sin opciones, TODAS las respuestas posibles y el límite de
+palabras (src/estilo/textos.ts, motor en src/estilo/motor.ts: pasosDeTexto, pasosDeClave, pasosDePau, acierta). Después:
+Word formation (250 familias), verbos irregulares, y jugar lo nuevo en móvil.
+
+(Antes) SIGUIENTE: bloque 1, segunda vuelta: JUEGOS CON FRASES (Complete the sentence, Which preposition?, Build the phrasal
 verb, Word families) con unidades 4, 5 y 6, phrasal verbs, preposiciones y expresiones, frase a frase y a ciegas.
 Hacer scripts/tanda-frases.mjs al estilo de tanda-conectores (opciones reales: opcionesFrase, opcionesPreposicion,
 lo de phrasal y familias; mirar Juegos.tsx líneas ~155-165). Marcar en las líneas C.palabra.<id> SOLO lo de frase/def

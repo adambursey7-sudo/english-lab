@@ -203,7 +203,8 @@ export function distractores(p: Ficha, todas: Ficha[] = vecinas(p), azar: Azar =
   return fuera;
 }
 
-const PREPOSICIONES = ['on', 'of', 'to', 'for', 'with', 'at', 'in', 'from', 'about', 'by', 'into', 'over'];
+// Sin «over»: cabe como falsa en casi todas (agree over, complain over, think over, talk over). Revisión total, 22/12.
+const PREPOSICIONES = ['on', 'of', 'to', 'for', 'with', 'at', 'in', 'from', 'about', 'by', 'into'];
 
 /** Preposiciones que valen para la ficha: «beneficial for / to» → for, to. */
 export function preposicionesDe(p: Ficha): string[] {

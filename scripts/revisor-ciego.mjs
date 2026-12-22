@@ -23,6 +23,9 @@ const lote = Number(opt('--lote', 15));
 const rutaMarcas = opt('--marcas');
 const sinCache = args.includes('--sin-cache');
 const tanda = JSON.parse(readFileSync(args[0], 'utf8'));
+// Las candidatas pueden venir en un archivo aparte (tanda-frases): se cargan una vez.
+const archivos = {};
+for (const q of tanda) if (typeof q.clave?.candidatas === 'string') q.clave.candidatas = (archivos[q.clave.candidatas] ??= JSON.parse(readFileSync(q.clave.candidatas, 'utf8')));
 const RUTA_CACHE = opt('--cache', 'docs/loop-revision/ciego-cache.json');
 mkdirSync('docs/loop-revision', { recursive: true });
 const cache = existsSync(RUTA_CACHE) ? JSON.parse(readFileSync(RUTA_CACHE, 'utf8')) : {};
