@@ -29,6 +29,22 @@ header p{margin:0;max-width:62ch;opacity:.9}
 .err{border-inline-start:4px solid #b24d1a;padding:4px 12px;margin:10px 0;background:light-dark(#fff6ef,#241c17)}
 .ok{border-inline-start:4px solid #3f6b2f;padding:4px 12px;margin:10px 0;background:light-dark(#f2f8ee,#18211a)}
 ul{padding-inline-start:20px}li{margin:3px 0}
+.ideas{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr))}
+.idea{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 16px 14px;position:relative}
+.idea.reco{border:2px solid #3f6b2f}
+.idea .num{font:700 15px "Zilla Slab",serif;color:var(--soft)}
+.idea h3{margin:2px 0 8px}
+.tel{width:150px;margin:4px auto 10px;border:3px solid var(--ink);border-radius:18px;padding:12px 9px;font-size:11.5px;line-height:1.3;background:light-dark(#fffdf8,#10141a)}
+.tel .t{font-weight:600;text-align:center;margin-bottom:6px}
+.tel .b{border:1px solid var(--soft);border-radius:6px;padding:3px 5px;margin:4px 0;text-align:center}
+.tel .b.on{background:#3f6b2f;color:#fff;border-color:#3f6b2f}
+.tel .b.ko{background:#b24d1a;color:#fff;border-color:#b24d1a}
+.tel .in2{border-bottom:2px solid var(--ink);margin:6px 4px;min-height:15px;font-family:monospace}
+.tel u{text-decoration-color:#b24d1a;text-decoration-thickness:2px}
+.pc{font-size:14.5px;margin:6px 0}.pc b{display:inline-block;min-width:5.5em}
+.coste{display:inline-block;font-size:13px;border-radius:99px;padding:1px 10px;background:var(--line)}
+.sello{position:absolute;top:10px;right:12px;background:#3f6b2f;color:#fff;font-size:12.5px;border-radius:99px;padding:2px 10px}
+.fuentes{font-size:14px;color:var(--soft)}
 @media(max-width:600px){.row{grid-template-columns:minmax(0,1fr) auto}.row .bar{grid-column:1/-1;grid-row:2}}
 </style>
 </head>
@@ -43,6 +59,112 @@ ul{padding-inline-start:20px}li{margin:3px 0}
   <h2>Cómo va</h2>
   <div class="map" id="mapa"></div>
   <p class="n" id="previa"></p>
+
+  <h2>Propuestas · a) Juegos y fórmulas de otras aplicaciones</h2>
+  <p>Hoy hay 16 juegos, Exam style, Word formation, gramática y verbos. Casi todo es <b>elegir</b> entre opciones, y en el examen hay que <b>escribir</b>. Por eso las ideas van ordenadas por lo que más ayudan al examen. Nada de esto está en la app: solo se propone.</p>
+  <div class="ideas">
+    <article class="idea reco"><span class="sello">Te recomiendo esta</span>
+      <div class="num">1</div><h3>Escribirla en vez de elegirla</h3>
+      <div class="tel"><div class="t">abandonar</div><div class="in2">give u</div><div class="b on">Check</div><div class="b">Hint: g _ _ _  _ _</div></div>
+      <p class="pc">Un «modo difícil» para los juegos de elegir: la misma pregunta, pero se escribe la palabra en lugar de tocarla entre cuatro.</p>
+      <p class="pc"><b>De dónde:</b> Quizlet (Write y Learn) y Anki, que piden teclear la respuesta.</p>
+      <p class="pc"><b>Por qué:</b> Hoy casi todo es elegir. Los estudios dicen que escribir la palabra es lo que mejor fija la ortografía y el uso, y en los textos con huecos de B2, C1 y la PAU hay que escribirla bien.</p>
+      <p class="pc"><b>A favor:</b> Usa los juegos y las palabras que ya hay; el corrector de lo escrito ya está probado (y ahora acepta las dos ortografías).</p>
+      <p class="pc"><b>En contra:</b> Es más lento y puede frustrar al principio: conviene que salga solo con las palabras que ya se aciertan eligiendo.</p>
+      <span class="coste">Costaría: poco</span>
+    </article>
+    <article class="idea">
+      <div class="num">2</div><h3>Caza el error</h3>
+      <div class="tel"><div class="t">Tap the mistake</div><div>I <u>am agree</u> with you.</div><div class="in2">agree</div><div class="b on">Check</div></div>
+      <p class="pc">Una frase con un fallo típico de quien habla español («I am agree», «people is», «explain me»): se toca el error y se escribe bien.</p>
+      <p class="pc"><b>De dónde:</b> Ejercicios de «common mistakes» de los libros de examen y correctores como Grammarly.</p>
+      <p class="pc"><b>Por qué:</b> Es justo lo que baja la nota en el Writing y en el Speaking. Y se puede sacar de los errores que ya tú corriges en las redacciones (sin nombres).</p>
+      <p class="pc"><b>A favor:</b> Muy de examen; enseña a revisar lo propio antes de entregar.</p>
+      <p class="pc"><b>En contra:</b> Hay que escribir las frases de cero y revisarlas bien; con una mala frase se aprende el error.</p>
+      <span class="coste">Costaría: medio</span>
+    </article>
+    <article class="idea">
+      <div class="num">3</div><h3>Tres preguntas de examen al día</h3>
+      <div class="tel"><div class="t">Today’s round</div><div class="b on">8 words ✓</div><div class="b">+ 3 exam questions</div><div>Key word: RATHER</div></div>
+      <p class="pc">Al final de la ronda del día, tres preguntas sueltas de Exam style (un hueco, una palabra clave, una forma de palabra), mezcladas.</p>
+      <p class="pc"><b>De dónde:</b> Las «lecciones de repaso» mezcladas de Duolingo y lo que dicen los estudios de alternar temas.</p>
+      <p class="pc"><b>Por qué:</b> Las preguntas de examen existen pero se abren poco. Así salen un poco cada día, mezcladas, que es lo que mejor se recuerda.</p>
+      <p class="pc"><b>A favor:</b> No hay que escribir nada nuevo: es todo lo de Exam style.</p>
+      <p class="pc"><b>En contra:</b> Alarga la ronda; habría que cuidar que no se haga pesada.</p>
+      <span class="coste">Costaría: poco</span>
+    </article>
+    <article class="idea">
+      <div class="num">4</div><h3>Collocations: make, do, take, have…</h3>
+      <div class="tel"><div class="t">Which verb?</div><div>___ a mistake</div><div class="b">do</div><div class="b on">make</div><div class="b">take</div></div>
+      <p class="pc">Qué verbo va con cada nombre (make a decision, do homework, take a risk) y qué adjetivo con cada nombre (heavy rain, strong coffee).</p>
+      <p class="pc"><b>De dónde:</b> Las apps de collocations y los libros de C1.</p>
+      <p class="pc"><b>Por qué:</b> Los textos con opciones de B2 y C1 preguntan sobre todo esto, y no hay ningún juego que lo trabaje.</p>
+      <p class="pc"><b>A favor:</b> Encaja en el juego de Which preposition? que ya existe, con otra lista.</p>
+      <p class="pc"><b>En contra:</b> Hace falta una lista nueva escrita de cero y revisada con diccionario.</p>
+      <span class="coste">Costaría: medio</span>
+    </article>
+    <article class="idea">
+      <div class="num">5</div><h3>Dilo de otra forma</h3>
+      <div class="tel"><div class="t">Same meaning</div><div>very big → ?</div><div class="in2">huge</div><div class="b on">✓ also: enormous</div></div>
+      <p class="pc">Sale una palabra o expresión y hay que escribir otra que signifique lo mismo, de las que ya están en las listas.</p>
+      <p class="pc"><b>De dónde:</b> Juegos de sinónimos de Vocabulary.com.</p>
+      <p class="pc"><b>Por qué:</b> Es la base de las transformaciones con palabra clave de B2 y C1 y de no repetir palabras en el Writing.</p>
+      <p class="pc"><b>A favor:</b> La app ya sabe qué palabras se traducen igual; se aprovecha eso.</p>
+      <p class="pc"><b>En contra:</b> Muchas palabras no tienen un sinónimo claro: habría que elegir cuáles salen.</p>
+      <span class="coste">Costaría: medio</span>
+    </article>
+    <article class="idea">
+      <div class="num">6</div><h3>La frase entera, dictada</h3>
+      <div class="tel"><div class="t">Listen and write</div><div>🔊 ▶</div><div class="in2">She hasn’t _</div><div class="b on">Check</div></div>
+      <p class="pc">Como Listen and write, pero se oye la frase de ejemplo entera y se escribe completa.</p>
+      <p class="pc"><b>De dónde:</b> Los dictados de Duolingo y de las apps de listening.</p>
+      <p class="pc"><b>Por qué:</b> Une listening y ortografía, y obliga a oír las palabras pequeñas (has, the, of) que en el examen se pierden.</p>
+      <p class="pc"><b>A favor:</b> Las frases y su voz ya existen.</p>
+      <p class="pc"><b>En contra:</b> Corregir una frase entera es más delicado: habría que dar por buena la que solo tiene una falta de una letra.</p>
+      <span class="coste">Costaría: poco</span>
+    </article>
+    <article class="idea">
+      <div class="num">7</div><h3>Ordena la frase</h3>
+      <div class="tel"><div class="t">Put it in order</div><div class="b">never</div><div class="b">have</div><div class="b">I</div><div class="in2">Never have I…</div></div>
+      <p class="pc">Las palabras de una frase, desordenadas; se tocan en orden. Bueno para preguntas, adverbios y la inversión de C1.</p>
+      <p class="pc"><b>De dónde:</b> El banco de palabras de Duolingo.</p>
+      <p class="pc"><b>Por qué:</b> Trabaja el orden de las palabras, que en español es distinto.</p>
+      <p class="pc"><b>A favor:</b> Sale de las frases que ya hay y de la gramática.</p>
+      <p class="pc"><b>En contra:</b> Es fácil de adivinar con frases cortas: vale más para las largas y para C1.</p>
+      <span class="coste">Costaría: poco</span>
+    </article>
+    <article class="idea">
+      <div class="num">8</div><h3>Mini lecturas con las palabras de la lista</h3>
+      <div class="tel"><div class="t">Read</div><div>…he decided to ___ his job and…</div><div class="b">quit</div><div class="b">resign</div></div>
+      <p class="pc">Un texto corto (unas 80 palabras) que usa cinco palabras de la lista, con huecos.</p>
+      <p class="pc"><b>De dónde:</b> LingQ y Readlang, que enseñan vocabulario dentro de textos.</p>
+      <p class="pc"><b>Por qué:</b> Las palabras se recuerdan mejor dentro de una historia, y se parece al Reading y a los textos con huecos.</p>
+      <p class="pc"><b>A favor:</b> Muy parecido al examen.</p>
+      <p class="pc"><b>En contra:</b> Es lo más caro: cada texto se escribe de cero y se revisa entero.</p>
+      <span class="coste">Costaría: mucho</span>
+    </article>
+    <article class="idea">
+      <div class="num">9</div><h3>Reto de la semana, para toda la clase</h3>
+      <div class="tel"><div class="t">This week</div><div>Class goal: 2,000 words</div><div class="b on">1,430 ✓</div><div>You: 210</div></div>
+      <p class="pc">Un objetivo común de la clase («entre todos, 2.000 palabras esta semana») además de la clasificación.</p>
+      <p class="pc"><b>De dónde:</b> Las misiones de amigos de Duolingo.</p>
+      <p class="pc"><b>Por qué:</b> Las rachas y retos hacen volver cada día. Los estudios avisan de que, si se exagera, se juega por los puntos y no por aprender: por eso común y no uno contra otro.</p>
+      <p class="pc"><b>A favor:</b> Barato y anima a los que van atrás.</p>
+      <p class="pc"><b>En contra:</b> No enseña nada por sí solo; solo ayuda a volver.</p>
+      <span class="coste">Costaría: poco</span>
+    </article>
+    <article class="idea">
+      <div class="num">10</div><h3>Duelo en directo en clase</h3>
+      <div class="tel"><div class="t">Live</div><div>Question 4 of 10</div><div class="b">A</div><div class="b on">B</div><div>⏱ 12 s</div></div>
+      <p class="pc">Tú proyectas una pregunta y todos contestan a la vez desde el móvil, con clasificación al momento.</p>
+      <p class="pc"><b>De dónde:</b> Kahoot y Blooket.</p>
+      <p class="pc"><b>Por qué:</b> Engancha mucho en clase y te sirve para ver al momento qué no saben.</p>
+      <p class="pc"><b>A favor:</b> Muy motivador y útil para ti como profesor.</p>
+      <p class="pc"><b>En contra:</b> Lo más complicado: necesita que el servidor hable con todos a la vez. Y ya existen Kahoot y Blooket gratis.</p>
+      <span class="coste">Costaría: mucho</span>
+    </article>
+  </div>
+  <p class="fuentes">Fuentes: <a href="https://pubmed.ncbi.nlm.nih.gov/25150680/">Rowland 2014, metaanálisis del efecto de hacer pruebas</a> · <a href="https://www.degruyterbrill.com/document/doi/10.1515/iral-2015-0022/html?lang=en">escribir frente a elegir en vocabulario (IRAL)</a> · <a href="https://learninglab.psych.purdue.edu/downloads/2025/2025_Karpicke_Retrieval_Based_Learning_Review.pdf">Karpicke 2025, repaso</a> · <a href="https://pressto.amu.edu.pl/index.php/ssllt/article/download/35602/30649/76142">repaso espaciado en segundas lenguas</a> · <a href="https://arxiv.org/pdf/2203.16175">cuando los puntos estropean el aprendizaje (Duolingo)</a>.</p>
 
   <h2>Vueltas</h2>
 
