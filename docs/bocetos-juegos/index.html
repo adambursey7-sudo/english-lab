@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Juegos de English Lab: bocetos</title>
+<meta name="claude:search" content="Página de bocetos para elegir cómo organizar y dibujar los juegos de vocabulario de una app de inglés en el móvil. Compara tres formas, con maquetas de pantalla de móvil, capturas reales de cómo se ve hoy y ventajas e inconvenientes de cada una. Fondo crema y verde oscuro como la app.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@400;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f3eee4,#171d14);--ink:light-dark(#2e2117,#f0ece2);--verde:#34502b;--suave:light-dark(#e7e9dc,#222b1d);--mal:light-dark(#a8402a,#f09a80);--bien:light-dark(#3d6b2e,#a8d690);--linea:light-dark(#d8cdb9,#3a4433)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Source Sans 3","Segoe UI",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Libre Caslon Text",Georgia,serif;line-height:1.08;text-wrap:balance;margin:0}
+.band{padding-block:clamp(28px,4vw,60px);padding-inline:max(5vw,16px)}
+.w{max-width:1240px;margin:auto}
+header{background:var(--verde);color:#fffdf5}
+h1{font-size:clamp(32px,5.5vw,50px);margin-bottom:12px}
+header p{margin:0;max-width:64ch;font-size:18px}
+nav.scroll{display:flex;gap:10px;overflow-x:auto;margin-top:22px;padding-bottom:4px}
+nav.scroll a{flex:none;color:#fffdf5;border:1px solid #fffdf566;border-radius:99px;padding:9px 16px;text-decoration:none;font-weight:600}
+nav.scroll a:hover,nav.scroll a:focus-visible{background:#fffdf522}
+section:nth-of-type(even){background:var(--suave)}
+h2{font-size:clamp(28px,4vw,40px);margin-bottom:8px}
+.sub{margin:0 0 26px;max-width:66ch}
+.par{display:grid;grid-template-columns:auto minmax(0,1fr);gap:36px 48px;align-items:start}
+@media(max-width:820px){.par{grid-template-columns:minmax(0,1fr)}}
+.telefonos{display:flex;flex-wrap:wrap;gap:22px;justify-content:center}
+.texto h3{font-size:22px;margin:18px 0 6px}.texto h3:first-child{margin-top:0}
+.texto ul{margin:0;padding-left:1.15em}.texto li{margin:6px 0}
+h3.v{color:var(--bien)}h3.i{color:var(--mal)}
+.nota{font-size:15px;opacity:.8;margin-top:14px}
+/* capturas de hoy */
+.hoy{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:18px}
+.hoy figure{margin:0}.hoy img{width:100%;height:auto;display:block;border-radius:16px;outline:1px solid var(--linea)}
+.hoy .larga{max-height:520px;overflow:hidden;border-radius:16px;outline:1px solid var(--linea)}.hoy .larga img{outline:0;border-radius:0;margin-top:-362%}
+.par.una{grid-template-columns:minmax(0,1fr)}.par.una .texto{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:0 36px}.par.una .texto h3{margin-top:0}
+figcaption{font-size:15px;padding-top:6px}
+/* móvil de maqueta (la app es clara también de noche) */
+.tel{width:286px;max-width:100%;border-radius:34px;background:#1c1712;padding:9px;box-shadow:0 18px 40px -18px #0008}
+.pant{border-radius:26px;overflow:hidden;background:#f3eee4;color:#2e2117;height:560px;display:flex;flex-direction:column;font-size:14px;line-height:1.35}
+.barra{background:#34502b;color:#fffdf5;padding:16px 16px 12px;display:flex;justify-content:space-between;align-items:end}
+.barra small{display:block;font-size:10px;letter-spacing:.04em;opacity:.8}
+.barra b{font-family:"Libre Caslon Text",Georgia,serif;font-size:17px}
+.barra i{font-style:normal;border:1px solid #fffdf588;border-radius:9px;padding:3px 9px;font-size:12px}
+.cuerpo{flex:1;overflow:hidden;padding:12px}
+.pie{font-size:13px;text-align:center;margin-top:10px;font-weight:600}
+/* A: secciones */
+.sec{border-radius:14px;margin-bottom:9px;overflow:hidden;background:#fffcf6;border:1px solid #e2d8c6}
+.sec h4{margin:0;display:flex;align-items:center;gap:8px;padding:7px 10px;color:#fff;font-size:13.5px}
+.sec h4 svg{width:22px;height:22px;flex:none}
+.sec .fila{display:flex;gap:6px;padding:7px;overflow:hidden}
+.sec .fila span{flex:none;border-radius:9px;padding:6px 9px;font-weight:600;font-size:12.5px;border:1px solid #e2d8c6;background:#fff}
+/* C: lista con imágenes */
+.rejilla{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.ficha{border-radius:13px;overflow:hidden;background:#fffcf6;border:1px solid #e2d8c6}
+.ficha svg{display:block;width:100%;height:auto}
+.ficha b{display:block;padding:5px 8px 7px;font-size:12.5px}
+.grande{grid-column:span 2}
+/* B: formas propias */
+.mesa{background:radial-gradient(circle at 50% 30%,#3f6b3a,#24401f);border-radius:16px;padding:12px;display:grid;grid-template-columns:repeat(3,1fr);gap:8px;height:100%}
+.carta{border-radius:9px;aspect-ratio:3/4;display:grid;place-items:center;font-weight:700;font-size:13px;box-shadow:0 4px 0 #0004}
+.dorso{background:repeating-linear-gradient(45deg,#8b2f24 0 6px,#a5402f 6px 12px);border:3px solid #f3e6c8}
+.cara{background:#fffaf0;border:3px solid #f3d27a}
+.tablero{background:#c99a5b;border-radius:14px;padding:9px;box-shadow:inset 0 0 0 3px #a87b42}
+.tablero .ok{border-radius:9px;padding:7px;color:#fff;font-weight:700;font-size:12px;text-align:center;margin-bottom:6px}
+.casillas{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
+.casillas span{background:#f6ecd8;border-radius:7px;padding:10px 2px;text-align:center;font-weight:700;font-size:11.5px;box-shadow:0 3px 0 #8a6334}
+.casillas span.sel{background:#f3d27a}
+.pista{background:#5a5f66;border-radius:14px;padding:10px 8px;position:relative}
+.carril{height:40px;border-bottom:2px dashed #fff8;position:relative}
+.carril:last-child{border:0}
+.corredor{position:absolute;top:6px;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;font-size:11px;font-weight:700;color:#2e2117}
+.meta{position:absolute;right:10px;top:0;bottom:0;width:10px;background:repeating-linear-gradient(#fff 0 8px,#222 8px 16px)}
+.opc{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:10px}
+.opc span{background:#fffcf6;border:1px solid #e2d8c6;border-radius:10px;padding:9px;text-align:center;font-weight:600}
+.reloj{font-family:"Libre Caslon Text",Georgia,serif;font-size:30px;text-align:center;margin:6px 0}
+/* comparación */
+.cmp{display:grid;gap:22px}
+.cmp .g h3{font-size:21px;margin-bottom:8px}
+.barras{display:grid;grid-template-columns:11em minmax(0,1fr);gap:6px 12px;align-items:center;font-size:15px}
+.barras div.b{height:16px;border-radius:8px;background:var(--linea);overflow:hidden}
+.barras div.b span{display:block;height:100%;border-radius:8px;background:var(--verde)}
+:root[data-theme=dark] .barras div.b span{background:#8fbf75}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .barras div.b span{background:#8fbf75}}
+.reco{border-left:6px solid #f3d27a;padding:14px 18px;background:var(--bg);border-radius:0 12px 12px 0;max-width:72ch}
+</style></head><body>
+<header class="band"><div class="w">
+<h1>Que cada juego se vea distinto</h1>
+<p>Tres formas de organizar y dibujar los 16 juegos de vocabulario. Las maquetas son bocetos: nada de esto está construido. Elige una (o una mezcla) y entonces se hace.</p>
+<nav class="scroll" aria-label="Secciones"><a href="#hoy">Así se ve hoy</a><a href="#a">A · Secciones por tipo</a><a href="#b">B · Cada juego con su forma</a><a href="#c">C · Lista con dibujos</a><a href="#comparar">Comparar y elegir</a></nav>
+</div></header>
+
+<section class="band" id="hoy"><div class="w">
+<h2>Así se ve hoy</h2>
+<p class="sub">Capturas reales del móvil, con datos de prueba. La lista es una columna de 16 cajas iguales con texto, y dentro de casi todos los juegos se ve lo mismo: una palabra arriba y cuatro botones crema.</p>
+<div class="hoy">
+<figure><div class="larga"><img src="hoy-lista.jpg" alt="Lista de juegos: 16 cajas de texto iguales una debajo de otra"></div><figcaption>La lista: 16 cajas de texto, sin dibujos ni grupos.</figcaption></figure>
+<figure><img src="hoy-completar.jpg" alt="Complete the sentence con cuatro botones"><figcaption>Complete the sentence: cuatro botones.</figcaption></figure>
+<figure><img src="hoy-climb.jpg" alt="The climb con montaña dibujada y cuatro botones"><figcaption>The climb: tiene montaña, pero debajo, los mismos cuatro botones.</figcaption></figure>
+<figure><img src="hoy-match.jpg" alt="Match up: doce botones iguales"><figcaption>Match up: doce botones iguales.</figcaption></figure>
+</div></div></section>
+
+<section class="band" id="a"><div class="w">
+<h2>A · Secciones por tipo, con color e icono</h2>
+<p class="sub">La lista se parte en cinco grupos según lo que se practica. Cada grupo tiene su color y su icono, y ese color sigue dentro del juego (la barra de arriba y los botones).</p>
+<div class="par">
+<div class="telefonos"><div class="tel"><div class="pant">
+<div class="barra"><div><small>VOCABULARY · A1</small><b>Games</b></div><i>Back</i></div>
+<div class="cuerpo" id="mA"></div></div></div></div>
+<div class="texto">
+<h3>Qué cambia</h3><ul><li>Cinco grupos: aprender palabras nuevas, escuchar, contra el reloj, acertijos y gramática de las palabras.</li><li>Cada juego se ve como una pastilla pequeña en su fila; la fila se desliza de lado.</li><li>El color del grupo pasa a los botones del juego: Beat the clock y Word rain se ven naranjas, Four groups morado oscuro.</li></ul>
+<h3 class="v">Ventajas</h3><ul><li>Se entiende de un vistazo qué hace cada juego y cuál toca hoy.</li><li>Cabe todo en una pantalla de móvil, sin bajar tanto.</li><li>Trabajo pequeño: casi todo es la lista y los colores.</li></ul>
+<h3 class="i">Inconvenientes</h3><ul><li>Dentro, los juegos siguen siendo «una palabra y cuatro botones», solo que de otro color. El cansancio de jugar no desaparece del todo.</li><li>Cinco colores fuertes: hay que cuidar que no parezca un arcoíris.</li></ul>
+</div></div></div></section>
+
+<section class="band" id="b"><div class="w">
+<h2>B · Cada juego con su propia forma</h2>
+<p class="sub">No cambia tanto la lista como lo que pasa dentro: los juegos se agrupan en tres formas (cartas, tablero y carrera) y cada forma tiene su mesa, sus piezas y su manera de moverse.</p>
+<div class="par una">
+<div class="telefonos">
+<div class="tel"><div class="pant"><div class="barra"><div><small>CARTAS</small><b>Memory</b></div><i>Exit</i></div>
+<div class="cuerpo"><div class="mesa"><div class="carta dorso"></div><div class="carta cara">step</div><div class="carta dorso"></div><div class="carta dorso"></div><div class="carta dorso"></div><div class="carta cara">paso</div><div class="carta dorso"></div><div class="carta dorso"></div><div class="carta dorso"></div><div class="carta dorso"></div><div class="carta dorso"></div><div class="carta dorso"></div></div></div></div></div>
+<div class="tel"><div class="pant"><div class="barra"><div><small>TABLERO</small><b>Four groups</b></div><i>Exit</i></div>
+<div class="cuerpo"><p style="margin:0 0 8px">Find four groups of four.</p><div class="tablero"><div class="ok" style="background:#4f7a3a">FEELINGS · happy, sad, angry, calm</div><div class="casillas"><span>run</span><span class="sel">red</span><span>jump</span><span class="sel">blue</span><span>table</span><span>swim</span><span class="sel">green</span><span>chair</span><span>bed</span><span>walk</span><span>sofa</span><span class="sel">pink</span></div></div><p class="pie">Mistakes left: ● ● ● ○</p></div></div></div>
+<div class="tel"><div class="pant"><div class="barra"><div><small>CARRERA</small><b>Beat the clock</b></div><i>Exit</i></div>
+<div class="cuerpo"><div class="reloj">0:41</div><div class="pista"><div class="carril"><div class="corredor" style="left:58%;background:#f3d27a">TÚ</div></div><div class="carril"><div class="corredor" style="left:44%;background:#cfd8e3">AYER</div></div><div class="meta"></div></div><p style="text-align:center;font-family:'Libre Caslon Text',Georgia,serif;font-size:22px;margin:14px 0 0">casi</p><div class="opc"><span>although</span><span>almost</span><span>somewhere</span><span>midway</span></div></div></div></div>
+</div>
+<div class="texto">
+<div><h3>Qué cambia</h3><ul><li><b>Cartas</b> (mesa verde, cartas que se giran o se deslizan): Flashcards, Memory, Match up y True or false?, que pasa a deslizar a un lado o al otro.</li><li><b>Tablero</b> (piezas de madera que se tocan): Four groups, Guess the word, Complete the sentence, Build the phrasal verb y Word families.</li><li><b>Carrera</b> (pista, rival y meta): Beat the clock contra tu mejor marca, The climb, Word rain, Listen and choose y Three forms.</li><li>Los de escuchar y escribir guardan su forma, pero toman la mesa de su grupo.</li></ul></div>
+<div><h3 class="v">Ventajas</h3><ul><li>Es lo que más cambia la sensación de jugar: cada juego se siente distinto en las manos.</li><li>Da sitio a cosas que motivan: correr contra lo que hiciste ayer, girar cartas, llenar un tablero.</li></ul></div>
+<div><h3 class="i">Inconvenientes</h3><ul><li>Es el trabajo más grande: hay que rehacer el dibujo de unos 12 juegos y probarlos todos otra vez en el móvil.</li><li>Más movimiento en pantalla: en móviles viejos puede ir más lento.</li><li>La lista sigue igual de plana si no se cambia también (se puede juntar con A o C).</li></ul></div>
+</div></div></div></section>
+
+<section class="band" id="c"><div class="w">
+<h2>C · La lista con dibujos</h2>
+<p class="sub">Los juegos no cambian por dentro. La lista pasa a ser una rejilla de dos columnas y cada juego tiene un dibujo propio que cuenta de qué va: la montaña, la lluvia, las cartas, el reloj.</p>
+<div class="par">
+<div class="telefonos"><div class="tel"><div class="pant">
+<div class="barra"><div><small>VOCABULARY · A1</small><b>Games</b></div><i>Back</i></div>
+<div class="cuerpo"><div class="rejilla" id="mC"></div></div></div></div></div>
+<div class="texto">
+<h3>Qué cambia</h3><ul><li>16 dibujos nuevos, uno por juego, con los colores de la app.</li><li>El juego que más te conviene hoy sale arriba y más grande.</li><li>El nombre del juego se queda; la explicación larga pasa a la pantalla de empezar.</li></ul>
+<h3 class="v">Ventajas</h3><ul><li>La entrada se ve viva y se recuerda cada juego por su dibujo, sin leer.</li><li>Trabajo medio, y no toca cómo se juega: no hay riesgo de estropear nada.</li></ul>
+<h3 class="i">Inconvenientes</h3><ul><li>Al entrar en el juego, todo sigue igual que hoy: el problema de «casi todos son de elegir» no se arregla.</li><li>Los dibujos hay que hacerlos con cuidado; si quedan pobres, se ve peor que el texto.</li></ul>
+</div></div></div></section>
+
+<section class="band" id="comparar"><div class="w">
+<h2>Comparar y elegir</h2>
+<p class="sub">En las tres el progreso de cada alumno se queda igual: los juegos no cambian de nombre por dentro ni se pierde nada guardado.</p>
+<div class="cmp" id="cmp"></div>
+<div class="reco" style="margin-top:30px"><b>Mi recomendación:</b> C para la lista y B para dentro, por partes: primero las cartas (Memory, Match up y True or false?), que es donde más se nota, y luego carrera y tablero. A es la más rápida si prefieres algo pequeño ya. Dime «A», «B», «C» o la mezcla que quieras.</div>
+<p class="nota">Las palabras de las maquetas son de ejemplo; las capturas de arriba son de la app real con datos de prueba.</p>
+</div></section>
+
+<script>
+{
+const ic={
+ aprender:'<rect x="4" y="5" width="11" height="14" rx="2" fill="none" stroke="#fff" stroke-width="2"/><rect x="9" y="3" width="11" height="14" rx="2" fill="#fff6"/>',
+ oir:'<path d="M6 15a6 6 0 1 1 10-4c0 3-3 3-3 6a3 3 0 0 1-5 2" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"/>',
+ reloj:'<circle cx="12" cy="13" r="8" fill="none" stroke="#fff" stroke-width="2"/><path d="M12 13V8M12 13l4 2M10 3h4" stroke="#fff" stroke-width="2" stroke-linecap="round"/>',
+ puzle:'<path d="M5 5h6v2a2 2 0 1 0 3 0V5h5v6h-2a2 2 0 1 0 0 3h2v5H5z" fill="#fff6" stroke="#fff" stroke-width="2" stroke-linejoin="round"/>',
+ grama:'<path d="M5 19 12 4l7 15M8 13h8" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/>'};
+const grupos=[
+ ['Learn new words','#4f7a3a','aprender',['Flashcards','Match up','Memory']],
+ ['Listen','#2f6f9a','oir',['Listen and choose','Listen and write']],
+ ['Against the clock','#cf6127','reloj',['Beat the clock','Word rain','The climb','True or false?']],
+ ['Puzzles','#6e3a62','puzle',['Guess the word','Four groups','Complete the sentence']],
+ ['Words and grammar','#a77b14','grama',['Which preposition?','Phrasal verbs','Word families','Three forms']]];
+document.getElementById('mA').innerHTML=grupos.map(([t,c,i,js])=>`<div class="sec"><h4 style="background:${c}"><svg viewBox="0 0 24 24">${ic[i]}</svg>${t}</h4><div class="fila">${js.map(j=>`<span style="border-color:${c}55">${j}</span>`).join('')}</div></div>`).join('');
+const cielo='#d6e6ee',hierba='#4a7a3c';
+const dib={
+ 'The climb':`<rect width="160" height="80" fill="${cielo}"/><circle cx="30" cy="20" r="9" fill="#f3d27a"/><path d="M0 80 40 45 70 62 100 18 140 70 160 60V80Z" fill="${hierba}"/><path d="M92 30 100 18 108 30Z" fill="#fff"/><path d="M100 18V6l10 4-10 4" fill="#c4452d"/><path d="M20 72 50 62 70 50 88 40" stroke="#e8f0d8" stroke-width="2" stroke-dasharray="4 3" fill="none"/>`,
+ 'Word rain':`<rect width="160" height="80" fill="#9fb8c9"/><ellipse cx="50" cy="16" rx="30" ry="11" fill="#eef2f4"/><ellipse cx="110" cy="13" rx="26" ry="10" fill="#e3e9ec"/>${[30,62,95,125].map((x,k)=>`<rect x="${x}" y="${32+k%2*16}" width="30" height="12" rx="6" fill="#fff"/><path d="M${x+15} ${28+k%2*16}v-3" stroke="#fff" stroke-width="2"/>`).join('')}<rect y="72" width="160" height="8" fill="#5b7f4b"/>`,
+ 'Memory':`<rect width="160" height="80" fill="#2f5a2b"/>${[0,1,2,3].map(k=>`<rect x="${14+k*36}" y="${14+(k%2)*6}" width="28" height="40" rx="4" fill="${k==1?'#fffaf0':'#a5402f'}" stroke="#f3e6c8" stroke-width="2"/>`).join('')}`,
+ 'Beat the clock':`<rect width="160" height="80" fill="#f2c9a5"/><circle cx="80" cy="44" r="28" fill="#fff" stroke="#cf6127" stroke-width="5"/><path d="M80 44V26M80 44l12 8" stroke="#2e2117" stroke-width="4" stroke-linecap="round"/><rect x="72" y="6" width="16" height="8" rx="2" fill="#cf6127"/>`,
+ 'Flashcards':`<rect width="160" height="80" fill="#dfe8cf"/><rect x="44" y="14" width="60" height="44" rx="6" fill="#fff" transform="rotate(-8 74 36)" stroke="#c9bfa8"/><rect x="58" y="18" width="60" height="44" rx="6" fill="#fffaf0" stroke="#4f7a3a" stroke-width="2"/><text x="88" y="45" font-size="13" text-anchor="middle" font-family="Georgia" fill="#2e2117">step</text>`,
+ 'Four groups':`<rect width="160" height="80" fill="#c99a5b"/>${[...Array(8)].map((_,k)=>`<rect x="${14+(k%4)*34}" y="${12+Math.floor(k/4)*30}" width="28" height="24" rx="4" fill="${k<4?'#6e3a62':'#f6ecd8'}"/>`).join('')}`,
+ 'Guess the word':`<rect width="160" height="80" fill="#efe3f0"/>${['#4f7a3a','#d9b23c','#9a9a9a','#4f7a3a','#4f7a3a'].map((c,k)=>`<rect x="${20+k*25}" y="28" width="21" height="24" rx="3" fill="${c}"/>`).join('')}`,
+ 'Listen and choose':`<rect width="160" height="80" fill="#cfe1ee"/><path d="M60 30h10l14-12v44L70 50H60Z" fill="#2f6f9a"/><path d="M92 28q8 12 0 24M100 20q16 20 0 40" stroke="#2f6f9a" stroke-width="4" fill="none" stroke-linecap="round"/>`};
+const fichas=['The climb','Word rain','Memory','Beat the clock','Flashcards','Four groups','Guess the word','Listen and choose'];
+document.getElementById('mC').innerHTML=fichas.map((t,k)=>`<div class="ficha${k==0?' grande':''}"><svg viewBox="0 0 160 80" role="img" aria-label="${t}">${dib[t]}</svg><b>${k==0?'Today: '+t:t}</b></div>`).join('');
+const notas=[['A · Secciones por tipo',[['Cambio que se nota',45],['Trabajo',25],['Riesgo de romper algo',10]]],
+ ['B · Cada juego con su forma',[['Cambio que se nota',95],['Trabajo',90],['Riesgo de romper algo',55]]],
+ ['C · Lista con dibujos',[['Cambio que se nota',60],['Trabajo',45],['Riesgo de romper algo',10]]]];
+document.getElementById('cmp').innerHTML=notas.map(([t,f])=>`<div class="g"><h3>${t}</h3><div class="barras">${f.map(([n,v])=>`<span>${n}</span><div class="b"><span style="width:${v}%"></span></div>`).join('')}</div></div>`).join('');
+}
+</script>
+</body></html>

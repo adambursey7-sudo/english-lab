@@ -241,5 +241,80 @@
 .voc-escribir-lluvia .campo { width: 100%; font-size: 1.05rem; }
 .voc-escribir-lluvia .campo.mal { animation: voc-temblor .4s; }
 
+/* ---- La sala de juegos: secciones con color, dibujos y lo que lleva cada uno (secciones.ts, Dibujos.tsx) ---- */
+.voc-juegos { display: grid; gap: 14px; }
+.voc-juegos > h2 { margin-bottom: 0; }
+.voc-mi-progreso { display: grid; grid-template-columns: auto 1fr; align-items: center; gap: 6px 12px; padding: 12px 14px; border-radius: 12px; background: var(--paper2); border: 1px solid var(--line); }
+.voc-mi-progreso > b { font-family: var(--display); font-size: 30px; line-height: 1; color: var(--ok); }
+.voc-mi-progreso > span:not(.voc-barra-juego) { font-size: 14.5px; }
+.voc-mi-progreso .voc-barra-juego { grid-column: 1 / -1; height: 10px; }
+.voc-barra-juego { position: relative; display: block; height: 7px; border-radius: 999px; background: var(--line); overflow: hidden; }
+.voc-barra-juego i { position: absolute; left: 0; top: 0; bottom: 0; border-radius: 999px; }
+.voc-barra-juego .vista { background: var(--marker); }
+.voc-barra-juego .sabida { background: var(--ok); }
+.voc-saltos { display: flex; gap: 6px; overflow-x: auto; padding-bottom: 2px; scrollbar-width: none; }
+.voc-saltos button { flex: none; display: inline-flex; align-items: center; gap: 6px; min-height: 40px; padding: 4px 12px 4px 8px; border: 0; border-radius: 999px; color: #fff; font: inherit; font-size: 14px; font-weight: 700; cursor: pointer; }
+.voc-icono { width: 22px; height: 22px; flex: none; }
+.voc-seccion { display: grid; gap: 8px; scroll-margin-top: 12px; }
+.voc-seccion > h3 { margin: 6px 0 0; display: flex; align-items: center; gap: 8px; padding: 8px 12px; border-radius: 12px; background: var(--sec); color: #fff; font-family: var(--display); font-size: 19px; }
+.voc-rejilla-juegos { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+@media (min-width: 640px) { .voc-rejilla-juegos { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.tarjeta.voc-ficha-juego { display: flex; flex-direction: column; align-items: stretch; gap: 4px; padding: 0 0 10px; overflow: hidden; border-color: color-mix(in srgb, var(--sec) 35%, var(--line)); cursor: pointer; }
+.voc-ficha-juego .voc-dibujo { display: block; width: 100%; height: auto; aspect-ratio: 2 / 1; margin-bottom: 4px; }
+.voc-ficha-juego b, .voc-ficha-juego small, .voc-ficha-juego .voc-cuanto { padding: 0 10px; }
+.voc-ficha-juego b { font-size: 15.5px; line-height: 1.2; }
+.voc-ficha-juego small { font-size: 13px; line-height: 1.3; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.voc-cuanto { display: grid; gap: 4px; margin-top: auto; padding-top: 4px; font-size: 12.5px; font-weight: 600; color: var(--ink2); }
+.tarjeta.voc-ficha-juego:disabled { cursor: default; opacity: .6; }
+.tarjeta.voc-ficha-juego:disabled .voc-dibujo { filter: grayscale(1); }
+
+/* Dentro del juego: la barra de avance con el color de su sección. */
+[class*='voc-forma-'] .voc-avance span { background: var(--sec); }
+
+/* Forma «cartas»: tapete verde y cartas de papel con borde dorado. */
+.voc-forma-cartas .voc-juego { padding: 14px 12px; border-radius: 16px; background: radial-gradient(circle at 50% 20%, #3f6b3a, #22401f); color: #f3ead6; }
+.voc-forma-cartas .voc-juego > .silencio, .voc-forma-cartas .voc-marcador, .voc-forma-cartas .voc-juego > p { color: #f3ead6; }
+.voc-forma-cartas .voc-juego .hoja { background: #fffaf0; color: #3b2519; border: 3px solid #e7c873; box-shadow: 0 6px 0 #0003; }
+.voc-forma-cartas .voc-juego .hoja .silencio { color: #7a6150; }
+.voc-forma-cartas .voc-carta:not(.abierta):not(.ok) { background: repeating-linear-gradient(45deg, #8b2f24 0 7px, #a5402f 7px 14px); border: 3px solid #f3e6c8; color: #f3e6c8; box-shadow: 0 4px 0 #0004; }
+.voc-forma-cartas .voc-carta.abierta:not(.ok) { background: #fffaf0; border: 3px solid #e7c873; color: #3b2519; }
+.voc-forma-cartas .voc-carta.ok { border-width: 3px; }
+.voc-forma-cartas .voc-carta { min-height: 96px; }
+.voc-forma-cartas .voc-opcion { min-height: 60px; box-shadow: 0 4px 0 #0004; }
+.voc-forma-cartas .voc-opcion:not(.ok):not(.ko):not([aria-pressed='true']) { background: #fffaf0; border: 2px solid #e7c873; color: #3b2519; }
+.voc-forma-cartas .voc-verdad { transform: rotate(-1.5deg); }
+.voc-forma-cartas .voc-vf .btn { box-shadow: 0 4px 0 #0004; }
+.voc-forma-cartas .voc-juego > .btn.sec, .voc-forma-cartas .voc-vf .btn.sec { background: #fffaf0; border-color: #e7c873; color: #3b2519; }
+.voc-forma-cartas .voc-respuesta { color: var(--ink); }
+
+/* Forma «tablero»: tablero de madera y piezas que se tocan. */
+.voc-forma-tablero .voc-juego { padding: 12px; border-radius: 16px; background: #c99a5b; box-shadow: inset 0 0 0 4px #a87b42; color: #3b2519; }
+.voc-forma-tablero .voc-juego > .silencio, .voc-forma-tablero .voc-marcador { color: #3b2519; }
+.voc-forma-tablero .voc-juego .hoja { background: #f6ecd8; color: #3b2519; border-color: #a87b42; }
+.voc-forma-tablero .voc-juego .hoja .silencio { color: #6e5236; }
+.voc-forma-tablero .voc-opcion, .voc-forma-tablero .voc-casilla { border-radius: 9px; box-shadow: 0 4px 0 #8a6334; }
+.voc-forma-tablero .voc-opcion:not(.ok):not(.ko):not([aria-pressed='true']), .voc-forma-tablero .voc-casilla:not([aria-pressed='true']) { background: #fff7e6; border-color: #d9b77d; color: #3b2519; }
+.voc-forma-tablero .voc-casilla[aria-pressed='true'], .voc-forma-tablero .voc-opcion[aria-pressed='true']:not(.ok):not(.ko) { background: var(--sec); border-color: var(--sec); color: #fff; }
+.voc-forma-tablero .voc-letra { border-color: #a87b42; }
+.voc-forma-tablero .voc-letra:not(.bien):not(.otra):not(.no) { background: #fff7e6; color: #3b2519; }
+.voc-forma-tablero .voc-teclado button:not(.bien):not(.otra):not(.no) { background: #f6ecd8; color: #3b2519; box-shadow: 0 3px 0 #8a6334; }
+.voc-forma-tablero .voc-respuesta { color: var(--ink); }
+
+/* Forma «carrera»: marcador de pista, carriles y botones con salida de color. */
+.voc-forma-carrera .voc-marcador { padding: 8px 14px; border-radius: 12px; background: #4a4e54; color: #fff; }
+.voc-forma-carrera .voc-marcador b { color: #f3d27c; }
+.voc-forma-carrera .voc-marcador .poco { color: #ff8f6b; }
+.voc-forma-carrera .voc-avance { height: 12px; background: repeating-linear-gradient(90deg, #4a4e54 0 14px, #5c6168 14px 28px); }
+.voc-forma-carrera .voc-opcion { border-left: 6px solid var(--sec); }
+.voc-forma-carrera .voc-monte, .voc-forma-carrera .voc-cielo { box-shadow: 0 0 0 3px var(--sec); }
+.voc-carrera { display: grid; padding: 4px 8px; border-radius: 12px; background: #5a5f66; }
+.voc-carrera .carril { position: relative; height: 38px; border-bottom: 2px dashed #ffffff70; background: linear-gradient(90deg, transparent calc(100% - 12px), #fff calc(100% - 12px)); }
+.voc-carrera .carril:last-child { border-bottom: 0; }
+.voc-carrera .carril small { position: absolute; left: 8px; top: 10px; color: #fff; font-size: 13px; }
+.voc-carrera .corredor { position: absolute; top: 4px; display: grid; place-items: center; width: 34px; height: 28px; border-radius: 14px; font-size: 11px; font-weight: 800; color: #2e2117; transition: left .3s ease-out; }
+.voc-carrera .corredor.yo { background: #f3d27c; }
+.voc-carrera .corredor.mejor { background: #cfd8e3; }
+@media (prefers-reduced-motion: reduce) { .voc-carrera .corredor { transition: none; } }
+
 /* Palabras de más de nueve letras (nevertheless, consequence): caben enteras en un móvil de 360 px. */
 .voc-casilla.larga { font-size: clamp(10.5px, 3.1vw, 14px); letter-spacing: -.02em; }

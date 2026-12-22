@@ -341,15 +341,37 @@ export function Parejas({ palabras, onPalabra, onFin }: Avisos & { palabras: Fic
 
 const SEGUNDOS = 60;
 
-export function Contrarreloj({ palabras, onPalabra, onFin }: Avisos & { palabras: Ficha[] }) {
+const claveRecord = (perfilId: string) => `english-lab.record-contrarreloj:${perfilId}`;
+function leerRecord(perfilId?: string): number {
+  if (!perfilId) return 0;
+  try { return Math.max(0, Number(localStorage.getItem(claveRecord(perfilId))) || 0); } catch { return 0; }
+}
+
+/** La pista: el corredor avanza con cada acierto y la otra marca es su mejor minuto hasta hoy. */
+function Pista({ aciertos, record }: { aciertos: number; record: number }) {
+  const largo = Math.max(10, record, aciertos) + 2;
+  const sitio = (n: number) => `calc(${(n / largo) * 100}% - ${(n / largo) * 34}px)`;
+  return (
+    <div className="voc-carrera" role="img" aria-label={record ? `You: ${aciertos}. Your best: ${record}` : `You: ${aciertos}`}>
+      <div className="carril"><span className="corredor yo" style={{ left: sitio(aciertos) }}>You</span></div>
+      <div className="carril">{record > 0 ? <span className="corredor mejor" style={{ left: sitio(record) }}>Best</span> : <small>First race: set your best!</small>}</div>
+    </div>
+  );
+}
+
+export function Contrarreloj({ palabras, perfilId, onPalabra, onFin }: Avisos & { palabras: Ficha[]; perfilId?: string }) {
   const vecinasDe = useVecinas();
   const [i, setI] = useState(0);
   const [quedan, setQuedan] = useState(SEGUNDOS);
   const [aciertos, setAciertos] = useState(0);
   const [elegida, setElegida] = useState<string | null>(null);
+  const [record] = useState(() => leerRecord(perfilId));
   const luego = useLuego();
   const p = palabras[i];
   const acabado = quedan <= 0 || !p;
+  useEffect(() => {
+    if (acabado && perfilId && aciertos > record) try { localStorage.setItem(claveRecord(perfilId), String(aciertos)); } catch { /* sin sitio: no pasa nada */ }
+  }, [acabado]); // eslint-disable-line react-hooks/exhaustive-deps
   // Con la hora de final, no restando de uno en uno: si el móvil se duerme, el reloj sigue siendo verdad.
   useEffect(() => {
     const fin = Date.now() + SEGUNDOS * 1000;
@@ -360,7 +382,8 @@ export function Contrarreloj({ palabras, onPalabra, onFin }: Avisos & { palabras
   if (acabado) {
     return (
       <div className="voc-juego">
-        <p className="voc-respuesta ok" role="status"><b>{palabras[i] ? 'Time is up!' : 'You did them all!'}</b><span>{aciertos} right {aciertos === 1 ? 'answer' : 'answers'} in one minute</span></p>
+        <p className="voc-respuesta ok" role="status"><b>{palabras[i] ? 'Time is up!' : 'You did them all!'}</b><span>{aciertos} right {aciertos === 1 ? 'answer' : 'answers'} in one minute{aciertos > record && record > 0 ? '. New best!' : record > 0 ? `. Your best: ${record}` : ''}</span></p>
+        <Pista aciertos={aciertos} record={record} />
         <button type="button" className="btn" autoFocus onClick={onFin}>See how you did</button>
       </div>
     );
@@ -376,6 +399,7 @@ export function Contrarreloj({ palabras, onPalabra, onFin }: Avisos & { palabras
   return (
     <div className="voc-juego">
       <div className="voc-marcador"><span>{aciertos} right</span><b className={quedan <= 10 ? 'poco' : ''}>{quedan} s</b></div>
+      <Pista aciertos={aciertos} record={record} />
       <div className="hoja voc-pregunta">
         <p className="voc-significado">{primera(p)}</p>
         <div className="voc-opciones">

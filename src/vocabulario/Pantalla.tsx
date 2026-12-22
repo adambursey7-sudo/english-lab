@@ -1,12 +1,14 @@
 import { AvisoJuego } from '../componentes/AvisoJuego';
-import { useMemo, useRef, useState } from 'react';
+import { useMemo, useRef, useState, type CSSProperties } from 'react';
+import { DibujoJuego, Icono } from './Dibujos';
+import { FORMA, SECCIONES, seccionDe } from './secciones';
 import type { Perfil } from '../motor/perfiles';
 import { nuevoId } from '../motor/intentos';
 import { sonar } from '../motor/sonidos';
 import { VOCABULARIO, type Ficha } from './datos';
 import { cerrarAbierta, guardarAbierta, subirRondas } from './envio';
 import { Adivina, Contrarreloj, Emparejar, Escalada, Grupos, ListaEnJuego, Lluvia, Parejas, Serie, Verdad } from './Juegos';
-import { apuntar, JUEGOS, leerDias, leerTarjetas, montarGrupos, palabrasDeRonda, POR_RONDA_DIA, primera, rondaDelDia, sirve, type JuegoSuelto, type Paso, type TipoJuego } from './motor';
+import { APRENDIDA, apuntar, JUEGOS, leerDias, leerTarjetas, montarGrupos, palabrasDeRonda, POR_RONDA_DIA, primera, rondaDelDia, sirve, type JuegoSuelto, type Paso, type TipoJuego } from './motor';
 import { CIMA_TEIDE, deHoy, METROS_ACIERTO, PARADAS, preferencia, registro, teide, type Acierto } from './registro';
 import './vocabulario.css';
 import { Estilo, TarjetaEstilo } from '../estilo/Pantalla';
@@ -94,8 +96,10 @@ export function Vocabulario({ perfil, abrir = 'juegos', onSalir }: { perfil: Per
 
   const titulo = partida ? (partida.que === 'ronda' ? 'Daily round' : partida.que === 'repaso' ? 'Review' : JUEGOS.find((j) => j.id === partida.que)!.titulo) : verRegistro ? 'My words' : 'Vocabulary';
   const volver = partida ? salir : verRegistro && abrir !== 'registro' ? () => setVerRegistro(false) : onSalir;
+  // Un juego suelto lleva el color de su sección y su forma; la ronda del día y el repaso, el aspecto de siempre.
+  const suelto = partida && partida.que !== 'ronda' && partida.que !== 'repaso' ? partida.que : null;
   const cabecera = (
-    <header className="cabecera aula compacta tono-prueba">
+    <header className="cabecera aula compacta tono-prueba" style={suelto && !fin ? { background: seccionDe(suelto).color } : undefined}>
       <div className="cabecera-dentro">
         <div style={{ minWidth: 0 }}>
           <div className="sub">{partida ? `Vocabulary · ${partida.que === 'repaso' ? 'My words' : lista?.corto ?? 'All'}` : verRegistro ? 'Vocabulary' : 'Words, phrasal verbs and prepositions'}</div>
@@ -139,11 +143,11 @@ export function Vocabulario({ perfil, abrir = 'juegos', onSalir }: { perfil: Per
     return (
       <div className="app">
         {cabecera}
-        <main className="contenido" key={partida.id}>
+        <main className={`contenido${suelto ? ` voc-forma-${FORMA[suelto]} voc-juego-${suelto}` : ''}`} key={partida.id} style={suelto ? ({ '--sec': seccionDe(suelto).color } as CSSProperties) : undefined}>
           <ListaEnJuego.Provider value={lista}>
           {partida.que === 'emparejar' ? <Emparejar palabras={partida.palabras} {...avisos} />
             : partida.que === 'parejas' ? <Parejas palabras={partida.palabras} {...avisos} />
-              : partida.que === 'contrarreloj' ? <Contrarreloj palabras={partida.palabras} {...avisos} />
+              : partida.que === 'contrarreloj' ? <Contrarreloj palabras={partida.palabras} perfilId={perfil.id} {...avisos} />
                 : partida.que === 'escalada' ? <Escalada palabras={partida.palabras} {...avisos} />
                   : partida.que === 'verdad' ? <Verdad palabras={partida.palabras} {...avisos} />
                     : partida.que === 'adivina' ? <Adivina palabras={partida.palabras} {...avisos} />
@@ -167,6 +171,16 @@ export function Vocabulario({ perfil, abrir = 'juegos', onSalir }: { perfil: Per
     );
   }
 
+  // Lo que lleva cada uno, de sus tarjetas de palabras (ya guardadas): practicadas = vistas alguna vez; aprendidas = en la última caja.
+  const t = leerTarjetas(perfil.id);
+  const progreso = (ps: Ficha[]) => ({ total: ps.length, vistas: ps.filter((p) => t[p.id]).length, aprendidas: ps.filter((p) => (t[p.id]?.caja ?? 0) >= APRENDIDA).length });
+  const deLista = progreso(palabras);
+  const barra = (g: ReturnType<typeof progreso>) => (
+    <span className="voc-barra-juego" aria-hidden="true">
+      <i className="vista" style={{ width: `${g.total ? (g.vistas / g.total) * 100 : 0}%` }} />
+      <i className="sabida" style={{ width: `${g.total ? (g.aprendidas / g.total) * 100 : 0}%` }} />
+    </span>
+  );
   const fila = (cual: 'curso' | 'everyday') => VOCABULARIO.listas.filter((l) => l.fila === cual).map((l) => (
     <button key={l.id} type="button" className="ficha" aria-pressed={l.id === listaId} onClick={() => cambiarLista(l.id)}>{cual === 'everyday' ? l.corto.replace(/^Everyday /, '') : l.corto}</button>
   ));
@@ -193,20 +207,41 @@ export function Vocabulario({ perfil, abrir = 'juegos', onSalir }: { perfil: Per
           <button type="button" className="btn" onClick={() => jugar('ronda')}>Start</button>
           <button type="button" className="btn sec" onClick={abrirRegistro}>My words</button>
         </section>
-        <section className="bloque">
+        <section className="bloque voc-juegos">
           <h2>Games</h2>
-          <div className="lista">
-            {JUEGOS.map((j) => {
-              const hay = j.id === 'grupos' ? hayGrupos : palabras.filter((p) => sirve(j.id, p)).length >= 4;
-              return (
-                <button key={j.id} type="button" className="tarjeta" disabled={!hay} onClick={() => jugar(j.id)}>
-                  <b>{j.titulo}</b>
-                  <small>{hay ? j.descripcion : 'Not enough words of this type in the chosen list'}</small>
-                  <span className="flecha" aria-hidden="true">›</span>
-                </button>
-              );
-            })}
+          <div className="voc-mi-progreso">
+            <b>{deLista.total ? Math.round((deLista.aprendidas / deLista.total) * 100) : 0}%</b>
+            <span>learnt in {lista ? lista.corto : 'All'}: <strong>{deLista.aprendidas}</strong> of {deLista.total} words. You have practised {deLista.vistas}.</span>
+            {barra(deLista)}
           </div>
+          <div className="voc-saltos" role="group" aria-label="Kinds of games">
+            {SECCIONES.map((s) => (
+              <button key={s.id} type="button" style={{ background: s.color }} onClick={() => document.getElementById(`juegos-${s.id}`)?.scrollIntoView({ behavior: 'smooth', block: 'start' })}>
+                <Icono icono={s.icono} />{s.titulo}
+              </button>
+            ))}
+          </div>
+          {SECCIONES.map((s) => (
+            <section key={s.id} id={`juegos-${s.id}`} className="voc-seccion" style={{ '--sec': s.color } as CSSProperties}>
+              <h3><Icono icono={s.icono} />{s.titulo}</h3>
+              <div className="lista voc-rejilla-juegos">
+                {s.juegos.map((id) => {
+                  const j = JUEGOS.find((x) => x.id === id)!;
+                  const suyas = id === 'grupos' ? palabras : palabras.filter((p) => sirve(id, p));
+                  const hay = id === 'grupos' ? hayGrupos : suyas.length >= 4;
+                  const g = progreso(suyas);
+                  return (
+                    <button key={id} type="button" className="tarjeta voc-ficha-juego" disabled={!hay} onClick={() => jugar(id)}>
+                      <DibujoJuego id={id} />
+                      <b>{j.titulo}</b>
+                      <small>{hay ? j.descripcion : 'Not enough words of this type in the chosen list'}</small>
+                      {hay && <span className="voc-cuanto" title={`${g.vistas} practised`}>{g.aprendidas} of {g.total} learnt{barra(g)}</span>}
+                    </button>
+                  );
+                })}
+              </div>
+            </section>
+          ))}
         </section>
       </main>
     </div>
