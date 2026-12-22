@@ -356,7 +356,13 @@ preguntas). C 1.837/7.546, nada por mirar. AUDIOS del bloque 4 HECHOS para todas
 - Filtros: salida/ver-frases-v12.mjs (frases con otra opción que vale) y salida/filtrar-def-v12.mjs.
 - Repaso a ciegas de lo cambiado: tandas/frases-v12b (247 → 116 dudosas, ninguna de las cambiadas). 817 pruebas, tsc OK.
 
-SIGUIENTE: BLOQUE 4 (2): ngsl-b1 y ngsl-b2 (1.703 palabras: partir si hace falta, máx. 1.500), luego nawl y frecuencia.
+VUELTA 13 HECHA (22/12): BLOQUE 4 (2): ngsl-b1 (743 palabras, 1.562 preguntas). C 2.482/7.546, nada por mirar.
+- salida/arreglos-v13.py y arreglos-v13c.py (segundo repaso): 81 frases, 3 definiciones (leg, cat, joint), 125 parejas
+  «=» al final de ngsl-b1.txt. Repaso a ciegas: tandas/frases-v13b y v13c. 817 pruebas, tsc OK.
+
+SIGUIENTE: BLOQUE 4 (3): ngsl-b2 (960 palabras), luego nawl y frecuencia (máx. 1.500 por vuelta). Mismo método.
+
+(Antes) SIGUIENTE: BLOQUE 4 (2): ngsl-b1 y ngsl-b2 (1.703 palabras: partir si hace falta, máx. 1.500), luego nawl y frecuencia.
 Mismo método: tanda-frases.mjs → revisor-ciego.mjs → ver-frases/filtrar-def → arreglos → repaso → cuaderno.
 
 (Antes) SIGUIENTE: BLOQUE 4, todas las frases de todas las palabras (ver arriba), máximo 1.500 palabras por vuelta. Empezar por las
