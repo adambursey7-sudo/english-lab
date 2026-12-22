@@ -368,6 +368,9 @@ VUELTA 15 HECHA (22/12): BLOQUE 4 (4): nawl (925 palabras, 1.916 preguntas). C 4
 - salida/arreglos-v15.py: 75 frases (+sniff a mano), 3 definiciones (liver, bat, jazz), 135 parejas «=» al final de
   nawl.txt. Repaso a ciegas: tandas/frases-v15b. 817 pruebas, tsc OK.
 
+PARADO POR ADAM (22/12, ~23:05) a mitad de la vuelta 16 (revisor en 1.125/1.502 frases de frecuencia-3500/4000/4500).
+Lo hecho está en ciego-cache.json: al relanzar la misma orden, salta lo ya resuelto. Nada cambiado en las listas.
+
 SIGUIENTE: BLOQUE 4 (5): frecuencia-3500, 4000 y 4500 (~1.500), luego 5000, 5500 y 6000. Mismo método.
 
 (Antes) SIGUIENTE: BLOQUE 4 (4): nawl (925 palabras), luego frecuencia-3500 a 6000 (~500 cada una; dos o tres por vuelta,
