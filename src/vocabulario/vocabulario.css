@@ -300,7 +300,9 @@
 .voc-forma-cartas .voc-opcion:not(.ok):not(.ko):not([aria-pressed='true']) { background: #fffaf0; border: 2px solid #e7c873; color: #3b2519; }
 .voc-forma-cartas .voc-verdad { transform: rotate(-1.5deg); }
 .voc-forma-cartas .voc-vf .btn { box-shadow: 0 4px 0 #0004; }
-.voc-forma-cartas .voc-juego > .btn.sec, .voc-forma-cartas .voc-vf .btn.sec { background: #fffaf0; border-color: #e7c873; color: #3b2519; }
+.voc-forma-cartas .voc-juego > .btn.sec, .voc-forma-cartas .voc-vf .btn.sec,
+/* La tarjeta es clara también de noche: sus botones (Listen, Slower) no pueden tomar el color de noche. */
+.voc-forma-cartas .voc-juego .hoja .btn.sec { background: #fffaf0; border-color: #e7c873; color: #3b2519; }
 .voc-forma-cartas .voc-respuesta { color: var(--ink); }
 
 /* Forma «tablero»: tablero de madera y piezas que se tocan. */
@@ -315,6 +317,9 @@
 .voc-forma-tablero .voc-letra:not(.bien):not(.otra):not(.no) { background: #fff7e6; color: #3b2519; }
 .voc-forma-tablero .voc-teclado button:not(.bien):not(.otra):not(.no) { background: #f6ecd8; color: #3b2519; box-shadow: 0 3px 0 #8a6334; }
 .voc-forma-tablero .voc-respuesta { color: var(--ink); }
+/* El tablero es de madera clara también de noche: sus botones secundarios y la palabra que se monta, en oscuro. */
+.voc-forma-tablero .voc-juego .btn.sec { background: #f6ecd8; border-color: #a87b42; color: #3b2519; }
+.voc-forma-tablero .voc-juego .hoja .voc-montado { color: #6e5236; }
 
 /* Forma «carrera»: marcador de pista, carriles y botones con salida de color. */
 .voc-forma-carrera .voc-marcador { padding: 8px 14px; border-radius: 12px; background: #4a4e54; color: #fff; }

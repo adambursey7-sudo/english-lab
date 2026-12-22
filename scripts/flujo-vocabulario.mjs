@@ -87,7 +87,9 @@ async function contestar(p, bien) {
     const prep = /preposition/.test(enunciado);
     const q = todas.find((x) => (prep ? x.tipo === 'prep' && m.fraseSinPreposicion(x) === frase : m.fraseConHueco(x) === frase));
     const buenas = prep ? m.preposicionesDe(q) : q.formas ? [m.tapada(q)] : [q.dice];
-    [...document.querySelectorAll('.voc-opcion')].find((b) => buenas.includes(b.textContent) === bien).click();
+    const elegida = [...document.querySelectorAll('.voc-opcion')].find((b) => buenas.includes(b.textContent) === bien);
+    if (!elegida) throw new Error(`No encuentro la ${bien ? 'buena' : 'mala'}: «${frase}» · ${enunciado} · opciones ${[...document.querySelectorAll('.voc-opcion')].map((b) => b.textContent).join(', ')} · buenas ${buenas.join(', ')} · palabra ${q?.id}`);
+    elegida.click();
     return { juego: prep ? 'preposicion' : /family/.test(enunciado) ? 'familias' : 'completar' };
   }, bien);
   if (que.formas) { const [a, b] = await p.locator('.voc-formas input').all(); await a.fill(que.formas[0]); await b.fill(que.formas[1]); await p.locator('.voc-escribir .btn[type=submit]').click(); }
@@ -123,8 +125,8 @@ const BONO = 10;
   prueba('Un PIN que no es el suyo no entra', /Ese no es/.test(await e.locator('.aviso-pin').innerText()) && (await e.locator('.contenido.inicio').count()) === 0);
   await foto(e, '0-pin-malo');
   await teclear('1234');
-  await e.waitForSelector('.contenido.inicio .voc-ronda', { timeout: 10000 }).catch(() => {});
-  prueba('Con su PIN entra y se queda dentro', (await e.locator('.voc-ronda').count()) === 1 && (await e.evaluate(() => localStorage.getItem('english-lab.sesion'))) === 'aroa:1234');
+  await e.waitForSelector('.contenido.inicio', { timeout: 10000 }).catch(() => {});
+  prueba('Con su PIN entra y se queda dentro', (await e.locator('.contenido.inicio').count()) === 1 && (await e.evaluate(() => localStorage.getItem('english-lab.sesion'))) === 'aroa:1234');
   prueba('La app que llega al móvil no lleva ninguna huella de PIN', !/[0-9a-f]{64}/.test(await (await fetch(`${APP}/src/motor/perfiles.ts`)).text()));
   // Un móvil que se quedó con el PIN de antes: al abrir la app se le saca y se le explica.
   await e.evaluate(() => localStorage.setItem('english-lab.sesion', 'aroa:0001'));
@@ -166,6 +168,8 @@ await foto(p, '1e-montana');
 await p.getByRole('button', { name: 'Show the podium' }).click();
 
 // ---- 2. Ronda del día: 10 palabras, dos falladas que vuelven ----
+// Desde la sala recogida (22/12) la ronda está en Games, no en el inicio.
+if ((await p.locator('.voc-ronda').count()) === 0) { await p.locator('nav button', { hasText: 'Games' }).click(); await p.waitForSelector('.voc-ronda'); }
 await p.locator('.voc-ronda .btn').first().click();
 const vistos = new Set();
 let vueltas = 0;

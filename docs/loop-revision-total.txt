@@ -319,7 +319,20 @@ VUELTA 5 HECHA (22/12): VERBOS IRREGULARES (66 verbos, 330 preguntas). A 636/644
 - scripts/tanda-verbos.mjs. Los solapes de grupo que dice el revisor no son error (el grupo no se pregunta).
 - Arreglos: truco y estribillo de «ride», patrón y truco de «said», «waked» fuera de las opciones (EXISTEN en verbos.ts).
 
-SIGUIENTE: bloque 1, ÚLTIMA VUELTA: JUGAR LO NUEVO EN MÓVIL (las 8 líneas A.aspecto.*). Levantar la app en otro puerto
+VUELTA 6 HECHA (22/12): LO NUEVO JUGADO EN MÓVIL, día y noche. A 644/644. BLOQUE 1 CERRADO.
+- scripts/flujo-noche.mjs (nuevo): día y noche, abre lo nuevo y los 16 juegos, mide el contraste (mínimo 3:1).
+  Se lanza con la app en 5292: VITE_URL_SERVIDOR=http://127.0.0.1:59999 node node_modules/vite/bin/vite.js --host 127.0.0.1
+  --port 5292 --strictPort; PLAYWRIGHT_CORE=C:/dev/e2e-herramientas/node_modules/playwright-core.
+- flujo-sala 26/26; flujo-mejoras 22/22 (arreglado: el hueco se lee de su caja y las palabras de la PAU con «~»).
+- flujo-vocabulario ESTÁ VIEJO desde el 19/12 (la ronda ya no está en el inicio, está en Games). Se arreglaron las dos
+  primeras paradas; desde la línea ~195 sigue buscando .voc-ronda en el inicio. Ponerlo al día en el bloque 2 (es el
+  que juega los 16 juegos).
+- Arreglos: contraste de noche en vocabulario.css (tarjeta de cartas y tablero). Capturas en docs/loop-revision/capturas.
+
+SIGUIENTE: BLOQUE 2, LOS 16 JUEGOS DE VERDAD (ver arriba lo que pide). Empezar por poner al día flujo-vocabulario.mjs
+y usarlo para jugar los 16 con varias listas; las líneas del cuaderno son B.juego.<juego>.<lista> y B.ronda.
+
+(Antes) SIGUIENTE: bloque 1, ÚLTIMA VUELTA: JUGAR LO NUEVO EN MÓVIL (las 8 líneas A.aspecto.*). Levantar la app en otro puerto
 (no el 4180) con datos falsos, en tamaño móvil (390x844), de día y de noche. Recorrer: secciones de color y dibujos;
 cartas, tablero y carrera; barra de «learnt»; récord de Beat the clock; botón «Practise like the exam»; lista de palabras
 en una línea que se despliega; los cinco tipos de juego en botones; llegar a los 16 juegos y a Exam style desde cualquier

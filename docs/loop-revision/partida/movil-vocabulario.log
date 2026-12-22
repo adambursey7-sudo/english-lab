@@ -1,0 +1,29 @@
+✔ Un PIN que no es el suyo no entra
+✔ Con su PIN entra y se queda dentro
+✔ La app que llega al móvil no lleva ninguna huella de PIN
+✔ Con el PIN antiguo guardado, se le pide el nuevo
+✔ La clasificación sale en el inicio, ordenada, con el bono del día — 1 Josito 27 | 2 Laurita 17 | 2 María 17
+✔ Empatadas, el mismo puesto
+✔ Quien aún no está en la lista sabe cómo entrar
+✔ Las insignias salen con lo que falta
+✔ Por destreza: el vocabulario sin el bono — 1 Josito 17 | 2 Laurita 7 | 2 María 7
+✔ Una destreza sin puntos lo dice
+✔ La montaña pone a todos
+✔ La ronda es de 10 y las falladas vuelven a salir — 8 of 10, 12 preguntas, juegos: phrasal, escuchar, completar, preposicion, dictado
+✔ Al acabar la ronda dice cuánto ha subido el Teide
+✔ Sus puntos suben a la clasificación, con los 10 del día — 1 Josito 27 | 2 Aroa 18 yo | 3 Laurita 17 | 3 María 17
+✔ Y le dice cuánto le falta o cuánto saca — 10 points to pass Josito. One round of the day gives you up to 10.
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+locator.innerText: Timeout 30000ms exceeded.
+Call log:
+[2m  - waiting for locator('.voc-ronda')[22m
+
+    at C:\dev\english-lab-t-mejoras\scripts\flujo-vocabulario.mjs:195:47 {
+  log: [ "  - waiting for locator('.voc-ronda')" ],
+  name: 'TimeoutError'
+}
+
+Node.js v24.19.0

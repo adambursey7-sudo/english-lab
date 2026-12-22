@@ -198,7 +198,10 @@ async function formacion() {
   const buenaAhora = () => p.evaluate(async () => {
     const m = await import('/src/formacion/motor.ts');
     const { TEXTOS } = await import('/src/formacion/frases.ts');
-    const v = document.querySelector('.voc-pregunta .voc-frase, .voc-pregunta .gra-parrafo').textContent.replace('?', '___').trim();
+    // El hueco se lee de su propia caja: los textos con preguntas de verdad («…tell the difference?») tienen otros «?».
+    const caja = document.querySelector('.voc-pregunta .voc-frase, .voc-pregunta .gra-parrafo').cloneNode(true);
+    caja.querySelector('.gra-hueco').textContent = '___';
+    const v = caja.textContent.trim();
     const x = [...m.ITEMS, ...TEXTOS.flatMap(m.itemsDeTexto)].find((i) => i.frase === v || i.frase.replace('?', '') === v || i.frase.replace('?', '___').replace('___', '?') === v || i.frase.split('___')[0] === v.split('___')[0] && i.base === document.querySelector('.gra-clave').textContent);
     return m.buena(x);
   });
@@ -241,7 +244,7 @@ async function examen() {
   await juego(p, 'True or false, with evidence');
   const pistas = await p.evaluate(async () => {
     const { PAU } = await import('/src/estilo/textos.ts');
-    return PAU.flatMap((t) => [...t.verdades.map(([a, v, pr]) => [a, `${v}:${pr[0]}`]), ...t.palabras.map(([d, w]) => [d, w])]);
+    return PAU.flatMap((t) => [...t.verdades.map(([a, v, pr]) => [a, `${v}:${pr[0]}`]), ...t.palabras.map(([d, w]) => [d, w.split('~')[0].trim()])]);
   });
   const sol = new Map(pistas);
   for (let k = 0; k < 9 && (await p.locator('.nota-grande').count()) === 0; k++) {

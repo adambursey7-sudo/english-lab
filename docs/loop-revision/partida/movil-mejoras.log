@@ -1,0 +1,21 @@
+frase con otra forma: languages
+✔ El aviso de un juego llega al servidor — {"id":"adam__juego-completar-language__1","alumno":"adam","fecha":"2026-12-22T15:01:00.066Z","ejercicio":"juego-completar-language","n":1,"numero":0,"parte":0,"motivo":"respuesta-mal","comentario":"I think two answers are right · Pregunta: What is missing from the sentence How many (hueco) do you speak (idioma, lengua) · Opciones: relatives, languages, shells, cones · Da por buena: languages","respuesta":"relatives"}
+✔ Lleva la pregunta, las opciones y lo contestado
+✔ Y se lo dice al alumno
+✔ También desde la lista de falladas
+✔ Y desde la gramática
+✔ La parte de profesor enseña los avisos
+✔ «Ya revisado» lo quita
+✔ El juego dice qué lleva detrás
+✔ Al terminar propone tres para escribir
+✔ Salen con el writing y se marcan al usarlos
+✔ Step by step: una mal y las demás bien — 9 of 10
+page.evaluate: TypeError: Cannot read properties of undefined (reading 'correctas')
+    at Module.buena (http://127.0.0.1:5491/src/formacion/motor.ts:63:38)
+    at eval (eval at evaluate (:370:30), <anonymous>:6:14)
+    at async <anonymous>:396:30
+    at buenaAhora (C:\dev\english-lab-t-mejoras\scripts\flujo-mejoras.mjs:198:30)
+    at Object.formacion (C:\dev\english-lab-t-mejoras\scripts\flujo-mejoras.mjs:209:23)
+    at async file:///C:/dev/english-lab-t-mejoras/scripts/flujo-mejoras.mjs:339:85 {
+  log: []
+}
