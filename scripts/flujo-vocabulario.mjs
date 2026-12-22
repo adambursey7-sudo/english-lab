@@ -221,23 +221,50 @@ prueba('Cerrar la app a media ronda no pierde los puntos', (await misPuntos()) =
 // ---- 3. La sala: los dieciséis juegos ----
 await p.getByRole('button', { name: 'See the games' }).click();
 await foto(p, '5-sala', true);
-prueba('La sala tiene los dieciséis juegos', (await p.locator('.lista .tarjeta').count()) === 16);
-prueba('«Which words?» va en dos filas: tu curso y Everyday words', JSON.stringify(await p.locator('.voc-fila').allInnerTexts()) === JSON.stringify(['YOUR COURSE', 'EVERYDAY WORDS']) && (await p.getByRole('group', { name: 'Everyday words' }).locator('button').allInnerTexts()).join(' ') === 'A1 A2 B1 B2 Academic');
+// La sala abre recogida: el botón del examen, la lista elegida en una línea, la ronda y los cinco tipos de juego en grande.
+const aLaSala = async () => { if ((await p.locator('.voc-tipos').count()) === 0) await p.getByRole('button', { name: 'Back', exact: true }).click(); };
+const elegirLista = async (nombre) => {
+  await aLaSala();
+  if ((await p.locator('.voc-listas').count()) === 0) await p.locator('.voc-lista-actual').click();
+  await p.locator('.voc-listas').getByRole('button', { name: nombre, exact: true }).click();
+};
+const tarjetaDe = (titulo) => p.locator('.lista .tarjeta', { has: p.getByText(titulo, { exact: true }) });
+const alTipoDe = async (titulo) => { if ((await tarjetaDe(titulo).count()) === 0) { await aLaSala(); await p.locator('.voc-tipos button', { hasText: titulo }).click(); } };
+/** Todos los juegos, tipo a tipo: título → apagado. */
+const juegosDeLaSala = async () => {
+  await aLaSala();
+  const todos = {};
+  for (let i = 0; i < await p.locator('.voc-tipos button').count(); i++) {
+    await p.locator('.voc-tipos button').nth(i).click();
+    for (const [t, d] of await p.locator('.lista .tarjeta').evaluateAll((bs) => bs.map((b) => [b.querySelector('b').textContent, b.disabled]))) todos[t] = d;
+    await p.getByRole('button', { name: 'Back', exact: true }).click();
+  }
+  return todos;
+};
+prueba('La sala abre recogida: sin juegos a la vista, con los cinco tipos en botones grandes', (await p.locator('.lista .tarjeta').count()) === 0 && (await p.locator('.voc-tipos button').count()) === 5 && (await p.locator('.voc-listas').count()) === 0);
+prueba('La sala tiene los dieciséis juegos, repartidos en sus tipos', Object.keys(await juegosDeLaSala()).length === 16);
+await p.locator('.voc-lista-actual').click();
+await foto(p, '5-sala-listas', true);
+prueba('Al tocar la lista elegida salen todas, en dos filas: tu curso y Everyday words', JSON.stringify(await p.locator('.voc-fila').allInnerTexts()) === JSON.stringify(['YOUR COURSE', 'EVERYDAY WORDS']) && (await p.getByRole('group', { name: 'Everyday words' }).locator('button').allInnerTexts()).join(' ') === 'A1 A2 B1 B2 Academic');
 // En la fila «Everyday words» el botón va sin «Everyday» (A1, B2…).
-const esperado = await p.evaluate(async () => { const { VOCABULARIO } = await import('/src/vocabulario/datos.ts'); const m = await import('/src/vocabulario/motor.ts'); return VOCABULARIO.listas.map((l) => [l.fila === 'everyday' ? l.corto.replace(/^Everyday /, '') : l.corto, m.JUEGOS.map((g) => (g.id === 'grupos' ? m.montarGrupos(l.palabras) === null : l.palabras.filter((x) => m.sirve(g.id, x)).length < 4))]); });
+const esperado = await p.evaluate(async () => { const { VOCABULARIO } = await import('/src/vocabulario/datos.ts'); const m = await import('/src/vocabulario/motor.ts'); return VOCABULARIO.listas.map((l) => [l.fila === 'everyday' ? l.corto.replace(/^Everyday /, '') : l.corto, Object.fromEntries(m.JUEGOS.map((g) => [g.titulo, g.id === 'grupos' ? m.montarGrupos(l.palabras) === null : l.palabras.filter((x) => m.sirve(g.id, x)).length < 4]))]); });
 for (const [corto, apagados] of esperado) {
-  await p.getByRole('button', { name: corto, exact: true }).click();
-  const hay = await p.locator('.lista .tarjeta').evaluateAll((bs) => bs.map((b) => b.disabled));
-  prueba(`Juegos apagados en «${corto}» solo si no hay palabras`, JSON.stringify(hay) === JSON.stringify(apagados), `${hay.filter(Boolean).length} apagados`);
+  await elegirLista(corto);
+  prueba(`Al elegir «${corto}» la lista se recoge y queda escrita`, (await p.locator('.voc-listas').count()) === 0 && (await p.locator('.voc-lista-actual b').innerText()).replace(/^Everyday /, '') === corto);
+  const hay = await juegosDeLaSala();
+  prueba(`Juegos apagados en «${corto}» solo si no hay palabras`, Object.keys(apagados).every((t) => hay[t] === apagados[t]), `${Object.values(hay).filter(Boolean).length} apagados`);
 }
-await p.getByRole('button', { name: 'All', exact: true }).click();
+await elegirLista('All');
 // Las listas de la NGSL traen verbos irregulares corrientes (bet, freeze, swim…): con ellos Three forms ya se juega en «All».
-prueba('En «All» entran los verbos irregulares de la NGSL: Three forms se puede jugar', !(await p.locator('.lista .tarjeta', { has: p.getByText('Three forms', { exact: true }) }).isDisabled()));
-for (const titulo of await p.locator('.lista .tarjeta b').allInnerTexts()) {
+await alTipoDe('Three forms');
+await foto(p, '5-tipo', true);
+prueba('En «All» entran los verbos irregulares de la NGSL: Three forms se puede jugar', !(await tarjetaDe('Three forms').isDisabled()));
+for (const titulo of Object.keys(esperado[0][1])) {
   // Los juegos que en «All» salen apagados (Three forms) se juegan en la lista de verbos irregulares.
-  const aparte = await p.locator('.lista .tarjeta', { has: p.getByText(titulo, { exact: true }) }).isDisabled();
-  if (aparte) await p.getByRole('button', { name: 'Irregular verbs', exact: true }).click();
-  await p.locator('.lista .tarjeta', { has: p.getByText(titulo, { exact: true }) }).click();
+  await alTipoDe(titulo);
+  const aparte = await tarjetaDe(titulo).isDisabled();
+  if (aparte) { await elegirLista('Irregular verbs'); await alTipoDe(titulo); }
+  await tarjetaDe(titulo).click();
   await p.waitForSelector('.voc-juego');
   if (titulo === 'Match up' || titulo === 'Memory') {
     await foto(p, `6-${titulo}`);
@@ -429,7 +456,7 @@ for (const titulo of await p.locator('.lista .tarjeta b').allInnerTexts()) {
   const fin = (await p.locator('.cifra').innerText().catch(() => 'no termina')).replace(/\s+/g, ' ');
   prueba(`Juego terminado: ${titulo}`, /^\d+ of \d+$/.test(fin), fin);
   await p.getByRole('button', { name: 'See the games' }).click();
-  if (aparte) await p.getByRole('button', { name: 'All', exact: true }).click();
+  if (aparte) await elegirLista('All');
 }
 
 // ---- 4. El audio existe para todas ----

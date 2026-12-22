@@ -55,8 +55,18 @@ const foto = async (p, n, entera = false) => { await p.waitForTimeout(450); awai
 const cabe = async (p, donde) => { const d = await p.evaluate(() => document.documentElement.scrollWidth - innerWidth); if (d > 1) prueba(`Cabe en el móvil (${donde})`, false, `${d} px de más`); };
 
 const pestana = (p, texto) => p.locator('nav button', { hasText: texto }).click();
-const lista = (p, nombre) => p.getByRole('button', { name: nombre, exact: true }).click();
-const juego = (p, titulo) => p.locator('.lista .tarjeta', { has: p.getByText(titulo, { exact: true }) }).click();
+// La sala abre recogida: la lista se elige desplegando «Words» y los juegos están dentro de su tipo.
+const aLaSala = async (p) => { if ((await p.locator('.voc-tipos').count()) === 0) await p.getByRole('button', { name: 'Back', exact: true }).click(); };
+const lista = async (p, nombre) => {
+  await aLaSala(p);
+  if ((await p.locator('.voc-listas').count()) === 0) await p.locator('.voc-lista-actual').click();
+  await p.locator('.voc-listas').getByRole('button', { name: nombre, exact: true }).click();
+};
+const juego = async (p, titulo) => {
+  const tarjeta = p.locator('.lista .tarjeta', { has: p.getByText(titulo, { exact: true }) });
+  if ((await tarjeta.count()) === 0) { await aLaSala(p); await p.locator('.voc-tipos button', { hasText: titulo }).click(); }
+  await tarjeta.click();
+};
 const avisosDe = () => { const d = join(dir, 'datos', 'avisos'); return existsSync(d) ? readdirSync(d).flatMap((f) => { try { return [JSON.parse(readFileSync(join(d, f), 'utf8'))]; } catch { return []; } }) : []; };
 const hasta = async (cond, ms = 6000) => { for (let t = 0; t < ms; t += 200) { if (await cond()) return true; await espera(200); } return false; };
 const fallar = (p) => p.evaluate(async () => {
@@ -75,7 +85,7 @@ async function avisos() {
   const p = await movil('adam');
   await pestana(p, 'Games');
   await p.waitForTimeout(600);
-  if ((await p.locator('.voc-fila').count()) === 0) await p.getByRole('button', { name: 'See the games' }).click();
+  if ((await p.locator('.voc-tipos').count()) === 0) await p.getByRole('button', { name: 'See the games' }).click();
   await foto(p, '1-sala', true);
   await lista(p, 'A1');
   await juego(p, 'Complete the sentence');
@@ -137,7 +147,7 @@ async function conectores() {
   const p = await movil('adam');
   await pestana(p, 'Games');
   await p.waitForTimeout(600);
-  if ((await p.locator('.voc-fila').count()) === 0) await p.getByRole('button', { name: 'See the games' }).click();
+  if ((await p.locator('.voc-tipos').count()) === 0) await p.getByRole('button', { name: 'See the games' }).click();
   await lista(p, 'Linking words');
   await juego(p, 'Complete the sentence');
   await p.locator('.voc-opcion').first().click();
@@ -211,8 +221,8 @@ async function formacion() {
   }
   await pestana(p, 'Games');
   await p.waitForTimeout(500);
-  if ((await p.locator('.voc-fila').count()) === 0) await p.getByRole('button', { name: 'See the games' }).click();
-  await p.getByRole('button', { name: 'All', exact: true }).click();
+  if ((await p.locator('.voc-tipos').count()) === 0) await p.getByRole('button', { name: 'See the games' }).click();
+  await lista(p, 'All');
   await juego(p, 'Word families');
   prueba('Word families: cuatro opciones', (await p.locator('.voc-opcion').count()) === 4);
   await p.locator('.voc-opcion').first().click();
@@ -223,7 +233,7 @@ async function examen() {
   const p = await movil('maria');
   await pestana(p, 'Games');
   await p.waitForTimeout(500);
-  if ((await p.locator('.voc-fila').count()) === 0) await p.getByRole('button', { name: 'See the games' }).click();
+  if ((await p.locator('.voc-tipos').count()) === 0) await p.getByRole('button', { name: 'See the games' }).click();
   await foto(p, '5-sala');
   await p.getByRole('button', { name: 'Practise like the exam' }).click();
   prueba('Una alumna de la PAU ve primero la PAU', (await p.locator('.fichas .ficha[aria-pressed="true"]').innerText()) === 'PAU');
@@ -273,7 +283,7 @@ async function traducciones() {
   const p = await movil('adam');
   await pestana(p, 'Games');
   await p.waitForTimeout(600);
-  if ((await p.locator('.voc-fila').count()) === 0) await p.getByRole('button', { name: 'See the games' }).click();
+  if ((await p.locator('.voc-tipos').count()) === 0) await p.getByRole('button', { name: 'See the games' }).click();
   await lista(p, 'A1');
   // Lo que se ve → las palabras posibles, con la app de verdad.
   const candidatas = (vista, letras) => p.evaluate(async ([v, n]) => {

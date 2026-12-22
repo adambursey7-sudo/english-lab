@@ -75,9 +75,15 @@
 .voc-teide .bandera { fill: #e0603a; stroke: none; }
 .voc-subida { margin: 6px 0 0; font-weight: 700; color: var(--ok); }
 
-/* «Which words?» en dos filas. */
-.voc-fila { margin: 10px 0 4px; font-size: 13px; font-weight: 700; color: var(--ink2); text-transform: uppercase; letter-spacing: 0.04em; }
-.voc-nota { margin: 8px 0 0; font-size: 14px; }
+/* Qué palabras: recogido en una línea con la lista elegida; al tocarla salen todas, en dos filas. */
+.voc-lista-actual { display: flex; align-items: center; gap: 8px; width: 100%; min-height: 40px; padding: 6px 12px; border: 1.5px solid var(--line); border-radius: 12px; background: var(--paper2); color: var(--ink); font: inherit; font-size: 14.5px; text-align: left; cursor: pointer; }
+.voc-lista-actual span { color: var(--ink2); }
+.voc-lista-actual b { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.voc-lista-actual i { font-style: normal; font-size: 13px; font-weight: 600; color: var(--ink2); text-decoration: underline; }
+.voc-listas { display: grid; gap: 4px; padding: 2px 2px 0; }
+.voc-listas .fichas { gap: 6px; }
+.voc-fila { margin: 8px 0 2px; font-size: 12px; font-weight: 700; color: var(--ink2); text-transform: uppercase; letter-spacing: 0.04em; }
+.voc-nota { margin: 6px 0 0; font-size: 13px; }
 
 /* «My words». */
 .voc-registro .hoja { display: grid; gap: 8px; }
@@ -255,8 +261,18 @@
 .voc-saltos { display: flex; gap: 6px; overflow-x: auto; padding-bottom: 2px; scrollbar-width: none; }
 .voc-saltos button { flex: none; display: inline-flex; align-items: center; gap: 6px; min-height: 40px; padding: 4px 12px 4px 8px; border: 0; border-radius: 999px; color: #fff; font: inherit; font-size: 14px; font-weight: 700; cursor: pointer; }
 .voc-icono { width: 22px; height: 22px; flex: none; }
-.voc-seccion { display: grid; gap: 8px; scroll-margin-top: 12px; }
-.voc-seccion > h3 { margin: 6px 0 0; display: flex; align-items: center; gap: 8px; padding: 8px 12px; border-radius: 12px; background: var(--sec); color: #fff; font-family: var(--display); font-size: 19px; }
+/* Los tipos de juego, en botones grandes: se entra en uno y ahí salen sus juegos. */
+.voc-tipos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.voc-tipos button { display: grid; align-content: start; justify-items: start; gap: 4px; min-height: 124px; padding: 14px 12px 12px; border: 0; border-radius: 16px; color: #fff; font: inherit; text-align: left; cursor: pointer; box-shadow: 0 2px 0 #0003; transition: transform 0.1s ease; }
+.voc-tipos button:active { transform: scale(0.97); }
+.voc-tipos button:last-child:nth-child(odd) { grid-column: 1 / -1; min-height: 96px; }
+.voc-tipos .voc-icono { width: 38px; height: 38px; padding: 6px; border-radius: 12px; background: #ffffff2e; }
+.voc-tipos b { font-family: var(--display); font-size: 18px; line-height: 1.15; }
+.voc-tipos small { font-size: 12.5px; line-height: 1.3; opacity: .88; }
+@media (min-width: 640px) { .voc-tipos { grid-template-columns: repeat(3, minmax(0, 1fr)); } .voc-tipos button:last-child:nth-child(odd) { grid-column: auto; min-height: 124px; } }
+.voc-seccion { display: grid; gap: 8px; }
+.voc-otros-tipos { margin-top: 6px; }
+.voc-otros-tipos .voc-saltos { flex-wrap: wrap; overflow: visible; }
 .voc-rejilla-juegos { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
 @media (min-width: 640px) { .voc-rejilla-juegos { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 .tarjeta.voc-ficha-juego { display: flex; flex-direction: column; align-items: stretch; gap: 4px; padding: 0 0 10px; overflow: hidden; border-color: color-mix(in srgb, var(--sec) 35%, var(--line)); cursor: pointer; }

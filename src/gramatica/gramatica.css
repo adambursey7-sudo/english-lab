@@ -24,8 +24,7 @@
 .for-escribir .campo { width: 100%; text-align: center; }
 
 /* Exam style */
-.est-tarjeta { background: #e8e2f4; border-color: #b7a6d9; color: #2a2118; }
-.est-tarjeta p { color: #4b4060; }
+.btn.est-boton { min-height: 42px; padding: 6px 14px; font-size: 15px; background: #e8e2f4; border-color: #b7a6d9; color: #2a2118; }
 .est-pregunta .gra-parrafo { white-space: pre-line; }
 .est-fuera { color: var(--pen); font-weight: 700; }
 .est-texto { display: grid; gap: 6px; width: 100%; text-align: left; }

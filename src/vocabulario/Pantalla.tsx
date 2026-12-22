@@ -1,7 +1,7 @@
 import { AvisoJuego } from '../componentes/AvisoJuego';
 import { useMemo, useRef, useState, type CSSProperties } from 'react';
 import { DibujoJuego, Icono } from './Dibujos';
-import { FORMA, SECCIONES, seccionDe } from './secciones';
+import { FORMA, SECCIONES, seccionDe, type Seccion } from './secciones';
 import type { Perfil } from '../motor/perfiles';
 import { nuevoId } from '../motor/intentos';
 import { sonar } from '../motor/sonidos';
@@ -55,6 +55,9 @@ export function Vocabulario({ perfil, abrir = 'juegos', onSalir }: { perfil: Per
   const [partida, setPartida] = useState<Partida | null>(() => (abrir === 'ronda' ? montar('ronda') : null));
   const [verRegistro, setVerRegistro] = useState(abrir === 'registro');
   const [verEstilo, setVerEstilo] = useState(false);
+  // La sala abre recogida: la lista elegida en una línea (se despliega al tocarla) y los juegos por tipos; se entra en uno.
+  const [eligeLista, setEligeLista] = useState(false);
+  const [seccionId, setSeccionId] = useState<string | null>(null);
   const [fin, setFin] = useState<Resultado[] | null>(null);
   const resultados = useRef<Resultado[]>([]);
 
@@ -91,18 +94,21 @@ export function Vocabulario({ perfil, abrir = 'juegos', onSalir }: { perfil: Per
   };
   const cambiarLista = (id: string) => {
     setListaId(id);
+    setEligeLista(false);
     try { localStorage.setItem(claveLista(perfil.id), id); } catch { /* vale para esta vez */ }
   };
 
-  const titulo = partida ? (partida.que === 'ronda' ? 'Daily round' : partida.que === 'repaso' ? 'Review' : JUEGOS.find((j) => j.id === partida.que)!.titulo) : verRegistro ? 'My words' : 'Vocabulary';
-  const volver = partida ? salir : verRegistro && abrir !== 'registro' ? () => setVerRegistro(false) : onSalir;
+  const seccion = SECCIONES.find((x) => x.id === seccionId);
+  const abrirSeccion = (id: string | null) => { setSeccionId(id); window.scrollTo(0, 0); };
+  const titulo = partida ? (partida.que === 'ronda' ? 'Daily round' : partida.que === 'repaso' ? 'Review' : JUEGOS.find((j) => j.id === partida.que)!.titulo) : verRegistro ? 'My words' : seccion ? seccion.titulo : 'Vocabulary';
+  const volver = partida ? salir : verRegistro && abrir !== 'registro' ? () => setVerRegistro(false) : seccion && !verRegistro ? () => abrirSeccion(null) : onSalir;
   // Un juego suelto lleva el color de su sección y su forma; la ronda del día y el repaso, el aspecto de siempre.
   const suelto = partida && partida.que !== 'ronda' && partida.que !== 'repaso' ? partida.que : null;
   const cabecera = (
-    <header className="cabecera aula compacta tono-prueba" style={suelto && !fin ? { background: seccionDe(suelto).color } : undefined}>
+    <header className="cabecera aula compacta tono-prueba" style={suelto && !fin ? { background: seccionDe(suelto).color } : !partida && !verRegistro && seccion ? { background: seccion.color } : undefined}>
       <div className="cabecera-dentro">
         <div style={{ minWidth: 0 }}>
-          <div className="sub">{partida ? `Vocabulary · ${partida.que === 'repaso' ? 'My words' : lista?.corto ?? 'All'}` : verRegistro ? 'Vocabulary' : 'Words, phrasal verbs and prepositions'}</div>
+          <div className="sub">{partida ? `Vocabulary · ${partida.que === 'repaso' ? 'My words' : lista?.corto ?? 'All'}` : verRegistro ? 'Vocabulary' : seccion ? `Games · ${lista?.corto ?? 'All'}` : 'Words, phrasal verbs and prepositions'}</div>
           <div className="titulo">{titulo}</div>
         </div>
         <button type="button" className="btn chico sec claro mini" onClick={volver}>{partida ? 'Exit' : 'Back'}</button>
@@ -182,23 +188,74 @@ export function Vocabulario({ perfil, abrir = 'juegos', onSalir }: { perfil: Per
     </span>
   );
   const fila = (cual: 'curso' | 'everyday') => VOCABULARIO.listas.filter((l) => l.fila === cual).map((l) => (
-    <button key={l.id} type="button" className="ficha" aria-pressed={l.id === listaId} onClick={() => cambiarLista(l.id)}>{cual === 'everyday' ? l.corto.replace(/^Everyday /, '') : l.corto}</button>
+    <button key={l.id} type="button" className="ficha mini" aria-pressed={l.id === listaId} onClick={() => cambiarLista(l.id)}>{cual === 'everyday' ? l.corto.replace(/^Everyday /, '') : l.corto}</button>
   ));
+  const tarjetas = (s: Seccion) => (
+    <div className="lista voc-rejilla-juegos">
+      {s.juegos.map((id) => {
+        const j = JUEGOS.find((x) => x.id === id)!;
+        const suyas = id === 'grupos' ? palabras : palabras.filter((p) => sirve(id, p));
+        const hay = id === 'grupos' ? hayGrupos : suyas.length >= 4;
+        const g = progreso(suyas);
+        return (
+          <button key={id} type="button" className="tarjeta voc-ficha-juego" disabled={!hay} onClick={() => jugar(id)}>
+            <DibujoJuego id={id} />
+            <b>{j.titulo}</b>
+            <small>{hay ? j.descripcion : 'Not enough words of this type in the chosen list'}</small>
+            {hay && <span className="voc-cuanto" title={`${g.vistas} practised`}>{g.aprendidas} of {g.total} learnt{barra(g)}</span>}
+          </button>
+        );
+      })}
+    </div>
+  );
+
+  // Dentro de un tipo: solo sus juegos, con su color; abajo, los otros tipos para cambiar sin volver atrás.
+  if (seccion) {
+    return (
+      <div className="app">
+        {cabecera}
+        <main className="contenido">
+          <section className="voc-seccion" style={{ '--sec': seccion.color } as CSSProperties} aria-label={seccion.titulo}>
+            {tarjetas(seccion)}
+          </section>
+          <section className="bloque voc-otros-tipos">
+            <h3 className="voc-fila">Other kinds of games</h3>
+            <div className="voc-saltos" role="group" aria-label="Other kinds of games">
+              {SECCIONES.filter((s) => s.id !== seccion.id).map((s) => (
+                <button key={s.id} type="button" style={{ background: s.color }} onClick={() => abrirSeccion(s.id)}>
+                  <Icono icono={s.icono} />{s.titulo}
+                </button>
+              ))}
+            </div>
+          </section>
+        </main>
+      </div>
+    );
+  }
+
   return (
     <div className="app">
       {cabecera}
       <main className="contenido">
-        <TarjetaEstilo perfil={perfil} onEntrar={() => { setVerEstilo(true); window.scrollTo(0, 0); }} />
-        <section className="bloque">
-          <h2>Which words?</h2>
-          <div className="fichas" role="group" aria-label="All words">
-            <button type="button" className="ficha" aria-pressed={!lista} onClick={() => cambiarLista(TODAS)}>All</button>
-          </div>
-          <h3 className="voc-fila">Your course</h3>
-          <div className="fichas" role="group" aria-label="Your course">{fila('curso')}</div>
-          <h3 className="voc-fila">Everyday words</h3>
-          <div className="fichas" role="group" aria-label="Everyday words">{fila('everyday')}</div>
-          {!lista && <p className="silencio voc-nota">In All, your class words and the ones for your exam come first.</p>}
+        <TarjetaEstilo onEntrar={() => { setVerEstilo(true); window.scrollTo(0, 0); }} />
+        <section className="bloque voc-que-lista">
+          <button type="button" className="voc-lista-actual" aria-expanded={eligeLista} onClick={() => setEligeLista((v) => !v)}>
+            <span>Words</span>
+            <b>{lista ? lista.corto : 'All'}</b>
+            <i aria-hidden="true">{eligeLista ? 'Close' : 'Change'}</i>
+          </button>
+          {eligeLista && (
+            <div className="voc-listas">
+              <div className="fichas" role="group" aria-label="All words">
+                <button type="button" className="ficha mini" aria-pressed={!lista} onClick={() => cambiarLista(TODAS)}>All</button>
+              </div>
+              <h3 className="voc-fila">Your course</h3>
+              <div className="fichas" role="group" aria-label="Your course">{fila('curso')}</div>
+              <h3 className="voc-fila">Everyday words</h3>
+              <div className="fichas" role="group" aria-label="Everyday words">{fila('everyday')}</div>
+              <p className="silencio voc-nota">In All, your class words and the ones for your exam come first.</p>
+            </div>
+          )}
         </section>
         <section className="voc-ronda">
           <h2>Daily round</h2>
@@ -214,34 +271,15 @@ export function Vocabulario({ perfil, abrir = 'juegos', onSalir }: { perfil: Per
             <span>learnt in {lista ? lista.corto : 'All'}: <strong>{deLista.aprendidas}</strong> of {deLista.total} words. You have practised {deLista.vistas}.</span>
             {barra(deLista)}
           </div>
-          <div className="voc-saltos" role="group" aria-label="Kinds of games">
+          <div className="voc-tipos" role="group" aria-label="Kinds of games">
             {SECCIONES.map((s) => (
-              <button key={s.id} type="button" style={{ background: s.color }} onClick={() => document.getElementById(`juegos-${s.id}`)?.scrollIntoView({ behavior: 'smooth', block: 'start' })}>
-                <Icono icono={s.icono} />{s.titulo}
+              <button key={s.id} type="button" style={{ background: s.color }} onClick={() => abrirSeccion(s.id)}>
+                <Icono icono={s.icono} />
+                <b>{s.titulo}</b>
+                <small>{s.juegos.map((id) => JUEGOS.find((x) => x.id === id)!.titulo).join(' · ')}</small>
               </button>
             ))}
           </div>
-          {SECCIONES.map((s) => (
-            <section key={s.id} id={`juegos-${s.id}`} className="voc-seccion" style={{ '--sec': s.color } as CSSProperties}>
-              <h3><Icono icono={s.icono} />{s.titulo}</h3>
-              <div className="lista voc-rejilla-juegos">
-                {s.juegos.map((id) => {
-                  const j = JUEGOS.find((x) => x.id === id)!;
-                  const suyas = id === 'grupos' ? palabras : palabras.filter((p) => sirve(id, p));
-                  const hay = id === 'grupos' ? hayGrupos : suyas.length >= 4;
-                  const g = progreso(suyas);
-                  return (
-                    <button key={id} type="button" className="tarjeta voc-ficha-juego" disabled={!hay} onClick={() => jugar(id)}>
-                      <DibujoJuego id={id} />
-                      <b>{j.titulo}</b>
-                      <small>{hay ? j.descripcion : 'Not enough words of this type in the chosen list'}</small>
-                      {hay && <span className="voc-cuanto" title={`${g.vistas} practised`}>{g.aprendidas} of {g.total} learnt{barra(g)}</span>}
-                    </button>
-                  );
-                })}
-              </div>
-            </section>
-          ))}
         </section>
       </main>
     </div>

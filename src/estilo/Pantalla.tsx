@@ -202,15 +202,8 @@ function Verdad({ p, dada, onContestar }: { p: Extract<Paso, { tipo: 'verdad' }>
   );
 }
 
-/** La tarjeta de la sala de juegos. */
-export function TarjetaEstilo({ perfil, onEntrar }: { perfil: Perfil; onEntrar: () => void }) {
+/** La entrada desde la sala de juegos: solo el botón, para no comerse la pantalla (la lista de juegos sale al entrar). */
+export function TarjetaEstilo({ onEntrar }: { onEntrar: () => void }) {
   if (import.meta.env.MODE === 'producto') return null;
-  const e = ordenExamenes(perfil)[0];
-  return (
-    <section className="gra-tarjeta est-tarjeta" aria-label="Exam style">
-      <h2>Exam style</h2>
-      <p>{JUEGOS_EXAMEN[e].map((j) => j.titulo).join(', ')}: shaped like your {NOMBRE_EXAMEN[e]}.</p>
-      <button type="button" className="btn" onClick={onEntrar}>Practise like the exam</button>
-    </section>
-  );
+  return <button type="button" className="btn est-boton" aria-label="Exam style: practise like the exam" onClick={onEntrar}>Practise like the exam</button>;
 }
