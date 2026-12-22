@@ -11,6 +11,7 @@ import { FilasParte, Punto, Tira, claseEstado, textoGrupo } from '../componentes
 import { borrarHistorial, fichasDeEjercicios, leerHistorial, paraMejorar, resumenDestreza, type ParteParaMejorar, type Registro } from '../motor/historial';
 import { cargarNotas, fechaNota, leerNotasGuardadas, mediaNotas, notasDe, sobreDiez, textoNota, tituloNota, type NotaProfe, type NotasProfe } from '../motor/notas';
 import { examenesDe, examenesPropios, type Perfil } from '../motor/perfiles';
+import { nombreVisible } from '../motor/apodo';
 
 interface Props {
   perfil: Perfil;
@@ -67,7 +68,7 @@ export function MisResultados({ perfil, onInicio, onEmpezar, onRevisar }: Props)
       <header className="cabecera aula compacta">
         <div className="cabecera-dentro">
           <div style={{ minWidth: 0 }}>
-            <div className="sub">English Lab · {perfil.nombre}</div>
+            <div className="sub">English Lab · {nombreVisible(perfil)}</div>
             <div className="titulo">Mi progreso</div>
           </div>
           <button type="button" className="btn chico sec claro" onClick={onInicio}>Inicio</button>
@@ -78,7 +79,7 @@ export function MisResultados({ perfil, onInicio, onEmpezar, onRevisar }: Props)
         <PendientesEnvio />
         {vacio ? (
           <div className="hoja vacio">
-            <h3>Aún no hay nada apuntado, {perfil.nombre}</h3>
+            <h3>Aún no hay nada apuntado, {nombreVisible(perfil)}</h3>
             <p className="silencio">Cuando corrijas un ejercicio saldrá aquí con su nota, y verás en qué puedes mejorar. Las notas de Adam de tus speaking y writing también aparecerán aquí.</p>
             <button type="button" className="btn" onClick={onInicio}>Empezar a practicar</button>
           </div>

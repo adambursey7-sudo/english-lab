@@ -916,3 +916,7 @@ details[open] > :not(summary) { animation: aparecer 0.2s ease-out; }
 .para-escribir { display: flex; flex-wrap: wrap; gap: 6px 8px; align-items: center; margin: 8px 0; font-size: 15px; }
 .para-escribir span + span { padding: 3px 10px; border-radius: 99px; border: 1.5px solid var(--line); }
 .para-escribir .ya { color: var(--ok); border-color: var(--ok); font-weight: 700; }
+
+/* «Change my name»: el cuadro donde el alumno elige el nombre que ven sus compañeros. */
+.cambiar-nombre .campo { width: 100%; font-size: 17px; }
+.cambiar-nombre .aviso-pin { min-height: 0; }

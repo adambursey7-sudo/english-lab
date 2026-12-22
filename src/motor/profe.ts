@@ -102,6 +102,13 @@ export const pedirAvisos = (clave: string) => pedir<AvisoRecibido[]>('/api/admin
 /** Lo quita de la lista. */
 export const avisoRevisado = (clave: string, id: string) => pedir<{ ok: boolean }>('/api/admin/aviso-resuelto', clave, 'POST', { id });
 
+/** Un alumno que ha elegido nombre (`nombre`) o al que el profesor se lo quitó y ya no puede elegir (`vetado`). */
+export interface NombreElegido { alumno: string; real: string; nombre: string | null; vetado: boolean; fecha: string }
+
+export const pedirNombres = (clave: string) => pedir<NombreElegido[]>('/api/admin/nombres', clave);
+/** «quitar»: vuelve a su nombre de verdad y no puede elegir otro; «permitir»: puede elegir otra vez. */
+export const decidirNombre = (clave: string, alumno: string, accion: 'quitar' | 'permitir') => pedir<{ ok: boolean }>('/api/admin/nombre', clave, 'POST', { alumno, accion });
+
 /** La nota sumada de un intento (lo que se corrige solo). */
 export function notaDe(i: { partes: { aciertos: number; total: number }[] }): { aciertos: number; total: number } {
   return { aciertos: i.partes.reduce((s, p) => s + p.aciertos, 0), total: i.partes.reduce((s, p) => s + p.total, 0) };

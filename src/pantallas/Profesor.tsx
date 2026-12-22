@@ -5,7 +5,7 @@ import { codigoExamen } from '../motor/codigos';
 import { colorDeNota } from '../motor/marcas';
 import { MOTIVOS } from '../motor/avisos';
 import { perfilDe } from '../motor/perfiles';
-import { avisoRevisado, claveRecordada, guardarClaveProfe, leerClaveProfe, notaDe, pedirAvisos, pedirIntento, pedirIntentos, textoDuracion, type AvisoRecibido, type IntentoEntero, type IntentoResumen } from '../motor/profe';
+import { avisoRevisado, claveRecordada, decidirNombre, guardarClaveProfe, leerClaveProfe, notaDe, pedirAvisos, pedirIntento, pedirIntentos, pedirNombres, textoDuracion, type AvisoRecibido, type IntentoEntero, type IntentoResumen, type NombreElegido } from '../motor/profe';
 import type { Perfil } from '../motor/perfiles';
 import { JUEGOS } from '../vocabulario/motor';
 
@@ -55,6 +55,8 @@ export function Profesor({ perfil, abrir, onInicio, onVer, hayEjercicio }: Props
   const [aviso, setAviso] = useState('');
   const [intentos, setIntentos] = useState<IntentoResumen[]>([]);
   const [avisos, setAvisos] = useState<AvisoRecibido[]>([]);
+  // Los nombres que han elegido los alumnos («Change my name»): aquí se ve quién es quién y se les puede quitar.
+  const [nombres, setNombres] = useState<NombreElegido[]>([]);
   const [alumno, setAlumno] = useState('');
   const [abierto, setAbierto] = useState(false);
   const [recordar, setRecordar] = useState(claveRecordada);
@@ -92,7 +94,17 @@ export function Profesor({ perfil, abrir, onInicio, onVer, hayEjercicio }: Props
     setEstado('lista');
     const a = await pedirAvisos(c);
     if (typeof a !== 'string') setAvisos(a);
+    const n = await pedirNombres(c);
+    if (typeof n !== 'string') setNombres(n);
   }, [recordar]);
+
+  const decidir = async (deQuien: string, accion: 'quitar' | 'permitir') => {
+    const r = await decidirNombre(clave, deQuien, accion);
+    if (typeof r === 'string') return setAviso('No se ha podido cambiar. Prueba en un momento.');
+    setAviso('');
+    // Los intentos llevan el nombre: se piden otra vez para que salgan con el de ahora.
+    void cargar(clave);
+  };
 
   const revisado = async (id: string) => {
     const r = await avisoRevisado(clave, id);
@@ -175,6 +187,23 @@ export function Profesor({ perfil, abrir, onInicio, onVer, hayEjercicio }: Props
                       {a.respuesta && <p>Contestó: <b lang="en">{a.respuesta}</b></p>}
                       {!a.ejercicio.startsWith('juego-') && a.ejercicio !== 'idea-inicio' && <small className="silencio">{a.ejercicio}</small>}
                       <button type="button" className="btn chico sec" onClick={() => void revisado(a.id)}>Ya revisado</button>
+                    </article>
+                  ))}
+                </div>
+              </section>
+            )}
+            {nombres.length > 0 && (
+              <section className="bloque">
+                <h2>Nombres elegidos · {nombres.length}</h2>
+                <p className="silencio pequeno">Es lo que ven sus compañeros en la clasificación. Tú ves siempre quién es quién.</p>
+                <div className="lista">
+                  {nombres.map((n) => (
+                    <article key={n.alumno} className="hoja aviso-recibido nombre-elegido">
+                      <b>{n.vetado ? n.real : `${n.nombre} (${n.real})`}</b>
+                      <small className="silencio">{n.vetado ? 'Se lo quitaste: sale con su nombre y no puede elegir otro.' : `Lo eligió el ${cuando(n.fecha)}`}</small>
+                      {n.vetado
+                        ? <button type="button" className="btn chico sec" onClick={() => void decidir(n.alumno, 'permitir')}>Dejarle elegir otra vez</button>
+                        : <button type="button" className="btn chico sec peligro" onClick={() => void decidir(n.alumno, 'quitar')}>Quitárselo</button>}
                     </article>
                   ))}
                 </div>

@@ -2,7 +2,8 @@ import { leerMarca, urlLogo } from '../marca';
 import { useEffect, useRef, useState } from 'react';
 import { Cara } from '../componentes/Cara';
 import { Confirmar } from '../componentes/Confirmar';
-import { apuntarFallo, buscarPerfil, comprobarPin, esperaPin, etiquetaExamenes, olvidarPerfil, pinRecordado, recordados, type Perfil, type ResultadoPin } from '../motor/perfiles';
+import { apuntarFallo, buscarPerfil, comprobarPin, esperaPin, etiquetaExamenes, inicial, olvidarPerfil, pinRecordado, recordados, type Perfil, type ResultadoPin } from '../motor/perfiles';
+import { entrarConUsuario, nombreVisible, recordadoPorApodo } from '../motor/apodo';
 
 interface Props {
   onEntrar: (perfil: Perfil, pin: string) => void;
@@ -18,6 +19,9 @@ interface Props {
 export function Perfiles({ onEntrar, onInvitado, pinCambiado = false }: Props) {
   const marca = leerMarca();
   const [elegido, setElegido] = useState<Perfil>();
+  // Lo que escribió, si no es el nombre de nadie de la lista: puede ser el nombre que eligió («Change my name»). De quién
+  // es solo lo sabe el servidor de Adam, que lo dice cuando el PIN es el bueno.
+  const [usuario, setUsuario] = useState<string>();
   const [texto, setTexto] = useState('');
   const [noHay, setNoHay] = useState(false);
   const [guardados, setGuardados] = useState(recordados);
@@ -25,14 +29,21 @@ export function Perfiles({ onEntrar, onInvitado, pinCambiado = false }: Props) {
   const buscar = (e: React.FormEvent) => {
     e.preventDefault();
     const hallado = buscarPerfil(texto);
-    if (!hallado) return setNoHay(true);
+    if (!hallado) {
+      const conocido = recordadoPorApodo(texto);
+      if (conocido) return onEntrar(conocido.perfil, conocido.pin);
+      const escrito = texto.replace(/\s+/g, ' ').trim();
+      if (escrito.replace(/[^\p{L}\p{N}]/gu, '').length < 3 || escrito.length > 16) return setNoHay(true);
+      return setUsuario(escrito);
+    }
     // Si este móvil ya lo conoce, entra sin PIN; el servidor lo comprueba después por detrás (App.tsx).
     const pin = pinRecordado(hallado.id);
     if (pin) onEntrar(hallado, pin);
     else setElegido(hallado);
   };
 
-  if (elegido) return <TecladoPin perfil={elegido} onBien={(pin) => onEntrar(elegido, pin)} onVolver={() => setElegido(undefined)} />;
+  if (elegido) return <TecladoPin perfil={elegido} onBien={onEntrar} onVolver={() => setElegido(undefined)} />;
+  if (usuario) return <TecladoPin usuario={usuario} onBien={onEntrar} onVolver={() => setUsuario(undefined)} />;
 
   return (
     <div className="app">
@@ -57,17 +68,17 @@ export function Perfiles({ onEntrar, onInvitado, pinCambiado = false }: Props) {
               <div key={perfil.id} className="recordado">
                 <button type="button" className={`perfil tono-${perfil.examen === 'pau' ? 'prueba' : 'reading-use'}`} onClick={() => onEntrar(perfil, pin)}>
                   <span className="avatar" aria-hidden="true"><Cara perfil={perfil} /></span>
-                  <span><b>{perfil.nombre}</b><br /><span className="silencio pequeno">Entrar sin PIN</span></span>
+                  <span><b>{nombreVisible(perfil)}</b><br /><span className="silencio pequeno">Entrar sin PIN</span></span>
                   <span className="flecha" aria-hidden="true">›</span>
                 </button>
-                <button type="button" className="btn enlace" aria-label={`Quitar a ${perfil.nombre} de aquí`} onClick={() => setQuitar(perfil)}>Quitar</button>
+                <button type="button" className="btn enlace" aria-label={`Quitar a ${nombreVisible(perfil)} de aquí`} onClick={() => setQuitar(perfil)}>Quitar</button>
               </div>
             ))}
           </section>
         )}
         <form className="buscar-usuario" onSubmit={buscar}>
           <label htmlFor="buscar-usuario"><b>{guardados.length > 0 ? 'Buscar otro usuario' : 'Buscar usuario'}</b></label>
-          <input id="buscar-usuario" type="text" autoComplete="off" autoCapitalize="words" placeholder="Tu nombre (y la inicial de tu apellido)" value={texto} onChange={(e) => { setTexto(e.target.value); setNoHay(false); }} />
+          <input id="buscar-usuario" type="text" autoComplete="off" autoCapitalize="words" placeholder="Tu nombre o el usuario que elegiste" value={texto} onChange={(e) => { setTexto(e.target.value); setNoHay(false); }} />
           <button type="submit" className="btn">Buscar</button>
           {noHay && <p className="aviso-pin mal" role="status">No encuentro ese usuario. Revisa cómo está escrito o pídeselo a Adam.</p>}
         </form>
@@ -79,7 +90,7 @@ export function Perfiles({ onEntrar, onInvitado, pinCambiado = false }: Props) {
       </main>
       {quitar && (
         <Confirmar
-          titulo={`¿Quitar a ${quitar.nombre} de aquí?`}
+          titulo={`¿Quitar a ${nombreVisible(quitar)} de aquí?`}
           seguro={{ texto: 'No, dejarlo', alPulsar: () => setQuitar(undefined) }}
           otro={{ texto: 'Quitar', alPulsar: () => { olvidarPerfil(quitar.id); setGuardados(recordados()); setQuitar(undefined); } }}
         >
@@ -96,7 +107,8 @@ const AVISO_PIN: Record<Exclude<ResultadoPin, 'bien'>, string> = {
   'sin-servidor': 'Ahora no se puede comprobar tu PIN: no hay conexión con el ordenador de Adam. Prueba en un rato o entra sin cuenta.',
 };
 
-function TecladoPin({ perfil, onBien, onVolver }: { perfil: Perfil; onBien: (pin: string) => void; onVolver: () => void }) {
+/** El teclado del PIN: de un alumno de la lista (`perfil`) o de quien escribió el nombre que eligió (`usuario`). */
+function TecladoPin({ perfil, usuario = '', onBien, onVolver }: { perfil?: Perfil; usuario?: string; onBien: (perfil: Perfil, pin: string) => void; onVolver: () => void }) {
   const [pin, setPinVisible] = useState('');
   // El PIN de verdad va en una referencia: dos teclas seguidas antes de pintar no se pisan.
   const actual = useRef('');
@@ -131,14 +143,15 @@ function TecladoPin({ perfil, onBien, onVolver }: { perfil: Perfil; onBien: (pin
     if (nuevo.length < 4) return;
     ocupado.current = true;
     setComprobando(true);
-    void comprobarPin(perfil.id, nuevo).then((r) => {
+    const comprobar = perfil ? comprobarPin(perfil.id, nuevo).then((resultado) => ({ resultado, perfil })) : entrarConUsuario(usuario, nuevo);
+    void comprobar.then(({ resultado: r, perfil: quien }) => {
       if (!vivo.current) return;
       ocupado.current = false;
       setComprobando(false);
-      if (r === 'bien') return onBien(nuevo);
+      if (r === 'bien' && quien) return onBien(quien, nuevo);
       if (r === 'mal') apuntarFallo();
       setPin('');
-      setFallo(r);
+      setFallo(r === 'bien' ? 'sin-servidor' : r);
       setEspera(esperaPin());
     });
   };
@@ -155,16 +168,16 @@ function TecladoPin({ perfil, onBien, onVolver }: { perfil: Perfil; onBien: (pin
     return () => window.removeEventListener('keydown', tecla);
   });
 
-  const tono = perfil.examen === 'pau' ? 'prueba' : 'reading-use';
+  const tono = perfil?.examen === 'pau' ? 'prueba' : 'reading-use';
   return (
     <div className="app">
       <header className="cabecera aula">
         <div className="cabecera-dentro">
           <div className="marca">
-            <span className={`avatar-grande tono-${tono}`} aria-hidden="true"><Cara perfil={perfil} /></span>
+            <span className={`avatar-grande tono-${tono}`} aria-hidden="true">{perfil ? <Cara perfil={perfil} /> : inicial(usuario)}</span>
             <div>
-              <div className="sub">English Lab · {etiquetaExamenes(perfil)}</div>
-              <div className="titulo">Hola, {perfil.nombre}</div>
+              <div className="sub">English Lab{perfil ? ` · ${etiquetaExamenes(perfil)}` : ''}</div>
+              <div className="titulo">Hola, {perfil ? perfil.nombre : usuario}</div>
               <div className="racha">Escribe tu PIN de 4 números</div>
             </div>
           </div>
@@ -177,7 +190,7 @@ function TecladoPin({ perfil, onBien, onVolver }: { perfil: Perfil; onBien: (pin
           {[0, 1, 2, 3].map((i) => <span key={i} className={i < pin.length ? 'lleno' : ''} />)}
         </div>
         <p className={`aviso-pin${fallo && !comprobando ? ' mal' : ''}`} role="status">
-          {comprobando ? 'Comprobando…' : espera > 0 ? `Demasiados intentos. Espera ${espera} s.` : fallo ? AVISO_PIN[fallo] : ' '}
+          {comprobando ? 'Comprobando…' : espera > 0 ? `Demasiados intentos. Espera ${espera} s.` : fallo === 'mal' && !perfil ? 'Ese usuario o ese PIN no valen. Mira si tu usuario está bien escrito.' : fallo ? AVISO_PIN[fallo] : ' '}
         </p>
         <div className="teclado" role="group" aria-label="Teclado del PIN">
           {['1', '2', '3', '4', '5', '6', '7', '8', '9'].map((c) => (

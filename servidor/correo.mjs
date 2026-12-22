@@ -178,6 +178,16 @@ export function correoAviso(aviso, nombre, enlace) {
   return { asunto, texto, html: hoja(`${escapar(nombre)} avisa de un posible error`, filas, { texto: 'Abrir la página de corregir', enlace }, pie) };
 }
 
+/** El correo de «un alumno ha cambiado el nombre con el que sale en la app». `antes` y `nuevo` vacíos = su nombre de verdad. */
+export function correoNombre(real, antes, nuevo, enlace) {
+  const filas = [['Alumno', real], ['Antes', antes ? `«${antes}»` : `${real} (su nombre)`], ['Ahora', nuevo ? `«${nuevo}»` : `${real} (su nombre)`]];
+  const asunto = nuevo ? `${real} ahora se llama «${nuevo}» en la app` : `${real} vuelve a usar su nombre en la app`;
+  const titulo = nuevo ? `${escapar(real)} ha elegido un nombre nuevo` : `${escapar(real)} vuelve a usar su nombre`;
+  const pie = 'Aviso automático de English Lab. Es el nombre que ven sus compañeros en la clasificación. Si no te parece bien, se lo quitas en la parte de profesor, en «Nombres elegidos».';
+  const texto = [nuevo ? `${real} ha elegido un nombre nuevo.` : `${real} vuelve a usar su nombre.`, ...filas.map(([a, b]) => `${a}: ${b}`), '', `Parte de profesor: ${enlace}`, '', pie].join('\n');
+  return { asunto, texto, html: hoja(titulo, filas, { texto: 'Ver los nombres elegidos', enlace }, pie) };
+}
+
 // ---------- el envío (SMTP) ----------
 
 /** Manda un mensaje ya montado. Lanza Error con un texto corto (nunca con la contraseña) si algo no va. */

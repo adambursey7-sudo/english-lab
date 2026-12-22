@@ -13,7 +13,8 @@ import { existsSync, mkdirSync, readFileSync, readdirSync, renameSync, unlinkSyn
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { consultar, limpiaContexto, limpiaPalabra } from './diccionario.mjs';
-import { avisarPorCorreo, correoAviso, correoIntento, enlaceApp, reintentarPendientes, unaLinea } from './correo.mjs';
+import { avisarPorCorreo, correoAviso, correoIntento, correoNombre, enlaceApp, reintentarPendientes, unaLinea } from './correo.mjs';
+import { guardarApodos, idDeApodo, leerApodos, revisarApodo } from './apodos.mjs';
 import { archivoPines, leerPines, pinVale } from './pines.mjs';
 import { calcular as calcularClasificacion, diaDe as diaClasificacion, hechosDe, vistaPara as vistaClasificacion } from './clasificacion.mjs';
 
@@ -45,6 +46,9 @@ function leerPerfiles() {
   // El profesor ve la clasificación, pero no compite.
   for (const [ficha, id] of fuente.matchAll(/\{\s*id:\s*'([a-z0-9-]+)'[^}]*\}/g)) {
     if (/profe:\s*true/.test(ficha)) PROFES.add(id);
+    // Todos sus nombres de verdad (el de ahora, los de antes y el id): nadie más puede elegirlos (apodos.mjs).
+    const otros = ficha.match(/otrosNombres:\s*\[([^\]]*)\]/);
+    REALES.set(id, [id, ...(NOMBRES.has(id) ? [NOMBRES.get(id)] : []), ...(otros ? [...otros[1].matchAll(/'([^'\\]{1,40})'/g)].map((m) => m[1]) : [])]);
     // Sus exámenes, como `examenesPropios` de la app: `examenes` si lo tiene y, si no, `examen`. Ahí le suma el vocabulario.
     const lista = ficha.match(/examenes:\s*\[([^\]]*)\]/);
     const suyos = new Set(lista ? [...lista[1].matchAll(/'([a-z0-9]+)'/g)].map((m) => m[1]) : [...ficha.matchAll(/examen:\s*'([a-z0-9]+)'/g)].map((m) => m[1]));
@@ -55,8 +59,27 @@ function leerPerfiles() {
 const EXAMENES_DE = new Map();
 const PROFES = new Set();
 const NOMBRES = new Map();
+const REALES = new Map();
 const PERFILES = leerPerfiles();
-const nombreDe = (alumno) => unaLinea(NOMBRES.get(alumno) ?? alumno, 40);
+/** El nombre de verdad (el de pila que puso Adam). */
+const nombreReal = (alumno) => unaLinea(NOMBRES.get(alumno) ?? alumno, 40);
+// Los nombres que han elegido los alumnos (apodos.mjs). Solo este servidor escribe ese archivo: se lee una vez.
+let apodos = leerApodos(RAIZ);
+const apodoDe = (alumno) => (Object.hasOwn(apodos, alumno) && apodos[alumno].nombre ? unaLinea(apodos[alumno].nombre, 40) : undefined);
+/** Lo que ven los compañeros (clasificación): el nombre elegido o, si no ha elegido, el de verdad. */
+const nombrePublico = (alumno) => apodoDe(alumno) ?? nombreReal(alumno);
+/** Lo que ve Adam (correos y parte de profesor): siempre quién es quién, «Elegido (De verdad)». */
+const nombreDe = (alumno) => { const a = apodoDe(alumno); const r = nombreReal(alumno); return a && a !== r ? `${a} (${r})` : r; };
+// Cambios de nombre: 5 al día por alumno (cada uno manda un correo a Adam).
+const cambiosNombre = new Map();
+function demasiadosCambios(id) {
+  const ahora = Date.now();
+  const lista = (cambiosNombre.get(id) ?? []).filter((t) => ahora - t < UN_DIA);
+  if (lista.length >= 5) return true;
+  lista.push(ahora);
+  cambiosNombre.set(id, lista);
+  return false;
+}
 
 const igual = (a, b) => {
   const x = Buffer.from(String(a));
@@ -153,8 +176,14 @@ class Fallo extends Error {
   constructor(estado, mensaje) { super(mensaje); this.estado = estado; }
 }
 
-function alumnoDe(req) {
-  const id = String(req.headers['x-alumno'] ?? '').toLowerCase();
+/** El id de quien escribe ese nombre al entrar: el que eligió (X-Usuario va con encodeURIComponent: lleva tildes). */
+function idDeUsuario(req) {
+  let escrito;
+  try { escrito = decodeURIComponent(String(req.headers['x-usuario'] ?? '').slice(0, 200)); } catch { return ''; }
+  return idDeApodo(escrito, apodos) ?? '';
+}
+
+function alumnoDe(req, id = String(req.headers['x-alumno'] ?? '').toLowerCase()) {
   const pin = String(req.headers['x-pin'] ?? '');
   if (!PERFILES.has(id) || !/^\d{4}$/.test(pin)) throw new Fallo(401, 'Alumno o PIN no válidos.');
   pinesAlDia();
@@ -304,13 +333,13 @@ function rondasDe(alumno) {
 /** Todo lo que ha hecho un alumno (partes de examen y rondas), en el formato de `clasificacion.mjs`. */
 const hechosAlumno = (alumno) => hechosDe(intentosDe(alumno), rondasDe(alumno));
 
-/** La clasificación que ve un alumno (ver `clasificacion.mjs`): nombres de pila, puntos y sus propias insignias.
+/** La clasificación que ve un alumno (ver `clasificacion.mjs`): el nombre que cada uno eligió (o el de pila), puntos y sus propias insignias.
  *  Todos pueden hacer todos los exámenes, así que todos ven todas las tablas; hace falta el PIN. */
 function clasificacionPara(alumno) {
   const ahora = Date.now();
   const hoy = diaClasificacion(ahora);
   if (tablaHecha?.hoy !== hoy) {
-    const alumnos = [...PERFILES.keys()].filter((a) => !PROFES.has(a)).map((a) => ({ id: a, nombre: nombreDe(a), suyos: EXAMENES_DE.get(a) ?? new Set(), hechos: hechosAlumno(a) }));
+    const alumnos = [...PERFILES.keys()].filter((a) => !PROFES.has(a)).map((a) => ({ id: a, nombre: nombrePublico(a), suyos: EXAMENES_DE.get(a) ?? new Set(), hechos: hechosAlumno(a) }));
     tablaHecha = calcularClasificacion(alumnos, EXAMENES, ahora);
   }
   return vistaClasificacion(tablaHecha, alumno, hechosAlumno(alumno), EXAMENES_DE.get(alumno) ?? new Set(), ahora);
@@ -332,7 +361,7 @@ function responder(res, estado, datos, extra = {}) {
 const servidor = createServer(async (req, res) => {
   const origen = String(req.headers.origin ?? '');
   const cors = ORIGENES.has(origen)
-    ? { 'Access-Control-Allow-Origin': origen, Vary: 'Origin', 'Access-Control-Allow-Headers': 'Content-Type, X-Alumno, X-Pin, Authorization', 'Access-Control-Allow-Methods': 'GET, POST, OPTIONS' }
+    ? { 'Access-Control-Allow-Origin': origen, Vary: 'Origin', 'Access-Control-Allow-Headers': 'Content-Type, X-Alumno, X-Pin, X-Usuario, Authorization', 'Access-Control-Allow-Methods': 'GET, POST, OPTIONS' }
     : {};
   try {
     const url = new URL(req.url ?? '/', 'http://x');
@@ -340,9 +369,42 @@ const servidor = createServer(async (req, res) => {
 
     if (req.method === 'GET' && url.pathname === '/api/ping') return responder(res, 200, { ok: true }, cors);
     // La app pregunta aquí si el PIN es el bueno antes de dejar entrar (ella no lo sabe) y al abrirse con una sesión guardada.
+    // Con «X-Usuario» en vez de «X-Alumno» entra con el nombre que eligió (móvil nuevo): se le dice quién es. Un nombre
+    // que no es de nadie contesta lo mismo que un PIN malo.
     if (req.method === 'GET' && url.pathname === '/api/entrar') {
-      alumnoDe(req);
-      return responder(res, 200, { ok: true }, cors);
+      const id = req.headers['x-alumno'] === undefined && req.headers['x-usuario'] !== undefined ? alumnoDe(req, idDeUsuario(req)) : alumnoDe(req);
+      return responder(res, 200, { ok: true, id, nombre: apodoDe(id) ?? null }, cors);
+    }
+    // El nombre que eligió (o ninguno) y si Adam le ha quitado el permiso de elegir.
+    if (req.method === 'GET' && url.pathname === '/api/nombre') {
+      const alumno = alumnoDe(req);
+      return responder(res, 200, { nombre: apodoDe(alumno) ?? null, vetado: apodos[alumno]?.vetado === true }, cors);
+    }
+    // Elegir nombre (vacío = volver al de verdad). Libre, pero Adam recibe un correo en cada cambio y puede quitárselo.
+    if (req.method === 'POST' && url.pathname === '/api/nombre') {
+      const alumno = alumnoDe(req);
+      if (PROFES.has(alumno)) throw new Fallo(403, 'El profesor no cambia de nombre.');
+      const d = objetoJson(await cuerpo(req, 2_000));
+      if (typeof d.nombre !== 'string') throw new Fallo(400, 'Falta el nombre.');
+      if (apodos[alumno]?.vetado === true) return responder(res, 403, { error: 'Adam te ha quitado el nombre elegido.', motivo: 'vetado' }, cors);
+      const antes = apodoDe(alumno);
+      let nuevo;
+      if (d.nombre.trim() !== '') {
+        const r = revisarApodo(d.nombre.slice(0, 200), alumno, REALES, apodos);
+        if (r.motivo) return responder(res, 400, { error: 'Ese nombre no vale.', motivo: r.motivo }, cors);
+        // Elegir su propio nombre de verdad es lo mismo que no elegir ninguno.
+        nuevo = r.nombre === nombreReal(alumno) ? undefined : r.nombre;
+      }
+      if (nuevo === antes) return responder(res, 200, { ok: true, nombre: antes ?? null }, cors);
+      if (demasiadosCambios(alumno)) return responder(res, 429, { error: 'Demasiados cambios de nombre hoy.', motivo: 'limite' }, cors);
+      const siguiente = { ...apodos };
+      if (nuevo) siguiente[alumno] = { nombre: nuevo, fecha: new Date().toISOString() };
+      else delete siguiente[alumno];
+      guardarApodos(RAIZ, siguiente);
+      apodos = siguiente;
+      tablaHecha = null;
+      void avisarPorCorreo(RAIZ, alumno, correoNombre(nombreReal(alumno), antes, nuevo, `${enlaceApp(RAIZ)}#/profe`));
+      return responder(res, 200, { ok: true, nombre: nuevo ?? null }, cors);
     }
 
     // ---- alumnos ----
@@ -467,7 +529,7 @@ const servidor = createServer(async (req, res) => {
       // Los intentos de todos los alumnos, del más nuevo al más viejo (sin las respuestas: eso va en el de abajo).
       if (req.method === 'GET' && url.pathname === '/api/admin/intentos') {
         const todos = [...PERFILES.keys()].flatMap((a) => intentosDe(a)).sort((a, b) => String(b.fecha).localeCompare(String(a.fecha)));
-        return responder(res, 200, todos.slice(0, 400).map(({ bytes: _bytes, ...resumen }) => resumen), cors);
+        return responder(res, 200, todos.slice(0, 400).map(({ bytes: _bytes, ...resumen }) => ({ ...resumen, nombre: nombreDe(resumen.alumno) })), cors);
       }
       const mi = /^\/api\/admin\/intento\/([a-z0-9-]{1,40})\/([a-z0-9]{8,40})$/.exec(url.pathname);
       if (mi && (req.method === 'GET' || req.method === 'POST')) {
@@ -484,6 +546,24 @@ const servidor = createServer(async (req, res) => {
           if (enIndice) enIndice.visto = true;
         }
         return responder(res, 200, { ...intento, nombre: nombreDe(intento.alumno) }, cors);
+      }
+      // Los nombres elegidos, con quién es cada uno, y quitárselo a alguien (o dejarle elegir otra vez).
+      if (req.method === 'GET' && url.pathname === '/api/admin/nombres') {
+        const lista = [...PERFILES.keys()].filter((a) => !PROFES.has(a) && Object.hasOwn(apodos, a)).map((a) => ({ alumno: a, real: nombreReal(a), nombre: apodoDe(a) ?? null, vetado: apodos[a].vetado === true, fecha: apodos[a].fecha }));
+        return responder(res, 200, lista.sort((a, b) => String(b.fecha).localeCompare(String(a.fecha))), cors);
+      }
+      if (req.method === 'POST' && url.pathname === '/api/admin/nombre') {
+        const d = objetoJson(await cuerpo(req, 2_000));
+        const alumno = String(d.alumno ?? '');
+        if (!PERFILES.has(alumno) || PROFES.has(alumno) || !['quitar', 'permitir'].includes(d.accion)) throw new Fallo(400, 'Petición no válida.');
+        const siguiente = { ...apodos };
+        // «quitar»: se queda con su nombre de verdad y no puede elegir otro; «permitir»: vuelve a poder elegir.
+        if (d.accion === 'quitar') siguiente[alumno] = { vetado: true, fecha: new Date().toISOString() };
+        else if (siguiente[alumno]?.vetado === true) delete siguiente[alumno];
+        guardarApodos(RAIZ, siguiente);
+        apodos = siguiente;
+        tablaHecha = null;
+        return responder(res, 200, { ok: true }, cors);
       }
       if (req.method === 'GET' && url.pathname === '/api/admin/avisos') {
         const lista = existsSync(carpetaAvisos) ? readdirSync(carpetaAvisos).filter((f) => f.endsWith('.json')).map((f) => { try { return JSON.parse(readFileSync(join(carpetaAvisos, f), 'utf8')); } catch { return null; } }).filter(Boolean) : [];

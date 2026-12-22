@@ -3,8 +3,8 @@ import { createPortal } from 'react-dom';
 import { activarSonidos, sonar, sonidosActivos } from '../motor/sonidos';
 import { guardarTema, leerTema, TEMAS_APP, type Tema } from '../motor/tema';
 
-/** El menú de la cabecera: sonido, modo claro u oscuro, personalizar el inicio, mi progreso y salir. Todo lo suelto de arriba vive aquí. */
-export function MenuApp({ onPersonalizar, onProgreso, onSalir, textoSalir = 'Sign out' }: { onPersonalizar?: () => void; onProgreso?: () => void; onSalir?: () => void; textoSalir?: string }) {
+/** El menú de la cabecera: sonido, modo claro u oscuro, personalizar el inicio, mi progreso, cambiar mi nombre y salir. Todo lo suelto de arriba vive aquí. */
+export function MenuApp({ onPersonalizar, onProgreso, onNombre, onSalir, textoSalir = 'Sign out' }: { onPersonalizar?: () => void; onProgreso?: () => void; onNombre?: () => void; onSalir?: () => void; textoSalir?: string }) {
   const [abierto, setAbierto] = useState(false);
   const [sonido, setSonido] = useState(sonidosActivos);
   const [tema, setTema] = useState<Tema>(leerTema);
@@ -40,6 +40,7 @@ export function MenuApp({ onPersonalizar, onProgreso, onSalir, textoSalir = 'Sig
           </div>
           {onPersonalizar && <button type="button" role="menuitem" onClick={elegir(onPersonalizar)}><span aria-hidden="true">🧩</span> Customize home</button>}
           {onProgreso && <button type="button" role="menuitem" onClick={elegir(onProgreso)}><span aria-hidden="true">📈</span> My progress</button>}
+          {onNombre && <button type="button" role="menuitem" onClick={elegir(onNombre)}><span aria-hidden="true">✏️</span> Change my name</button>}
           {onSalir && <button type="button" role="menuitem" onClick={elegir(onSalir)}><span aria-hidden="true">🚪</span> {textoSalir}</button>}
         </div>,
         document.body,

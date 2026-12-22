@@ -13,6 +13,8 @@ import { codigoExamen, leerCodigo } from '../motor/codigos';
 import { cargarNotas, leerNotasGuardadas, mediaNotas, notasDe, sobreDiez, textoNota, type NotasProfe } from '../motor/notas';
 import { Cara } from '../componentes/Cara';
 import { examenesDe, type Perfil } from '../motor/perfiles';
+import { nombreVisible, pedirApodo } from '../motor/apodo';
+import { CambiarNombre } from '../componentes/CambiarNombre';
 import { Clasificacion } from '../vocabulario/Clasificacion';
 import type { QueAbrir } from '../vocabulario/Pantalla';
 import { grupoAHoy } from '../nuevo/Nuevo';
@@ -72,6 +74,15 @@ export function Inicio({ perfil, onEmpezar, onResultados, onCambiarPerfil, onCon
   const [examen, setExamen] = useState<Examen>(perfil?.examen ?? 'c1');
   const [destrezaElegida, setDestreza] = useState<Destreza>(DESTREZAS[perfil?.examen ?? 'c1'][0]);
   const [historial] = useState(() => (perfil ? leerHistorial(perfil.id) : []));
+  // Cómo se le saluda: el nombre que eligió («Change my name»), puesto al día con lo que diga el servidor de Adam.
+  const [miNombre, setMiNombre] = useState(() => (perfil ? nombreVisible(perfil) : ''));
+  const [cambiaNombre, setCambiaNombre] = useState(false);
+  useEffect(() => {
+    if (!perfil || perfil.profe) return;
+    let vivo = true;
+    void pedirApodo().then(() => { if (vivo) setMiNombre(nombreVisible(perfil)); });
+    return () => { vivo = false; };
+  }, [perfil]);
   const [notas, setNotas] = useState<NotasProfe>(leerNotasGuardadas);
   /** Qué examen completo: un número concreto o 'azar' (una parte de cada, al azar). */
   const [numeroElegido, setNumero] = useState<number | 'azar' | undefined>(undefined);
@@ -218,7 +229,7 @@ export function Inicio({ perfil, onEmpezar, onResultados, onCambiarPerfil, onCon
     semana: <GraficoSemana dias={actividad} />,
     novedades: <Novedades onIr={onIr} />,
     // Reglas de la clasificación en servidor/clasificacion.mjs.
-    clasificacion: perfil ? <Clasificacion key={perfil.id} perfil={perfil} examen={examen} grande={disposicion.grandes.includes('clasificacion')} /> : null,
+    clasificacion: perfil ? <Clasificacion key={`${perfil.id}:${miNombre}`} perfil={perfil} examen={examen} grande={disposicion.grandes.includes('clasificacion')} /> : null,
   };
   // Fuera del modo de editar, los escondidos y los vacíos no salen.
   const visibles = disposicion.orden.filter((c) => nodos[c] !== null && (editando || !disposicion.ocultos.includes(c)));
@@ -244,14 +255,14 @@ export function Inicio({ perfil, onEmpezar, onResultados, onCambiarPerfil, onCon
                 <span className="insignia">★</span>
               </span>
               <div>
-                <div className="titulo">Hola, {perfil.nombre}</div>
+                <div className="titulo">Hola, {miNombre}</div>
                 <button type="button" className="racha" onClick={onResultados}>
                   {historial.length === 0 ? 'Your progress will show up here.' : 'My progress'}
                   <span className="racha-enlace">›</span>
                 </button>
               </div>
             </div>
-            <MenuApp onPersonalizar={vista === 'inicio' ? () => { setEditando(true); window.scrollTo(0, 0); } : undefined} onProgreso={onResultados} onSalir={onCambiarPerfil} />
+            <MenuApp onPersonalizar={vista === 'inicio' ? () => { setEditando(true); window.scrollTo(0, 0); } : undefined} onProgreso={onResultados} onNombre={perfil.profe ? undefined : () => setCambiaNombre(true)} onSalir={onCambiarPerfil} />
           </div>
           <Cifras c={cifras} />
         </header>
@@ -448,6 +459,7 @@ export function Inicio({ perfil, onEmpezar, onResultados, onCambiarPerfil, onCon
 
         {vista === 'inicio' && <Instalar />}
       </main>
+      {perfil && cambiaNombre && <CambiarNombre perfil={perfil} onCerrar={() => { setCambiaNombre(false); setMiNombre(nombreVisible(perfil)); }} />}
     </div>
   );
 }
