@@ -9,12 +9,12 @@ export interface Familia { raiz: string; formas: { dice: string; clase: Clase }[
 // raíz | verbo | nombre | persona | adjetivo | contrario | adverbio | falsas
 const TABLA = `
 absorb | absorb | absorption | - | absorbent | - | - | absorbation, absorbment
-accelerate | accelerate | acceleration | - | - | - | - | accelerement, acceleratation, acceleratness, accelerance
+accelerate | accelerate | acceleration | - | - | - | - | accelerement, acceleratation, acceleratness
 accept | accept | acceptance | - | acceptable | unacceptable | acceptably | acceptment, inaccept
 accident | - | accident | - | accidental | - | accidentally | accidentful, accidentous
 accurate | - | accuracy | - | accurate | inaccurate | accurately | accuratement, accuration, inaccuratly
 achieve | achieve | achievement | achiever | achievable | - | - | achievation, achievance
-act | act | action, activity | actor | active | inactive | actively | actment, actation, inactivement
+act | act | action, activity | actor | active | inactive | actively | actation, inactivement
 add | add | addition | - | additional | - | additionally | addment, addful
 admire | admire | admiration | admirer | admirable | - | admirably | admirement, admiraction
 advance | advance | advancement | - | advanced | - | - | advancation, advancely
@@ -72,7 +72,7 @@ courage | encourage | courage, encouragement | - | courageous | - | courageously
 crash | crash | crash | - | - | - | - | crashment, crashation, crashness
 create | create | creation, creativity | creator | creative | uncreative | creatively | createment, creatation
 critic | criticise | criticism | critic | critical | uncritical | critically | criticment, criticness
-culture | - | culture | - | cultural | - | culturally | cultureful, culturation, culturement, cultureness
+culture | - | culture | - | cultural | - | culturally | cultureful, culturement, cultureness
 curious | - | curiosity | - | curious | - | curiously | curiousity, curioustion
 danger | endanger | danger | - | dangerous, endangered | - | dangerously | dangerness
 decide | decide | decision | - | decisive | indecisive, undecided | decisively | decidation, decideness, decidness
@@ -112,7 +112,7 @@ exhibit | exhibit | exhibition | exhibitor | - | - | - | exhibitment, exhibitati
 expect | expect | expectation | - | expected | unexpected | unexpectedly | expectment
 expense | - | expense | - | expensive | inexpensive | expensively | expensiveful, expensement
 explain | explain | explanation | - | explanatory | unexplained | - | explaination, explainment
-explicit | - | explicitness | - | explicit | implicit | explicitly | explicitment, explicitation
+explicit | - | explicitness | - | explicit | - | explicitly | explicitment, explicitful
 explore | explore | exploration | explorer | - | unexplored | - | explorance
 fail | fail | failure | - | - | - | - | failment, failation, failness
 fame | - | fame | - | famous | infamous | famously | fameness, famosity
@@ -139,7 +139,7 @@ improve | improve | improvement | - | improved | - | - | improvation, improvance
 incredible | - | credibility | - | credible | incredible | incredibly | incrediblement, incrediblely
 independent | - | independence | - | independent | dependent | independently | independentness, independment
 industry | industrialise | industry, industrialisation | industrialist | industrial | - | industrially | industryful, industrialment
-inform | inform | information | informant | informative | uninformed | - | informament, informance
+inform | inform | information | informant | informative | uninformed | - | informament, informaty
 inject | inject | injection | - | - | - | - | injectment, injectation, injectance
 injure | injure | injury | - | injured | uninjured | - | injurement, injuration
 inspire | inspire | inspiration | - | inspirational, inspiring | uninspired | - | inspirement, inspirance
@@ -154,7 +154,7 @@ legal | legalise | legality | - | legal | illegal | legally, illegally | legalme
 like | like | likelihood, likeness | - | likely, likeable | unlikely | - | likement, likelyness, likelyhood
 linguist | - | linguistics | linguist | linguistic | - | linguistically | linguisticness, linguistment
 logic | - | logic | - | logical | illogical | logically | logicment, logicful, inlogical
-lonely | - | loneliness | - | lonely, alone | - | - | lonelyness, lonelity, lonelyment
+lonely | - | loneliness | - | lonely | - | - | lonelyness, lonelity, lonelyment
 long | lengthen | length | - | long, lengthy | - | - | longity, longment, lenghty
 luck | - | luck | - | lucky | unlucky | luckily, unluckily | luckness, inlucky
 manage | manage | management | manager | manageable | unmanageable | - | manageation, manageful
@@ -162,7 +162,7 @@ marry | marry | marriage | - | married | unmarried | - | marryage, marryment
 migrate | migrate | migration, immigration | migrant, immigrant | migratory | - | - | migratement, migrance
 motive | motivate | motivation | - | motivated, motivational | unmotivated, demotivated | - | motivement, motivatement
 music | - | music | musician | musical | unmusical | musically | musicment, musicist
-nation | nationalise | nation, nationality | nationalist | national, international | - | nationally, internationally | nationalment, nationness
+nation | nationalise | nation, nationality | nationalist | national, international | - | nationally, internationally | nationalment, nationment
 nature | - | nature | naturalist | natural | unnatural | naturally | naturement, natureness, naturation
 necessary | necessitate | necessity | - | necessary | unnecessary | necessarily, unnecessarily | necessarity, innecessary
 negotiate | negotiate | negotiation | negotiator | negotiable | non-negotiable | - | negotiatement, negotiament
@@ -223,7 +223,7 @@ responsible | - | responsibility | - | responsible | irresponsible | responsibly
 reward | reward | reward | - | rewarding | unrewarding | - | rewardment, rewardation, rewardance
 rush | rush | rush | - | rushed | unrushed | - | rushation, rushness, rushance
 sad | sadden | sadness | - | sad | - | sadly | sadment, sadity, sadful
-safe | save | safety | - | safe | unsafe | safely | safement, insafe, safeful
+safe | - | safety | - | safe | unsafe | safely | safement, insafe, safeful
 satisfy | satisfy | satisfaction | - | satisfied, satisfactory | dissatisfied, unsatisfactory | satisfactorily | satisfyment, satisfication, insatisfied
 science | - | science | scientist | scientific | unscientific | scientifically | sciencist, sciencement, sciencer
 secure | secure | security | - | secure | insecure | securely | securation, securment
@@ -248,7 +248,7 @@ tradition | - | tradition | traditionalist | traditional | untraditional | tradi
 treat | treat | treatment | - | treatable | untreated | - | treatation, treatance, treatness
 true | - | truth | - | true, truthful | untrue, untruthful | truly | trueity, truement, intrue
 use | use | use, usefulness | user | useful | useless | usefully | usement, useness, usefulment
-value | value | value | - | valuable | worthless | - | valuement, valueful, valuance
+value | value | value | - | valuable | - | - | valuement, valueful, valuance
 vary | vary | variety, variation | - | various, varied | invariable | invariably | varyment, varyation, varyful
 violent | - | violence | - | violent | non-violent | violently | violentity, violentment, violentful, violentation
 visible | - | visibility, vision | - | visible, visual | invisible | visibly | visiblement, visiblity, visibleful, visiblation
@@ -256,7 +256,7 @@ warm | warm | warmth | - | warm | - | warmly | warmment, warmity, warmation
 weak | weaken | weakness | - | weak | - | weakly | weakment, weakity, weakth
 wide | widen | width | - | wide, widespread | - | widely | widity, widement, wideth
 wise | - | wisdom | - | wise | unwise | wisely, unwisely | wisement, wisity, inwise
-work | work | work | worker | workable | unworkable | - | workment, workation, workance
+work | work | work | worker | workable | unworkable | - | workment, workance
 young | - | youth | youngster | young, youthful | - | - | youngment, youngity, youngdom
 `;
 

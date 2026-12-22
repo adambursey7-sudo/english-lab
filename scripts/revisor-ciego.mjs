@@ -59,6 +59,12 @@ const ENCARGO = {
     'Each question gives an English word or phrase and a list of categories. For each one give: "answer" (the category it ' +
     'belongs to most typically, copied exactly from the list), "alsoFits" (EVERY other category from the list it is also commonly ' +
     'used for, so that a student could reasonably put it there; [] if none), "problem" (null, or a short note).',
+  familia:
+    'Each question gives a word family: English words with the word class the app says each one is (verb, noun, noun for a person, ' +
+    'adjective, negative adjective, adverb), and a list of FAKE words that the app offers as wrong options. For each one give: ' +
+    '"notWords" (words from the family that are not real, standard English words; [] if none), "wrongClass" (words from the family ' +
+    'whose stated class is wrong, as "word: correct class"; [] if none), "realFakes" (FAKE words that are in fact real English ' +
+    'words in a good dictionary; [] if none), "problem" (null, or a short note, e.g. a word that belongs to a different family).',
   vf:
     'Each question gives a text and a statement. For each one give: "answer" (TRUE or FALSE according to the text only), ' +
     '"problem" (null, or a short note if it cannot be decided from the text or both readings are possible).',
@@ -111,6 +117,11 @@ function juzgar(q, r) {
       if (otras.length) notas.push(`Dice que también cabría en: ${otras.map((o) => `«${o}»`).join(', ')}.`);
       break;
     }
+    case 'familia':
+      if (r.notWords?.length) notas.push(`Dice que no existen: ${r.notWords.join(', ')}.`);
+      if (r.wrongClass?.length) notas.push(`Dice que la clase está mal: ${r.wrongClass.join(', ')}.`);
+      if (r.realFakes?.length) notas.push(`Dice que estas «falsas» sí existen: ${r.realFakes.join(', ')}.`);
+      break;
     case 'vf':
       if (String(r.answer).toUpperCase().startsWith('T') !== q.clave.verdad) notas.push(`Contestó ${r.answer}, la clave dice ${q.clave.verdad ? 'TRUE' : 'FALSE'}.`);
       break;

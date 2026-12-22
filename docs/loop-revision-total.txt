@@ -306,7 +306,21 @@ VUELTA 3 HECHA (22/12): EXAM STYLE entero (45 líneas del cuaderno, 162 pregunta
 - Las palabras de la PAU admiten ahora «palabra ~ otra forma» (motor.ts, pasosDePau); la primera sale en la explicación.
 - Arreglos: ver ERRORES.txt vuelta 3. 814 pruebas OK, typecheck OK.
 
-SIGUIENTE: bloque 1, WORD FORMATION: las 250 familias una a una (que cada forma exista y sea de la clase que se dice,
+VUELTA 4 HECHA (22/12): WORD FORMATION (250 familias, 150 frases, 6 textos; 598 preguntas). A 570/644, nada por mirar.
+- El cuaderno tiene ahora A.formacion.texto.k (los 6 textos no estaban).
+- scripts/tanda-formacion.mjs y el encargo «familia» nuevo en revisor-ciego.mjs. OJO: haiku mete en «notWords» las
+  propias falsas (dice que no existen, que es lo buscado): filtrar las que están en «falsas» antes de mirar.
+- Falsas nuevas comprobadas con: node scripts/comprobar-familias.mjs /c/dev/vocabulario-10000/trabajo/words_alpha.txt
+- salida/formacion-acepta.mjs (no está en el repo): las respuestas del revisor pasadas por acierta() de la app.
+- La palabra en mayúsculas sin cambiar nunca vale (lo exige una prueba): si cabe, se cambia la frase.
+- 814 pruebas OK, typecheck OK, auditar-juegos igual (4 avisos de phrasal sin sinónimos).
+
+SIGUIENTE: bloque 1, VERBOS IRREGULARES (canción): las 11 familias y sus 66 verbos (src/nuevo/verbos.ts, líneas
+A.verbo.*): que las tres formas sean correctas (y las dobles: learnt/learned, dreamt…, got/gotten), que cada verbo esté en
+la familia de sonido que dice, y la prueba de cada una. Después: jugar lo nuevo en móvil (las 8 líneas A.aspecto.*), con
+capturas de día y de noche, en otro puerto con datos falsos. Con eso se cierra el bloque 1.
+
+(Antes) SIGUIENTE: bloque 1, WORD FORMATION: las 250 familias una a una (que cada forma exista y sea de la clase que se dice,
 que la frase pida esa forma y no otra, que las formas falsas no existan, plurales y contrarios), el texto de ocho huecos
 y los tres juegos. Mirar dónde están (src/formacion o similar) y crear scripts/tanda-formacion.mjs. Las líneas del
 cuaderno son A.familia.<raiz> y A.formacion.frase.k. Después: verbos irregulares, y jugar lo nuevo en móvil.

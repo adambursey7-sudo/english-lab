@@ -19,7 +19,7 @@ ambition | AMBITION | She is very ___: she wants to run the company one day. | a
 anger | ANGRY | “Get out!” he shouted ___. | angrily
 anxious | ANXIOUS | Exams cause a lot of ___ in some students. | anxiety
 apologise | APOLOGISE | I think you owe me an ___ for what you said. | apology
-appear | APPEAR | You shouldn’t judge people by their ___. | appearance
+appear | APPEAR | You shouldn’t judge people by their ___. | appearance/appearances
 apply | APPLY | More than fifty ___ wanted the job, but only one got it. | applicants
 arrive | ARRIVE | On our ___ at the hotel, we were given a free drink. | arrival
 art | ART | My grandmother is a famous ___; her paintings are in many museums. | artist
@@ -59,7 +59,7 @@ differ | DIFFER | Can you see any ___ between the two pictures? I’ve found fiv
 difficult | DIFFICULT | She had great ___ in finding a flat she could afford. | difficulty
 direct | DIRECT | We were walking in the wrong ___. | direction
 disappoint | DISAPPOINT | You can imagine our ___ when the concert was cancelled. | disappointment
-discover | DISCOVER | The ___ of penicillin changed medicine for ever. | discovery
+discover | DISCOVER | The ___ of penicillin was a lucky accident. | discovery
 economy | ECONOMY | A small car is more ___: it uses less petrol. | economical
 effect | EFFECT | The old treatment was ___, so the doctors stopped using it. | ineffective
 electric | ELECTRIC | Turn off the lights to save ___. | electricity
@@ -70,7 +70,7 @@ excite | EXCITE | The children were jumping with ___ before the trip. | exciteme
 expect | EXPECT | The weather was ___ cold for August, so we had to buy jumpers. | unexpectedly
 expense | EXPENSE | I can’t buy it. It’s too ___. | expensive
 explain | EXPLAIN | There must be a simple ___ for this. | explanation
-fail | FAIL | The plan was a complete ___: nothing worked. | failure
+fail | FAIL | The plan ended in complete ___: nothing worked. | failure
 fame | FAME | The city is ___ for its cathedral. | famous
 forgive | FORGIVE | He asked for ___, but she never spoke to him again. | forgiveness
 free | FREE | In some countries there is no ___ of speech. | freedom
@@ -89,7 +89,7 @@ impress | IMPRESS | He made a good ___ on my parents. | impression
 improve | IMPROVE | Your work is better, but there is still room for ___. | improvement
 inform | INFORM | The leaflet is very ___: it tells you everything you need to know. | informative
 invent | INVENT | The telephone was one of the greatest ___ in history. | inventions
-invite | INVITE | Have you received your ___ to the wedding? | invitation
+invite | INVITE | Two ___ guests turned up at the party and ate all the food. | uninvited
 know | KNOW | Her ___ of history is amazing. | knowledge
 legal | LEGAL | It is ___ to drive without a licence. | illegal
 like | LIKE | It’s ___ to snow here. It’s 30 degrees! | unlikely
@@ -112,8 +112,8 @@ poor | POOR | Millions of people still live in ___. | poverty
 popular | POPULAR | The ___ of the show grew every week. | popularity
 possible | POSSIBLE | It’s ___ to finish this in five minutes. It takes at least an hour. | impossible
 predict | PREDICT | The weather here is ___: you never know what to wear. | unpredictable
-prepare | PREPARE | The party needed weeks of ___. | preparation
-produce | PRODUCE | The ___ of olive oil is very important in the south. | production
+prepare | PREPARE | The party needed weeks of ___. | preparation/preparations
+produce | PRODUCE | The ___ of olive oil has doubled in the last ten years. | production
 protect | PROTECT | This cream gives you ___ against the sun. | protection
 proud | PROUD | She looked at her daughter with great ___. | pride
 prove | PROVE | The police have no ___ that he did it. | proof
@@ -141,13 +141,13 @@ succeed | SUCCEED | She tried three times to pass, but each time she was ___. | 
 suit | SUIT | This film is ___ for young children. It’s too violent. | unsuitable
 survive | SURVIVE | There was only one ___ of the crash: a little boy. | survivor
 thought | THINK | Thank you for the flowers. That was very ___ of you. | thoughtful
-tradition | TRADITION | We ate a ___ Canarian dish. | traditional
+tradition | TRADITION | We ate a ___ dish from the Canary Islands. | traditional
 treat | TREAT | The ___ lasted six months, but now he is well. | treatment
 true | TRUE | Tell me the ___. Did you break it? | truth
 use | USE | This umbrella is ___: it’s full of holes. | useless
 vary | VARY | The shop sells a wide ___ of cheeses. | variety
 violent | VIOLENT | There is too much ___ on television. | violence
-visible | VISIBLE | Without my glasses, those tiny letters are ___. | invisible
+visible | VISIBLE | Without my glasses, those tiny letters are almost ___ to me: I can’t read them at all. | invisible
 warm | WARM | After the snow, we enjoyed the ___ of the fire. | warmth
 weak | WEAK | Chocolate is my only ___. | weakness
 wide | WIDE | They are going to ___ the road because of the traffic. | widen

@@ -53,6 +53,7 @@ const { BANCO } = await cargar('/src/banco/index.ts');
 const E = await cargar('/src/estilo/textos.ts');
 const FA = await cargar('/src/formacion/familias.ts');
 const FM = await cargar('/src/formacion/motor.ts');
+const FF = await cargar('/src/formacion/frases.ts');
 const { TEMAS } = await cargar('/src/gramatica/temas.ts');
 const { CONECTORES } = await cargar('/src/vocabulario/conectores.ts');
 const { GRUPOS } = await cargar('/src/nuevo/verbos.ts');
@@ -76,6 +77,7 @@ E.PAU.forEach((t, k) => pon(`A.estilo.pau.${k}`, 'A', 'Exam style PAU', `Texto d
 E.CONVERSACIONES.forEach((t, k) => pon(`A.estilo.conversacion.${k}`, 'A', 'Exam style B1', `Conversación «${t.titulo}»`, t));
 FA.FAMILIAS.forEach((f) => pon(`A.familia.${f.raiz}`, 'A', 'Word formation: familias', `Familia de «${f.raiz}»`, f));
 FM.ITEMS.forEach((x, k) => pon(`A.formacion.frase.${k}`, 'A', 'Word formation: frases', `Frase de «${x.base}»`, { f: x.frase, c: x.correctas, cl: x.clase, p: x.plural }));
+FF.TEXTOS.forEach((t, k) => pon(`A.formacion.texto.${k}`, 'A', 'Word formation: textos', `Texto de ocho huecos «${t.titulo}»`, t));
 CONECTORES.forEach((c) => pon(`A.conector.${c.id}`, 'A', 'Linking words: conectores', `Conector «${c.id}»`, c));
 GRUPOS.forEach((g) => g.verbos.forEach((vb) => pon(`A.verbo.${g.id}.${vb.inf}`, 'A', 'Verbos irregulares (canción)', `${vb.inf} · ${vb.pasado} · ${vb.participio}`, vb)));
 for (const x of ['secciones de color y dibujos', 'cartas, tablero y carrera', 'barra de «learnt»', 'récord de Beat the clock', 'botón «Practise like the exam»', 'lista de palabras en una línea', 'cinco tipos de juego en botones', 'llegar a los 16 juegos y a Exam style desde cualquier lista'])
