@@ -360,7 +360,15 @@ VUELTA 13 HECHA (22/12): BLOQUE 4 (2): ngsl-b1 (743 palabras, 1.562 preguntas). 
 - salida/arreglos-v13.py y arreglos-v13c.py (segundo repaso): 81 frases, 3 definiciones (leg, cat, joint), 125 parejas
   «=» al final de ngsl-b1.txt. Repaso a ciegas: tandas/frases-v13b y v13c. 817 pruebas, tsc OK.
 
-SIGUIENTE: BLOQUE 4 (3): ngsl-b2 (960 palabras), luego nawl y frecuencia (máx. 1.500 por vuelta). Mismo método.
+VUELTA 14 HECHA (22/12): BLOQUE 4 (3): ngsl-b2 (960 palabras, 2.007 preguntas). C 3.370/7.546, nada por mirar.
+- salida/arreglos-v14.py: 49 frases (+2 a mano: partly, thick), 2 definiciones (cheese, piano), 110 parejas «=» al final de
+  ngsl-b2.txt. Repaso a ciegas: tandas/frases-v14b. 817 pruebas, tsc OK. NGSL TERMINADO.
+
+SIGUIENTE: BLOQUE 4 (4): nawl (925 palabras), luego frecuencia-3500 a 6000 (~500 cada una; dos o tres por vuelta,
+máx. 1.500). Mismo método. OJO: muchas falsas que sobran en todas las listas salen de nawl (harsh, powerful, subtle,
+legitimate, comprehensive, structure, authority…): mirar si alguna definición o frase suya es la que las hace caber.
+
+(Antes) SIGUIENTE: BLOQUE 4 (3): ngsl-b2 (960 palabras), luego nawl y frecuencia (máx. 1.500 por vuelta). Mismo método.
 
 (Antes) SIGUIENTE: BLOQUE 4 (2): ngsl-b1 y ngsl-b2 (1.703 palabras: partir si hace falta, máx. 1.500), luego nawl y frecuencia.
 Mismo método: tanda-frases.mjs → revisor-ciego.mjs → ver-frases/filtrar-def → arreglos → repaso → cuaderno.
