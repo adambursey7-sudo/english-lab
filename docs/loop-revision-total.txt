@@ -364,7 +364,13 @@ VUELTA 14 HECHA (22/12): BLOQUE 4 (3): ngsl-b2 (960 palabras, 2.007 preguntas). 
 - salida/arreglos-v14.py: 49 frases (+2 a mano: partly, thick), 2 definiciones (cheese, piano), 110 parejas «=» al final de
   ngsl-b2.txt. Repaso a ciegas: tandas/frases-v14b. 817 pruebas, tsc OK. NGSL TERMINADO.
 
-SIGUIENTE: BLOQUE 4 (4): nawl (925 palabras), luego frecuencia-3500 a 6000 (~500 cada una; dos o tres por vuelta,
+VUELTA 15 HECHA (22/12): BLOQUE 4 (4): nawl (925 palabras, 1.916 preguntas). C 4.217/7.546, nada por mirar.
+- salida/arreglos-v15.py: 75 frases (+sniff a mano), 3 definiciones (liver, bat, jazz), 135 parejas «=» al final de
+  nawl.txt. Repaso a ciegas: tandas/frases-v15b. 817 pruebas, tsc OK.
+
+SIGUIENTE: BLOQUE 4 (5): frecuencia-3500, 4000 y 4500 (~1.500), luego 5000, 5500 y 6000. Mismo método.
+
+(Antes) SIGUIENTE: BLOQUE 4 (4): nawl (925 palabras), luego frecuencia-3500 a 6000 (~500 cada una; dos o tres por vuelta,
 máx. 1.500). Mismo método. OJO: muchas falsas que sobran en todas las listas salen de nawl (harsh, powerful, subtle,
 legitimate, comprehensive, structure, authority…): mirar si alguna definición o frase suya es la que las hace caber.
 
