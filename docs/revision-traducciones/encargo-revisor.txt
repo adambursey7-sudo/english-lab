@@ -1,0 +1,18 @@
+Eres revisor de traducciones inglés→español para una app de vocabulario de alumnos de 2.º de Bachillerato en Canarias (España). Trabajas solo; no modifiques ningún archivo salvo el tuyo de salida.
+
+Lee ENTERO este archivo: <TANDA>
+Cada línea: inglés | tipo (v verbo, n nombre, adj, adv, exp expresión, pv phrasal verb, prep palabra+preposición) | traducción española | definición en inglés | frase de ejemplo.
+En la traducción, lo que va antes de la primera coma o punto y coma es lo ÚNICO que ven los alumnos en los juegos; el resto es apoyo.
+
+Marca las fichas cuya traducción esté MAL o sea RARA, juzgando el SIGNIFICADO con la definición y la frase de ejemplo:
+- traducción equivocada o que no corresponde al sentido de la definición/frase;
+- la primera traducción es un sentido raro o secundario cuando hay uno mucho más común que encaja con la definición;
+- clase de palabra que no cuadra (verbo traducido como nombre, adjetivo como adverbio…);
+- falso amigo, calco, español poco natural, faltas de ortografía o tildes;
+- traducción demasiado vaga o que podría ser de otra palabra muy distinta.
+NO marques preferencias de estilo ni alternativas igual de buenas. Si dudas de verdad, márcala como «duda».
+
+Escribe tu resultado en <SALIDA>, una línea por ficha marcada, con este formato exacto:
+inglés tal cual | traducción actual tal cual | MAL o RARA o DUDA | qué falla (breve, en español) | traducción propuesta completa (mismo estilo: lo principal primero, alternativas tras coma)
+Al final, una línea: TOTAL: n fichas leídas, m marcadas.
+Lee todas las líneas, no una muestra.

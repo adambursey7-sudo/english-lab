@@ -268,8 +268,64 @@ async function examen() {
   }
 }
 
+/** Palabras que se traducen igual (resolver = solve y resolve): Guess the word da pista y Word rain acepta cualquiera. */
+async function traducciones() {
+  const p = await movil('adam');
+  await pestana(p, 'Games');
+  await p.waitForTimeout(600);
+  if ((await p.locator('.voc-fila').count()) === 0) await p.getByRole('button', { name: 'See the games' }).click();
+  await lista(p, 'A1');
+  // Lo que se ve → las palabras posibles, con la app de verdad.
+  const candidatas = (vista, letras) => p.evaluate(async ([v, n]) => {
+    const { VOCABULARIO } = await import('/src/vocabulario/datos.ts');
+    const m = await import('/src/vocabulario/motor.ts');
+    return VOCABULARIO.palabras.filter((x) => m.primera(x) === v && (!n || x.dice.length === n)).map((x) => ({ dice: x.dice, compartida: m.mismaTraduccion(x).length > 0 }));
+  }, [vista, letras]);
+
+  // ---- Guess the word ----
+  await juego(p, 'Guess the word');
+  let conPista = 0, sinPista = 0, bienPista = true;
+  for (let i = 0; i < 12 && conPista === 0; i++) {
+    await p.waitForSelector('.voc-pista');
+    const vista = (await p.locator('.voc-pista').innerText()).trim();
+    const letras = await p.locator('.voc-fila-letras').first().locator('.voc-letra').count();
+    const c = await candidatas(vista, letras);
+    const hay = (await p.locator('.voc-pista-def').count()) > 0;
+    if (c.some((x) => x.compartida)) { conPista++; if (!hay) bienPista = false; await foto(p, '6-adivina-pista', true); await cabe(p, 'pista'); } else { sinPista++; if (hay) bienPista = false; }
+    await p.keyboard.type(c[0].dice.toLowerCase());
+    await p.keyboard.press('Enter');
+    await p.waitForSelector('.voc-respuesta');
+    const siguiente = p.getByRole('button', { name: /Next word|Finish/ });
+    if ((await siguiente.innerText()) === 'Finish') { await siguiente.click(); await p.getByRole('button', { name: 'Play again' }).click(); } else await siguiente.click();
+  }
+  prueba('Guess the word: la pista sale cuando otra palabra se traduce igual, y solo entonces', conPista > 0 && bienPista, `${conPista} con pista, ${sinPista} sin`);
+  await p.getByRole('button', { name: 'Exit' }).click();
+
+  // ---- Word rain ----
+  await juego(p, 'Word rain');
+  await p.getByRole('button', { name: 'Start' }).click();
+  let probadas = 0, aceptadas = 0;
+  for (let t = 0; t < 120 && probadas < 2; t++) {
+    await p.waitForTimeout(400);
+    if ((await p.locator('.voc-gota:not(.caida)').count()) === 0) continue;
+    const vista = (await p.locator('.voc-gota:not(.caida)').first().innerText()).trim();
+    const c = await candidatas(vista);
+    // Las que no se comparten se contestan bien, para no quedarse sin vidas.
+    if (c.length < 2) { if (c[0]) { await p.locator('.voc-escribir-lluvia input').fill(c[0].dice); await p.keyboard.press('Enter'); } continue; }
+    const antes = Number((await p.locator('.voc-marcador span').first().innerText()).split(' ')[0]);
+    // La última de las que se traducen así: si no es la suya, es justo el caso de «resolver».
+    await p.locator('.voc-escribir-lluvia input').fill(c.at(-1).dice);
+    await p.keyboard.press('Enter');
+    await p.waitForTimeout(300);
+    probadas++;
+    if (Number((await p.locator('.voc-marcador span').first().innerText()).split(' ')[0]) > antes) aceptadas++;
+  }
+  if (probadas) await foto(p, '7-lluvia', true);
+  prueba('Word rain: acepta cualquiera de las que se traducen igual', probadas > 0 && aceptadas === probadas, `${aceptadas} de ${probadas}`);
+}
+
 // Cada parte, en su propio proceso si se quiere ir más rápido: PARTE=conectores FLUJO_PUERTO=4691 node scripts/flujo-mejoras.mjs
-const PARTES = { avisos, conectores, formacion, examen };
+const PARTES = { avisos, conectores, formacion, examen, traducciones };
 for (const nombre of process.env.PARTE ? [process.env.PARTE] : Object.keys(PARTES)) await PARTES[nombre]();
 
 prueba('Sin errores en la consola', errores.length === 0, errores.slice(0, 5).join(' | '));

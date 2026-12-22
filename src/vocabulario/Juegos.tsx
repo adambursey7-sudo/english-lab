@@ -10,7 +10,7 @@ import { callar, decir } from './audio';
 import { usoConector } from './conectores';
 import { vecinas, type Ficha, type Lista } from './datos';
 import {
-  aciertaEscrita, aciertaFormas, barajar, caeSola, CAMPAMENTOS, cartaVerdad, cercania, CIMA, colorear, enTablero, FALLOS_GRUPOS, gotaAcertada, INTENTOS_ADIVINA, montarGrupos, POR_GRUPO, ritmoLluvia, VIDAS_LLUVIA, distractores, type Color, empezarEscalada, fraseConHueco, fraseEntera, fraseSinPreposicion, opcionesFamilia, opcionesPhrasal,
+  aciertaEscrita, aciertaFormas, barajar, caeSola, CAMPAMENTOS, cartaVerdad, cercania, CIMA, colorear, enTablero, FALLOS_GRUPOS, gotaAcertada, INTENTOS_ADIVINA, montarGrupos, POR_GRUPO, ritmoLluvia, VIDAS_LLUVIA, distractores, type Color, empezarEscalada, fraseConHueco, fraseEntera, fraseSinPreposicion, opcionesFamilia, opcionesPhrasal, pistaAdivina, mismaTraduccion,
   opcionesFormas, opcionesPreposicion, pasoEscalada, tapada, verForma, piezasPhrasal, preposicionesDe, primera, type JuegoSuelto, type Paso,
 } from './motor';
 
@@ -527,7 +527,11 @@ export function Adivina({ palabras, onPalabra, onFin }: Avisos & { palabras: Fic
   const [aviso, setAviso] = useState('');
   const p = palabras[i];
   const objetivo = p.dice.toLowerCase();
-  const acertada = intentos.at(-1) === objetivo;
+  const pista = useMemo(() => pistaAdivina(p), [p]);
+  // Otra palabra que se traduce igual y tiene las mismas letras también vale: el alumno no tenía forma de distinguirlas.
+  const otras = useMemo(() => mismaTraduccion(p).map((q) => q.dice.toLowerCase()).filter((d) => d.length === objetivo.length && d !== objetivo), [p, objetivo]);
+  const vale = (x: string | undefined) => x !== undefined && (x === objetivo || otras.includes(x));
+  const acertada = vale(intentos.at(-1));
   const acabada = acertada || intentos.length >= INTENTOS_ADIVINA;
   const ultima = i + 1 >= palabras.length;
   // El mejor color que ha salido de cada letra, para pintar el teclado.
@@ -545,7 +549,7 @@ export function Adivina({ palabras, onPalabra, onFin }: Avisos & { palabras: Fic
       const todos = [...intentos, actual];
       setIntentos(todos);
       setActual('');
-      if (actual === objetivo || todos.length >= INTENTOS_ADIVINA) { decir(p); onPalabra(p, actual === objetivo); }
+      if (vale(actual) || todos.length >= INTENTOS_ADIVINA) { decir(p); onPalabra(p, vale(actual)); }
       return;
     }
     if (/^[a-z]$/.test(k)) setActual((a) => (a.length < objetivo.length ? a + k : a));
@@ -574,6 +578,7 @@ export function Adivina({ palabras, onPalabra, onFin }: Avisos & { palabras: Fic
     <div className="voc-juego">
       <div className="voc-marcador"><span>Word {i + 1} of {palabras.length}</span><b>{Math.min(intentos.length + (acabada ? 0 : 1), INTENTOS_ADIVINA)}/{INTENTOS_ADIVINA}</b></div>
       <p className="voc-significado voc-pista">{primera(p)}</p>
+      {pista && <p className="silencio pequeno voc-pista-def"><span>Hint: </span><span lang="en">{pista}</span></p>}
       <div className="voc-rejilla" role="grid" aria-label={`${objetivo.length} letters`} style={{ ['--letras' as string]: objetivo.length }}>
         {filas.map((x, f) => {
           const colores = intentos[f] ? colorear(objetivo, intentos[f]) : [];
@@ -587,7 +592,7 @@ export function Adivina({ palabras, onPalabra, onFin }: Avisos & { palabras: Fic
       {acabada ? (
         <>
           <div className={`voc-respuesta ${acertada ? 'ok' : 'ko'}`} role="status">
-            <b>{acertada ? (intentos.length === 1 ? 'First try!' : `Got it in ${intentos.length} tries!`) : <>It was <span lang="en">“{p.dice}”</span></>}</b>
+            <b>{acertada ? (intentos.at(-1) !== objetivo ? <>That works too! We were thinking of <span lang="en">“{p.dice}”</span></> : intentos.length === 1 ? 'First try!' : `Got it in ${intentos.length} tries!`) : <>It was <span lang="en">“{p.dice}”</span></>}</b>
             <span><span lang="en">{p.dice}</span>: {p.es}</span>
             <span className="voc-ejemplo" lang="en">{fraseEntera(p)}</span>
             <BotonesOir p={p} />
@@ -791,15 +796,16 @@ export function Lluvia({ palabras, onPalabra, onFin }: Avisos & { palabras: Fich
     return () => cancelAnimationFrame(pedido);
   }, [empezado, acabado]); // eslint-disable-line react-hooks/exhaustive-deps
 
-  const escribir = (v: string) => {
-    const g = gotaAcertada(gotas.current, v);
-    if (!g) return setEscrito(v);
+  const escribir = (v: string, final = false) => {
+    const g = gotaAcertada(gotas.current, v, final);
+    if (!g) return final ? false : setEscrito(v);
     // En cuanto está bien escrita se va, sin pulsar Enter.
     gotas.current = gotas.current.filter((x) => x !== g);
     avisar.current(g.p, true);
     decir(g.p);
     setSalvadas((n) => n + 1);
     setEscrito('');
+    return true;
   };
   const empezar = () => {
     // Ya activado y dentro del toque, para que el móvil abra el teclado.
@@ -840,7 +846,7 @@ export function Lluvia({ palabras, onPalabra, onFin }: Avisos & { palabras: Fich
         ))}
         <div className="voc-suelo" />
       </div>
-      <form className="voc-escribir-lluvia" onSubmit={(e) => { e.preventDefault(); if (escrito.trim()) { setEscrito(''); campo.current?.classList.add('mal'); luego(() => campo.current?.classList.remove('mal'), 400); } }}>
+      <form className="voc-escribir-lluvia" onSubmit={(e) => { e.preventDefault(); if (escrito.trim() && !escribir(escrito, true)) { setEscrito(''); campo.current?.classList.add('mal'); luego(() => campo.current?.classList.remove('mal'), 400); } }}>
         <input ref={campo} className="campo" lang="en" autoComplete="off" autoCorrect="off" autoCapitalize="none" spellCheck={false} enterKeyHint="go" aria-label="Type the word in English" placeholder="Type it in English" value={escrito} disabled={!empezado} onChange={(e) => escribir(e.target.value)} />
       </form>
     </div>

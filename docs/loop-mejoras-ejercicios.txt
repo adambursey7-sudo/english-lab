@@ -145,3 +145,7 @@ Vuelta 6: HECHA. 786 pruebas, tres compilaciones y test:producto bien, recorrido
   validar.test.ts puede pasar del tiempo si se compila a la vez: pasarlo solo.
 LOOP TERMINADO. Pendiente: /security-review (no se pudo lanzar: la sesión no estaba dentro del repositorio), que Adam lo pruebe,
   preguntarle qué errores vio él y publicar solo con su sí.
+
+22/12: REVISIÓN DE TRADUCCIONES (pedida por Adam al volver). 86 traducciones corregidas tras leer las 7.546 un revisor independiente;
+  Word rain acepta todas las que se traducen igual (también con Enter); Guess the word da pista. Prueba fija en npm test.
+  Todo en docs/revision-traducciones (LEEME.md y CAMBIOS-TRADUCCIONES.txt).

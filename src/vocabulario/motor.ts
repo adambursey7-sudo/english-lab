@@ -649,16 +649,46 @@ export function ritmoLluvia(n: number): { cae: number; cada: number } {
 /** ¿Se puede soltar esta palabra con esas en el aire? No si se confunde con alguna: saldría la misma traducción dos veces. */
 export const caeSola = (p: Ficha, enElAire: Ficha[]) => enElAire.every((q) => !seConfunden(p, q));
 
-/** La gota que acierta lo escrito, si hay alguna (la más baja primero, que es la que más prisa corre). */
-export function gotaAcertada<T extends { p: Ficha; y: number }>(gotas: T[], escrito: string): T | undefined {
+/**
+ * La gota que acierta lo escrito, si hay alguna (la más baja primero, que es la que más prisa corre). `final`: se ha
+ * pulsado Enter, así que ya no está a medias de nada: «break» vale para «romper» aunque exista «break up».
+ */
+export function gotaAcertada<T extends { p: Ficha; y: number }>(gotas: T[], escrito: string, final = false): T | undefined {
   const orden = [...gotas].sort((a, b) => b.y - a.y);
   // Se ve «sin embargo»: vale la palabra de la ficha y cualquier otra de las listas que se traduzca igual.
   const propia = orden.find((g) => aciertaEscrita(g.p, escrito));
   if (propia) return propia;
   // El sinónimo solo vale si no está a medias de otra respuesta: «as well» no se lleva la gota de «also» si se va a escribir «as well as».
   const n = normaliza(escrito);
-  const aMedias = orden.some((g) => [g.p, ...traducidasComo(primera(g.p))].some((q) => [q.dice, sinParentesis(q.id), ...q.vale].some((b) => { const m = normaliza(b); return m.length > n.length && m.startsWith(n); })));
+  const aMedias = !final && orden.some((g) => [g.p, ...traducidasComo(primera(g.p))].some((q) => [q.dice, sinParentesis(q.id), ...q.vale].some((b) => { const m = normaliza(b); return m.length > n.length && m.startsWith(n); })));
   return aMedias ? undefined : orden.find((g) => traducidasComo(primera(g.p)).some((q) => aciertaEscrita(q, escrito)));
+}
+
+// ---- Traducciones que se ven iguales ----
+
+/** La traducción tal como se ve en los juegos, para compararla: «resolver», «resolver (un problema)». */
+export const traduccionVista = (p: Pick<Ficha, 'es'>) => primera(p).toLowerCase().replace(/\s+/g, ' ');
+
+let porVista: Map<string, Ficha[]> | null = null;
+/** Otras palabras (que se escriben distinto) con la misma traducción a la vista: resolve para solve. */
+export function mismaTraduccion(p: Ficha, todas: Ficha[] = VOCABULARIO.palabras): Ficha[] {
+  let m = todas === VOCABULARIO.palabras ? porVista : null;
+  if (!m) {
+    m = new Map();
+    for (const q of todas) m.set(traduccionVista(q), [...(m.get(traduccionVista(q)) ?? []), q]);
+    if (todas === VOCABULARIO.palabras) porVista = m;
+  }
+  return (m.get(traduccionVista(p)) ?? []).filter((q) => normaliza(q.dice) !== normaliza(p.dice));
+}
+
+/**
+ * «Guess the word» pide UNA palabra a partir de la traducción: si otra se traduce igual (resolver = solve y resolve), no
+ * hay forma de saber cuál. Entonces se da la definición en inglés como pista, con la palabra tapada.
+ */
+export function pistaAdivina(p: Ficha, todas: Ficha[] = VOCABULARIO.palabras): string | null {
+  if (mismaTraduccion(p, todas).length === 0) return null;
+  const raiz = p.dice.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  return p.def.replace(/^(in)?formal: /, '').replace(new RegExp(`\\b${raiz}\\w*`, 'gi'), '___');
 }
 
 let porTraduccion: Map<string, Ficha[]> | null = null;

@@ -34,6 +34,7 @@ App web instalable (PWA, React 19 + TypeScript + Vite) de Adam para practicar ex
 ## Comandos
 - `npm run dev` (abierto a la wifi para probar en el iPhone), `npm run build`, `npm run build:pages`, `npm test`, `npm run typecheck`.
 - Al añadir ejercicios: `npm test` comprueba ids únicos, huecos que existen, transformaciones de 3–6 palabras y explicaciones.
+- **Traducciones del vocabulario (22/12):** revisar el SIGNIFICADO, no solo la forma. `src/vocabulario/traducciones.test.ts` (en `npm test`, y por tanto antes de publicar) vigila las palabras que se traducen igual en todos los juegos; al añadir o cambiar palabras, lectura por un revisor independiente según `docs/revision-traducciones/LEEME.md` (`exportar-traducciones.mjs`, `aplicar-traducciones.mjs`). En listas de clase se respeta la traducción del profesor.
 - **Enlace público provisional (28/10):** `npm run build` + `npx vite preview --host 127.0.0.1 --port 4173 --strictPort` en una ventana propia, publicado con `tailscale funnel --bg --https=8443 4173` → https://msi.tail0b94b8.ts.net:8443 (depende del PC de Adam encendido; `preview.allowedHosts` permite `.ts.net`). Apagar con `tailscale funnel --https=8443 off`. El puerto 443 de Tailscale lo usa Jarvis (solo tailnet): no tocarlo. Sustituir por GitHub Pages cuando Adam inicie sesión.
 
 ## Versión de venta («producto», rama `loop/venta`, 1/11/2026)
