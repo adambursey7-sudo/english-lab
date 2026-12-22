@@ -315,7 +315,18 @@ VUELTA 4 HECHA (22/12): WORD FORMATION (250 familias, 150 frases, 6 textos; 598 
 - La palabra en mayúsculas sin cambiar nunca vale (lo exige una prueba): si cabe, se cambia la frase.
 - 814 pruebas OK, typecheck OK, auditar-juegos igual (4 avisos de phrasal sin sinónimos).
 
-SIGUIENTE: bloque 1, VERBOS IRREGULARES (canción): las 11 familias y sus 66 verbos (src/nuevo/verbos.ts, líneas
+VUELTA 5 HECHA (22/12): VERBOS IRREGULARES (66 verbos, 330 preguntas). A 636/644, nada por mirar.
+- scripts/tanda-verbos.mjs. Los solapes de grupo que dice el revisor no son error (el grupo no se pregunta).
+- Arreglos: truco y estribillo de «ride», patrón y truco de «said», «waked» fuera de las opciones (EXISTEN en verbos.ts).
+
+SIGUIENTE: bloque 1, ÚLTIMA VUELTA: JUGAR LO NUEVO EN MÓVIL (las 8 líneas A.aspecto.*). Levantar la app en otro puerto
+(no el 4180) con datos falsos, en tamaño móvil (390x844), de día y de noche. Recorrer: secciones de color y dibujos;
+cartas, tablero y carrera; barra de «learnt»; récord de Beat the clock; botón «Practise like the exam»; lista de palabras
+en una línea que se despliega; los cinco tipos de juego en botones; llegar a los 16 juegos y a Exam style desde cualquier
+lista. Y de paso jugar una partida de Exam style, Word formation, conectores y verbos. Pocas capturas, en
+docs/loop-revision/capturas/. Con eso se cierra el bloque 1: decir «buen momento para /compact».
+
+(Antes) SIGUIENTE: bloque 1, VERBOS IRREGULARES (canción): las 11 familias y sus 66 verbos (src/nuevo/verbos.ts, líneas
 A.verbo.*): que las tres formas sean correctas (y las dobles: learnt/learned, dreamt…, got/gotten), que cada verbo esté en
 la familia de sonido que dice, y la prueba de cada una. Después: jugar lo nuevo en móvil (las 8 líneas A.aspecto.*), con
 capturas de día y de noche, en otro puerto con datos falsos. Con eso se cierra el bloque 1.

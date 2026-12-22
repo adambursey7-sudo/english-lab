@@ -73,8 +73,8 @@ export const GRUPOS: readonly GrupoVerbos[] = [
     id: 'ride',
     titulo: 'Ride, rode, ridden',
     patron: 'Pasado en «o» o «i» y participio en «-en».',
-    truco: 'Se repite la consonante final en el participio: ridden, written, hidden, bitten.',
-    estribillo: ['Ride, rode, ridden. Write, wrote, written.', 'Drive, drove, driven. Rise, rose, risen.', 'Bite, bit, bitten. Hide, hid, hidden.', 'Double the letter, then you’re better!'],
+    truco: 'El participio acaba en «-en». Si la vocal suena corta, la consonante se dobla: ridden, written, hidden, bitten (pero driven, risen).',
+    estribillo: ['Ride, rode, ridden. Write, wrote, written.', 'Drive, drove, driven. Rise, rose, risen.', 'Bite, bit, bitten. Hide, hid, hidden.', 'Add an E-N and sing it again!'],
     verbos: [v('ride', 'rode', 'ridden', 'montar'), v('write', 'wrote', 'written', 'escribir'), v('drive', 'drove', 'driven', 'conducir'), v('rise', 'rose', 'risen', 'subir, salir (el sol)'), v('bite', 'bit', 'bitten', 'morder'), v('hide', 'hid', 'hidden', 'esconder')],
   },
   {
@@ -96,8 +96,8 @@ export const GRUPOS: readonly GrupoVerbos[] = [
   {
     id: 'said',
     titulo: 'Said, paid, read: sound traps',
-    patron: 'Se escriben de una forma y se dicen de otra.',
-    truco: 'Said /sed/, paid /peɪd/, read /red/ en pasado: se escribe igual que el infinitivo, pero suena distinto.',
+    patron: 'Pasado y participio iguales, acabados en «d». Ojo a cómo suenan.',
+    truco: 'Said se dice /sed/, no /seɪd/; heard, /hɜːd/; y read en pasado, /red/: se escribe igual que el infinitivo, pero suena distinto.',
     estribillo: ['Say, said, said. Pay, paid, paid.', 'Lay, laid, laid. Hear, heard, heard.', 'Lead, led, led. Read, read, read.', 'Read, read, red! Sounds like red in your head!'],
     verbos: [v('say', 'said', 'said', 'decir'), v('pay', 'paid', 'paid', 'pagar'), v('lay', 'laid', 'laid', 'poner, colocar'), v('hear', 'heard', 'heard', 'oír'), v('lead', 'led', 'led', 'dirigir, llevar'), v('read', 'read', 'read', 'leer')],
   },
@@ -133,12 +133,15 @@ export type Pregunta =
   | { tipo: 'elegir'; verbo: Verbo; forma: Forma; opciones: string[] }
   | { tipo: 'escribir'; verbo: Verbo; forma: Forma };
 
+const EXISTEN = new Set(['waked']);
+
 /** Las opciones: la buena, la forma regular que no existe (singed), el infinitivo y otra forma del mismo verbo o del grupo. */
 export function opcionesDe(g: GrupoVerbos, vb: Verbo, forma: Forma, azar: Azar = Math.random): string[] {
   const buena = vb[forma].split('/')[0];
   const otra: Forma = forma === 'pasado' ? 'participio' : 'pasado';
+  // «waked» también sale en algunos diccionarios: no se ofrece como forma inventada.
   const regular = vb.inf.endsWith('e') ? `${vb.inf}d` : vb.inf.endsWith('y') && !/[aeiou]y$/.test(vb.inf) ? `${vb.inf.slice(0, -1)}ied` : `${vb.inf}ed`;
-  const candidatas = [vb.inf, regular, vb[otra].split('/')[0], ...barajar(g.verbos.filter((x) => x !== vb), azar).map((x) => x[forma].split('/')[0])];
+  const candidatas = [vb.inf, ...(EXISTEN.has(regular) ? [] : [regular]), vb[otra].split('/')[0], ...barajar(g.verbos.filter((x) => x !== vb), azar).map((x) => x[forma].split('/')[0])];
   const opciones = [buena];
   for (const c of candidatas) {
     if (opciones.length >= 4) break;

@@ -1,0 +1,5929 @@
+[
+ {
+  "id": "A.verbo.sing.sing#pasado",
+  "huella": "45458227860b#pasado:463960c1",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past simple of the verb “sing” (cantar). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "sang"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.sing.sing#elegir-pasado",
+  "huella": "45458227860b#elegir-pasado:d271695a",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past simple of “sing” is ___.",
+   "opciones": [
+    "sang",
+    "sung",
+    "singed",
+    "sing"
+   ]
+  },
+  "clave": {
+   "buena": "sang"
+  }
+ },
+ {
+  "id": "A.verbo.sing.sing#participio",
+  "huella": "45458227860b#participio:2cc45b13",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past participle of the verb “sing” (cantar). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "sung"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.sing.sing#elegir-participio",
+  "huella": "45458227860b#elegir-participio:720e8124",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past participle of “sing” is ___.",
+   "opciones": [
+    "sung",
+    "singed",
+    "sing",
+    "sang"
+   ]
+  },
+  "clave": {
+   "buena": "sung"
+  }
+ },
+ {
+  "id": "A.verbo.sing.sing#grupo",
+  "huella": "45458227860b#grupo:8d8541a5",
+  "tipo": "clasificar",
+  "pregunta": {
+   "palabra": "sing, sang, sung",
+   "categorias": [
+    "I – A – U: La vocal cambia: i, a, u.",
+    "Cut, cut, cut: Las tres formas son iguales.",
+    "OUGHT and AUGHT: Pasado y participio iguales, con «ought» o «aught».",
+    "EPT and ELT: Vocal corta y una «t» al final; pasado y participio iguales.",
+    "EW and OWN: Pasado en «ew» y participio en «own».",
+    "OKE and OKEN: Pasado en «o» y participio en «o + en».",
+    "Ride, rode, ridden: Pasado en «o» o «i» y participio en «-en».",
+    "Sold and told: Pasado y participio iguales, con «d» o «t» al final.",
+    "Take, took, taken: Tres formas distintas; el participio acaba en «-en».",
+    "Said, paid, read: sound traps: Pasado y participio iguales, acabados en «d». Ojo a cómo suenan.",
+    "The troublemakers: Los más usados y los más rebeldes: no siguen ninguna regla."
+   ]
+  },
+  "clave": {
+   "categoria": "I – A – U: La vocal cambia: i, a, u."
+  }
+ },
+ {
+  "id": "A.verbo.sing.ring#pasado",
+  "huella": "c55efb2a131a#pasado:fccdd2ce",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past simple of the verb “ring” (sonar, llamar). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "rang"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.sing.ring#elegir-pasado",
+  "huella": "c55efb2a131a#elegir-pasado:3afeeb77",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past simple of “ring” is ___.",
+   "opciones": [
+    "ringed",
+    "rung",
+    "rang",
+    "ring"
+   ]
+  },
+  "clave": {
+   "buena": "rang"
+  }
+ },
+ {
+  "id": "A.verbo.sing.ring#participio",
+  "huella": "c55efb2a131a#participio:b318d71c",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past participle of the verb “ring” (sonar, llamar). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "rung"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.sing.ring#elegir-participio",
+  "huella": "c55efb2a131a#elegir-participio:cf234b9f",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past participle of “ring” is ___.",
+   "opciones": [
+    "rung",
+    "ring",
+    "rang",
+    "ringed"
+   ]
+  },
+  "clave": {
+   "buena": "rung"
+  }
+ },
+ {
+  "id": "A.verbo.sing.ring#grupo",
+  "huella": "c55efb2a131a#grupo:7f197252",
+  "tipo": "clasificar",
+  "pregunta": {
+   "palabra": "ring, rang, rung",
+   "categorias": [
+    "I – A – U: La vocal cambia: i, a, u.",
+    "Cut, cut, cut: Las tres formas son iguales.",
+    "OUGHT and AUGHT: Pasado y participio iguales, con «ought» o «aught».",
+    "EPT and ELT: Vocal corta y una «t» al final; pasado y participio iguales.",
+    "EW and OWN: Pasado en «ew» y participio en «own».",
+    "OKE and OKEN: Pasado en «o» y participio en «o + en».",
+    "Ride, rode, ridden: Pasado en «o» o «i» y participio en «-en».",
+    "Sold and told: Pasado y participio iguales, con «d» o «t» al final.",
+    "Take, took, taken: Tres formas distintas; el participio acaba en «-en».",
+    "Said, paid, read: sound traps: Pasado y participio iguales, acabados en «d». Ojo a cómo suenan.",
+    "The troublemakers: Los más usados y los más rebeldes: no siguen ninguna regla."
+   ]
+  },
+  "clave": {
+   "categoria": "I – A – U: La vocal cambia: i, a, u."
+  }
+ },
+ {
+  "id": "A.verbo.sing.drink#pasado",
+  "huella": "dc914c4e57cd#pasado:f3ad8da0",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past simple of the verb “drink” (beber). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "drank"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.sing.drink#elegir-pasado",
+  "huella": "dc914c4e57cd#elegir-pasado:1847635a",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past simple of “drink” is ___.",
+   "opciones": [
+    "drunk",
+    "drinked",
+    "drank",
+    "drink"
+   ]
+  },
+  "clave": {
+   "buena": "drank"
+  }
+ },
+ {
+  "id": "A.verbo.sing.drink#participio",
+  "huella": "dc914c4e57cd#participio:21d8ca56",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past participle of the verb “drink” (beber). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "drunk"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.sing.drink#elegir-participio",
+  "huella": "dc914c4e57cd#elegir-participio:34c4cbb9",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past participle of “drink” is ___.",
+   "opciones": [
+    "drank",
+    "drinked",
+    "drink",
+    "drunk"
+   ]
+  },
+  "clave": {
+   "buena": "drunk"
+  }
+ },
+ {
+  "id": "A.verbo.sing.drink#grupo",
+  "huella": "dc914c4e57cd#grupo:4b45bb63",
+  "tipo": "clasificar",
+  "pregunta": {
+   "palabra": "drink, drank, drunk",
+   "categorias": [
+    "I – A – U: La vocal cambia: i, a, u.",
+    "Cut, cut, cut: Las tres formas son iguales.",
+    "OUGHT and AUGHT: Pasado y participio iguales, con «ought» o «aught».",
+    "EPT and ELT: Vocal corta y una «t» al final; pasado y participio iguales.",
+    "EW and OWN: Pasado en «ew» y participio en «own».",
+    "OKE and OKEN: Pasado en «o» y participio en «o + en».",
+    "Ride, rode, ridden: Pasado en «o» o «i» y participio en «-en».",
+    "Sold and told: Pasado y participio iguales, con «d» o «t» al final.",
+    "Take, took, taken: Tres formas distintas; el participio acaba en «-en».",
+    "Said, paid, read: sound traps: Pasado y participio iguales, acabados en «d». Ojo a cómo suenan.",
+    "The troublemakers: Los más usados y los más rebeldes: no siguen ninguna regla."
+   ]
+  },
+  "clave": {
+   "categoria": "I – A – U: La vocal cambia: i, a, u."
+  }
+ },
+ {
+  "id": "A.verbo.sing.sink#pasado",
+  "huella": "e91ca18523e9#pasado:8a960382",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past simple of the verb “sink” (hundirse). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "sank"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.sing.sink#elegir-pasado",
+  "huella": "e91ca18523e9#elegir-pasado:8ce21a76",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past simple of “sink” is ___.",
+   "opciones": [
+    "sinked",
+    "sank",
+    "sunk",
+    "sink"
+   ]
+  },
+  "clave": {
+   "buena": "sank"
+  }
+ },
+ {
+  "id": "A.verbo.sing.sink#participio",
+  "huella": "e91ca18523e9#participio:8fb9398f",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past participle of the verb “sink” (hundirse). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "sunk"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.sing.sink#elegir-participio",
+  "huella": "e91ca18523e9#elegir-participio:50125fc0",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past participle of “sink” is ___.",
+   "opciones": [
+    "sunk",
+    "sinked",
+    "sink",
+    "sank"
+   ]
+  },
+  "clave": {
+   "buena": "sunk"
+  }
+ },
+ {
+  "id": "A.verbo.sing.sink#grupo",
+  "huella": "e91ca18523e9#grupo:96e42bf1",
+  "tipo": "clasificar",
+  "pregunta": {
+   "palabra": "sink, sank, sunk",
+   "categorias": [
+    "I – A – U: La vocal cambia: i, a, u.",
+    "Cut, cut, cut: Las tres formas son iguales.",
+    "OUGHT and AUGHT: Pasado y participio iguales, con «ought» o «aught».",
+    "EPT and ELT: Vocal corta y una «t» al final; pasado y participio iguales.",
+    "EW and OWN: Pasado en «ew» y participio en «own».",
+    "OKE and OKEN: Pasado en «o» y participio en «o + en».",
+    "Ride, rode, ridden: Pasado en «o» o «i» y participio en «-en».",
+    "Sold and told: Pasado y participio iguales, con «d» o «t» al final.",
+    "Take, took, taken: Tres formas distintas; el participio acaba en «-en».",
+    "Said, paid, read: sound traps: Pasado y participio iguales, acabados en «d». Ojo a cómo suenan.",
+    "The troublemakers: Los más usados y los más rebeldes: no siguen ninguna regla."
+   ]
+  },
+  "clave": {
+   "categoria": "I – A – U: La vocal cambia: i, a, u."
+  }
+ },
+ {
+  "id": "A.verbo.sing.swim#pasado",
+  "huella": "7ea760b088fc#pasado:38a5b6e1",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past simple of the verb “swim” (nadar). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "swam"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.sing.swim#elegir-pasado",
+  "huella": "7ea760b088fc#elegir-pasado:7c55a387",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past simple of “swim” is ___.",
+   "opciones": [
+    "swimed",
+    "swum",
+    "swim",
+    "swam"
+   ]
+  },
+  "clave": {
+   "buena": "swam"
+  }
+ },
+ {
+  "id": "A.verbo.sing.swim#participio",
+  "huella": "7ea760b088fc#participio:f0cab17f",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past participle of the verb “swim” (nadar). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "swum"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.sing.swim#elegir-participio",
+  "huella": "7ea760b088fc#elegir-participio:e34799a2",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past participle of “swim” is ___.",
+   "opciones": [
+    "swimed",
+    "swum",
+    "swam",
+    "swim"
+   ]
+  },
+  "clave": {
+   "buena": "swum"
+  }
+ },
+ {
+  "id": "A.verbo.sing.swim#grupo",
+  "huella": "7ea760b088fc#grupo:53d6d95f",
+  "tipo": "clasificar",
+  "pregunta": {
+   "palabra": "swim, swam, swum",
+   "categorias": [
+    "I – A – U: La vocal cambia: i, a, u.",
+    "Cut, cut, cut: Las tres formas son iguales.",
+    "OUGHT and AUGHT: Pasado y participio iguales, con «ought» o «aught».",
+    "EPT and ELT: Vocal corta y una «t» al final; pasado y participio iguales.",
+    "EW and OWN: Pasado en «ew» y participio en «own».",
+    "OKE and OKEN: Pasado en «o» y participio en «o + en».",
+    "Ride, rode, ridden: Pasado en «o» o «i» y participio en «-en».",
+    "Sold and told: Pasado y participio iguales, con «d» o «t» al final.",
+    "Take, took, taken: Tres formas distintas; el participio acaba en «-en».",
+    "Said, paid, read: sound traps: Pasado y participio iguales, acabados en «d». Ojo a cómo suenan.",
+    "The troublemakers: Los más usados y los más rebeldes: no siguen ninguna regla."
+   ]
+  },
+  "clave": {
+   "categoria": "I – A – U: La vocal cambia: i, a, u."
+  }
+ },
+ {
+  "id": "A.verbo.sing.begin#pasado",
+  "huella": "079bc952498c#pasado:08a3b0e5",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past simple of the verb “begin” (empezar). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "began"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.sing.begin#elegir-pasado",
+  "huella": "079bc952498c#elegir-pasado:a8590306",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past simple of “begin” is ___.",
+   "opciones": [
+    "begined",
+    "began",
+    "begun",
+    "begin"
+   ]
+  },
+  "clave": {
+   "buena": "began"
+  }
+ },
+ {
+  "id": "A.verbo.sing.begin#participio",
+  "huella": "079bc952498c#participio:6f5560ea",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past participle of the verb “begin” (empezar). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "begun"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.sing.begin#elegir-participio",
+  "huella": "079bc952498c#elegir-participio:d0affb7b",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past participle of “begin” is ___.",
+   "opciones": [
+    "begin",
+    "begun",
+    "began",
+    "begined"
+   ]
+  },
+  "clave": {
+   "buena": "begun"
+  }
+ },
+ {
+  "id": "A.verbo.sing.begin#grupo",
+  "huella": "079bc952498c#grupo:ec9eb8da",
+  "tipo": "clasificar",
+  "pregunta": {
+   "palabra": "begin, began, begun",
+   "categorias": [
+    "I – A – U: La vocal cambia: i, a, u.",
+    "Cut, cut, cut: Las tres formas son iguales.",
+    "OUGHT and AUGHT: Pasado y participio iguales, con «ought» o «aught».",
+    "EPT and ELT: Vocal corta y una «t» al final; pasado y participio iguales.",
+    "EW and OWN: Pasado en «ew» y participio en «own».",
+    "OKE and OKEN: Pasado en «o» y participio en «o + en».",
+    "Ride, rode, ridden: Pasado en «o» o «i» y participio en «-en».",
+    "Sold and told: Pasado y participio iguales, con «d» o «t» al final.",
+    "Take, took, taken: Tres formas distintas; el participio acaba en «-en».",
+    "Said, paid, read: sound traps: Pasado y participio iguales, acabados en «d». Ojo a cómo suenan.",
+    "The troublemakers: Los más usados y los más rebeldes: no siguen ninguna regla."
+   ]
+  },
+  "clave": {
+   "categoria": "I – A – U: La vocal cambia: i, a, u."
+  }
+ },
+ {
+  "id": "A.verbo.cut.cut#pasado",
+  "huella": "1881e33f763b#pasado:83e0ba5b",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past simple of the verb “cut” (cortar). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "cut"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.cut.cut#elegir-pasado",
+  "huella": "1881e33f763b#elegir-pasado:9f52ee8b",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past simple of “cut” is ___.",
+   "opciones": [
+    "put",
+    "cut",
+    "cuted",
+    "let",
+    "set",
+    "shut",
+    "hit"
+   ]
+  },
+  "clave": {
+   "buena": "cut"
+  }
+ },
+ {
+  "id": "A.verbo.cut.cut#participio",
+  "huella": "1881e33f763b#participio:eb93de21",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past participle of the verb “cut” (cortar). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "cut"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.cut.cut#elegir-participio",
+  "huella": "1881e33f763b#elegir-participio:45e1d696",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past participle of “cut” is ___.",
+   "opciones": [
+    "cut",
+    "cuted",
+    "hit",
+    "set",
+    "shut",
+    "let",
+    "put"
+   ]
+  },
+  "clave": {
+   "buena": "cut"
+  }
+ },
+ {
+  "id": "A.verbo.cut.cut#grupo",
+  "huella": "1881e33f763b#grupo:714a394c",
+  "tipo": "clasificar",
+  "pregunta": {
+   "palabra": "cut, cut, cut",
+   "categorias": [
+    "I – A – U: La vocal cambia: i, a, u.",
+    "Cut, cut, cut: Las tres formas son iguales.",
+    "OUGHT and AUGHT: Pasado y participio iguales, con «ought» o «aught».",
+    "EPT and ELT: Vocal corta y una «t» al final; pasado y participio iguales.",
+    "EW and OWN: Pasado en «ew» y participio en «own».",
+    "OKE and OKEN: Pasado en «o» y participio en «o + en».",
+    "Ride, rode, ridden: Pasado en «o» o «i» y participio en «-en».",
+    "Sold and told: Pasado y participio iguales, con «d» o «t» al final.",
+    "Take, took, taken: Tres formas distintas; el participio acaba en «-en».",
+    "Said, paid, read: sound traps: Pasado y participio iguales, acabados en «d». Ojo a cómo suenan.",
+    "The troublemakers: Los más usados y los más rebeldes: no siguen ninguna regla."
+   ]
+  },
+  "clave": {
+   "categoria": "Cut, cut, cut: Las tres formas son iguales."
+  }
+ },
+ {
+  "id": "A.verbo.cut.put#pasado",
+  "huella": "90d874d45f70#pasado:0b1c73ff",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past simple of the verb “put” (poner). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "put"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.cut.put#elegir-pasado",
+  "huella": "90d874d45f70#elegir-pasado:b098a63f",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past simple of “put” is ___.",
+   "opciones": [
+    "puted",
+    "put",
+    "let",
+    "shut",
+    "cut",
+    "set",
+    "hit"
+   ]
+  },
+  "clave": {
+   "buena": "put"
+  }
+ },
+ {
+  "id": "A.verbo.cut.put#participio",
+  "huella": "90d874d45f70#participio:ed0f285b",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past participle of the verb “put” (poner). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "put"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.cut.put#elegir-participio",
+  "huella": "90d874d45f70#elegir-participio:b6b1106c",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past participle of “put” is ___.",
+   "opciones": [
+    "shut",
+    "put",
+    "puted",
+    "cut",
+    "set",
+    "hit",
+    "let"
+   ]
+  },
+  "clave": {
+   "buena": "put"
+  }
+ },
+ {
+  "id": "A.verbo.cut.put#grupo",
+  "huella": "90d874d45f70#grupo:8d0ac963",
+  "tipo": "clasificar",
+  "pregunta": {
+   "palabra": "put, put, put",
+   "categorias": [
+    "I – A – U: La vocal cambia: i, a, u.",
+    "Cut, cut, cut: Las tres formas son iguales.",
+    "OUGHT and AUGHT: Pasado y participio iguales, con «ought» o «aught».",
+    "EPT and ELT: Vocal corta y una «t» al final; pasado y participio iguales.",
+    "EW and OWN: Pasado en «ew» y participio en «own».",
+    "OKE and OKEN: Pasado en «o» y participio en «o + en».",
+    "Ride, rode, ridden: Pasado en «o» o «i» y participio en «-en».",
+    "Sold and told: Pasado y participio iguales, con «d» o «t» al final.",
+    "Take, took, taken: Tres formas distintas; el participio acaba en «-en».",
+    "Said, paid, read: sound traps: Pasado y participio iguales, acabados en «d». Ojo a cómo suenan.",
+    "The troublemakers: Los más usados y los más rebeldes: no siguen ninguna regla."
+   ]
+  },
+  "clave": {
+   "categoria": "Cut, cut, cut: Las tres formas son iguales."
+  }
+ },
+ {
+  "id": "A.verbo.cut.hit#pasado",
+  "huella": "13f602977fc7#pasado:2c6eddaf",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past simple of the verb “hit” (golpear). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "hit"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.cut.hit#elegir-pasado",
+  "huella": "13f602977fc7#elegir-pasado:35822385",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past simple of “hit” is ___.",
+   "opciones": [
+    "hited",
+    "set",
+    "cut",
+    "hit",
+    "shut",
+    "put"
+   ]
+  },
+  "clave": {
+   "buena": "hit"
+  }
+ },
+ {
+  "id": "A.verbo.cut.hit#participio",
+  "huella": "13f602977fc7#participio:b025aa43",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past participle of the verb “hit” (golpear). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "hit"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.cut.hit#elegir-participio",
+  "huella": "13f602977fc7#elegir-participio:3b1f6fd1",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past participle of “hit” is ___.",
+   "opciones": [
+    "hited",
+    "shut",
+    "hit",
+    "set",
+    "cut",
+    "let",
+    "put"
+   ]
+  },
+  "clave": {
+   "buena": "hit"
+  }
+ },
+ {
+  "id": "A.verbo.cut.hit#grupo",
+  "huella": "13f602977fc7#grupo:d9b62dab",
+  "tipo": "clasificar",
+  "pregunta": {
+   "palabra": "hit, hit, hit",
+   "categorias": [
+    "I – A – U: La vocal cambia: i, a, u.",
+    "Cut, cut, cut: Las tres formas son iguales.",
+    "OUGHT and AUGHT: Pasado y participio iguales, con «ought» o «aught».",
+    "EPT and ELT: Vocal corta y una «t» al final; pasado y participio iguales.",
+    "EW and OWN: Pasado en «ew» y participio en «own».",
+    "OKE and OKEN: Pasado en «o» y participio en «o + en».",
+    "Ride, rode, ridden: Pasado en «o» o «i» y participio en «-en».",
+    "Sold and told: Pasado y participio iguales, con «d» o «t» al final.",
+    "Take, took, taken: Tres formas distintas; el participio acaba en «-en».",
+    "Said, paid, read: sound traps: Pasado y participio iguales, acabados en «d». Ojo a cómo suenan.",
+    "The troublemakers: Los más usados y los más rebeldes: no siguen ninguna regla."
+   ]
+  },
+  "clave": {
+   "categoria": "Cut, cut, cut: Las tres formas son iguales."
+  }
+ },
+ {
+  "id": "A.verbo.cut.let#pasado",
+  "huella": "d98ba957e91f#pasado:b7db38a0",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past simple of the verb “let” (dejar, permitir). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "let"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.cut.let#elegir-pasado",
+  "huella": "d98ba957e91f#elegir-pasado:42615bac",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past simple of “let” is ___.",
+   "opciones": [
+    "let",
+    "leted",
+    "shut",
+    "hit",
+    "set",
+    "put",
+    "cut"
+   ]
+  },
+  "clave": {
+   "buena": "let"
+  }
+ },
+ {
+  "id": "A.verbo.cut.let#participio",
+  "huella": "d98ba957e91f#participio:b785a880",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past participle of the verb “let” (dejar, permitir). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "let"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.cut.let#elegir-participio",
+  "huella": "d98ba957e91f#elegir-participio:b8fd6251",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past participle of “let” is ___.",
+   "opciones": [
+    "leted",
+    "let",
+    "set",
+    "put",
+    "hit",
+    "shut",
+    "cut"
+   ]
+  },
+  "clave": {
+   "buena": "let"
+  }
+ },
+ {
+  "id": "A.verbo.cut.let#grupo",
+  "huella": "d98ba957e91f#grupo:cdf1ca0a",
+  "tipo": "clasificar",
+  "pregunta": {
+   "palabra": "let, let, let",
+   "categorias": [
+    "I – A – U: La vocal cambia: i, a, u.",
+    "Cut, cut, cut: Las tres formas son iguales.",
+    "OUGHT and AUGHT: Pasado y participio iguales, con «ought» o «aught».",
+    "EPT and ELT: Vocal corta y una «t» al final; pasado y participio iguales.",
+    "EW and OWN: Pasado en «ew» y participio en «own».",
+    "OKE and OKEN: Pasado en «o» y participio en «o + en».",
+    "Ride, rode, ridden: Pasado en «o» o «i» y participio en «-en».",
+    "Sold and told: Pasado y participio iguales, con «d» o «t» al final.",
+    "Take, took, taken: Tres formas distintas; el participio acaba en «-en».",
+    "Said, paid, read: sound traps: Pasado y participio iguales, acabados en «d». Ojo a cómo suenan.",
+    "The troublemakers: Los más usados y los más rebeldes: no siguen ninguna regla."
+   ]
+  },
+  "clave": {
+   "categoria": "Cut, cut, cut: Las tres formas son iguales."
+  }
+ },
+ {
+  "id": "A.verbo.cut.set#pasado",
+  "huella": "b586f1ba960a#pasado:58829c5c",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past simple of the verb “set” (colocar, fijar). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "set"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.cut.set#elegir-pasado",
+  "huella": "b586f1ba960a#elegir-pasado:5d144861",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past simple of “set” is ___.",
+   "opciones": [
+    "cut",
+    "hit",
+    "seted",
+    "set",
+    "let",
+    "shut",
+    "put"
+   ]
+  },
+  "clave": {
+   "buena": "set"
+  }
+ },
+ {
+  "id": "A.verbo.cut.set#participio",
+  "huella": "b586f1ba960a#participio:a996052a",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past participle of the verb “set” (colocar, fijar). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "set"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.cut.set#elegir-participio",
+  "huella": "b586f1ba960a#elegir-participio:3e705a07",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past participle of “set” is ___.",
+   "opciones": [
+    "hit",
+    "set",
+    "seted",
+    "shut",
+    "let",
+    "put",
+    "cut"
+   ]
+  },
+  "clave": {
+   "buena": "set"
+  }
+ },
+ {
+  "id": "A.verbo.cut.set#grupo",
+  "huella": "b586f1ba960a#grupo:7e4df444",
+  "tipo": "clasificar",
+  "pregunta": {
+   "palabra": "set, set, set",
+   "categorias": [
+    "I – A – U: La vocal cambia: i, a, u.",
+    "Cut, cut, cut: Las tres formas son iguales.",
+    "OUGHT and AUGHT: Pasado y participio iguales, con «ought» o «aught».",
+    "EPT and ELT: Vocal corta y una «t» al final; pasado y participio iguales.",
+    "EW and OWN: Pasado en «ew» y participio en «own».",
+    "OKE and OKEN: Pasado en «o» y participio en «o + en».",
+    "Ride, rode, ridden: Pasado en «o» o «i» y participio en «-en».",
+    "Sold and told: Pasado y participio iguales, con «d» o «t» al final.",
+    "Take, took, taken: Tres formas distintas; el participio acaba en «-en».",
+    "Said, paid, read: sound traps: Pasado y participio iguales, acabados en «d». Ojo a cómo suenan.",
+    "The troublemakers: Los más usados y los más rebeldes: no siguen ninguna regla."
+   ]
+  },
+  "clave": {
+   "categoria": "Cut, cut, cut: Las tres formas son iguales."
+  }
+ },
+ {
+  "id": "A.verbo.cut.shut#pasado",
+  "huella": "2c2ca77fa5f7#pasado:20d00455",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past simple of the verb “shut” (cerrar). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "shut"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.cut.shut#elegir-pasado",
+  "huella": "2c2ca77fa5f7#elegir-pasado:92cdc55f",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past simple of “shut” is ___.",
+   "opciones": [
+    "shuted",
+    "hit",
+    "put",
+    "shut",
+    "let",
+    "cut",
+    "set"
+   ]
+  },
+  "clave": {
+   "buena": "shut"
+  }
+ },
+ {
+  "id": "A.verbo.cut.shut#participio",
+  "huella": "2c2ca77fa5f7#participio:cefd9aa3",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past participle of the verb “shut” (cerrar). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "shut"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.cut.shut#elegir-participio",
+  "huella": "2c2ca77fa5f7#elegir-participio:9b7bb7cb",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past participle of “shut” is ___.",
+   "opciones": [
+    "shut",
+    "put",
+    "shuted",
+    "set",
+    "cut",
+    "hit",
+    "let"
+   ]
+  },
+  "clave": {
+   "buena": "shut"
+  }
+ },
+ {
+  "id": "A.verbo.cut.shut#grupo",
+  "huella": "2c2ca77fa5f7#grupo:8d618d0c",
+  "tipo": "clasificar",
+  "pregunta": {
+   "palabra": "shut, shut, shut",
+   "categorias": [
+    "I – A – U: La vocal cambia: i, a, u.",
+    "Cut, cut, cut: Las tres formas son iguales.",
+    "OUGHT and AUGHT: Pasado y participio iguales, con «ought» o «aught».",
+    "EPT and ELT: Vocal corta y una «t» al final; pasado y participio iguales.",
+    "EW and OWN: Pasado en «ew» y participio en «own».",
+    "OKE and OKEN: Pasado en «o» y participio en «o + en».",
+    "Ride, rode, ridden: Pasado en «o» o «i» y participio en «-en».",
+    "Sold and told: Pasado y participio iguales, con «d» o «t» al final.",
+    "Take, took, taken: Tres formas distintas; el participio acaba en «-en».",
+    "Said, paid, read: sound traps: Pasado y participio iguales, acabados en «d». Ojo a cómo suenan.",
+    "The troublemakers: Los más usados y los más rebeldes: no siguen ninguna regla."
+   ]
+  },
+  "clave": {
+   "categoria": "Cut, cut, cut: Las tres formas son iguales."
+  }
+ },
+ {
+  "id": "A.verbo.ought.bring#pasado",
+  "huella": "d41f0f155544#pasado:a37f456d",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past simple of the verb “bring” (traer). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "brought"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.ought.bring#elegir-pasado",
+  "huella": "d41f0f155544#elegir-pasado:6a858429",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past simple of “bring” is ___.",
+   "opciones": [
+    "bring",
+    "brought",
+    "bringed",
+    "caught",
+    "bought",
+    "taught",
+    "fought",
+    "thought"
+   ]
+  },
+  "clave": {
+   "buena": "brought"
+  }
+ },
+ {
+  "id": "A.verbo.ought.bring#participio",
+  "huella": "d41f0f155544#participio:54adae5b",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past participle of the verb “bring” (traer). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "brought"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.ought.bring#elegir-participio",
+  "huella": "d41f0f155544#elegir-participio:b3eca0c3",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past participle of “bring” is ___.",
+   "opciones": [
+    "brought",
+    "bring",
+    "bringed",
+    "bought",
+    "taught",
+    "caught",
+    "thought",
+    "fought"
+   ]
+  },
+  "clave": {
+   "buena": "brought"
+  }
+ },
+ {
+  "id": "A.verbo.ought.bring#grupo",
+  "huella": "d41f0f155544#grupo:6888dde8",
+  "tipo": "clasificar",
+  "pregunta": {
+   "palabra": "bring, brought, brought",
+   "categorias": [
+    "I – A – U: La vocal cambia: i, a, u.",
+    "Cut, cut, cut: Las tres formas son iguales.",
+    "OUGHT and AUGHT: Pasado y participio iguales, con «ought» o «aught».",
+    "EPT and ELT: Vocal corta y una «t» al final; pasado y participio iguales.",
+    "EW and OWN: Pasado en «ew» y participio en «own».",
+    "OKE and OKEN: Pasado en «o» y participio en «o + en».",
+    "Ride, rode, ridden: Pasado en «o» o «i» y participio en «-en».",
+    "Sold and told: Pasado y participio iguales, con «d» o «t» al final.",
+    "Take, took, taken: Tres formas distintas; el participio acaba en «-en».",
+    "Said, paid, read: sound traps: Pasado y participio iguales, acabados en «d». Ojo a cómo suenan.",
+    "The troublemakers: Los más usados y los más rebeldes: no siguen ninguna regla."
+   ]
+  },
+  "clave": {
+   "categoria": "OUGHT and AUGHT: Pasado y participio iguales, con «ought» o «aught»."
+  }
+ },
+ {
+  "id": "A.verbo.ought.buy#pasado",
+  "huella": "fccdd25e06e5#pasado:0af95fe8",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past simple of the verb “buy” (comprar). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "bought"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.ought.buy#elegir-pasado",
+  "huella": "fccdd25e06e5#elegir-pasado:519703e2",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past simple of “buy” is ___.",
+   "opciones": [
+    "buy",
+    "bought",
+    "buyed",
+    "thought",
+    "taught",
+    "caught",
+    "brought",
+    "fought"
+   ]
+  },
+  "clave": {
+   "buena": "bought"
+  }
+ },
+ {
+  "id": "A.verbo.ought.buy#participio",
+  "huella": "fccdd25e06e5#participio:c75e7170",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past participle of the verb “buy” (comprar). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "bought"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.ought.buy#elegir-participio",
+  "huella": "fccdd25e06e5#elegir-participio:df1a4106",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past participle of “buy” is ___.",
+   "opciones": [
+    "buyed",
+    "bought",
+    "brought",
+    "buy",
+    "caught",
+    "fought",
+    "thought",
+    "taught"
+   ]
+  },
+  "clave": {
+   "buena": "bought"
+  }
+ },
+ {
+  "id": "A.verbo.ought.buy#grupo",
+  "huella": "fccdd25e06e5#grupo:66afd916",
+  "tipo": "clasificar",
+  "pregunta": {
+   "palabra": "buy, bought, bought",
+   "categorias": [
+    "I – A – U: La vocal cambia: i, a, u.",
+    "Cut, cut, cut: Las tres formas son iguales.",
+    "OUGHT and AUGHT: Pasado y participio iguales, con «ought» o «aught».",
+    "EPT and ELT: Vocal corta y una «t» al final; pasado y participio iguales.",
+    "EW and OWN: Pasado en «ew» y participio en «own».",
+    "OKE and OKEN: Pasado en «o» y participio en «o + en».",
+    "Ride, rode, ridden: Pasado en «o» o «i» y participio en «-en».",
+    "Sold and told: Pasado y participio iguales, con «d» o «t» al final.",
+    "Take, took, taken: Tres formas distintas; el participio acaba en «-en».",
+    "Said, paid, read: sound traps: Pasado y participio iguales, acabados en «d». Ojo a cómo suenan.",
+    "The troublemakers: Los más usados y los más rebeldes: no siguen ninguna regla."
+   ]
+  },
+  "clave": {
+   "categoria": "OUGHT and AUGHT: Pasado y participio iguales, con «ought» o «aught»."
+  }
+ },
+ {
+  "id": "A.verbo.ought.think#pasado",
+  "huella": "b34ab1c043d2#pasado:a1d3d135",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past simple of the verb “think” (pensar). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "thought"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.ought.think#elegir-pasado",
+  "huella": "b34ab1c043d2#elegir-pasado:444d2ba6",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past simple of “think” is ___.",
+   "opciones": [
+    "thought",
+    "thinked",
+    "taught",
+    "think",
+    "fought",
+    "bought",
+    "caught",
+    "brought"
+   ]
+  },
+  "clave": {
+   "buena": "thought"
+  }
+ },
+ {
+  "id": "A.verbo.ought.think#participio",
+  "huella": "b34ab1c043d2#participio:ae87c209",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past participle of the verb “think” (pensar). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "thought"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.ought.think#elegir-participio",
+  "huella": "b34ab1c043d2#elegir-participio:d01fb9ca",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past participle of “think” is ___.",
+   "opciones": [
+    "brought",
+    "thinked",
+    "think",
+    "thought",
+    "fought",
+    "taught",
+    "caught",
+    "bought"
+   ]
+  },
+  "clave": {
+   "buena": "thought"
+  }
+ },
+ {
+  "id": "A.verbo.ought.think#grupo",
+  "huella": "b34ab1c043d2#grupo:4a097a30",
+  "tipo": "clasificar",
+  "pregunta": {
+   "palabra": "think, thought, thought",
+   "categorias": [
+    "I – A – U: La vocal cambia: i, a, u.",
+    "Cut, cut, cut: Las tres formas son iguales.",
+    "OUGHT and AUGHT: Pasado y participio iguales, con «ought» o «aught».",
+    "EPT and ELT: Vocal corta y una «t» al final; pasado y participio iguales.",
+    "EW and OWN: Pasado en «ew» y participio en «own».",
+    "OKE and OKEN: Pasado en «o» y participio en «o + en».",
+    "Ride, rode, ridden: Pasado en «o» o «i» y participio en «-en».",
+    "Sold and told: Pasado y participio iguales, con «d» o «t» al final.",
+    "Take, took, taken: Tres formas distintas; el participio acaba en «-en».",
+    "Said, paid, read: sound traps: Pasado y participio iguales, acabados en «d». Ojo a cómo suenan.",
+    "The troublemakers: Los más usados y los más rebeldes: no siguen ninguna regla."
+   ]
+  },
+  "clave": {
+   "categoria": "OUGHT and AUGHT: Pasado y participio iguales, con «ought» o «aught»."
+  }
+ },
+ {
+  "id": "A.verbo.ought.fight#pasado",
+  "huella": "6977c45a9258#pasado:673ed89d",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past simple of the verb “fight” (luchar). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "fought"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.ought.fight#elegir-pasado",
+  "huella": "6977c45a9258#elegir-pasado:cd743a13",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past simple of “fight” is ___.",
+   "opciones": [
+    "fought",
+    "caught",
+    "fighted",
+    "fight",
+    "taught",
+    "thought",
+    "brought",
+    "bought"
+   ]
+  },
+  "clave": {
+   "buena": "fought"
+  }
+ },
+ {
+  "id": "A.verbo.ought.fight#participio",
+  "huella": "6977c45a9258#participio:9d1d3213",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past participle of the verb “fight” (luchar). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "fought"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.ought.fight#elegir-participio",
+  "huella": "6977c45a9258#elegir-participio:88b6a1fe",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past participle of “fight” is ___.",
+   "opciones": [
+    "fight",
+    "brought",
+    "fought",
+    "fighted",
+    "bought",
+    "taught",
+    "caught",
+    "thought"
+   ]
+  },
+  "clave": {
+   "buena": "fought"
+  }
+ },
+ {
+  "id": "A.verbo.ought.fight#grupo",
+  "huella": "6977c45a9258#grupo:69834c8b",
+  "tipo": "clasificar",
+  "pregunta": {
+   "palabra": "fight, fought, fought",
+   "categorias": [
+    "I – A – U: La vocal cambia: i, a, u.",
+    "Cut, cut, cut: Las tres formas son iguales.",
+    "OUGHT and AUGHT: Pasado y participio iguales, con «ought» o «aught».",
+    "EPT and ELT: Vocal corta y una «t» al final; pasado y participio iguales.",
+    "EW and OWN: Pasado en «ew» y participio en «own».",
+    "OKE and OKEN: Pasado en «o» y participio en «o + en».",
+    "Ride, rode, ridden: Pasado en «o» o «i» y participio en «-en».",
+    "Sold and told: Pasado y participio iguales, con «d» o «t» al final.",
+    "Take, took, taken: Tres formas distintas; el participio acaba en «-en».",
+    "Said, paid, read: sound traps: Pasado y participio iguales, acabados en «d». Ojo a cómo suenan.",
+    "The troublemakers: Los más usados y los más rebeldes: no siguen ninguna regla."
+   ]
+  },
+  "clave": {
+   "categoria": "OUGHT and AUGHT: Pasado y participio iguales, con «ought» o «aught»."
+  }
+ },
+ {
+  "id": "A.verbo.ought.catch#pasado",
+  "huella": "7f78adf1026e#pasado:e0255923",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past simple of the verb “catch” (atrapar). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "caught"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.ought.catch#elegir-pasado",
+  "huella": "7f78adf1026e#elegir-pasado:5871cbbc",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past simple of “catch” is ___.",
+   "opciones": [
+    "caught",
+    "catched",
+    "catch",
+    "brought",
+    "thought",
+    "bought",
+    "fought",
+    "taught"
+   ]
+  },
+  "clave": {
+   "buena": "caught"
+  }
+ },
+ {
+  "id": "A.verbo.ought.catch#participio",
+  "huella": "7f78adf1026e#participio:fc53ff7f",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past participle of the verb “catch” (atrapar). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "caught"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.ought.catch#elegir-participio",
+  "huella": "7f78adf1026e#elegir-participio:3c4d946c",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past participle of “catch” is ___.",
+   "opciones": [
+    "brought",
+    "catched",
+    "caught",
+    "catch",
+    "thought",
+    "fought",
+    "bought",
+    "taught"
+   ]
+  },
+  "clave": {
+   "buena": "caught"
+  }
+ },
+ {
+  "id": "A.verbo.ought.catch#grupo",
+  "huella": "7f78adf1026e#grupo:6b62401a",
+  "tipo": "clasificar",
+  "pregunta": {
+   "palabra": "catch, caught, caught",
+   "categorias": [
+    "I – A – U: La vocal cambia: i, a, u.",
+    "Cut, cut, cut: Las tres formas son iguales.",
+    "OUGHT and AUGHT: Pasado y participio iguales, con «ought» o «aught».",
+    "EPT and ELT: Vocal corta y una «t» al final; pasado y participio iguales.",
+    "EW and OWN: Pasado en «ew» y participio en «own».",
+    "OKE and OKEN: Pasado en «o» y participio en «o + en».",
+    "Ride, rode, ridden: Pasado en «o» o «i» y participio en «-en».",
+    "Sold and told: Pasado y participio iguales, con «d» o «t» al final.",
+    "Take, took, taken: Tres formas distintas; el participio acaba en «-en».",
+    "Said, paid, read: sound traps: Pasado y participio iguales, acabados en «d». Ojo a cómo suenan.",
+    "The troublemakers: Los más usados y los más rebeldes: no siguen ninguna regla."
+   ]
+  },
+  "clave": {
+   "categoria": "OUGHT and AUGHT: Pasado y participio iguales, con «ought» o «aught»."
+  }
+ },
+ {
+  "id": "A.verbo.ought.teach#pasado",
+  "huella": "75a7a40aa73d#pasado:57ce2e0b",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past simple of the verb “teach” (enseñar). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "taught"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.ought.teach#elegir-pasado",
+  "huella": "75a7a40aa73d#elegir-pasado:9a98d29a",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past simple of “teach” is ___.",
+   "opciones": [
+    "thought",
+    "teached",
+    "taught",
+    "teach",
+    "caught",
+    "bought",
+    "fought",
+    "brought"
+   ]
+  },
+  "clave": {
+   "buena": "taught"
+  }
+ },
+ {
+  "id": "A.verbo.ought.teach#participio",
+  "huella": "75a7a40aa73d#participio:42df2d8a",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past participle of the verb “teach” (enseñar). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "taught"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.ought.teach#elegir-participio",
+  "huella": "75a7a40aa73d#elegir-participio:4d857aee",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past participle of “teach” is ___.",
+   "opciones": [
+    "teach",
+    "teached",
+    "bought",
+    "taught",
+    "fought",
+    "caught",
+    "brought",
+    "thought"
+   ]
+  },
+  "clave": {
+   "buena": "taught"
+  }
+ },
+ {
+  "id": "A.verbo.ought.teach#grupo",
+  "huella": "75a7a40aa73d#grupo:6b7cf376",
+  "tipo": "clasificar",
+  "pregunta": {
+   "palabra": "teach, taught, taught",
+   "categorias": [
+    "I – A – U: La vocal cambia: i, a, u.",
+    "Cut, cut, cut: Las tres formas son iguales.",
+    "OUGHT and AUGHT: Pasado y participio iguales, con «ought» o «aught».",
+    "EPT and ELT: Vocal corta y una «t» al final; pasado y participio iguales.",
+    "EW and OWN: Pasado en «ew» y participio en «own».",
+    "OKE and OKEN: Pasado en «o» y participio en «o + en».",
+    "Ride, rode, ridden: Pasado en «o» o «i» y participio en «-en».",
+    "Sold and told: Pasado y participio iguales, con «d» o «t» al final.",
+    "Take, took, taken: Tres formas distintas; el participio acaba en «-en».",
+    "Said, paid, read: sound traps: Pasado y participio iguales, acabados en «d». Ojo a cómo suenan.",
+    "The troublemakers: Los más usados y los más rebeldes: no siguen ninguna regla."
+   ]
+  },
+  "clave": {
+   "categoria": "OUGHT and AUGHT: Pasado y participio iguales, con «ought» o «aught»."
+  }
+ },
+ {
+  "id": "A.verbo.ept.keep#pasado",
+  "huella": "86c25f5975c1#pasado:62cd5fed",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past simple of the verb “keep” (guardar, mantener). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "kept"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.ept.keep#elegir-pasado",
+  "huella": "86c25f5975c1#elegir-pasado:4267ce15",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past simple of “keep” is ___.",
+   "opciones": [
+    "kept",
+    "keep",
+    "slept",
+    "keeped",
+    "meant",
+    "swept",
+    "left",
+    "felt"
+   ]
+  },
+  "clave": {
+   "buena": "kept"
+  }
+ },
+ {
+  "id": "A.verbo.ept.keep#participio",
+  "huella": "86c25f5975c1#participio:f042fc74",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past participle of the verb “keep” (guardar, mantener). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "kept"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.ept.keep#elegir-participio",
+  "huella": "86c25f5975c1#elegir-participio:41b9e5c8",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past participle of “keep” is ___.",
+   "opciones": [
+    "keeped",
+    "keep",
+    "kept",
+    "swept",
+    "left",
+    "slept",
+    "felt",
+    "meant"
+   ]
+  },
+  "clave": {
+   "buena": "kept"
+  }
+ },
+ {
+  "id": "A.verbo.ept.keep#grupo",
+  "huella": "86c25f5975c1#grupo:8e0d2242",
+  "tipo": "clasificar",
+  "pregunta": {
+   "palabra": "keep, kept, kept",
+   "categorias": [
+    "I – A – U: La vocal cambia: i, a, u.",
+    "Cut, cut, cut: Las tres formas son iguales.",
+    "OUGHT and AUGHT: Pasado y participio iguales, con «ought» o «aught».",
+    "EPT and ELT: Vocal corta y una «t» al final; pasado y participio iguales.",
+    "EW and OWN: Pasado en «ew» y participio en «own».",
+    "OKE and OKEN: Pasado en «o» y participio en «o + en».",
+    "Ride, rode, ridden: Pasado en «o» o «i» y participio en «-en».",
+    "Sold and told: Pasado y participio iguales, con «d» o «t» al final.",
+    "Take, took, taken: Tres formas distintas; el participio acaba en «-en».",
+    "Said, paid, read: sound traps: Pasado y participio iguales, acabados en «d». Ojo a cómo suenan.",
+    "The troublemakers: Los más usados y los más rebeldes: no siguen ninguna regla."
+   ]
+  },
+  "clave": {
+   "categoria": "EPT and ELT: Vocal corta y una «t» al final; pasado y participio iguales."
+  }
+ },
+ {
+  "id": "A.verbo.ept.sleep#pasado",
+  "huella": "5d16e114bcac#pasado:817b6d12",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past simple of the verb “sleep” (dormir). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "slept"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.ept.sleep#elegir-pasado",
+  "huella": "5d16e114bcac#elegir-pasado:15b3bcaa",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past simple of “sleep” is ___.",
+   "opciones": [
+    "slept",
+    "swept",
+    "sleep",
+    "sleeped",
+    "meant",
+    "felt",
+    "left",
+    "kept"
+   ]
+  },
+  "clave": {
+   "buena": "slept"
+  }
+ },
+ {
+  "id": "A.verbo.ept.sleep#participio",
+  "huella": "5d16e114bcac#participio:e45d680c",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past participle of the verb “sleep” (dormir). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "slept"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.ept.sleep#elegir-participio",
+  "huella": "5d16e114bcac#elegir-participio:03201eac",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past participle of “sleep” is ___.",
+   "opciones": [
+    "kept",
+    "slept",
+    "sleep",
+    "sleeped",
+    "left",
+    "meant",
+    "swept"
+   ]
+  },
+  "clave": {
+   "buena": "slept"
+  }
+ },
+ {
+  "id": "A.verbo.ept.sleep#grupo",
+  "huella": "5d16e114bcac#grupo:663ada7f",
+  "tipo": "clasificar",
+  "pregunta": {
+   "palabra": "sleep, slept, slept",
+   "categorias": [
+    "I – A – U: La vocal cambia: i, a, u.",
+    "Cut, cut, cut: Las tres formas son iguales.",
+    "OUGHT and AUGHT: Pasado y participio iguales, con «ought» o «aught».",
+    "EPT and ELT: Vocal corta y una «t» al final; pasado y participio iguales.",
+    "EW and OWN: Pasado en «ew» y participio en «own».",
+    "OKE and OKEN: Pasado en «o» y participio en «o + en».",
+    "Ride, rode, ridden: Pasado en «o» o «i» y participio en «-en».",
+    "Sold and told: Pasado y participio iguales, con «d» o «t» al final.",
+    "Take, took, taken: Tres formas distintas; el participio acaba en «-en».",
+    "Said, paid, read: sound traps: Pasado y participio iguales, acabados en «d». Ojo a cómo suenan.",
+    "The troublemakers: Los más usados y los más rebeldes: no siguen ninguna regla."
+   ]
+  },
+  "clave": {
+   "categoria": "EPT and ELT: Vocal corta y una «t» al final; pasado y participio iguales."
+  }
+ },
+ {
+  "id": "A.verbo.ept.sweep#pasado",
+  "huella": "c6629d7a839b#pasado:b429532f",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past simple of the verb “sweep” (barrer). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "swept"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.ept.sweep#elegir-pasado",
+  "huella": "c6629d7a839b#elegir-pasado:e0bee89d",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past simple of “sweep” is ___.",
+   "opciones": [
+    "sweeped",
+    "swept",
+    "slept",
+    "sweep",
+    "kept",
+    "meant",
+    "left"
+   ]
+  },
+  "clave": {
+   "buena": "swept"
+  }
+ },
+ {
+  "id": "A.verbo.ept.sweep#participio",
+  "huella": "c6629d7a839b#participio:f1a8c6dd",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past participle of the verb “sweep” (barrer). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "swept"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.ept.sweep#elegir-participio",
+  "huella": "c6629d7a839b#elegir-participio:23ddea85",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past participle of “sweep” is ___.",
+   "opciones": [
+    "swept",
+    "sweep",
+    "sweeped",
+    "felt",
+    "left",
+    "meant",
+    "slept",
+    "kept"
+   ]
+  },
+  "clave": {
+   "buena": "swept"
+  }
+ },
+ {
+  "id": "A.verbo.ept.sweep#grupo",
+  "huella": "c6629d7a839b#grupo:6dfeccf5",
+  "tipo": "clasificar",
+  "pregunta": {
+   "palabra": "sweep, swept, swept",
+   "categorias": [
+    "I – A – U: La vocal cambia: i, a, u.",
+    "Cut, cut, cut: Las tres formas son iguales.",
+    "OUGHT and AUGHT: Pasado y participio iguales, con «ought» o «aught».",
+    "EPT and ELT: Vocal corta y una «t» al final; pasado y participio iguales.",
+    "EW and OWN: Pasado en «ew» y participio en «own».",
+    "OKE and OKEN: Pasado en «o» y participio en «o + en».",
+    "Ride, rode, ridden: Pasado en «o» o «i» y participio en «-en».",
+    "Sold and told: Pasado y participio iguales, con «d» o «t» al final.",
+    "Take, took, taken: Tres formas distintas; el participio acaba en «-en».",
+    "Said, paid, read: sound traps: Pasado y participio iguales, acabados en «d». Ojo a cómo suenan.",
+    "The troublemakers: Los más usados y los más rebeldes: no siguen ninguna regla."
+   ]
+  },
+  "clave": {
+   "categoria": "EPT and ELT: Vocal corta y una «t» al final; pasado y participio iguales."
+  }
+ },
+ {
+  "id": "A.verbo.ept.feel#pasado",
+  "huella": "2767bb2a352a#pasado:2b6ba55d",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past simple of the verb “feel” (sentir). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "felt"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.ept.feel#elegir-pasado",
+  "huella": "2767bb2a352a#elegir-pasado:317825d5",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past simple of “feel” is ___.",
+   "opciones": [
+    "feeled",
+    "left",
+    "felt",
+    "feel",
+    "swept",
+    "meant",
+    "kept",
+    "slept"
+   ]
+  },
+  "clave": {
+   "buena": "felt"
+  }
+ },
+ {
+  "id": "A.verbo.ept.feel#participio",
+  "huella": "2767bb2a352a#participio:ea3e0b81",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past participle of the verb “feel” (sentir). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "felt"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.ept.feel#elegir-participio",
+  "huella": "2767bb2a352a#elegir-participio:07fc74aa",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past participle of “feel” is ___.",
+   "opciones": [
+    "swept",
+    "feeled",
+    "feel",
+    "felt",
+    "slept",
+    "kept",
+    "left",
+    "meant"
+   ]
+  },
+  "clave": {
+   "buena": "felt"
+  }
+ },
+ {
+  "id": "A.verbo.ept.feel#grupo",
+  "huella": "2767bb2a352a#grupo:882f5151",
+  "tipo": "clasificar",
+  "pregunta": {
+   "palabra": "feel, felt, felt",
+   "categorias": [
+    "I – A – U: La vocal cambia: i, a, u.",
+    "Cut, cut, cut: Las tres formas son iguales.",
+    "OUGHT and AUGHT: Pasado y participio iguales, con «ought» o «aught».",
+    "EPT and ELT: Vocal corta y una «t» al final; pasado y participio iguales.",
+    "EW and OWN: Pasado en «ew» y participio en «own».",
+    "OKE and OKEN: Pasado en «o» y participio en «o + en».",
+    "Ride, rode, ridden: Pasado en «o» o «i» y participio en «-en».",
+    "Sold and told: Pasado y participio iguales, con «d» o «t» al final.",
+    "Take, took, taken: Tres formas distintas; el participio acaba en «-en».",
+    "Said, paid, read: sound traps: Pasado y participio iguales, acabados en «d». Ojo a cómo suenan.",
+    "The troublemakers: Los más usados y los más rebeldes: no siguen ninguna regla."
+   ]
+  },
+  "clave": {
+   "categoria": "EPT and ELT: Vocal corta y una «t» al final; pasado y participio iguales."
+  }
+ },
+ {
+  "id": "A.verbo.ept.leave#pasado",
+  "huella": "4a6e62bf4826#pasado:9ff07f65",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past simple of the verb “leave” (dejar, irse). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "left"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.ept.leave#elegir-pasado",
+  "huella": "4a6e62bf4826#elegir-pasado:a7a76245",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past simple of “leave” is ___.",
+   "opciones": [
+    "leave",
+    "meant",
+    "leaved",
+    "left",
+    "slept",
+    "felt",
+    "kept",
+    "swept"
+   ]
+  },
+  "clave": {
+   "buena": "left"
+  }
+ },
+ {
+  "id": "A.verbo.ept.leave#participio",
+  "huella": "4a6e62bf4826#participio:31312fe0",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past participle of the verb “leave” (dejar, irse). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "left"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.ept.leave#elegir-participio",
+  "huella": "4a6e62bf4826#elegir-participio:deb42edc",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past participle of “leave” is ___.",
+   "opciones": [
+    "leaved",
+    "meant",
+    "leave",
+    "left",
+    "slept",
+    "swept",
+    "felt",
+    "kept"
+   ]
+  },
+  "clave": {
+   "buena": "left"
+  }
+ },
+ {
+  "id": "A.verbo.ept.leave#grupo",
+  "huella": "4a6e62bf4826#grupo:6ab74b01",
+  "tipo": "clasificar",
+  "pregunta": {
+   "palabra": "leave, left, left",
+   "categorias": [
+    "I – A – U: La vocal cambia: i, a, u.",
+    "Cut, cut, cut: Las tres formas son iguales.",
+    "OUGHT and AUGHT: Pasado y participio iguales, con «ought» o «aught».",
+    "EPT and ELT: Vocal corta y una «t» al final; pasado y participio iguales.",
+    "EW and OWN: Pasado en «ew» y participio en «own».",
+    "OKE and OKEN: Pasado en «o» y participio en «o + en».",
+    "Ride, rode, ridden: Pasado en «o» o «i» y participio en «-en».",
+    "Sold and told: Pasado y participio iguales, con «d» o «t» al final.",
+    "Take, took, taken: Tres formas distintas; el participio acaba en «-en».",
+    "Said, paid, read: sound traps: Pasado y participio iguales, acabados en «d». Ojo a cómo suenan.",
+    "The troublemakers: Los más usados y los más rebeldes: no siguen ninguna regla."
+   ]
+  },
+  "clave": {
+   "categoria": "EPT and ELT: Vocal corta y una «t» al final; pasado y participio iguales."
+  }
+ },
+ {
+  "id": "A.verbo.ept.mean#pasado",
+  "huella": "242ffbecea30#pasado:6d58fc33",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past simple of the verb “mean” (significar). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "meant"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.ept.mean#elegir-pasado",
+  "huella": "242ffbecea30#elegir-pasado:ad63f305",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past simple of “mean” is ___.",
+   "opciones": [
+    "meaned",
+    "slept",
+    "meant",
+    "mean",
+    "kept",
+    "left",
+    "felt",
+    "swept"
+   ]
+  },
+  "clave": {
+   "buena": "meant"
+  }
+ },
+ {
+  "id": "A.verbo.ept.mean#participio",
+  "huella": "242ffbecea30#participio:3723ee6d",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past participle of the verb “mean” (significar). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "meant"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.ept.mean#elegir-participio",
+  "huella": "242ffbecea30#elegir-participio:e5a01825",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past participle of “mean” is ___.",
+   "opciones": [
+    "meaned",
+    "mean",
+    "felt",
+    "meant",
+    "kept",
+    "left",
+    "swept",
+    "slept"
+   ]
+  },
+  "clave": {
+   "buena": "meant"
+  }
+ },
+ {
+  "id": "A.verbo.ept.mean#grupo",
+  "huella": "242ffbecea30#grupo:e44da1a2",
+  "tipo": "clasificar",
+  "pregunta": {
+   "palabra": "mean, meant, meant",
+   "categorias": [
+    "I – A – U: La vocal cambia: i, a, u.",
+    "Cut, cut, cut: Las tres formas son iguales.",
+    "OUGHT and AUGHT: Pasado y participio iguales, con «ought» o «aught».",
+    "EPT and ELT: Vocal corta y una «t» al final; pasado y participio iguales.",
+    "EW and OWN: Pasado en «ew» y participio en «own».",
+    "OKE and OKEN: Pasado en «o» y participio en «o + en».",
+    "Ride, rode, ridden: Pasado en «o» o «i» y participio en «-en».",
+    "Sold and told: Pasado y participio iguales, con «d» o «t» al final.",
+    "Take, took, taken: Tres formas distintas; el participio acaba en «-en».",
+    "Said, paid, read: sound traps: Pasado y participio iguales, acabados en «d». Ojo a cómo suenan.",
+    "The troublemakers: Los más usados y los más rebeldes: no siguen ninguna regla."
+   ]
+  },
+  "clave": {
+   "categoria": "EPT and ELT: Vocal corta y una «t» al final; pasado y participio iguales."
+  }
+ },
+ {
+  "id": "A.verbo.ew.know#pasado",
+  "huella": "485f214080b3#pasado:222039fc",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past simple of the verb “know” (saber, conocer). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "knew"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.ew.know#elegir-pasado",
+  "huella": "485f214080b3#elegir-pasado:3d42236f",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past simple of “know” is ___.",
+   "opciones": [
+    "know",
+    "knew",
+    "known",
+    "knowed"
+   ]
+  },
+  "clave": {
+   "buena": "knew"
+  }
+ },
+ {
+  "id": "A.verbo.ew.know#participio",
+  "huella": "485f214080b3#participio:8aa5e0b7",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past participle of the verb “know” (saber, conocer). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "known"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.ew.know#elegir-participio",
+  "huella": "485f214080b3#elegir-participio:e2ff8792",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past participle of “know” is ___.",
+   "opciones": [
+    "knew",
+    "know",
+    "knowed",
+    "known"
+   ]
+  },
+  "clave": {
+   "buena": "known"
+  }
+ },
+ {
+  "id": "A.verbo.ew.know#grupo",
+  "huella": "485f214080b3#grupo:a21b11b1",
+  "tipo": "clasificar",
+  "pregunta": {
+   "palabra": "know, knew, known",
+   "categorias": [
+    "I – A – U: La vocal cambia: i, a, u.",
+    "Cut, cut, cut: Las tres formas son iguales.",
+    "OUGHT and AUGHT: Pasado y participio iguales, con «ought» o «aught».",
+    "EPT and ELT: Vocal corta y una «t» al final; pasado y participio iguales.",
+    "EW and OWN: Pasado en «ew» y participio en «own».",
+    "OKE and OKEN: Pasado en «o» y participio en «o + en».",
+    "Ride, rode, ridden: Pasado en «o» o «i» y participio en «-en».",
+    "Sold and told: Pasado y participio iguales, con «d» o «t» al final.",
+    "Take, took, taken: Tres formas distintas; el participio acaba en «-en».",
+    "Said, paid, read: sound traps: Pasado y participio iguales, acabados en «d». Ojo a cómo suenan.",
+    "The troublemakers: Los más usados y los más rebeldes: no siguen ninguna regla."
+   ]
+  },
+  "clave": {
+   "categoria": "EW and OWN: Pasado en «ew» y participio en «own»."
+  }
+ },
+ {
+  "id": "A.verbo.ew.grow#pasado",
+  "huella": "9b510b3e0ef5#pasado:a85421ce",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past simple of the verb “grow” (crecer). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "grew"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.ew.grow#elegir-pasado",
+  "huella": "9b510b3e0ef5#elegir-pasado:0e22109b",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past simple of “grow” is ___.",
+   "opciones": [
+    "growed",
+    "grow",
+    "grown",
+    "grew"
+   ]
+  },
+  "clave": {
+   "buena": "grew"
+  }
+ },
+ {
+  "id": "A.verbo.ew.grow#participio",
+  "huella": "9b510b3e0ef5#participio:f3e04b37",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past participle of the verb “grow” (crecer). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "grown"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.ew.grow#elegir-participio",
+  "huella": "9b510b3e0ef5#elegir-participio:c7f30067",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past participle of “grow” is ___.",
+   "opciones": [
+    "grow",
+    "grown",
+    "growed",
+    "grew"
+   ]
+  },
+  "clave": {
+   "buena": "grown"
+  }
+ },
+ {
+  "id": "A.verbo.ew.grow#grupo",
+  "huella": "9b510b3e0ef5#grupo:5e17ef14",
+  "tipo": "clasificar",
+  "pregunta": {
+   "palabra": "grow, grew, grown",
+   "categorias": [
+    "I – A – U: La vocal cambia: i, a, u.",
+    "Cut, cut, cut: Las tres formas son iguales.",
+    "OUGHT and AUGHT: Pasado y participio iguales, con «ought» o «aught».",
+    "EPT and ELT: Vocal corta y una «t» al final; pasado y participio iguales.",
+    "EW and OWN: Pasado en «ew» y participio en «own».",
+    "OKE and OKEN: Pasado en «o» y participio en «o + en».",
+    "Ride, rode, ridden: Pasado en «o» o «i» y participio en «-en».",
+    "Sold and told: Pasado y participio iguales, con «d» o «t» al final.",
+    "Take, took, taken: Tres formas distintas; el participio acaba en «-en».",
+    "Said, paid, read: sound traps: Pasado y participio iguales, acabados en «d». Ojo a cómo suenan.",
+    "The troublemakers: Los más usados y los más rebeldes: no siguen ninguna regla."
+   ]
+  },
+  "clave": {
+   "categoria": "EW and OWN: Pasado en «ew» y participio en «own»."
+  }
+ },
+ {
+  "id": "A.verbo.ew.throw#pasado",
+  "huella": "0602f1d75004#pasado:e55ac5c7",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past simple of the verb “throw” (lanzar). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "threw"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.ew.throw#elegir-pasado",
+  "huella": "0602f1d75004#elegir-pasado:0b558005",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past simple of “throw” is ___.",
+   "opciones": [
+    "throwed",
+    "thrown",
+    "threw",
+    "throw"
+   ]
+  },
+  "clave": {
+   "buena": "threw"
+  }
+ },
+ {
+  "id": "A.verbo.ew.throw#participio",
+  "huella": "0602f1d75004#participio:fc4c80db",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past participle of the verb “throw” (lanzar). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "thrown"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.ew.throw#elegir-participio",
+  "huella": "0602f1d75004#elegir-participio:5442001e",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past participle of “throw” is ___.",
+   "opciones": [
+    "threw",
+    "thrown",
+    "throw",
+    "throwed"
+   ]
+  },
+  "clave": {
+   "buena": "thrown"
+  }
+ },
+ {
+  "id": "A.verbo.ew.throw#grupo",
+  "huella": "0602f1d75004#grupo:bffdd683",
+  "tipo": "clasificar",
+  "pregunta": {
+   "palabra": "throw, threw, thrown",
+   "categorias": [
+    "I – A – U: La vocal cambia: i, a, u.",
+    "Cut, cut, cut: Las tres formas son iguales.",
+    "OUGHT and AUGHT: Pasado y participio iguales, con «ought» o «aught».",
+    "EPT and ELT: Vocal corta y una «t» al final; pasado y participio iguales.",
+    "EW and OWN: Pasado en «ew» y participio en «own».",
+    "OKE and OKEN: Pasado en «o» y participio en «o + en».",
+    "Ride, rode, ridden: Pasado en «o» o «i» y participio en «-en».",
+    "Sold and told: Pasado y participio iguales, con «d» o «t» al final.",
+    "Take, took, taken: Tres formas distintas; el participio acaba en «-en».",
+    "Said, paid, read: sound traps: Pasado y participio iguales, acabados en «d». Ojo a cómo suenan.",
+    "The troublemakers: Los más usados y los más rebeldes: no siguen ninguna regla."
+   ]
+  },
+  "clave": {
+   "categoria": "EW and OWN: Pasado en «ew» y participio en «own»."
+  }
+ },
+ {
+  "id": "A.verbo.ew.blow#pasado",
+  "huella": "92eb02ca4fc2#pasado:714c014c",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past simple of the verb “blow” (soplar). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "blew"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.ew.blow#elegir-pasado",
+  "huella": "92eb02ca4fc2#elegir-pasado:578864d4",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past simple of “blow” is ___.",
+   "opciones": [
+    "blew",
+    "blowed",
+    "blown",
+    "blow"
+   ]
+  },
+  "clave": {
+   "buena": "blew"
+  }
+ },
+ {
+  "id": "A.verbo.ew.blow#participio",
+  "huella": "92eb02ca4fc2#participio:b6b4673a",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past participle of the verb “blow” (soplar). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "blown"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.ew.blow#elegir-participio",
+  "huella": "92eb02ca4fc2#elegir-participio:45d2afc1",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past participle of “blow” is ___.",
+   "opciones": [
+    "blow",
+    "blew",
+    "blowed",
+    "blown"
+   ]
+  },
+  "clave": {
+   "buena": "blown"
+  }
+ },
+ {
+  "id": "A.verbo.ew.blow#grupo",
+  "huella": "92eb02ca4fc2#grupo:5498d37b",
+  "tipo": "clasificar",
+  "pregunta": {
+   "palabra": "blow, blew, blown",
+   "categorias": [
+    "I – A – U: La vocal cambia: i, a, u.",
+    "Cut, cut, cut: Las tres formas son iguales.",
+    "OUGHT and AUGHT: Pasado y participio iguales, con «ought» o «aught».",
+    "EPT and ELT: Vocal corta y una «t» al final; pasado y participio iguales.",
+    "EW and OWN: Pasado en «ew» y participio en «own».",
+    "OKE and OKEN: Pasado en «o» y participio en «o + en».",
+    "Ride, rode, ridden: Pasado en «o» o «i» y participio en «-en».",
+    "Sold and told: Pasado y participio iguales, con «d» o «t» al final.",
+    "Take, took, taken: Tres formas distintas; el participio acaba en «-en».",
+    "Said, paid, read: sound traps: Pasado y participio iguales, acabados en «d». Ojo a cómo suenan.",
+    "The troublemakers: Los más usados y los más rebeldes: no siguen ninguna regla."
+   ]
+  },
+  "clave": {
+   "categoria": "EW and OWN: Pasado en «ew» y participio en «own»."
+  }
+ },
+ {
+  "id": "A.verbo.ew.fly#pasado",
+  "huella": "c039f10cd283#pasado:e992d976",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past simple of the verb “fly” (volar). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "flew"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.ew.fly#elegir-pasado",
+  "huella": "c039f10cd283#elegir-pasado:abc39975",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past simple of “fly” is ___.",
+   "opciones": [
+    "flown",
+    "fly",
+    "flied",
+    "flew"
+   ]
+  },
+  "clave": {
+   "buena": "flew"
+  }
+ },
+ {
+  "id": "A.verbo.ew.fly#participio",
+  "huella": "c039f10cd283#participio:dcf67bb2",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past participle of the verb “fly” (volar). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "flown"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.ew.fly#elegir-participio",
+  "huella": "c039f10cd283#elegir-participio:16d1cba8",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past participle of “fly” is ___.",
+   "opciones": [
+    "flew",
+    "flown",
+    "fly",
+    "flied"
+   ]
+  },
+  "clave": {
+   "buena": "flown"
+  }
+ },
+ {
+  "id": "A.verbo.ew.fly#grupo",
+  "huella": "c039f10cd283#grupo:eb367fc6",
+  "tipo": "clasificar",
+  "pregunta": {
+   "palabra": "fly, flew, flown",
+   "categorias": [
+    "I – A – U: La vocal cambia: i, a, u.",
+    "Cut, cut, cut: Las tres formas son iguales.",
+    "OUGHT and AUGHT: Pasado y participio iguales, con «ought» o «aught».",
+    "EPT and ELT: Vocal corta y una «t» al final; pasado y participio iguales.",
+    "EW and OWN: Pasado en «ew» y participio en «own».",
+    "OKE and OKEN: Pasado en «o» y participio en «o + en».",
+    "Ride, rode, ridden: Pasado en «o» o «i» y participio en «-en».",
+    "Sold and told: Pasado y participio iguales, con «d» o «t» al final.",
+    "Take, took, taken: Tres formas distintas; el participio acaba en «-en».",
+    "Said, paid, read: sound traps: Pasado y participio iguales, acabados en «d». Ojo a cómo suenan.",
+    "The troublemakers: Los más usados y los más rebeldes: no siguen ninguna regla."
+   ]
+  },
+  "clave": {
+   "categoria": "EW and OWN: Pasado en «ew» y participio en «own»."
+  }
+ },
+ {
+  "id": "A.verbo.ew.draw#pasado",
+  "huella": "13e083fbc0b1#pasado:dc7e67ee",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past simple of the verb “draw” (dibujar). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "drew"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.ew.draw#elegir-pasado",
+  "huella": "13e083fbc0b1#elegir-pasado:aa19ceda",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past simple of “draw” is ___.",
+   "opciones": [
+    "drew",
+    "drawed",
+    "draw",
+    "drawn"
+   ]
+  },
+  "clave": {
+   "buena": "drew"
+  }
+ },
+ {
+  "id": "A.verbo.ew.draw#participio",
+  "huella": "13e083fbc0b1#participio:939285d0",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past participle of the verb “draw” (dibujar). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "drawn"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.ew.draw#elegir-participio",
+  "huella": "13e083fbc0b1#elegir-participio:5333f16c",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past participle of “draw” is ___.",
+   "opciones": [
+    "drawed",
+    "draw",
+    "drawn",
+    "drew"
+   ]
+  },
+  "clave": {
+   "buena": "drawn"
+  }
+ },
+ {
+  "id": "A.verbo.ew.draw#grupo",
+  "huella": "13e083fbc0b1#grupo:0649fc1e",
+  "tipo": "clasificar",
+  "pregunta": {
+   "palabra": "draw, drew, drawn",
+   "categorias": [
+    "I – A – U: La vocal cambia: i, a, u.",
+    "Cut, cut, cut: Las tres formas son iguales.",
+    "OUGHT and AUGHT: Pasado y participio iguales, con «ought» o «aught».",
+    "EPT and ELT: Vocal corta y una «t» al final; pasado y participio iguales.",
+    "EW and OWN: Pasado en «ew» y participio en «own».",
+    "OKE and OKEN: Pasado en «o» y participio en «o + en».",
+    "Ride, rode, ridden: Pasado en «o» o «i» y participio en «-en».",
+    "Sold and told: Pasado y participio iguales, con «d» o «t» al final.",
+    "Take, took, taken: Tres formas distintas; el participio acaba en «-en».",
+    "Said, paid, read: sound traps: Pasado y participio iguales, acabados en «d». Ojo a cómo suenan.",
+    "The troublemakers: Los más usados y los más rebeldes: no siguen ninguna regla."
+   ]
+  },
+  "clave": {
+   "categoria": "EW and OWN: Pasado en «ew» y participio en «own»."
+  }
+ },
+ {
+  "id": "A.verbo.oke.speak#pasado",
+  "huella": "aaf0759dfa50#pasado:508f5fda",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past simple of the verb “speak” (hablar). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "spoke"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.oke.speak#elegir-pasado",
+  "huella": "aaf0759dfa50#elegir-pasado:05d143b7",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past simple of “speak” is ___.",
+   "opciones": [
+    "speak",
+    "speaked",
+    "spoke",
+    "spoken"
+   ]
+  },
+  "clave": {
+   "buena": "spoke"
+  }
+ },
+ {
+  "id": "A.verbo.oke.speak#participio",
+  "huella": "aaf0759dfa50#participio:064e7003",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past participle of the verb “speak” (hablar). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "spoken"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.oke.speak#elegir-participio",
+  "huella": "aaf0759dfa50#elegir-participio:d257e09f",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past participle of “speak” is ___.",
+   "opciones": [
+    "speaked",
+    "spoken",
+    "spoke",
+    "speak"
+   ]
+  },
+  "clave": {
+   "buena": "spoken"
+  }
+ },
+ {
+  "id": "A.verbo.oke.speak#grupo",
+  "huella": "aaf0759dfa50#grupo:7b4e917f",
+  "tipo": "clasificar",
+  "pregunta": {
+   "palabra": "speak, spoke, spoken",
+   "categorias": [
+    "I – A – U: La vocal cambia: i, a, u.",
+    "Cut, cut, cut: Las tres formas son iguales.",
+    "OUGHT and AUGHT: Pasado y participio iguales, con «ought» o «aught».",
+    "EPT and ELT: Vocal corta y una «t» al final; pasado y participio iguales.",
+    "EW and OWN: Pasado en «ew» y participio en «own».",
+    "OKE and OKEN: Pasado en «o» y participio en «o + en».",
+    "Ride, rode, ridden: Pasado en «o» o «i» y participio en «-en».",
+    "Sold and told: Pasado y participio iguales, con «d» o «t» al final.",
+    "Take, took, taken: Tres formas distintas; el participio acaba en «-en».",
+    "Said, paid, read: sound traps: Pasado y participio iguales, acabados en «d». Ojo a cómo suenan.",
+    "The troublemakers: Los más usados y los más rebeldes: no siguen ninguna regla."
+   ]
+  },
+  "clave": {
+   "categoria": "OKE and OKEN: Pasado en «o» y participio en «o + en»."
+  }
+ },
+ {
+  "id": "A.verbo.oke.break#pasado",
+  "huella": "dc3989e8d99b#pasado:2b4a28a7",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past simple of the verb “break” (romper). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "broke"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.oke.break#elegir-pasado",
+  "huella": "dc3989e8d99b#elegir-pasado:aa95cebd",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past simple of “break” is ___.",
+   "opciones": [
+    "break",
+    "breaked",
+    "broke",
+    "broken"
+   ]
+  },
+  "clave": {
+   "buena": "broke"
+  }
+ },
+ {
+  "id": "A.verbo.oke.break#participio",
+  "huella": "dc3989e8d99b#participio:93b519e8",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past participle of the verb “break” (romper). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "broken"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.oke.break#elegir-participio",
+  "huella": "dc3989e8d99b#elegir-participio:3e4639b7",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past participle of “break” is ___.",
+   "opciones": [
+    "break",
+    "breaked",
+    "broke",
+    "broken"
+   ]
+  },
+  "clave": {
+   "buena": "broken"
+  }
+ },
+ {
+  "id": "A.verbo.oke.break#grupo",
+  "huella": "dc3989e8d99b#grupo:cb6a77be",
+  "tipo": "clasificar",
+  "pregunta": {
+   "palabra": "break, broke, broken",
+   "categorias": [
+    "I – A – U: La vocal cambia: i, a, u.",
+    "Cut, cut, cut: Las tres formas son iguales.",
+    "OUGHT and AUGHT: Pasado y participio iguales, con «ought» o «aught».",
+    "EPT and ELT: Vocal corta y una «t» al final; pasado y participio iguales.",
+    "EW and OWN: Pasado en «ew» y participio en «own».",
+    "OKE and OKEN: Pasado en «o» y participio en «o + en».",
+    "Ride, rode, ridden: Pasado en «o» o «i» y participio en «-en».",
+    "Sold and told: Pasado y participio iguales, con «d» o «t» al final.",
+    "Take, took, taken: Tres formas distintas; el participio acaba en «-en».",
+    "Said, paid, read: sound traps: Pasado y participio iguales, acabados en «d». Ojo a cómo suenan.",
+    "The troublemakers: Los más usados y los más rebeldes: no siguen ninguna regla."
+   ]
+  },
+  "clave": {
+   "categoria": "OKE and OKEN: Pasado en «o» y participio en «o + en»."
+  }
+ },
+ {
+  "id": "A.verbo.oke.choose#pasado",
+  "huella": "3a3ec5419027#pasado:0d79b78f",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past simple of the verb “choose” (elegir). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "chose"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.oke.choose#elegir-pasado",
+  "huella": "3a3ec5419027#elegir-pasado:3dae4625",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past simple of “choose” is ___.",
+   "opciones": [
+    "choose",
+    "chose",
+    "chosen",
+    "choosed"
+   ]
+  },
+  "clave": {
+   "buena": "chose"
+  }
+ },
+ {
+  "id": "A.verbo.oke.choose#participio",
+  "huella": "3a3ec5419027#participio:8f7fbdc0",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past participle of the verb “choose” (elegir). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "chosen"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.oke.choose#elegir-participio",
+  "huella": "3a3ec5419027#elegir-participio:c7ba1fd6",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past participle of “choose” is ___.",
+   "opciones": [
+    "choosed",
+    "chosen",
+    "choose",
+    "chose"
+   ]
+  },
+  "clave": {
+   "buena": "chosen"
+  }
+ },
+ {
+  "id": "A.verbo.oke.choose#grupo",
+  "huella": "3a3ec5419027#grupo:bd984342",
+  "tipo": "clasificar",
+  "pregunta": {
+   "palabra": "choose, chose, chosen",
+   "categorias": [
+    "I – A – U: La vocal cambia: i, a, u.",
+    "Cut, cut, cut: Las tres formas son iguales.",
+    "OUGHT and AUGHT: Pasado y participio iguales, con «ought» o «aught».",
+    "EPT and ELT: Vocal corta y una «t» al final; pasado y participio iguales.",
+    "EW and OWN: Pasado en «ew» y participio en «own».",
+    "OKE and OKEN: Pasado en «o» y participio en «o + en».",
+    "Ride, rode, ridden: Pasado en «o» o «i» y participio en «-en».",
+    "Sold and told: Pasado y participio iguales, con «d» o «t» al final.",
+    "Take, took, taken: Tres formas distintas; el participio acaba en «-en».",
+    "Said, paid, read: sound traps: Pasado y participio iguales, acabados en «d». Ojo a cómo suenan.",
+    "The troublemakers: Los más usados y los más rebeldes: no siguen ninguna regla."
+   ]
+  },
+  "clave": {
+   "categoria": "OKE and OKEN: Pasado en «o» y participio en «o + en»."
+  }
+ },
+ {
+  "id": "A.verbo.oke.steal#pasado",
+  "huella": "856e917277bb#pasado:e8306039",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past simple of the verb “steal” (robar). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "stole"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.oke.steal#elegir-pasado",
+  "huella": "856e917277bb#elegir-pasado:87340718",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past simple of “steal” is ___.",
+   "opciones": [
+    "steal",
+    "stealed",
+    "stolen",
+    "stole"
+   ]
+  },
+  "clave": {
+   "buena": "stole"
+  }
+ },
+ {
+  "id": "A.verbo.oke.steal#participio",
+  "huella": "856e917277bb#participio:ab51bb78",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past participle of the verb “steal” (robar). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "stolen"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.oke.steal#elegir-participio",
+  "huella": "856e917277bb#elegir-participio:dbe85635",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past participle of “steal” is ___.",
+   "opciones": [
+    "stealed",
+    "stole",
+    "stolen",
+    "steal"
+   ]
+  },
+  "clave": {
+   "buena": "stolen"
+  }
+ },
+ {
+  "id": "A.verbo.oke.steal#grupo",
+  "huella": "856e917277bb#grupo:0e0bbde0",
+  "tipo": "clasificar",
+  "pregunta": {
+   "palabra": "steal, stole, stolen",
+   "categorias": [
+    "I – A – U: La vocal cambia: i, a, u.",
+    "Cut, cut, cut: Las tres formas son iguales.",
+    "OUGHT and AUGHT: Pasado y participio iguales, con «ought» o «aught».",
+    "EPT and ELT: Vocal corta y una «t» al final; pasado y participio iguales.",
+    "EW and OWN: Pasado en «ew» y participio en «own».",
+    "OKE and OKEN: Pasado en «o» y participio en «o + en».",
+    "Ride, rode, ridden: Pasado en «o» o «i» y participio en «-en».",
+    "Sold and told: Pasado y participio iguales, con «d» o «t» al final.",
+    "Take, took, taken: Tres formas distintas; el participio acaba en «-en».",
+    "Said, paid, read: sound traps: Pasado y participio iguales, acabados en «d». Ojo a cómo suenan.",
+    "The troublemakers: Los más usados y los más rebeldes: no siguen ninguna regla."
+   ]
+  },
+  "clave": {
+   "categoria": "OKE and OKEN: Pasado en «o» y participio en «o + en»."
+  }
+ },
+ {
+  "id": "A.verbo.oke.wake#pasado",
+  "huella": "afb977276e82#pasado:4f10a302",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past simple of the verb “wake” (despertar). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "woke"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.oke.wake#elegir-pasado",
+  "huella": "afb977276e82#elegir-pasado:e6ac52f5",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past simple of “wake” is ___.",
+   "opciones": [
+    "stole",
+    "wake",
+    "woke",
+    "woken",
+    "spoke",
+    "chose",
+    "broke",
+    "froze"
+   ]
+  },
+  "clave": {
+   "buena": "woke"
+  }
+ },
+ {
+  "id": "A.verbo.oke.wake#participio",
+  "huella": "afb977276e82#participio:df6c7e88",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past participle of the verb “wake” (despertar). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "woken"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.oke.wake#elegir-participio",
+  "huella": "afb977276e82#elegir-participio:76bdbbd6",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past participle of “wake” is ___.",
+   "opciones": [
+    "spoken",
+    "wake",
+    "woken",
+    "woke",
+    "chosen",
+    "broken",
+    "stolen",
+    "frozen"
+   ]
+  },
+  "clave": {
+   "buena": "woken"
+  }
+ },
+ {
+  "id": "A.verbo.oke.wake#grupo",
+  "huella": "afb977276e82#grupo:7524e569",
+  "tipo": "clasificar",
+  "pregunta": {
+   "palabra": "wake, woke, woken",
+   "categorias": [
+    "I – A – U: La vocal cambia: i, a, u.",
+    "Cut, cut, cut: Las tres formas son iguales.",
+    "OUGHT and AUGHT: Pasado y participio iguales, con «ought» o «aught».",
+    "EPT and ELT: Vocal corta y una «t» al final; pasado y participio iguales.",
+    "EW and OWN: Pasado en «ew» y participio en «own».",
+    "OKE and OKEN: Pasado en «o» y participio en «o + en».",
+    "Ride, rode, ridden: Pasado en «o» o «i» y participio en «-en».",
+    "Sold and told: Pasado y participio iguales, con «d» o «t» al final.",
+    "Take, took, taken: Tres formas distintas; el participio acaba en «-en».",
+    "Said, paid, read: sound traps: Pasado y participio iguales, acabados en «d». Ojo a cómo suenan.",
+    "The troublemakers: Los más usados y los más rebeldes: no siguen ninguna regla."
+   ]
+  },
+  "clave": {
+   "categoria": "OKE and OKEN: Pasado en «o» y participio en «o + en»."
+  }
+ },
+ {
+  "id": "A.verbo.oke.freeze#pasado",
+  "huella": "bf2f5dfe9273#pasado:a75a5ac9",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past simple of the verb “freeze” (congelar). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "froze"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.oke.freeze#elegir-pasado",
+  "huella": "bf2f5dfe9273#elegir-pasado:fc987a32",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past simple of “freeze” is ___.",
+   "opciones": [
+    "froze",
+    "freeze",
+    "freezed",
+    "frozen"
+   ]
+  },
+  "clave": {
+   "buena": "froze"
+  }
+ },
+ {
+  "id": "A.verbo.oke.freeze#participio",
+  "huella": "bf2f5dfe9273#participio:c07b2e57",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past participle of the verb “freeze” (congelar). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "frozen"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.oke.freeze#elegir-participio",
+  "huella": "bf2f5dfe9273#elegir-participio:58ea74cb",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past participle of “freeze” is ___.",
+   "opciones": [
+    "freezed",
+    "frozen",
+    "froze",
+    "freeze"
+   ]
+  },
+  "clave": {
+   "buena": "frozen"
+  }
+ },
+ {
+  "id": "A.verbo.oke.freeze#grupo",
+  "huella": "bf2f5dfe9273#grupo:98a1487f",
+  "tipo": "clasificar",
+  "pregunta": {
+   "palabra": "freeze, froze, frozen",
+   "categorias": [
+    "I – A – U: La vocal cambia: i, a, u.",
+    "Cut, cut, cut: Las tres formas son iguales.",
+    "OUGHT and AUGHT: Pasado y participio iguales, con «ought» o «aught».",
+    "EPT and ELT: Vocal corta y una «t» al final; pasado y participio iguales.",
+    "EW and OWN: Pasado en «ew» y participio en «own».",
+    "OKE and OKEN: Pasado en «o» y participio en «o + en».",
+    "Ride, rode, ridden: Pasado en «o» o «i» y participio en «-en».",
+    "Sold and told: Pasado y participio iguales, con «d» o «t» al final.",
+    "Take, took, taken: Tres formas distintas; el participio acaba en «-en».",
+    "Said, paid, read: sound traps: Pasado y participio iguales, acabados en «d». Ojo a cómo suenan.",
+    "The troublemakers: Los más usados y los más rebeldes: no siguen ninguna regla."
+   ]
+  },
+  "clave": {
+   "categoria": "OKE and OKEN: Pasado en «o» y participio en «o + en»."
+  }
+ },
+ {
+  "id": "A.verbo.ride.ride#pasado",
+  "huella": "4e160f88f101#pasado:a2aea75d",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past simple of the verb “ride” (montar). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "rode"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.ride.ride#elegir-pasado",
+  "huella": "4e160f88f101#elegir-pasado:2d48869e",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past simple of “ride” is ___.",
+   "opciones": [
+    "ride",
+    "rode",
+    "ridden",
+    "rided"
+   ]
+  },
+  "clave": {
+   "buena": "rode"
+  }
+ },
+ {
+  "id": "A.verbo.ride.ride#participio",
+  "huella": "4e160f88f101#participio:b15f6ac4",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past participle of the verb “ride” (montar). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "ridden"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.ride.ride#elegir-participio",
+  "huella": "4e160f88f101#elegir-participio:8d7ca467",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past participle of “ride” is ___.",
+   "opciones": [
+    "rided",
+    "rode",
+    "ride",
+    "ridden"
+   ]
+  },
+  "clave": {
+   "buena": "ridden"
+  }
+ },
+ {
+  "id": "A.verbo.ride.ride#grupo",
+  "huella": "4e160f88f101#grupo:b7fd88aa",
+  "tipo": "clasificar",
+  "pregunta": {
+   "palabra": "ride, rode, ridden",
+   "categorias": [
+    "I – A – U: La vocal cambia: i, a, u.",
+    "Cut, cut, cut: Las tres formas son iguales.",
+    "OUGHT and AUGHT: Pasado y participio iguales, con «ought» o «aught».",
+    "EPT and ELT: Vocal corta y una «t» al final; pasado y participio iguales.",
+    "EW and OWN: Pasado en «ew» y participio en «own».",
+    "OKE and OKEN: Pasado en «o» y participio en «o + en».",
+    "Ride, rode, ridden: Pasado en «o» o «i» y participio en «-en».",
+    "Sold and told: Pasado y participio iguales, con «d» o «t» al final.",
+    "Take, took, taken: Tres formas distintas; el participio acaba en «-en».",
+    "Said, paid, read: sound traps: Pasado y participio iguales, acabados en «d». Ojo a cómo suenan.",
+    "The troublemakers: Los más usados y los más rebeldes: no siguen ninguna regla."
+   ]
+  },
+  "clave": {
+   "categoria": "Ride, rode, ridden: Pasado en «o» o «i» y participio en «-en»."
+  }
+ },
+ {
+  "id": "A.verbo.ride.write#pasado",
+  "huella": "78567b35aa36#pasado:e74210b1",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past simple of the verb “write” (escribir). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "wrote"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.ride.write#elegir-pasado",
+  "huella": "78567b35aa36#elegir-pasado:719f49df",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past simple of “write” is ___.",
+   "opciones": [
+    "wrote",
+    "written",
+    "writed",
+    "write"
+   ]
+  },
+  "clave": {
+   "buena": "wrote"
+  }
+ },
+ {
+  "id": "A.verbo.ride.write#participio",
+  "huella": "78567b35aa36#participio:ec5a44e3",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past participle of the verb “write” (escribir). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "written"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.ride.write#elegir-participio",
+  "huella": "78567b35aa36#elegir-participio:56b07e65",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past participle of “write” is ___.",
+   "opciones": [
+    "written",
+    "writed",
+    "write",
+    "wrote"
+   ]
+  },
+  "clave": {
+   "buena": "written"
+  }
+ },
+ {
+  "id": "A.verbo.ride.write#grupo",
+  "huella": "78567b35aa36#grupo:2361db1e",
+  "tipo": "clasificar",
+  "pregunta": {
+   "palabra": "write, wrote, written",
+   "categorias": [
+    "I – A – U: La vocal cambia: i, a, u.",
+    "Cut, cut, cut: Las tres formas son iguales.",
+    "OUGHT and AUGHT: Pasado y participio iguales, con «ought» o «aught».",
+    "EPT and ELT: Vocal corta y una «t» al final; pasado y participio iguales.",
+    "EW and OWN: Pasado en «ew» y participio en «own».",
+    "OKE and OKEN: Pasado en «o» y participio en «o + en».",
+    "Ride, rode, ridden: Pasado en «o» o «i» y participio en «-en».",
+    "Sold and told: Pasado y participio iguales, con «d» o «t» al final.",
+    "Take, took, taken: Tres formas distintas; el participio acaba en «-en».",
+    "Said, paid, read: sound traps: Pasado y participio iguales, acabados en «d». Ojo a cómo suenan.",
+    "The troublemakers: Los más usados y los más rebeldes: no siguen ninguna regla."
+   ]
+  },
+  "clave": {
+   "categoria": "Ride, rode, ridden: Pasado en «o» o «i» y participio en «-en»."
+  }
+ },
+ {
+  "id": "A.verbo.ride.drive#pasado",
+  "huella": "4613ec7aa720#pasado:ff53b0c8",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past simple of the verb “drive” (conducir). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "drove"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.ride.drive#elegir-pasado",
+  "huella": "4613ec7aa720#elegir-pasado:7fa38b0f",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past simple of “drive” is ___.",
+   "opciones": [
+    "drived",
+    "driven",
+    "drive",
+    "drove"
+   ]
+  },
+  "clave": {
+   "buena": "drove"
+  }
+ },
+ {
+  "id": "A.verbo.ride.drive#participio",
+  "huella": "4613ec7aa720#participio:dd542f64",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past participle of the verb “drive” (conducir). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "driven"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.ride.drive#elegir-participio",
+  "huella": "4613ec7aa720#elegir-participio:4a557d49",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past participle of “drive” is ___.",
+   "opciones": [
+    "drove",
+    "drived",
+    "drive",
+    "driven"
+   ]
+  },
+  "clave": {
+   "buena": "driven"
+  }
+ },
+ {
+  "id": "A.verbo.ride.drive#grupo",
+  "huella": "4613ec7aa720#grupo:b0218aa6",
+  "tipo": "clasificar",
+  "pregunta": {
+   "palabra": "drive, drove, driven",
+   "categorias": [
+    "I – A – U: La vocal cambia: i, a, u.",
+    "Cut, cut, cut: Las tres formas son iguales.",
+    "OUGHT and AUGHT: Pasado y participio iguales, con «ought» o «aught».",
+    "EPT and ELT: Vocal corta y una «t» al final; pasado y participio iguales.",
+    "EW and OWN: Pasado en «ew» y participio en «own».",
+    "OKE and OKEN: Pasado en «o» y participio en «o + en».",
+    "Ride, rode, ridden: Pasado en «o» o «i» y participio en «-en».",
+    "Sold and told: Pasado y participio iguales, con «d» o «t» al final.",
+    "Take, took, taken: Tres formas distintas; el participio acaba en «-en».",
+    "Said, paid, read: sound traps: Pasado y participio iguales, acabados en «d». Ojo a cómo suenan.",
+    "The troublemakers: Los más usados y los más rebeldes: no siguen ninguna regla."
+   ]
+  },
+  "clave": {
+   "categoria": "Ride, rode, ridden: Pasado en «o» o «i» y participio en «-en»."
+  }
+ },
+ {
+  "id": "A.verbo.ride.rise#pasado",
+  "huella": "a3c2b6be1947#pasado:273cdc66",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past simple of the verb “rise” (subir, salir (el sol)). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "rose"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.ride.rise#elegir-pasado",
+  "huella": "a3c2b6be1947#elegir-pasado:e8851941",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past simple of “rise” is ___.",
+   "opciones": [
+    "risen",
+    "rise",
+    "rised",
+    "rose"
+   ]
+  },
+  "clave": {
+   "buena": "rose"
+  }
+ },
+ {
+  "id": "A.verbo.ride.rise#participio",
+  "huella": "a3c2b6be1947#participio:086e70a3",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past participle of the verb “rise” (subir, salir (el sol)). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "risen"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.ride.rise#elegir-participio",
+  "huella": "a3c2b6be1947#elegir-participio:21a709f0",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past participle of “rise” is ___.",
+   "opciones": [
+    "rose",
+    "rise",
+    "risen",
+    "rised"
+   ]
+  },
+  "clave": {
+   "buena": "risen"
+  }
+ },
+ {
+  "id": "A.verbo.ride.rise#grupo",
+  "huella": "a3c2b6be1947#grupo:719df5c3",
+  "tipo": "clasificar",
+  "pregunta": {
+   "palabra": "rise, rose, risen",
+   "categorias": [
+    "I – A – U: La vocal cambia: i, a, u.",
+    "Cut, cut, cut: Las tres formas son iguales.",
+    "OUGHT and AUGHT: Pasado y participio iguales, con «ought» o «aught».",
+    "EPT and ELT: Vocal corta y una «t» al final; pasado y participio iguales.",
+    "EW and OWN: Pasado en «ew» y participio en «own».",
+    "OKE and OKEN: Pasado en «o» y participio en «o + en».",
+    "Ride, rode, ridden: Pasado en «o» o «i» y participio en «-en».",
+    "Sold and told: Pasado y participio iguales, con «d» o «t» al final.",
+    "Take, took, taken: Tres formas distintas; el participio acaba en «-en».",
+    "Said, paid, read: sound traps: Pasado y participio iguales, acabados en «d». Ojo a cómo suenan.",
+    "The troublemakers: Los más usados y los más rebeldes: no siguen ninguna regla."
+   ]
+  },
+  "clave": {
+   "categoria": "Ride, rode, ridden: Pasado en «o» o «i» y participio en «-en»."
+  }
+ },
+ {
+  "id": "A.verbo.ride.bite#pasado",
+  "huella": "f43f9f14e928#pasado:6f62ddbb",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past simple of the verb “bite” (morder). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "bit"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.ride.bite#elegir-pasado",
+  "huella": "f43f9f14e928#elegir-pasado:b253145b",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past simple of “bite” is ___.",
+   "opciones": [
+    "bited",
+    "bitten",
+    "bit",
+    "bite"
+   ]
+  },
+  "clave": {
+   "buena": "bit"
+  }
+ },
+ {
+  "id": "A.verbo.ride.bite#participio",
+  "huella": "f43f9f14e928#participio:eb3206fd",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past participle of the verb “bite” (morder). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "bitten"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.ride.bite#elegir-participio",
+  "huella": "f43f9f14e928#elegir-participio:b03ac786",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past participle of “bite” is ___.",
+   "opciones": [
+    "bited",
+    "bite",
+    "bit",
+    "bitten"
+   ]
+  },
+  "clave": {
+   "buena": "bitten"
+  }
+ },
+ {
+  "id": "A.verbo.ride.bite#grupo",
+  "huella": "f43f9f14e928#grupo:98cb3079",
+  "tipo": "clasificar",
+  "pregunta": {
+   "palabra": "bite, bit, bitten",
+   "categorias": [
+    "I – A – U: La vocal cambia: i, a, u.",
+    "Cut, cut, cut: Las tres formas son iguales.",
+    "OUGHT and AUGHT: Pasado y participio iguales, con «ought» o «aught».",
+    "EPT and ELT: Vocal corta y una «t» al final; pasado y participio iguales.",
+    "EW and OWN: Pasado en «ew» y participio en «own».",
+    "OKE and OKEN: Pasado en «o» y participio en «o + en».",
+    "Ride, rode, ridden: Pasado en «o» o «i» y participio en «-en».",
+    "Sold and told: Pasado y participio iguales, con «d» o «t» al final.",
+    "Take, took, taken: Tres formas distintas; el participio acaba en «-en».",
+    "Said, paid, read: sound traps: Pasado y participio iguales, acabados en «d». Ojo a cómo suenan.",
+    "The troublemakers: Los más usados y los más rebeldes: no siguen ninguna regla."
+   ]
+  },
+  "clave": {
+   "categoria": "Ride, rode, ridden: Pasado en «o» o «i» y participio en «-en»."
+  }
+ },
+ {
+  "id": "A.verbo.ride.hide#pasado",
+  "huella": "35c8a891ca3c#pasado:c7652bc4",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past simple of the verb “hide” (esconder). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "hid"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.ride.hide#elegir-pasado",
+  "huella": "35c8a891ca3c#elegir-pasado:3a979529",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past simple of “hide” is ___.",
+   "opciones": [
+    "hidden",
+    "hid",
+    "hide",
+    "hided"
+   ]
+  },
+  "clave": {
+   "buena": "hid"
+  }
+ },
+ {
+  "id": "A.verbo.ride.hide#participio",
+  "huella": "35c8a891ca3c#participio:d3537cb1",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past participle of the verb “hide” (esconder). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "hidden"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.ride.hide#elegir-participio",
+  "huella": "35c8a891ca3c#elegir-participio:4222cb75",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past participle of “hide” is ___.",
+   "opciones": [
+    "hided",
+    "hid",
+    "hide",
+    "hidden"
+   ]
+  },
+  "clave": {
+   "buena": "hidden"
+  }
+ },
+ {
+  "id": "A.verbo.ride.hide#grupo",
+  "huella": "35c8a891ca3c#grupo:0305f59f",
+  "tipo": "clasificar",
+  "pregunta": {
+   "palabra": "hide, hid, hidden",
+   "categorias": [
+    "I – A – U: La vocal cambia: i, a, u.",
+    "Cut, cut, cut: Las tres formas son iguales.",
+    "OUGHT and AUGHT: Pasado y participio iguales, con «ought» o «aught».",
+    "EPT and ELT: Vocal corta y una «t» al final; pasado y participio iguales.",
+    "EW and OWN: Pasado en «ew» y participio en «own».",
+    "OKE and OKEN: Pasado en «o» y participio en «o + en».",
+    "Ride, rode, ridden: Pasado en «o» o «i» y participio en «-en».",
+    "Sold and told: Pasado y participio iguales, con «d» o «t» al final.",
+    "Take, took, taken: Tres formas distintas; el participio acaba en «-en».",
+    "Said, paid, read: sound traps: Pasado y participio iguales, acabados en «d». Ojo a cómo suenan.",
+    "The troublemakers: Los más usados y los más rebeldes: no siguen ninguna regla."
+   ]
+  },
+  "clave": {
+   "categoria": "Ride, rode, ridden: Pasado en «o» o «i» y participio en «-en»."
+  }
+ },
+ {
+  "id": "A.verbo.sold.sell#pasado",
+  "huella": "6a59c3514c43#pasado:e526ce4f",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past simple of the verb “sell” (vender). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "sold"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.sold.sell#elegir-pasado",
+  "huella": "6a59c3514c43#elegir-pasado:3cb544c0",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past simple of “sell” is ___.",
+   "opciones": [
+    "selled",
+    "sell",
+    "sold",
+    "told",
+    "built",
+    "sent",
+    "held",
+    "found"
+   ]
+  },
+  "clave": {
+   "buena": "sold"
+  }
+ },
+ {
+  "id": "A.verbo.sold.sell#participio",
+  "huella": "6a59c3514c43#participio:c2da1b0f",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past participle of the verb “sell” (vender). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "sold"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.sold.sell#elegir-participio",
+  "huella": "6a59c3514c43#elegir-participio:1dac9036",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past participle of “sell” is ___.",
+   "opciones": [
+    "sell",
+    "sold",
+    "selled",
+    "sent",
+    "held",
+    "found",
+    "built",
+    "told"
+   ]
+  },
+  "clave": {
+   "buena": "sold"
+  }
+ },
+ {
+  "id": "A.verbo.sold.sell#grupo",
+  "huella": "6a59c3514c43#grupo:27a2fc56",
+  "tipo": "clasificar",
+  "pregunta": {
+   "palabra": "sell, sold, sold",
+   "categorias": [
+    "I – A – U: La vocal cambia: i, a, u.",
+    "Cut, cut, cut: Las tres formas son iguales.",
+    "OUGHT and AUGHT: Pasado y participio iguales, con «ought» o «aught».",
+    "EPT and ELT: Vocal corta y una «t» al final; pasado y participio iguales.",
+    "EW and OWN: Pasado en «ew» y participio en «own».",
+    "OKE and OKEN: Pasado en «o» y participio en «o + en».",
+    "Ride, rode, ridden: Pasado en «o» o «i» y participio en «-en».",
+    "Sold and told: Pasado y participio iguales, con «d» o «t» al final.",
+    "Take, took, taken: Tres formas distintas; el participio acaba en «-en».",
+    "Said, paid, read: sound traps: Pasado y participio iguales, acabados en «d». Ojo a cómo suenan.",
+    "The troublemakers: Los más usados y los más rebeldes: no siguen ninguna regla."
+   ]
+  },
+  "clave": {
+   "categoria": "Sold and told: Pasado y participio iguales, con «d» o «t» al final."
+  }
+ },
+ {
+  "id": "A.verbo.sold.tell#pasado",
+  "huella": "516d0c52263b#pasado:ac865b7d",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past simple of the verb “tell” (decir, contar). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "told"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.sold.tell#elegir-pasado",
+  "huella": "516d0c52263b#elegir-pasado:5d674bfd",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past simple of “tell” is ___.",
+   "opciones": [
+    "tell",
+    "held",
+    "told",
+    "telled",
+    "found",
+    "built",
+    "sold",
+    "sent"
+   ]
+  },
+  "clave": {
+   "buena": "told"
+  }
+ },
+ {
+  "id": "A.verbo.sold.tell#participio",
+  "huella": "516d0c52263b#participio:ee531282",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past participle of the verb “tell” (decir, contar). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "told"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.sold.tell#elegir-participio",
+  "huella": "516d0c52263b#elegir-participio:68234ed4",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past participle of “tell” is ___.",
+   "opciones": [
+    "telled",
+    "tell",
+    "found",
+    "told",
+    "held",
+    "sold",
+    "built",
+    "sent"
+   ]
+  },
+  "clave": {
+   "buena": "told"
+  }
+ },
+ {
+  "id": "A.verbo.sold.tell#grupo",
+  "huella": "516d0c52263b#grupo:a3aa1e98",
+  "tipo": "clasificar",
+  "pregunta": {
+   "palabra": "tell, told, told",
+   "categorias": [
+    "I – A – U: La vocal cambia: i, a, u.",
+    "Cut, cut, cut: Las tres formas son iguales.",
+    "OUGHT and AUGHT: Pasado y participio iguales, con «ought» o «aught».",
+    "EPT and ELT: Vocal corta y una «t» al final; pasado y participio iguales.",
+    "EW and OWN: Pasado en «ew» y participio en «own».",
+    "OKE and OKEN: Pasado en «o» y participio en «o + en».",
+    "Ride, rode, ridden: Pasado en «o» o «i» y participio en «-en».",
+    "Sold and told: Pasado y participio iguales, con «d» o «t» al final.",
+    "Take, took, taken: Tres formas distintas; el participio acaba en «-en».",
+    "Said, paid, read: sound traps: Pasado y participio iguales, acabados en «d». Ojo a cómo suenan.",
+    "The troublemakers: Los más usados y los más rebeldes: no siguen ninguna regla."
+   ]
+  },
+  "clave": {
+   "categoria": "Sold and told: Pasado y participio iguales, con «d» o «t» al final."
+  }
+ },
+ {
+  "id": "A.verbo.sold.hold#pasado",
+  "huella": "05ee5c68c9db#pasado:af9d55d9",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past simple of the verb “hold” (sostener). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "held"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.sold.hold#elegir-pasado",
+  "huella": "05ee5c68c9db#elegir-pasado:516f99c4",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past simple of “hold” is ___.",
+   "opciones": [
+    "hold",
+    "holded",
+    "sent",
+    "held",
+    "sold",
+    "found",
+    "told",
+    "built"
+   ]
+  },
+  "clave": {
+   "buena": "held"
+  }
+ },
+ {
+  "id": "A.verbo.sold.hold#participio",
+  "huella": "05ee5c68c9db#participio:877bf916",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past participle of the verb “hold” (sostener). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "held"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.sold.hold#elegir-participio",
+  "huella": "05ee5c68c9db#elegir-participio:5ca1fb2f",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past participle of “hold” is ___.",
+   "opciones": [
+    "holded",
+    "hold",
+    "held",
+    "sent",
+    "sold",
+    "found",
+    "built",
+    "told"
+   ]
+  },
+  "clave": {
+   "buena": "held"
+  }
+ },
+ {
+  "id": "A.verbo.sold.hold#grupo",
+  "huella": "05ee5c68c9db#grupo:490518a7",
+  "tipo": "clasificar",
+  "pregunta": {
+   "palabra": "hold, held, held",
+   "categorias": [
+    "I – A – U: La vocal cambia: i, a, u.",
+    "Cut, cut, cut: Las tres formas son iguales.",
+    "OUGHT and AUGHT: Pasado y participio iguales, con «ought» o «aught».",
+    "EPT and ELT: Vocal corta y una «t» al final; pasado y participio iguales.",
+    "EW and OWN: Pasado en «ew» y participio en «own».",
+    "OKE and OKEN: Pasado en «o» y participio en «o + en».",
+    "Ride, rode, ridden: Pasado en «o» o «i» y participio en «-en».",
+    "Sold and told: Pasado y participio iguales, con «d» o «t» al final.",
+    "Take, took, taken: Tres formas distintas; el participio acaba en «-en».",
+    "Said, paid, read: sound traps: Pasado y participio iguales, acabados en «d». Ojo a cómo suenan.",
+    "The troublemakers: Los más usados y los más rebeldes: no siguen ninguna regla."
+   ]
+  },
+  "clave": {
+   "categoria": "Sold and told: Pasado y participio iguales, con «d» o «t» al final."
+  }
+ },
+ {
+  "id": "A.verbo.sold.find#pasado",
+  "huella": "f891beebe3d6#pasado:fd80c717",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past simple of the verb “find” (encontrar). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "found"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.sold.find#elegir-pasado",
+  "huella": "f891beebe3d6#elegir-pasado:6c0b820f",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past simple of “find” is ___.",
+   "opciones": [
+    "told",
+    "found",
+    "find",
+    "finded",
+    "sold",
+    "built",
+    "sent",
+    "held"
+   ]
+  },
+  "clave": {
+   "buena": "found"
+  }
+ },
+ {
+  "id": "A.verbo.sold.find#participio",
+  "huella": "f891beebe3d6#participio:fb7abfdd",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past participle of the verb “find” (encontrar). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "found"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.sold.find#elegir-participio",
+  "huella": "f891beebe3d6#elegir-participio:8ea6b9b3",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past participle of “find” is ___.",
+   "opciones": [
+    "found",
+    "finded",
+    "sold",
+    "find",
+    "held",
+    "sent",
+    "built",
+    "told"
+   ]
+  },
+  "clave": {
+   "buena": "found"
+  }
+ },
+ {
+  "id": "A.verbo.sold.find#grupo",
+  "huella": "f891beebe3d6#grupo:2f20cc22",
+  "tipo": "clasificar",
+  "pregunta": {
+   "palabra": "find, found, found",
+   "categorias": [
+    "I – A – U: La vocal cambia: i, a, u.",
+    "Cut, cut, cut: Las tres formas son iguales.",
+    "OUGHT and AUGHT: Pasado y participio iguales, con «ought» o «aught».",
+    "EPT and ELT: Vocal corta y una «t» al final; pasado y participio iguales.",
+    "EW and OWN: Pasado en «ew» y participio en «own».",
+    "OKE and OKEN: Pasado en «o» y participio en «o + en».",
+    "Ride, rode, ridden: Pasado en «o» o «i» y participio en «-en».",
+    "Sold and told: Pasado y participio iguales, con «d» o «t» al final.",
+    "Take, took, taken: Tres formas distintas; el participio acaba en «-en».",
+    "Said, paid, read: sound traps: Pasado y participio iguales, acabados en «d». Ojo a cómo suenan.",
+    "The troublemakers: Los más usados y los más rebeldes: no siguen ninguna regla."
+   ]
+  },
+  "clave": {
+   "categoria": "Sold and told: Pasado y participio iguales, con «d» o «t» al final."
+  }
+ },
+ {
+  "id": "A.verbo.sold.build#pasado",
+  "huella": "8ce72109629e#pasado:f15f01b9",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past simple of the verb “build” (construir). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "built"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.sold.build#elegir-pasado",
+  "huella": "8ce72109629e#elegir-pasado:2171dd88",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past simple of “build” is ___.",
+   "opciones": [
+    "builded",
+    "sold",
+    "built",
+    "build",
+    "told",
+    "found",
+    "held",
+    "sent"
+   ]
+  },
+  "clave": {
+   "buena": "built"
+  }
+ },
+ {
+  "id": "A.verbo.sold.build#participio",
+  "huella": "8ce72109629e#participio:c109e9de",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past participle of the verb “build” (construir). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "built"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.sold.build#elegir-participio",
+  "huella": "8ce72109629e#elegir-participio:2a50ea3b",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past participle of “build” is ___.",
+   "opciones": [
+    "built",
+    "build",
+    "told",
+    "builded",
+    "found",
+    "held",
+    "sent",
+    "sold"
+   ]
+  },
+  "clave": {
+   "buena": "built"
+  }
+ },
+ {
+  "id": "A.verbo.sold.build#grupo",
+  "huella": "8ce72109629e#grupo:edafe54c",
+  "tipo": "clasificar",
+  "pregunta": {
+   "palabra": "build, built, built",
+   "categorias": [
+    "I – A – U: La vocal cambia: i, a, u.",
+    "Cut, cut, cut: Las tres formas son iguales.",
+    "OUGHT and AUGHT: Pasado y participio iguales, con «ought» o «aught».",
+    "EPT and ELT: Vocal corta y una «t» al final; pasado y participio iguales.",
+    "EW and OWN: Pasado en «ew» y participio en «own».",
+    "OKE and OKEN: Pasado en «o» y participio en «o + en».",
+    "Ride, rode, ridden: Pasado en «o» o «i» y participio en «-en».",
+    "Sold and told: Pasado y participio iguales, con «d» o «t» al final.",
+    "Take, took, taken: Tres formas distintas; el participio acaba en «-en».",
+    "Said, paid, read: sound traps: Pasado y participio iguales, acabados en «d». Ojo a cómo suenan.",
+    "The troublemakers: Los más usados y los más rebeldes: no siguen ninguna regla."
+   ]
+  },
+  "clave": {
+   "categoria": "Sold and told: Pasado y participio iguales, con «d» o «t» al final."
+  }
+ },
+ {
+  "id": "A.verbo.sold.send#pasado",
+  "huella": "b088a18f8ab0#pasado:a956ac66",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past simple of the verb “send” (enviar). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "sent"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.sold.send#elegir-pasado",
+  "huella": "b088a18f8ab0#elegir-pasado:bba8a77e",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past simple of “send” is ___.",
+   "opciones": [
+    "sended",
+    "sent",
+    "found",
+    "send",
+    "told",
+    "held",
+    "built"
+   ]
+  },
+  "clave": {
+   "buena": "sent"
+  }
+ },
+ {
+  "id": "A.verbo.sold.send#participio",
+  "huella": "b088a18f8ab0#participio:3d1c0620",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past participle of the verb “send” (enviar). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "sent"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.sold.send#elegir-participio",
+  "huella": "b088a18f8ab0#elegir-participio:5d925e3d",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past participle of “send” is ___.",
+   "opciones": [
+    "sended",
+    "send",
+    "told",
+    "sent",
+    "found",
+    "sold",
+    "built",
+    "held"
+   ]
+  },
+  "clave": {
+   "buena": "sent"
+  }
+ },
+ {
+  "id": "A.verbo.sold.send#grupo",
+  "huella": "b088a18f8ab0#grupo:864929cc",
+  "tipo": "clasificar",
+  "pregunta": {
+   "palabra": "send, sent, sent",
+   "categorias": [
+    "I – A – U: La vocal cambia: i, a, u.",
+    "Cut, cut, cut: Las tres formas son iguales.",
+    "OUGHT and AUGHT: Pasado y participio iguales, con «ought» o «aught».",
+    "EPT and ELT: Vocal corta y una «t» al final; pasado y participio iguales.",
+    "EW and OWN: Pasado en «ew» y participio en «own».",
+    "OKE and OKEN: Pasado en «o» y participio en «o + en».",
+    "Ride, rode, ridden: Pasado en «o» o «i» y participio en «-en».",
+    "Sold and told: Pasado y participio iguales, con «d» o «t» al final.",
+    "Take, took, taken: Tres formas distintas; el participio acaba en «-en».",
+    "Said, paid, read: sound traps: Pasado y participio iguales, acabados en «d». Ojo a cómo suenan.",
+    "The troublemakers: Los más usados y los más rebeldes: no siguen ninguna regla."
+   ]
+  },
+  "clave": {
+   "categoria": "Sold and told: Pasado y participio iguales, con «d» o «t» al final."
+  }
+ },
+ {
+  "id": "A.verbo.en.take#pasado",
+  "huella": "3be631ee5ae3#pasado:b8b26fa2",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past simple of the verb “take” (tomar, llevar). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "took"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.en.take#elegir-pasado",
+  "huella": "3be631ee5ae3#elegir-pasado:4c7612db",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past simple of “take” is ___.",
+   "opciones": [
+    "took",
+    "taked",
+    "taken",
+    "take"
+   ]
+  },
+  "clave": {
+   "buena": "took"
+  }
+ },
+ {
+  "id": "A.verbo.en.take#participio",
+  "huella": "3be631ee5ae3#participio:090b08e2",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past participle of the verb “take” (tomar, llevar). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "taken"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.en.take#elegir-participio",
+  "huella": "3be631ee5ae3#elegir-participio:54da03b9",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past participle of “take” is ___.",
+   "opciones": [
+    "taked",
+    "taken",
+    "take",
+    "took"
+   ]
+  },
+  "clave": {
+   "buena": "taken"
+  }
+ },
+ {
+  "id": "A.verbo.en.take#grupo",
+  "huella": "3be631ee5ae3#grupo:b5c159ec",
+  "tipo": "clasificar",
+  "pregunta": {
+   "palabra": "take, took, taken",
+   "categorias": [
+    "I – A – U: La vocal cambia: i, a, u.",
+    "Cut, cut, cut: Las tres formas son iguales.",
+    "OUGHT and AUGHT: Pasado y participio iguales, con «ought» o «aught».",
+    "EPT and ELT: Vocal corta y una «t» al final; pasado y participio iguales.",
+    "EW and OWN: Pasado en «ew» y participio en «own».",
+    "OKE and OKEN: Pasado en «o» y participio en «o + en».",
+    "Ride, rode, ridden: Pasado en «o» o «i» y participio en «-en».",
+    "Sold and told: Pasado y participio iguales, con «d» o «t» al final.",
+    "Take, took, taken: Tres formas distintas; el participio acaba en «-en».",
+    "Said, paid, read: sound traps: Pasado y participio iguales, acabados en «d». Ojo a cómo suenan.",
+    "The troublemakers: Los más usados y los más rebeldes: no siguen ninguna regla."
+   ]
+  },
+  "clave": {
+   "categoria": "Take, took, taken: Tres formas distintas; el participio acaba en «-en»."
+  }
+ },
+ {
+  "id": "A.verbo.en.give#pasado",
+  "huella": "b83f0d1cc0db#pasado:82dc8afe",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past simple of the verb “give” (dar). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "gave"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.en.give#elegir-pasado",
+  "huella": "b83f0d1cc0db#elegir-pasado:5716b9a7",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past simple of “give” is ___.",
+   "opciones": [
+    "gived",
+    "give",
+    "given",
+    "gave"
+   ]
+  },
+  "clave": {
+   "buena": "gave"
+  }
+ },
+ {
+  "id": "A.verbo.en.give#participio",
+  "huella": "b83f0d1cc0db#participio:6dbdab22",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past participle of the verb “give” (dar). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "given"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.en.give#elegir-participio",
+  "huella": "b83f0d1cc0db#elegir-participio:c3fd9329",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past participle of “give” is ___.",
+   "opciones": [
+    "give",
+    "gived",
+    "given",
+    "gave"
+   ]
+  },
+  "clave": {
+   "buena": "given"
+  }
+ },
+ {
+  "id": "A.verbo.en.give#grupo",
+  "huella": "b83f0d1cc0db#grupo:465d1f12",
+  "tipo": "clasificar",
+  "pregunta": {
+   "palabra": "give, gave, given",
+   "categorias": [
+    "I – A – U: La vocal cambia: i, a, u.",
+    "Cut, cut, cut: Las tres formas son iguales.",
+    "OUGHT and AUGHT: Pasado y participio iguales, con «ought» o «aught».",
+    "EPT and ELT: Vocal corta y una «t» al final; pasado y participio iguales.",
+    "EW and OWN: Pasado en «ew» y participio en «own».",
+    "OKE and OKEN: Pasado en «o» y participio en «o + en».",
+    "Ride, rode, ridden: Pasado en «o» o «i» y participio en «-en».",
+    "Sold and told: Pasado y participio iguales, con «d» o «t» al final.",
+    "Take, took, taken: Tres formas distintas; el participio acaba en «-en».",
+    "Said, paid, read: sound traps: Pasado y participio iguales, acabados en «d». Ojo a cómo suenan.",
+    "The troublemakers: Los más usados y los más rebeldes: no siguen ninguna regla."
+   ]
+  },
+  "clave": {
+   "categoria": "Take, took, taken: Tres formas distintas; el participio acaba en «-en»."
+  }
+ },
+ {
+  "id": "A.verbo.en.eat#pasado",
+  "huella": "0ac8412afbc0#pasado:bdaecff8",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past simple of the verb “eat” (comer). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "ate"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.en.eat#elegir-pasado",
+  "huella": "0ac8412afbc0#elegir-pasado:89c54cd3",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past simple of “eat” is ___.",
+   "opciones": [
+    "ate",
+    "eaten",
+    "eated",
+    "eat"
+   ]
+  },
+  "clave": {
+   "buena": "ate"
+  }
+ },
+ {
+  "id": "A.verbo.en.eat#participio",
+  "huella": "0ac8412afbc0#participio:e880687f",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past participle of the verb “eat” (comer). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "eaten"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.en.eat#elegir-participio",
+  "huella": "0ac8412afbc0#elegir-participio:82727555",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past participle of “eat” is ___.",
+   "opciones": [
+    "eaten",
+    "eat",
+    "ate",
+    "eated"
+   ]
+  },
+  "clave": {
+   "buena": "eaten"
+  }
+ },
+ {
+  "id": "A.verbo.en.eat#grupo",
+  "huella": "0ac8412afbc0#grupo:631ec0b7",
+  "tipo": "clasificar",
+  "pregunta": {
+   "palabra": "eat, ate, eaten",
+   "categorias": [
+    "I – A – U: La vocal cambia: i, a, u.",
+    "Cut, cut, cut: Las tres formas son iguales.",
+    "OUGHT and AUGHT: Pasado y participio iguales, con «ought» o «aught».",
+    "EPT and ELT: Vocal corta y una «t» al final; pasado y participio iguales.",
+    "EW and OWN: Pasado en «ew» y participio en «own».",
+    "OKE and OKEN: Pasado en «o» y participio en «o + en».",
+    "Ride, rode, ridden: Pasado en «o» o «i» y participio en «-en».",
+    "Sold and told: Pasado y participio iguales, con «d» o «t» al final.",
+    "Take, took, taken: Tres formas distintas; el participio acaba en «-en».",
+    "Said, paid, read: sound traps: Pasado y participio iguales, acabados en «d». Ojo a cómo suenan.",
+    "The troublemakers: Los más usados y los más rebeldes: no siguen ninguna regla."
+   ]
+  },
+  "clave": {
+   "categoria": "Take, took, taken: Tres formas distintas; el participio acaba en «-en»."
+  }
+ },
+ {
+  "id": "A.verbo.en.fall#pasado",
+  "huella": "6f37cd068870#pasado:2585ae51",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past simple of the verb “fall” (caer). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "fell"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.en.fall#elegir-pasado",
+  "huella": "6f37cd068870#elegir-pasado:893dec85",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past simple of “fall” is ___.",
+   "opciones": [
+    "fell",
+    "falled",
+    "fall",
+    "fallen"
+   ]
+  },
+  "clave": {
+   "buena": "fell"
+  }
+ },
+ {
+  "id": "A.verbo.en.fall#participio",
+  "huella": "6f37cd068870#participio:218bfeb7",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past participle of the verb “fall” (caer). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "fallen"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.en.fall#elegir-participio",
+  "huella": "6f37cd068870#elegir-participio:2a657431",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past participle of “fall” is ___.",
+   "opciones": [
+    "falled",
+    "fall",
+    "fell",
+    "fallen"
+   ]
+  },
+  "clave": {
+   "buena": "fallen"
+  }
+ },
+ {
+  "id": "A.verbo.en.fall#grupo",
+  "huella": "6f37cd068870#grupo:258f1a3d",
+  "tipo": "clasificar",
+  "pregunta": {
+   "palabra": "fall, fell, fallen",
+   "categorias": [
+    "I – A – U: La vocal cambia: i, a, u.",
+    "Cut, cut, cut: Las tres formas son iguales.",
+    "OUGHT and AUGHT: Pasado y participio iguales, con «ought» o «aught».",
+    "EPT and ELT: Vocal corta y una «t» al final; pasado y participio iguales.",
+    "EW and OWN: Pasado en «ew» y participio en «own».",
+    "OKE and OKEN: Pasado en «o» y participio en «o + en».",
+    "Ride, rode, ridden: Pasado en «o» o «i» y participio en «-en».",
+    "Sold and told: Pasado y participio iguales, con «d» o «t» al final.",
+    "Take, took, taken: Tres formas distintas; el participio acaba en «-en».",
+    "Said, paid, read: sound traps: Pasado y participio iguales, acabados en «d». Ojo a cómo suenan.",
+    "The troublemakers: Los más usados y los más rebeldes: no siguen ninguna regla."
+   ]
+  },
+  "clave": {
+   "categoria": "Take, took, taken: Tres formas distintas; el participio acaba en «-en»."
+  }
+ },
+ {
+  "id": "A.verbo.en.see#pasado",
+  "huella": "9e9d734271bb#pasado:3481ffd8",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past simple of the verb “see” (ver). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "saw"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.en.see#elegir-pasado",
+  "huella": "9e9d734271bb#elegir-pasado:62d47dc6",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past simple of “see” is ___.",
+   "opciones": [
+    "see",
+    "saw",
+    "seed",
+    "seen"
+   ]
+  },
+  "clave": {
+   "buena": "saw"
+  }
+ },
+ {
+  "id": "A.verbo.en.see#participio",
+  "huella": "9e9d734271bb#participio:8cb52d97",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past participle of the verb “see” (ver). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "seen"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.en.see#elegir-participio",
+  "huella": "9e9d734271bb#elegir-participio:74159f7f",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past participle of “see” is ___.",
+   "opciones": [
+    "seed",
+    "saw",
+    "see",
+    "seen"
+   ]
+  },
+  "clave": {
+   "buena": "seen"
+  }
+ },
+ {
+  "id": "A.verbo.en.see#grupo",
+  "huella": "9e9d734271bb#grupo:f64485e0",
+  "tipo": "clasificar",
+  "pregunta": {
+   "palabra": "see, saw, seen",
+   "categorias": [
+    "I – A – U: La vocal cambia: i, a, u.",
+    "Cut, cut, cut: Las tres formas son iguales.",
+    "OUGHT and AUGHT: Pasado y participio iguales, con «ought» o «aught».",
+    "EPT and ELT: Vocal corta y una «t» al final; pasado y participio iguales.",
+    "EW and OWN: Pasado en «ew» y participio en «own».",
+    "OKE and OKEN: Pasado en «o» y participio en «o + en».",
+    "Ride, rode, ridden: Pasado en «o» o «i» y participio en «-en».",
+    "Sold and told: Pasado y participio iguales, con «d» o «t» al final.",
+    "Take, took, taken: Tres formas distintas; el participio acaba en «-en».",
+    "Said, paid, read: sound traps: Pasado y participio iguales, acabados en «d». Ojo a cómo suenan.",
+    "The troublemakers: Los más usados y los más rebeldes: no siguen ninguna regla."
+   ]
+  },
+  "clave": {
+   "categoria": "Take, took, taken: Tres formas distintas; el participio acaba en «-en»."
+  }
+ },
+ {
+  "id": "A.verbo.en.forget#pasado",
+  "huella": "4567a1e78219#pasado:212160c4",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past simple of the verb “forget” (olvidar). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "forgot"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.en.forget#elegir-pasado",
+  "huella": "4567a1e78219#elegir-pasado:5ff29744",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past simple of “forget” is ___.",
+   "opciones": [
+    "forgot",
+    "forgeted",
+    "forget",
+    "forgotten"
+   ]
+  },
+  "clave": {
+   "buena": "forgot"
+  }
+ },
+ {
+  "id": "A.verbo.en.forget#participio",
+  "huella": "4567a1e78219#participio:31bc8a64",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past participle of the verb “forget” (olvidar). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "forgotten"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.en.forget#elegir-participio",
+  "huella": "4567a1e78219#elegir-participio:15638498",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past participle of “forget” is ___.",
+   "opciones": [
+    "forgot",
+    "forgeted",
+    "forgotten",
+    "forget"
+   ]
+  },
+  "clave": {
+   "buena": "forgotten"
+  }
+ },
+ {
+  "id": "A.verbo.en.forget#grupo",
+  "huella": "4567a1e78219#grupo:a638119e",
+  "tipo": "clasificar",
+  "pregunta": {
+   "palabra": "forget, forgot, forgotten",
+   "categorias": [
+    "I – A – U: La vocal cambia: i, a, u.",
+    "Cut, cut, cut: Las tres formas son iguales.",
+    "OUGHT and AUGHT: Pasado y participio iguales, con «ought» o «aught».",
+    "EPT and ELT: Vocal corta y una «t» al final; pasado y participio iguales.",
+    "EW and OWN: Pasado en «ew» y participio en «own».",
+    "OKE and OKEN: Pasado en «o» y participio en «o + en».",
+    "Ride, rode, ridden: Pasado en «o» o «i» y participio en «-en».",
+    "Sold and told: Pasado y participio iguales, con «d» o «t» al final.",
+    "Take, took, taken: Tres formas distintas; el participio acaba en «-en».",
+    "Said, paid, read: sound traps: Pasado y participio iguales, acabados en «d». Ojo a cómo suenan.",
+    "The troublemakers: Los más usados y los más rebeldes: no siguen ninguna regla."
+   ]
+  },
+  "clave": {
+   "categoria": "Take, took, taken: Tres formas distintas; el participio acaba en «-en»."
+  }
+ },
+ {
+  "id": "A.verbo.said.say#pasado",
+  "huella": "2ecbe07b8577#pasado:0b3c5114",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past simple of the verb “say” (decir). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "said"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.said.say#elegir-pasado",
+  "huella": "2ecbe07b8577#elegir-pasado:ac97fe6e",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past simple of “say” is ___.",
+   "opciones": [
+    "read",
+    "said",
+    "sayed",
+    "say",
+    "heard",
+    "led",
+    "paid",
+    "laid"
+   ]
+  },
+  "clave": {
+   "buena": "said"
+  }
+ },
+ {
+  "id": "A.verbo.said.say#participio",
+  "huella": "2ecbe07b8577#participio:ab1b5540",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past participle of the verb “say” (decir). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "said"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.said.say#elegir-participio",
+  "huella": "2ecbe07b8577#elegir-participio:6d5ac035",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past participle of “say” is ___.",
+   "opciones": [
+    "say",
+    "laid",
+    "said",
+    "sayed",
+    "led",
+    "heard",
+    "paid",
+    "read"
+   ]
+  },
+  "clave": {
+   "buena": "said"
+  }
+ },
+ {
+  "id": "A.verbo.said.say#grupo",
+  "huella": "2ecbe07b8577#grupo:27f99b03",
+  "tipo": "clasificar",
+  "pregunta": {
+   "palabra": "say, said, said",
+   "categorias": [
+    "I – A – U: La vocal cambia: i, a, u.",
+    "Cut, cut, cut: Las tres formas son iguales.",
+    "OUGHT and AUGHT: Pasado y participio iguales, con «ought» o «aught».",
+    "EPT and ELT: Vocal corta y una «t» al final; pasado y participio iguales.",
+    "EW and OWN: Pasado en «ew» y participio en «own».",
+    "OKE and OKEN: Pasado en «o» y participio en «o + en».",
+    "Ride, rode, ridden: Pasado en «o» o «i» y participio en «-en».",
+    "Sold and told: Pasado y participio iguales, con «d» o «t» al final.",
+    "Take, took, taken: Tres formas distintas; el participio acaba en «-en».",
+    "Said, paid, read: sound traps: Pasado y participio iguales, acabados en «d». Ojo a cómo suenan.",
+    "The troublemakers: Los más usados y los más rebeldes: no siguen ninguna regla."
+   ]
+  },
+  "clave": {
+   "categoria": "Said, paid, read: sound traps: Pasado y participio iguales, acabados en «d». Ojo a cómo suenan."
+  }
+ },
+ {
+  "id": "A.verbo.said.pay#pasado",
+  "huella": "0108ba00f009#pasado:4c5fb2b2",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past simple of the verb “pay” (pagar). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "paid"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.said.pay#elegir-pasado",
+  "huella": "0108ba00f009#elegir-pasado:dd4a436a",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past simple of “pay” is ___.",
+   "opciones": [
+    "payed",
+    "pay",
+    "paid",
+    "heard",
+    "read",
+    "led",
+    "laid",
+    "said"
+   ]
+  },
+  "clave": {
+   "buena": "paid"
+  }
+ },
+ {
+  "id": "A.verbo.said.pay#participio",
+  "huella": "0108ba00f009#participio:3d886dfb",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past participle of the verb “pay” (pagar). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "paid"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.said.pay#elegir-participio",
+  "huella": "0108ba00f009#elegir-participio:e0b3f0d7",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past participle of “pay” is ___.",
+   "opciones": [
+    "pay",
+    "led",
+    "payed",
+    "paid",
+    "said",
+    "laid",
+    "read"
+   ]
+  },
+  "clave": {
+   "buena": "paid"
+  }
+ },
+ {
+  "id": "A.verbo.said.pay#grupo",
+  "huella": "0108ba00f009#grupo:2eefefca",
+  "tipo": "clasificar",
+  "pregunta": {
+   "palabra": "pay, paid, paid",
+   "categorias": [
+    "I – A – U: La vocal cambia: i, a, u.",
+    "Cut, cut, cut: Las tres formas son iguales.",
+    "OUGHT and AUGHT: Pasado y participio iguales, con «ought» o «aught».",
+    "EPT and ELT: Vocal corta y una «t» al final; pasado y participio iguales.",
+    "EW and OWN: Pasado en «ew» y participio en «own».",
+    "OKE and OKEN: Pasado en «o» y participio en «o + en».",
+    "Ride, rode, ridden: Pasado en «o» o «i» y participio en «-en».",
+    "Sold and told: Pasado y participio iguales, con «d» o «t» al final.",
+    "Take, took, taken: Tres formas distintas; el participio acaba en «-en».",
+    "Said, paid, read: sound traps: Pasado y participio iguales, acabados en «d». Ojo a cómo suenan.",
+    "The troublemakers: Los más usados y los más rebeldes: no siguen ninguna regla."
+   ]
+  },
+  "clave": {
+   "categoria": "Said, paid, read: sound traps: Pasado y participio iguales, acabados en «d». Ojo a cómo suenan."
+  }
+ },
+ {
+  "id": "A.verbo.said.lay#pasado",
+  "huella": "e62d6e157f8b#pasado:d794db47",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past simple of the verb “lay” (poner, colocar). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "laid"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.said.lay#elegir-pasado",
+  "huella": "e62d6e157f8b#elegir-pasado:98fe344c",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past simple of “lay” is ___.",
+   "opciones": [
+    "read",
+    "laid",
+    "layed",
+    "lay",
+    "heard",
+    "paid",
+    "said",
+    "led"
+   ]
+  },
+  "clave": {
+   "buena": "laid"
+  }
+ },
+ {
+  "id": "A.verbo.said.lay#participio",
+  "huella": "e62d6e157f8b#participio:85994e91",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past participle of the verb “lay” (poner, colocar). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "laid"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.said.lay#elegir-participio",
+  "huella": "e62d6e157f8b#elegir-participio:29010886",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past participle of “lay” is ___.",
+   "opciones": [
+    "lay",
+    "paid",
+    "layed",
+    "laid",
+    "heard",
+    "led",
+    "said",
+    "read"
+   ]
+  },
+  "clave": {
+   "buena": "laid"
+  }
+ },
+ {
+  "id": "A.verbo.said.lay#grupo",
+  "huella": "e62d6e157f8b#grupo:b09e0e4d",
+  "tipo": "clasificar",
+  "pregunta": {
+   "palabra": "lay, laid, laid",
+   "categorias": [
+    "I – A – U: La vocal cambia: i, a, u.",
+    "Cut, cut, cut: Las tres formas son iguales.",
+    "OUGHT and AUGHT: Pasado y participio iguales, con «ought» o «aught».",
+    "EPT and ELT: Vocal corta y una «t» al final; pasado y participio iguales.",
+    "EW and OWN: Pasado en «ew» y participio en «own».",
+    "OKE and OKEN: Pasado en «o» y participio en «o + en».",
+    "Ride, rode, ridden: Pasado en «o» o «i» y participio en «-en».",
+    "Sold and told: Pasado y participio iguales, con «d» o «t» al final.",
+    "Take, took, taken: Tres formas distintas; el participio acaba en «-en».",
+    "Said, paid, read: sound traps: Pasado y participio iguales, acabados en «d». Ojo a cómo suenan.",
+    "The troublemakers: Los más usados y los más rebeldes: no siguen ninguna regla."
+   ]
+  },
+  "clave": {
+   "categoria": "Said, paid, read: sound traps: Pasado y participio iguales, acabados en «d». Ojo a cómo suenan."
+  }
+ },
+ {
+  "id": "A.verbo.said.hear#pasado",
+  "huella": "854edfc4554e#pasado:c5be1c86",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past simple of the verb “hear” (oír). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "heard"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.said.hear#elegir-pasado",
+  "huella": "854edfc4554e#elegir-pasado:1fa3ef6e",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past simple of “hear” is ___.",
+   "opciones": [
+    "paid",
+    "heard",
+    "hear",
+    "heared",
+    "said",
+    "laid",
+    "read",
+    "led"
+   ]
+  },
+  "clave": {
+   "buena": "heard"
+  }
+ },
+ {
+  "id": "A.verbo.said.hear#participio",
+  "huella": "854edfc4554e#participio:135dd8b3",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past participle of the verb “hear” (oír). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "heard"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.said.hear#elegir-participio",
+  "huella": "854edfc4554e#elegir-participio:fd4a7b95",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past participle of “hear” is ___.",
+   "opciones": [
+    "said",
+    "heared",
+    "heard",
+    "hear",
+    "paid",
+    "read",
+    "led",
+    "laid"
+   ]
+  },
+  "clave": {
+   "buena": "heard"
+  }
+ },
+ {
+  "id": "A.verbo.said.hear#grupo",
+  "huella": "854edfc4554e#grupo:f73eb734",
+  "tipo": "clasificar",
+  "pregunta": {
+   "palabra": "hear, heard, heard",
+   "categorias": [
+    "I – A – U: La vocal cambia: i, a, u.",
+    "Cut, cut, cut: Las tres formas son iguales.",
+    "OUGHT and AUGHT: Pasado y participio iguales, con «ought» o «aught».",
+    "EPT and ELT: Vocal corta y una «t» al final; pasado y participio iguales.",
+    "EW and OWN: Pasado en «ew» y participio en «own».",
+    "OKE and OKEN: Pasado en «o» y participio en «o + en».",
+    "Ride, rode, ridden: Pasado en «o» o «i» y participio en «-en».",
+    "Sold and told: Pasado y participio iguales, con «d» o «t» al final.",
+    "Take, took, taken: Tres formas distintas; el participio acaba en «-en».",
+    "Said, paid, read: sound traps: Pasado y participio iguales, acabados en «d». Ojo a cómo suenan.",
+    "The troublemakers: Los más usados y los más rebeldes: no siguen ninguna regla."
+   ]
+  },
+  "clave": {
+   "categoria": "Said, paid, read: sound traps: Pasado y participio iguales, acabados en «d». Ojo a cómo suenan."
+  }
+ },
+ {
+  "id": "A.verbo.said.lead#pasado",
+  "huella": "d9161438ae2d#pasado:a04094a5",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past simple of the verb “lead” (dirigir, llevar). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "led"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.said.lead#elegir-pasado",
+  "huella": "d9161438ae2d#elegir-pasado:47626dc5",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past simple of “lead” is ___.",
+   "opciones": [
+    "said",
+    "lead",
+    "leaded",
+    "led",
+    "paid",
+    "read",
+    "laid"
+   ]
+  },
+  "clave": {
+   "buena": "led"
+  }
+ },
+ {
+  "id": "A.verbo.said.lead#participio",
+  "huella": "d9161438ae2d#participio:196d7eba",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past participle of the verb “lead” (dirigir, llevar). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "led"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.said.lead#elegir-participio",
+  "huella": "d9161438ae2d#elegir-participio:614a78dc",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past participle of “lead” is ___.",
+   "opciones": [
+    "led",
+    "leaded",
+    "laid",
+    "lead",
+    "paid",
+    "read",
+    "heard"
+   ]
+  },
+  "clave": {
+   "buena": "led"
+  }
+ },
+ {
+  "id": "A.verbo.said.lead#grupo",
+  "huella": "d9161438ae2d#grupo:e7c3bbb2",
+  "tipo": "clasificar",
+  "pregunta": {
+   "palabra": "lead, led, led",
+   "categorias": [
+    "I – A – U: La vocal cambia: i, a, u.",
+    "Cut, cut, cut: Las tres formas son iguales.",
+    "OUGHT and AUGHT: Pasado y participio iguales, con «ought» o «aught».",
+    "EPT and ELT: Vocal corta y una «t» al final; pasado y participio iguales.",
+    "EW and OWN: Pasado en «ew» y participio en «own».",
+    "OKE and OKEN: Pasado en «o» y participio en «o + en».",
+    "Ride, rode, ridden: Pasado en «o» o «i» y participio en «-en».",
+    "Sold and told: Pasado y participio iguales, con «d» o «t» al final.",
+    "Take, took, taken: Tres formas distintas; el participio acaba en «-en».",
+    "Said, paid, read: sound traps: Pasado y participio iguales, acabados en «d». Ojo a cómo suenan.",
+    "The troublemakers: Los más usados y los más rebeldes: no siguen ninguna regla."
+   ]
+  },
+  "clave": {
+   "categoria": "Said, paid, read: sound traps: Pasado y participio iguales, acabados en «d». Ojo a cómo suenan."
+  }
+ },
+ {
+  "id": "A.verbo.said.read#pasado",
+  "huella": "cad2a80cda94#pasado:f8002cfe",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past simple of the verb “read” (leer). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "read"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.said.read#elegir-pasado",
+  "huella": "cad2a80cda94#elegir-pasado:6c180a1f",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past simple of “read” is ___.",
+   "opciones": [
+    "read",
+    "readed",
+    "led",
+    "heard",
+    "laid",
+    "said",
+    "paid"
+   ]
+  },
+  "clave": {
+   "buena": "read"
+  }
+ },
+ {
+  "id": "A.verbo.said.read#participio",
+  "huella": "cad2a80cda94#participio:19ba1ab6",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past participle of the verb “read” (leer). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "read"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.said.read#elegir-participio",
+  "huella": "cad2a80cda94#elegir-participio:31e1bb9d",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past participle of “read” is ___.",
+   "opciones": [
+    "read",
+    "led",
+    "said",
+    "readed",
+    "paid",
+    "laid",
+    "heard"
+   ]
+  },
+  "clave": {
+   "buena": "read"
+  }
+ },
+ {
+  "id": "A.verbo.said.read#grupo",
+  "huella": "cad2a80cda94#grupo:306d9aa9",
+  "tipo": "clasificar",
+  "pregunta": {
+   "palabra": "read, read, read",
+   "categorias": [
+    "I – A – U: La vocal cambia: i, a, u.",
+    "Cut, cut, cut: Las tres formas son iguales.",
+    "OUGHT and AUGHT: Pasado y participio iguales, con «ought» o «aught».",
+    "EPT and ELT: Vocal corta y una «t» al final; pasado y participio iguales.",
+    "EW and OWN: Pasado en «ew» y participio en «own».",
+    "OKE and OKEN: Pasado en «o» y participio en «o + en».",
+    "Ride, rode, ridden: Pasado en «o» o «i» y participio en «-en».",
+    "Sold and told: Pasado y participio iguales, con «d» o «t» al final.",
+    "Take, took, taken: Tres formas distintas; el participio acaba en «-en».",
+    "Said, paid, read: sound traps: Pasado y participio iguales, acabados en «d». Ojo a cómo suenan.",
+    "The troublemakers: Los más usados y los más rebeldes: no siguen ninguna regla."
+   ]
+  },
+  "clave": {
+   "categoria": "Said, paid, read: sound traps: Pasado y participio iguales, acabados en «d». Ojo a cómo suenan."
+  }
+ },
+ {
+  "id": "A.verbo.trouble.be#pasado",
+  "huella": "36ebfa7ac186#pasado:ff601aac",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past simple of the verb “be” (ser, estar). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "was",
+    "were"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.trouble.be#elegir-pasado",
+  "huella": "36ebfa7ac186#elegir-pasado:c7855e46",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past simple of “be” is ___.",
+   "opciones": [
+    "was",
+    "be",
+    "bed",
+    "been"
+   ]
+  },
+  "clave": {
+   "buena": "was"
+  }
+ },
+ {
+  "id": "A.verbo.trouble.be#participio",
+  "huella": "36ebfa7ac186#participio:04872c8a",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past participle of the verb “be” (ser, estar). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "been"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.trouble.be#elegir-participio",
+  "huella": "36ebfa7ac186#elegir-participio:8f3a23a8",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past participle of “be” is ___.",
+   "opciones": [
+    "be",
+    "bed",
+    "was",
+    "been"
+   ]
+  },
+  "clave": {
+   "buena": "been"
+  }
+ },
+ {
+  "id": "A.verbo.trouble.be#grupo",
+  "huella": "36ebfa7ac186#grupo:71ff5108",
+  "tipo": "clasificar",
+  "pregunta": {
+   "palabra": "be, was/were, been",
+   "categorias": [
+    "I – A – U: La vocal cambia: i, a, u.",
+    "Cut, cut, cut: Las tres formas son iguales.",
+    "OUGHT and AUGHT: Pasado y participio iguales, con «ought» o «aught».",
+    "EPT and ELT: Vocal corta y una «t» al final; pasado y participio iguales.",
+    "EW and OWN: Pasado en «ew» y participio en «own».",
+    "OKE and OKEN: Pasado en «o» y participio en «o + en».",
+    "Ride, rode, ridden: Pasado en «o» o «i» y participio en «-en».",
+    "Sold and told: Pasado y participio iguales, con «d» o «t» al final.",
+    "Take, took, taken: Tres formas distintas; el participio acaba en «-en».",
+    "Said, paid, read: sound traps: Pasado y participio iguales, acabados en «d». Ojo a cómo suenan.",
+    "The troublemakers: Los más usados y los más rebeldes: no siguen ninguna regla."
+   ]
+  },
+  "clave": {
+   "categoria": "The troublemakers: Los más usados y los más rebeldes: no siguen ninguna regla."
+  }
+ },
+ {
+  "id": "A.verbo.trouble.go#pasado",
+  "huella": "37dea54bc399#pasado:bfa4a931",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past simple of the verb “go” (ir). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "went"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.trouble.go#elegir-pasado",
+  "huella": "37dea54bc399#elegir-pasado:af82362c",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past simple of “go” is ___.",
+   "opciones": [
+    "gone",
+    "went",
+    "go",
+    "goed"
+   ]
+  },
+  "clave": {
+   "buena": "went"
+  }
+ },
+ {
+  "id": "A.verbo.trouble.go#participio",
+  "huella": "37dea54bc399#participio:db840ffb",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past participle of the verb “go” (ir). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "gone"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.trouble.go#elegir-participio",
+  "huella": "37dea54bc399#elegir-participio:d51696c2",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past participle of “go” is ___.",
+   "opciones": [
+    "goed",
+    "go",
+    "gone",
+    "went"
+   ]
+  },
+  "clave": {
+   "buena": "gone"
+  }
+ },
+ {
+  "id": "A.verbo.trouble.go#grupo",
+  "huella": "37dea54bc399#grupo:17828cce",
+  "tipo": "clasificar",
+  "pregunta": {
+   "palabra": "go, went, gone",
+   "categorias": [
+    "I – A – U: La vocal cambia: i, a, u.",
+    "Cut, cut, cut: Las tres formas son iguales.",
+    "OUGHT and AUGHT: Pasado y participio iguales, con «ought» o «aught».",
+    "EPT and ELT: Vocal corta y una «t» al final; pasado y participio iguales.",
+    "EW and OWN: Pasado en «ew» y participio en «own».",
+    "OKE and OKEN: Pasado en «o» y participio en «o + en».",
+    "Ride, rode, ridden: Pasado en «o» o «i» y participio en «-en».",
+    "Sold and told: Pasado y participio iguales, con «d» o «t» al final.",
+    "Take, took, taken: Tres formas distintas; el participio acaba en «-en».",
+    "Said, paid, read: sound traps: Pasado y participio iguales, acabados en «d». Ojo a cómo suenan.",
+    "The troublemakers: Los más usados y los más rebeldes: no siguen ninguna regla."
+   ]
+  },
+  "clave": {
+   "categoria": "The troublemakers: Los más usados y los más rebeldes: no siguen ninguna regla."
+  }
+ },
+ {
+  "id": "A.verbo.trouble.do#pasado",
+  "huella": "87e6736ebe0d#pasado:9c87dd10",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past simple of the verb “do” (hacer). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "did"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.trouble.do#elegir-pasado",
+  "huella": "87e6736ebe0d#elegir-pasado:d6aa13e5",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past simple of “do” is ___.",
+   "opciones": [
+    "doed",
+    "do",
+    "done",
+    "did"
+   ]
+  },
+  "clave": {
+   "buena": "did"
+  }
+ },
+ {
+  "id": "A.verbo.trouble.do#participio",
+  "huella": "87e6736ebe0d#participio:8316bf83",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past participle of the verb “do” (hacer). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "done"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.trouble.do#elegir-participio",
+  "huella": "87e6736ebe0d#elegir-participio:1abc4d9e",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past participle of “do” is ___.",
+   "opciones": [
+    "done",
+    "do",
+    "doed",
+    "did"
+   ]
+  },
+  "clave": {
+   "buena": "done"
+  }
+ },
+ {
+  "id": "A.verbo.trouble.do#grupo",
+  "huella": "87e6736ebe0d#grupo:2d111035",
+  "tipo": "clasificar",
+  "pregunta": {
+   "palabra": "do, did, done",
+   "categorias": [
+    "I – A – U: La vocal cambia: i, a, u.",
+    "Cut, cut, cut: Las tres formas son iguales.",
+    "OUGHT and AUGHT: Pasado y participio iguales, con «ought» o «aught».",
+    "EPT and ELT: Vocal corta y una «t» al final; pasado y participio iguales.",
+    "EW and OWN: Pasado en «ew» y participio en «own».",
+    "OKE and OKEN: Pasado en «o» y participio en «o + en».",
+    "Ride, rode, ridden: Pasado en «o» o «i» y participio en «-en».",
+    "Sold and told: Pasado y participio iguales, con «d» o «t» al final.",
+    "Take, took, taken: Tres formas distintas; el participio acaba en «-en».",
+    "Said, paid, read: sound traps: Pasado y participio iguales, acabados en «d». Ojo a cómo suenan.",
+    "The troublemakers: Los más usados y los más rebeldes: no siguen ninguna regla."
+   ]
+  },
+  "clave": {
+   "categoria": "The troublemakers: Los más usados y los más rebeldes: no siguen ninguna regla."
+  }
+ },
+ {
+  "id": "A.verbo.trouble.have#pasado",
+  "huella": "a55d475eafa0#pasado:621c497b",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past simple of the verb “have” (tener, haber). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "had"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.trouble.have#elegir-pasado",
+  "huella": "a55d475eafa0#elegir-pasado:c355698c",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past simple of “have” is ___.",
+   "opciones": [
+    "had",
+    "have",
+    "did",
+    "haved",
+    "ran",
+    "was",
+    "went"
+   ]
+  },
+  "clave": {
+   "buena": "had"
+  }
+ },
+ {
+  "id": "A.verbo.trouble.have#participio",
+  "huella": "a55d475eafa0#participio:279a59c1",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past participle of the verb “have” (tener, haber). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "had"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.trouble.have#elegir-participio",
+  "huella": "a55d475eafa0#elegir-participio:88f06b0b",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past participle of “have” is ___.",
+   "opciones": [
+    "had",
+    "done",
+    "haved",
+    "have",
+    "been",
+    "come",
+    "run",
+    "gone"
+   ]
+  },
+  "clave": {
+   "buena": "had"
+  }
+ },
+ {
+  "id": "A.verbo.trouble.have#grupo",
+  "huella": "a55d475eafa0#grupo:98bfa79d",
+  "tipo": "clasificar",
+  "pregunta": {
+   "palabra": "have, had, had",
+   "categorias": [
+    "I – A – U: La vocal cambia: i, a, u.",
+    "Cut, cut, cut: Las tres formas son iguales.",
+    "OUGHT and AUGHT: Pasado y participio iguales, con «ought» o «aught».",
+    "EPT and ELT: Vocal corta y una «t» al final; pasado y participio iguales.",
+    "EW and OWN: Pasado en «ew» y participio en «own».",
+    "OKE and OKEN: Pasado en «o» y participio en «o + en».",
+    "Ride, rode, ridden: Pasado en «o» o «i» y participio en «-en».",
+    "Sold and told: Pasado y participio iguales, con «d» o «t» al final.",
+    "Take, took, taken: Tres formas distintas; el participio acaba en «-en».",
+    "Said, paid, read: sound traps: Pasado y participio iguales, acabados en «d». Ojo a cómo suenan.",
+    "The troublemakers: Los más usados y los más rebeldes: no siguen ninguna regla."
+   ]
+  },
+  "clave": {
+   "categoria": "The troublemakers: Los más usados y los más rebeldes: no siguen ninguna regla."
+  }
+ },
+ {
+  "id": "A.verbo.trouble.come#pasado",
+  "huella": "92ee3a58d690#pasado:436c05e1",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past simple of the verb “come” (venir). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "came"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.trouble.come#elegir-pasado",
+  "huella": "92ee3a58d690#elegir-pasado:3dbfc71c",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past simple of “come” is ___.",
+   "opciones": [
+    "comed",
+    "came",
+    "come",
+    "did",
+    "was",
+    "ran",
+    "went",
+    "had"
+   ]
+  },
+  "clave": {
+   "buena": "came"
+  }
+ },
+ {
+  "id": "A.verbo.trouble.come#participio",
+  "huella": "92ee3a58d690#participio:a095b441",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past participle of the verb “come” (venir). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "come"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.trouble.come#elegir-participio",
+  "huella": "92ee3a58d690#elegir-participio:7e5f8095",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past participle of “come” is ___.",
+   "opciones": [
+    "came",
+    "come",
+    "had",
+    "comed",
+    "run",
+    "been",
+    "done",
+    "gone"
+   ]
+  },
+  "clave": {
+   "buena": "come"
+  }
+ },
+ {
+  "id": "A.verbo.trouble.come#grupo",
+  "huella": "92ee3a58d690#grupo:4dd78838",
+  "tipo": "clasificar",
+  "pregunta": {
+   "palabra": "come, came, come",
+   "categorias": [
+    "I – A – U: La vocal cambia: i, a, u.",
+    "Cut, cut, cut: Las tres formas son iguales.",
+    "OUGHT and AUGHT: Pasado y participio iguales, con «ought» o «aught».",
+    "EPT and ELT: Vocal corta y una «t» al final; pasado y participio iguales.",
+    "EW and OWN: Pasado en «ew» y participio en «own».",
+    "OKE and OKEN: Pasado en «o» y participio en «o + en».",
+    "Ride, rode, ridden: Pasado en «o» o «i» y participio en «-en».",
+    "Sold and told: Pasado y participio iguales, con «d» o «t» al final.",
+    "Take, took, taken: Tres formas distintas; el participio acaba en «-en».",
+    "Said, paid, read: sound traps: Pasado y participio iguales, acabados en «d». Ojo a cómo suenan.",
+    "The troublemakers: Los más usados y los más rebeldes: no siguen ninguna regla."
+   ]
+  },
+  "clave": {
+   "categoria": "The troublemakers: Los más usados y los más rebeldes: no siguen ninguna regla."
+  }
+ },
+ {
+  "id": "A.verbo.trouble.run#pasado",
+  "huella": "c41734cba764#pasado:b1bc4e72",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past simple of the verb “run” (correr). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "ran"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.trouble.run#elegir-pasado",
+  "huella": "c41734cba764#elegir-pasado:a373449b",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past simple of “run” is ___.",
+   "opciones": [
+    "was",
+    "ran",
+    "runed",
+    "run",
+    "came",
+    "had",
+    "went",
+    "did"
+   ]
+  },
+  "clave": {
+   "buena": "ran"
+  }
+ },
+ {
+  "id": "A.verbo.trouble.run#participio",
+  "huella": "c41734cba764#participio:d1b1b17e",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Write the past participle of the verb “run” (correr). ___",
+   "limite": "one word; standard forms accepted in Cambridge exams (British or American)"
+  },
+  "clave": {
+   "correctas": [
+    "run"
+   ]
+  }
+ },
+ {
+  "id": "A.verbo.trouble.run#elegir-participio",
+  "huella": "c41734cba764#elegir-participio:b5a87b0b",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "The past participle of “run” is ___.",
+   "opciones": [
+    "been",
+    "ran",
+    "run",
+    "runed",
+    "come",
+    "had",
+    "done",
+    "gone"
+   ]
+  },
+  "clave": {
+   "buena": "run"
+  }
+ },
+ {
+  "id": "A.verbo.trouble.run#grupo",
+  "huella": "c41734cba764#grupo:7046803f",
+  "tipo": "clasificar",
+  "pregunta": {
+   "palabra": "run, ran, run",
+   "categorias": [
+    "I – A – U: La vocal cambia: i, a, u.",
+    "Cut, cut, cut: Las tres formas son iguales.",
+    "OUGHT and AUGHT: Pasado y participio iguales, con «ought» o «aught».",
+    "EPT and ELT: Vocal corta y una «t» al final; pasado y participio iguales.",
+    "EW and OWN: Pasado en «ew» y participio en «own».",
+    "OKE and OKEN: Pasado en «o» y participio en «o + en».",
+    "Ride, rode, ridden: Pasado en «o» o «i» y participio en «-en».",
+    "Sold and told: Pasado y participio iguales, con «d» o «t» al final.",
+    "Take, took, taken: Tres formas distintas; el participio acaba en «-en».",
+    "Said, paid, read: sound traps: Pasado y participio iguales, acabados en «d». Ojo a cómo suenan.",
+    "The troublemakers: Los más usados y los más rebeldes: no siguen ninguna regla."
+   ]
+  },
+  "clave": {
+   "categoria": "The troublemakers: Los más usados y los más rebeldes: no siguen ninguna regla."
+  }
+ }
+]
