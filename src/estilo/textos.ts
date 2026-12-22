@@ -65,7 +65,7 @@ If you hadn’t helped us, we would have failed. | BUT | We ___ your help. | wou
 His first novel made him famous. | THAT | It ___ made him famous. | was his first novel that | It was… that… gives emphasis.
 We really should leave now. | TIME | It’s ___. | high time we left ~ about time we left ~ time we were leaving ~ high time we were leaving ~ time that we left ~ high time that we left ~ time we left ~ time for us to leave ~ high time for us to leave | It’s (high) time + subject + past.
 There’s no point in complaining about it. | WORTH | It ___ about it. | isn’t worth complaining ~ is not worth complaining ~ ’s not worth complaining | worth + -ing.
-Getting up early still feels strange to me. | USED | I’m ___ up early. | not used to getting ~ still not used to getting ~ not yet used to getting | be used to + -ing.
+Getting up early still feels strange to me. | USED | I’m ___ up early. | not used to getting ~ still not used to getting ~ not yet used to getting | It still feels strange, so you are NOT used to it yet: be (not) used to + -ing.
 Although he was tired, he finished the race. | SPITE | He finished the race ___ tired. | in spite of being ~ in spite of feeling ~ in spite of having been | in spite of + -ing.
 We couldn’t leave because of the storm. | MADE | The storm ___ for us to leave. | made it impossible | make it + adjective + for someone to.
 People think that the painting was stolen in 1980. | THOUGHT | The painting ___ stolen in 1980. | is thought to have been | is thought to have + participle for the past.

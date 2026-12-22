@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>English Lab: revisión total</title>
+<meta name="claude:search" content="Página de seguimiento de una revisión completa de una app para practicar exámenes de inglés. Muestra, por partes, cuántas preguntas, juegos y palabras se han revisado ya a ciegas, los errores encontrados con su ejemplo y una entrada por cada vuelta de trabajo. Barras de progreso de colores sobre fondo claro.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@600;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fbf8f1,#14181f);--ink:light-dark(#1b2230,#ece7dc);--soft:light-dark(#5a6272,#a9b0bd);--line:light-dark(#e3ddd0,#2b3240);--card:light-dark(#fff,#1b212b);--navy:#1d3557}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+header{background:var(--navy);color:#fff;padding:28px 16px 30px}
+.in{max-width:1000px;margin:0 auto;padding:0 16px}
+h1{font:700 clamp(30px,5vw,46px)/1.05 "Zilla Slab",serif;margin:0 0 8px}
+h2{font:700 26px/1.15 "Zilla Slab",serif;margin:34px 0 10px}
+h3{font:600 19px/1.2 "Zilla Slab",serif;margin:18px 0 6px}
+header p{margin:0;max-width:62ch;opacity:.9}
+.big{font:700 clamp(40px,7vw,64px)/1 "Zilla Slab",serif}
+.map{display:grid;gap:12px;margin-top:18px}
+.row{display:grid;grid-template-columns:minmax(0,13em) minmax(0,1fr) auto;gap:12px;align-items:center}
+.bar{height:16px;border-radius:8px;background:var(--line);overflow:hidden}
+.bar i{display:block;height:100%;border-radius:8px}
+.n{font-variant-numeric:tabular-nums;color:var(--soft);font-size:15px;white-space:nowrap}
+.vuelta{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:6px 20px 16px;margin:18px 0}
+.vuelta .fecha{color:var(--soft);font-size:14px}
+.err{border-inline-start:4px solid #b24d1a;padding:4px 12px;margin:10px 0;background:light-dark(#fff6ef,#241c17)}
+.ok{border-inline-start:4px solid #3f6b2f;padding:4px 12px;margin:10px 0;background:light-dark(#f2f8ee,#18211a)}
+ul{padding-inline-start:20px}li{margin:3px 0}
+@media(max-width:600px){.row{grid-template-columns:minmax(0,1fr) auto}.row .bar{grid-column:1/-1;grid-row:2}}
+</style>
+</head>
+<body>
+<header><div class="in">
+  <h1>English Lab: revisión total</h1>
+  <p>Todo lo publicado, pregunta a pregunta, resuelto por un revisor que no ve la solución. Arriba, cuánto lleva revisado cada parte; debajo, una entrada por vuelta, la última primero.</p>
+  <p style="margin-top:14px"><span class="big" id="total">0</span> <span id="totalTxt">cosas por revisar</span></p>
+</div></header>
+
+<main class="in">
+  <h2>Cómo va</h2>
+  <div class="map" id="mapa"></div>
+  <p class="n" id="previa"></p>
+
+  <h2>Vueltas</h2>
+
+  <section class="vuelta">
+    <h3>Vuelta 0 · Mapa y punto de partida</h3>
+    <div class="fecha">22 de diciembre</div>
+    <p><b>Cómo estaba todo antes de tocar nada:</b> las 809 pruebas automáticas pasan, la app compila sin errores, el repaso automático de los exámenes no da errores (54 avisos menores, casi todos de letras correctas poco repartidas) y el de los juegos tampoco. Ojo: estas comprobaciones miran la forma, no si el inglés está bien; por eso no cuentan como revisión.</p>
+
+    <p><b>El cuaderno.</b> Ya está montado con todo lo publicado: 16.581 cosas que revisar, una por línea. Si algo cambia después de revisarlo, vuelve solo a «sin revisar».</p>
+
+    <p><b>El revisor a ciegas, puesto a prueba.</b> Le di 20 preguntas: 10 con un fallo puesto a propósito y 10 buenas, sin decirle cuáles. Tenía que cazar al menos 9.</p>
+    <div class="ok">Cazó los 10: la clave equivocada («good in maths»), dos opciones que valen («when» y «as soon as»; «although» y «even though»), una respuesta escrita que faltaba («that» además de «who»), una clave que no usa la palabra dada, una definición que dice lo contrario, dos verbos que valen («reduce» y «cut»), un verdadero/falso al revés y una frase con un error de gramática («She don't…»).</div>
+    <p>En las buenas avisó dos veces, y con razón: en una faltaba la forma contraída («’s being built») entre las respuestas que se aceptan. Es justo el tipo de fallo que te salió en los juegos. Lo hace el modelo barato, así que gasta poco.</p>
+
+    <p><b>El aviso que mandaste con la bandera</b> («Getting up early still feels strange to me» → «I’m ___ up early», con USED):</p>
+    <div class="ok">La respuesta de la app es la buena: «not used to getting». Lo que escribiste, «used to getting», dice lo contrario (que ya estás acostumbrado). «still not used to getting» ya se aceptaba. Lo que fallaba era la explicación, que solo decía «be used to + -ing» y no por qué va en negativo. Ahora dice: «It still feels strange, so you are NOT used to it yet».</div>
+
+    <p><b>Lo siguiente:</b> los conectores, en todos los juegos donde salen, y después los juegos que llevan frases.</p>
+  </section>
+</main>
+
+<script>
+{
+  const PARTES = [
+    { k: 'A', nombre: 'Lo nuevo', color: '#b24d1a', total: 638, hecho: 0 },
+    { k: 'B', nombre: 'Los 16 juegos, jugados', color: '#2a6390', total: 97, hecho: 0 },
+    { k: 'C', nombre: 'Las palabras', color: '#3f6b2f', total: 7546, hecho: 0 },
+    { k: 'D', nombre: 'Gramática', color: '#85600c', total: 186, hecho: 0 },
+    { k: 'E', nombre: 'Exámenes (preguntas)', color: '#6b3760', total: 8103, hecho: 0 },
+    { k: 'F', nombre: 'Lo de alrededor', color: '#1d3557', total: 11, hecho: 0 },
+  ];
+  const fmt = (n) => n.toLocaleString('es-ES');
+  const total = PARTES.reduce((s, p) => s + p.total, 0), hecho = PARTES.reduce((s, p) => s + p.hecho, 0);
+  document.getElementById('total').textContent = fmt(hecho) + ' / ' + fmt(total);
+  document.getElementById('totalTxt').textContent = 'revisadas a ciegas';
+  document.getElementById('mapa').innerHTML = PARTES.map((p) => {
+    const pc = p.total ? Math.round((p.hecho / p.total) * 100) : 0;
+    return `<div class="row"><div>${p.nombre}</div><div class="bar"><i style="width:${Math.max(pc, 1)}%;background:${p.color}"></i></div><div class="n">${fmt(p.hecho)} de ${fmt(p.total)} · ${pc} %</div></div>`;
+  }).join('');
+  document.getElementById('previa').textContent = 'De las preguntas de examen, 6.292 ya se resolvieron una a una sin clave en el loop del banco de exámenes; se vuelven a pasar igual, empezando por las que nunca tuvieron revisión.';
+}
+</script>
+</body>
+</html>

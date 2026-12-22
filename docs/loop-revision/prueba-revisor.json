@@ -1,0 +1,22 @@
+[
+ {"id":"p01","huella":"prueba01","tipo":"elegir","fallo":"clave mala","pregunta":{"frase":"My sister is really good ___ maths.","opciones":["at","in","on","for"]},"clave":{"buena":"in"}},
+ {"id":"p02","huella":"prueba02","tipo":"elegir","fallo":"valen dos","pregunta":{"frase":"I'll phone you ___ I arrive at the station.","opciones":["when","as soon as","until","because"]},"clave":{"buena":"when"}},
+ {"id":"p03","huella":"prueba03","tipo":"elegir","fallo":"valen dos (conectores)","pregunta":{"frase":"___ it was raining, we went for a walk.","opciones":["Although","Even though","Despite","Because"]},"clave":{"buena":"Although"}},
+ {"id":"p04","huella":"prueba04","tipo":"escribir","fallo":"falta una respuesta","pregunta":{"frase":"The man ___ lives next door is a doctor.","limite":"one word"},"clave":{"correctas":["who"]}},
+ {"id":"p05","huella":"prueba05","tipo":"escribir","fallo":"clave mala","pregunta":{"frase":"I have lived in this town ___ 2010.","limite":"one word"},"clave":{"correctas":["for"]}},
+ {"id":"p06","huella":"prueba06","tipo":"clave","fallo":"la clave no usa la palabra","pregunta":{"primera":"Although he was very tired, he finished the race.","palabra":"SPITE","segunda":"He finished the race ___ very tired.","limite":"3-6 words"},"clave":{"correctas":["despite being"]}},
+ {"id":"p07","huella":"prueba07","tipo":"palabra","fallo":"definición mala","pregunta":{"definicion":"very happy and eager to do something","frase":"He was ___ to lend me his car, so I had to insist.","tipo":"adjective"},"clave":{"palabra":"reluctant","vale":[]}},
+ {"id":"p08","huella":"prueba08","tipo":"palabra","fallo":"valen dos","pregunta":{"definicion":"to make something smaller in size, amount or number","frase":"The company had to ___ costs after a bad year.","tipo":"verb"},"clave":{"palabra":"reduce","vale":[]}},
+ {"id":"p09","huella":"prueba09","tipo":"vf","fallo":"clave mala","pregunta":{"texto":"The town library first opened its doors in 1990, after ten years of planning. Today it has more than 20,000 books.","afirmacion":"The library opened in the 1980s."},"clave":{"verdad":true}},
+ {"id":"p10","huella":"prueba10","tipo":"elegir","fallo":"frase con error","pregunta":{"frase":"She don't enjoy ___ early on Sundays.","opciones":["getting up","get up","to got up","got up"]},"clave":{"buena":"getting up"}},
+ {"id":"b01","huella":"prueba11","tipo":"elegir","pregunta":{"frase":"We were tired, ___ we went to bed early.","opciones":["so","because","although","unless"]},"clave":{"buena":"so"}},
+ {"id":"b02","huella":"prueba12","tipo":"elegir","pregunta":{"frase":"If I ___ more time, I would learn to play the piano.","opciones":["had","have","will have","would have"]},"clave":{"buena":"had"}},
+ {"id":"b03","huella":"prueba13","tipo":"elegir","pregunta":{"frase":"She finally gave ___ smoking after twenty years.","opciones":["up","in","out","away"]},"clave":{"buena":"up"}},
+ {"id":"b04","huella":"prueba14","tipo":"escribir","pregunta":{"frase":"There is no milk left, so I'll have to go ___ some more.","limite":"one word"},"clave":{"correctas":["for","and get","get"]}},
+ {"id":"b05","huella":"prueba15","tipo":"escribir","pregunta":{"frase":"Her new book is much better ___ her first one.","limite":"one word"},"clave":{"correctas":["than"]}},
+ {"id":"b06","huella":"prueba16","tipo":"clave","pregunta":{"primera":"They are building a new hospital in the town.","palabra":"BEING","segunda":"A new hospital ___ in the town.","limite":"2-5 words"},"clave":{"correctas":["is being built"]}},
+ {"id":"b07","huella":"prueba17","tipo":"palabra","pregunta":{"definicion":"to stop trying to do something","frase":"Don't ___ ; you're nearly there!","tipo":"phrasal verb"},"clave":{"palabra":"give up","vale":["quit"]}},
+ {"id":"b08","huella":"prueba18","tipo":"palabra","pregunta":{"definicion":"a feeling of wanting something that someone else has","frase":"She looked at her friend's new phone with ___.","tipo":"noun"},"clave":{"palabra":"envy","vale":["jealousy"]}},
+ {"id":"b09","huella":"prueba19","tipo":"vf","pregunta":{"texto":"Carla, a retired bus driver, bought an old van and turned it into a library that visits five villages every week.","afirmacion":"Carla used to work as a driver."},"clave":{"verdad":true}},
+ {"id":"b10","huella":"prueba20","tipo":"elegir","pregunta":{"frase":"I'm not used ___ up so early.","opciones":["to getting","to get","getting","get"]},"clave":{"buena":"to getting"}}
+]
