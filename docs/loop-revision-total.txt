@@ -329,6 +329,15 @@ VUELTA 6 HECHA (22/12): LO NUEVO JUGADO EN MÓVIL, día y noche. A 644/644. BLOQ
   que juega los 16 juegos).
 - Arreglos: contraste de noche en vocabulario.css (tarjeta de cartas y tablero). Capturas en docs/loop-revision/capturas.
 
+VUELTA 8 HECHA (22/12): BLOQUE 2 (2 de 2), los 8 juegos especiales con las 6 listas. B 97/97: BLOQUE 2 CERRADO.
+- scripts/flujo-especiales.mjs (nuevo; puertos 4691/5691): node scripts/flujo-especiales.mjs [juegos] [listas]. 90 partidas OK.
+- Arreglo: aciertaEscrita usa mismaRespuesta (ortografía británica o americana, como los exámenes); prueba en
+  revision-frases.test.ts. Beat the clock: «No words left!» si no se aciertan todas.
+- 817 pruebas, tipos sin errores.
+
+SIGUIENTE: BLOQUE 3 a) juegos y fórmulas de otras aplicaciones (ver arriba lo que pide): investigar, comparar con lo que hay
+y dejar de 8 a 12 ideas con boceto en la página de bocetos. Luego b) YouTube, c) speaking, d) writing, y la PARADA 1.
+
 VUELTA 7 HECHA (22/12): BLOQUE 2 (1 de 2), los 8 juegos de preguntas con las 6 listas. B 49/97.
 - flujo-vocabulario.mjs PUESTO AL DÍA: 111/111 (ronda y My words en Games, gramática en New con 8 temas, examen en Exams,
   la frase pide la forma que da formas.respuesta, «Phrasal verbs» en dos filas).
@@ -336,7 +345,7 @@ VUELTA 7 HECHA (22/12): BLOQUE 2 (1 de 2), los 8 juegos de preguntas con las 6 l
 - Arreglo en la app: «Keep going» en la ronda de Games (Pantalla.tsx, rondaEmpezada).
 - PREGUNTA PARA LA PARADA 1: dos listas llamadas «Phrasal verbs» (curso y phrasal-habla): ¿renombrar la de Everyday?
 
-SIGUIENTE: BLOQUE 2, segunda vuelta: los 8 juegos especiales con cada lista (Match up, Memory, Beat the clock, The climb,
+(Antes) SIGUIENTE: BLOQUE 2, segunda vuelta: los 8 juegos especiales con cada lista (Match up, Memory, Beat the clock, The climb,
 True or false?, Guess the word, Four groups, Word rain), acertando y fallando, ampliando flujo-juegos.mjs con lo que ya
 sabe hacer flujo-vocabulario (líneas ~270-450). Y en los de escribir (Listen and write, Word rain, Guess the word, Three
 forms): mayúsculas, espacios, guiones, apóstrofos y colour/color. Al acabar, «buen momento para /compact» y pasar al

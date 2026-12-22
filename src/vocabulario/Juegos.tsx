@@ -382,7 +382,7 @@ export function Contrarreloj({ palabras, perfilId, onPalabra, onFin }: Avisos & 
   if (acabado) {
     return (
       <div className="voc-juego">
-        <p className="voc-respuesta ok" role="status"><b>{palabras[i] ? 'Time is up!' : 'You did them all!'}</b><span>{aciertos} right {aciertos === 1 ? 'answer' : 'answers'} in one minute{aciertos > record && record > 0 ? '. New best!' : record > 0 ? `. Your best: ${record}` : ''}</span></p>
+        <p className="voc-respuesta ok" role="status"><b>{palabras[i] ? 'Time is up!' : aciertos === palabras.length ? 'You did them all!' : 'No words left!'}</b><span>{aciertos} right {aciertos === 1 ? 'answer' : 'answers'} in one minute{aciertos > record && record > 0 ? '. New best!' : record > 0 ? `. Your best: ${record}` : ''}</span></p>
         <Pista aciertos={aciertos} record={record} />
         <button type="button" className="btn" autoFocus onClick={onFin}>See how you did</button>
       </div>
