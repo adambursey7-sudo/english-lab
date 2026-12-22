@@ -12,6 +12,8 @@ export interface Perfil {
   foto?: string;
   /** Adam: ve la parte de profesor y no compite en la clasificación. */
   profe?: true;
+  /** Otros nombres con los que también se le encuentra al buscar (el que tenía antes de cambiárselo). */
+  otrosNombres?: string[];
 }
 
 /**
@@ -22,7 +24,7 @@ export interface Perfil {
 // En la versión de producto no hay alumnos: la lista queda vacía y el minificador quita los datos del paquete.
 export const PERFILES: Perfil[] = import.meta.env.MODE === 'producto' ? [] : [
   { id: 'eduardo', nombre: 'Eduardo', examen: 'c1' },
-  { id: 'gabriela', nombre: 'Gabriela', examen: 'c1' },
+  { id: 'gabriela', nombre: 'Gabi', examen: 'c1', otrosNombres: ['Gabriela'] },
   { id: 'adam', nombre: 'Adam', examen: 'c1', profe: true },
   { id: 'josito', nombre: 'Josito', examen: 'pau', foto: 'perfil-josito.jpg' },
   { id: 'laurita', nombre: 'Laurita', examen: 'pau', foto: 'perfil-laurita.jpg' },
@@ -45,6 +47,18 @@ const VIEJAS = ['english-lab.perfil'];
 
 export function perfilDe(id: string | null | undefined): Perfil | undefined {
   return PERFILES.find((p) => p.id === id);
+}
+
+/** Sin mayúsculas, tildes ni espacios de más: «maria l» vale para «María L». */
+function limpia(t: string): string {
+  return t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/\s+/g, ' ').trim();
+}
+
+/** El alumno que se llama así (o se llamaba: `otrosNombres`), tal como lo escribe en «Buscar usuario». */
+export function buscarPerfil(texto: string): Perfil | undefined {
+  const buscado = limpia(texto);
+  if (!buscado) return undefined;
+  return PERFILES.find((p) => [p.nombre, ...(p.otrosNombres ?? [])].some((n) => limpia(n) === buscado));
 }
 
 /** El alumno que entró con su PIN en este móvil, o undefined si no hay sesión válida. */

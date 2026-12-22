@@ -1,7 +1,7 @@
 import { readFileSync } from 'node:fs';
 import { describe, expect, it, vi } from 'vitest';
 import { EXAMENES } from '../banco/tipos';
-import { PERFILES, comprobarPin, credencialesActivas, elegirPerfil, etiquetaExamenes, examenesDe, perfilActivo, perfilesDe } from './perfiles';
+import { PERFILES, buscarPerfil, comprobarPin, credencialesActivas, elegirPerfil, etiquetaExamenes, examenesDe, perfilActivo, perfilesDe } from './perfiles';
 
 describe('perfiles con PIN', () => {
   it('la app no lleva nada del PIN: ni el número ni su huella', () => {
@@ -73,5 +73,21 @@ describe('sesión', () => {
     } finally {
       vi.unstubAllGlobals();
     }
+  });
+});
+
+describe('buscar usuario', () => {
+  it('sin mayúsculas ni tildes, y también por el nombre que tenía antes', () => {
+    expect(buscarPerfil('  maria  l ')?.id).toBe('maria-l');
+    expect(buscarPerfil('gabi')?.id).toBe('gabriela');
+    expect(buscarPerfil('Gabriela')?.id).toBe('gabriela');
+    expect(buscarPerfil('')).toBeUndefined();
+    expect(buscarPerfil('nadie')).toBeUndefined();
+  });
+
+  it('ningún nombre ni nombre de antes vale para dos alumnos', () => {
+    const todos = PERFILES.flatMap((p) => [p.nombre, ...(p.otrosNombres ?? [])]);
+    for (const n of todos) expect(PERFILES.filter((p) => buscarPerfil(n) === p), n).toHaveLength(1);
+    expect(new Set(todos.map((n) => n.toLowerCase())).size).toBe(todos.length);
   });
 });

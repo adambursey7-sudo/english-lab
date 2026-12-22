@@ -1,7 +1,7 @@
 import { leerMarca, urlLogo } from '../marca';
 import { useEffect, useRef, useState } from 'react';
 import { Cara } from '../componentes/Cara';
-import { apuntarFallo, comprobarPin, esperaPin, etiquetaExamenes, PERFILES, type Perfil, type ResultadoPin } from '../motor/perfiles';
+import { apuntarFallo, buscarPerfil, comprobarPin, esperaPin, etiquetaExamenes, type Perfil, type ResultadoPin } from '../motor/perfiles';
 
 interface Props {
   onEntrar: (perfil: Perfil, pin: string) => void;
@@ -18,7 +18,7 @@ export function Perfiles({ onEntrar, onInvitado, pinCambiado = false }: Props) {
   const [noHay, setNoHay] = useState(false);
   const buscar = (e: React.FormEvent) => {
     e.preventDefault();
-    const hallado = PERFILES.find((p) => limpia(p.nombre) === limpia(texto));
+    const hallado = buscarPerfil(texto);
     if (hallado) setElegido(hallado);
     else setNoHay(true);
   };
@@ -56,11 +56,6 @@ export function Perfiles({ onEntrar, onInvitado, pinCambiado = false }: Props) {
       </main>
     </div>
   );
-}
-
-/** Sin mayúsculas, tildes ni espacios de más: «maria l» vale para «María L». */
-function limpia(t: string): string {
-  return t.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/\s+/g, ' ').trim();
 }
 
 const AVISO_PIN: Record<Exclude<ResultadoPin, 'bien'>, string> = {
