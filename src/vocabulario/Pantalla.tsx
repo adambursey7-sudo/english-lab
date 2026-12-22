@@ -261,7 +261,8 @@ export function Vocabulario({ perfil, abrir = 'juegos', onSalir }: { perfil: Per
           <h2>Daily round</h2>
           <p>10 words with mixed games. The ones you miss come back.</p>
           <Hoy perfilId={perfil.id} />
-          <button type="button" className="btn" onClick={() => jugar('ronda')}>Start</button>
+          {/* «Keep going» solo con la barra de hoy a medias; llena (10 de 10) o vacía, «Start». */}
+          <button type="button" className="btn" onClick={() => jugar('ronda')}>{rondaEmpezada(perfil.id) ? 'Keep going' : 'Start'}</button>
           <button type="button" className="btn sec" onClick={abrirRegistro}>My words</button>
         </section>
         <section className="bloque voc-juegos">
@@ -429,6 +430,8 @@ function MisPalabras({ perfil, onRepasar }: { perfil: Perfil; onRepasar: () => v
     </main>
   );
 }
+
+const rondaEmpezada = (perfilId: string) => { const hoy = deHoy(leerDias(perfilId)); return hoy > 0 && hoy < POR_RONDA_DIA; };
 
 /** La tarjeta del inicio: la ronda en un toque, la entrada a los juegos y el registro. */
 export function TarjetaVocabulario({ perfil, onAbrir }: { perfil: Perfil; onAbrir: (que: QueAbrir) => void }) {

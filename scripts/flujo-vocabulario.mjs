@@ -86,7 +86,9 @@ async function contestar(p, bien) {
     const frase = txt('.voc-frase');
     const prep = /preposition/.test(enunciado);
     const q = todas.find((x) => (prep ? x.tipo === 'prep' && m.fraseSinPreposicion(x) === frase : m.fraseConHueco(x) === frase));
-    const buenas = prep ? m.preposicionesDe(q) : q.formas ? [m.tapada(q)] : [q.dice];
+    // La frase pide la forma que encaja (announce → announced): la da la propia app.
+    const F = await import('/src/vocabulario/formas.ts');
+    const buenas = prep ? m.preposicionesDe(q) : q.formas ? [m.tapada(q)] : [q.dice, F.respuesta(q)];
     const elegida = [...document.querySelectorAll('.voc-opcion')].find((b) => buenas.includes(b.textContent) === bien);
     if (!elegida) throw new Error(`No encuentro la ${bien ? 'buena' : 'mala'}: «${frase}» · ${enunciado} · opciones ${[...document.querySelectorAll('.voc-opcion')].map((b) => b.textContent).join(', ')} · buenas ${buenas.join(', ')} · palabra ${q?.id}`);
     elegida.click();
@@ -192,9 +194,11 @@ f = await filas();
 prueba('Sus puntos suben a la clasificación, con los 10 del día', f.some((x) => x.includes('Aroa') && x.endsWith(`${buenas + BONO} yo`)), f.join(' | '));
 prueba('Y le dice cuánto le falta o cuánto saca', /to pass|ahead of|first/.test(await p.locator('.clas-aviso').innerText()), await p.locator('.clas-aviso').innerText());
 // Sin el total de palabras: lo de hoy (hasta 10) y los metros del Teide de la semana (25 por acierto, de cualquier lista).
+const aGames = async () => { if ((await p.locator('.voc-ronda').count()) === 0) { await p.locator('nav button', { hasText: 'Games' }).click(); await p.waitForSelector('.voc-ronda'); } };
+await aGames();
 const tarjeta = await p.locator('.voc-ronda').innerText();
 const bienHoy = await p.evaluate(() => Object.values(JSON.parse(localStorage.getItem('english-lab.vocabulario-dias:aroa') ?? '{}')).reduce((s, d) => s + d.bien, 0));
-prueba('El inicio enseña lo de hoy y el Teide, sin el total de palabras',
+prueba('La ronda (en Games) enseña lo de hoy y el Teide, sin el total de palabras',
   bienHoy >= buenas && new RegExp(`Today: ${Math.min(10, bienHoy)} of 10`).test(tarjeta) && tarjeta.includes(`${(bienHoy * 25).toLocaleString('en-GB')} m this week`) && !/seen|of \d{3,}/.test(tarjeta) && (await p.locator('.voc-ronda .escalador').count()) === 1,
   tarjeta.replace(/\n/g, ' · '));
 prueba('Con la barra de hoy a medias dice «Keep going»; llena, «Start»', (await p.locator('.voc-ronda .btn').first().innerText()) === (bienHoy < 10 ? 'Keep going' : 'Start'));
@@ -209,10 +213,11 @@ prueba('«My words» enseña las que tocan, las difíciles y por tipo', /Due tod
 await foto(p, '4b-my-words', true);
 await cabe(p, 'My words');
 await p.getByRole('button', { name: 'Back' }).click();
-await p.waitForSelector('.contenido.inicio .voc-ronda');
-prueba('Desde «My words», «Back» vuelve al inicio', (await p.locator('.clas-escalon, .clas-montana').count()) > 0);
+await p.waitForSelector('.voc-ronda, .contenido.inicio');
+prueba('Desde «My words», «Back» vuelve a donde estaba', (await p.locator('.voc-ronda').count()) > 0);
 
 // ---- 2b. Cierra la app a media ronda ----
+await aGames();
 await p.locator('.voc-ronda .btn').first().click();
 await contestar(p, false); await seguir(p);
 let media = 0;
@@ -223,14 +228,18 @@ for (let i = 0; i < 40 && (await misPuntos()) !== String(buenas + media + BONO);
 prueba('Cerrar la app a media ronda no pierde los puntos', (await misPuntos()) === String(buenas + media + BONO), `${buenas} + ${media} + ${BONO}: ${await misPuntos()}`);
 
 // ---- 3. La sala: los dieciséis juegos ----
-await p.getByRole('button', { name: 'See the games' }).click();
+await p.locator('nav button', { hasText: 'Games' }).click();
+await p.waitForSelector('.voc-tipos');
 await foto(p, '5-sala', true);
 // La sala abre recogida: el botón del examen, la lista elegida en una línea, la ronda y los cinco tipos de juego en grande.
 const aLaSala = async () => { if ((await p.locator('.voc-tipos').count()) === 0) await p.getByRole('button', { name: 'Back', exact: true }).click(); };
 const elegirLista = async (nombre) => {
   await aLaSala();
   if ((await p.locator('.voc-listas').count()) === 0) await p.locator('.voc-lista-actual').click();
-  await p.locator('.voc-listas').getByRole('button', { name: nombre, exact: true }).click();
+  // «Phrasal verbs» está en las dos filas (curso y Everyday words): «Everyday:Phrasal verbs» elige la de abajo.
+  const [fila, solo] = nombre.includes(':') ? nombre.split(':') : ['', nombre];
+  const donde = fila ? p.getByRole('group', { name: `${fila} words` }) : p.locator('.voc-listas');
+  await donde.getByRole('button', { name: solo, exact: true }).first().click();
 };
 const tarjetaDe = (titulo) => p.locator('.lista .tarjeta', { has: p.getByText(titulo, { exact: true }) });
 const alTipoDe = async (titulo) => { if ((await tarjetaDe(titulo).count()) === 0) { await aLaSala(); await p.locator('.voc-tipos button', { hasText: titulo }).click(); } };
@@ -249,12 +258,12 @@ prueba('La sala abre recogida: sin juegos a la vista, con los cinco tipos en bot
 prueba('La sala tiene los dieciséis juegos, repartidos en sus tipos', Object.keys(await juegosDeLaSala()).length === 16);
 await p.locator('.voc-lista-actual').click();
 await foto(p, '5-sala-listas', true);
-prueba('Al tocar la lista elegida salen todas, en dos filas: tu curso y Everyday words', JSON.stringify(await p.locator('.voc-fila').allInnerTexts()) === JSON.stringify(['YOUR COURSE', 'EVERYDAY WORDS']) && (await p.getByRole('group', { name: 'Everyday words' }).locator('button').allInnerTexts()).join(' ') === 'A1 A2 B1 B2 Academic');
+prueba('Al tocar la lista elegida salen todas, en dos filas: tu curso y Everyday words', JSON.stringify(await p.locator('.voc-fila').allInnerTexts()) === JSON.stringify(['YOUR COURSE', 'EVERYDAY WORDS']) && (await p.getByRole('group', { name: 'Everyday words' }).locator('button').allInnerTexts()).join(' ') === (await p.evaluate(async () => { const { VOCABULARIO } = await import('/src/vocabulario/datos.ts'); return VOCABULARIO.listas.filter((l) => l.fila === 'everyday').map((l) => l.corto.replace(/^Everyday /, '')).join(' '); })));
 // En la fila «Everyday words» el botón va sin «Everyday» (A1, B2…).
-const esperado = await p.evaluate(async () => { const { VOCABULARIO } = await import('/src/vocabulario/datos.ts'); const m = await import('/src/vocabulario/motor.ts'); return VOCABULARIO.listas.map((l) => [l.fila === 'everyday' ? l.corto.replace(/^Everyday /, '') : l.corto, Object.fromEntries(m.JUEGOS.map((g) => [g.titulo, g.id === 'grupos' ? m.montarGrupos(l.palabras) === null : l.palabras.filter((x) => m.sirve(g.id, x)).length < 4]))]); });
+const esperado = await p.evaluate(async () => { const { VOCABULARIO } = await import('/src/vocabulario/datos.ts'); const m = await import('/src/vocabulario/motor.ts'); return VOCABULARIO.listas.map((l) => [l.fila === 'everyday' ? `Everyday:${l.corto.replace(/^Everyday /, '')}` : l.corto, Object.fromEntries(m.JUEGOS.map((g) => [g.titulo, g.id === 'grupos' ? m.montarGrupos(l.palabras) === null : l.palabras.filter((x) => m.sirve(g.id, x)).length < 4]))]); });
 for (const [corto, apagados] of esperado) {
   await elegirLista(corto);
-  prueba(`Al elegir «${corto}» la lista se recoge y queda escrita`, (await p.locator('.voc-listas').count()) === 0 && (await p.locator('.voc-lista-actual b').innerText()).replace(/^Everyday /, '') === corto);
+  prueba(`Al elegir «${corto}» la lista se recoge y queda escrita`, (await p.locator('.voc-listas').count()) === 0 && (await p.locator('.voc-lista-actual b').innerText()).replace(/^Everyday /, '') === corto.replace(/^Everyday:/, ''));
   const hay = await juegosDeLaSala();
   prueba(`Juegos apagados en «${corto}» solo si no hay palabras`, Object.keys(apagados).every((t) => hay[t] === apagados[t]), `${Object.values(hay).filter(Boolean).length} apagados`);
 }
@@ -428,7 +437,7 @@ for (const titulo of Object.keys(esperado[0][1])) {
       const o = await objetivo();
       // Un intento corto (avisa), uno malo, y luego la buena; la última palabra, seis malos.
       await p.keyboard.type(o.slice(0, 2)); await p.keyboard.press('Enter');
-      if (w === 0) prueba('Guess the word avisa si faltan letras', /has \d+ letters/.test(await p.locator('.voc-juego > .silencio').innerText()));
+      if (w === 0) prueba('Guess the word avisa si faltan letras', /has \d+ letters/.test(await p.locator('.voc-juego > .silencio[aria-live]').innerText()));
       for (let k = 0; k < 2; k++) await p.keyboard.press('Backspace');
       const mala = [...o].reverse().join('') === o ? 'z'.repeat(o.length) : [...o].reverse().join('');
       for (let k = 0; k < (w === 2 ? 6 : 1); k++) { await p.keyboard.type(mala); await p.keyboard.press('Enter'); }
@@ -478,8 +487,10 @@ prueba('Todas las palabras tienen su audio', faltan.length === 0, faltan.join(',
 
 // ---- 4b. Gramática: la sala, la regla y una partida de Practice entera ----
 await p.getByRole('button', { name: 'Back', exact: true }).click();
-await p.locator('.gra-tarjeta .btn').click();
-prueba('La sala de gramática tiene los siete temas', (await p.locator('.lista .tarjeta').count()) === 7);
+// Desde el 19/12 la gramática se abre desde «New».
+await p.locator('nav button', { hasText: 'New' }).click();
+await p.locator('.nue-tema.t-gramatica').click();
+prueba('La sala de gramática tiene los ocho temas', (await p.locator('.lista .tarjeta').count()) === 8);
 await foto(p, '9-gramatica');
 await cabe(p, 'gramática');
 await p.locator('.lista .tarjeta', { hasText: 'Conditionals' }).click();
@@ -509,21 +520,27 @@ await foto(p, '9-gramatica-fin');
 // ---- 5. Quién ve qué ----
 const c1 = await movil('eduardo');
 await c1.waitForTimeout(800);
-prueba('Un alumno de C1 entra en C1, con el vocabulario y su clasificación', (await c1.locator('.voc-ronda').count()) === 1 && /C1/.test(await c1.locator('.clas-fichas').innerText()));
+prueba('Un alumno de C1 entra en C1, con su clasificación', /C1/.test(await c1.locator('.clas-fichas').innerText()));
+// Desde el 19/12 el examen se elige en la pestaña «Exams».
+const pestana = async (pg, nombre) => { await pg.locator('nav button', { hasText: nombre }).click(); await pg.waitForTimeout(300); };
+await pestana(c1, 'Exams');
 const examenes = await c1.locator('.fichas[aria-label="Examen"] .ficha').allInnerTexts();
 prueba('Puede entrar en todos los exámenes, el suyo primero', examenes.length === 6 && /C1/.test(examenes[0]), examenes.join(' | '));
 await cabe(c1, 'inicio con todos los exámenes');
 await foto(c1, '7-inicio-c1');
 await c1.locator('.fichas .ficha', { hasText: 'PAU' }).first().click();
+await pestana(c1, 'Home');
 await c1.waitForSelector('.clas-escalon');
-prueba('Y en la PAU ve el vocabulario y su clasificación', (await c1.locator('.voc-ronda').count()) === 1 && /Josito/.test(await c1.locator('.voc-tabla').innerText()));
+prueba('Y en la PAU ve su clasificación', /Josito/.test(await c1.locator('.voc-tabla').innerText()));
 await foto(c1, '7-c1-en-pau');
 const invitado = await movil(null);
 prueba('El invitado no ve ni vocabulario, ni gramática, ni clasificación', (await invitado.locator('.voc-ronda, .gra-tarjeta, .voc-tabla').count()) === 0);
 const profe = await movil('adam');
+await pestana(profe, 'Exams');
 await profe.locator('.fichas .ficha', { hasText: 'PAU' }).first().click();
+await pestana(profe, 'Home');
 await profe.waitForSelector('.clas-escalon');
-prueba('Adam, en PAU, ve la clasificación y el vocabulario', (await tablaDe(profe)).length === 4 && (await profe.locator('.voc-ronda').count()) === 1 && (await profe.locator('.clas-aviso').count()) === 0, (await tablaDe(profe)).join(' | '));
+prueba('Adam, en PAU, ve la clasificación', (await tablaDe(profe)).length === 4 && (await profe.locator('.clas-aviso').count()) === 0, (await tablaDe(profe)).join(' | '));
 const oscuro = await movil('aroa', { colorScheme: 'dark' });
 await oscuro.waitForSelector('.clas-escalon');
 await foto(oscuro, '8-inicio-oscuro');
@@ -534,7 +551,10 @@ const sinPc = await movil('maria');
 await sinPc.waitForFunction(() => /couldn’t load/.test(document.querySelector('.voc-tabla')?.textContent ?? ''), null, { timeout: 15000 }).catch(() => {});
 // Para entonces la app ya ha preguntado por el PIN y no le han contestado: no por eso se echa a nadie.
 prueba('Con el PC apagado, quien ya había entrado sigue dentro', (await sinPc.evaluate(() => localStorage.getItem('english-lab.sesion'))) === 'maria:1234' && (await sinPc.locator('#buscar-usuario').count()) === 0);
-prueba('Con el PC apagado lo dice y se puede jugar', /upload on their own/.test(await sinPc.locator('.voc-tabla').innerText()) && (await sinPc.locator('.voc-ronda .btn').first().isEnabled()));
+const avisoSinPc = await sinPc.locator('.voc-tabla').innerText();
+await sinPc.locator('nav button', { hasText: 'Games' }).click();
+await sinPc.waitForSelector('.voc-ronda').catch(() => {});
+prueba('Con el PC apagado lo dice y se puede jugar', /upload on their own/.test(avisoSinPc) && (await sinPc.locator('.voc-ronda .btn').first().isEnabled()));
 
 const raros = errores.filter((e) => !/Failed to load resource|ERR_CONNECTION/.test(e));
 prueba('Sin errores en la página', raros.length === 0, [...new Set(raros)].join(' | ').slice(0, 600));

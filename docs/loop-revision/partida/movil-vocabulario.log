@@ -9,21 +9,106 @@
 ✔ Por destreza: el vocabulario sin el bono — 1 Josito 17 | 2 Laurita 7 | 2 María 7
 ✔ Una destreza sin puntos lo dice
 ✔ La montaña pone a todos
-✔ La ronda es de 10 y las falladas vuelven a salir — 8 of 10, 12 preguntas, juegos: phrasal, escuchar, completar, preposicion, dictado
+✔ La ronda es de 10 y las falladas vuelven a salir — 7 of 10, 13 preguntas, juegos: completar, escuchar, phrasal, dictado
 ✔ Al acabar la ronda dice cuánto ha subido el Teide
-✔ Sus puntos suben a la clasificación, con los 10 del día — 1 Josito 27 | 2 Aroa 18 yo | 3 Laurita 17 | 3 María 17
-✔ Y le dice cuánto le falta o cuánto saca — 10 points to pass Josito. One round of the day gives you up to 10.
-node:internal/modules/run_main:107
-    triggerUncaughtException(
-    ^
+✔ Sus puntos suben a la clasificación, con los 10 del día — 1 Josito 27 | 2 Aroa 17 yo | 2 Laurita 17 | 2 María 17
+✔ Y le dice cuánto le falta o cuánto saca — 11 points to pass Josito.
+✔ La ronda (en Games) enseña lo de hoy y el Teide, sin el total de palabras — Daily round ·  · 10 words with mixed games. The ones you miss come back. ·  · Today: 7 of 10 · 3,715 m · La Orotava · 175 m this week · Puerto de la Cruz. Next: La Orotava, 390 m · Every right answer: +25 m. Back to the coast on Monday. · Keep going · My words
+✔ Con la barra de hoy a medias dice «Keep going»; llena, «Start»
+✔ «My words» enseña las que tocan, las difíciles y por tipo — 10 words seen · 0 learnt ·  · Due today: 0 ·  · Nothing to review today. ·  · Hardest for you · that is to say · es decir · missed 1 time · twist · torcer(se) · missed 1 time · invent · inventar · missed 1 time · By type · Phrasal ver
+✔ Desde «My words», «Back» vuelve a donde estaba
+✔ Cerrar la app a media ronda no pierde los puntos — 7 + 2 + 10: 19
+✔ La sala abre recogida: sin juegos a la vista, con los cinco tipos en botones grandes
+✔ La sala tiene los dieciséis juegos, repartidos en sus tipos
+✔ Al tocar la lista elegida salen todas, en dos filas: tu curso y Everyday words
+✔ Al elegir «Unit 4» la lista se recoge y queda escrita
+✔ Juegos apagados en «Unit 4» solo si no hay palabras — 2 apagados
+✔ Al elegir «Unit 5» la lista se recoge y queda escrita
+✔ Juegos apagados en «Unit 5» solo si no hay palabras — 2 apagados
+✔ Al elegir «Unit 6» la lista se recoge y queda escrita
+✔ Juegos apagados en «Unit 6» solo si no hay palabras — 2 apagados
+✔ Al elegir «Everyday:Linking words» la lista se recoge y queda escrita
+✔ Juegos apagados en «Everyday:Linking words» solo si no hay palabras — 3 apagados
+✔ Al elegir «Everyday:A1» la lista se recoge y queda escrita
+✔ Juegos apagados en «Everyday:A1» solo si no hay palabras — 2 apagados
+✔ Al elegir «Phrasal verbs» la lista se recoge y queda escrita
+✔ Juegos apagados en «Phrasal verbs» solo si no hay palabras — 4 apagados
+✔ Al elegir «Everyday:A2» la lista se recoge y queda escrita
+✔ Juegos apagados en «Everyday:A2» solo si no hay palabras — 2 apagados
+✔ Al elegir «Prepositions» la lista se recoge y queda escrita
+✔ Juegos apagados en «Prepositions» solo si no hay palabras — 3 apagados
+✔ Al elegir «Everyday:B1» la lista se recoge y queda escrita
+✔ Juegos apagados en «Everyday:B1» solo si no hay palabras — 2 apagados
+✔ Al elegir «Everyday:B2» la lista se recoge y queda escrita
+✔ Juegos apagados en «Everyday:B2» solo si no hay palabras — 2 apagados
+✔ Al elegir «Everyday:Academic» la lista se recoge y queda escrita
+✔ Juegos apagados en «Everyday:Academic» solo si no hay palabras — 3 apagados
+✔ Al elegir «Everyday:Spoken» la lista se recoge y queda escrita
+✔ Juegos apagados en «Everyday:Spoken» solo si no hay palabras — 3 apagados
+✔ Al elegir «Everyday:Phrasal verbs» la lista se recoge y queda escrita
+✔ Juegos apagados en «Everyday:Phrasal verbs» solo si no hay palabras — 3 apagados
+✔ Al elegir «Everyday:Expressions» la lista se recoge y queda escrita
+✔ Juegos apagados en «Everyday:Expressions» solo si no hay palabras — 4 apagados
+✔ Al elegir «Everyday:3,001-3,500» la lista se recoge y queda escrita
+✔ Juegos apagados en «Everyday:3,001-3,500» solo si no hay palabras — 3 apagados
+✔ Al elegir «Everyday:3,501-4,000» la lista se recoge y queda escrita
+✔ Juegos apagados en «Everyday:3,501-4,000» solo si no hay palabras — 3 apagados
+✔ Al elegir «Irregular verbs» la lista se recoge y queda escrita
+✔ Juegos apagados en «Irregular verbs» solo si no hay palabras — 4 apagados
+✔ Al elegir «Everyday:4,001-4,500» la lista se recoge y queda escrita
+✔ Juegos apagados en «Everyday:4,001-4,500» solo si no hay palabras — 3 apagados
+✔ Al elegir «Everyday:4,501-5,000» la lista se recoge y queda escrita
+✔ Juegos apagados en «Everyday:4,501-5,000» solo si no hay palabras — 3 apagados
+✔ Al elegir «Everyday:5,001-5,500» la lista se recoge y queda escrita
+✔ Juegos apagados en «Everyday:5,001-5,500» solo si no hay palabras — 3 apagados
+✔ Al elegir «Everyday:5,501-6,000» la lista se recoge y queda escrita
+✔ Juegos apagados en «Everyday:5,501-6,000» solo si no hay palabras — 3 apagados
+✔ En «All» entran los verbos irregulares de la NGSL: Three forms se puede jugar
+✔ Juego terminado: Flashcards — 10 of 10
+✔ Juego terminado: Match up — 6 of 6
+✔ Juego terminado: Listen and write — 8 of 8
+✔ Juego terminado: Listen and choose — 4 of 10
+✔ Juego terminado: Complete the sentence — 8 of 8
+✔ Juego terminado: Memory — 4 of 6
+✔ El contrarreloj baja
+✔ La escalada sube con los aciertos y baja con los fallos, sin pasar del campamento — 100 200 300 400 400 500 400 400
+✔ La escalada avisa de cuál era la buena — It was “fit in”: encajar. Your camp holds you: you don’t slip.
+✔ La escalada llega a la cima
+✔ Juego terminado: The climb — 8 of 11
+✔ True or false corrige el fallo
+✔ True or false cuenta aciertos y racha — 19 of 20 right
+Best streak: 17
+✔ Juego terminado: True or false? — 19 of 20
+✔ Guess the word avisa si faltan letras
+✔ Guess the word colorea las letras y el teclado
+✔ Guess the word, palabra 1 — Got it in 2 tries!
+✔ Guess the word, palabra 2 — Got it in 2 tries!
+✔ Guess the word, palabra 3 — It was “breath”
+✔ Juego terminado: Guess the word — 2 of 3
+✔ Four groups avisa de «One away…»
+✔ Four groups se resuelve y cuenta el fallo
+✔ Las cuatro del fallo no cuentan como sabidas
+✔ Four groups: con cuatro fallos se acaba y enseña los grupos
+✔ Juego terminado: Four groups — 0 of 16
+✔ Word rain: al empezar, el cuadro de escribir ya tiene el foco
+✔ Word rain: la que llega al suelo quita una vida y dice cuál era
+✔ Word rain: se salvan todas las demás — The rain has stopped! You saved 15 of 16 words.
+✔ Juego terminado: Word rain — 15 of 16
+✔ Juego terminado: Which preposition? — 10 of 10
+✔ Juego terminado: Build the phrasal verb — 8 of 8
+✔ Juego terminado: Word families — 8 of 8
+✔ Juego terminado: Three forms — 10 of 10
+✔ Todas las palabras tienen su audio
+✔ La sala de gramática tiene los ocho temas
+✔ Cada tema empieza con la regla y sus dos juegos
+✔ Practice termina: 10 preguntas, con alguna de escribir — 0 of 10, 4 escritas
+✔ Un alumno de C1 entra en C1, con su clasificación
+✔ Puede entrar en todos los exámenes, el suyo primero — Cambridge C1 Advanced | Cambridge B1 Preliminary | Cambridge B2 First | Inglés B1 · Canarias | Inglés B2 · Canarias | PAU · Inglés
+✔ Y en la PAU ve su clasificación
+✔ El invitado no ve ni vocabulario, ni gramática, ni clasificación
+✔ Adam, en PAU, ve la clasificación — 1 Aroa 70 | 2 Josito 27 | 3 Laurita 17 | 3 María 17
+✔ Con el PC apagado, quien ya había entrado sigue dentro
+✔ Con el PC apagado lo dice y se puede jugar
+✔ Sin errores en la página
 
-locator.innerText: Timeout 30000ms exceeded.
-Call log:
-[2m  - waiting for locator('.voc-ronda')[22m
-
-    at C:\dev\english-lab-t-mejoras\scripts\flujo-vocabulario.mjs:195:47 {
-  log: [ "  - waiting for locator('.voc-ronda')" ],
-  name: 'TimeoutError'
-}
-
-Node.js v24.19.0
+Todo bien.
