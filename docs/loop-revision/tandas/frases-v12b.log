@@ -1,0 +1,977 @@
+2256 preguntas, 1882 ya en caché, 374 por resolver con haiku.
+(node:24232) [DEP0190] DeprecationWarning: Passing args to a child process with shell option true can lead to security vulnerabilities, as the arguments are not escaped, only concatenated.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+palabra 15/224
+palabra 30/224
+palabra 45/224
+palabra 60/224
+palabra 75/224
+palabra 90/224
+palabra 105/224
+palabra 120/224
+palabra 135/224
+palabra 150/224
+palabra 165/224
+palabra 180/224
+palabra 195/224
+palabra 210/224
+palabra 224/224
+elegir 15/150
+elegir 30/150
+elegir 45/150
+elegir 60/150
+elegir 75/150
+elegir 90/150
+elegir 105/150
+elegir 120/150
+elegir 135/150
+elegir 150/150
+✘ C.palabra.arrive#def: Dice que también valdría: «get in».
+✘ C.palabra.degree#frase: El revisor avisa: Distractors are unrelated nouns (e.g. 'glacier', 'axe'), so the answer is obvious without reading the sentence.
+✘ C.palabra.degree#def: El revisor avisa: 'a/an' allows any degree name, so the definition could also match a specific degree such as 'a master's'.
+✘ C.palabra.quit#def: El revisor avisa: "Left" fits the first part of the definition and the gap, so the item has two valid answers. Dice que también valdría: «left».
+✘ C.palabra.range#def: Dice que también valdría: «variety».
+✘ C.palabra.screen#frase: El revisor avisa: 'by checking their CVs before the interview' describes the meaning of 'screen' almost exactly, so the answer is very easy to guess. The other 18 verbs are unrelated.
+✘ C.palabra.staff#def: El revisor avisa: 'Workforce' is near-synonymous but usually means all workers in a country or industry; 'staff' is the natural term for a hotel's employees. Also, 'a staff of fifty' is fine; 'a/an' in the frame is a grammar cue, and 'a staff' is acceptable in British English as a collective noun.
+✘ C.palabra.also#def: El revisor avisa: Awkward: without a repeated verb, 'French and also some Italian' is marginal. Natural form: 'She speaks French and also speaks some Italian.'
+✘ C.palabra.as well#def: Dice que también valdría: «too».
+✘ C.palabra.besides#def: El revisor avisa: Moreover and furthermore fit the gap but are much more formal than 'besides' in this spoken context.
+✘ C.palabra.in addition#def: El revisor avisa: Several connectors fit the gap and the 'formal' definition; the key is one of them.
+✘ C.palabra.on top of that#def: El revisor avisa: 'What's more' or 'moreover' also fit the gap. Only the 'informal, usually bad' nuance separates 'on top of that'.
+✘ C.palabra.apart from#def: El revisor avisa: Ambiguous: 'apart from' can also mean 'in addition to', which contradicts 'everyone came' if Tom did not come. 'Except for' is clearer here.
+✘ C.palabra.in addition to#def: El revisor avisa: The definition 'as well as another thing' overlaps with 'as well as', so the two entries may be confused.
+✘ C.palabra.as well as#def: El revisor avisa: Plain 'and' does not carry the 'in addition' meaning, so it is not a valid alternative.
+✘ C.palabra.likewise#def: El revisor avisa: 'Do likewise' is formal and less common than 'do the same', which would fit the meaning but not the single-word gap.
+✘ C.palabra.but#def: El revisor avisa: Tagged as adverb, but "but" is a conjunction. "Although" and "though" fit the gap with the same contrast.
+✘ C.palabra.however#def: El revisor avisa: Sentence-initial 'But' also fits the gap and definition. Tipo is correct: 'however' is an adverb here.
+✘ C.palabra.although#def: El revisor avisa: Tipo says 'adverb', but 'although' is a conjunction. 'Though' and 'even though' fit the same sentence.
+✘ C.palabra.though#def: El revisor avisa: Sentence-final 'though' is informal, and 'however' fits the gap too. Definition 'but; in spite of that' fits both.
+✘ C.palabra.despite#def: El revisor avisa: La definición dice «without being stopped by something (+ noun)», pero 'despite' significa «a pesar de» (in spite of), no «sin ser detenido». La definición describe más bien 'undeterred/unhindered' o 'regardless of'. Además 'despite' es preposición y va seguido de nombre, no adverbio; la etiqueta tipo 'adverb' es incorrecta. 'Despite' encaja gramaticalmente en la frase, pero la definición no lo describe bien. Dice que la definición no corresponde.
+✘ C.palabra.whereas#def: El revisor avisa: 'Whereas' es conjunción, no adverbio. Con 'while' también encaja la frase y la definición de comparar dos hechos; ambos son válidos y la pregunta no distingue entre ellos.
+✘ C.palabra.while#def: El revisor avisa: La definición «used to show how two facts or people are different» corresponde a 'whereas' (o 'while' en contraste) pero el ejemplo y la definición de 'while' se solapan completamente con 'whereas' y con 'unlike'. Además 'while' es conjunción, no adverbio. Hay ambigüedad real: 'whereas' encaja igual o mejor en contraste formal. Dice que la definición no corresponde.
+✘ C.palabra.nevertheless#def: El revisor avisa: Overlaps almost completely with the "nonetheless" and "even so" items, so the same sentence has several correct answers.
+✘ C.palabra.nonetheless#frase: El revisor avisa: Same sentence as C.palabra.nevertheless. Both adverbs fit, so the two items test the same thing; 'nevertheless' is not among this item's options, so it is not a distractor here.
+✘ C.palabra.nonetheless#def: El revisor avisa: Same sentence and meaning as the "nevertheless" item. Both are fully interchangeable, so the item cannot be graded strictly.
+✘ C.palabra.even so#def: El revisor avisa: The definition is vague ("what you have just said"). "Nevertheless", "nonetheless" and "still" fit the gap equally.
+✘ C.palabra.on the one hand#frase: El revisor avisa: The second sentence says 'On the other,' but the phrase is 'on the other hand'. The gap is incomplete as written.
+✘ C.palabra.in contrast#def: El revisor avisa: 'By contrast' encaja igual y es igual de formal. 'Whereas' no encaja en esta estructura (no va al inicio de frase con coma así). Aceptable pero conviene aclarar que la respuesta es 'in contrast' o 'by contrast'. La definición «formal: used to show a big difference» es algo fuerte: 'in contrast' muestra diferencia, no necesariamente grande.
+✘ C.palabra.unlike#def: El revisor avisa: 'Unlike' es preposición, no adverbio; la etiqueta tipo 'adverb' es incorrecta.
+✘ C.palabra.rather than#def: El revisor avisa: 'Rather than' significa «en lugar de / más bien que», no «y no». La definición «and not» describe 'and not' o 'not' sin más. El ejemplo sí encaja con 'rather than' (walk rather than take the bus), pero la definición es inexacta. Dice que la definición no corresponde.
+✘ C.palabra.instead#frase: El revisor avisa: 'Let's walk instead' needs a previous sentence that sets up the alternative (e.g. not taking the bus). Standalone it is ambiguous.
+✘ C.palabra.instead#def: El revisor avisa: La frase «Let's walk instead.» es natural, pero sin contexto que indique «en lugar de qué» puede resultar ambigua; la definición 'in place of something else' es correcta.
+✘ C.palabra.because#def: El revisor avisa: 'Because' es conjunción, no adverbio; la etiqueta tipo 'adverb' es incorrecta.
+✘ C.palabra.since#def: El revisor avisa: 'As' encaja igual: «As it's your birthday, you can choose the film.» 'Since' es conjunción, no adverbio; la etiqueta 'adverb' es incorrecta.
+✘ C.palabra.due to#def: El revisor avisa: 'Because of' y 'owing to' encajan igual en la frase y en la definición «because of». Sería más preciso aceptar las tres.
+✘ C.palabra.thanks to#def: El revisor avisa: 'Because of you' fits the gap too, but can be negative; the definition's 'help' is what separates them.
+✘ C.palabra.so#def: El revisor avisa: Tipo: 'so' aquí es conjunción coordinante, no adverbio.
+✘ C.palabra.as a result#def: El revisor avisa: Sentence is natural but a little formal. 'Consequently' fits the gap and definition as well.
+✘ C.palabra.hence#frase: El revisor avisa: 'hence the delay' is an elliptical, formal use that reads as a reversed cause. It is the only option that fits, so the gap is awkward. Rewording to a full clause (e.g. 'causing the delay') would be clearer.
+✘ C.palabra.that's why#def: El revisor avisa: 'So' fits the gap ('I was ill; so I stayed home') but not the definition, so the item is slightly ambiguous. The definition is also loose about direction: the cause comes first, then 'that's why' introduces the result.
+✘ C.palabra.so that#def: El revisor avisa: 'In order that' is grammatical but formal.
+✘ C.palabra.in order that#frase: El revisor avisa: Correct but very formal; 'so that' is the natural choice and is not offered. 'Since' and 'because' give the wrong meaning here.
+✘ C.palabra.in case#frase: El revisor avisa: «when» es gramatical y admite una lectura habitual («take a coat when it rains» = cada vez que llueve), así que el distractor no es del todo inequívoco; con el sentido de precaución, solo encaja «in case».
+✘ C.palabra.if#def: El revisor avisa: Tipo: 'if' es conjunción, no adverbio. 'Should you see Tom…' (condicional inversa) también encaja en el hueco. Dice que también valdría: «should».
+✘ C.palabra.unless#frase: El revisor avisa: Ambiguous: 'even though' also gives a sensible sentence ('we'll go regardless'), with the opposite meaning. The context does not make the intended condition clear.
+✘ C.palabra.unless#def: El revisor avisa: Tipo: 'unless' es conjunción, no adverbio.
+✘ C.palabra.as long as#def: El revisor avisa: Several conditional phrases fit the gap with the same meaning, so the item does not have a unique answer.
+✘ C.palabra.providing#def: El revisor avisa: Tipo is wrong: 'providing' is a conjunction, not an adverb. 'Provided' and 'as long as' also fit both the definition and the gap.
+✘ C.palabra.even if#def: El revisor avisa: The definition is close to 'even if' but also matches 'whether or not', which fits the gap.
+✘ C.palabra.whether#frase: El revisor avisa: 'when' also gives a grammatical sentence ("I don't know when she's coming"), but with a different meaning, so it isn't a real alternative. Students may still hesitate.
+✘ C.palabra.whether#def: El revisor avisa: Tipo is wrong: 'whether' is a conjunction, not an adverb. 'If' fits the gap equally well.
+✘ C.palabra.for example#def: El revisor avisa: Same as the next item: 'for instance' and 'such as' also fit, so the item does not discriminate well.
+✘ C.palabra.for instance#frase: El revisor avisa: «for instance» normalmente va seguido de coma ("for instance, bats") o se usa «such as bats». Sin coma, la frase suena forzada. Las opciones «as well as» y «along with» no dan el sentido de ejemplo, así que la respuesta es clara.
+✘ C.palabra.for instance#def: El revisor avisa: 'For example' fits the gap and the definition equally well.
+✘ C.palabra.in particular#def: El revisor avisa: "More than the others" is a loose gloss of "in particular". "Especially", "particularly" and "above all" fit equally well.
+✘ C.palabra.especially#def: El revisor avisa: The definition repeats 'particularly', which is a second valid answer, so it gives the answer away and leaves two options open. Dice que también valdría: «particularly».
+✘ C.palabra.first of all#def: El revisor avisa: Sentence is natural. 'First' and 'firstly' fit the gap and the definition too.
+✘ C.palabra.firstly#def: El revisor avisa: "First", "first of all" and "to start with" fit the gap and the definition equally well.
+✘ C.palabra.secondly#def: El revisor avisa: "Moreover", "furthermore" and "in addition" also fit the gap, but they introduce an extra point, not specifically the second one. The definition should say that.
+✘ C.palabra.to begin with#def: El revisor avisa: Sentence is fine. 'To begin with' is a bit informal in contrast to 'First of all', but both fit the gap and definition.
+✘ C.palabra.lastly#def: El revisor avisa: Ambiguous: 'Finally, I would like to thank my parents' is the more natural phrase and fits the definition equally well.
+✘ C.palabra.finally#def: El revisor avisa: The definition 'last' could be read as 'lastly', which is another item in this set. Clarify it as 'after a long time, at last'.
+✘ C.palabra.when#def: El revisor avisa: Tipo is wrong: 'when' is a conjunction here, not an adverb. 'As' fits the gap equally well.
+✘ C.palabra.after that#frase: El revisor avisa: Only adverbial option in the list; the other options are prepositions that need a noun phrase, so the answer can be found by form alone.
+✘ C.palabra.after that#def: El revisor avisa: Con «then» también encaja la frase; la clave debería aceptar ambos o la frase debería cambiar.
+✘ C.palabra.then#frase: El revisor avisa: Only adverbial option in the list; the other options are prepositions that need a noun phrase, so the answer can be found by form alone.
+✘ C.palabra.then#def: El revisor avisa: "And next add the pasta" is marginal. "Then" is the natural choice.
+✘ C.palabra.as soon as#def: El revisor avisa: Sentence is natural. 'The moment' and 'once' also fit, though 'once' is less common in this exact frame.
+✘ C.palabra.until#prep: El revisor avisa: 'to' también encaja ('from four to seven'); habría que aceptar ambas o quitar una. Dice que también valdría: «to».
+✘ C.palabra.until#def: El revisor avisa: The definition describes "until", but the natural gap is "from four to seven", a time range. "From four until seven" is also accepted but less idiomatic. The item should either drop the range or change the definition. Puso «to», la palabra es «until». Dice que la definición no corresponde.
+✘ C.palabra.meanwhile#frase: El revisor avisa: Only adverbial option in the list; the other options are prepositions that need a noun phrase, so the answer can be found by form alone.
+✘ C.palabra.meanwhile#def: El revisor avisa: «Meantime» solo se usa en «in the meantime»; como adverbio suelto no es natural.
+✘ C.palabra.in the meantime#frase: El revisor avisa: Only adverbial option in the list; the other options are prepositions that need a noun phrase, so the answer can be found by form alone.
+✘ C.palabra.in the meantime#def: El revisor avisa: La definición («en el periodo antes de que pase otra cosa») describe bien «in the meantime», pero «meanwhile» también encaja en el hueco; la frase «Dinner is at eight. _____, have some fruit.» admite ambas. Además, la definición hace referencia a un periodo de espera, algo que la frase sugiere pero no fuerza. Dice que la definición no corresponde.
+✘ C.palabra.afterwards#frase: El revisor avisa: Only adverbial option in the list; the other options are prepositions that need a noun phrase, so the answer can be found by form alone.
+✘ C.palabra.afterwards#def: El revisor avisa: El hueco va entre «and» y «went to the beach»; «then» y «after that» también encajan gramaticalmente. Si la clave es «afterwards», la definición debe distinguirla mejor.
+✘ C.palabra.eventually#frase: El revisor avisa: Only adverbial option in the list; the other options are prepositions that need a noun phrase, so the answer can be found by form alone.
+✘ C.palabra.eventually#def: El revisor avisa: «Finally» y «at last» también encajan en «We _____ found the hotel». La frase no fija la respuesta; conviene añadir contexto (p. ej. «after getting lost for hours»).
+✘ C.palabra.in the end#def: El revisor avisa: Sentence is fine. 'Finally' and 'eventually' also fit the definition and gap, though 'eventually' suggests a longer process.
+✘ C.palabra.at first#def: El revisor avisa: Sentence is natural. 'At the beginning' or 'initially' also fit, though 'initially' is more formal. Dice que también valdría: «Initially».
+✘ C.palabra.at last#frase: El revisor avisa: Only option that fits; the other options are prepositions that need a noun phrase, so the answer can be found by form alone.
+✘ C.palabra.at last#def: El revisor avisa: «Finally» encaja igual; la definición «after a long wait» favorece «at last» pero no lo fuerza.
+✘ C.palabra.in other words#def: El revisor avisa: 'That is' and 'that is to say' fit the gap and the definition equally well.
+✘ C.palabra.that is to say#frase: El revisor avisa: Only option that fits; the other options are prepositions that need a noun phrase, so the answer can be found by form alone.
+✘ C.palabra.that is to say#def: El revisor avisa: «In other words» encaja mejor en registro informal; la definición pide «formal», así que la clave es razonable. La frase también admite «that is».
+✘ C.palabra.in fact#def: El revisor avisa: Sentence is natural. 'Actually' and 'indeed' also fit, though 'indeed' is more formal.
+✘ C.palabra.as a matter of fact#def: El revisor avisa: Sentence is natural. 'In fact' and 'actually' also fit the definition and gap, but 'as a matter of fact' is more emphatic in answering a question.
+✘ C.palabra.actually#def: El revisor avisa: «In fact» encaja al inicio de frase, aunque suena algo más formal; la definición es correcta.
+✘ C.palabra.indeed#def: El revisor avisa: «Really» encaja en «It was really a great match»; la definición («really; certainly») lo cubre también. Dice que también valdría: «really».
+✘ C.palabra.in my opinion#def: El revisor avisa: Sentence is natural. Several alternatives fit the definition and gap, though the phrase 'in my opinion' is the most direct match for 'give your point of view'.
+✘ C.palabra.in my view#def: El revisor avisa: Varias expresiones encajan igual; la definición «what you say to give your own ideas» es vaga y no distingue cuál es la clave.
+✘ C.palabra.from my point of view#def: El revisor avisa: Hay varias alternativas equivalentes («in my opinion», «in my view»), así que la definición no fuerza esta expresión. Además, «The way I see it» se usa más en coloquial.
+✘ C.palabra.as far as I'm concerned#def: El revisor avisa: Sentence is natural. 'In my opinion' and 'for me' also fit, though 'as far as I'm concerned' adds a slightly stronger personal tone.
+✘ C.palabra.according to#def: El revisor avisa: Sentence is natural and the definition is accurate.
+✘ C.palabra.regarding#def: El revisor avisa: The definition itself contains 'about', so it accepts the same answer as the gap.
+✘ C.palabra.with regard to#def: El revisor avisa: Interchangeable with 'regarding' (item 3); both fit the same definition and gap.
+✘ C.palabra.to sum up#def: El revisor avisa: Sentence is natural. 'In summary', 'in conclusion' and 'to conclude' also fit, though 'to conclude' is less about summarising points.
+✘ C.palabra.all in all#def: El revisor avisa: Overall también encaja en el hueco, así que la pregunta no es unívoca. Además, 'All in all' puede ir al inicio de la frase; el hueco está al inicio, así que la frase es correcta.
+✘ C.palabra.on the whole#def: El revisor avisa: 'Overall' fits the gap and the definition too.
+✘ C.palabra.overall#def: El revisor avisa: Its definition overlaps with 'In general' (item 9); the two could be confused.
+✘ C.palabra.in general#def: El revisor avisa: "Generally", "as a rule" and "usually" fit the gap and the definition equally well. Dice que también valdría: «usually».
+✘ C.palabra.generally speaking#def: El revisor avisa: The definition 'in most cases' is close to 'generally', so the two entries overlap in meaning.
+✘ C.palabra.know#def: El revisor avisa: The gap needs the past participle 'known'; the base form 'know' does not fit after 'have'. Puso «known», la palabra es «know».
+✘ C.palabra.like#def: El revisor avisa: "I enjoy reading" and "I love reading" fit equally well. The sentence also reads oddly as a one-off preference versus a habit. Dice que también valdría: «love».
+✘ C.palabra.think#def: El revisor avisa: The definition is for the base form "think", but the gap needs the past tense. "Believed" also fits the gap and the definition. Puso «thought», la palabra es «think».
+✘ C.palabra.time#def: El revisor avisa: The definition gives two senses ('a moment or occasion'), but the gap only tests the clock sense.
+✘ C.palabra.see#def: El revisor avisa: The gap needs the past participle 'seen'; the base form 'see' does not fit after 'have never'. Puso «seen», la palabra es «see».
+✘ C.palabra.good#def: El revisor avisa: "Good" is too open. "Delicious", "tasty", "lovely" and "nice" all fit the gap, and "delicious" also fits the definition's "pleasant". Dice que también valdría: «tasty», «lovely».
+✘ C.palabra.take#def: Puso «taken», la palabra es «take».
+✘ C.palabra.come#def: Puso «came», la palabra es «come».
+✘ C.palabra.work (v)#familia: El revisor avisa: 'workance' and 'workment' are not English words, so they are trivially eliminated. 'workable' and 'unworkable' are adjectives and cannot take this slot.
+✘ C.palabra.work (n)#familia: El revisor avisa: 'workance' and 'workment' are not English words, so they are trivially eliminated. 'worker' gives a different meaning (people, not tasks).
+✘ C.palabra.work (n)#def: El revisor avisa: The definition says 'the things you do in your job or studies', so 'homework' also fits the gap and the definition. Consider narrowing the definition to 'a job; the tasks you do as part of your job'. Dice que también valdría: «homework».
+✘ C.palabra.give#def: El revisor avisa: The definition 'to let someone have something' fits 'lend' as well as 'give', so 'lent' is also correct. A clearer definition for 'give' would be 'to hand something over to someone'. Puso «given», la palabra es «give».
+✘ C.palabra.new#frase: El revisor avisa: Ambiguous without context: 'electric' (light-up trainers) and 'questionable' (a joke about style) are grammatical and could be meant. Add context. Dice que también valdría: «electric», «questionable».
+✘ C.palabra.way#def: El revisor avisa: 'road' y 'route' encajan con la primera acepción de la definición; el hueco solo queda claro con la segunda acepción de 'way'. Dice que también valdría: «road», «route».
+✘ C.palabra.find#def: Puso «found», la palabra es «find».
+✘ C.palabra.thing#frase: El revisor avisa: Ambiguous: 'picture', 'slice' (of cake) and 'axe' also make natural sentences on a table. Add context that only 'thing' fits. Dice que también valdría: «picture», «slice», «axe».
+✘ C.palabra.need#frase: El revisor avisa: 'I welcome some help with my homework' is grammatical but marginal and formal; a strict reader may accept it. Dice que también valdría: «welcome».
+✘ C.palabra.need#def: El revisor avisa: Definition is circular ('to have to have'); 'to require' or 'to have to have' is needed to define it better. Gap is natural though.
+✘ C.palabra.right#frase: El revisor avisa: Ambiguous: 'the sole answer', 'the principal answer', 'the legitimate answer' and 'the comprehensive answer' are all grammatical. The gap does not force 'right'; add context. Dice que también valdría: «sole», «principal», «legitimate», «comprehensive».
+✘ C.palabra.mean#def: El revisor avisa: La definición da la forma base y el hueco pide pasado. 'intended' encaja, pero suena más formal. Puso «meant», la palabra es «mean».
+✘ C.palabra.here#def: El revisor avisa: 'Come over, please' also fits in some contexts; 'here' is fine for 'come here' as an instruction, but the definition 'in this place' is more of a locative adverb.
+✘ C.palabra.last#def: El revisor avisa: 'last summer' means the most recent summer; definition is accurate but 'the one before now' is slightly loose for 'last' used with time expressions.
+✘ C.palabra.child#def: El revisor avisa: 'child' es la opción neutra. 'kid' es informal y 'girl' solo vale por el sexo de la persona. Dice que también valdría: «kid», «girl».
+✘ C.palabra.really#frase: El revisor avisa: 'consistently cold' y 'mostly cold' son gramaticales, pero cambian el sentido (frío todo el día o en general) en vez de intensificar. Ambiguo; conviene aclarar el contexto. Dice que también valdría: «consistently», «mostly».
+✘ C.palabra.really#familia: El revisor avisa: 'It's real cold today' works only in informal American English. The distractors 'inreal', 'realment' and 'realise' are not words, and 'unreal' only works as slang. Fine as a test of the adverb form. Dice que también valdría: «real».
+✘ C.palabra.really#def: El revisor avisa: La frase solo encaja con el sentido de 'very'; el sentido 'in fact' no se aplica aquí. Dice que también valdría: «so».
+✘ C.palabra.call#def: Dice que también valdría: «ring», «phone».
+✘ C.palabra.company#def: El revisor avisa: 'firm' and 'business' fit the gap and the 'a business' meaning equally well; the definition's second sense ('being with other people') doesn't fit this sentence. Dice que también valdría: «firm», «business».
+✘ C.palabra.show#def: El revisor avisa: The verb must be in past tense ('showed'); 'show' alone does not fit. 'gave' or 'passed' fit the gap but not the definition 'let someone see something'. Puso «showed», la palabra es «show».
+✘ C.palabra.man#frase: El revisor avisa: 'psychologist' y 'prosecutor' son sustantivos de persona y gramaticalmente posibles; solo 'Is he your dad?' los descarta. Respuesta bastante clara, pero el contexto es débil.
+✘ C.palabra.man#def: Dice que también valdría: «gentleman».
+✘ C.palabra.change (v)#familia: El revisor avisa: Ninguna opción encaja: 'haven't' pide participio (changed), que no está en la lista. 'change' es forma base y 'unchanged' es adjetivo; ambas son incorrectas aquí. La familia está rota: hay que cambiar la frase o las opciones.
+✘ C.palabra.change (v)#def: Puso «changed», la palabra es «change».
+✘ C.palabra.change (n)#frase: El revisor avisa: 'Keep the ___' is too open. 'Keep the change' is the idiom, but 'Keep the slice' (of cake) and 'Keep the structure' (of a design) also work with context. Add context, e.g. 'Keep the ___, I don't need it back'. Dice que también valdría: «slice», «structure».
+✘ C.palabra.change (n)#def: El revisor avisa: La definición da dos sentidos; la frase solo admite el de dinero que te devuelven.
+✘ C.palabra.place#def: Dice que también valdría: «spot».
+✘ C.palabra.feel#def: Puso «felt», la palabra es «feel».
+✘ C.palabra.problem#def: El revisor avisa: En «No problem» el sentido es el de «no pasa nada», no el de «algo difícil o mal»; la frase es natural pero la definición no la describe del todo.
+✘ C.palabra.write#def: Puso «written», la palabra es «write».
+✘ C.palabra.great#def: El revisor avisa: La acepción 'very big' no se aplica a 'time'; el sentido usado es 'very good'. Con 'a/an' el hueco se rellena con 'a great time'. Dice que también valdría: «wonderful», «fantastic».
+✘ C.palabra.try#def: El revisor avisa: 'taste' sirve para probar comida pero no aparece en la definición; la definición cubre 'Try' con el sentido de probar. Dice que también valdría: «taste».
+✘ C.palabra.leave#def: Puso «left», la palabra es «leave».
+✘ C.palabra.part#def: Dice que también valdría: «bit».
+✘ C.palabra.little#def: El revisor avisa: 'a little house' is also natural. The 'not much' part of the definition does not apply to a house, so the definition is partly irrelevant.
+✘ C.palabra.help#def: El revisor avisa: 'Can you help me with this box?' is a little unnatural. 'Can you help me carry this box?' is more idiomatic and would make the gap clearer.
+✘ C.palabra.meet#frase: El revisor avisa: 'meet' is grammatical as a habitual present ('We meet there every summer'), but without that context 'met' is the natural reading. Add a time marker or rephrase.
+✘ C.palabra.meet#def: El revisor avisa: The gap needs the past simple form, so the answer is 'met', not the base form 'meet'. Puso «met», la palabra es «meet».
+✘ C.palabra.start#frase: El revisor avisa: The distractors are unrelated words from a shared pool, so the item can be solved by elimination and tests little.
+✘ C.palabra.start#def: El revisor avisa: The definition ('to begin doing something') describes a person's action. The sentence uses 'start' for a scheduled event, so the meaning only partly matches. Puso «starts», la palabra es «start».
+✘ C.palabra.talk#def: El revisor avisa: No tense is marked, so 'talked' (past) also fits. The definition is accurate. Dice que también valdría: «chat».
+✘ C.palabra.put#def: El revisor avisa: 'Where have you put my glasses?' is the natural choice. 'moved' also fits the definition but sounds less natural.
+✘ C.palabra.become#def: Puso «became», la palabra es «become».
+✘ C.palabra.interest#frase: El revisor avisa: Most distractors are unrelated nouns from a shared pool, so the item is solved by elimination. 'authority' is weak here: 'an authority on music' is the natural collocation, not 'in music'.
+✘ C.palabra.country#frase: El revisor avisa: Distractors come from the same unrelated noun pool, so the item is solved by elimination. 'picture' and 'sunset' are odd metaphors for a country.
+✘ C.palabra.old#frase: El revisor avisa: Distractors are generic adjectives from a shared pool, so the item is solved by elimination. 'How secure are you?' is grammatical but not a natural question here.
+✘ C.palabra.school#frase: El revisor avisa: In British English 'What time does the picture finish?' (the film) is acceptable. Otherwise the distractors are unrelated nouns from a shared pool. Dice que también valdría: «picture».
+✘ C.palabra.high#def: El revisor avisa: The definition's second sense (large in amount) doesn't apply to the sentence. 'Tall' also fits the gap, but 'high' matches 'far from the ground' better.
+✘ C.palabra.different#frase: El revisor avisa: 'My sister and I are very giddy' is grammatical if it means silly or excited, which is borderline. 'secure' reads oddly without a complement. Consider another sentence. Dice que también valdría: «giddy».
+✘ C.palabra.next#frase: El revisor avisa: Distractors come from a shared pool of unrelated adjectives, so the item is solved by elimination.
+✘ C.palabra.end#frase: El revisor avisa: 'I didn't like the structure of the book' is natural, so the item has two answers. 'syntax' is borderline. Use a sentence that only fits 'end', e.g. 'the ___ of the story'. Dice que también valdría: «structure».
+✘ C.palabra.end#def: El revisor avisa: 'Ending' also fits the gap ('the ending of the book'), but the definition describes 'end' more directly. Reword the definition as 'how a story finishes' if 'ending' is meant.
+✘ C.palabra.live#def: El revisor avisa: Only the first sense ('to have your home somewhere') fits the gap. The 'to be alive' sense does not.
+✘ C.palabra.home#def: El revisor avisa: In 'going home' 'home' is an adverb with no article, not the noun in the tipo. The definition matches the noun sense only.
+✘ C.palabra.course#def: El revisor avisa: 'Class' also fits, but 'course' fits the 'set of lessons' definition better. Dice que también valdría: «class».
+✘ C.palabra.house#def: El revisor avisa: 'Villa' fits the gap, but it is a less exact match for 'a building where people live'.
+✘ C.palabra.report#def: El revisor avisa: 'Write an account of the trip' also fits the gap and the definition. Dice que también valdría: «account».
+✘ C.palabra.group#def: El revisor avisa: The plural is required ('groups of four'), so the answer must be 'groups', not 'group'. Puso «groups», la palabra es «group».
+✘ C.palabra.book#def: Dice que también valdría: «novel».
+✘ C.palabra.seem#def: El revisor avisa: Several verbs fit the gap and the definition; 'look' is the closest substitute, so the gap is ambiguous. Dice que también valdría: «look», «appear», «feel».
+✘ C.palabra.keep#def: Puso «kept», la palabra es «keep».
+✘ C.palabra.hear#def: El revisor avisa: The gap uses the sense 'to be told or learn of' (Have you heard the news?). The definition only covers the literal sense of perceiving sounds. Puso «heard», la palabra es «hear». Dice que la definición no corresponde.
+✘ C.palabra.system#frase: El revisor avisa: 'a new structure for homework' is grammatical and meaningful, so 'structure' is a weak distractor. Dice que también valdría: «structure».
+✘ C.palabra.set#def: El revisor avisa: In 'set homework' (= assign homework), 'set' means to give a task. The definition ('to put something in a place, or to decide a time or rule') does not cover this sense, so the gap cannot be solved from it. Dice que la definición no corresponde.
+✘ C.palabra.question#frase: El revisor avisa: The visible 'a/an' is a grammatical hint; acceptable, but it narrows the item to nouns starting with a consonant sound.
+✘ C.palabra.always#frase: El revisor avisa: The second sentence ('I never miss it') nearly gives the answer away. 'often' and 'mostly' clash with it, so they are not acceptable.
+✘ C.palabra.big#def: El revisor avisa: The 'a/an' printed before the gap is ambiguous: the student should write only 'big' after 'a'. Consider removing 'a/an' from the sentence.
+✘ C.palabra.small#def: Dice que también valdría: «tiny».
+✘ C.palabra.follow#frase: El revisor avisa: 'Catch me, please' también es gramatical, así que la frase es ambigua sin contexto. Dice que también valdría: «catch».
+✘ C.palabra.begin#def: El revisor avisa: Past participle needed after 'had already'. 'Started' fits equally, so the gap has two valid answers. Puso «begun», la palabra es «begin».
+✘ C.palabra.important#def: El revisor avisa: 'Essential' and 'crucial' also fit the gap and the definition. Accept them or add context. Dice que también valdría: «essential», «crucial».
+✘ C.palabra.run#def: El revisor avisa: The definition covers the movement, not the sense 'complete a race'. The sentence needs the past participle 'run'. Acceptable, but the definition is narrow.
+✘ C.palabra.bring#frase: El revisor avisa: Sin marca de tiempo: 'brings' (presente habitual) también encaja, pero no está entre las opciones. Conviene añadir un marcador como 'yesterday'.
+✘ C.palabra.bring#def: El revisor avisa: 'Took' also fits the gap and the definition, which reads like 'take'. The definition should say 'to carry something here, to where the speaker is'. Puso «brought», la palabra es «bring».
+✘ C.palabra.early#frase: El revisor avisa: El 'a/an' se queda en el enunciado y obliga a elegir también el artículo; con 'an' encajan 'arbitrary' y 'electric', aunque sin sentido. Quitar 'a/an' del texto.
+✘ C.palabra.state#def: El revisor avisa: 'In a terrible condition' also fits the gap and the first part of the definition. 'In a terrible state' is the idiom, so keep it, but 'condition' may be accepted. Dice que también valdría: «condition».
+✘ C.palabra.move#def: El revisor avisa: 'Relocated' is more formal but fits the definition 'to go to live in a new place'. Puso «moved», la palabra es «move».
+✘ C.palabra.money#def: El revisor avisa: The definition ('coins and notes you use to buy things') describes 'cash' more exactly. 'Money' is broader and also includes money in a bank account. Dice que la definición no corresponde.
+✘ C.palabra.fact#frase: El revisor avisa: El 'a/an' se queda en el enunciado; solo 'a fact' encaja, pero conviene quitarlo para no dar pistas de artículo.
+✘ C.palabra.area#def: El revisor avisa: The definition is very general, so 'district' and 'neighbourhood' also fit the gap. The sentence is acceptable. Dice que también valdría: «district», «neighbourhood».
+✘ C.palabra.provide#def: El revisor avisa: The gap needs the third-person form 'provides'. 'Gives' and 'supplies' fit the gap and the definition. Puso «provides», la palabra es «provide».
+✘ C.palabra.read#def: El revisor avisa: The past participle 'read' is spelled the same as the base form, so the student can only tell it from the spelling by knowing that 'have' requires a past participle.
+✘ C.palabra.large#def: El revisor avisa: 'A big pizza' also fits the gap and the definition. 'Large' is the usual size word on a menu, but the item is not unambiguous.
+✘ C.palabra.business#def: El revisor avisa: The definition gives two senses. 'Company' and 'firm' fit the gap as well, though 'his own business' is the most natural phrase. Dice que también valdría: «company», «firm».
+✘ C.palabra.information#def: El revisor avisa: 'Information' is uncountable, so 'more information' is correct. 'Details' also fits the gap and the definition.
+✘ C.palabra.order#def: El revisor avisa: The definition gives two senses, and only the first fits the gap. 'Sequence' also fits: 'in the right sequence'. Dice que también valdría: «sequence».
+✘ C.palabra.government#frase: El revisor avisa: 'authority' also fits ("the local authority wants to build more schools"), so the answer is ambiguous unless the sentence says 'local' or the context is clearer. Dice que también valdría: «authority».
+✘ C.palabra.word#frase: El revisor avisa: 'structure' is borderline: 'What does this structure mean?' can work for a grammar pattern. 'word' is the clearest answer.
+✘ C.palabra.issue#def: El revisor avisa: 'A big problem' fits the gap as well as 'issue'. The definition itself uses the word 'problem', which may give the answer away.
+✘ C.palabra.pay#frase: El revisor avisa: 'payed' is only valid in the nautical sense (to pay out a rope), so it should not be a distractor here. It is not an error, but it is a weak distractor.
+✘ C.palabra.pay#def: Puso «paid», la palabra es «pay».
+✘ C.palabra.build#def: Puso «built», la palabra es «build».
+✘ C.palabra.hold#def: El revisor avisa: La definición tiene dos sentidos (sostener y organizar); el hueco usa solo el de organizar. Puso «held», la palabra es «hold».
+✘ C.palabra.love#frase: El revisor avisa: 'I reach the beach' is grammatical and natural as a statement of arrival. The stem gives no context to rule it out, so it is ambiguous. Dice que también valdría: «reach».
+✘ C.palabra.love#def: El revisor avisa: The second half of the definition ('care deeply about someone') only fits people, not 'the beach'. The first half fits.
+✘ C.palabra.increase#def: Puso «increased», la palabra es «increase».
+✘ C.palabra.job#def: El revisor avisa: 'position' and 'post' are near-synonyms that also fit both the gap and the definition. Dice que también valdría: «position», «post».
+✘ C.palabra.plan (n)#familia: El revisor avisa: Three distractors (plannation, planment, planness) are not words. They are too easy to rule out and would not appear in a real exam.
+✘ C.palabra.plan (v)#familia: El revisor avisa: No option fits. The frame 'We're _____' needs the -ing form, which is missing from the list ('planning'). 'We're plan' is ungrammatical. The family list needs 'planning', and the other distractors should be real word forms.
+✘ C.palabra.plan (v)#def: Puso «planning», la palabra es «plan».
+✘ C.palabra.result#def: El revisor avisa: La definición habla de una consecuencia causada por algo; «the result of the match» es el resultado final. «Outcome» encaja mejor con la definición. Dice que también valdría: «outcome».
+✘ C.palabra.away#frase: El revisor avisa: 'Go well!' is a natural farewell in British English, so it also fits. Most other options are adverbs that never fit this frame, which makes the item too easy. Dice que también valdría: «well».
+✘ C.palabra.away#def: El revisor avisa: «Go away!» significa «vete / déjame en paz», no «ve a otro lugar». La definición describe solo el sentido básico del adverbio.
+✘ C.palabra.example#def: El revisor avisa: The definition 'something that shows what others are like' is not what 'example' means. It should be something like 'a thing or case that illustrates a general point or type'. Dice que también valdría: «instance». Dice que la definición no corresponde.
+✘ C.palabra.happen#def: El revisor avisa: «What happened to your arm?» usa «happen to» (sucederle algo a alguien, como una lesión). La definición «take place» describe el sentido general de un suceso. Puso «happened», la palabra es «happen».
+✘ C.palabra.offer#def: El revisor avisa: 'promised' also fits the gap. The definition is loose: 'offer' means volunteering, not a firm promise. Puso «offered», la palabra es «offer».
+✘ C.palabra.close#def: El revisor avisa: The definition 'to shut' is a synonym of the answer, so 'shut' also fits the gap and definition equally. Dice que también valdría: «shut».
+✘ C.palabra.lead#def: El revisor avisa: The gap does not fix the tense. Present, past and continuous all fit, so a time signal is needed. Puso «leads», la palabra es «lead».
+✘ C.palabra.buy#def: El revisor avisa: 'got' also fits the gap ('I got these trainers in the sales'). The definition 'get something by paying money' is loose enough to let it through. Puso «bought», la palabra es «buy».
+✘ C.palabra.understand#def: Puso «understood», la palabra es «understand».
+✘ C.palabra.programme#def: El revisor avisa: The definition itself says 'a show', so 'show' fits equally ('My favourite TV show'). British spelling is 'programme'; American is 'program'. Dice que también valdría: «show».
+✘ C.palabra.far#frase: El revisor avisa: 'Is it pretty far from here?' is natural colloquial British English, so 'pretty' also fits. Consider removing it from the options or making the context more specific. Dice que también valdría: «pretty».
+✘ C.palabra.today#def: El revisor avisa: 'On this day' is a loose paraphrase of 'today' but acceptable.
+✘ C.palabra.hour#def: El revisor avisa: The gap needs the plural 'hours'; the definition gives the singular form. Puso «hours», la palabra es «hour».
+✘ C.palabra.student#familia: El revisor avisa: Broken item. No option is the plural 'students', and 'There are 25 student in my class' is ungrammatical. 'student' is only the nearest form. The item needs a plural-form option or a different question.
+✘ C.palabra.student#def: El revisor avisa: The gap needs the plural 'students'; the definition gives the singular form. Puso «students», la palabra es «student».
+✘ C.palabra.idea#def: El revisor avisa: 'plan' fits both the gap and the definition ('a thought or plan'). Dice que también valdría: «plan».
+✘ C.palabra.room#def: El revisor avisa: La definición da «space» como sinónimo, así que «space» también encaja en el hueco. Dice que también valdría: «space».
+✘ C.palabra.form#def: El revisor avisa: La definición recoge dos sentidos (impreso y tipo o forma), pero la frase solo usa el del impreso.
+✘ C.palabra.spend#def: Puso «spent», la palabra es «spend».
+✘ C.palabra.car#def: El revisor avisa: La definición («road vehicle with four wheels») no excluye la furgoneta ni el todoterreno; la frase es ambigua en ese sentido. Dice que también valdría: «van».
+✘ C.palabra.learn#frase: El revisor avisa: "learned" es igual de correcto (británico y americano), pero no aparece entre las opciones; la corrección debería aceptarlo si se usa.
+✘ C.palabra.learn#def: Puso «learned», la palabra es «learn».
+✘ C.palabra.level#def: Dice que también valdría: «standard».
+✘ C.palabra.person#def: El revisor avisa: La definición es general («a man, woman or child»); «woman» y «girl» también encajan en la frase. Dice que también valdría: «woman», «girl».
+✘ C.palabra.bad#def: El revisor avisa: 'not good' is so general that stronger adjectives also fit. The definition should be narrower. Dice que también valdría: «horrible».
+✘ C.palabra.city#def: El revisor avisa: The definition uses 'town', which is close to giving the answer away. 'Big town' is also natural English, so 'town' could be accepted.
+✘ C.palabra.night#def: El revisor avisa: 'Good night!' is mainly a farewell, not a greeting, so the definition does not cover this use well.
+✘ C.palabra.support#frase: El revisor avisa: 'welcome' ('My parents always welcome me') also reads naturally in a different sense, so the gap allows two answers. Dice que también valdría: «welcome».
+✘ C.palabra.support#def: El revisor avisa: 'help' also fits the gap and matches half of the definition. The definition is loose; 'back' (as in 'back me up') also fits both. Dice que también valdría: «back».
+✘ C.palabra.line#def: El revisor avisa: 'Draw an underline under the title' is also natural. The a/an in the gap separates them only slightly, so the gap should be checked.
+✘ C.palabra.present#def: El revisor avisa: 'gift' fits the gap and the definition equally well. Dice que también valdría: «gift».
+✘ C.palabra.side#def: El revisor avisa: 'Which side are you on?' sounds like an argument or conflict. In a game, 'Which team are you on?' is also natural. Dice que también valdría: «team».
+✘ C.palabra.quite#frase: El revisor avisa: 'unnecessarily' ('harder than needed') is natural but changes the meaning; 'considerably' is borderline. The gap allows more than one answer. Dice que también valdría: «unnecessarily», «considerably».
+✘ C.palabra.quite#def: El revisor avisa: Overlaps with 'rather', 'pretty' and 'fairly'. The definition does not separate them. Dice que también valdría: «fairly».
+✘ C.palabra.sure#frase: El revisor avisa: 'Are you judgmental about that?' is natural in a different sense, so the gap allows two answers. 'giddy' is borderline. Dice que también valdría: «judgmental».
+✘ C.palabra.term#frase: El revisor avisa: Unnatural: the UK summer term ends in July and the US summer term in August, not June. Use 'The school term ends in June' or change the month.
+✘ C.palabra.term#def: El revisor avisa: In the UK the summer term usually ends in late July, not June, so 'ends in June' sounds unnatural. Change the sentence to 'ends in July' or 'ends in the summer'.
+✘ C.palabra.speak#def: El revisor avisa: La definición es la del verbo base «speak»; el hueco pide el participio «spoken» (Have you spoken to…). «Talked» encaja en la frase, pero no con la definición. Puso «spoken», la palabra es «speak».
+✘ C.palabra.often#def: Dice que también valdría: «frequently».
+✘ C.palabra.possible#frase: El revisor avisa: Ambiguous: 'legitimate' also fits if the meaning is 'permitted' rather than 'feasible'. Dice que también valdría: «legitimate».
+✘ C.palabra.rather#frase: El revisor avisa: 'mostly' is grammatical but changes the meaning (most of the day, not intensity). 'considerably' does not collocate with 'cold' alone. Dice que también valdría: «mostly».
+✘ C.palabra.rather#def: El revisor avisa: 'more exactly' is the 'or rather' sense, not the sense used in 'It's rather cold' (moderately). That sense is covered by 'quite'. Dice que también valdría: «fairly». Dice que la definición no corresponde.
+✘ C.palabra.view#frase: El revisor avisa: Ambiguous: 'sunset' and 'structure' also work in 'The ___ from the top is amazing'. Dice que también valdría: «sunset», «structure».
+✘ C.palabra.consider#def: El revisor avisa: El hueco pide el participio «considered» (Have you considered studying…). «Thought about» también encaja, pero la definición dice «carefully», que lo matiza un poco. Puso «considered», la palabra es «consider».
+✘ C.palabra.price#def: Dice que también valdría: «cost».
+✘ C.palabra.parent#frase: El revisor avisa: 'My relatives are teachers' is equally valid; the sentence is ambiguous. Dice que también valdría: «relatives».
+✘ C.palabra.parent#def: El revisor avisa: La definición está en singular («parent»), pero el hueco pide el plural «parents» porque va con «are». La definición vale para ambas formas. Puso «parents», la palabra es «parent».
+✘ C.palabra.hard#def: El revisor avisa: The definition itself contains 'difficult', which also fits the gap, so the item has two answers. Dice que también valdría: «difficult».
+✘ C.palabra.party#def: El revisor avisa: La definición tiene dos acepciones; la frase usa la primera (fiesta), que es la correcta.
+✘ C.palabra.local#frase: El revisor avisa: 'the sole bakery' and 'the principal bakery' are grammatical with other meanings; clearer context would help. Dice que también valdría: «sole», «principal».
+✘ C.palabra.already#frase: El revisor avisa: 'I've mostly finished my homework' is natural but means 'almost finished', not 'finished'. Dice que también valdría: «mostly».
+✘ C.palabra.concern#def: El revisor avisa: 'worry' fits the gap and is the word used in the definition.
+✘ C.palabra.lose#def: Puso «lost», la palabra es «lose».
+✘ C.palabra.product#def: Puso «products», la palabra es «product».
+✘ C.palabra.story#frase: El revisor avisa: The 'a/an' template is a little unnatural in a gap-fill; 'Tell me a story' reads better as a full sentence. The cue does exclude uncountable options (software, wartime, syntax).
+✘ C.palabra.story#def: Dice que también valdría: «tale».
+✘ C.palabra.almost#def: Dice que también valdría: «nearly».
+✘ C.palabra.continue#def: Dice que también valdría: «keep».
+✘ C.palabra.stand#def: El revisor avisa: The second sense ('to accept something bad') is loose; 'stand' in that sense means 'tolerate' and is almost always negative (can't stand). Puso «stood», la palabra es «stand».
+✘ C.palabra.whole#def: Dice que también valdría: «entire».
+✘ C.palabra.rate#def: El revisor avisa: The definition does not mention the heart; 'heart rate' is a fixed compound, so the gap depends on that collocation.
+✘ C.palabra.care#frase: El revisor avisa: 'I don't catch what they say' is natural British English (= I can't hear or understand), so the sentence is ambiguous. Consider adding a context cue such as 'I don't care what they say' vs 'I can't catch...'. Dice que también valdría: «catch».
+✘ C.palabra.care#def: El revisor avisa: The definition gives the positive sense; the gap uses the negative 'I don't care' (= it doesn't matter), which reverses it.
+✘ C.palabra.expect#def: El revisor avisa: 'I think it will rain tomorrow' fits the gap and the definition about as well. Dice que también valdría: «think».
+✘ C.palabra.effect#def: Dice que también valdría: «impact».
+✘ C.palabra.sort#def: El revisor avisa: 'Kind' is the more common choice in this phrase; 'sort' is also natural, but the gap accepts several words.
+✘ C.palabra.cause#def: Puso «caused», la palabra es «cause».
+✘ C.palabra.fall#def: Puso «fell», la palabra es «fall».
+✘ C.palabra.deal#def: El revisor avisa: The definition describes the phrasal verb 'deal with', and the gap takes 'dealt' before 'with'. That works, but the definition is for the phrasal verb, not 'deal' alone. Puso «dealt», la palabra es «deal».
+✘ C.palabra.water#frase: El revisor avisa: Los distractores son absurdos (glacier, axe, syntax…), así que se resuelve por descarte de sentido, no por gramática.
+✘ C.palabra.send#def: Puso «sent», la palabra es «send».
+✘ C.palabra.allow#def: Puso «allowed», la palabra es «allow».
+✘ C.palabra.watch#def: Puso «watched», la palabra es «watch».
+✘ C.palabra.base#def: Puso «based», la palabra es «base».
+✘ C.palabra.suggest#def: Dice que también valdría: «propose».
+✘ C.palabra.past#frase: El revisor avisa: 'wartime' encaja en sentido ("In wartime, people wrote letters"), pero con el artículo de la frase ("In the wartime") no es correcto. Conviene revisar el distractor o la frase para que no confunda.
+✘ C.palabra.power#def: El revisor avisa: Ambiguous: 'The electricity went off' is also natural, and the definition names electricity as an example of energy. 'power' is still the intended word. Dice que también valdría: «electricity».
+✘ C.palabra.test#def: El revisor avisa: 'exam' also fits the gap, but the definition says 'short', which 'exam' does not imply. Dice que también valdría: «quiz».
+✘ C.palabra.visit#frase: El revisor avisa: 'invited' es casi válido ("We invited my grandparents over on Sunday") pero cambia el sentido: invitar no es visitar. Conviene revisarlo.
+✘ C.palabra.visit#def: Puso «visited», la palabra es «visit».
+✘ C.palabra.centre#def: El revisor avisa: 'center' is the US spelling of the same word, so it is also correct.
+✘ C.palabra.grow#def: Puso «grown», la palabra es «grow».
+✘ C.palabra.mother#def: El revisor avisa: 'mum' (BrE) and 'mom' (AmE) fit the gap and the definition equally well. Dice que también valdría: «mum».
+✘ C.palabra.walk#frase: El revisor avisa: 'reach' is grammatical here but sounds odd with 'school'; 'on foot' is a strong cue that nearly gives the answer away.
+✘ C.palabra.walk#def: El revisor avisa: 'on foot' repeats the definition and gives the answer away.
+✘ C.palabra.mind#def: El revisor avisa: 'head' also fits the gap ('get that song out of my head'), so the sentence is ambiguous. 'head' does not match the definition, though.
+✘ C.palabra.office#frase: El revisor avisa: The 'a/an' hint leaves only vowel-initial options, so the student can eliminate most of the list without knowing the word. Consider writing 'a' or removing the hint.
+✘ C.palabra.stay#def: El revisor avisa: No time marker, so present and past both fit. Add 'yesterday' or 'every weekend'.
+✘ C.palabra.force#def: Puso «forced», la palabra es «force».
+✘ C.palabra.stop#def: El revisor avisa: 'Finish' is in the definition and fits the gap, but 'Finish talking' sounds odd as a request for silence. 'Stop' is the natural answer. Dice que también valdría: «Finish».
+✘ C.palabra.several#def: El revisor avisa: 'a few' fits the gap and the meaning, but it is a determiner rather than an adjective.
+✘ C.palabra.light#def: El revisor avisa: 'lighted' is correct but less common than 'lit'. Puso «lit», la palabra es «light».
+✘ C.palabra.remember#frase: El revisor avisa: Slight ambiguity: 'catch' (= didn't hear) could be misread here, but it does not mean 'can't remember'.
+✘ C.palabra.real#frase: El revisor avisa: 'legitimate' is borderline: it can mean genuine, but 'real' is the natural choice and 'genuine' would be the other natural option.
+✘ C.palabra.real#familia: El revisor avisa: 'unreal' can mean 'fake' in some contexts, but 'an unreal diamond' sounds odd and would usually be read as 'imaginary'.
+✘ C.palabra.real#def: El revisor avisa: La definición ('true; not imagined') describe el sentido de 'existente', pero la frase usa 'real' como 'auténtico, no falso'. Dice que también valdría: «genuine».
+✘ C.palabra.sit#def: Puso «sat», la palabra es «sit».
+✘ C.palabra.figure#def: El revisor avisa: La definición mezcla dos sentidos ('a number' y 'a shape of a person'); la frase usa solo el de cifra, y el hueco pide plural. Puso «figures», la palabra es «figure».
+✘ C.palabra.letter#def: El revisor avisa: La definición es ambigua: 'a written message' admite también 'email'; 'a sign like A, B or C' es otro sentido. Dice que también valdría: «email».
+✘ C.palabra.decide#def: El revisor avisa: 'choose' is in the definition and fits the gap equally well.
+✘ C.palabra.language#def: El revisor avisa: El hueco pide plural ('languages'); la definición describe la lengua en general. Puso «languages», la palabra es «language».
+✘ C.palabra.class#def: El revisor avisa: En inglés británico 'form' también significa grupo de alumnos del mismo curso; ambigüedad leve. Dice que también valdría: «form».
+✘ C.palabra.development#familia: El revisor avisa: Same sentence as C.palabra.development#frase, so both items test the same answer. Consider a different sentence for the word-family exercise.
+✘ C.palabra.development#def: El revisor avisa: 'growth' encaja en el hueco y en la definición igual de bien ('growth or change'). Dice que también valdría: «growth».
+✘ C.palabra.town#def: El revisor avisa: 'village' encaja en el hueco; la definición ('houses and shops, smaller than a city') no lo excluye del todo. Dice que también valdría: «village».
+✘ C.palabra.break#def: El revisor avisa: The gap needs the past participle. 'Smash' also fits the definition, though it implies more force. Puso «broken», la palabra es «break».
+✘ C.palabra.remain#def: El revisor avisa: 'Please stay seated' is more common than 'remain seated'; both fit.
+✘ C.palabra.top#def: Dice que también valdría: «summit», «peak».
+✘ C.palabra.win#def: El revisor avisa: The gap needs the past participle ('have won'), not the base form. Puso «won», la palabra es «win».
+✘ C.palabra.colour#frase: El revisor avisa: 'Mine is blue' gives the answer away, since it signals a colour.
+✘ C.palabra.involve#def: Puso «involves», la palabra es «involve».
+✘ C.palabra.reach#def: El revisor avisa: The definition gives two senses, and only the first ('arrive at') fits the sentence. The second ('stretch out your hand') does not. Consider splitting it. Puso «reached», la palabra es «reach».
+✘ C.palabra.social#def: El revisor avisa: The definition is loose. 'Social' here means relating to society or online communities, not only people living together.
+✘ C.palabra.period#def: El revisor avisa: 'Period' as a lesson is British English. 'Lesson' or 'class' are more natural here, and the definition gives two senses. Dice que también valdría: «lesson», «class».
+✘ C.palabra.note#def: El revisor avisa: The definition ('a short written message') does not match 'take notes', which means writing down information while listening. The gap needs the plural, 'notes'. Puso «notes», la palabra es «note». Dice que la definición no corresponde.
+✘ C.palabra.history#frase: El revisor avisa: Ambiguous: 'structure' and 'interior' also fit if the context is geology. Add a clearer context, e.g. 'in our history lesson'. Dice que también valdría: «structure», «interior».
+✘ C.palabra.create#def: El revisor avisa: "make" fits the gap and the definition almost as well; the sentence is ambiguous between them. Dice que también valdría: «make».
+✘ C.palabra.drive#def: Puso «drove», la palabra es «drive».
+✘ C.palabra.type#def: El revisor avisa: "What kind of phone" and "What sort of phone" are equally natural; the sentence does not force "type".
+✘ C.palabra.sound#def: El revisor avisa: "noise" fits equally well ("a strange noise"); the definition "something you hear" does not separate them. Dice que también valdría: «noise».
+✘ C.palabra.eye#def: El revisor avisa: The gap needs the plural "eyes"; the headword is singular. Puso «eyes», la palabra es «eye».
+✘ C.palabra.game#frase: El revisor avisa: The printed 'a/an' is a leftover. Use 'a' (game starts with a consonant) or drop it.
+✘ C.palabra.game#def: El revisor avisa: "Let's play a sport" is natural and the definition (activity with rules that you play) arguably fits sport too. Dice que también valdría: «sport».
+✘ C.palabra.political#frase: El revisor avisa: Several adjectives fit ('a powerful/harsh/comprehensive discussion'); 'about the elections' helps but does not leave 'political' as the only option. Dice que también valdría: «powerful», «harsh», «comprehensive».
+✘ C.palabra.receive#def: El revisor avisa: «get» también encaja en el hueco y en la definición; la clave debería aceptarlo. Dice que también valdría: «get».
+✘ C.palabra.moment#frase: El revisor avisa: Ambiguous: without context, 'Just a slice, please' (ordering food) also works. Dice que también valdría: «slice».
+✘ C.palabra.moment#def: El revisor avisa: «Just a second/minute, please» encaja igual de bien. «Minute» se acerca menos a «very short time». Dice que también valdría: «minute».
+✘ C.palabra.policy#def: El revisor avisa: "a no-phone rule" fits both the gap and the definition; "policy" is the intended word but "rule" is equally valid. Dice que también valdría: «rule».
+✘ C.palabra.further#frase: El revisor avisa: Weak distractors: the adverb list makes the answer guessable by elimination, though it is correct.
+✘ C.palabra.further#def: El revisor avisa: «Farther» es válido en inglés americano para la distancia. «Any longer» no encaja con la definición.
+✘ C.palabra.require#def: El revisor avisa: 'to need' describes 'needs' more directly than 'requires'; 'requires' is the formal version and fits the gap. Puso «requires», la palabra es «require».
+✘ C.palabra.general#frase: El revisor avisa: Ambiguous: 'a comprehensive idea of the plan' is grammatical and natural, although it implies a fuller understanding than 'a general idea'. Dice que también valdría: «comprehensive».
+✘ C.palabra.general#def: El revisor avisa: The definition has two senses. 'General' fits 'about most people or things' and 'vague'/'rough' fit 'not detailed'. Only 'general' covers both, so 'vague' and 'rough' may be accepted. Dice que también valdría: «vague», «rough».
+✘ C.palabra.appear#def: Puso «appeared», la palabra es «appear».
+✘ C.palabra.team#def: Dice que también valdría: «side».
+✘ C.palabra.easy#def: Dice que también valdría: «simple», «straightforward».
+✘ C.palabra.individual#frase: El revisor avisa: Ambiguous: 'comprehensive help' and 'prompt help' are both natural in this gap. Dice que también valdría: «comprehensive», «prompt».
+✘ C.palabra.black#frase: El revisor avisa: Weak: 'subtle' or 'questionable' could describe a dress, but not as natural colour-description; the gap is fine.
+✘ C.palabra.perhaps#frase: El revisor avisa: 'Often she missed the bus' is grammatical but changes the meaning to a habitual action, so it is not an alternative here.
+✘ C.palabra.perhaps#def: Dice que también valdría: «Possibly».
+✘ C.palabra.rule#def: El revisor avisa: The definition is singular. 'the rules' is the natural form in the gap; 'the rule' is grammatical but less natural. Puso «rules», la palabra es «rule». Dice que también valdría: «regulation».
+✘ C.palabra.produce#def: Dice que también valdría: «grow».
+✘ C.palabra.sell#def: Puso «sold», la palabra es «sell».
+✘ C.palabra.short#frase: El revisor avisa: «too short» habla de longitud, pero «you need bigger ones» habla de talla: la frase no encaja del todo.
+✘ C.palabra.short#def: El revisor avisa: Ambiguo: «too short» significa demasiado corto de largo, pero «you need bigger ones» apunta a la talla («too small»), que no encaja con la definición. Conviene cambiar la frase.
+✘ C.palabra.paper#frase: El revisor avisa: 'Write your name on the picture' is possible (a photo or drawing), so 'picture' is a second correct answer. Dice que también valdría: «picture».
+✘ C.palabra.paper#def: El revisor avisa: Definition describes the material, so 'sheet' (a piece of paper) also fits the gap. Dice que también valdría: «sheet».
+✘ C.palabra.human#frase: El revisor avisa: 'The powerful body is amazing' is grammatical and understandable, though less natural than 'human'. Dice que también valdría: «powerful».
+✘ C.palabra.computer#def: El revisor avisa: Un portátil u ordenador de sobremesa también encajan en el hueco y en la definición.
+✘ C.palabra.situation#frase: El revisor avisa: Several nouns fit this gap ('a difficult emotion', 'a difficult expansion', 'a difficult restoration'). 'situation' is the best answer, but the sentence gives little context. Dice que también valdría: «emotion», «expansion», «restoration».
+✘ C.palabra.activity#frase: El revisor avisa: "sights" is borderline ("outdoor sights" is possible) but unnatural for a camp. Not in alsoCorrect.
+✘ C.palabra.activity#def: El revisor avisa: Gap requires the plural after 'lots of'. 'sports' and 'games' also fit the definition loosely. Puso «activities», la palabra es «activity».
+✘ C.palabra.film#frase: El revisor avisa: "picture" meaning a film is dated but accepted in British English. Dice que también valdría: «picture».
+✘ C.palabra.film#def: Dice que también valdría: «movie».
+✘ C.palabra.shop#def: El revisor avisa: «Store» también encaja en la frase (en inglés británico se dice más «shop»). «Supermarket» encaja con la definición de forma amplia. Dice que también valdría: «store», «supermarket».
+✘ C.palabra.major#frase: El revisor avisa: "powerful" is grammatical but much less natural than "major"; "secondary" gives the wrong sense for tourism.
+✘ C.palabra.major#def: El revisor avisa: La definición («very important or big») encaja con varios adjetivos: «key», «important» y «leading» sirven igual en «a/an _____ industry». Dice que también valdría: «key», «important».
+✘ C.palabra.design#frase: El revisor avisa: "picture" is borderline; the natural phrase is "the picture on your T-shirt".
+✘ C.palabra.design#def: El revisor avisa: Con «the way something looks» en la definición, «style» y «look» encajan en «the _____ of your T-shirt». Dice que también valdría: «style», «look».
+✘ C.palabra.event#def: El revisor avisa: «The event of the year» suena forzado. La colocación natural es «the highlight of the year», que encaja mejor en el hueco pero no tiene la definición dada. Dice que también valdría: «highlight».
+✘ C.palabra.sometimes#def: El revisor avisa: «Not always» es una glosa demasiado amplia para «sometimes». «Once or twice a month» pide «rarely» o «hardly ever», no «sometimes». Dice que también valdría: «occasionally». Dice que la definición no corresponde.
+✘ C.palabra.carry#def: El revisor avisa: «Can you take this bag for me?» también encaja en el hueco y se acerca a la definición de «mover algo».
+✘ C.palabra.choose#def: El revisor avisa: El hueco exige el participio «chosen» (present perfect). La forma «choose» no es gramatical aquí; la clave debe escribirse como «chosen». Puso «chosen», la palabra es «choose».
+✘ C.palabra.decision#def: El revisor avisa: La definición usa «choice», que es sinónimo de la respuesta. «A hard choice» también encaja; la definición es casi circular.
+✘ C.palabra.certain#def: El revisor avisa: «Sure about that» encaja igual en el hueco. La segunda parte de la definición («some, but not named») solo corresponde a «certain».
+✘ C.palabra.forward#frase: El revisor avisa: 'Take one step aside' is also natural (move sideways), so the gap has two valid answers. Add context or drop 'aside'. Dice que también valdría: «aside».
+✘ C.palabra.main#frase: El revisor avisa: Bare question 'What's the ___ idea of the text?' Grammatically 'secondary', 'subtle' or 'questionable' also fit and give a meaningful question, though not the one asked. The gap needs context (e.g. 'not the supporting ideas') to make 'main' the only fit.
+✘ C.palabra.main#def: Dice que también valdría: «key», «central», «principal».
+✘ C.palabra.bear#def: El revisor avisa: Definición ambigua: 'stand' y 'tolerate' también encajan con 'accept something unpleasant'. Conviene precisar, p. ej. 'to endure something painful or unpleasant'; o usar 'stand' en la frase con 'I have never stood so much pain' (menos natural). 'Bear' con 'so much pain' suena bien en uso formal. Dice que también valdría: «stand», «tolerate».
+✘ C.palabra.cut#def: El revisor avisa: La frase 'I have cut my hair short' es correcta, pero la definición describe el acto de dividir, no el resultado; el hueco admite también 'had cut' o 'have had my hair cut' (este último cambia la estructura). Aceptable.
+✘ C.palabra.describe#frase: El revisor avisa: Bare imperative with no context. 'Welcome your best friend' and 'Specify your best friend' are odd but possible, so a short context (e.g. a writing task instruction) would make the answer clearer.
+✘ C.palabra.describe#def: El revisor avisa: La frase es una orden ('_____ your best friend.') y la respuesta tiene que estar en mayúscula inicial; en un examen conviene aceptar 'describe' en minúscula también. Es un imperativo; el resto de la frase es natural.
+✘ C.palabra.strong#def: El revisor avisa: «Having a lot of power» es una glosa vaga. Para piernas se refiere a fuerza física («able to carry or lift heavy things»).
+✘ C.palabra.rise#def: El revisor avisa: Sin marcar el tiempo verbal, el hueco pide participio ('have _____'), así que 'risen' es la forma correcta ('have risen'); 'rise' en presente perfecto no encaja. El verbo 'rise' es intransitivo y 'risen' es la respuesta exacta. Puso «risen», la palabra es «rise».
+✘ C.palabra.girl#def: El revisor avisa: Hay que escribir en plural ('fifteen girls'); la definición está en singular, pero el hueco pide plural. Puso «girls», la palabra es «girl».
+✘ C.palabra.maybe#frase: El revisor avisa: 'Well', 'okay' and 'yeah' also open this sentence grammatically, but they signal agreement rather than the tentative meaning of 'maybe'. Add context (e.g. a reply to 'Can we go tomorrow?') to make 'maybe' the only fit.
+✘ C.palabra.maybe#def: El revisor avisa: Es un adverbio de frase, y en el hueco inicial va con mayúscula. 'Perhaps' encaja igual de bien.
+✘ C.palabra.community#def: El revisor avisa: 'The community organised' es válido en inglés británico (colectivo). La definición menciona 'the people who live in an area', lo que sí encaja.
+✘ C.palabra.else#def: El revisor avisa: La definición 'other; more' no describe bien 'else' en esta frase: 'else' significa 'adicional, otro distinto'. 'More' no es sinónimo de 'else'. Mejor: 'in addition to what has been mentioned'. Dice que la definición no corresponde.
+✘ C.palabra.particular#def: El revisor avisa: «Specific» encaja en el hueco y en la definición «this one and not another». Dice que también valdría: «specific».
+✘ C.palabra.role#def: El revisor avisa: «The main part in the play» es igual de natural. La clave debe aceptar «part».
+✘ C.palabra.join#def: El revisor avisa: La definición mezcla dos sentidos ('become a member of' y 'go with others'); para la frase vale el primero. 'Join' en 'to join the club' es correcto.
+✘ C.palabra.difficult#frase: El revisor avisa: 'subtle' (matizado) también puede valer. 'powerful' y 'secondary' son raros aquí. Sin contexto, la frase es una opinión; un contraste la haría más firme. Dice que también valdría: «subtle».
+✘ C.palabra.difficult#def: Dice que también valdría: «hard».
+✘ C.palabra.detail#frase: El revisor avisa: 'figures' (cifras) también encaja con otro sentido. 'details' es la respuesta más natural. Dice que también valdría: «figures».
+✘ C.palabra.detail#def: El revisor avisa: The gap needs the plural 'details' after 'all the'. The definition is written for the singular. Puso «details», la palabra es «detail».
+✘ C.palabra.action#def: El revisor avisa: The definition is very broad; 'doing something' fits many nouns. 'It's time for action' is idiomatic.
+✘ C.palabra.eat#def: El revisor avisa: The definition is for the base verb 'eat', but the gap needs the past participle 'eaten' after 'had already'. The key must be 'eaten'. Puso «eaten», la palabra es «eat».
+✘ C.palabra.phone#def: El revisor avisa: «Mobile» (británico) y «cell phone» (americano) encajan igual de bien en el hueco. La definición describe un teléfono en general. Dice que también valdría: «mobile».
+✘ C.palabra.draw#def: El revisor avisa: The gap needs the past simple 'drew', but the definition is for the base verb. 'Sketched' fits the gap and is close in meaning. Puso «drew», la palabra es «draw».
+✘ C.palabra.date#def: El revisor avisa: The definition gives two senses. Only the calendar sense ('day of the month') fits the gap.
+✘ C.palabra.practice#def: El revisor avisa: 'Training' fits the definition and the gap about as well as 'practice'.
+✘ C.palabra.model#def: El revisor avisa: 'Replica' fits the gap, though it need not be small. The definition gives two senses; only the first fits the gap. Dice que también valdría: «replica».
+✘ C.palabra.raise#def: Dice que también valdría: «lift».
+✘ C.palabra.customer#def: Puso «customers», la palabra es «customer».
+✘ C.palabra.explain#frase: El revisor avisa: 'Can you specify the rules?' is also acceptable, so the gap has two fits. Dice que también valdría: «specify».
+✘ C.palabra.explain#def: El revisor avisa: «Can you clarify the rules?» fits the gap too, and «to make something clear» describes «clarify» slightly better.
+✘ C.palabra.economic#frase: El revisor avisa: «structural problems» también suena natural aquí; el inciso («prices are high and many people have no job») inclina a «economic», pero no lo deja cerrado. Dice que también valdría: «structural».
+✘ C.palabra.site#frase: El revisor avisa: 'A famous historical structure' is equally natural. 'Picture' is borderline and was left out. Dice que también valdría: «structure».
+✘ C.palabra.site#def: El revisor avisa: La definición es vaga; «a place where something is» sirve también para «place». Dice que también valdría: «place».
+✘ C.palabra.approach#def: El revisor avisa: El hueco pide el pasado («approached»); el alumno debe ponerlo en pasado. Puso «approached», la palabra es «approach».
+✘ C.palabra.teacher#def: Dice que también valdría: «tutor».
+✘ C.palabra.charge#def: El revisor avisa: La definición recoge dos sentidos; «recharge» solo encaja con el de la batería.
+✘ C.palabra.sign#frase: El revisor avisa: 'The authority says «No swimming»' is also grammatical and plausible if the context is an official ban. Adding a location such as 'The sign on the gate says' would remove the ambiguity. Dice que también valdría: «authority».
+✘ C.palabra.sign#def: Dice que también valdría: «notice».
+✘ C.palabra.claim#def: El revisor avisa: El hueco pide el pasado («claimed»). «Said» encaja en la frase, pero no transmite la idea de dudar de que sea verdad, que sí tiene «claim». Puso «claimed», la palabra es «claim».
+✘ C.palabra.travel#def: El revisor avisa: «I'd love to go abroad» fits the gap and the definition equally well. Dice que también valdría: «go».
+✘ C.palabra.enjoy#def: El revisor avisa: «Did you like the film?» is natural. «Enjoy» matches the definition more closely.
+✘ C.palabra.nice#frase: El revisor avisa: The stem 'Have a/an _____ weekend!' shows both articles, which is clumsy and suggests an article choice that does not exist. Use 'Have a _____ weekend!' instead.
+✘ C.palabra.nice#def: El revisor avisa: The definition is itself a synonym of «nice» («pleasant»), and several other adjectives fit «Have a ___ weekend!». The gap is open to many answers. Dice que también valdría: «pleasant», «great».
+✘ C.palabra.amount#def: El revisor avisa: «A large quantity of water» fits equally well. Dice que también valdría: «quantity».
+✘ C.palabra.picture#def: El revisor avisa: «Look at the photo/image and describe…» also fits. The definition includes «photo», so the gap is ambiguous. Dice que también valdría: «image», «photo».
+✘ C.palabra.boy#def: El revisor avisa: The gap needs the plural "boys", while the definition is singular. Accept only "boys", not "boy". Puso «boys», la palabra es «boy».
+✘ C.palabra.happy#def: Dice que también valdría: «content».
+✘ C.palabra.act#frase: El revisor avisa: 'Halt' is intransitive here ('stop'), so it is borderline but grammatical. The sentence is vague enough to allow it. Dice que también valdría: «halt».
+✘ C.palabra.act#familia: El revisor avisa: Two distractors are not English words ('inactivement', 'actation'). 'Action' needs 'take' and 'active'/'actively' need 'be' or a verb before them, so they fail for grammatical reasons rather than meaning.
+✘ C.palabra.act#def: El revisor avisa: The definition gives two senses (to do something; to perform in a play or film). The sentence only uses the first, so the second is not needed.
+✘ C.palabra.quality#frase: El revisor avisa: 'The restoration of the photos is excellent' is grammatical and makes sense, so two options fit. Dice que también valdría: «restoration».
+✘ C.palabra.quality#def: Dice que también valdría: «standard».
+✘ C.palabra.project#def: El revisor avisa: «We're doing an assignment on volcanoes» is natural in British school English and fits the definition.
+✘ C.palabra.opportunity#def: Dice que también valdría: «chance».
+✘ C.palabra.road#frase: El revisor avisa: 'Cross the glacier' is grammatical and makes sense, so 'glacier' is also acceptable. Dice que también valdría: «glacier».
+✘ C.palabra.road#def: Dice que también valdría: «street».
+✘ C.palabra.wear#def: Puso «wore», la palabra es «wear».
+✘ C.palabra.fund#frase: El revisor avisa: 'We raised pounds for the trip' is borderline: 'pounds' works as money only in British English and only informally, without a number. Probably not accepted.
+✘ C.palabra.fund#def: El revisor avisa: «money» también encaja en el hueco; la definición pide «for a special purpose», que «money» no expresa. Puso «funds», la palabra es «fund». Dice que también valdría: «money».
+✘ C.palabra.rest#def: El revisor avisa: «You need some sleep» fits the sentence. «Some breaks» fits the gap too, and «a time when you relax» is close to «a break». Dice que también valdría: «sleep».
+✘ C.palabra.kid#frase: El revisor avisa: 'Relatives' and 'creatures' are grammatical and could fit depending on context, though 'kids' is the most natural. Dice que también valdría: «relatives», «creatures».
+✘ C.palabra.kid#def: El revisor avisa: «children» encaja en el hueco y en el significado, pero no es informal; la definición pide «(informal)» y eso lo distingue de «kids». Puso «kids», la palabra es «kid».
+✘ C.palabra.measure#frase: El revisor avisa: Minor ambiguity: 'specify' could fit in a technical or form context ('Specify the length of the table'), but 'measure' is the clear answer.
+✘ C.palabra.kill#def: Puso «kills», la palabra es «kill».
+✘ C.palabra.serve#def: El revisor avisa: La definición da dos sentidos («give food or drinks; to work for someone»); el hueco solo usa el primero. Conviene acotarla para no confundir. Puso «served», la palabra es «serve».
+✘ C.palabra.certainly#def: El revisor avisa: «definitely» también encaja en el hueco y en la definición. Dice que también valdría: «definitely».
+✘ C.palabra.teach#familia: El revisor avisa: No option is correct. 'My father' needs 'teaches' (present) or 'taught' (past); bare 'teach' is ungrammatical here, and neither inflected form is offered. The item has no valid answer. Rewrite the sentence so a noun fits, e.g. 'My father is a good _____', with 'teacher' as the answer.
+✘ C.palabra.teach#def: Puso «taught», la palabra es «teach».
+✘ C.palabra.security#def: El revisor avisa: En «Airport security» el sentido es el de personal o controles, no «protección frente a peligros o delitos» de la definición. La definición es correcta para la palabra, pero no describe el uso del hueco.
+✘ C.palabra.benefit#def: El revisor avisa: La frase pide plural («many»), así que la respuesta es la forma plural. Puso «benefits», la palabra es «benefit».
+✘ C.palabra.trade#frase: El revisor avisa: Weak fit: 'Expansion between the islands and Africa is growing' is grammatical but odd. 'Trade' is clearly better. Consider rewording to 'Trade links between...' to avoid doubt. Dice que también valdría: «expansion».
+✘ C.palabra.risk#def: Dice que también valdría: «chance».
+✘ C.palabra.focus#def: El revisor avisa: «Concentrate on the main idea of the text» fits the gap and the definition equally well.
+✘ C.palabra.space#def: Dice que también valdría: «room».
+✘ C.palabra.realise#def: El revisor avisa: Solo cambia la ortografía (británica/americana).
+✘ C.palabra.usually#frase: El revisor avisa: «I mostly walk to school» también es natural; con «usually» y «mostly» la frase admite dos respuestas. Dice que también valdría: «mostly».
+✘ C.palabra.usually#def: El revisor avisa: «Normally» and «generally» fit the gap and «in most cases» equally well.
+✘ C.palabra.data#frase: El revisor avisa: Ambiguous: 'The statistic shows...' is natural and also fits. Also, 'data' with a singular verb is accepted in modern usage but disputed by prescriptive examiners. Dice que también valdría: «statistic».
+✘ C.palabra.data#def: El revisor avisa: «The figures show» and «the statistics show» fit the sentence and the definition. «The data shows» with a singular verb is accepted in modern usage, but «data show» is the traditional form and an examiner may flag it.
+✘ C.palabra.address#def: El revisor avisa: La definición describe la dirección postal (dónde vive alguien), pero la frase habla de la dirección de correo electrónico. Cambiar la definición (p. ej. «the details you use to receive messages») o la frase («What's your home _____?»).
+✘ C.palabra.chance#def: El revisor avisa: The first sense in the definition is 'opportunity', which also fits the gap. Dice que también valdría: «opportunity».
+✘ C.palabra.accept#frase: El revisor avisa: Ambiguous: 'She cancelled the invitation' is grammatical and plausible without context. Add context, e.g. 'She ___ the invitation to the wedding by email.' Dice que también valdría: «cancelled».
+✘ C.palabra.accept#def: Puso «accepted», la palabra es «accept».
+✘ C.palabra.technology#frase: El revisor avisa: Ambiguous: "Software makes life easier" is equally natural. Only one option should fit. Dice que también valdría: «software».
+✘ C.palabra.technology#def: El revisor avisa: The definition is narrower than the word: technology also covers methods and techniques, not only machines and computers.
+✘ C.palabra.choice#frase: El revisor avisa: "You have no choice" is the idiom. "You have no authority" is grammatical, but the bare sentence is weak without context. Dice que también valdría: «authority».
+✘ C.palabra.choice#def: El revisor avisa: «You have no option» and «You have no alternative» fit the gap. «You have no choice» is a fixed phrase, so this item is ambiguous. Dice que también valdría: «option», «alternative».
+✘ C.palabra.save#frase: El revisor avisa: "I'm saving for a new bike" is the natural phrase. "I'm planning for a new bike" is weaker but possible. Dice que también valdría: «planning».
+✘ C.palabra.save#def: Puso «saving», la palabra es «save».
+✘ C.palabra.common#def: El revisor avisa: «It's a typical mistake» fits well. «A frequent mistake» is acceptable but less natural. Dice que también valdría: «typical», «frequent».
+✘ C.palabra.total#frase: El revisor avisa: Weak item: "The ___ is 25 euros" has no context, so several concrete nouns (software, a picture, an axe) can cost 25 euros. Add context such as "The ___ on the receipt is 25 euros". Dice que también valdría: «software», «picture», «axe».
+✘ C.palabra.total#def: El revisor avisa: «The sum is 25 euros» and «The amount is 25 euros» fit the gap and the definition.
+✘ C.palabra.listen#frase: El revisor avisa: "Welcome to the recording" is a marginal intro phrase that a native could accept. Otherwise the item works. Dice que también valdría: «welcome».
+✘ C.palabra.wrong#def: Dice que también valdría: «incorrect».
+✘ C.palabra.complete#def: Dice que también valdría: «finish».
+✘ C.palabra.lie#def: El revisor avisa: The gap needs the past form (lay); 'was lying' is also grammatical and means the same.
+✘ C.palabra.reduce#def: Dice que también valdría: «decrease».
+✘ C.palabra.personal#def: El revisor avisa: The second sentence says 'private life', which repeats the word 'private' and hints at the answer. 'Private' also fits the gap, and the definition 'belonging to one person' is a weak gloss for 'personal'. Dice que también valdría: «private».
+✘ C.palabra.animal#frase: El revisor avisa: 'Mine is the dog' reads naturally only with 'animal'. With 'picture' it means a picture of a dog, so 'picture' is a weak second answer. Dice que también valdría: «picture».
+✘ C.palabra.patient#frase: El revisor avisa: 'The doctor has many relatives' is grammatical and meaningful. Add a clinical context, e.g. 'The doctor has many ___ to see this morning.' Dice que también valdría: «relatives».
+✘ C.palabra.patient#def: Puso «patients», la palabra es «patient».
+✘ C.palabra.current#frase: El revisor avisa: 'the harsh situation' is acceptable, so 'harsh' is a weak distractor. Dice que también valdría: «harsh».
+✘ C.palabra.current#def: Dice que también valdría: «present».
+✘ C.palabra.exist#frase: El revisor avisa: 'Do you think aliens arrive/reproduce?' is grammatical and plausible. Add context, e.g. 'Do you think aliens ___, or is it all science fiction?' Dice que también valdría: «arrive», «reproduce».
+✘ C.palabra.fight#def: El revisor avisa: The sentence means an argument ('fought over the remote'), but the definition only mentions using force. The definition is accurate for 'fight' but narrower than the sentence's sense. Puso «fought», la palabra es «fight».
+✘ C.palabra.leader#frase: El revisor avisa: 'a natural psychologist' is grammatical but unusual, so it is a weak distractor. Dice que también valdría: «psychologist».
+✘ C.palabra.fine#def: El revisor avisa: Several answers fit ('Good, thanks' / 'Okay, thanks'). 'Fine' is the standard reply. Dice que también valdría: «good», «okay».
+✘ C.palabra.street#def: El revisor avisa: Several words fit the gap and the definition. Dice que también valdría: «road», «avenue».
+✘ C.palabra.former#def: El revisor avisa: 'A past student' is also natural. 'Former' is the more formal, standard choice. Dice que también valdría: «past».
+✘ C.palabra.contact#def: El revisor avisa: 'Stay in touch' is the fixed phrase and fits the definition equally well. Dice que también valdría: «touch».
+✘ C.palabra.particularly#frase: El revisor avisa: 'pretty' is borderline: 'I'm not pretty hungry' is informal American usage and is not a natural substitute for 'particularly', so I left it out.
+✘ C.palabra.particularly#def: El revisor avisa: In the negative, 'not particularly' means 'not very'. The definition 'more than usual' describes the positive sense, not this one. 'Very' and 'especially' also fit the gap, so the item is ambiguous. Dice que también valdría: «especially». Dice que la definición no corresponde.
+✘ C.palabra.sport#def: El revisor avisa: 'Game' or 'activity' also fit the gap and the definition. Dice que también valdría: «game», «activity».
+✘ C.palabra.prepare#def: Puso «preparing», la palabra es «prepare».
+✘ C.palabra.discuss#familia: El revisor avisa: The item barely tests word families. The distractors are invented words that are easy to rule out, and the sentence frame 'Discuss the question' requires a verb, so the answer is almost given away. 'discussion' is a real noun a learner might wrongly pick. A better frame would be 'Let's have a ___ about the question' (discussion).
+✘ C.palabra.discuss#def: El revisor avisa: 'Discuss' is a transitive imperative with no preposition; 'Talk about' also fits the gap. Dice que también valdría: «Talk about».
+✘ C.palabra.response#def: El revisor avisa: 'Answer' and 'reply' fit the gap and the definition equally well.
+✘ C.palabra.voice#frase: El revisor avisa: 'she should be a singer' points almost directly to the answer.
+✘ C.palabra.piece#def: El revisor avisa: 'A piece of cake' is only one of several options. 'Slice', 'bit' and 'portion' also fit both the gap and the definition, so the definition needs to be more specific. Dice que también valdría: «bit», «portion».
+✘ C.palabra.suppose#def: El revisor avisa: «guess» es más informal y también puede significar «adivinar»; la definición encaja mejor con «suppose». Dice que también valdría: «guess».
+✘ C.palabra.apply#def: Puso «applied», la palabra es «apply».
+✘ C.palabra.president#def: El revisor avisa: La definición es muy general: «leader» también encaja. Conviene acotar la definición (p. ej., «the head of a republic or of some organisations»). Dice que también valdría: «leader».
+✘ C.palabra.compare#def: El revisor avisa: Es imperativo: la forma es «Compare» con mayúscula inicial.
+✘ C.palabra.court#def: El revisor avisa: La definición recoge dos sentidos de la misma palabra; el hueco solo se refiere al deporte. Aceptable, pero conviene que la frase deje clara la pista.
+✘ C.palabra.police#def: El revisor avisa: «police» es plural (verbo en plural: «The police are…»). La frase «Call the police!» es correcta.
+✘ C.palabra.store#def: El revisor avisa: En inglés británico (que usamos) la definición «a shop» corresponde a «shop»; «store» también encaja en el hueco, sobre todo en inglés americano. Puso «shop», la palabra es «store».
+✘ C.palabra.poor#def: El revisor avisa: «hard up» (coloquial) también encaja con la definición.
+✘ C.palabra.laugh#def: El revisor avisa: Hay que poner el pasado «laughed» (la forma base es «laugh»); el hueco pide pasado simple. Puso «laughed», la palabra es «laugh».
+✘ C.palabra.arm#frase: El revisor avisa: 'broke his heart' is a valid idiom that fits the gap, so 'heart' is a second correct answer.
+✘ C.palabra.employee#def: El revisor avisa: Gap needs the plural 'employees'. 'Workers' fits as well. Puso «employees», la palabra es «employee».
+✘ C.palabra.manage#def: El revisor avisa: The definition gives two senses; only 'to succeed in doing something difficult' fits 'manage to finish'.
+✘ C.palabra.simply#frase: El revisor avisa: Without context, 'mostly' and 'often' also fit grammatically with a different meaning. The gap needs context to be unambiguous. Dice que también valdría: «mostly», «often».
+✘ C.palabra.simply#def: El revisor avisa: In 'I simply don't understand' the word means 'completely/really' (emphasis). The definition 'only; in a simple way' does not cover that sense. Change the sentence or the definition. Dice que la definición no corresponde.
+✘ C.palabra.firm#def: El revisor avisa: Definition is accurate but very broad. 'Law firm' is the only natural collocation for the gap.
+✘ C.palabra.cell#def: El revisor avisa: Gap needs the plural 'cells'. The definition is for the first sense only, which is the one tested. Puso «cells», la palabra es «cell».
+✘ C.palabra.fast#def: El revisor avisa: 'Quick' and 'speedy' also fit the gap and the definition. Dice que también valdría: «quick», «speedy».
+✘ C.palabra.attack#def: El revisor avisa: Gap needs the past form 'attacked'. 'Bit' also fits the gap, and the definition does not say 'bite', so the sentence is ambiguous. Puso «attacked», la palabra es «attack».
+✘ C.palabra.surprise#frase: El revisor avisa: 'I didn't know you were coming' nearly gives the answer away.
+✘ C.palabra.feature#def: El revisor avisa: Gap needs the plural 'features' ('some cool features'). Puso «features», la palabra es «feature».
+✘ C.palabra.pretty#frase: El revisor avisa: 'The test was consistently easy' is also acceptable. Reword the sentence or replace the distractor. Dice que también valdría: «consistently».
+✘ C.palabra.pretty#def: El revisor avisa: "Quite" fits the gap too, and the definition uses "quite" itself, so the word is almost given away. The informal label is the only thing that separates them.
+✘ C.palabra.recently#def: El revisor avisa: 'Just' fits the gap and is close to 'not long ago', though it means 'a very short time ago'.
+✘ C.palabra.affect#frase: El revisor avisa: Ambiguous: without context the weather could help or harm the mood, so 'stimulates' and 'undermines' also fit loosely. Dice que también valdría: «stimulates», «undermines».
+✘ C.palabra.affect#def: El revisor avisa: La definición es amplia: 'change' e 'influence' valen para varios verbos. 'affects' es la respuesta más precisa. Puso «affects», la palabra es «affect».
+✘ C.palabra.drop#def: Puso «dropped», la palabra es «drop».
+✘ C.palabra.recent#familia: El revisor avisa: Four of the six options are not real words (recentation, recentment, recentity, recentful), so elimination gives the answer away. Only 'recently' is a real distractor, and it is wrong here.
+✘ C.palabra.relate#def: El revisor avisa: 'to connect' es una definición vaga; el sentido que encaja con la frase es 'relate to' (entender los sentimientos de alguien).
+✘ C.palabra.official#frase: El revisor avisa: Ambiguous: without context 'principal' and 'sole' also fit. 'Official' is also a questionable claim for Spain, which has co-official languages. Dice que también valdría: «principal», «sole».
+✘ C.palabra.financial#def: El revisor avisa: "Money problems" is more natural than any adjective here, but the gap needs an adjective, so "financial" is the right answer.
+✘ C.palabra.campaign#def: El revisor avisa: 'programme' y 'drive' también encajan en la frase y en la definición. Dice que también valdría: «programme», «drive».
+✘ C.palabra.private#frase: El revisor avisa: The 'a/an' in the sentence is a template artifact and looks like a formatting error. It should read 'This is a _____ beach'.
+✘ C.palabra.private#def: El revisor avisa: 'exclusive' encaja en el hueco, pero 'private' es más exacto con 'one person or group only'.
+✘ C.palabra.pause#def: El revisor avisa: La frase dice 'long' y la definición dice 'a short stop'. Se contradicen: mejor 'There was a short pause' o cambiar la definición. Dice que también valdría: «break».
+✘ C.palabra.forget#frase: El revisor avisa: 'forgeted' is not a word, so it is a trivial distractor. 'Forgot' and 'forget' are the real distractors and are wrong here.
+✘ C.palabra.forget#def: Puso «forgotten», la palabra es «forget».
+✘ C.palabra.worry#frase: El revisor avisa: 'Quake' (tremble with fear) is literary but grammatical and close in meaning. 'Moan' is a different meaning (complain), so it is not accepted. Dice que también valdría: «quake».
+✘ C.palabra.worry#def: El revisor avisa: The definition is loose. "Worry" means to feel anxious or uneasy about something, not just to think about problems.
+✘ C.palabra.summer#def: El revisor avisa: 'The hottest season' no es cierto en todo el mundo (en el hemisferio sur es invierno); aceptable como definición general.
+✘ C.palabra.drink#def: El revisor avisa: The gap needs the past participle after 'has'. The definition is for the base verb 'drink'. Puso «drunk», la palabra es «drink».
+✘ C.palabra.opinion#def: El revisor avisa: 'In my view' fits the gap and the definition equally well. Dice que también valdría: «view».
+✘ C.palabra.represent#def: El revisor avisa: The gap has no time marker, so past 'represented' is also grammatical. The definition is for the base verb. Puso «represents», la palabra es «represent».
+✘ C.palabra.key#def: El revisor avisa: 'my keys' fits the gap as well as 'my key'. The definition describes the singular noun.
+✘ C.palabra.inside#def: El revisor avisa: 'Let's go in' is also natural, but the definition describes location, which fits 'inside' better.
+✘ C.palabra.manager#def: El revisor avisa: "Owner" also fits both the gap and the definition, so the question is ambiguous. "The manager of the shop" is the more natural choice. Dice que también valdría: «owner».
+✘ C.palabra.international#frase: El revisor avisa: 'secondary' also fits ('a secondary school with students from thirty countries'), so the item has two correct answers. Dice que también valdría: «secondary».
+✘ C.palabra.contain#def: Puso «contains», la palabra es «contain».
+✘ C.palabra.notice#def: El revisor avisa: 'see' and 'spot' also fit the gap. The definition itself uses 'see', so the item is ambiguous. Dice que también valdría: «see», «spot».
+✘ C.palabra.wonder#def: El revisor avisa: 'want to know' is a loose gloss, but 'wonder' is the only fit.
+✘ C.palabra.structure#frase: El revisor avisa: Borderline distractors: 'expansion' (plan the expansion of an essay) and 'syntax' are odd but not impossible. 'structure' is clearly the best fit.
+✘ C.palabra.structure#def: El revisor avisa: 'organisation' fits the gap and overlaps with the definition.
+✘ C.palabra.section#def: El revisor avisa: 'Read the first part' also fits. Without a context such as a book or a text, 'chapter' or 'section' cannot be ruled out. Dice que también valdría: «part».
+✘ C.palabra.exactly#def: El revisor avisa: "Precisely" fits both the gap and the definition. "Completely correct" is a loose gloss for the adverb. Dice que también valdría: «precisely».
+✘ C.palabra.plant#frase: El revisor avisa: "Water the violets every day" is natural, so "violets" is also acceptable. The gap may need a tighter context. Dice que también valdría: «violets».
+✘ C.palabra.plant#def: El revisor avisa: La definición es demasiado amplia: también describe árboles y flores, así que el hueco admite varias respuestas. Dice que también valdría: «tree», «flower».
+✘ C.palabra.paint#def: Puso «painted», la palabra es «paint».
+✘ C.palabra.worker#def: El revisor avisa: La definición es vaga: «a person who works» vale también para «employee». Plural necesario en el hueco. Puso «workers», la palabra es «worker».
+✘ C.palabra.press#def: El revisor avisa: «Push the button to start» también encaja en el hueco y en la definición. Dice que también valdría: «push».
+✘ C.palabra.whatever#def: El revisor avisa: El tipo indicado («adverb») es incorrecto: aquí «whatever» funciona como pronombre (objeto de «eat»). «Anything» también encaja. Dice que también valdría: «anything».
+✘ C.palabra.necessary#frase: El revisor avisa: "Is it legitimate to bring a dictionary?" is grammatical but asks whether it is allowed, not whether it is needed. It is a near-miss distractor, so the sentence could be ambiguous.
+✘ C.palabra.necessary#def: El revisor avisa: "Essential" and "required" both fit the gap. "Needed" from the definition does not fit the frame "Is it ___ to bring..." without changes.
+✘ C.palabra.growth#frase: El revisor avisa: "Sleep is important for restoration" is acceptable (restoring the body), so "restoration" is a second possible answer. Dice que también valdría: «restoration».
+✘ C.palabra.evening#def: El revisor avisa: La definición («end of the day, before night») es algo imprecisa para «evening»; funciona, pero conviene afinarla.
+✘ C.palabra.various#def: El revisor avisa: «Several» encaja en el hueco y en parte de la definición (la palabra «different» de la definición no la cubre). Casi intercambiables aquí. Dice que también valdría: «several».
+✘ C.palabra.catch#def: El revisor avisa: Forma en pasado («caught»), correcta para el hueco. «Grabbed» también encaja, aunque «grab» no implica necesariamente que algo se mueva. Puso «caught», la palabra es «catch».
+✘ C.palabra.skill#def: El revisor avisa: «Ability» encaja en el hueco y en la definición, aunque «skill» implica haberlo entrenado. Dice que también valdría: «ability».
+✘ C.palabra.attempt#frase: El revisor avisa: 'Pass on' means 'decline', so 'passed on her first attempt' reads as if she skipped it. 'Passed first time' or 'passed at her first attempt' is clearer.
+✘ C.palabra.attempt#def: El revisor avisa: "She passed on her first attempt" reads as if she declined her first try, because "pass on" means to decline. Rewrite as "She passed the test at her first attempt" or "She passed first time".
+✘ C.palabra.son#def: El revisor avisa: The gap needs the plural "sons". "Boys" also fits the gap but is a looser word for a male child. Puso «sons», la palabra es «son».
+✘ C.palabra.simple#frase: El revisor avisa: La segunda parte («anyone can answer it») casi define la respuesta, así que la pista es demasiado directa.
+✘ C.palabra.simple#def: Dice que también valdría: «easy», «straightforward».
+✘ C.palabra.medium#frase: El revisor avisa: 'a/an' is unnecessary here: 'medium' starts with a consonant sound, so only 'a' is possible. Writing 'I'd like a ___ pizza' is cleaner.
+✘ C.palabra.average#def: El revisor avisa: The gap uses the arithmetic sense ('average age'), not the 'usual or typical' sense. 'mean' also fits the arithmetic sense. Dice que también valdría: «mean».
+✘ C.palabra.management#frase: El revisor avisa: Borderline: 'Time structure is key' is understandable but unnatural, so it is not listed as correct. Only 'management' is idiomatic.
+✘ C.palabra.management#familia: El revisor avisa: The distractors 'manageful' and 'manageation' are not words, so they are trivially wrong. Use real derivations (e.g. 'manageable' is a real distractor but is an adjective and does not fit).
+✘ C.palabra.management#def: El revisor avisa: The definition ('control of a business') does not match the sense in 'Time management' (organising one's own time).
+✘ C.palabra.establish#frase: El revisor avisa: 'Merged' and 'cancelled' also fit 'The school was ___ in 1950'. Add context (e.g. 'The school was ___ by the local council in 1950'). Dice que también valdría: «merged», «cancelled».
+✘ C.palabra.establish#def: El revisor avisa: The gap needs the past participle 'established', not the infinitive. 'founded' also fits. Puso «established», la palabra es «establish».
+✘ C.palabra.final#def: El revisor avisa: "Last" fits the gap and is the word given in the definition, so "final" and "last" are interchangeable here. Dice que también valdría: «last».
+✘ C.palabra.fit#def: El revisor avisa: 'in shape' also fits the gap ('get in shape'). 'healthy' fits the gap but covers only part of the definition.
+✘ C.palabra.image#def: Dice que también valdría: «picture».
+✘ C.palabra.size#frase: El revisor avisa: Slightly unnatural: 'What size do you wear?' is more common in shops. 'What size are you?' is still acceptable.
+✘ C.palabra.size#def: El revisor avisa: «What size are you?» suele entenderse como talla de ropa; con el sentido de la definición resulta ambiguo. Mejor una frase como «The _____ of the room is 20 square metres».
+✘ C.palabra.behaviour#def: Dice que también valdría: «conduct».
+✘ C.palabra.addition#def: El revisor avisa: «In addition» es un conector («además»), no el sustantivo de la definición. Mejor: «We bought a new lamp as an _____ to the living room».
+✘ C.palabra.determine#frase: El revisor avisa: 'specify' and 'reach' are weak, unnatural alternatives here. 'determine' is clearly the best fit.
+✘ C.palabra.determine#def: Dice que también valdría: «establish».
+✘ C.palabra.station#def: El revisor avisa: Con «bus _____» caben «stop» y «station». La definición encaja mejor con «stop» (parada), pero «bus station» (estación de autobuses) también sirve. Conviene aclararlo o cambiar la frase. Puso «stop», la palabra es «station».
+✘ C.palabra.population#def: El revisor avisa: La cifra es antigua: Tenerife ronda ya el millón de habitantes. Mejor no dar una cifra concreta o ponerla al día.
+✘ C.palabra.environment#frase: El revisor avisa: 'We must protect the habitat' is also natural, especially for animals or nature. Add context (e.g. 'the planet' vs. 'the animals') to avoid ambiguity. Dice que también valdría: «habitat».
+✘ C.palabra.environment#def: El revisor avisa: «Nature» también encaja en la frase con el primer sentido de la definición. Dice que también valdría: «nature».
+✘ C.palabra.production#frase: El revisor avisa: Vague sentence: 'Banana production' is a stretch without context. 'expansion' is a marginal alternative.
+✘ C.palabra.contract#def: Dice que también valdría: «agreement».
+✘ C.palabra.comment#frase: El revisor avisa: Leftover 'a/an' in the sentence is confusing and unnatural. Remove it, leaving 'Leave a _____ below the video.' or 'Leave _____ below the video.'
+✘ C.palabra.comment#def: El revisor avisa: «Review» encaja en la frase y en la definición si se trata de una opinión sobre el vídeo. Dice que también valdría: «review».
+✘ C.palabra.enter#def: El revisor avisa: La definición cubre dos sentidos; «type» también encaja con «your password» en el segundo. Dice que también valdría: «type».
+✘ C.palabra.occur#def: El revisor avisa: El hueco pide un tiempo verbal que no se indica. Con «occur» en base la frase no vale; en pasado, «happened» es más natural. Conviene indicar la forma en la pregunta. Puso «occurred», la palabra es «occur».
+✘ C.palabra.significant#def: El revisor avisa: The gap works, but 'significant' usually means 'important' or 'meaningful'. For a plain 'double the price' difference, 'big' or 'large' fit more naturally. Dice que también valdría: «large», «big», «huge», «considerable».
+✘ C.palabra.drug#frase: El revisor avisa: Generic sentence. 'Substances', 'creatures' and 'mushrooms' also fit. Add context, e.g. 'Some ___ are dangerous, so never eat wild ones'. Dice que también valdría: «substances», «creatures», «mushrooms».
+✘ C.palabra.drug#def: Puso «drugs», la palabra es «drug».
+✘ C.palabra.series#def: Dice que también valdría: «show».
+✘ C.palabra.direct#def: El revisor avisa: 'nonstop' fits the gap and the definition too. 'Direct' can still mean a flight with stops (same flight number), so the item is ambiguous. Dice que también valdría: «nonstop».
+✘ C.palabra.success#familia: El revisor avisa: Only one option is a real noun. The others are nonsense words (successness, succeedation, successation, successment, succeedment) that students can discard at once. Real wrong forms (successful, unsuccessful, successfully) would be better distractors.
+✘ C.palabra.clearly#frase: El revisor avisa: 'Speak eagerly' and 'Speak explicitly' are grammatical manner adverbs. 'Speak well' is borderline. The manner is not fixed by the sentence, so add context, e.g. 'Please ___ into the microphone'. Dice que también valdría: «eagerly», «explicitly».
+✘ C.palabra.clearly#def: Dice que también valdría: «distinctly».
+✘ C.palabra.depend#def: El revisor avisa: The gap needs the third-person singular 'depends', not the base form. Puso «depends», la palabra es «depend».
+✘ C.palabra.recognise#def: El revisor avisa: Spelling variant only (British 'recognise', American 'recognize'). 'with glasses' is less natural than 'in glasses', but the gap still works.
+✘ C.palabra.purpose#def: Dice que también valdría: «reason».
+✘ C.palabra.gain#def: El revisor avisa: 'get' and 'acquire' also fit the gap; the definition is generic enough to allow them. Dice que también valdría: «get», «acquire».
+✘ C.palabra.college#def: El revisor avisa: 'College' means different things in the UK and the US. In the US it means university, so 'She's going to college next year' does not match the definition (a place after 16, before university, mainly UK further education). Check whether the exam is aimed at UK or US usage.
+✘ C.palabra.argue#def: Dice que también valdría: «quarrel», «fight».
+✘ C.palabra.board#def: El revisor avisa: 'a flat piece of wood' does not describe a modern whiteboard. 'Whiteboard' fits the gap but not the definition.
+✘ C.palabra.holiday#def: El revisor avisa: 'on vacation' is American; the British answer is 'holiday'. The definition leaves out the public-holiday sense, which is acceptable.
+✘ C.palabra.mark#def: El revisor avisa: 'grade' also fits the gap and the definition ('a number or letter for school work'). Dice que también valdría: «grade».
+✘ C.palabra.church#frase: El revisor avisa: 'Structure' could be read as a monument in the square, so the sentence is slightly open. 'The church' is the clear answer.
+✘ C.palabra.church#def: El revisor avisa: The definition ('a building for Christian worship') covers cathedrals and chapels too, so it does not single out 'church'. Dice que también valdría: «chapel».
+✘ C.palabra.machine#def: El revisor avisa: 'coffee maker' fits the gap and the definition equally well. Dice que también valdría: «maker».
+✘ C.palabra.achieve#def: Dice que también valdría: «accomplish».
+✘ C.palabra.item#frase: El revisor avisa: Several countable nouns fit (pearls, violets, blocks, mushrooms). 'items' is the only generic one, but the sentence does not force it. Dice que también valdría: «pearls», «violets», «blocks», «mushrooms».
+✘ C.palabra.item#def: El revisor avisa: The answer must be plural to fit 'How many ___ are'. 'Things' also fits, though the definition is closer to 'item'. Puso «items», la palabra es «item».
+✘ C.palabra.prove#def: Dice que también valdría: «demonstrate».
+✘ C.palabra.cent#def: El revisor avisa: The gap needs the plural 'cents' ('ninety cents'). The singular 'cent' does not fit. Puso «cents», la palabra es «cent».
+✘ C.palabra.floor#def: El revisor avisa: 'The third floor' is ambiguous: British English counts the ground floor as 0, American English as 1. 'Storey' also fits the second sense of the definition.
+✘ C.palabra.stuff#frase: El revisor avisa: Concrete nouns can literally go in a bag. 'stuff' is the only generic one, and the sentence does not force it. Dice que también valdría: «picture», «slice», «axe».
+✘ C.palabra.method#frase: El revisor avisa: 'the best software to learn words' is also natural. Dice que también valdría: «software».
+✘ C.palabra.analysis#def: Dice que también valdría: «examination».
+✘ C.palabra.election#frase: El revisor avisa: 'There's an expansion/a restoration next year' is possible with context. 'election' is the natural fit. Dice que también valdría: «expansion», «restoration».
+✘ C.palabra.hotel#def: El revisor avisa: The definition ('a building where you pay to sleep') also describes hostels, motels, guesthouses and B&Bs, so several words fit both the definition and the gap. 'Pay to sleep' is also a loose wording for 'pay to stay the night'. Dice que también valdría: «motel», «inn».
+✘ C.palabra.club#def: El revisor avisa: 'Society' (British) and 'group' fit both the definition and the gap. 'Club' is the most natural choice here. Dice que también valdría: «society», «group».
+✘ C.palabra.movie#frase: El revisor avisa: 'a picture' meaning a film is acceptable but dated, mainly British. Less common than 'movie'. Dice que también valdría: «picture».
+✘ C.palabra.movie#def: El revisor avisa: The definition gives 'film' as the synonym, so 'film' fits the gap too. The '(American English)' label is the only thing that separates the two. Dice que también valdría: «film».
+✘ C.palabra.discussion#familia: El revisor avisa: Three of the distractors are invented words (discussness, discusstion, discussance) and 'discussation' is an obvious misspelling, so the item is easy to guess. 'discuss' is a verb and cannot follow 'a/an'.
+✘ C.palabra.discussion#def: El revisor avisa: 'Conversation' and 'debate' fit both the definition and the gap, so the question is ambiguous. Dice que también valdría: «conversation», «debate».
+✘ C.palabra.sorry#def: El revisor avisa: The definition is inaccurate. 'Sorry' here means regretful or apologetic, not 'sad'. Better: 'feeling regret or apologetic about something you did'. Dice que la definición no corresponde.
+✘ C.palabra.nearly#def: El revisor avisa: 'almost' fits the gap equally: 'It's almost ten o'clock.' Dice que también valdría: «almost».
+✘ C.palabra.statement#def: El revisor avisa: 'announcement' fits loosely: 'The police made an announcement.' Dice que también valdría: «announcement».
+✘ C.palabra.introduce#frase: El revisor avisa: 'Let me welcome my friend' is grammatical but odd without a place (e.g. 'to my house'). 'Let me reach my friend' is a weak phone-contact sense.
+✘ C.palabra.advantage#def: El revisor avisa: The gap follows 'many', so the plural 'advantages' is required; the singular does not fit. Puso «advantages», la palabra es «advantage».
+✘ C.palabra.ready#frase: El revisor avisa: The question has no context, so 'Are you secure?' and 'Are you giddy?' are also grammatical and could be accepted. Add context (e.g. 'Dinner is on the table. Are you ready?'). Dice que también valdría: «secure», «giddy».
+✘ C.palabra.marry#def: El revisor avisa: "Wed" fits too, though it is more formal or literary. Puso «married», la palabra es «marry».
+✘ C.palabra.strike#def: El revisor avisa: 'hit' also fits the definition and gap: 'The tower was hit by lightning.' 'Struck' is the past participle of 'strike'. Puso «struck», la palabra es «strike». Dice que también valdría: «hit».
+✘ C.palabra.mile#frase: El revisor avisa: No context: 'The beach is two blocks/hours away' is also natural. Add a unit or distance cue (e.g. 'about 3 km' or 'on foot'). Dice que también valdría: «blocks», «hours».
+✘ C.palabra.mile#def: El revisor avisa: The gap follows 'two', so the plural 'miles' is required. Puso «miles», la palabra es «mile».
+✘ C.palabra.seek#def: El revisor avisa: "Looked for" fits the gap and the definition equally well. The item accepts only the one-word form. Puso «sought», la palabra es «seek».
+✘ C.palabra.ability#def: El revisor avisa: 'capacity' fits loosely: 'She has the capacity to learn quickly.' Dice que también valdría: «capacity».
+✘ C.palabra.unit#def: El revisor avisa: 'chapter' also fits the gap: 'Open your books at chapter 5.' Dice que también valdría: «chapter».
+✘ C.palabra.hospital#def: El revisor avisa: British English 'in hospital' has no article; American English would be 'in the hospital'.
+✘ C.palabra.quickly#def: El revisor avisa: 'fast' fits the gap too ('Come here fast!'), and the definition itself is the word 'fast', so the item is very easy to guess. Dice que también valdría: «fast».
+✘ C.palabra.agreement#def: El revisor avisa: The definition is loose: 'a decision people share' could also describe 'consensus' or 'a decision'. Dice que también valdría: «consensus».
+✘ C.palabra.release#def: El revisor avisa: The gap does not fix the tense, so 'released' (past simple) and 'has released' both fit. Add a tense cue or accept both. Puso «released», la palabra es «release». Dice que también valdría: «put out».
+✘ C.palabra.solution#def: El revisor avisa: 'We need to find an answer' also fits the gap and the definition; 'solution' is still the more natural collocation for a problem. Dice que también valdría: «answer».
+✘ C.palabra.specific#def: El revisor avisa: "Which day exactly?" pushes toward "exact" or "precise", so the gap does not single out "specific". The definition's "particular" sense is the one that matters here. Dice que también valdría: «exact».
+✘ C.palabra.beautiful#frase: El revisor avisa: 'What a powerful view!' is also natural. Dice que también valdría: «powerful».
+✘ C.palabra.beautiful#def: El revisor avisa: The definition 'very attractive' fits many adjectives, so the item has several correct answers. Dice que también valdría: «stunning», «lovely».
+✘ C.palabra.fear#def: El revisor avisa: 'phobia' fits the gap ('a phobia of heights') and is close to the definition, though it means an extreme fear.
+✘ C.palabra.aim#def: El revisor avisa: Several near-synonyms fit both the definition and the gap. 'Goal' is the most natural. Dice que también valdría: «goal», «ambition».
+✘ C.palabra.television#def: El revisor avisa: 'What's on TV?' is more natural than 'What's on television?'. Both are acceptable.
+✘ C.palabra.serious#def: El revisor avisa: The definition mixes two senses. Only the "bad" sense fits "accident"; the "not joking" sense does not. "Severe" also fits. Dice que también valdría: «severe».
+✘ C.palabra.target#def: El revisor avisa: 'Our goal is to raise 500 euros' fits both the definition and the gap equally well. Dice que también valdría: «goal».
+✘ C.palabra.red#frase: El revisor avisa: Without context, other adjectives also fit (subtle, powerful, questionable). The sentence needs a clue that points to the colour. Dice que también valdría: «subtle», «powerful», «questionable».
+✘ C.palabra.identify#def: El revisor avisa: "Recognise" fits the gap almost as well. It does not cover the "and name" part of the definition, so it is only partly correct. Dice que también valdría: «recognise».
+✘ C.palabra.modern#def: El revisor avisa: "New" fits both the definition and the gap equally well. The sentence does not separate the two. Dice que también valdría: «new».
+✘ C.palabra.treatment#frase: El revisor avisa: Ambiguous: 'The restoration/expansion lasted a month' also works. Add context, e.g. 'The ___ for my back lasted a month.' Dice que también valdría: «restoration», «expansion».
+✘ C.palabra.treatment#familia: El revisor avisa: Same sentence as the frase item. 'treat' is a real noun but doesn't fit well. 'treatness', 'treatation' and 'treatance' are not words (acceptable as distractors).
+✘ C.palabra.conference#frase: El revisor avisa: The 'a/an' gap excludes vowel-initial options, a small hint toward a consonant-initial answer.
+✘ C.palabra.conference#def: El revisor avisa: 'congress' and 'convention' also fit the gap and the definition; the gap may need a stronger context. Dice que también valdría: «convention».
+✘ C.palabra.village#frase: El revisor avisa: The 'a/an' gap excludes vowel-initial options, a small hint.
+✘ C.palabra.village#def: El revisor avisa: The definition says 'a small town', but a village is not a town. It should say something like 'a small community in the countryside'. Dice que la definición no corresponde.
+✘ C.palabra.natural#frase: El revisor avisa: The 'a/an' gap excludes vowel-initial options, a small hint.
+✘ C.palabra.natural#def: El revisor avisa: The gap shows 'a/an'; it should read 'a', since 'natural' starts with a consonant sound.
+✘ C.palabra.express#def: Dice que también valdría: «convey», «show».
+✘ C.palabra.indicate#def: El revisor avisa: 'show' fits both the definition and the gap. Dice que también valdría: «show».
+✘ C.palabra.attend#def: El revisor avisa: The definition itself uses 'go to', which also fits the gap; 'attend' is the more formal choice.
+✘ C.palabra.investment#def: El revisor avisa: The definition is literal (money for profit), but the sentence uses the figurative sense 'worth the effort'. Consider a more literal sentence or a looser definition.
+✘ C.palabra.score#def: El revisor avisa: The gap needs the past form 'scored', while the definition is for the base form 'score'. Puso «scored», la palabra es «score».
+✘ C.palabra.organise#def: El revisor avisa: Tense is not signalled: 'organise' also fits as a present habit. Add a time cue such as 'last week'. Spelling is British ('organized' in US). Puso «organised», la palabra es «organise».
+✘ C.palabra.trip#def: El revisor avisa: 'excursion' and 'outing' also fit both the definition and the gap ('a school excursion' is the most natural).
+✘ C.palabra.beyond#def: El revisor avisa: The gap needs a preposition ('beyond those hills'), but the tipo says adverb. Change the tipo to preposition.
+✘ C.palabra.sleep#def: El revisor avisa: The gap needs the past form 'slept', while the definition is for the base form 'sleep'. Puso «slept», la palabra es «sleep».
+✘ C.palabra.promise#def: El revisor avisa: 'swear' fits the meaning too, though it is more emphatic and informal. Dice que también valdría: «swear».
+✘ C.palabra.potential#def: El revisor avisa: "Talent" or "promise" also fit the gap. The definition only partly matches them, so the item is ambiguous.
+✘ C.palabra.relation#def: El revisor avisa: 'no relation between' is idiomatic but usually followed by 'to'; 'connection' fits the gap and the definition equally well. Dice que también valdría: «connection».
+✘ C.palabra.file#frase: El revisor avisa: "Save the picture before you close it" is natural when the picture is being edited, so the gap has two correct options. "Software" is a weak second option. Dice que también valdría: «picture».
+✘ C.palabra.file#def: El revisor avisa: "Document" also fits the gap. It fits the definition less exactly than "file" does.
+✘ C.palabra.middle#def: Dice que también valdría: «centre».
+✘ C.palabra.bar#def: El revisor avisa: 'pub' and 'café' also fit the gap and the 'place where drinks are sold' definition. Dice que también valdría: «pub».
+✘ C.palabra.strategy#def: El revisor avisa: 'plan' also fits the gap and the definition equally well. Dice que también valdría: «plan».
+✘ C.palabra.advance#frase: El revisor avisa: «great figures in medicine» (personas destacadas) también encaja; el sentido cambia pero la frase es natural. Dice que también valdría: «figures».
+✘ C.palabra.advance#def: El revisor avisa: The gap needs the plural 'advances' (or 'developments'); 'progress' is uncountable and doesn't fit 'have been great …'. Puso «advances», la palabra es «advance».
+✘ C.palabra.star#frase: El revisor avisa: «You can see many sights from the Teide» es igual de natural; la frase no distingue bien entre «stars» y «sights». Dice que también valdría: «sights».
+✘ C.palabra.star#def: Puso «stars», la palabra es «star».
+✘ C.palabra.network#def: El revisor avisa: "bus system" also fits both the definition and the gap. Dice que también valdría: «system».
+✘ C.palabra.generally#frase: El revisor avisa: 'mostly' also fits: 'I mostly study in the evening' is natural, so the gap is ambiguous. Dice que también valdría: «mostly».
+✘ C.palabra.generally#def: El revisor avisa: "Usually" fits the definition and the gap equally well, and it is the more natural word here. Normally or often also fit.
+✘ C.palabra.operation#def: El revisor avisa: null
+✘ C.palabra.match#def: El revisor avisa: "the game last night" fits both the definition and the gap. Dice que también valdría: «game».
+✘ C.palabra.avoid#def: El revisor avisa: null
+✘ C.palabra.seat#def: El revisor avisa: "Is this chair free?" is natural and also fits the definition. Dice que también valdría: «chair».
+✘ C.palabra.throw#def: El revisor avisa: The gap is in the past simple, so the answer must be 'threw', not 'throw'. The exercise should show the tense. 'Tossed' is a looser match. Puso «threw», la palabra es «throw».
+✘ C.palabra.task#def: El revisor avisa: 'Read the assignment/exercise carefully' also fits the definition and the gap. Dice que también valdría: «assignment», «exercise».
+✘ C.palabra.normal#frase: El revisor avisa: 'legitimate' can mean 'reasonable or justified' here, so it also fits. Dice que también valdría: «legitimate».
+✘ C.palabra.normal#def: El revisor avisa: In 'It's normal to feel nervous' the sense is 'expected, not unusual', which the definition 'usual; ordinary' only partly covers. 'Natural' and 'common' also fit the gap. Dice que también valdría: «natural», «common».
+✘ C.palabra.associate#def: El revisor avisa: 'I link summer with the beach' is less natural but also fits the definition. Dice que también valdría: «link».
+✘ C.palabra.blue#frase: El revisor avisa: 'powerful' fits a rough sea, and 'harsh' is borderline. Colour context would make the answer unambiguous. Dice que también valdría: «powerful».
+✘ C.palabra.blue#def: El revisor avisa: null
+✘ C.palabra.positive#frase: El revisor avisa: Without more context, 'Try to be prompt' and 'Try to be subtle' are also grammatical. Dice que también valdría: «prompt», «subtle».
+✘ C.palabra.positive#def: El revisor avisa: The sentence is very short. "Optimistic" and "hopeful" fit the gap as well as "positive" does.
+✘ C.palabra.option#def: Puso «options», la palabra es «option».
+✘ C.palabra.box#def: El revisor avisa: null
+✘ C.palabra.huge#def: Dice que también valdría: «massive».
+✘ C.palabra.message#frase: El revisor avisa: 'picture' is also natural here: 'I sent you a picture on WhatsApp'. Dice que también valdría: «picture».
+✘ C.palabra.message#def: Dice que también valdría: «text».
+✘ C.palabra.instance#def: El revisor avisa: The gap needs the fixed phrase 'for instance' (or 'for example'), not the noun alone. Dice que también valdría: «example».
+✘ C.palabra.style#frase: El revisor avisa: Several nouns can follow 'I like your'. A context such as clothes or an essay would make it unambiguous. Dice que también valdría: «picture», «interior», «software», «structure».
+✘ C.palabra.refer#def: El revisor avisa: The gap needs the -ing form (referring), since it is followed by 'to'. A learner might write 'refer' and get it wrong. Puso «referring», la palabra es «refer».
+✘ C.palabra.push#frase: El revisor avisa: 'operate' is possible for a mechanism such as a door, so it is a weak distractor. Dice que también valdría: «operate».
+✘ C.palabra.assume#def: Dice que también valdría: «suppose», «presume».
+✘ C.palabra.baby#def: Dice que también valdría: «infant».
+✘ C.palabra.successful#frase: El revisor avisa: 'powerful' is acceptable for a writer whose work has strong impact, although 'sell millions' points to 'successful'. Dice que también valdría: «powerful».
+✘ C.palabra.sing#def: El revisor avisa: The gap needs the past participle ('Have you ever sung'), not the base form. Puso «sung», la palabra es «sing».
+✘ C.palabra.competition#def: Dice que también valdría: «contest».
+✘ C.palabra.theory#frase: El revisor avisa: 'Darwin's picture of evolution' is understandable but not the standard collocation; it is not counted as acceptable.
+✘ C.palabra.propose#def: Dice que también valdría: «suggest».
+✘ C.palabra.argument#def: El revisor avisa: The definition mixes two senses (angry disagreement, and reasons for an opinion). The gap only fits the first sense, so the second half of the definition is unnecessary here. Dice que también valdría: «fight».
+✘ C.palabra.adult#def: Puso «adults», la palabra es «adult».
+✘ C.palabra.fly#def: Puso «flown», la palabra es «fly».
+✘ C.palabra.document#frase: El revisor avisa: Very ambiguous: 'Save the ___' takes many nouns ('save the glacier', 'save the habitat', 'save the baby', 'save the picture' in a computing sense). Needs context such as 'Save the document before closing'. 'software' is marginal. Dice que también valdría: «picture», «glacier», «habitat».
+✘ C.palabra.document#def: El revisor avisa: 'Save the _____.' is too vague: 'file' fits just as well, especially with the computer sense of the definition. Add context (e.g. 'Save the Word _____' or 'Save the _____ as a PDF').
+✘ C.palabra.pattern#frase: El revisor avisa: 'a flower picture' on a shirt is understandable but not the natural phrase, so it is not counted as acceptable.
+✘ C.palabra.pattern#def: Dice que también valdría: «print».
+✘ C.palabra.obviously#frase: El revisor avisa: 'Okay' or 'Yeah' could work as a spoken opener, which makes the gap a little loose, but the meaning points to 'obviously'.
+✘ C.palabra.obviously#def: Dice que también valdría: «Clearly».
+✘ C.palabra.bill#def: El revisor avisa: 'Bill' is British English. 'Check' is the American equivalent and fits the gap and the definition. Dice que también valdría: «check».
+✘ C.palabra.search#def: Puso «searched», la palabra es «search».
+✘ C.palabra.separate#def: El revisor avisa: 'Apart' fits the gap and the definition equally well, but it is an adverb while the tipo says adjective. Dice que también valdría: «apart».
+✘ C.palabra.central#def: El revisor avisa: The definition 'in the middle' is a little literal. 'Central' means near the centre of a town or area, which fits the sentence better. A more precise definition would be 'near the middle of a town or area'.
+✘ C.palabra.speech#def: Dice que también valdría: «address».
+✘ C.palabra.officer#def: El revisor avisa: The definition is loose: 'officer' also means a rank, and 'constable' fits the gap only for UK police. Acceptable, but the gap really needs 'police officer'. Dice que también valdría: «constable».
+✘ C.palabra.throughout#def: El revisor avisa: Tipo says 'adverb', but here 'throughout' is a preposition ('throughout the day'). Change the tipo to 'preposition' or rewrite the sentence.
+✘ C.palabra.protect#def: Puso «protects», la palabra es «protect».
+✘ C.palabra.resource#def: Dice que también valdría: «asset».
+✘ C.palabra.science#frase: El revisor avisa: Ambiguous: 'I love software' and 'I love syntax' are grammatical and could be meant. The sentence gives no context to pick one. Dice que también valdría: «software», «syntax».
+✘ C.palabra.science#def: El revisor avisa: The definition is narrow: it covers natural sciences but not social sciences. Acceptable for a B1–C1 level.
+✘ C.palabra.disease#def: Puso «diseases», la palabra es «disease».
+✘ C.palabra.damage#def: El revisor avisa: 'Physical harm' is too narrow: damage is harm to things (or to value or reputation), not mainly to people. 'Harm' also fits the gap. Dice que también valdría: «harm». Dice que la definición no corresponde.
+✘ C.palabra.basis#frase: El revisor avisa: 'The structure of friendship' is a weaker collocation than 'the basis of friendship', but a reader could accept it as a metaphor. Dice que también valdría: «structure».
+✘ C.palabra.basis#def: El revisor avisa: Several nouns fit here. 'Foundation' and 'cornerstone' suit 'the most important part from which something develops' as well as 'basis' does. Dice que también valdría: «foundation».
+✘ C.palabra.basic#frase: El revisor avisa: 'Comprehensive' and 'secondary' are grammatical but unnatural with 'level'. A native speaker would say 'basic' here.
+✘ C.palabra.basic#def: El revisor avisa: The sentence uses the 'rudimentary, not advanced' sense of 'basic', not the 'most important' sense in the definition.
+✘ C.palabra.encourage#def: El revisor avisa: The gap needs the past tense form 'encouraged'. The base form does not fit. Puso «encouraged», la palabra es «encourage».
+✘ C.palabra.male#def: El revisor avisa: The definition is inaccurate: men can have babies (as fathers). It should say something like 'of the sex that gives birth' or 'of the sex that cannot give birth'. The sentence also reinforces a gender stereotype (boys play football, girls play basketball); a neutral example would be better. Dice que la definición no corresponde.
+✘ C.palabra.operate#def: Dice que también valdría: «run».
+✘ C.palabra.reflect#def: El revisor avisa: 'Mirrors' also fits the image sense, though 'reflects' is more natural here. Puso «reflects», la palabra es «reflect».
+✘ C.palabra.exercise#def: El revisor avisa: The gap hides number, so both 'the exercise on page 10' and 'the exercises on page 10' are grammatical. The singular is the likelier key.
+✘ C.palabra.useful#frase: El revisor avisa: Several evaluative adjectives fit this gap, so the answer depends on the speaker's opinion. Context is needed, for example a sentence about how the app helped the speaker learn. Dice que también valdría: «secure», «powerful», «comprehensive», «questionable».
+✘ C.palabra.useful#def: El revisor avisa: The definition is 'helpful', which is itself a correct answer for the gap. The item gives away its answer and accepts a synonym. Dice que también valdría: «helpful».
+✘ C.palabra.restaurant#def: El revisor avisa: 'Fish cafe' also fits the gap and the definition, so 'cafe' should be accepted. Dice que también valdría: «cafe».
+✘ C.palabra.income#frase: El revisor avisa: "The main income of the island" is unidiomatic. "Main source of income" is the natural collocation, so the stem should say that.
+✘ C.palabra.income#def: El revisor avisa: 'The main income of the island' is unnatural, because income belongs to people or households. The natural phrase is 'the main source of income'. The gap should probably be 'source'.
+✘ C.palabra.property#frase: El revisor avisa: "Private property" is a fixed phrase, so the answer is clear. "Private software" is weak but grammatical, so it is listed as also correct. Dice que también valdría: «software».
+✘ C.palabra.dark#def: El revisor avisa: En inglés se dice más natural "It gets dark at seven."; "It gets dark" es lo habitual, y "with little light" describe bien la palabra.
+✘ C.palabra.earn#def: El revisor avisa: La forma debe ser tercera persona (earns) porque el sujeto es "She"; el hueco no indica la forma, así que puede ser ambiguo. Puso «earns», la palabra es «earn».
+✘ C.palabra.post#def: El revisor avisa: La definición cubre "post" bien, pero "upload" y "share" también encajan en la frase; el hueco admite varias respuestas. Dice que también valdría: «upload», «share».
+✘ C.palabra.conclusion#def: El revisor avisa: La frase "Write a short conclusion" es correcta, pero la definición de "conclusion" como decisión tras pensar es secundaria; el sentido de final encaja mejor aquí.
+✘ C.palabra.clock#frase: El revisor avisa: "The software in the classroom is slow" is also natural, so the gap is ambiguous. Dice que también valdría: «software».
+✘ C.palabra.perform#def: El revisor avisa: Falta indicar el tiempo: el hueco admite "performed" (pasado) y "played" también encaja con banda y festival; conviene aclarar la forma o el contexto. Puso «performed», la palabra es «perform».
+✘ C.palabra.professional#def: El revisor avisa: The definition is inaccurate. 'Professional' means paid for an activity as a job, as opposed to amateur, or of high standard. 'Connected with a job that needs training' describes many jobs, not this sense. The 'a/an' before the gap is also awkward, since the student must choose 'a' from the sound of the word. Dice que la definición no corresponde.
+✘ C.palabra.debate#def: El revisor avisa: "Discussion" también encaja con la definición y la frase "a class discussion". Dice que también valdría: «discussion».
+✘ C.palabra.green#frase: El revisor avisa: "Very harsh" can describe a bleak landscape or climate, so it is a plausible reading. "Green" is still the better fit for the intended meaning. Dice que también valdría: «harsh».
+✘ C.palabra.object#frase: El revisor avisa: "Describe a picture that is important to you" is the standard exam-style prompt and fits equally well. The frame does not single out "object". Dice que también valdría: «picture», «emotion», «sunset», «habitat», «software», «structure», «glacier».
+✘ C.palabra.object#def: El revisor avisa: 'Describe a/an _____ that is important to you' is a generic frase; 'thing' fits equally, so the gap is ambiguous. Also the 'a/an' pattern is awkward; use 'Describe an object...' or fix the gap. Dice que también valdría: «thing».
+✘ C.palabra.maintain#def: El revisor avisa: 'Keep' fits the definition and the gap ('Keep a healthy diet'), but 'keep a healthy diet' is less idiomatic than 'maintain a healthy diet' — so 'maintain' is the better answer, though 'keep' is a real alternative. Dice que también valdría: «keep».
+✘ C.palabra.credit#def: El revisor avisa: The definition 'an arrangement to pay later; also praise' is about two senses: 'credit' (the arrangement to pay later) and 'credit' as praise. The sentence 'She deserves the credit for the idea' uses the praise sense, but the definition given first is the financial sense. Definition should specify the praise sense only. 'Recognition' or 'praise' could also fit the gap. Dice que también valdría: «praise», «recognition». Dice que la definición no corresponde.
+✘ C.palabra.ring#def: El revisor avisa: 'Phone' or 'call' fits 'phone' in the definition but the gap requires the sound-making verb: 'ring' is correct. 'Call' does not fit the sentence 'The phone ___ in the middle of the night'. No real issue, but the definition mentions 'phone' as a second sense which may confuse. Dice que también valdría: «call», «phone».
+✘ C.palabra.discover#def: El revisor avisa: 'Found' also fits the gap and the meaning. The definition's 'for the first time' is the only thing that separates them. The sentence has no time marker, so discover/discovered/have discovered are all grammatical; the student needs a time cue such as 'Last year'. Puso «discovered», la palabra es «discover».
+✘ C.palabra.dead#frase: El revisor avisa: Without context, 'secure' and 'powerful' also fit ('My phone is secure/powerful'). The sentence doesn't make clear that the phone is out of battery or broken. Dice que también valdría: «secure», «powerful».
+✘ C.palabra.dead#def: El revisor avisa: Definition 'no longer alive' applies to people/animals, not phones. 'My phone is dead' is idiomatic for a flat battery, but the definition does not match that usage. Also 'broken' or 'flat' could fit. Ambiguous item; better to use a different sentence or definition. Dice que también valdría: «flat». Dice que la definición no corresponde.
+✘ C.palabra.prefer#def: El revisor avisa: 'I like tea more than coffee' is natural, but 'I prefer tea to coffee' is the idiomatic construction; 'like' with 'more than' is weaker. Definition fits 'prefer' precisely. Dice que también valdría: «like».
+✘ C.palabra.extend#def: El revisor avisa: 'Extend the deadline' means to make the deadline later, which fits 'to make longer' loosely, but 'postpone' and 'delay' also fit the gap. The definition 'to make longer or bigger' does not specifically capture 'move a deadline later'. Ambiguous. Dice que también valdría: «postpone», «delay». Dice que la definición no corresponde.
+✘ C.palabra.possibility#def: El revisor avisa: 'There's a possibility of rain' is fine, but 'chance' and 'likelihood' also fit the gap and the definition. 'Possibility' is acceptable but the item is not unique. Dice que también valdría: «chance», «likelihood».
+✘ C.palabra.direction#def: El revisor avisa: 'Wrong way' is more idiomatic than 'wrong direction' in some contexts; 'direction' is still correct. Dice que también valdría: «way».
+✘ C.palabra.facility#def: El revisor avisa: The gap 'sports _____' requires the plural 'facilities' (sports facilities). 'Facility' singular is ungrammatical here; the answer must be marked as plural. Puso «facilities», la palabra es «facility».
+✘ C.palabra.variety#def: El revisor avisa: 'A variety of food' is correct; 'range' and 'selection' also fit the gap and the definition in this context. Dice que también valdría: «range», «selection».
+✘ C.palabra.clothes#def: El revisor avisa: Definition is broad: 'shoes' or 'jackets' also fit 'things you wear'. The gap pins it to 'clothes' (plural only).
+✘ C.palabra.dance#def: El revisor avisa: No tense cue: 'We dance all night' (habitual present) also fits. Add 'last night' or similar to fix the tense. Puso «danced», la palabra es «dance».
+✘ C.palabra.completely#def: El revisor avisa: The definition 'totally' is itself an exact synonym, so it does not separate 'completely' from 'totally' or 'absolutely'. Dice que también valdría: «totally», «absolutely».
+✘ C.palabra.female#def: El revisor avisa: Definition is loose: not every female can have babies. Acceptable as a simplification.
+✘ C.palabra.responsibility#def: El revisor avisa: 'It's your duty to feed the dog' also fits both definition and gap. Dice que también valdría: «duty».
+✘ C.palabra.original#frase: El revisor avisa: 'The principal/legitimate/sole version is in English' is grammatical and can be read as correct; 'original' is the only option that clearly means the source-language version. Dice que también valdría: «principal», «legitimate», «sole».
+✘ C.palabra.original#def: El revisor avisa: The definition's first gloss is 'first', which also fits the gap ('The first version is in English'). Add context such as 'the original' vs. a translation to separate them. Dice que también valdría: «first».
+✘ C.palabra.rock#def: El revisor avisa: 'Volcanic stone' also fits the gap; 'volcanic rock' is the usual phrase. Dice que también valdría: «stone».
+✘ C.palabra.dream#def: El revisor avisa: Past tense is cued by 'last night'. Both 'dreamed' and 'dreamt' are correct (British usage prefers 'dreamt'). Puso «dreamed», la palabra es «dream».
+✘ C.palabra.agency#def: El revisor avisa: Definition is generic: 'a travel company' also fits both. The word 'travel' in the gap narrows it, but 'agency' is not uniquely pinned. Dice que también valdría: «company».
+✘ C.palabra.dollar#def: El revisor avisa: The gap needs the plural 'dollars' after 'ten', but the definition describes the singular noun. Acceptable, but the student must know the plural form. Puso «dollars», la palabra es «dollar».
+✘ C.palabra.garden#def: El revisor avisa: In US English 'yard' also fits both the definition and the gap.
+✘ C.palabra.fix#def: El revisor avisa: The definition 'to repair' is a synonym of the answer and also of 'repair' and 'mend', so it does not pin down 'fix'. 'Fix' has other senses, such as 'arrange' or 'attach'. Dice que también valdría: «repair», «mend».
+✘ C.palabra.cross#frase: El revisor avisa: 'Reach the road carefully' is understandable as an imperative, so it is borderline; 'cross' is clearly the best fit. Dice que también valdría: «reach».
+✘ C.palabra.candidate#def: El revisor avisa: The gap is vague: it could be a school exam or a speaking test. 'Each candidate has 15 minutes' works, but the context should be clearer.
+✘ C.palabra.legal#def: El revisor avisa: Ambiguous. 'Allowed' or 'permitted' fit the gap naturally. Camping rules may come from a site, not the law, so the definition 'allowed by law' does not clearly exclude them. The sentence should say 'by law' or the definition should be narrowed.
+✘ C.palabra.proposal#def: El revisor avisa: The definition names 'plan' and 'suggestion', so 'They accepted my suggestion/plan' also fits. Accept them or narrow the definition. Dice que también valdría: «suggestion», «plan».
+✘ C.palabra.version#def: El revisor avisa: 'Language' also fits the gap ('in the original language') but not the definition. The sentence could be ambiguous.
+✘ C.palabra.conversation#def: El revisor avisa: 'Talk' fits both the definition and the gap almost identically. 'Chat' fits as an informal version. Dice que también valdría: «talk».
+✘ C.palabra.pound#frase: El revisor avisa: Ambiguous: 'five figures' is an idiom for £10,000 or more, so a student could reasonably pick it. Consider 'In London, a coffee costs five pounds' or similar. Dice que también valdría: «figures».
+✘ C.palabra.pound#def: El revisor avisa: The gap needs the plural 'pounds', but the definition describes the singular noun. 'Pound' is also a unit of weight and a verb, though 'in London, it costs five' makes the currency clear. Puso «pounds», la palabra es «pound».
+✘ C.palabra.magazine#def: El revisor avisa: A magazine is a periodical published regularly, not a book. Better: 'a thin, regularly published paper with articles and pictures'. Dice que la definición no corresponde.
+✘ C.palabra.shape#frase: El revisor avisa: Ambiguous without context: 'What structure is it?' and 'What software is it?' also work. Add context, e.g. 'It's round. What shape is it?' Dice que también valdría: «structure», «software».
+✘ C.palabra.sea#def: El revisor avisa: 'Ocean' fits both the gap ('We swam in the ocean') and the definition better, since it covers much of the Earth. Define 'sea' as a smaller area of salt water next to land. Dice que la definición no corresponde.
+✘ C.palabra.immediately#familia: El revisor avisa: Four distractors are not English words (immediatness, immediation, immediatement, immediateful), so the item is trivially solved. Replace them with real but wrong forms.
+✘ C.palabra.immediately#def: El revisor avisa: 'Now' fits both the gap and the definition, and it is far more natural in 'Come here now!'. The definition itself contains 'now', which gives the answer away. Dice que también valdría: «now».
+✘ C.palabra.welcome#def: El revisor avisa: 'Greeted' fits the gap and the definition equally well. The gap has no tense marker, so 'welcome', 'welcomed' and 'have welcomed' are all grammatical. The student needs a time cue, such as 'Yesterday'. Puso «welcomed», la palabra es «welcome».
+✘ C.palabra.communication#familia: El revisor avisa: Distractors 'communicance' and 'communicatement' are not words. 'communicator' is real but means a person, so it is nonsense in this slot. Replace the invented ones with real wrong forms.
+✘ C.palabra.judge#def: El revisor avisa: The definition's 'competitions' sense applies only to 'judge', so 'magistrate' fits the gap but not the whole definition. Dice que también valdría: «magistrate».
+✘ C.palabra.estimate#frase: El revisor avisa: 'Specify how long it will take' is grammatical and understandable, so two options fit the gap. Dice que también valdría: «specify».
+✘ C.palabra.estimate#def: El revisor avisa: 'Guess' fits the gap and the definition equally well ('Guess how long it will take'). 'Estimate' is more precise, but the two are interchangeable here.
+✘ C.palabra.favourite#def: El revisor avisa: Spelling only: British 'favourite' and American 'favorite' are both acceptable.
+✘ C.palabra.shoot#def: El revisor avisa: The gap needs the past participle 'shot', not the headword 'shoot'. 'filmed' fits the film sense of the definition. Puso «shot», la palabra es «shoot».
+✘ C.palabra.stick#def: El revisor avisa: The definition mentions only glue, but 'stick' also covers tape and pins. The gap needs the past form 'stuck'. Puso «stuck», la palabra es «stick».
+✘ C.palabra.beat#frase: El revisor avisa: 'Beat' as a past participle is informal and not standard, so it is a weak distractor. Strict keys should accept only 'beaten'.
+✘ C.palabra.beat#def: El revisor avisa: The gap needs the past participle 'beaten'. 'defeated' fits the gap and the definition. Puso «beaten», la palabra es «beat».
+✘ C.palabra.ride#def: Puso «ridden», la palabra es «ride».
+✘ C.palabra.hang#def: El revisor avisa: The definition limits the meaning to 'a hook or nail', but posters are often stuck up with tape, so the definition is narrower than the usage. 'Put up' also fits the gap. The past form 'hung' is the one needed; 'hanged' would be wrong here. Puso «hung», la palabra es «hang».
+✘ C.palabra.lay#def: El revisor avisa: El hueco no fija el tiempo: 'lay' (presente) también encaja. 'Put' encaja en la frase, aunque la definición con 'carefully' describe mejor 'lay' o 'place'. Puso «laid», la palabra es «lay».
+✘ C.palabra.speed#def: El revisor avisa: The gap needs the past tense, which the definition does not show. 'Raced' and 'rushed' also fit the definition and the sentence, so the key should accept them. Puso «sped», la palabra es «speed».
+✘ C.palabra.feed#def: Puso «fed», la palabra es «feed».
+✘ C.palabra.mistake#frase: El revisor avisa: 'mistake' as a verb with 'for' is also possible in the present but 'mistook' is the past tense needed here; 'mistaken' would need 'had' or 'was'. Only one option fits.
+✘ C.palabra.mistake#def: El revisor avisa: Se usa la construcción 'mistake A for B'. 'Mistook' es el pasado; el hueco no fija el tiempo, así que 'mistake' (presente) también encaja. Puso «mistook», la palabra es «mistake».
+✘ C.palabra.spread#def: El revisor avisa: La definición mezcla dos sentidos (cubrir un área y untar). Para esta frase solo vale el primero. 'Spread' es igual en presente y pasado.
+✘ C.palabra.hide#def: El revisor avisa: El hueco no fija el tiempo: 'hides' (presente) también encaja. 'Hidden' no sirve aquí ('He hidden the present' es incorrecto). Puso «hid», la palabra es «hide».
+✘ C.palabra.burn#frase: El revisor avisa: 'burned' is not among the options; 'burnt' is accepted in British English. Only one option is correct, so this is fine.
+✘ C.palabra.burn#def: El revisor avisa: La definición habla de 'fire', pero la frase es una quemadura con calor del horno. Debería decir 'hurt or damage by heat or fire'. 'Burnt' es británico; 'burned' es americano. Puso «burnt», la palabra es «burn».
+✘ C.palabra.spring#def: El revisor avisa: En pasado simple, 'sprang' (o 'sprung', más común en inglés americano). 'Jumped' y 'leapt' encajan en la frase con el mismo sentido de saltar de repente. Puso «sprang», la palabra es «spring».
+✘ C.palabra.blow#def: El revisor avisa: La definición tiene dos sentidos. Aquí solo vale 'moverse con el viento' (sentido 2). Puso «blew», la palabra es «blow».
+✘ C.palabra.swim#def: El revisor avisa: Tras 'Have you ever', el participio correcto es 'swum'. 'Swam' (pasado simple) es habitual en el habla pero incorrecto con 'have'. Puso «swum», la palabra es «swim».
+✘ C.palabra.bind#def: El revisor avisa: 'Tied' encaja en la frase con el sentido de atar. La definición de 'bind' es precisa. Puso «bound», la palabra es «bind».
+✘ C.palabra.shake#def: El revisor avisa: Expresión fija 'shake hands'. El pasado es 'shook' (el participio 'shaken' no encaja aquí). La definición no menciona las manos, pero se entiende. Puso «shook», la palabra es «shake».
+✘ C.palabra.wake#def: El revisor avisa: La frase usa el sentido transitivo ('wake someone up': hacer que alguien deje de dormir). La definición describe solo el intransitivo ('to stop sleeping'). Debería decir 'to make someone stop sleeping'. Puso «woke», la palabra es «wake».
+✘ C.palabra.arise#def: Puso «arose», la palabra es «arise».
+✘ C.palabra.steal#def: Puso «stolen», la palabra es «steal».
+✘ C.palabra.shut#def: El revisor avisa: 'Closed' fits the definition and the gap just as well. The key should accept both.
+✘ C.palabra.freeze#def: Puso «froze», la palabra es «freeze».
+✘ C.palabra.slide#def: Puso «slid», la palabra es «slide».
+✘ C.palabra.split#def: El revisor avisa: The definition is generic; 'divided' and 'shared' fit the gap equally. 'split the bill' is the idiom, so the key should be 'split'. Dice que también valdría: «divided».
+✘ C.palabra.swing#def: Puso «swung», la palabra es «swing».
+✘ C.palabra.bet#def: El revisor avisa: 'put' (as in 'put ten euros on') is a natural alternative in the gap; 'wagered' is formal but valid. Dice que también valdría: «put».
+✘ C.palabra.spell#def: El revisor avisa: Both are correct; 'spelt' is British, 'spelled' is American. Puso «spelt», la palabra es «spell».
+✘ C.palabra.lean#def: El revisor avisa: 'Rested' also fits the second half of the definition ('rest against something'), so the definition is too wide for one answer. 'Leant' is the British past form. Puso «leaned», la palabra es «lean».
+✘ C.palabra.upset#def: El revisor avisa: 'Hurt' also fits 'make someone unhappy' in this sentence. 'Upset' is still the best fit.
+✘ C.palabra.undertake#def: El revisor avisa: 'undertook' is the formal target, but 'started' and 'launched' fit the gap and are close in meaning. Puso «undertook», la palabra es «undertake».
+✘ C.palabra.sink#frase: El revisor avisa: 'in a few minutes' suena más a futuro ('will sink'), que no está entre las opciones. 'sank' funciona en pasado con el sentido de 'tardó unos minutos en hundirse'.
+✘ C.palabra.sink#def: El revisor avisa: The sentence needs a future form, which is two words ('will sink'), so the one-word gap is awkward. Better: 'The ship sank in a few minutes' (past) to fit a one-word gap. Puso «will sink», la palabra es «sink».
+✘ C.palabra.sweep#def: El revisor avisa: 'Swept the kitchen' is slightly odd without 'floor'. Suggest 'I swept the kitchen floor last night'. Puso «swept», la palabra es «sweep».
+✘ C.palabra.withdraw#def: El revisor avisa: 'Took out' fits the definition ('take out, for example money') and the sentence. The key should accept it as a phrase. Puso «withdrew», la palabra es «withdraw».
+✘ C.palabra.breed#frase: El revisor avisa: Sin marcador temporal. 'bred' es correcto en pasado, pero lo más natural sería el presente 'breeds', que no está entre las opciones.
+✘ C.palabra.breed#def: Puso «breeds», la palabra es «breed».
+✘ C.palabra.broadcast#frase: El revisor avisa: 'broadcasted' is a past variant in some dictionaries, but it is non-standard in a passive; minor risk.
+✘ C.palabra.bend#def: Puso «bent», la palabra es «bend».
+✘ C.palabra.lend#frase: El revisor avisa: 'lend' is grammatical but clashes with 'remember' (a past reference); weak distractor.
+✘ C.palabra.lend#def: Puso «lent», la palabra es «lend».
+✘ C.palabra.spin#def: Puso «spun», la palabra es «spin».
+✘ C.palabra.dig#def: Puso «dug», la palabra es «dig».
+✘ C.palabra.undergo#def: Puso «undergone», la palabra es «undergo».
+✘ C.palabra.shine#def: El revisor avisa: Ambiguous tense: 'shines' (present, habitual) also fits the gap and the definition. Puso «shone», la palabra es «shine».
+✘ C.palabra.bite#def: Puso «bitten», la palabra es «bite».
+✘ C.palabra.leap#def: Puso «leapt», la palabra es «leap».
+✘ C.palabra.swear#def: Puso «swore», la palabra es «swear».
+✘ C.palabra.okay#def: El revisor avisa: 'All right', 'Alright' and 'Right' also fit the definition and the sentence. The key should accept them. Dice que también valdría: «Alright», «Right».
+✘ C.palabra.yeah#frase: El revisor avisa: Two options fit: 'Okay, I know what you mean' is also natural as an opener. 'Yeah' is informal, so the item is ambiguous.
+✘ C.palabra.yeah#def: El revisor avisa: 'Yes' fits the gap but not the word 'informal' in the definition, so it is not a full alternative.
+✘ C.palabra.alright#def: El revisor avisa: Only the 'fine' part of the definition applies to this gap. The second part ('a word you use to agree') does not fit 'Are you ___?'. Suggest a definition with only the 'fine' meaning. Dice que también valdría: «okay».
+✘ C.palabra.nobody#def: El revisor avisa: Pronoun, not noun; tipo 'noun' is wrong. Sentence is natural.
+✘ C.palabra.everyone#def: El revisor avisa: Pronoun, not noun; 'Everybody' is equally correct in the gap and the definition.
+✘ C.palabra.anyone#def: El revisor avisa: Pronoun, not noun. 'Anybody' fits both the definition and the gap equally.
+✘ C.palabra.someone#def: El revisor avisa: Pronoun, not noun. 'Somebody' is equally correct.
+✘ C.palabra.somebody#def: El revisor avisa: Pronoun, not noun. 'Someone' is equally correct; the definition 'the same as someone' is circular with the pair.
+✘ C.palabra.everybody#def: El revisor avisa: Pronoun, not noun. 'Everyone' is equally correct.
+✘ C.palabra.anybody#def: El revisor avisa: Pronoun, not noun. 'Anyone' is equally correct.
+✘ C.palabra.anything#def: El revisor avisa: Pronoun, not noun. Sentence is natural.
+✘ C.palabra.nothing#def: El revisor avisa: Pronoun, not noun. Sentence is natural.
+✘ C.palabra.everything#def: El revisor avisa: Pronoun, not noun. Sentence is natural.
+✘ C.palabra.myself#def: El revisor avisa: Reflexive pronoun, not noun. Sentence is natural ('made myself a cup of tea').
+✘ C.palabra.yourself#def: El revisor avisa: Reflexive pronoun, not noun. Sentence is natural.
+✘ C.palabra.till#prep: El revisor avisa: 'Till' here introduces a clause ('I come back'), so it is a conjunction, not a preposition. The 'prep' label does not match the sentence.
+✘ C.palabra.till#def: El revisor avisa: «until» fits the gap equally well. «till» is more informal. Dice que también valdría: «until».
+✘ C.palabra.within#prep: El revisor avisa: No option fits. The correct word, 'within', is missing. 'by' ('reply by seven days') and 'in' ('in seven days') give the wrong meaning, so the item is unanswerable. Eligió «null», la clave dice «within».
+✘ C.palabra.toward#prep: El revisor avisa: 'to' also fits ('walked slowly to the door, but stopped before he reached it'). Only the nuance of direction separates them, so the item is ambiguous. Dice que también valdría: «to».
+✘ C.palabra.toward#def: El revisor avisa: 'Towards' is the British spelling variant. 'To' would clash with 'stopped before he reached it', so the sentence works as designed.
+✘ C.palabra.per#def: El revisor avisa: «a» fits both the definition and the gap ('five euros a night'). «per» is more formal.
+✘ C.palabra.shall#frase: El revisor avisa: Every distractor is a lexical verb, so the student only has to spot the one modal. The answer is almost given away.
+✘ C.palabra.shall#def: El revisor avisa: «shall» is mainly British and formal; «Should we...?» is a common alternative for suggestions, but the definition describes «shall».
+✘ C.palabra.ought to#def: El revisor avisa: 'Should' fits the definition and the gap just as well. The key should accept it. 'Ought to' is also less common in everyday speech.
+✘ C.palabra.must#def: El revisor avisa: «have to» fits the obligation sense equally well. The definition's second sense (deduction) applies only to «must».
+✘ C.palabra.might#def: El revisor avisa: «may» and «could» also fit 'She ___ be at home now' as possibility. The gap does not rule them out. Dice que también valdría: «could».
+✘ C.palabra.could#def: El revisor avisa: «Can you...?» and «Would you...?» are also acceptable polite requests. «Could» is the most polite, so the gap works but is not unique in general use.
+✘ C.palabra.both#def: El revisor avisa: tipo: 'both' es determinante o pronombre, no sustantivo
+✘ C.palabra.such#def: El revisor avisa: tipo: 'such' es determinante (such a/an + sustantivo), no adverbio; 'so' no encaja en el hueco
+✘ C.palabra.pick#def: El revisor avisa: 'choose' encaja en la definición y en el hueco; la definición no separa las dos palabras Dice que también valdría: «choose».
+✘ C.palabra.even#frase: El revisor avisa: 'often' is grammatical ('He often forgot...') but is odd with 'last year' and the exclamation mark. 'even' is the intended answer. Dice que también valdría: «often».
+✘ C.palabra.still#frase: El revisor avisa: «okay» también encaja: «Are you okay at work?». Dice que también valdría: «okay».
+✘ C.palabra.again#frase: El revisor avisa: «explicitly» también suena natural: «Can you say that explicitly?». Dice que también valdría: «explicitly».
+✘ C.palabra.well#def: El revisor avisa: La definición (una palabra para pensar antes de responder) también encaja con «um» o «er»; conviene precisarla.
+✘ C.palabra.you know#frase: El revisor avisa: Varios adverbios parentéticos encajan; cambia el sentido según la opción. Dice que también valdría: «all in all», «after all».
+✘ C.palabra.sort of#def: Dice que también valdría: «kind of».
+✘ C.palabra.kind of#frase: El revisor avisa: La lista trae «Dear», que no encaja en ningún hueco.
+✘ C.palabra.kind of#def: El revisor avisa: Ambiguous: 'sort of', 'a bit' and 'a little' fit equally well. 'Kind of' is informal. Dice que también valdría: «sort of», «a bit».
+✘ C.palabra.a bit#frase: El revisor avisa: La lista trae «Dear», que no encaja en ningún hueco.
+✘ C.palabra.a bit#def: Dice que también valdría: «slightly».
+✘ C.palabra.of course#frase: El revisor avisa: Ambigua: «After all» y «Right now» dan sentidos posibles con la misma estructura. Dice que también valdría: «after all», «right now».
+✘ C.palabra.of course#def: El revisor avisa: «Of course» también significa «claro, por supuesto» en sentido general, no solo «sí» enfático; la definición es algo estrecha. Dice que también valdría: «Certainly».
+✘ C.palabra.never mind#frase: El revisor avisa: «After all, I'll do it myself» también es natural; ambigua. Dice que también valdría: «after all».
+✘ C.palabra.never mind#def: El revisor avisa: 'Forget it' fits, though it sounds more dismissive. The definition is loose: here 'never mind' means 'don't bother with that'.
+✘ C.palabra.no way#def: El revisor avisa: The example uses the sense of disbelief ('I can't believe it!'). The definition only covers refusal or impossibility, so it describes just part of the meaning.
+✘ C.palabra.awake#frase: El revisor avisa: Falta «woke», igual de correcto para el pasado simple. «Awaked» es rara (algunos diccionarios la recogen); conviene quitarla.
+✘ C.palabra.awake#def: El revisor avisa: The gap needs the past form; 'woke' and 'woke up' also fit, so more than one form is correct. Lemma 'awake' is rare in this use; 'wake' is more common. Puso «awoke», la palabra es «awake».
+✘ C.palabra.be#def: El revisor avisa: The definition describes 'be' as existing or having a state. In 'have you ever been to London', 'been' means 'visited', a fixed phrase the definition does not cover. Puso «been», la palabra es «be». Dice que la definición no corresponde.
+✘ C.palabra.bleed#def: Puso «bled», la palabra es «bleed».
+✘ C.palabra.cling#def: Puso «clung», la palabra es «cling».
+✘ C.palabra.creep#def: El revisor avisa: 'Tiptoed' is close: it also means moving quietly, though it is more specific. Puso «crept», la palabra es «creep».
+✘ C.palabra.do#def: El revisor avisa: The definition 'to perform an action' is so broad that it fits many verbs (make, finish, complete). It should say 'to complete a task'. Puso «done», la palabra es «do».
+✘ C.palabra.flee#def: Puso «fled», la palabra es «flee».
+✘ C.palabra.forbid#def: El revisor avisa: «Forbad» existe pero es raro; «forbade» es la forma habitual del pasado simple. Puso «forbade», la palabra es «forbid».
+✘ C.palabra.foresee#def: El revisor avisa: The sentence doesn't fix the tense. 'foresaw' is the past simple and 'foresees' the present; both fit. Puso «foresaw», la palabra es «foresee».
+✘ C.palabra.get#def: Puso «got», la palabra es «get».
+✘ C.palabra.go#def: El revisor avisa: La definición es demasiado general: «travelled», «drove» o «walked» también encajan en la frase. Conviene precisarla o cambiar la frase. Puso «went», la palabra es «go».
+✘ C.palabra.grind#def: El revisor avisa: The tense is not fixed: 'grinds' (habitual present) and 'ground' (past) both fit. Puso «grinds», la palabra es «grind». Dice que también valdría: «ground».
+✘ C.palabra.have#def: El revisor avisa: The tense is not fixed. 'had' fits a single past event; 'have' fits a general present habit. The definition ('experience') covers the idiom 'have a great time' only loosely. Puso «had», la palabra es «have».
+✘ C.palabra.kneel#def: Puso «knelt», la palabra es «kneel».
+✘ C.palabra.make#def: El revisor avisa: 'baked' is a more specific way of producing a cake but fits the sentence equally well. Tense is not fixed by the sentence, though 'made' is the most likely answer. Puso «made», la palabra es «make».
+✘ C.palabra.mislead#def: El revisor avisa: 'deceived' fits the definition and the gap equally well. Puso «misled», la palabra es «mislead».
+✘ C.palabra.say#def: El revisor avisa: 'told' does not fit because it needs an object ('told me'), so it is excluded. Puso «said», la palabra es «say».
+✘ C.palabra.sew#def: Puso «sewed», la palabra es «sew».
+✘ C.palabra.shrink#def: Puso «shrank», la palabra es «shrink».
+✘ C.palabra.smell#frase: El revisor avisa: La forma irregular 'smelt' es más británica; 'smelled' es igual de aceptable en British English y es la forma más común en general. Ambas valen, así que la pregunta depende de la forma que se quiera enseñar.
+✘ C.palabra.smell#def: El revisor avisa: The definition gives the perception sense ('notice something with your nose'). The gap needs 'smell of', meaning 'to give off a smell', so the definition does not match the sentence's sense. Puso «smells», la palabra es «smell». Dice que la definición no corresponde.
+✘ C.palabra.spill#frase: El revisor avisa: 'spilled' es válido en British y American English; 'spilt' es la forma más británica. El ejercicio debería aceptar las dos o pedir la de tu libro.
+✘ C.palabra.spill#def: El revisor avisa: 'spilt' is the usual British form and 'spilled' is equally correct. Puso «spilt», la palabra es «spill».
+✘ C.palabra.spit#frase: El revisor avisa: Sin objeto, 'spit out' es correcto; 'spat' es el pasado correcto. 'spitting' es gerundio y no encaja en 'He _____ out'. Sin problema grave, aunque 'spit' en pasado (spat/spit) admite 'spit' en algunos usos, pero 'spat' es lo habitual.
+✘ C.palabra.spit#def: El revisor avisa: The tense is not fixed: 'spat' is the past simple and 'spit' the present. 'spat out' is the more natural narrative form. Puso «spat», la palabra es «spit».
+✘ C.palabra.spoil#frase: El revisor avisa: 'spoiled' es correcto en American English y también en British English. Igual que 'spill', ambas formas valen.
+✘ C.palabra.spoil#def: El revisor avisa: 'ruined' fits the definition ('ruin something') and the sentence equally well. 'spoilt' is the British past form. Puso «spoiled», la palabra es «spoil». Dice que también valdría: «spoilt».
+✘ C.palabra.sting#def: Puso «stung», la palabra es «sting».
+✘ C.palabra.stink#def: Puso «stank», la palabra es «stink».
+✘ C.palabra.strive#frase: El revisor avisa: 'striven' is correct but formal. 'strived' is the more common form, and it is not among the options. The other options are wrong here.
+✘ C.palabra.strive#def: Puso «striven», la palabra es «strive».
+✘ C.palabra.tread#frase: El revisor avisa: 'I _____ on a piece of glass' pide pasado simple, así que 'trod' es correcto. 'trodden' es participio (no vale sin 'have/be'). 'treaded' no existe como forma normal de 'tread' pasado. Ojo: 'trodden' solo encajaría con 'I had/have trodden'. Dice que también valdría: «trodden».
+✘ C.palabra.tread#def: Puso «trod», la palabra es «tread».
+✘ C.palabra.weep#def: El revisor avisa: «Weep» es más literario que «cry»; en un examen conviene que el hueco admita «cried» o que la definición sea más clara. Puso «wept», la palabra es «weep».
+✘ C.palabra.wind#frase: El revisor avisa: 'wound' es el pasado de 'wind' (enrollar/serpentear). Pronunciación distinta a 'wound' (herida), pero aquí no hay ambigüedad gramatical. Sin problema.
+✘ C.palabra.wind#def: Puso «winds», la palabra es «wind».
+
+Coinciden 1309 de 2256; por mirar 947.

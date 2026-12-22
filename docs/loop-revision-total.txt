@@ -348,7 +348,18 @@ semana y Duelo en directo. En Caza el error, Collocations y Dilo de otra forma q
 opciones en vez de 2. c) Speaking: el examinador que pregunta con el tiempo justo. d) Writing: la foto de la redacción a mano
 (borrador de corrección que Adam revisa y envía). Se construye en un LOOP APARTE al acabar este (regla 7); aquí nada. (5) sin respuesta.
 
-SIGUIENTE: BLOQUE 4, todas las frases de todas las palabras (ver arriba), máximo 1.500 palabras por vuelta. Empezar por las
+VUELTA 12 HECHA (22/12): BLOQUE 4 (1): conectores, verbos-irregulares, ngsl-spoken, ngsl-a1, ngsl-a2 (1.102 palabras, 2.256
+preguntas). C 1.837/7.546, nada por mirar. AUDIOS del bloque 4 HECHOS para todas (tandas/audios-v12.txt).
+- Arreglos con salida/arreglos-v12.py (no está en el repo; respeta LF o CRLF de cada lista: conectores.txt es LF):
+  126 frases, 2 definiciones (clock, college), formas con «/» (light, shrink, stink, strive, spring, forecast), x:about
+  en regarding, 83 parejas «=» al final de ngsl-a1.txt. motor.ts: opcionesFormas sin «waked» y con «-er» de reserva.
+- Filtros: salida/ver-frases-v12.mjs (frases con otra opción que vale) y salida/filtrar-def-v12.mjs.
+- Repaso a ciegas de lo cambiado: tandas/frases-v12b (247 → 116 dudosas, ninguna de las cambiadas). 817 pruebas, tsc OK.
+
+SIGUIENTE: BLOQUE 4 (2): ngsl-b1 y ngsl-b2 (1.703 palabras: partir si hace falta, máx. 1.500), luego nawl y frecuencia.
+Mismo método: tanda-frases.mjs → revisor-ciego.mjs → ver-frases/filtrar-def → arreglos → repaso → cuaderno.
+
+(Antes) SIGUIENTE: BLOQUE 4, todas las frases de todas las palabras (ver arriba), máximo 1.500 palabras por vuelta. Empezar por las
 unidades 4, 5 y 6 y phrasal verbs; mirar antes qué hay ya hecho en las líneas C del cuaderno (913/7546 hechas en el bloque 1).
 
 VUELTA 10 HECHA (22/12): BLOQUE 3 b), YouTube. Normas con fuentes y 4 tipos de vídeo con boceto en la página de bocetos.

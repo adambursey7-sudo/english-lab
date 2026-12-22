@@ -106,12 +106,15 @@ export function opcionesFormas(p: Ficha, azar: Azar = Math.random): string[] {
   const [pasado, participio] = p.formas!;
   const base = p.dice;
   const regular = base.endsWith('e') && base.length > 2 ? `${base}d` : `${base}ed`;
-  const todas = [buena, base, ...variantes(pasado), ...variantes(participio), regular];
+  // «waked» también sale en algunos diccionarios: no se ofrece como forma inventada (igual que en verbos.ts).
+  const todas = [buena, base, ...variantes(pasado), ...variantes(participio), ...(regular === 'waked' ? [] : [regular])];
   // Sin dos iguales y sin otra que también valdría en ese hueco (las dos variantes de un participio).
   const valen = new Set([buena, ...[pasado, participio].filter((f) => variantes(f).includes(buena)).flatMap(variantes)]);
   const malas = [...new Set(todas.filter((o) => !valen.has(o)))];
   if (malas.length < 3) malas.push(conIng(base));
   if (malas.length < 3) malas.push(`${base}s`);
+  // «forecast»: las tres formas y «forecasted» valen; queda el nombre, que en ese hueco nunca cabe.
+  if (malas.length < 3) malas.push(`${base}er`);
   return barajar([buena, ...barajar(malas, azar).slice(0, 3)], azar);
 }
 
