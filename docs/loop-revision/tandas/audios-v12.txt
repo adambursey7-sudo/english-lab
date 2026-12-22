@@ -1,0 +1,7 @@
+Vuelta 12 - audios de las palabras (22/12)
+- Que estén todos: 7.546 palabras, 7.520 mp3 (las que comparten grabación van por id). No falta ninguno.
+- Oídos por máquina 1 de cada 20 (378), faster-whisper base.en y luego small.en (salida/oir*.py, fuera del repo).
+  300 de 378 coinciden a la primera. Los 78 restantes: homófonos (steak/stake, break/brake, feet/feat, hey/hay, slay/sleigh,
+  more/mall) o palabras sueltas que el reconocedor confunde con acento británico (hard→hot, harm→hum).
+  18 dudosos se compararon con la misma palabra grabada de nuevo con la misma voz: misma duración exacta y mismo tipo de
+  error del reconocedor. Ningún audio dice otra palabra ni está recortado. Nada que arreglar.
