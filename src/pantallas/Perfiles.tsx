@@ -1,7 +1,8 @@
 import { leerMarca, urlLogo } from '../marca';
 import { useEffect, useRef, useState } from 'react';
 import { Cara } from '../componentes/Cara';
-import { apuntarFallo, buscarPerfil, comprobarPin, esperaPin, etiquetaExamenes, type Perfil, type ResultadoPin } from '../motor/perfiles';
+import { Confirmar } from '../componentes/Confirmar';
+import { apuntarFallo, buscarPerfil, comprobarPin, esperaPin, etiquetaExamenes, olvidarPerfil, pinRecordado, recordados, type Perfil, type ResultadoPin } from '../motor/perfiles';
 
 interface Props {
   onEntrar: (perfil: Perfil, pin: string) => void;
@@ -10,17 +11,25 @@ interface Props {
   pinCambiado?: boolean;
 }
 
-/** Primera pantalla: cada alumno entra en su perfil con su PIN; sin cuenta se practica sin guardar nada. */
+/**
+ * Primera pantalla: cada alumno entra en su perfil con su PIN; sin cuenta se practica sin guardar nada. Quien ya entró
+ * en este móvil sale arriba y entra con un toque, sin buscarse ni escribir el PIN otra vez.
+ */
 export function Perfiles({ onEntrar, onInvitado, pinCambiado = false }: Props) {
   const marca = leerMarca();
   const [elegido, setElegido] = useState<Perfil>();
   const [texto, setTexto] = useState('');
   const [noHay, setNoHay] = useState(false);
+  const [guardados, setGuardados] = useState(recordados);
+  const [quitar, setQuitar] = useState<Perfil>();
   const buscar = (e: React.FormEvent) => {
     e.preventDefault();
     const hallado = buscarPerfil(texto);
-    if (hallado) setElegido(hallado);
-    else setNoHay(true);
+    if (!hallado) return setNoHay(true);
+    // Si este móvil ya lo conoce, entra sin PIN; el servidor lo comprueba después por detrás (App.tsx).
+    const pin = pinRecordado(hallado.id);
+    if (pin) onEntrar(hallado, pin);
+    else setElegido(hallado);
   };
 
   if (elegido) return <TecladoPin perfil={elegido} onBien={(pin) => onEntrar(elegido, pin)} onVolver={() => setElegido(undefined)} />;
@@ -34,7 +43,7 @@ export function Perfiles({ onEntrar, onInvitado, pinCambiado = false }: Props) {
             <div>
               <div className="sub">{marca.nombre}</div>
               <div className="titulo">¿Quién eres?</div>
-              <div className="racha">Busca tu usuario y entra con el PIN que te dio Adam</div>
+              <div className="racha">{guardados.length > 0 ? 'Toca tu usuario para entrar' : 'Busca tu usuario y entra con el PIN que te dio Adam'}</div>
             </div>
           </div>
         </div>
@@ -42,8 +51,22 @@ export function Perfiles({ onEntrar, onInvitado, pinCambiado = false }: Props) {
 
       <main className="contenido inicio">
         {pinCambiado && <p className="aviso-pin mal" role="status">Tu PIN ha cambiado. Pídele el nuevo a Adam y vuelve a entrar: no has perdido nada de lo que tenías hecho.</p>}
+        {guardados.length > 0 && (
+          <section className="recordados" aria-label="Usuarios que ya han entrado aquí">
+            {guardados.map(({ perfil, pin }) => (
+              <div key={perfil.id} className="recordado">
+                <button type="button" className={`perfil tono-${perfil.examen === 'pau' ? 'prueba' : 'reading-use'}`} onClick={() => onEntrar(perfil, pin)}>
+                  <span className="avatar" aria-hidden="true"><Cara perfil={perfil} /></span>
+                  <span><b>{perfil.nombre}</b><br /><span className="silencio pequeno">Entrar sin PIN</span></span>
+                  <span className="flecha" aria-hidden="true">›</span>
+                </button>
+                <button type="button" className="btn enlace" aria-label={`Quitar a ${perfil.nombre} de aquí`} onClick={() => setQuitar(perfil)}>Quitar</button>
+              </div>
+            ))}
+          </section>
+        )}
         <form className="buscar-usuario" onSubmit={buscar}>
-          <label htmlFor="buscar-usuario"><b>Buscar usuario</b></label>
+          <label htmlFor="buscar-usuario"><b>{guardados.length > 0 ? 'Buscar otro usuario' : 'Buscar usuario'}</b></label>
           <input id="buscar-usuario" type="text" autoComplete="off" autoCapitalize="words" placeholder="Tu nombre (y la inicial de tu apellido)" value={texto} onChange={(e) => { setTexto(e.target.value); setNoHay(false); }} />
           <button type="submit" className="btn">Buscar</button>
           {noHay && <p className="aviso-pin mal" role="status">No encuentro ese usuario. Revisa cómo está escrito o pídeselo a Adam.</p>}
@@ -54,6 +77,15 @@ export function Perfiles({ onEntrar, onInvitado, pinCambiado = false }: Props) {
           <p className="silencio pequeno">Puedes practicar igual, pero no se guarda tu progreso ni ves las notas de Adam.</p>
         </section>
       </main>
+      {quitar && (
+        <Confirmar
+          titulo={`¿Quitar a ${quitar.nombre} de aquí?`}
+          seguro={{ texto: 'No, dejarlo', alPulsar: () => setQuitar(undefined) }}
+          otro={{ texto: 'Quitar', alPulsar: () => { olvidarPerfil(quitar.id); setGuardados(recordados()); setQuitar(undefined); } }}
+        >
+          <p>La próxima vez tendrá que escribir su PIN. No se borra nada de lo que tiene hecho.</p>
+        </Confirmar>
+      )}
     </div>
   );
 }

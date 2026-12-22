@@ -41,6 +41,9 @@ export const PERFILES: Perfil[] = import.meta.env.MODE === 'producto' ? [] : [
 // (App.tsx): si Adam cambió el PIN, o alguien escribió la sesión a mano, se cierra y se pide el PIN. Sin conexión se
 // sigue dentro con lo que hay en el móvil, pero el servidor no da ni acepta nada sin el PIN bueno.
 const CLAVE = 'english-lab.sesion';
+// Quién ha entrado ya con su PIN en este móvil (`{ id: PIN }`): al salir no se olvida, así la próxima vez toca su usuario
+// y entra sin volver a escribirlo (decisión de Adam, 22/12/2026). Se quita con «Quitar» o si Adam le cambia el PIN.
+const RECORDADOS = 'english-lab.recordados';
 const FALLOS = 'english-lab.fallos-pin';
 /** Claves de versiones anteriores que ya no se usan. */
 const VIEJAS = ['english-lab.perfil'];
@@ -127,7 +130,10 @@ function leerFallos(): { veces: number; ultimo: number } {
   }
 }
 
-/** Entra con su perfil (el PIN ya comprobado por el servidor) y se queda dentro en este móvil hasta que pulse «Salir». */
+/**
+ * Entra con su perfil (el PIN ya comprobado por el servidor) y se queda dentro en este móvil. Si sale, el móvil lo
+ * sigue recordando (`recordados`) y vuelve a entrar con un toque.
+ */
 export function elegirPerfil(perfil: Perfil, pin: string): void {
   try {
     localStorage.setItem(CLAVE, `${perfil.id}:${pin}`);
@@ -135,13 +141,73 @@ export function elegirPerfil(perfil: Perfil, pin: string): void {
   } catch {
     // Sin almacenamiento: se le volverá a preguntar la próxima vez.
   }
+  recordar(perfil.id, pin);
+  conservarDatos();
 }
 
+/** Sale a «¿Quién eres?», pero el móvil no lo olvida: sigue en la lista de los que entran con un toque. */
 export function salirPerfil(): void {
+  // Quien ya estaba dentro antes de que existiera la lista entra en ella al salir.
+  const c = credencialesActivas();
+  if (c) recordar(c.id, c.pin);
   try {
     localStorage.removeItem(CLAVE);
   } catch {
     // nada que quitar
+  }
+}
+
+function leerRecordados(): Record<string, string> {
+  const validos: Record<string, string> = {};
+  try {
+    const r = JSON.parse(localStorage.getItem(RECORDADOS) ?? 'null') as unknown;
+    if (!r || typeof r !== 'object' || Array.isArray(r)) return validos;
+    for (const [id, pin] of Object.entries(r)) if (perfilDe(id) && typeof pin === 'string' && /^\d{4}$/.test(pin)) validos[id] = pin;
+  } catch {
+    // Lista ilegible: como si no hubiera nadie.
+  }
+  return validos;
+}
+
+function recordar(id: string, pin: string): void {
+  try {
+    localStorage.setItem(RECORDADOS, JSON.stringify({ ...leerRecordados(), [id]: pin }));
+  } catch {
+    // Sin almacenamiento no se recuerda a nadie.
+  }
+}
+
+/** Los alumnos que ya entraron con su PIN en este móvil, con el PIN que el servidor dio por bueno. */
+export function recordados(): { perfil: Perfil; pin: string }[] {
+  const lista = leerRecordados();
+  const c = credencialesActivas();
+  if (c) lista[c.id] = c.pin;
+  return PERFILES.filter((p) => lista[p.id]).map((p) => ({ perfil: p, pin: lista[p.id] }));
+}
+
+/** El PIN con el que ese alumno entró en este móvil, si el móvil lo recuerda. */
+export function pinRecordado(id: string): string | undefined {
+  return recordados().find((r) => r.perfil.id === id)?.pin;
+}
+
+/** Este móvil deja de recordarlo (lo pide él con «Quitar», o su PIN ya no vale): tendrá que escribir el PIN otra vez. */
+export function olvidarPerfil(id: string): void {
+  try {
+    const lista = leerRecordados();
+    delete lista[id];
+    localStorage.setItem(RECORDADOS, JSON.stringify(lista));
+    if ((localStorage.getItem(CLAVE) ?? '').split(':')[0] === id) localStorage.removeItem(CLAVE);
+  } catch {
+    // nada que quitar
+  }
+}
+
+/** Pide al navegador que no borre por su cuenta lo guardado de esta web (algunos lo hacen tras días sin abrirla). */
+function conservarDatos(): void {
+  try {
+    void navigator.storage?.persist?.()?.catch(() => undefined);
+  } catch {
+    // Navegador sin esa función: se queda como estaba.
   }
 }
 

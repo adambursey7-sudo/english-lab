@@ -1,7 +1,7 @@
 import { readFileSync } from 'node:fs';
 import { describe, expect, it, vi } from 'vitest';
 import { EXAMENES } from '../banco/tipos';
-import { PERFILES, buscarPerfil, comprobarPin, credencialesActivas, elegirPerfil, etiquetaExamenes, examenesDe, perfilActivo, perfilesDe } from './perfiles';
+import { PERFILES, buscarPerfil, comprobarPin, credencialesActivas, elegirPerfil, etiquetaExamenes, examenesDe, olvidarPerfil, perfilActivo, perfilesDe, pinRecordado, recordados, salirPerfil } from './perfiles';
 
 describe('perfiles con PIN', () => {
   it('la app no lleva nada del PIN: ni el número ni su huella', () => {
@@ -74,6 +74,64 @@ describe('sesión', () => {
       vi.unstubAllGlobals();
     }
   });
+});
+
+describe('el móvil recuerda a quien ya entró', () => {
+  const conAlmacen = (prueba: (datos: Map<string, string>) => void) => {
+    const datos = new Map<string, string>();
+    vi.stubGlobal('localStorage', {
+      getItem: (k: string) => datos.get(k) ?? null,
+      setItem: (k: string, v: string) => void datos.set(k, v),
+      removeItem: (k: string) => void datos.delete(k),
+    });
+    try {
+      prueba(datos);
+    } finally {
+      vi.unstubAllGlobals();
+    }
+  };
+  const [uno, otro] = PERFILES;
+
+  it('al salir no se olvida: sigue en la lista y entra con el mismo PIN sin escribirlo', () => conAlmacen(() => {
+    elegirPerfil(uno, '1234');
+    salirPerfil();
+    expect(perfilActivo()).toBeUndefined();
+    expect(recordados()).toEqual([{ perfil: uno, pin: '1234' }]);
+    expect(pinRecordado(uno.id)).toBe('1234');
+    expect(pinRecordado(otro.id)).toBeUndefined();
+  }));
+
+  it('varios en el mismo móvil: cada uno con su PIN', () => conAlmacen(() => {
+    elegirPerfil(uno, '1234');
+    salirPerfil();
+    elegirPerfil(otro, '5678');
+    expect(recordados()).toEqual([{ perfil: uno, pin: '1234' }, { perfil: otro, pin: '5678' }]);
+  }));
+
+  it('quien ya estaba dentro antes de este cambio también queda recordado al salir', () => conAlmacen((datos) => {
+    datos.set('english-lab.sesion', `${uno.id}:4321`);
+    expect(recordados()).toEqual([{ perfil: uno, pin: '4321' }]);
+    salirPerfil();
+    expect(pinRecordado(uno.id)).toBe('4321');
+  }));
+
+  it('«Quitar» o un PIN que ya no vale: se olvida, y si era el que estaba dentro, sale', () => conAlmacen(() => {
+    elegirPerfil(uno, '1234');
+    salirPerfil();
+    elegirPerfil(otro, '5678');
+    olvidarPerfil(otro.id);
+    expect(perfilActivo()).toBeUndefined();
+    expect(recordados()).toEqual([{ perfil: uno, pin: '1234' }]);
+    olvidarPerfil(uno.id);
+    expect(recordados()).toEqual([]);
+  }));
+
+  it('una lista estropeada o escrita a mano no cuela a nadie', () => conAlmacen((datos) => {
+    for (const mala of ['{', '[]', '"hola"', JSON.stringify({ nadie: '1234', [uno.id]: '12a4', [otro.id]: 1234 })]) {
+      datos.set('english-lab.recordados', mala);
+      expect(recordados(), mala).toEqual([]);
+    }
+  }));
 });
 
 describe('buscar usuario', () => {

@@ -634,6 +634,11 @@ button:focus-visible, [role='button']:focus-visible { outline: 2px solid var(--t
 
 .buscar-usuario { display: grid; gap: 10px; padding: 4px 0 8px; }
 .buscar-usuario input { font: inherit; font-size: 17px; padding: 12px 14px; border: 1px solid #c9ced8; border-radius: 12px; }
+/* Quien ya entró en este móvil: entra con un toque (22/12). «Quitar» hace que vuelva a pedir el PIN. */
+.recordados { display: grid; gap: 10px; padding-bottom: 12px; border-bottom: 1px dashed var(--line); }
+.recordado { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 4px; }
+.recordado .perfil { border-left: 5px solid var(--tono); }
+.recordado .btn.enlace { font-size: 14px; text-decoration: underline; text-underline-offset: 3px; }
 
 /* Colores por resultado (1/12/2026): verde = perfecto, amarillo = a medias, rojo = mal o sin hacer. La regla está en
    src/motor/marcas.ts. El color nunca va solo: siempre lleva sus palabras al lado («Sin hacer», «5 de 8», «3 intentos»).

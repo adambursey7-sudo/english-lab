@@ -7,7 +7,7 @@ import { borrarBorrador, guardarBorrador, leerBorrador, tieneRespuestas } from '
 import type { Destreza, Ejercicio, Respuestas } from './banco/tipos';
 import { Consejos } from './pantallas/Consejos';
 import { apuntarVistos } from './motor/examen';
-import { comprobarPin, credencialesActivas, elegirPerfil, examenesDe, perfilActivo, salirPerfil, type Perfil } from './motor/perfiles';
+import { comprobarPin, credencialesActivas, elegirPerfil, examenesDe, olvidarPerfil, perfilActivo, salirPerfil, type Perfil } from './motor/perfiles';
 import { Inicio } from './pantallas/Inicio';
 import { subirRondas } from './vocabulario/envio';
 import { veVocabulario } from './vocabulario/motor';
@@ -87,7 +87,7 @@ export function App() {
   useEffect(() => aplicarColor(), []);
   // Lo que se quedó sin subir al PC del profesor (intentos y avisos de error) se manda al abrir la app y al volver la red.
   const perfilActual = perfil?.id;
-  // La sesión guardada se comprueba con el servidor al abrir y al volver la red: si el PIN ya no es ese (Adam lo cambió),
+  // La sesión guardada se comprueba con el servidor al abrir, al entrar y al volver la red: si el PIN ya no es ese (Adam lo cambió),
   // se cierra y se pide el nuevo. Si el servidor no contesta, se sigue dentro: el progreso está en el móvil.
   const [pinCambiado, setPinCambiado] = useState(false);
   useEffect(() => {
@@ -101,7 +101,8 @@ export function App() {
       ultima = Date.now();
       void comprobarPin(c.id, c.pin).then((r) => {
         if (!vivo || r !== 'mal') return;
-        salirPerfil();
+        // Ese PIN ya no vale: el móvil deja de recordarlo, o volvería a entrar con él y a salir.
+        olvidarPerfil(c.id);
         setPerfil(undefined);
         setInvitado(false);
         setPinCambiado(true);
