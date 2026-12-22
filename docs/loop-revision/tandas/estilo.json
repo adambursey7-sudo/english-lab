@@ -1,0 +1,2808 @@
+[
+ {
+  "id": "A.estilo.cloze.b1.0#hueco1",
+  "huella": "cfb0c7fcc67c#hueco1:a25c951b",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "Last summer I ___ surfing lessons for the first time. I was a bit (2) because I am not very good (3) sports. On the first day we didn’t even go into the water: we practised on the sand for an hour. Then the teacher said we were ready. I (4) off the board about twenty times, (5) I didn’t give (6). By the end of the week, I could stand up for ten seconds. It was the best feeling in the world!",
+   "opciones": [
+    "took",
+    "gave",
+    "made",
+    "went"
+   ]
+  },
+  "clave": {
+   "buena": "took",
+   "regla": "take lessons"
+  }
+ },
+ {
+  "id": "A.estilo.cloze.b1.0#hueco2",
+  "huella": "cfb0c7fcc67c#hueco2:cd2a890d",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "Last summer I took surfing lessons for the first time. I was a bit ___ because I am not very good (3) sports. On the first day we didn’t even go into the water: we practised on the sand for an hour. Then the teacher said we were ready. I (4) off the board about twenty times, (5) I didn’t give (6). By the end of the week, I could stand up for ten seconds. It was the best feeling in the world!",
+   "opciones": [
+    "nervous",
+    "careful",
+    "boring",
+    "serious"
+   ]
+  },
+  "clave": {
+   "buena": "nervous",
+   "regla": "nervous = worried about something new"
+  }
+ },
+ {
+  "id": "A.estilo.cloze.b1.0#hueco3",
+  "huella": "cfb0c7fcc67c#hueco3:ef217f6b",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "Last summer I took surfing lessons for the first time. I was a bit nervous because I am not very good ___ sports. On the first day we didn’t even go into the water: we practised on the sand for an hour. Then the teacher said we were ready. I (4) off the board about twenty times, (5) I didn’t give (6). By the end of the week, I could stand up for ten seconds. It was the best feeling in the world!",
+   "opciones": [
+    "at",
+    "for",
+    "in",
+    "on"
+   ]
+  },
+  "clave": {
+   "buena": "at",
+   "regla": "good at + noun"
+  }
+ },
+ {
+  "id": "A.estilo.cloze.b1.0#hueco4",
+  "huella": "cfb0c7fcc67c#hueco4:005d556b",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "Last summer I took surfing lessons for the first time. I was a bit nervous because I am not very good at sports. On the first day we didn’t even go into the water: we practised on the sand for an hour. Then the teacher said we were ready. I ___ off the board about twenty times, (5) I didn’t give (6). By the end of the week, I could stand up for ten seconds. It was the best feeling in the world!",
+   "opciones": [
+    "fell",
+    "threw",
+    "dropped",
+    "lost"
+   ]
+  },
+  "clave": {
+   "buena": "fell",
+   "regla": "fall off: fall, fell, fallen"
+  }
+ },
+ {
+  "id": "A.estilo.cloze.b1.0#hueco5",
+  "huella": "cfb0c7fcc67c#hueco5:463a1816",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "Last summer I took surfing lessons for the first time. I was a bit nervous because I am not very good at sports. On the first day we didn’t even go into the water: we practised on the sand for an hour. Then the teacher said we were ready. I fell off the board about twenty times, ___ I didn’t give (6). By the end of the week, I could stand up for ten seconds. It was the best feeling in the world!",
+   "opciones": [
+    "but",
+    "unless",
+    "so",
+    "because"
+   ]
+  },
+  "clave": {
+   "buena": "but",
+   "regla": "but joins two opposite ideas"
+  }
+ },
+ {
+  "id": "A.estilo.cloze.b1.0#hueco6",
+  "huella": "cfb0c7fcc67c#hueco6:15ffbc5d",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "Last summer I took surfing lessons for the first time. I was a bit nervous because I am not very good at sports. On the first day we didn’t even go into the water: we practised on the sand for an hour. Then the teacher said we were ready. I fell off the board about twenty times, but I didn’t give ___. By the end of the week, I could stand up for ten seconds. It was the best feeling in the world!",
+   "opciones": [
+    "up",
+    "out",
+    "away",
+    "off"
+   ]
+  },
+  "clave": {
+   "buena": "up",
+   "regla": "give up = stop trying"
+  }
+ },
+ {
+  "id": "A.estilo.cloze.b1.1#hueco1",
+  "huella": "374b5a54bde7#hueco1:41846b6d",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "Every August there is a night market in my town. People come from all over the island to ___ fruit, cheese and clothes. My family has (2) a stall there for ten years, and I help my parents every evening. It’s hard work, because you have to (3) heavy boxes and stand for hours, but I enjoy (4) to the customers. Last year a man bought all our cheese! He said it was the best he had (5) tasted. It’s very late when we finish, (6) we go straight to bed.",
+   "opciones": [
+    "buy",
+    "cost",
+    "pay",
+    "spend"
+   ]
+  },
+  "clave": {
+   "buena": "buy",
+   "regla": "buy something, but pay for something and spend money"
+  }
+ },
+ {
+  "id": "A.estilo.cloze.b1.1#hueco2",
+  "huella": "374b5a54bde7#hueco2:ae8fda74",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "Every August there is a night market in my town. People come from all over the island to buy fruit, cheese and clothes. My family has ___ a stall there for ten years, and I help my parents every evening. It’s hard work, because you have to (3) heavy boxes and stand for hours, but I enjoy (4) to the customers. Last year a man bought all our cheese! He said it was the best he had (5) tasted. It’s very late when we finish, (6) we go straight to bed.",
+   "opciones": [
+    "had",
+    "been",
+    "made",
+    "done"
+   ]
+  },
+  "clave": {
+   "buena": "had",
+   "regla": "have a stall = own one"
+  }
+ },
+ {
+  "id": "A.estilo.cloze.b1.1#hueco3",
+  "huella": "374b5a54bde7#hueco3:aac4da1a",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "Every August there is a night market in my town. People come from all over the island to buy fruit, cheese and clothes. My family has had a stall there for ten years, and I help my parents every evening. It’s hard work, because you have to ___ heavy boxes and stand for hours, but I enjoy (4) to the customers. Last year a man bought all our cheese! He said it was the best he had (5) tasted. It’s very late when we finish, (6) we go straight to bed.",
+   "opciones": [
+    "carry",
+    "grow",
+    "wear",
+    "drive"
+   ]
+  },
+  "clave": {
+   "buena": "carry",
+   "regla": "carry = take in your hands or arms"
+  }
+ },
+ {
+  "id": "A.estilo.cloze.b1.1#hueco4",
+  "huella": "374b5a54bde7#hueco4:c5683136",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "Every August there is a night market in my town. People come from all over the island to buy fruit, cheese and clothes. My family has had a stall there for ten years, and I help my parents every evening. It’s hard work, because you have to carry heavy boxes and stand for hours, but I enjoy ___ to the customers. Last year a man bought all our cheese! He said it was the best he had (5) tasted. It’s very late when we finish, (6) we go straight to bed.",
+   "opciones": [
+    "talking",
+    "talked",
+    "to talk",
+    "talk"
+   ]
+  },
+  "clave": {
+   "buena": "talking",
+   "regla": "enjoy + -ing"
+  }
+ },
+ {
+  "id": "A.estilo.cloze.b1.1#hueco5",
+  "huella": "374b5a54bde7#hueco5:f3623c57",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "Every August there is a night market in my town. People come from all over the island to buy fruit, cheese and clothes. My family has had a stall there for ten years, and I help my parents every evening. It’s hard work, because you have to carry heavy boxes and stand for hours, but I enjoy talking to the customers. Last year a man bought all our cheese! He said it was the best he had ___ tasted. It’s very late when we finish, (6) we go straight to bed.",
+   "opciones": [
+    "ever",
+    "already",
+    "never",
+    "yet"
+   ]
+  },
+  "clave": {
+   "buena": "ever",
+   "regla": "the best… ever"
+  }
+ },
+ {
+  "id": "A.estilo.cloze.b1.1#hueco6",
+  "huella": "374b5a54bde7#hueco6:2423acd5",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "Every August there is a night market in my town. People come from all over the island to buy fruit, cheese and clothes. My family has had a stall there for ten years, and I help my parents every evening. It’s hard work, because you have to carry heavy boxes and stand for hours, but I enjoy talking to the customers. Last year a man bought all our cheese! He said it was the best he had ever tasted. It’s very late when we finish, ___ we go straight to bed.",
+   "opciones": [
+    "so",
+    "or",
+    "if",
+    "because"
+   ]
+  },
+  "clave": {
+   "buena": "so",
+   "regla": "so gives the result"
+  }
+ },
+ {
+  "id": "A.estilo.abierto.b1.0#hueco1",
+  "huella": "afae9a1401fa#hueco1:7f2c44d5",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "My grandmother has lived in the same house ___ fifty years. Behind it there is (2) small garden (3) she grows tomatoes, beans and flowers. She gets up (4) six every morning to water the plants. In summer there are so (5) tomatoes that she gives them (6) the neighbours. I love helping her, but I’m not as patient as she is.",
+   "limite": "exactly ONE word (open cloze)"
+  },
+  "clave": {
+   "correctas": [
+    "for"
+   ],
+   "regla": "for + a period of time"
+  }
+ },
+ {
+  "id": "A.estilo.abierto.b1.0#hueco2",
+  "huella": "afae9a1401fa#hueco2:3bc227a2",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "My grandmother has lived in the same house for fifty years. Behind it there is ___ small garden (3) she grows tomatoes, beans and flowers. She gets up (4) six every morning to water the plants. In summer there are so (5) tomatoes that she gives them (6) the neighbours. I love helping her, but I’m not as patient as she is.",
+   "limite": "exactly ONE word (open cloze)"
+  },
+  "clave": {
+   "correctas": [
+    "a",
+    "one"
+   ],
+   "regla": "a + singular noun, the first time you mention it"
+  }
+ },
+ {
+  "id": "A.estilo.abierto.b1.0#hueco3",
+  "huella": "afae9a1401fa#hueco3:c26c39a1",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "My grandmother has lived in the same house for fifty years. Behind it there is a small garden ___ she grows tomatoes, beans and flowers. She gets up (4) six every morning to water the plants. In summer there are so (5) tomatoes that she gives them (6) the neighbours. I love helping her, but I’m not as patient as she is.",
+   "limite": "exactly ONE word (open cloze)"
+  },
+  "clave": {
+   "correctas": [
+    "where"
+   ],
+   "regla": "where = in which, for places"
+  }
+ },
+ {
+  "id": "A.estilo.abierto.b1.0#hueco4",
+  "huella": "afae9a1401fa#hueco4:bc87e76e",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "My grandmother has lived in the same house for fifty years. Behind it there is a small garden where she grows tomatoes, beans and flowers. She gets up ___ six every morning to water the plants. In summer there are so (5) tomatoes that she gives them (6) the neighbours. I love helping her, but I’m not as patient as she is.",
+   "limite": "exactly ONE word (open cloze)"
+  },
+  "clave": {
+   "correctas": [
+    "at",
+    "before",
+    "around",
+    "about",
+    "after",
+    "by"
+   ],
+   "regla": "at + a time"
+  }
+ },
+ {
+  "id": "A.estilo.abierto.b1.0#hueco5",
+  "huella": "afae9a1401fa#hueco5:7cf92e74",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "My grandmother has lived in the same house for fifty years. Behind it there is a small garden where she grows tomatoes, beans and flowers. She gets up at six every morning to water the plants. In summer there are so ___ tomatoes that she gives them (6) the neighbours. I love helping her, but I’m not as patient as she is.",
+   "limite": "exactly ONE word (open cloze)"
+  },
+  "clave": {
+   "correctas": [
+    "many"
+   ],
+   "regla": "many + plural noun"
+  }
+ },
+ {
+  "id": "A.estilo.abierto.b1.0#hueco6",
+  "huella": "afae9a1401fa#hueco6:525e2a9b",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "My grandmother has lived in the same house for fifty years. Behind it there is a small garden where she grows tomatoes, beans and flowers. She gets up at six every morning to water the plants. In summer there are so many tomatoes that she gives them ___ the neighbours. I love helping her, but I’m not as patient as she is.",
+   "limite": "exactly ONE word (open cloze)"
+  },
+  "clave": {
+   "correctas": [
+    "to"
+   ],
+   "regla": "give something to someone"
+  }
+ },
+ {
+  "id": "A.estilo.abierto.b1.1#hueco1",
+  "huella": "44cc470e609e#hueco1:6141ff94",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Last month our class went ___ a trip to a volcano. We (2) to get up very early, because the bus left at seven. (3) we arrived, it was cold and windy, (4) the guide told us to put on our jackets. The volcano is much bigger (5) it looks in photos! We walked for two hours and had lunch at the top. I was very tired, but for me it was the best day (6) the year.",
+   "limite": "exactly ONE word (open cloze)"
+  },
+  "clave": {
+   "correctas": [
+    "on"
+   ],
+   "regla": "go on a trip"
+  }
+ },
+ {
+  "id": "A.estilo.abierto.b1.1#hueco2",
+  "huella": "44cc470e609e#hueco2:4604f0e0",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Last month our class went on a trip to a volcano. We ___ to get up very early, because the bus left at seven. (3) we arrived, it was cold and windy, (4) the guide told us to put on our jackets. The volcano is much bigger (5) it looks in photos! We walked for two hours and had lunch at the top. I was very tired, but for me it was the best day (6) the year.",
+   "limite": "exactly ONE word (open cloze)"
+  },
+  "clave": {
+   "correctas": [
+    "had",
+    "needed"
+   ],
+   "regla": "have to = it is necessary; in the past, had to"
+  }
+ },
+ {
+  "id": "A.estilo.abierto.b1.1#hueco3",
+  "huella": "44cc470e609e#hueco3:7f149a22",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Last month our class went on a trip to a volcano. We had to get up very early, because the bus left at seven. ___ we arrived, it was cold and windy, (4) the guide told us to put on our jackets. The volcano is much bigger (5) it looks in photos! We walked for two hours and had lunch at the top. I was very tired, but for me it was the best day (6) the year.",
+   "limite": "exactly ONE word (open cloze)"
+  },
+  "clave": {
+   "correctas": [
+    "When",
+    "As",
+    "Once"
+   ],
+   "regla": "when = at the time that"
+  }
+ },
+ {
+  "id": "A.estilo.abierto.b1.1#hueco4",
+  "huella": "44cc470e609e#hueco4:ae5eaa00",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Last month our class went on a trip to a volcano. We had to get up very early, because the bus left at seven. When we arrived, it was cold and windy, ___ the guide told us to put on our jackets. The volcano is much bigger (5) it looks in photos! We walked for two hours and had lunch at the top. I was very tired, but for me it was the best day (6) the year.",
+   "limite": "exactly ONE word (open cloze)"
+  },
+  "clave": {
+   "correctas": [
+    "so",
+    "and"
+   ],
+   "regla": "so gives the result"
+  }
+ },
+ {
+  "id": "A.estilo.abierto.b1.1#hueco5",
+  "huella": "44cc470e609e#hueco5:ddb25fdf",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Last month our class went on a trip to a volcano. We had to get up very early, because the bus left at seven. When we arrived, it was cold and windy, so the guide told us to put on our jackets. The volcano is much bigger ___ it looks in photos! We walked for two hours and had lunch at the top. I was very tired, but for me it was the best day (6) the year.",
+   "limite": "exactly ONE word (open cloze)"
+  },
+  "clave": {
+   "correctas": [
+    "than"
+   ],
+   "regla": "comparative + than"
+  }
+ },
+ {
+  "id": "A.estilo.abierto.b1.1#hueco6",
+  "huella": "44cc470e609e#hueco6:c73b6dbc",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Last month our class went on a trip to a volcano. We had to get up very early, because the bus left at seven. When we arrived, it was cold and windy, so the guide told us to put on our jackets. The volcano is much bigger than it looks in photos! We walked for two hours and had lunch at the top. I was very tired, but for me it was the best day ___ the year.",
+   "limite": "exactly ONE word (open cloze)"
+  },
+  "clave": {
+   "correctas": [
+    "of",
+    "in"
+   ],
+   "regla": "the best… of the year"
+  }
+ },
+ {
+  "id": "A.estilo.cloze.b2.0#hueco1",
+  "huella": "5483ca446284#hueco1:c1248a00",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "Night trains were once a popular way to travel, but cheap flights almost ___ them out of business. Today, however, they are making a (2). Many travellers are (3) about the effect of flying on the climate, and they are willing to (4) more time travelling. You fall asleep in one city and (5) up in another, (6) means you do not need to pay for a hotel. The beds are not very wide, and the noise can (7) you awake. But (8) to a recent survey, nine out of ten passengers would do it again.",
+   "opciones": [
+    "drove",
+    "set",
+    "held",
+    "took"
+   ]
+  },
+  "clave": {
+   "buena": "drove",
+   "regla": "drive someone out of business"
+  }
+ },
+ {
+  "id": "A.estilo.cloze.b2.0#hueco2",
+  "huella": "5483ca446284#hueco2:c1342956",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "Night trains were once a popular way to travel, but cheap flights almost drove them out of business. Today, however, they are making a ___. Many travellers are (3) about the effect of flying on the climate, and they are willing to (4) more time travelling. You fall asleep in one city and (5) up in another, (6) means you do not need to pay for a hotel. The beds are not very wide, and the noise can (7) you awake. But (8) to a recent survey, nine out of ten passengers would do it again.",
+   "opciones": [
+    "comeback",
+    "drawback",
+    "feedback",
+    "setback"
+   ]
+  },
+  "clave": {
+   "buena": "comeback",
+   "regla": "make a comeback = become popular again"
+  }
+ },
+ {
+  "id": "A.estilo.cloze.b2.0#hueco3",
+  "huella": "5483ca446284#hueco3:be735039",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "Night trains were once a popular way to travel, but cheap flights almost drove them out of business. Today, however, they are making a comeback. Many travellers are ___ about the effect of flying on the climate, and they are willing to (4) more time travelling. You fall asleep in one city and (5) up in another, (6) means you do not need to pay for a hotel. The beds are not very wide, and the noise can (7) you awake. But (8) to a recent survey, nine out of ten passengers would do it again.",
+   "opciones": [
+    "concerned",
+    "fond",
+    "interested",
+    "keen"
+   ]
+  },
+  "clave": {
+   "buena": "concerned",
+   "regla": "concerned about; but interested in, keen on, fond of"
+  }
+ },
+ {
+  "id": "A.estilo.cloze.b2.0#hueco4",
+  "huella": "5483ca446284#hueco4:9ceed1ab",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "Night trains were once a popular way to travel, but cheap flights almost drove them out of business. Today, however, they are making a comeback. Many travellers are concerned about the effect of flying on the climate, and they are willing to ___ more time travelling. You fall asleep in one city and (5) up in another, (6) means you do not need to pay for a hotel. The beds are not very wide, and the noise can (7) you awake. But (8) to a recent survey, nine out of ten passengers would do it again.",
+   "opciones": [
+    "spend",
+    "cost",
+    "last",
+    "keep"
+   ]
+  },
+  "clave": {
+   "buena": "spend",
+   "regla": "spend time doing something"
+  }
+ },
+ {
+  "id": "A.estilo.cloze.b2.0#hueco5",
+  "huella": "5483ca446284#hueco5:7dda38d5",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "Night trains were once a popular way to travel, but cheap flights almost drove them out of business. Today, however, they are making a comeback. Many travellers are concerned about the effect of flying on the climate, and they are willing to spend more time travelling. You fall asleep in one city and ___ up in another, (6) means you do not need to pay for a hotel. The beds are not very wide, and the noise can (7) you awake. But (8) to a recent survey, nine out of ten passengers would do it again.",
+   "opciones": [
+    "wake",
+    "open",
+    "stand",
+    "rise"
+   ]
+  },
+  "clave": {
+   "buena": "wake",
+   "regla": "wake up = stop sleeping"
+  }
+ },
+ {
+  "id": "A.estilo.cloze.b2.0#hueco6",
+  "huella": "5483ca446284#hueco6:faa66c8e",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "Night trains were once a popular way to travel, but cheap flights almost drove them out of business. Today, however, they are making a comeback. Many travellers are concerned about the effect of flying on the climate, and they are willing to spend more time travelling. You fall asleep in one city and wake up in another, ___ means you do not need to pay for a hotel. The beds are not very wide, and the noise can (7) you awake. But (8) to a recent survey, nine out of ten passengers would do it again.",
+   "opciones": [
+    "which",
+    "it",
+    "what",
+    "that"
+   ]
+  },
+  "clave": {
+   "buena": "which",
+   "regla": "which refers to the whole idea before the comma"
+  }
+ },
+ {
+  "id": "A.estilo.cloze.b2.0#hueco7",
+  "huella": "5483ca446284#hueco7:6917fed9",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "Night trains were once a popular way to travel, but cheap flights almost drove them out of business. Today, however, they are making a comeback. Many travellers are concerned about the effect of flying on the climate, and they are willing to spend more time travelling. You fall asleep in one city and wake up in another, which means you do not need to pay for a hotel. The beds are not very wide, and the noise can ___ you awake. But (8) to a recent survey, nine out of ten passengers would do it again.",
+   "opciones": [
+    "keep",
+    "stay",
+    "make",
+    "let"
+   ]
+  },
+  "clave": {
+   "buena": "keep",
+   "regla": "keep someone awake"
+  }
+ },
+ {
+  "id": "A.estilo.cloze.b2.0#hueco8",
+  "huella": "5483ca446284#hueco8:ff1aa162",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "Night trains were once a popular way to travel, but cheap flights almost drove them out of business. Today, however, they are making a comeback. Many travellers are concerned about the effect of flying on the climate, and they are willing to spend more time travelling. You fall asleep in one city and wake up in another, which means you do not need to pay for a hotel. The beds are not very wide, and the noise can keep you awake. But ___ to a recent survey, nine out of ten passengers would do it again.",
+   "opciones": [
+    "according",
+    "depending",
+    "due",
+    "thanks"
+   ]
+  },
+  "clave": {
+   "buena": "according",
+   "regla": "according to = as someone says"
+  }
+ },
+ {
+  "id": "A.estilo.cloze.b2.1#hueco1",
+  "huella": "ba0f24bb9868#hueco1:21205bd4",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "You have an essay to hand ___ tomorrow, but suddenly cleaning your room seems a wonderful idea. We all do this from (2) to time, and it has very (3) to do with being lazy. Experts say that we avoid a task because it makes us (4) bad. The problem is that the relief does not (5) long, and the task is still there. So what can you do? First, (6) the work down into small steps. Then promise yourself to work for just five minutes. (7) you have started, going on is much easier. Finally, do not be too (8) on yourself: nobody is perfect.",
+   "opciones": [
+    "in",
+    "down",
+    "off",
+    "up"
+   ]
+  },
+  "clave": {
+   "buena": "in",
+   "regla": "hand in = give to the teacher"
+  }
+ },
+ {
+  "id": "A.estilo.cloze.b2.1#hueco2",
+  "huella": "ba0f24bb9868#hueco2:48b6c744",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "You have an essay to hand in tomorrow, but suddenly cleaning your room seems a wonderful idea. We all do this from ___ to time, and it has very (3) to do with being lazy. Experts say that we avoid a task because it makes us (4) bad. The problem is that the relief does not (5) long, and the task is still there. So what can you do? First, (6) the work down into small steps. Then promise yourself to work for just five minutes. (7) you have started, going on is much easier. Finally, do not be too (8) on yourself: nobody is perfect.",
+   "opciones": [
+    "time",
+    "hour",
+    "day",
+    "moment"
+   ]
+  },
+  "clave": {
+   "buena": "time",
+   "regla": "from time to time = sometimes"
+  }
+ },
+ {
+  "id": "A.estilo.cloze.b2.1#hueco3",
+  "huella": "ba0f24bb9868#hueco3:f80d608e",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "You have an essay to hand in tomorrow, but suddenly cleaning your room seems a wonderful idea. We all do this from time to time, and it has very ___ to do with being lazy. Experts say that we avoid a task because it makes us (4) bad. The problem is that the relief does not (5) long, and the task is still there. So what can you do? First, (6) the work down into small steps. Then promise yourself to work for just five minutes. (7) you have started, going on is much easier. Finally, do not be too (8) on yourself: nobody is perfect.",
+   "opciones": [
+    "little",
+    "least",
+    "few",
+    "less"
+   ]
+  },
+  "clave": {
+   "buena": "little",
+   "regla": "have little to do with = not be related to"
+  }
+ },
+ {
+  "id": "A.estilo.cloze.b2.1#hueco4",
+  "huella": "ba0f24bb9868#hueco4:94cf6e6c",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "You have an essay to hand in tomorrow, but suddenly cleaning your room seems a wonderful idea. We all do this from time to time, and it has very little to do with being lazy. Experts say that we avoid a task because it makes us ___ bad. The problem is that the relief does not (5) long, and the task is still there. So what can you do? First, (6) the work down into small steps. Then promise yourself to work for just five minutes. (7) you have started, going on is much easier. Finally, do not be too (8) on yourself: nobody is perfect.",
+   "opciones": [
+    "feel",
+    "felt",
+    "to feel",
+    "feeling"
+   ]
+  },
+  "clave": {
+   "buena": "feel",
+   "regla": "make someone + verb, without “to”"
+  }
+ },
+ {
+  "id": "A.estilo.cloze.b2.1#hueco5",
+  "huella": "ba0f24bb9868#hueco5:c268629b",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "You have an essay to hand in tomorrow, but suddenly cleaning your room seems a wonderful idea. We all do this from time to time, and it has very little to do with being lazy. Experts say that we avoid a task because it makes us feel bad. The problem is that the relief does not ___ long, and the task is still there. So what can you do? First, (6) the work down into small steps. Then promise yourself to work for just five minutes. (7) you have started, going on is much easier. Finally, do not be too (8) on yourself: nobody is perfect.",
+   "opciones": [
+    "last",
+    "keep",
+    "take",
+    "spend"
+   ]
+  },
+  "clave": {
+   "buena": "last",
+   "regla": "last = continue for some time"
+  }
+ },
+ {
+  "id": "A.estilo.cloze.b2.1#hueco6",
+  "huella": "ba0f24bb9868#hueco6:ef17f720",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "You have an essay to hand in tomorrow, but suddenly cleaning your room seems a wonderful idea. We all do this from time to time, and it has very little to do with being lazy. Experts say that we avoid a task because it makes us feel bad. The problem is that the relief does not last long, and the task is still there. So what can you do? First, ___ the work down into small steps. Then promise yourself to work for just five minutes. (7) you have started, going on is much easier. Finally, do not be too (8) on yourself: nobody is perfect.",
+   "opciones": [
+    "break",
+    "shut",
+    "fall",
+    "turn"
+   ]
+  },
+  "clave": {
+   "buena": "break",
+   "regla": "break down = divide into parts"
+  }
+ },
+ {
+  "id": "A.estilo.cloze.b2.1#hueco7",
+  "huella": "ba0f24bb9868#hueco7:9a6eb5aa",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "You have an essay to hand in tomorrow, but suddenly cleaning your room seems a wonderful idea. We all do this from time to time, and it has very little to do with being lazy. Experts say that we avoid a task because it makes us feel bad. The problem is that the relief does not last long, and the task is still there. So what can you do? First, break the work down into small steps. Then promise yourself to work for just five minutes. ___ you have started, going on is much easier. Finally, do not be too (8) on yourself: nobody is perfect.",
+   "opciones": [
+    "Once",
+    "Whereas",
+    "Until",
+    "Unless"
+   ]
+  },
+  "clave": {
+   "buena": "Once",
+   "regla": "once = as soon as"
+  }
+ },
+ {
+  "id": "A.estilo.cloze.b2.1#hueco8",
+  "huella": "ba0f24bb9868#hueco8:981b30a2",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "You have an essay to hand in tomorrow, but suddenly cleaning your room seems a wonderful idea. We all do this from time to time, and it has very little to do with being lazy. Experts say that we avoid a task because it makes us feel bad. The problem is that the relief does not last long, and the task is still there. So what can you do? First, break the work down into small steps. Then promise yourself to work for just five minutes. Once you have started, going on is much easier. Finally, do not be too ___ on yourself: nobody is perfect.",
+   "opciones": [
+    "hard",
+    "difficult",
+    "strong",
+    "heavy"
+   ]
+  },
+  "clave": {
+   "buena": "hard",
+   "regla": "be hard on someone = be too strict"
+  }
+ },
+ {
+  "id": "A.estilo.abierto.b2.0#hueco1",
+  "huella": "93c7fbe7d6f5#hueco1:33c22dfd",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "When Tomás Vera retired, he did not want to spend his days in front ___ the television. (2), he bought a bag of seeds and started planting trees (3) the dry hill behind his village. At first people laughed (4) him. They said that nothing (5) ever grow there. Twenty years later, the hill is covered (6) trees, and birds that (7) not been seen for decades have come back. Tomás, (8) is now eighty-four, still walks up there every morning.",
+   "limite": "exactly ONE word (open cloze)"
+  },
+  "clave": {
+   "correctas": [
+    "of"
+   ],
+   "regla": "in front of"
+  }
+ },
+ {
+  "id": "A.estilo.abierto.b2.0#hueco2",
+  "huella": "93c7fbe7d6f5#hueco2:2237943a",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "When Tomás Vera retired, he did not want to spend his days in front of the television. ___, he bought a bag of seeds and started planting trees (3) the dry hill behind his village. At first people laughed (4) him. They said that nothing (5) ever grow there. Twenty years later, the hill is covered (6) trees, and birds that (7) not been seen for decades have come back. Tomás, (8) is now eighty-four, still walks up there every morning.",
+   "limite": "exactly ONE word (open cloze)"
+  },
+  "clave": {
+   "correctas": [
+    "Instead",
+    "So"
+   ],
+   "regla": "instead = in place of that"
+  }
+ },
+ {
+  "id": "A.estilo.abierto.b2.0#hueco3",
+  "huella": "93c7fbe7d6f5#hueco3:1c9991f7",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "When Tomás Vera retired, he did not want to spend his days in front of the television. Instead, he bought a bag of seeds and started planting trees ___ the dry hill behind his village. At first people laughed (4) him. They said that nothing (5) ever grow there. Twenty years later, the hill is covered (6) trees, and birds that (7) not been seen for decades have come back. Tomás, (8) is now eighty-four, still walks up there every morning.",
+   "limite": "exactly ONE word (open cloze)"
+  },
+  "clave": {
+   "correctas": [
+    "on",
+    "across",
+    "over",
+    "along"
+   ],
+   "regla": "on a hill"
+  }
+ },
+ {
+  "id": "A.estilo.abierto.b2.0#hueco4",
+  "huella": "93c7fbe7d6f5#hueco4:acb6dd42",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "When Tomás Vera retired, he did not want to spend his days in front of the television. Instead, he bought a bag of seeds and started planting trees on the dry hill behind his village. At first people laughed ___ him. They said that nothing (5) ever grow there. Twenty years later, the hill is covered (6) trees, and birds that (7) not been seen for decades have come back. Tomás, (8) is now eighty-four, still walks up there every morning.",
+   "limite": "exactly ONE word (open cloze)"
+  },
+  "clave": {
+   "correctas": [
+    "at"
+   ],
+   "regla": "laugh at someone"
+  }
+ },
+ {
+  "id": "A.estilo.abierto.b2.0#hueco5",
+  "huella": "93c7fbe7d6f5#hueco5:a2381695",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "When Tomás Vera retired, he did not want to spend his days in front of the television. Instead, he bought a bag of seeds and started planting trees on the dry hill behind his village. At first people laughed at him. They said that nothing ___ ever grow there. Twenty years later, the hill is covered (6) trees, and birds that (7) not been seen for decades have come back. Tomás, (8) is now eighty-four, still walks up there every morning.",
+   "limite": "exactly ONE word (open cloze)"
+  },
+  "clave": {
+   "correctas": [
+    "would",
+    "could",
+    "will",
+    "can"
+   ],
+   "regla": "reported speech: will changes to would"
+  }
+ },
+ {
+  "id": "A.estilo.abierto.b2.0#hueco6",
+  "huella": "93c7fbe7d6f5#hueco6:40b1cf07",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "When Tomás Vera retired, he did not want to spend his days in front of the television. Instead, he bought a bag of seeds and started planting trees on the dry hill behind his village. At first people laughed at him. They said that nothing would ever grow there. Twenty years later, the hill is covered ___ trees, and birds that (7) not been seen for decades have come back. Tomás, (8) is now eighty-four, still walks up there every morning.",
+   "limite": "exactly ONE word (open cloze)"
+  },
+  "clave": {
+   "correctas": [
+    "with",
+    "in",
+    "by"
+   ],
+   "regla": "covered with / in"
+  }
+ },
+ {
+  "id": "A.estilo.abierto.b2.0#hueco7",
+  "huella": "93c7fbe7d6f5#hueco7:b50c1b9c",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "When Tomás Vera retired, he did not want to spend his days in front of the television. Instead, he bought a bag of seeds and started planting trees on the dry hill behind his village. At first people laughed at him. They said that nothing would ever grow there. Twenty years later, the hill is covered with trees, and birds that ___ not been seen for decades have come back. Tomás, (8) is now eighty-four, still walks up there every morning.",
+   "limite": "exactly ONE word (open cloze)"
+  },
+  "clave": {
+   "correctas": [
+    "had",
+    "have"
+   ],
+   "regla": "past perfect passive: had not been seen"
+  }
+ },
+ {
+  "id": "A.estilo.abierto.b2.0#hueco8",
+  "huella": "93c7fbe7d6f5#hueco8:78d6e3c6",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "When Tomás Vera retired, he did not want to spend his days in front of the television. Instead, he bought a bag of seeds and started planting trees on the dry hill behind his village. At first people laughed at him. They said that nothing would ever grow there. Twenty years later, the hill is covered with trees, and birds that had not been seen for decades have come back. Tomás, ___ is now eighty-four, still walks up there every morning.",
+   "limite": "exactly ONE word (open cloze)"
+  },
+  "clave": {
+   "correctas": [
+    "who"
+   ],
+   "regla": "who for people, after a comma"
+  }
+ },
+ {
+  "id": "A.estilo.abierto.b2.1#hueco1",
+  "huella": "4a46b85392d7#hueco1:3392dbee",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Nobody likes making mistakes, but they may be the best way ___ learn. In one study, students (2) asked to guess the answers before reading a text. (3) most of their guesses were wrong, they remembered more (4) the students (5) had only read it. It seems that the brain pays more attention (6) something that surprises it. So the next time you get an answer wrong, do not worry (7) it. Look (8) the correct answer, think about why yours was different, and try again.",
+   "limite": "exactly ONE word (open cloze)"
+  },
+  "clave": {
+   "correctas": [
+    "to"
+   ],
+   "regla": "the best way to + verb"
+  }
+ },
+ {
+  "id": "A.estilo.abierto.b2.1#hueco2",
+  "huella": "4a46b85392d7#hueco2:70ec1b95",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Nobody likes making mistakes, but they may be the best way to learn. In one study, students ___ asked to guess the answers before reading a text. (3) most of their guesses were wrong, they remembered more (4) the students (5) had only read it. It seems that the brain pays more attention (6) something that surprises it. So the next time you get an answer wrong, do not worry (7) it. Look (8) the correct answer, think about why yours was different, and try again.",
+   "limite": "exactly ONE word (open cloze)"
+  },
+  "clave": {
+   "correctas": [
+    "were"
+   ],
+   "regla": "passive: were asked"
+  }
+ },
+ {
+  "id": "A.estilo.abierto.b2.1#hueco3",
+  "huella": "4a46b85392d7#hueco3:32822f85",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Nobody likes making mistakes, but they may be the best way to learn. In one study, students were asked to guess the answers before reading a text. ___ most of their guesses were wrong, they remembered more (4) the students (5) had only read it. It seems that the brain pays more attention (6) something that surprises it. So the next time you get an answer wrong, do not worry (7) it. Look (8) the correct answer, think about why yours was different, and try again.",
+   "limite": "exactly ONE word (open cloze)"
+  },
+  "clave": {
+   "correctas": [
+    "Although",
+    "Though",
+    "While",
+    "Whilst"
+   ],
+   "regla": "although + subject + verb"
+  }
+ },
+ {
+  "id": "A.estilo.abierto.b2.1#hueco4",
+  "huella": "4a46b85392d7#hueco4:ff5f5e27",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Nobody likes making mistakes, but they may be the best way to learn. In one study, students were asked to guess the answers before reading a text. Although most of their guesses were wrong, they remembered more ___ the students (5) had only read it. It seems that the brain pays more attention (6) something that surprises it. So the next time you get an answer wrong, do not worry (7) it. Look (8) the correct answer, think about why yours was different, and try again.",
+   "limite": "exactly ONE word (open cloze)"
+  },
+  "clave": {
+   "correctas": [
+    "than"
+   ],
+   "regla": "more… than"
+  }
+ },
+ {
+  "id": "A.estilo.abierto.b2.1#hueco5",
+  "huella": "4a46b85392d7#hueco5:d75dcb01",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Nobody likes making mistakes, but they may be the best way to learn. In one study, students were asked to guess the answers before reading a text. Although most of their guesses were wrong, they remembered more than the students ___ had only read it. It seems that the brain pays more attention (6) something that surprises it. So the next time you get an answer wrong, do not worry (7) it. Look (8) the correct answer, think about why yours was different, and try again.",
+   "limite": "exactly ONE word (open cloze)"
+  },
+  "clave": {
+   "correctas": [
+    "who",
+    "that"
+   ],
+   "regla": "who / that for people"
+  }
+ },
+ {
+  "id": "A.estilo.abierto.b2.1#hueco6",
+  "huella": "4a46b85392d7#hueco6:89b19036",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Nobody likes making mistakes, but they may be the best way to learn. In one study, students were asked to guess the answers before reading a text. Although most of their guesses were wrong, they remembered more than the students who had only read it. It seems that the brain pays more attention ___ something that surprises it. So the next time you get an answer wrong, do not worry (7) it. Look (8) the correct answer, think about why yours was different, and try again.",
+   "limite": "exactly ONE word (open cloze)"
+  },
+  "clave": {
+   "correctas": [
+    "to"
+   ],
+   "regla": "pay attention to"
+  }
+ },
+ {
+  "id": "A.estilo.abierto.b2.1#hueco7",
+  "huella": "4a46b85392d7#hueco7:bcf802a8",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Nobody likes making mistakes, but they may be the best way to learn. In one study, students were asked to guess the answers before reading a text. Although most of their guesses were wrong, they remembered more than the students who had only read it. It seems that the brain pays more attention to something that surprises it. So the next time you get an answer wrong, do not worry ___ it. Look (8) the correct answer, think about why yours was different, and try again.",
+   "limite": "exactly ONE word (open cloze)"
+  },
+  "clave": {
+   "correctas": [
+    "about"
+   ],
+   "regla": "worry about"
+  }
+ },
+ {
+  "id": "A.estilo.abierto.b2.1#hueco8",
+  "huella": "4a46b85392d7#hueco8:82258d2b",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Nobody likes making mistakes, but they may be the best way to learn. In one study, students were asked to guess the answers before reading a text. Although most of their guesses were wrong, they remembered more than the students who had only read it. It seems that the brain pays more attention to something that surprises it. So the next time you get an answer wrong, do not worry about it. Look ___ the correct answer, think about why yours was different, and try again.",
+   "limite": "exactly ONE word (open cloze)"
+  },
+  "clave": {
+   "correctas": [
+    "at",
+    "up",
+    "for"
+   ],
+   "regla": "look at"
+  }
+ },
+ {
+  "id": "A.estilo.cloze.c1.0#hueco1",
+  "huella": "4f9e9720a5e7#hueco1:435ae318",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "True silence is surprisingly hard to ___ by. Even in the middle of a forest, the distant hum of a road is rarely out of (2). Researchers have (3) attention to the effects of noise on our health: people who live near airports are more (4) to suffer from high blood pressure. Small wonder, then, that some hotels now (5) a fortune for a weekend without phones or music. Not everyone enjoys it, (6). Some guests find the quiet unsettling and leave before the weekend is (7). Those who stay, on the other (8), often book again.",
+   "opciones": [
+    "come",
+    "look",
+    "get",
+    "go"
+   ]
+  },
+  "clave": {
+   "buena": "come",
+   "regla": "hard to come by = difficult to find"
+  }
+ },
+ {
+  "id": "A.estilo.cloze.c1.0#hueco2",
+  "huella": "4f9e9720a5e7#hueco2:8da79094",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "True silence is surprisingly hard to come by. Even in the middle of a forest, the distant hum of a road is rarely out of ___. Researchers have (3) attention to the effects of noise on our health: people who live near airports are more (4) to suffer from high blood pressure. Small wonder, then, that some hotels now (5) a fortune for a weekend without phones or music. Not everyone enjoys it, (6). Some guests find the quiet unsettling and leave before the weekend is (7). Those who stay, on the other (8), often book again.",
+   "opciones": [
+    "earshot",
+    "ear",
+    "eyesight",
+    "sound"
+   ]
+  },
+  "clave": {
+   "buena": "earshot",
+   "regla": "out of earshot = too far away to hear"
+  }
+ },
+ {
+  "id": "A.estilo.cloze.c1.0#hueco3",
+  "huella": "4f9e9720a5e7#hueco3:b2a55b0c",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "True silence is surprisingly hard to come by. Even in the middle of a forest, the distant hum of a road is rarely out of earshot. Researchers have ___ attention to the effects of noise on our health: people who live near airports are more (4) to suffer from high blood pressure. Small wonder, then, that some hotels now (5) a fortune for a weekend without phones or music. Not everyone enjoys it, (6). Some guests find the quiet unsettling and leave before the weekend is (7). Those who stay, on the other (8), often book again.",
+   "opciones": [
+    "drawn",
+    "caught",
+    "pulled",
+    "taken"
+   ]
+  },
+  "clave": {
+   "buena": "drawn",
+   "regla": "draw attention to something"
+  }
+ },
+ {
+  "id": "A.estilo.cloze.c1.0#hueco4",
+  "huella": "4f9e9720a5e7#hueco4:6906a3a4",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "True silence is surprisingly hard to come by. Even in the middle of a forest, the distant hum of a road is rarely out of earshot. Researchers have drawn attention to the effects of noise on our health: people who live near airports are more ___ to suffer from high blood pressure. Small wonder, then, that some hotels now (5) a fortune for a weekend without phones or music. Not everyone enjoys it, (6). Some guests find the quiet unsettling and leave before the weekend is (7). Those who stay, on the other (8), often book again.",
+   "opciones": [
+    "likely",
+    "capable",
+    "probable",
+    "possible"
+   ]
+  },
+  "clave": {
+   "buena": "likely",
+   "regla": "be likely to + verb"
+  }
+ },
+ {
+  "id": "A.estilo.cloze.c1.0#hueco5",
+  "huella": "4f9e9720a5e7#hueco5:8daa077f",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "True silence is surprisingly hard to come by. Even in the middle of a forest, the distant hum of a road is rarely out of earshot. Researchers have drawn attention to the effects of noise on our health: people who live near airports are more likely to suffer from high blood pressure. Small wonder, then, that some hotels now ___ a fortune for a weekend without phones or music. Not everyone enjoys it, (6). Some guests find the quiet unsettling and leave before the weekend is (7). Those who stay, on the other (8), often book again.",
+   "opciones": [
+    "charge",
+    "owe",
+    "price",
+    "value"
+   ]
+  },
+  "clave": {
+   "buena": "charge",
+   "regla": "charge a fortune = ask for a lot of money"
+  }
+ },
+ {
+  "id": "A.estilo.cloze.c1.0#hueco6",
+  "huella": "4f9e9720a5e7#hueco6:9ec86664",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "True silence is surprisingly hard to come by. Even in the middle of a forest, the distant hum of a road is rarely out of earshot. Researchers have drawn attention to the effects of noise on our health: people who live near airports are more likely to suffer from high blood pressure. Small wonder, then, that some hotels now charge a fortune for a weekend without phones or music. Not everyone enjoys it, ___. Some guests find the quiet unsettling and leave before the weekend is (7). Those who stay, on the other (8), often book again.",
+   "opciones": [
+    "though",
+    "unless",
+    "despite",
+    "whereas"
+   ]
+  },
+  "clave": {
+   "buena": "though",
+   "regla": "though can go at the end: = however"
+  }
+ },
+ {
+  "id": "A.estilo.cloze.c1.0#hueco7",
+  "huella": "4f9e9720a5e7#hueco7:c06a75f2",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "True silence is surprisingly hard to come by. Even in the middle of a forest, the distant hum of a road is rarely out of earshot. Researchers have drawn attention to the effects of noise on our health: people who live near airports are more likely to suffer from high blood pressure. Small wonder, then, that some hotels now charge a fortune for a weekend without phones or music. Not everyone enjoys it, though. Some guests find the quiet unsettling and leave before the weekend is ___. Those who stay, on the other (8), often book again.",
+   "opciones": [
+    "over",
+    "off",
+    "down",
+    "away"
+   ]
+  },
+  "clave": {
+   "buena": "over",
+   "regla": "be over = have finished"
+  }
+ },
+ {
+  "id": "A.estilo.cloze.c1.0#hueco8",
+  "huella": "4f9e9720a5e7#hueco8:9179a133",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "True silence is surprisingly hard to come by. Even in the middle of a forest, the distant hum of a road is rarely out of earshot. Researchers have drawn attention to the effects of noise on our health: people who live near airports are more likely to suffer from high blood pressure. Small wonder, then, that some hotels now charge a fortune for a weekend without phones or music. Not everyone enjoys it, though. Some guests find the quiet unsettling and leave before the weekend is over. Those who stay, on the other ___, often book again.",
+   "opciones": [
+    "hand",
+    "way",
+    "side",
+    "part"
+   ]
+  },
+  "clave": {
+   "buena": "hand",
+   "regla": "on the other hand"
+  }
+ },
+ {
+  "id": "A.estilo.cloze.c1.1#hueco1",
+  "huella": "593e6f3e128f#hueco1:040e60b2",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "Saying sorry is harder than it looks. A good apology ___ for three things: honesty, good timing and no excuses. The word “but” usually does more (2) than good, as it shifts the (3) onto the other person. Timing (4) too. Apologise too soon and you may come (5) as insincere; wait too long and the friendship may be damaged beyond (6). Above all, do not (7) the other person to forgive you on the (8). An apology is a gift, not a deal.",
+   "opciones": [
+    "calls",
+    "goes",
+    "looks",
+    "stands"
+   ]
+  },
+  "clave": {
+   "buena": "calls",
+   "regla": "call for = need"
+  }
+ },
+ {
+  "id": "A.estilo.cloze.c1.1#hueco2",
+  "huella": "593e6f3e128f#hueco2:f653cad7",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "Saying sorry is harder than it looks. A good apology calls for three things: honesty, good timing and no excuses. The word “but” usually does more ___ than good, as it shifts the (3) onto the other person. Timing (4) too. Apologise too soon and you may come (5) as insincere; wait too long and the friendship may be damaged beyond (6). Above all, do not (7) the other person to forgive you on the (8). An apology is a gift, not a deal.",
+   "opciones": [
+    "harm",
+    "evil",
+    "wrong",
+    "hurt"
+   ]
+  },
+  "clave": {
+   "buena": "harm",
+   "regla": "do more harm than good"
+  }
+ },
+ {
+  "id": "A.estilo.cloze.c1.1#hueco3",
+  "huella": "593e6f3e128f#hueco3:fec97b53",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "Saying sorry is harder than it looks. A good apology calls for three things: honesty, good timing and no excuses. The word “but” usually does more harm than good, as it shifts the ___ onto the other person. Timing (4) too. Apologise too soon and you may come (5) as insincere; wait too long and the friendship may be damaged beyond (6). Above all, do not (7) the other person to forgive you on the (8). An apology is a gift, not a deal.",
+   "opciones": [
+    "blame",
+    "charge",
+    "fault",
+    "guilt"
+   ]
+  },
+  "clave": {
+   "buena": "blame",
+   "regla": "shift the blame onto someone"
+  }
+ },
+ {
+  "id": "A.estilo.cloze.c1.1#hueco4",
+  "huella": "593e6f3e128f#hueco4:06b7adc4",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "Saying sorry is harder than it looks. A good apology calls for three things: honesty, good timing and no excuses. The word “but” usually does more harm than good, as it shifts the blame onto the other person. Timing ___ too. Apologise too soon and you may come (5) as insincere; wait too long and the friendship may be damaged beyond (6). Above all, do not (7) the other person to forgive you on the (8). An apology is a gift, not a deal.",
+   "opciones": [
+    "matters",
+    "concerns",
+    "minds",
+    "cares"
+   ]
+  },
+  "clave": {
+   "buena": "matters",
+   "regla": "matter = be important"
+  }
+ },
+ {
+  "id": "A.estilo.cloze.c1.1#hueco5",
+  "huella": "593e6f3e128f#hueco5:3dab5c06",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "Saying sorry is harder than it looks. A good apology calls for three things: honesty, good timing and no excuses. The word “but” usually does more harm than good, as it shifts the blame onto the other person. Timing matters too. Apologise too soon and you may come ___ as insincere; wait too long and the friendship may be damaged beyond (6). Above all, do not (7) the other person to forgive you on the (8). An apology is a gift, not a deal.",
+   "opciones": [
+    "across",
+    "down",
+    "along",
+    "round"
+   ]
+  },
+  "clave": {
+   "buena": "across",
+   "regla": "come across as = seem"
+  }
+ },
+ {
+  "id": "A.estilo.cloze.c1.1#hueco6",
+  "huella": "593e6f3e128f#hueco6:87a58b10",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "Saying sorry is harder than it looks. A good apology calls for three things: honesty, good timing and no excuses. The word “but” usually does more harm than good, as it shifts the blame onto the other person. Timing matters too. Apologise too soon and you may come across as insincere; wait too long and the friendship may be damaged beyond ___. Above all, do not (7) the other person to forgive you on the (8). An apology is a gift, not a deal.",
+   "opciones": [
+    "repair",
+    "solving",
+    "fix",
+    "mend"
+   ]
+  },
+  "clave": {
+   "buena": "repair",
+   "regla": "beyond repair = impossible to repair"
+  }
+ },
+ {
+  "id": "A.estilo.cloze.c1.1#hueco7",
+  "huella": "593e6f3e128f#hueco7:7a9011e4",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "Saying sorry is harder than it looks. A good apology calls for three things: honesty, good timing and no excuses. The word “but” usually does more harm than good, as it shifts the blame onto the other person. Timing matters too. Apologise too soon and you may come across as insincere; wait too long and the friendship may be damaged beyond repair. Above all, do not ___ the other person to forgive you on the (8). An apology is a gift, not a deal.",
+   "opciones": [
+    "expect",
+    "look",
+    "wait",
+    "hope"
+   ]
+  },
+  "clave": {
+   "buena": "expect",
+   "regla": "expect someone to do something"
+  }
+ },
+ {
+  "id": "A.estilo.cloze.c1.1#hueco8",
+  "huella": "593e6f3e128f#hueco8:4cf71b37",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "Saying sorry is harder than it looks. A good apology calls for three things: honesty, good timing and no excuses. The word “but” usually does more harm than good, as it shifts the blame onto the other person. Timing matters too. Apologise too soon and you may come across as insincere; wait too long and the friendship may be damaged beyond repair. Above all, do not expect the other person to forgive you on the ___. An apology is a gift, not a deal.",
+   "opciones": [
+    "spot",
+    "minute",
+    "place",
+    "point"
+   ]
+  },
+  "clave": {
+   "buena": "spot",
+   "regla": "on the spot = immediately"
+  }
+ },
+ {
+  "id": "A.estilo.abierto.c1.0#hueco1",
+  "huella": "fb2e594fd707#hueco1:958fb2d1",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "It is not every day ___ you meet someone who has crossed a continent (2) foot. Irina Solberg did just that, and she did (3) without a phone or any real plan. What surprised her most was not the distance (4) the kindness of strangers. (5) it not been for a farmer who took her in during a storm, she would have given up in the first week. (6) returning home, she has written a book about the journey, (7) which she describes every blister. “(8) matter how tired you are,” she says, “there is always one more step in you.”",
+   "limite": "exactly ONE word (open cloze)"
+  },
+  "clave": {
+   "correctas": [
+    "that"
+   ],
+   "regla": "it is not every day that…"
+  }
+ },
+ {
+  "id": "A.estilo.abierto.c1.0#hueco2",
+  "huella": "fb2e594fd707#hueco2:7f02591c",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "It is not every day that you meet someone who has crossed a continent ___ foot. Irina Solberg did just that, and she did (3) without a phone or any real plan. What surprised her most was not the distance (4) the kindness of strangers. (5) it not been for a farmer who took her in during a storm, she would have given up in the first week. (6) returning home, she has written a book about the journey, (7) which she describes every blister. “(8) matter how tired you are,” she says, “there is always one more step in you.”",
+   "limite": "exactly ONE word (open cloze)"
+  },
+  "clave": {
+   "correctas": [
+    "on"
+   ],
+   "regla": "on foot"
+  }
+ },
+ {
+  "id": "A.estilo.abierto.c1.0#hueco3",
+  "huella": "fb2e594fd707#hueco3:980dd39e",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "It is not every day that you meet someone who has crossed a continent on foot. Irina Solberg did just that, and she did ___ without a phone or any real plan. What surprised her most was not the distance (4) the kindness of strangers. (5) it not been for a farmer who took her in during a storm, she would have given up in the first week. (6) returning home, she has written a book about the journey, (7) which she describes every blister. “(8) matter how tired you are,” she says, “there is always one more step in you.”",
+   "limite": "exactly ONE word (open cloze)"
+  },
+  "clave": {
+   "correctas": [
+    "so",
+    "it",
+    "that"
+   ],
+   "regla": "do so = do what has just been said"
+  }
+ },
+ {
+  "id": "A.estilo.abierto.c1.0#hueco4",
+  "huella": "fb2e594fd707#hueco4:4fa97085",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "It is not every day that you meet someone who has crossed a continent on foot. Irina Solberg did just that, and she did so without a phone or any real plan. What surprised her most was not the distance ___ the kindness of strangers. (5) it not been for a farmer who took her in during a storm, she would have given up in the first week. (6) returning home, she has written a book about the journey, (7) which she describes every blister. “(8) matter how tired you are,” she says, “there is always one more step in you.”",
+   "limite": "exactly ONE word (open cloze)"
+  },
+  "clave": {
+   "correctas": [
+    "but"
+   ],
+   "regla": "not… but…"
+  }
+ },
+ {
+  "id": "A.estilo.abierto.c1.0#hueco5",
+  "huella": "fb2e594fd707#hueco5:b0934c14",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "It is not every day that you meet someone who has crossed a continent on foot. Irina Solberg did just that, and she did so without a phone or any real plan. What surprised her most was not the distance but the kindness of strangers. ___ it not been for a farmer who took her in during a storm, she would have given up in the first week. (6) returning home, she has written a book about the journey, (7) which she describes every blister. “(8) matter how tired you are,” she says, “there is always one more step in you.”",
+   "limite": "exactly ONE word (open cloze)"
+  },
+  "clave": {
+   "correctas": [
+    "Had"
+   ],
+   "regla": "had it not been for = if it hadn’t been for"
+  }
+ },
+ {
+  "id": "A.estilo.abierto.c1.0#hueco6",
+  "huella": "fb2e594fd707#hueco6:b91d266c",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "It is not every day that you meet someone who has crossed a continent on foot. Irina Solberg did just that, and she did so without a phone or any real plan. What surprised her most was not the distance but the kindness of strangers. Had it not been for a farmer who took her in during a storm, she would have given up in the first week. ___ returning home, she has written a book about the journey, (7) which she describes every blister. “(8) matter how tired you are,” she says, “there is always one more step in you.”",
+   "limite": "exactly ONE word (open cloze)"
+  },
+  "clave": {
+   "correctas": [
+    "Since",
+    "After"
+   ],
+   "regla": "since + -ing, with the present perfect"
+  }
+ },
+ {
+  "id": "A.estilo.abierto.c1.0#hueco7",
+  "huella": "fb2e594fd707#hueco7:5a2d8eab",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "It is not every day that you meet someone who has crossed a continent on foot. Irina Solberg did just that, and she did so without a phone or any real plan. What surprised her most was not the distance but the kindness of strangers. Had it not been for a farmer who took her in during a storm, she would have given up in the first week. Since returning home, she has written a book about the journey, ___ which she describes every blister. “(8) matter how tired you are,” she says, “there is always one more step in you.”",
+   "limite": "exactly ONE word (open cloze)"
+  },
+  "clave": {
+   "correctas": [
+    "in"
+   ],
+   "regla": "a book in which she describes…"
+  }
+ },
+ {
+  "id": "A.estilo.abierto.c1.0#hueco8",
+  "huella": "fb2e594fd707#hueco8:a486aaca",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "It is not every day that you meet someone who has crossed a continent on foot. Irina Solberg did just that, and she did so without a phone or any real plan. What surprised her most was not the distance but the kindness of strangers. Had it not been for a farmer who took her in during a storm, she would have given up in the first week. Since returning home, she has written a book about the journey, in which she describes every blister. “___ matter how tired you are,” she says, “there is always one more step in you.”",
+   "limite": "exactly ONE word (open cloze)"
+  },
+  "clave": {
+   "correctas": [
+    "No"
+   ],
+   "regla": "no matter how = it doesn’t matter how"
+  }
+ },
+ {
+  "id": "A.estilo.abierto.c1.1#hueco1",
+  "huella": "89145c19a21f#hueco1:e8456e6e",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "There was a time ___ boredom was simply part of life. These days, we reach (2) our phones the moment we have (3) to do. Yet boredom has its uses. It gives the mind nothing to hold (4) to, so it begins to wander, and that is (5) many of our best ideas are born. Children, (6) particular, need empty afternoons. (7) parents fill every hour of the day, they may be (8) more harm than good.",
+   "limite": "exactly ONE word (open cloze)"
+  },
+  "clave": {
+   "correctas": [
+    "when"
+   ],
+   "regla": "a time when"
+  }
+ },
+ {
+  "id": "A.estilo.abierto.c1.1#hueco2",
+  "huella": "89145c19a21f#hueco2:972a651c",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "There was a time when boredom was simply part of life. These days, we reach ___ our phones the moment we have (3) to do. Yet boredom has its uses. It gives the mind nothing to hold (4) to, so it begins to wander, and that is (5) many of our best ideas are born. Children, (6) particular, need empty afternoons. (7) parents fill every hour of the day, they may be (8) more harm than good.",
+   "limite": "exactly ONE word (open cloze)"
+  },
+  "clave": {
+   "correctas": [
+    "for"
+   ],
+   "regla": "reach for = put out your hand to take"
+  }
+ },
+ {
+  "id": "A.estilo.abierto.c1.1#hueco3",
+  "huella": "89145c19a21f#hueco3:13fc1e79",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "There was a time when boredom was simply part of life. These days, we reach for our phones the moment we have ___ to do. Yet boredom has its uses. It gives the mind nothing to hold (4) to, so it begins to wander, and that is (5) many of our best ideas are born. Children, (6) particular, need empty afternoons. (7) parents fill every hour of the day, they may be (8) more harm than good.",
+   "limite": "exactly ONE word (open cloze)"
+  },
+  "clave": {
+   "correctas": [
+    "nothing",
+    "little"
+   ],
+   "regla": "nothing to do"
+  }
+ },
+ {
+  "id": "A.estilo.abierto.c1.1#hueco4",
+  "huella": "89145c19a21f#hueco4:aca73f6c",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "There was a time when boredom was simply part of life. These days, we reach for our phones the moment we have nothing to do. Yet boredom has its uses. It gives the mind nothing to hold ___ to, so it begins to wander, and that is (5) many of our best ideas are born. Children, (6) particular, need empty afternoons. (7) parents fill every hour of the day, they may be (8) more harm than good.",
+   "limite": "exactly ONE word (open cloze)"
+  },
+  "clave": {
+   "correctas": [
+    "on"
+   ],
+   "regla": "hold on to = keep"
+  }
+ },
+ {
+  "id": "A.estilo.abierto.c1.1#hueco5",
+  "huella": "89145c19a21f#hueco5:2c5f525a",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "There was a time when boredom was simply part of life. These days, we reach for our phones the moment we have nothing to do. Yet boredom has its uses. It gives the mind nothing to hold on to, so it begins to wander, and that is ___ many of our best ideas are born. Children, (6) particular, need empty afternoons. (7) parents fill every hour of the day, they may be (8) more harm than good.",
+   "limite": "exactly ONE word (open cloze)"
+  },
+  "clave": {
+   "correctas": [
+    "how",
+    "when",
+    "where",
+    "why"
+   ],
+   "regla": "that is how / when…"
+  }
+ },
+ {
+  "id": "A.estilo.abierto.c1.1#hueco6",
+  "huella": "89145c19a21f#hueco6:f85e8329",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "There was a time when boredom was simply part of life. These days, we reach for our phones the moment we have nothing to do. Yet boredom has its uses. It gives the mind nothing to hold on to, so it begins to wander, and that is how many of our best ideas are born. Children, ___ particular, need empty afternoons. (7) parents fill every hour of the day, they may be (8) more harm than good.",
+   "limite": "exactly ONE word (open cloze)"
+  },
+  "clave": {
+   "correctas": [
+    "in"
+   ],
+   "regla": "in particular"
+  }
+ },
+ {
+  "id": "A.estilo.abierto.c1.1#hueco7",
+  "huella": "89145c19a21f#hueco7:1e26f3df",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "There was a time when boredom was simply part of life. These days, we reach for our phones the moment we have nothing to do. Yet boredom has its uses. It gives the mind nothing to hold on to, so it begins to wander, and that is how many of our best ideas are born. Children, in particular, need empty afternoons. ___ parents fill every hour of the day, they may be (8) more harm than good.",
+   "limite": "exactly ONE word (open cloze)"
+  },
+  "clave": {
+   "correctas": [
+    "If",
+    "When",
+    "Whenever",
+    "Where"
+   ],
+   "regla": "if + present, may"
+  }
+ },
+ {
+  "id": "A.estilo.abierto.c1.1#hueco8",
+  "huella": "89145c19a21f#hueco8:d3ebe8cb",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "There was a time when boredom was simply part of life. These days, we reach for our phones the moment we have nothing to do. Yet boredom has its uses. It gives the mind nothing to hold on to, so it begins to wander, and that is how many of our best ideas are born. Children, in particular, need empty afternoons. If parents fill every hour of the day, they may be ___ more harm than good.",
+   "limite": "exactly ONE word (open cloze)"
+  },
+  "clave": {
+   "correctas": [
+    "doing",
+    "causing"
+   ],
+   "regla": "do more harm than good"
+  }
+ },
+ {
+  "id": "A.estilo.clave.b2.0#clave",
+  "huella": "a6f8081a26c7#clave:6a9d368f",
+  "tipo": "clave",
+  "pregunta": {
+   "primera": "I haven’t seen Marta for two years.",
+   "palabra": "LAST",
+   "segunda": "The ___ Marta was two years ago.",
+   "limite": "between 2 and 5 words, including the key word"
+  },
+  "clave": {
+   "correctas": [
+    "last time I saw",
+    "last time that I saw"
+   ],
+   "regla": "I haven’t… for… = the last time I… was… ago."
+  }
+ },
+ {
+  "id": "A.estilo.clave.b2.1#clave",
+  "huella": "cd4a80a49457#clave:b15ecf16",
+  "tipo": "clave",
+  "pregunta": {
+   "primera": "It was such a boring film that we left.",
+   "palabra": "SO",
+   "segunda": "The film ___ we left.",
+   "limite": "between 2 and 5 words, including the key word"
+  },
+  "clave": {
+   "correctas": [
+    "was so boring that",
+    "was so boring"
+   ],
+   "regla": "such a + adjective + noun; so + adjective."
+  }
+ },
+ {
+  "id": "A.estilo.clave.b2.2#clave",
+  "huella": "d48f0a57c273#clave:4b2d40bc",
+  "tipo": "clave",
+  "pregunta": {
+   "primera": "They are building a new hospital in the town.",
+   "palabra": "BEING",
+   "segunda": "A new hospital ___ in the town.",
+   "limite": "between 2 and 5 words, including the key word"
+  },
+  "clave": {
+   "correctas": [
+    "is being built"
+   ],
+   "regla": "Present continuous passive: is being + participle."
+  }
+ },
+ {
+  "id": "A.estilo.clave.b2.3#clave",
+  "huella": "cfc11aa30bb9#clave:d85b458e",
+  "tipo": "clave",
+  "pregunta": {
+   "primera": "I didn’t study more, and now I’m sorry about it.",
+   "palabra": "WISH",
+   "segunda": "I ___ more.",
+   "limite": "between 2 and 5 words, including the key word"
+  },
+  "clave": {
+   "correctas": [
+    "wish I had studied",
+    "wish that I had studied",
+    "wish I’d studied"
+   ],
+   "regla": "wish + had + participle for the past."
+  }
+ },
+ {
+  "id": "A.estilo.clave.b2.4#clave",
+  "huella": "fd7294aeb4a2#clave:56a89adb",
+  "tipo": "clave",
+  "pregunta": {
+   "primera": "“Did you lock the door?” my mother asked me.",
+   "palabra": "IF",
+   "segunda": "My mother asked me ___ the door.",
+   "limite": "between 2 and 5 words, including the key word"
+  },
+  "clave": {
+   "correctas": [
+    "if I had locked",
+    "if I’d locked",
+    "if I locked"
+   ],
+   "regla": "Reported questions: if + subject + verb, one tense back."
+  }
+ },
+ {
+  "id": "A.estilo.clave.b2.5#clave",
+  "huella": "5a224361b7c0#clave:dae45f8f",
+  "tipo": "clave",
+  "pregunta": {
+   "primera": "It’s possible that Luis forgot the meeting.",
+   "palabra": "MIGHT",
+   "segunda": "Luis ___ the meeting.",
+   "limite": "between 2 and 5 words, including the key word"
+  },
+  "clave": {
+   "correctas": [
+    "might have forgotten",
+    "might have forgotten about"
+   ],
+   "regla": "might have + participle: maybe, in the past."
+  }
+ },
+ {
+  "id": "A.estilo.clave.b2.6#clave",
+  "huella": "0a28eb1ca71e#clave:0a5cc032",
+  "tipo": "clave",
+  "pregunta": {
+   "primera": "I’ve never eaten such good bread.",
+   "palabra": "BEST",
+   "segunda": "This is ___ ever eaten.",
+   "limite": "between 2 and 5 words, including the key word"
+  },
+  "clave": {
+   "correctas": [
+    "the best bread I have",
+    "the best bread I’ve",
+    "the best bread that I’ve"
+   ],
+   "regla": "the best… I’ve ever…"
+  }
+ },
+ {
+  "id": "A.estilo.clave.b2.7#clave",
+  "huella": "2c992bf8ab9f#clave:521c1462",
+  "tipo": "clave",
+  "pregunta": {
+   "primera": "You don’t need to bring any food.",
+   "palabra": "NECESSARY",
+   "segunda": "It ___ to bring any food.",
+   "limite": "between 2 and 5 words, including the key word"
+  },
+  "clave": {
+   "correctas": [
+    "isn’t necessary",
+    "is not necessary",
+    "isn’t necessary for you",
+    "is not necessary for you"
+   ],
+   "regla": "don’t need to = it isn’t necessary to."
+  }
+ },
+ {
+  "id": "A.estilo.clave.b2.8#clave",
+  "huella": "b458c8359e75#clave:f78c0ac3",
+  "tipo": "clave",
+  "pregunta": {
+   "primera": "She started learning Japanese three years ago.",
+   "palabra": "BEEN",
+   "segunda": "She ___ Japanese for three years.",
+   "limite": "between 2 and 5 words, including the key word"
+  },
+  "clave": {
+   "correctas": [
+    "has been learning",
+    "has been studying"
+   ],
+   "regla": "has been + -ing for an action that continues."
+  }
+ },
+ {
+  "id": "A.estilo.clave.b2.9#clave",
+  "huella": "86cd10f9bfbf#clave:38d807c1",
+  "tipo": "clave",
+  "pregunta": {
+   "primera": "We couldn’t play tennis because of the rain.",
+   "palabra": "PREVENTED",
+   "segunda": "The rain ___ tennis.",
+   "limite": "between 2 and 5 words, including the key word"
+  },
+  "clave": {
+   "correctas": [
+    "prevented us from playing",
+    "prevented us playing"
+   ],
+   "regla": "prevent someone from + -ing."
+  }
+ },
+ {
+  "id": "A.estilo.clave.b2.10#clave",
+  "huella": "ab17c7dc0ed0#clave:1b1c8708",
+  "tipo": "clave",
+  "pregunta": {
+   "primera": "“Let’s go to the beach,” said Ana.",
+   "palabra": "SUGGESTED",
+   "segunda": "Ana ___ to the beach.",
+   "limite": "between 2 and 5 words, including the key word"
+  },
+  "clave": {
+   "correctas": [
+    "suggested going",
+    "suggested that we go",
+    "suggested we go",
+    "suggested that we should go",
+    "suggested we should go",
+    "suggested that we went",
+    "suggested we went"
+   ],
+   "regla": "suggest + -ing, never “suggest to go”."
+  }
+ },
+ {
+  "id": "A.estilo.clave.b2.11#clave",
+  "huella": "67e259abaac7#clave:28786930",
+  "tipo": "clave",
+  "pregunta": {
+   "primera": "The hairdresser is going to cut my hair tomorrow.",
+   "palabra": "HAVE",
+   "segunda": "I’m going ___ tomorrow.",
+   "limite": "between 2 and 5 words, including the key word"
+  },
+  "clave": {
+   "correctas": [
+    "to have my hair cut"
+   ],
+   "regla": "have something done."
+  }
+ },
+ {
+  "id": "A.estilo.clave.b2.12#clave",
+  "huella": "fc70df6633e6#clave:b3f809d6",
+  "tipo": "clave",
+  "pregunta": {
+   "primera": "Nobody in the class is taller than Pablo.",
+   "palabra": "TALLEST",
+   "segunda": "Pablo is ___ the class.",
+   "limite": "between 2 and 5 words, including the key word"
+  },
+  "clave": {
+   "correctas": [
+    "the tallest person in",
+    "the tallest student in",
+    "the tallest in",
+    "the tallest boy in",
+    "the tallest pupil in",
+    "the tallest one in"
+   ],
+   "regla": "the tallest… in the class."
+  }
+ },
+ {
+  "id": "A.estilo.clave.b2.13#clave",
+  "huella": "fbc748f87b71#clave:0af81842",
+  "tipo": "clave",
+  "pregunta": {
+   "primera": "I prefer walking to driving.",
+   "palabra": "RATHER",
+   "segunda": "I ___ than drive.",
+   "limite": "between 2 and 5 words, including the key word"
+  },
+  "clave": {
+   "correctas": [
+    "would rather walk",
+    "’d rather walk",
+    "would rather go walking"
+   ],
+   "regla": "would rather + verb + than + verb."
+  }
+ },
+ {
+  "id": "A.estilo.clave.c1.0#clave",
+  "huella": "c2c262409689#clave:294048d6",
+  "tipo": "clave",
+  "pregunta": {
+   "primera": "I had only just arrived when the phone rang.",
+   "palabra": "SOONER",
+   "segunda": "No ___ the phone rang.",
+   "limite": "between 3 and 6 words, including the key word"
+  },
+  "clave": {
+   "correctas": [
+    "sooner had I arrived than"
+   ],
+   "regla": "No sooner + had + subject + participle + than."
+  }
+ },
+ {
+  "id": "A.estilo.clave.c1.1#clave",
+  "huella": "abc17744daed#clave:6f095300",
+  "tipo": "clave",
+  "pregunta": {
+   "primera": "I’m sure it wasn’t Elena who called.",
+   "palabra": "HAVE",
+   "segunda": "It ___ Elena who called.",
+   "limite": "between 3 and 6 words, including the key word"
+  },
+  "clave": {
+   "correctas": [
+    "can’t have been",
+    "cannot have been",
+    "can not have been",
+    "couldn’t have been",
+    "could not have been"
+   ],
+   "regla": "can’t have + participle: you are sure it didn’t happen."
+  }
+ },
+ {
+  "id": "A.estilo.clave.c1.2#clave",
+  "huella": "84011374ab54#clave:be6e5bef",
+  "tipo": "clave",
+  "pregunta": {
+   "primera": "She didn’t realise her mistake until much later.",
+   "palabra": "ONLY",
+   "segunda": "It ___ that she realised her mistake.",
+   "limite": "between 3 and 6 words, including the key word"
+  },
+  "clave": {
+   "correctas": [
+    "was only much later"
+   ],
+   "regla": "It was only… that…"
+  }
+ },
+ {
+  "id": "A.estilo.clave.c1.3#clave",
+  "huella": "3ad5d980e96f#clave:ef4f3b5e",
+  "tipo": "clave",
+  "pregunta": {
+   "primera": "They say that he is living abroad.",
+   "palabra": "SAID",
+   "segunda": "He ___ abroad.",
+   "limite": "between 3 and 6 words, including the key word"
+  },
+  "clave": {
+   "correctas": [
+    "is said to be living",
+    "is said to live"
+   ],
+   "regla": "Reporting passive: is said to + be + -ing."
+  }
+ },
+ {
+  "id": "A.estilo.clave.c1.4#clave",
+  "huella": "f12507c2c014#clave:66f28fc1",
+  "tipo": "clave",
+  "pregunta": {
+   "primera": "I’d prefer you not to smoke here.",
+   "palabra": "RATHER",
+   "segunda": "I ___ smoke here.",
+   "limite": "between 3 and 6 words, including the key word"
+  },
+  "clave": {
+   "correctas": [
+    "would rather you didn’t",
+    "would rather you did not",
+    "’d rather you didn’t",
+    "’d rather you did not",
+    "would rather you not",
+    "’d rather you not",
+    "would rather that you didn’t",
+    "would rather that you did not"
+   ],
+   "regla": "would rather + person + past."
+  }
+ },
+ {
+  "id": "A.estilo.clave.c1.5#clave",
+  "huella": "99f11ef9857b#clave:ec57065b",
+  "tipo": "clave",
+  "pregunta": {
+   "primera": "The manager succeeded in calming everyone down.",
+   "palabra": "MANAGED",
+   "segunda": "The manager ___ everyone down.",
+   "limite": "between 3 and 6 words, including the key word"
+  },
+  "clave": {
+   "correctas": [
+    "managed to calm"
+   ],
+   "regla": "succeed in + -ing = manage to + verb."
+  }
+ },
+ {
+  "id": "A.estilo.clave.c1.6#clave",
+  "huella": "a90191e37157#clave:f22dd5ad",
+  "tipo": "clave",
+  "pregunta": {
+   "primera": "If you hadn’t helped us, we would have failed.",
+   "palabra": "BUT",
+   "segunda": "We ___ your help.",
+   "limite": "between 3 and 6 words, including the key word"
+  },
+  "clave": {
+   "correctas": [
+    "would have failed but for",
+    "would’ve failed but for",
+    "’d have failed but for"
+   ],
+   "regla": "but for = if it hadn’t been for."
+  }
+ },
+ {
+  "id": "A.estilo.clave.c1.7#clave",
+  "huella": "a4cde6c1e4a4#clave:de2962be",
+  "tipo": "clave",
+  "pregunta": {
+   "primera": "His first novel made him famous.",
+   "palabra": "THAT",
+   "segunda": "It ___ made him famous.",
+   "limite": "between 3 and 6 words, including the key word"
+  },
+  "clave": {
+   "correctas": [
+    "was his first novel that"
+   ],
+   "regla": "It was… that… gives emphasis."
+  }
+ },
+ {
+  "id": "A.estilo.clave.c1.8#clave",
+  "huella": "8b9f01f0a234#clave:e5cac9a8",
+  "tipo": "clave",
+  "pregunta": {
+   "primera": "We really should leave now.",
+   "palabra": "TIME",
+   "segunda": "It’s ___.",
+   "limite": "between 3 and 6 words, including the key word"
+  },
+  "clave": {
+   "correctas": [
+    "high time we left",
+    "about time we left",
+    "time we were leaving",
+    "high time we were leaving",
+    "time that we left",
+    "high time that we left",
+    "time we left",
+    "time for us to leave",
+    "high time for us to leave"
+   ],
+   "regla": "It’s (high) time + subject + past."
+  }
+ },
+ {
+  "id": "A.estilo.clave.c1.9#clave",
+  "huella": "6efa7f7cd180#clave:eb435aa6",
+  "tipo": "clave",
+  "pregunta": {
+   "primera": "There’s no point in complaining about it.",
+   "palabra": "WORTH",
+   "segunda": "It ___ about it.",
+   "limite": "between 3 and 6 words, including the key word"
+  },
+  "clave": {
+   "correctas": [
+    "isn’t worth complaining",
+    "is not worth complaining",
+    "’s not worth complaining"
+   ],
+   "regla": "worth + -ing."
+  }
+ },
+ {
+  "id": "A.estilo.clave.c1.10#clave",
+  "huella": "93e496e27aa5#clave:6fe4155f",
+  "tipo": "clave",
+  "pregunta": {
+   "primera": "Getting up early still feels strange to me.",
+   "palabra": "USED",
+   "segunda": "I’m ___ up early.",
+   "limite": "between 3 and 6 words, including the key word"
+  },
+  "clave": {
+   "correctas": [
+    "not used to getting",
+    "still not used to getting",
+    "not yet used to getting"
+   ],
+   "regla": "It still feels strange, so you are NOT used to it yet: be (not) used to + -ing."
+  }
+ },
+ {
+  "id": "A.estilo.clave.c1.11#clave",
+  "huella": "11b14a71c87a#clave:80ec6d4f",
+  "tipo": "clave",
+  "pregunta": {
+   "primera": "Although he was tired, he finished the race.",
+   "palabra": "SPITE",
+   "segunda": "He finished the race ___ tired.",
+   "limite": "between 3 and 6 words, including the key word"
+  },
+  "clave": {
+   "correctas": [
+    "in spite of being",
+    "in spite of feeling",
+    "in spite of having been",
+    "in spite of his being",
+    "in spite of him being"
+   ],
+   "regla": "in spite of + -ing."
+  }
+ },
+ {
+  "id": "A.estilo.clave.c1.12#clave",
+  "huella": "25993e6f02cb#clave:e8db661c",
+  "tipo": "clave",
+  "pregunta": {
+   "primera": "We couldn’t leave because of the storm.",
+   "palabra": "MADE",
+   "segunda": "The storm ___ for us to leave.",
+   "limite": "between 3 and 6 words, including the key word"
+  },
+  "clave": {
+   "correctas": [
+    "made it impossible"
+   ],
+   "regla": "make it + adjective + for someone to."
+  }
+ },
+ {
+  "id": "A.estilo.clave.c1.13#clave",
+  "huella": "8488573adad0#clave:abfa430e",
+  "tipo": "clave",
+  "pregunta": {
+   "primera": "People think that the painting was stolen in 1980.",
+   "palabra": "THOUGHT",
+   "segunda": "The painting ___ stolen in 1980.",
+   "limite": "between 3 and 6 words, including the key word"
+  },
+  "clave": {
+   "correctas": [
+    "is thought to have been"
+   ],
+   "regla": "is thought to have + participle for the past."
+  }
+ },
+ {
+  "id": "A.estilo.pau.0#vf1",
+  "huella": "0a662b335122#vf1:ff97acc1",
+  "tipo": "vf",
+  "pregunta": {
+   "texto": "Three years ago, the village of Arbeja lost its only library because there was no money to repair the roof. Carla Medina, a retired bus driver, decided to do something about it. She bought an old school bus, took out the seats and filled it with more than two thousand books. Every Thursday she drives it to a different village and stays there until sunset. At first, hardly anyone came. Now there is often a queue, and some children even wait in the rain. Borrowing a book is free, although people can leave some coins for petrol. Carla says she has never been so busy in her life, and that she has no plans to stop.",
+   "afirmacion": "The library in Arbeja closed because few people used it."
+  },
+  "clave": {
+   "verdad": false
+  }
+ },
+ {
+  "id": "A.estilo.pau.0#prueba1",
+  "huella": "0a662b335122#prueba1:47879dd0",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "Statement: “The library in Arbeja closed because few people used it.”\nWhich sentence of the text proves whether it is true or false? ___",
+   "opciones": [
+    "Three years ago, the village of Arbeja lost its only library because there was no money to repair the roof.",
+    "Carla Medina, a retired bus driver, decided to do something about it.",
+    "She bought an old school bus, took out the seats and filled it with more than two thousand books.",
+    "Every Thursday she drives it to a different village and stays there until sunset.",
+    "At first, hardly anyone came.",
+    "Now there is often a queue, and some children even wait in the rain.",
+    "Borrowing a book is free, although people can leave some coins for petrol.",
+    "Carla says she has never been so busy in her life, and that she has no plans to stop."
+   ]
+  },
+  "clave": {
+   "buena": "Three years ago, the village of Arbeja lost its only library because there was no money to repair the roof.",
+   "todas": [
+    "Three years ago, the village of Arbeja lost its only library because there was no money to repair the roof."
+   ]
+  }
+ },
+ {
+  "id": "A.estilo.pau.0#vf2",
+  "huella": "0a662b335122#vf2:7db83709",
+  "tipo": "vf",
+  "pregunta": {
+   "texto": "Three years ago, the village of Arbeja lost its only library because there was no money to repair the roof. Carla Medina, a retired bus driver, decided to do something about it. She bought an old school bus, took out the seats and filled it with more than two thousand books. Every Thursday she drives it to a different village and stays there until sunset. At first, hardly anyone came. Now there is often a queue, and some children even wait in the rain. Borrowing a book is free, although people can leave some coins for petrol. Carla says she has never been so busy in her life, and that she has no plans to stop.",
+   "afirmacion": "People have to pay if they want to take a book home."
+  },
+  "clave": {
+   "verdad": false
+  }
+ },
+ {
+  "id": "A.estilo.pau.0#prueba2",
+  "huella": "0a662b335122#prueba2:39cb10b9",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "Statement: “People have to pay if they want to take a book home.”\nWhich sentence of the text proves whether it is true or false? ___",
+   "opciones": [
+    "Three years ago, the village of Arbeja lost its only library because there was no money to repair the roof.",
+    "Carla Medina, a retired bus driver, decided to do something about it.",
+    "She bought an old school bus, took out the seats and filled it with more than two thousand books.",
+    "Every Thursday she drives it to a different village and stays there until sunset.",
+    "At first, hardly anyone came.",
+    "Now there is often a queue, and some children even wait in the rain.",
+    "Borrowing a book is free, although people can leave some coins for petrol.",
+    "Carla says she has never been so busy in her life, and that she has no plans to stop."
+   ]
+  },
+  "clave": {
+   "buena": "Borrowing a book is free, although people can leave some coins for petrol.",
+   "todas": [
+    "Borrowing a book is free, although people can leave some coins for petrol."
+   ]
+  }
+ },
+ {
+  "id": "A.estilo.pau.0#vf3",
+  "huella": "0a662b335122#vf3:0bb4047d",
+  "tipo": "vf",
+  "pregunta": {
+   "texto": "Three years ago, the village of Arbeja lost its only library because there was no money to repair the roof. Carla Medina, a retired bus driver, decided to do something about it. She bought an old school bus, took out the seats and filled it with more than two thousand books. Every Thursday she drives it to a different village and stays there until sunset. At first, hardly anyone came. Now there is often a queue, and some children even wait in the rain. Borrowing a book is free, although people can leave some coins for petrol. Carla says she has never been so busy in her life, and that she has no plans to stop.",
+   "afirmacion": "The bus was popular from the very beginning."
+  },
+  "clave": {
+   "verdad": false
+  }
+ },
+ {
+  "id": "A.estilo.pau.0#prueba3",
+  "huella": "0a662b335122#prueba3:118c850c",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "Statement: “The bus was popular from the very beginning.”\nWhich sentence of the text proves whether it is true or false? ___",
+   "opciones": [
+    "Three years ago, the village of Arbeja lost its only library because there was no money to repair the roof.",
+    "Carla Medina, a retired bus driver, decided to do something about it.",
+    "She bought an old school bus, took out the seats and filled it with more than two thousand books.",
+    "Every Thursday she drives it to a different village and stays there until sunset.",
+    "At first, hardly anyone came.",
+    "Now there is often a queue, and some children even wait in the rain.",
+    "Borrowing a book is free, although people can leave some coins for petrol.",
+    "Carla says she has never been so busy in her life, and that she has no plans to stop."
+   ]
+  },
+  "clave": {
+   "buena": "At first, hardly anyone came.",
+   "todas": [
+    "At first, hardly anyone came."
+   ]
+  }
+ },
+ {
+  "id": "A.estilo.pau.0#vf4",
+  "huella": "0a662b335122#vf4:2fc31c74",
+  "tipo": "vf",
+  "pregunta": {
+   "texto": "Three years ago, the village of Arbeja lost its only library because there was no money to repair the roof. Carla Medina, a retired bus driver, decided to do something about it. She bought an old school bus, took out the seats and filled it with more than two thousand books. Every Thursday she drives it to a different village and stays there until sunset. At first, hardly anyone came. Now there is often a queue, and some children even wait in the rain. Borrowing a book is free, although people can leave some coins for petrol. Carla says she has never been so busy in her life, and that she has no plans to stop.",
+   "afirmacion": "Carla wants to go on with the project."
+  },
+  "clave": {
+   "verdad": true
+  }
+ },
+ {
+  "id": "A.estilo.pau.0#prueba4",
+  "huella": "0a662b335122#prueba4:71dc8b3d",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "Statement: “Carla wants to go on with the project.”\nWhich sentence of the text proves whether it is true or false? ___",
+   "opciones": [
+    "Three years ago, the village of Arbeja lost its only library because there was no money to repair the roof.",
+    "Carla Medina, a retired bus driver, decided to do something about it.",
+    "She bought an old school bus, took out the seats and filled it with more than two thousand books.",
+    "Every Thursday she drives it to a different village and stays there until sunset.",
+    "At first, hardly anyone came.",
+    "Now there is often a queue, and some children even wait in the rain.",
+    "Borrowing a book is free, although people can leave some coins for petrol.",
+    "Carla says she has never been so busy in her life, and that she has no plans to stop."
+   ]
+  },
+  "clave": {
+   "buena": "Carla says she has never been so busy in her life, and that she has no plans to stop.",
+   "todas": [
+    "Carla says she has never been so busy in her life, and that she has no plans to stop."
+   ]
+  }
+ },
+ {
+  "id": "A.estilo.pau.0#palabra1",
+  "huella": "0a662b335122#palabra1:f6a59931",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Three years ago, the village of Arbeja lost its only library because there was no money to repair the roof. Carla Medina, a retired bus driver, decided to do something about it. She bought an old school bus, took out the seats and filled it with more than two thousand books. Every Thursday she drives it to a different village and stays there until sunset. At first, hardly anyone came. Now there is often a queue, and some children even wait in the rain. Borrowing a book is free, although people can leave some coins for petrol. Carla says she has never been so busy in her life, and that she has no plans to stop.\n\nFind a word or expression in the text that means “no longer working because of your age”: ___",
+   "limite": "copy it exactly as it appears in the text"
+  },
+  "clave": {
+   "correctas": [
+    "retired"
+   ]
+  }
+ },
+ {
+  "id": "A.estilo.pau.0#palabra2",
+  "huella": "0a662b335122#palabra2:961d8df7",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Three years ago, the village of Arbeja lost its only library because there was no money to repair the roof. Carla Medina, a retired bus driver, decided to do something about it. She bought an old school bus, took out the seats and filled it with more than two thousand books. Every Thursday she drives it to a different village and stays there until sunset. At first, hardly anyone came. Now there is often a queue, and some children even wait in the rain. Borrowing a book is free, although people can leave some coins for petrol. Carla says she has never been so busy in her life, and that she has no plans to stop.\n\nFind a word or expression in the text that means “almost nobody”: ___",
+   "limite": "copy it exactly as it appears in the text"
+  },
+  "clave": {
+   "correctas": [
+    "hardly anyone"
+   ]
+  }
+ },
+ {
+  "id": "A.estilo.pau.0#palabra3",
+  "huella": "0a662b335122#palabra3:cfb8ead6",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Three years ago, the village of Arbeja lost its only library because there was no money to repair the roof. Carla Medina, a retired bus driver, decided to do something about it. She bought an old school bus, took out the seats and filled it with more than two thousand books. Every Thursday she drives it to a different village and stays there until sunset. At first, hardly anyone came. Now there is often a queue, and some children even wait in the rain. Borrowing a book is free, although people can leave some coins for petrol. Carla says she has never been so busy in her life, and that she has no plans to stop.\n\nFind a word or expression in the text that means “a line of people who are waiting”: ___",
+   "limite": "copy it exactly as it appears in the text"
+  },
+  "clave": {
+   "correctas": [
+    "queue",
+    "a queue"
+   ]
+  }
+ },
+ {
+  "id": "A.estilo.pau.0#palabra4",
+  "huella": "0a662b335122#palabra4:bee49ccd",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Three years ago, the village of Arbeja lost its only library because there was no money to repair the roof. Carla Medina, a retired bus driver, decided to do something about it. She bought an old school bus, took out the seats and filled it with more than two thousand books. Every Thursday she drives it to a different village and stays there until sunset. At first, hardly anyone came. Now there is often a queue, and some children even wait in the rain. Borrowing a book is free, although people can leave some coins for petrol. Carla says she has never been so busy in her life, and that she has no plans to stop.\n\nFind a word or expression in the text that means “the time when the sun goes down”: ___",
+   "limite": "copy it exactly as it appears in the text"
+  },
+  "clave": {
+   "correctas": [
+    "sunset"
+   ]
+  }
+ },
+ {
+  "id": "A.estilo.pau.1#vf1",
+  "huella": "af780ae71583#vf1:37c53e1c",
+  "tipo": "vf",
+  "pregunta": {
+   "texto": "A secondary school in the north has changed its timetable so that lessons begin at ten instead of eight. The head teacher, Noa Brandt, had noticed that many students were falling asleep at their desks. Several doctors supported her idea, since teenagers need about nine hours of sleep. Some parents were against the change because they start work early and could not take their children to school. To solve this, the school now opens its doors at half past seven and offers a free breakfast. After one year, marks have improved in almost every subject. The only complaint comes from the sports clubs, which now have to train in the dark. Other schools in the area are planning to do the same next September.",
+   "afirmacion": "All the parents liked the new timetable."
+  },
+  "clave": {
+   "verdad": false
+  }
+ },
+ {
+  "id": "A.estilo.pau.1#prueba1",
+  "huella": "af780ae71583#prueba1:373ac7fa",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "Statement: “All the parents liked the new timetable.”\nWhich sentence of the text proves whether it is true or false? ___",
+   "opciones": [
+    "A secondary school in the north has changed its timetable so that lessons begin at ten instead of eight.",
+    "The head teacher, Noa Brandt, had noticed that many students were falling asleep at their desks.",
+    "Several doctors supported her idea, since teenagers need about nine hours of sleep.",
+    "Some parents were against the change because they start work early and could not take their children to school.",
+    "To solve this, the school now opens its doors at half past seven and offers a free breakfast.",
+    "After one year, marks have improved in almost every subject.",
+    "The only complaint comes from the sports clubs, which now have to train in the dark.",
+    "Other schools in the area are planning to do the same next September."
+   ]
+  },
+  "clave": {
+   "buena": "Some parents were against the change because they start work early and could not take their children to school.",
+   "todas": [
+    "Some parents were against the change because they start work early and could not take their children to school."
+   ]
+  }
+ },
+ {
+  "id": "A.estilo.pau.1#vf2",
+  "huella": "af780ae71583#vf2:09bd7800",
+  "tipo": "vf",
+  "pregunta": {
+   "texto": "A secondary school in the north has changed its timetable so that lessons begin at ten instead of eight. The head teacher, Noa Brandt, had noticed that many students were falling asleep at their desks. Several doctors supported her idea, since teenagers need about nine hours of sleep. Some parents were against the change because they start work early and could not take their children to school. To solve this, the school now opens its doors at half past seven and offers a free breakfast. After one year, marks have improved in almost every subject. The only complaint comes from the sports clubs, which now have to train in the dark. Other schools in the area are planning to do the same next September.",
+   "afirmacion": "Students get better results now."
+  },
+  "clave": {
+   "verdad": true
+  }
+ },
+ {
+  "id": "A.estilo.pau.1#prueba2",
+  "huella": "af780ae71583#prueba2:fc55b2d5",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "Statement: “Students get better results now.”\nWhich sentence of the text proves whether it is true or false? ___",
+   "opciones": [
+    "A secondary school in the north has changed its timetable so that lessons begin at ten instead of eight.",
+    "The head teacher, Noa Brandt, had noticed that many students were falling asleep at their desks.",
+    "Several doctors supported her idea, since teenagers need about nine hours of sleep.",
+    "Some parents were against the change because they start work early and could not take their children to school.",
+    "To solve this, the school now opens its doors at half past seven and offers a free breakfast.",
+    "After one year, marks have improved in almost every subject.",
+    "The only complaint comes from the sports clubs, which now have to train in the dark.",
+    "Other schools in the area are planning to do the same next September."
+   ]
+  },
+  "clave": {
+   "buena": "After one year, marks have improved in almost every subject.",
+   "todas": [
+    "After one year, marks have improved in almost every subject."
+   ]
+  }
+ },
+ {
+  "id": "A.estilo.pau.1#vf3",
+  "huella": "af780ae71583#vf3:c073080e",
+  "tipo": "vf",
+  "pregunta": {
+   "texto": "A secondary school in the north has changed its timetable so that lessons begin at ten instead of eight. The head teacher, Noa Brandt, had noticed that many students were falling asleep at their desks. Several doctors supported her idea, since teenagers need about nine hours of sleep. Some parents were against the change because they start work early and could not take their children to school. To solve this, the school now opens its doors at half past seven and offers a free breakfast. After one year, marks have improved in almost every subject. The only complaint comes from the sports clubs, which now have to train in the dark. Other schools in the area are planning to do the same next September.",
+   "afirmacion": "Families have to pay for the breakfast."
+  },
+  "clave": {
+   "verdad": false
+  }
+ },
+ {
+  "id": "A.estilo.pau.1#prueba3",
+  "huella": "af780ae71583#prueba3:97495976",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "Statement: “Families have to pay for the breakfast.”\nWhich sentence of the text proves whether it is true or false? ___",
+   "opciones": [
+    "A secondary school in the north has changed its timetable so that lessons begin at ten instead of eight.",
+    "The head teacher, Noa Brandt, had noticed that many students were falling asleep at their desks.",
+    "Several doctors supported her idea, since teenagers need about nine hours of sleep.",
+    "Some parents were against the change because they start work early and could not take their children to school.",
+    "To solve this, the school now opens its doors at half past seven and offers a free breakfast.",
+    "After one year, marks have improved in almost every subject.",
+    "The only complaint comes from the sports clubs, which now have to train in the dark.",
+    "Other schools in the area are planning to do the same next September."
+   ]
+  },
+  "clave": {
+   "buena": "To solve this, the school now opens its doors at half past seven and offers a free breakfast.",
+   "todas": [
+    "To solve this, the school now opens its doors at half past seven and offers a free breakfast."
+   ]
+  }
+ },
+ {
+  "id": "A.estilo.pau.1#vf4",
+  "huella": "af780ae71583#vf4:90f1fe35",
+  "tipo": "vf",
+  "pregunta": {
+   "texto": "A secondary school in the north has changed its timetable so that lessons begin at ten instead of eight. The head teacher, Noa Brandt, had noticed that many students were falling asleep at their desks. Several doctors supported her idea, since teenagers need about nine hours of sleep. Some parents were against the change because they start work early and could not take their children to school. To solve this, the school now opens its doors at half past seven and offers a free breakfast. After one year, marks have improved in almost every subject. The only complaint comes from the sports clubs, which now have to train in the dark. Other schools in the area are planning to do the same next September.",
+   "afirmacion": "No other school is interested in the idea."
+  },
+  "clave": {
+   "verdad": false
+  }
+ },
+ {
+  "id": "A.estilo.pau.1#prueba4",
+  "huella": "af780ae71583#prueba4:eb820125",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "Statement: “No other school is interested in the idea.”\nWhich sentence of the text proves whether it is true or false? ___",
+   "opciones": [
+    "A secondary school in the north has changed its timetable so that lessons begin at ten instead of eight.",
+    "The head teacher, Noa Brandt, had noticed that many students were falling asleep at their desks.",
+    "Several doctors supported her idea, since teenagers need about nine hours of sleep.",
+    "Some parents were against the change because they start work early and could not take their children to school.",
+    "To solve this, the school now opens its doors at half past seven and offers a free breakfast.",
+    "After one year, marks have improved in almost every subject.",
+    "The only complaint comes from the sports clubs, which now have to train in the dark.",
+    "Other schools in the area are planning to do the same next September."
+   ]
+  },
+  "clave": {
+   "buena": "Other schools in the area are planning to do the same next September.",
+   "todas": [
+    "Other schools in the area are planning to do the same next September."
+   ]
+  }
+ },
+ {
+  "id": "A.estilo.pau.1#palabra1",
+  "huella": "af780ae71583#palabra1:0685508b",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "A secondary school in the north has changed its timetable so that lessons begin at ten instead of eight. The head teacher, Noa Brandt, had noticed that many students were falling asleep at their desks. Several doctors supported her idea, since teenagers need about nine hours of sleep. Some parents were against the change because they start work early and could not take their children to school. To solve this, the school now opens its doors at half past seven and offers a free breakfast. After one year, marks have improved in almost every subject. The only complaint comes from the sports clubs, which now have to train in the dark. Other schools in the area are planning to do the same next September.\n\nFind a word or expression in the text that means “seen or become aware of”: ___",
+   "limite": "copy it exactly as it appears in the text"
+  },
+  "clave": {
+   "correctas": [
+    "noticed",
+    "had noticed"
+   ]
+  }
+ },
+ {
+  "id": "A.estilo.pau.1#palabra2",
+  "huella": "af780ae71583#palabra2:8fca8429",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "A secondary school in the north has changed its timetable so that lessons begin at ten instead of eight. The head teacher, Noa Brandt, had noticed that many students were falling asleep at their desks. Several doctors supported her idea, since teenagers need about nine hours of sleep. Some parents were against the change because they start work early and could not take their children to school. To solve this, the school now opens its doors at half past seven and offers a free breakfast. After one year, marks have improved in almost every subject. The only complaint comes from the sports clubs, which now have to train in the dark. Other schools in the area are planning to do the same next September.\n\nFind a word or expression in the text that means “young people between thirteen and nineteen”: ___",
+   "limite": "copy it exactly as it appears in the text"
+  },
+  "clave": {
+   "correctas": [
+    "teenagers"
+   ]
+  }
+ },
+ {
+  "id": "A.estilo.pau.1#palabra3",
+  "huella": "af780ae71583#palabra3:441af653",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "A secondary school in the north has changed its timetable so that lessons begin at ten instead of eight. The head teacher, Noa Brandt, had noticed that many students were falling asleep at their desks. Several doctors supported her idea, since teenagers need about nine hours of sleep. Some parents were against the change because they start work early and could not take their children to school. To solve this, the school now opens its doors at half past seven and offers a free breakfast. After one year, marks have improved in almost every subject. The only complaint comes from the sports clubs, which now have to train in the dark. Other schools in the area are planning to do the same next September.\n\nFind a word or expression in the text that means “agreed with and helped”: ___",
+   "limite": "copy it exactly as it appears in the text"
+  },
+  "clave": {
+   "correctas": [
+    "supported"
+   ]
+  }
+ },
+ {
+  "id": "A.estilo.pau.1#palabra4",
+  "huella": "af780ae71583#palabra4:8f948e37",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "A secondary school in the north has changed its timetable so that lessons begin at ten instead of eight. The head teacher, Noa Brandt, had noticed that many students were falling asleep at their desks. Several doctors supported her idea, since teenagers need about nine hours of sleep. Some parents were against the change because they start work early and could not take their children to school. To solve this, the school now opens its doors at half past seven and offers a free breakfast. After one year, marks have improved in almost every subject. The only complaint comes from the sports clubs, which now have to train in the dark. Other schools in the area are planning to do the same next September.\n\nFind a word or expression in the text that means “become better”: ___",
+   "limite": "copy it exactly as it appears in the text"
+  },
+  "clave": {
+   "correctas": [
+    "improved",
+    "have improved"
+   ]
+  }
+ },
+ {
+  "id": "A.estilo.pau.2#vf1",
+  "huella": "270409401bd2#vf1:c933ba14",
+  "tipo": "vf",
+  "pregunta": {
+   "texto": "Two brothers from a fishing village have found an unusual use for the plastic that ends up on their beach: they turn it into shoes. The idea was born when the younger one, Ilias, cut his foot on a broken bottle. Since then, they have collected more than six tonnes of rubbish with the help of their neighbours. The plastic is washed, cut into tiny pieces and melted in a small workshop behind their house. Each pair takes about three hours to make and costs forty euros. A large company offered to buy the business last year, but the brothers refused. They would rather stay small and employ people from the village. Part of the money they make is used to clean other beaches on the coast.",
+   "afirmacion": "The brothers collected all the rubbish on their own."
+  },
+  "clave": {
+   "verdad": false
+  }
+ },
+ {
+  "id": "A.estilo.pau.2#prueba1",
+  "huella": "270409401bd2#prueba1:d2d05e30",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "Statement: “The brothers collected all the rubbish on their own.”\nWhich sentence of the text proves whether it is true or false? ___",
+   "opciones": [
+    "Two brothers from a fishing village have found an unusual use for the plastic that ends up on their beach: they turn it into shoes.",
+    "The idea was born when the younger one, Ilias, cut his foot on a broken bottle.",
+    "Since then, they have collected more than six tonnes of rubbish with the help of their neighbours.",
+    "The plastic is washed, cut into tiny pieces and melted in a small workshop behind their house.",
+    "Each pair takes about three hours to make and costs forty euros.",
+    "A large company offered to buy the business last year, but the brothers refused.",
+    "They would rather stay small and employ people from the village.",
+    "Part of the money they make is used to clean other beaches on the coast."
+   ]
+  },
+  "clave": {
+   "buena": "Since then, they have collected more than six tonnes of rubbish with the help of their neighbours.",
+   "todas": [
+    "Since then, they have collected more than six tonnes of rubbish with the help of their neighbours."
+   ]
+  }
+ },
+ {
+  "id": "A.estilo.pau.2#vf2",
+  "huella": "270409401bd2#vf2:00be77bf",
+  "tipo": "vf",
+  "pregunta": {
+   "texto": "Two brothers from a fishing village have found an unusual use for the plastic that ends up on their beach: they turn it into shoes. The idea was born when the younger one, Ilias, cut his foot on a broken bottle. Since then, they have collected more than six tonnes of rubbish with the help of their neighbours. The plastic is washed, cut into tiny pieces and melted in a small workshop behind their house. Each pair takes about three hours to make and costs forty euros. A large company offered to buy the business last year, but the brothers refused. They would rather stay small and employ people from the village. Part of the money they make is used to clean other beaches on the coast.",
+   "afirmacion": "They sold their business to a large company."
+  },
+  "clave": {
+   "verdad": false
+  }
+ },
+ {
+  "id": "A.estilo.pau.2#prueba2",
+  "huella": "270409401bd2#prueba2:2e317742",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "Statement: “They sold their business to a large company.”\nWhich sentence of the text proves whether it is true or false? ___",
+   "opciones": [
+    "Two brothers from a fishing village have found an unusual use for the plastic that ends up on their beach: they turn it into shoes.",
+    "The idea was born when the younger one, Ilias, cut his foot on a broken bottle.",
+    "Since then, they have collected more than six tonnes of rubbish with the help of their neighbours.",
+    "The plastic is washed, cut into tiny pieces and melted in a small workshop behind their house.",
+    "Each pair takes about three hours to make and costs forty euros.",
+    "A large company offered to buy the business last year, but the brothers refused.",
+    "They would rather stay small and employ people from the village.",
+    "Part of the money they make is used to clean other beaches on the coast."
+   ]
+  },
+  "clave": {
+   "buena": "A large company offered to buy the business last year, but the brothers refused.",
+   "todas": [
+    "A large company offered to buy the business last year, but the brothers refused."
+   ]
+  }
+ },
+ {
+  "id": "A.estilo.pau.2#vf3",
+  "huella": "270409401bd2#vf3:f023af12",
+  "tipo": "vf",
+  "pregunta": {
+   "texto": "Two brothers from a fishing village have found an unusual use for the plastic that ends up on their beach: they turn it into shoes. The idea was born when the younger one, Ilias, cut his foot on a broken bottle. Since then, they have collected more than six tonnes of rubbish with the help of their neighbours. The plastic is washed, cut into tiny pieces and melted in a small workshop behind their house. Each pair takes about three hours to make and costs forty euros. A large company offered to buy the business last year, but the brothers refused. They would rather stay small and employ people from the village. Part of the money they make is used to clean other beaches on the coast.",
+   "afirmacion": "They spend some of their earnings on keeping the coast clean."
+  },
+  "clave": {
+   "verdad": true
+  }
+ },
+ {
+  "id": "A.estilo.pau.2#prueba3",
+  "huella": "270409401bd2#prueba3:e02bb596",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "Statement: “They spend some of their earnings on keeping the coast clean.”\nWhich sentence of the text proves whether it is true or false? ___",
+   "opciones": [
+    "Two brothers from a fishing village have found an unusual use for the plastic that ends up on their beach: they turn it into shoes.",
+    "The idea was born when the younger one, Ilias, cut his foot on a broken bottle.",
+    "Since then, they have collected more than six tonnes of rubbish with the help of their neighbours.",
+    "The plastic is washed, cut into tiny pieces and melted in a small workshop behind their house.",
+    "Each pair takes about three hours to make and costs forty euros.",
+    "A large company offered to buy the business last year, but the brothers refused.",
+    "They would rather stay small and employ people from the village.",
+    "Part of the money they make is used to clean other beaches on the coast."
+   ]
+  },
+  "clave": {
+   "buena": "Part of the money they make is used to clean other beaches on the coast.",
+   "todas": [
+    "Part of the money they make is used to clean other beaches on the coast."
+   ]
+  }
+ },
+ {
+  "id": "A.estilo.pau.2#vf4",
+  "huella": "270409401bd2#vf4:bcb87dfa",
+  "tipo": "vf",
+  "pregunta": {
+   "texto": "Two brothers from a fishing village have found an unusual use for the plastic that ends up on their beach: they turn it into shoes. The idea was born when the younger one, Ilias, cut his foot on a broken bottle. Since then, they have collected more than six tonnes of rubbish with the help of their neighbours. The plastic is washed, cut into tiny pieces and melted in a small workshop behind their house. Each pair takes about three hours to make and costs forty euros. A large company offered to buy the business last year, but the brothers refused. They would rather stay small and employ people from the village. Part of the money they make is used to clean other beaches on the coast.",
+   "afirmacion": "The shoes are made in a big factory in the city."
+  },
+  "clave": {
+   "verdad": false
+  }
+ },
+ {
+  "id": "A.estilo.pau.2#prueba4",
+  "huella": "270409401bd2#prueba4:51a94c54",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "Statement: “The shoes are made in a big factory in the city.”\nWhich sentence of the text proves whether it is true or false? ___",
+   "opciones": [
+    "Two brothers from a fishing village have found an unusual use for the plastic that ends up on their beach: they turn it into shoes.",
+    "The idea was born when the younger one, Ilias, cut his foot on a broken bottle.",
+    "Since then, they have collected more than six tonnes of rubbish with the help of their neighbours.",
+    "The plastic is washed, cut into tiny pieces and melted in a small workshop behind their house.",
+    "Each pair takes about three hours to make and costs forty euros.",
+    "A large company offered to buy the business last year, but the brothers refused.",
+    "They would rather stay small and employ people from the village.",
+    "Part of the money they make is used to clean other beaches on the coast."
+   ]
+  },
+  "clave": {
+   "buena": "The plastic is washed, cut into tiny pieces and melted in a small workshop behind their house.",
+   "todas": [
+    "The plastic is washed, cut into tiny pieces and melted in a small workshop behind their house."
+   ]
+  }
+ },
+ {
+  "id": "A.estilo.pau.2#palabra1",
+  "huella": "270409401bd2#palabra1:64ca39fa",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Two brothers from a fishing village have found an unusual use for the plastic that ends up on their beach: they turn it into shoes. The idea was born when the younger one, Ilias, cut his foot on a broken bottle. Since then, they have collected more than six tonnes of rubbish with the help of their neighbours. The plastic is washed, cut into tiny pieces and melted in a small workshop behind their house. Each pair takes about three hours to make and costs forty euros. A large company offered to buy the business last year, but the brothers refused. They would rather stay small and employ people from the village. Part of the money they make is used to clean other beaches on the coast.\n\nFind a word or expression in the text that means “not common”: ___",
+   "limite": "copy it exactly as it appears in the text"
+  },
+  "clave": {
+   "correctas": [
+    "unusual"
+   ]
+  }
+ },
+ {
+  "id": "A.estilo.pau.2#palabra2",
+  "huella": "270409401bd2#palabra2:77577dcb",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Two brothers from a fishing village have found an unusual use for the plastic that ends up on their beach: they turn it into shoes. The idea was born when the younger one, Ilias, cut his foot on a broken bottle. Since then, they have collected more than six tonnes of rubbish with the help of their neighbours. The plastic is washed, cut into tiny pieces and melted in a small workshop behind their house. Each pair takes about three hours to make and costs forty euros. A large company offered to buy the business last year, but the brothers refused. They would rather stay small and employ people from the village. Part of the money they make is used to clean other beaches on the coast.\n\nFind a word or expression in the text that means “very small”: ___",
+   "limite": "copy it exactly as it appears in the text"
+  },
+  "clave": {
+   "correctas": [
+    "tiny"
+   ]
+  }
+ },
+ {
+  "id": "A.estilo.pau.2#palabra3",
+  "huella": "270409401bd2#palabra3:6aef9f09",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Two brothers from a fishing village have found an unusual use for the plastic that ends up on their beach: they turn it into shoes. The idea was born when the younger one, Ilias, cut his foot on a broken bottle. Since then, they have collected more than six tonnes of rubbish with the help of their neighbours. The plastic is washed, cut into tiny pieces and melted in a small workshop behind their house. Each pair takes about three hours to make and costs forty euros. A large company offered to buy the business last year, but the brothers refused. They would rather stay small and employ people from the village. Part of the money they make is used to clean other beaches on the coast.\n\nFind a word or expression in the text that means “said no”: ___",
+   "limite": "copy it exactly as it appears in the text"
+  },
+  "clave": {
+   "correctas": [
+    "refused"
+   ]
+  }
+ },
+ {
+  "id": "A.estilo.pau.2#palabra4",
+  "huella": "270409401bd2#palabra4:50621157",
+  "tipo": "escribir",
+  "pregunta": {
+   "texto": "Two brothers from a fishing village have found an unusual use for the plastic that ends up on their beach: they turn it into shoes. The idea was born when the younger one, Ilias, cut his foot on a broken bottle. Since then, they have collected more than six tonnes of rubbish with the help of their neighbours. The plastic is washed, cut into tiny pieces and melted in a small workshop behind their house. Each pair takes about three hours to make and costs forty euros. A large company offered to buy the business last year, but the brothers refused. They would rather stay small and employ people from the village. Part of the money they make is used to clean other beaches on the coast.\n\nFind a word or expression in the text that means “things that people throw away”: ___",
+   "limite": "copy it exactly as it appears in the text"
+  },
+  "clave": {
+   "correctas": [
+    "rubbish"
+   ]
+  }
+ },
+ {
+  "id": "A.estilo.conversacion.0#hueco1",
+  "huella": "6734370f8052#hueco1:303faa32",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "Your friend: Hi! Are you free on Saturday? It’s my sister’s birthday.\nYou: ___\nYour friend: A surprise party at the beach, with music and lots of food.\nYou: Sounds great! (2)\nYour friend: At six, but come at five if you can help me.\nYou: Of course. (3)\nYour friend: Yes, please! Some drinks would be perfect.\nYou: No problem. (4)\nYour friend: About fifteen.\nYou: (5)\nYour friend: By bus. The number 4 stops right next to the beach.",
+   "opciones": [
+    "Yes, I am. What are you planning?",
+    "Yes, I have. What is planning?",
+    "Yes, she is. What are you planning?",
+    "Yes, I did. What do you plan?"
+   ]
+  },
+  "clave": {
+   "buena": "Yes, I am. What are you planning?",
+   "regla": "Are you…? Yes, I am."
+  }
+ },
+ {
+  "id": "A.estilo.conversacion.0#hueco2",
+  "huella": "6734370f8052#hueco2:270567a4",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "Your friend: Hi! Are you free on Saturday? It’s my sister’s birthday.\nYou: Yes, I am. What are you planning?\nYour friend: A surprise party at the beach, with music and lots of food.\nYou: Sounds great! ___\nYour friend: At six, but come at five if you can help me.\nYou: Of course. (3)\nYour friend: Yes, please! Some drinks would be perfect.\nYou: No problem. (4)\nYour friend: About fifteen.\nYou: (5)\nYour friend: By bus. The number 4 stops right next to the beach.",
+   "opciones": [
+    "What time does it start?",
+    "How long does it start?",
+    "What time it starts?",
+    "What time did it start?"
+   ]
+  },
+  "clave": {
+   "buena": "What time does it start?",
+   "regla": "The answer is “At six”: what time + does + subject + verb."
+  }
+ },
+ {
+  "id": "A.estilo.conversacion.0#hueco3",
+  "huella": "6734370f8052#hueco3:cc60472b",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "Your friend: Hi! Are you free on Saturday? It’s my sister’s birthday.\nYou: Yes, I am. What are you planning?\nYour friend: A surprise party at the beach, with music and lots of food.\nYou: Sounds great! What time does it start?\nYour friend: At six, but come at five if you can help me.\nYou: Of course. ___\nYour friend: Yes, please! Some drinks would be perfect.\nYou: No problem. (4)\nYour friend: About fifteen.\nYou: (5)\nYour friend: By bus. The number 4 stops right next to the beach.",
+   "opciones": [
+    "Do you want me to bring anything?",
+    "Want you me to bring anything?",
+    "Do you want that I bring anything?",
+    "Do you like me to bring anything?"
+   ]
+  },
+  "clave": {
+   "buena": "Do you want me to bring anything?",
+   "regla": "want someone to do something"
+  }
+ },
+ {
+  "id": "A.estilo.conversacion.0#hueco4",
+  "huella": "6734370f8052#hueco4:6568b2b3",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "Your friend: Hi! Are you free on Saturday? It’s my sister’s birthday.\nYou: Yes, I am. What are you planning?\nYour friend: A surprise party at the beach, with music and lots of food.\nYou: Sounds great! What time does it start?\nYour friend: At six, but come at five if you can help me.\nYou: Of course. Do you want me to bring anything?\nYour friend: Yes, please! Some drinks would be perfect.\nYou: No problem. ___\nYour friend: About fifteen.\nYou: (5)\nYour friend: By bus. The number 4 stops right next to the beach.",
+   "opciones": [
+    "How many people are coming?",
+    "How many people they are coming?",
+    "How much people are coming?",
+    "How many people is coming?"
+   ]
+  },
+  "clave": {
+   "buena": "How many people are coming?",
+   "regla": "people is plural: how many people are…"
+  }
+ },
+ {
+  "id": "A.estilo.conversacion.0#hueco5",
+  "huella": "6734370f8052#hueco5:ad9993b7",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "Your friend: Hi! Are you free on Saturday? It’s my sister’s birthday.\nYou: Yes, I am. What are you planning?\nYour friend: A surprise party at the beach, with music and lots of food.\nYou: Sounds great! What time does it start?\nYour friend: At six, but come at five if you can help me.\nYou: Of course. Do you want me to bring anything?\nYour friend: Yes, please! Some drinks would be perfect.\nYou: No problem. How many people are coming?\nYour friend: About fifteen.\nYou: ___\nYour friend: By bus. The number 4 stops right next to the beach.",
+   "opciones": [
+    "And how do we get there?",
+    "And how do we get to there?",
+    "And how we get there?",
+    "And how long do we get there?"
+   ]
+  },
+  "clave": {
+   "buena": "And how do we get there?",
+   "regla": "The answer is “By bus”: how + do + subject + verb. Get there, without “to”."
+  }
+ },
+ {
+  "id": "A.estilo.conversacion.1#hueco1",
+  "huella": "a090bfe603a2#hueco1:f0335d04",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "Assistant: Good morning. How can I help you?\nYou: Good morning. ___\nAssistant: I’m sorry to hear that. When did you last have it?\nYou: (2)\nAssistant: I see. Can you describe it?\nYou: (3)\nAssistant: And what was inside?\nYou: (4)\nAssistant: Let me look… Yes, I think this is yours.\nYou: Thank you so much! (5)\nAssistant: Just here, please.",
+   "opciones": [
+    "I’ve lost my backpack.",
+    "My backpack has lost.",
+    "I’ve missed my backpack.",
+    "I lose my backpack."
+   ]
+  },
+  "clave": {
+   "buena": "I’ve lost my backpack.",
+   "regla": "lose = not find something; miss = not catch a bus, or feel sad without someone"
+  }
+ },
+ {
+  "id": "A.estilo.conversacion.1#hueco2",
+  "huella": "a090bfe603a2#hueco2:0db0fb18",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "Assistant: Good morning. How can I help you?\nYou: Good morning. I’ve lost my backpack.\nAssistant: I’m sorry to hear that. When did you last have it?\nYou: ___\nAssistant: I see. Can you describe it?\nYou: (3)\nAssistant: And what was inside?\nYou: (4)\nAssistant: Let me look… Yes, I think this is yours.\nYou: Thank you so much! (5)\nAssistant: Just here, please.",
+   "opciones": [
+    "I had it on the bus this morning.",
+    "I was had it on the bus this morning.",
+    "I have had it on the bus since this morning.",
+    "I have it on the bus this morning."
+   ]
+  },
+  "clave": {
+   "buena": "I had it on the bus this morning.",
+   "regla": "When did…? asks about the past: past simple."
+  }
+ },
+ {
+  "id": "A.estilo.conversacion.1#hueco3",
+  "huella": "a090bfe603a2#hueco3:30ff8d7f",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "Assistant: Good morning. How can I help you?\nYou: Good morning. I’ve lost my backpack.\nAssistant: I’m sorry to hear that. When did you last have it?\nYou: I had it on the bus this morning.\nAssistant: I see. Can you describe it?\nYou: ___\nAssistant: And what was inside?\nYou: (4)\nAssistant: Let me look… Yes, I think this is yours.\nYou: Thank you so much! (5)\nAssistant: Just here, please.",
+   "opciones": [
+    "It’s blue, with a white zip.",
+    "He is blue, with a white zip.",
+    "It’s blue, with a zip white.",
+    "It likes blue, with a white zip."
+   ]
+  },
+  "clave": {
+   "buena": "It’s blue, with a white zip.",
+   "regla": "The adjective goes before the noun; use “it” for things."
+  }
+ },
+ {
+  "id": "A.estilo.conversacion.1#hueco4",
+  "huella": "a090bfe603a2#hueco4:26e65271",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "Assistant: Good morning. How can I help you?\nYou: Good morning. I’ve lost my backpack.\nAssistant: I’m sorry to hear that. When did you last have it?\nYou: I had it on the bus this morning.\nAssistant: I see. Can you describe it?\nYou: It’s blue, with a white zip.\nAssistant: And what was inside?\nYou: ___\nAssistant: Let me look… Yes, I think this is yours.\nYou: Thank you so much! (5)\nAssistant: Just here, please.",
+   "opciones": [
+    "My books and some money.",
+    "There was my books and money.",
+    "My books and any money.",
+    "My book and a money."
+   ]
+  },
+  "clave": {
+   "buena": "My books and some money.",
+   "regla": "some in positive sentences; money has no plural and no “a”"
+  }
+ },
+ {
+  "id": "A.estilo.conversacion.1#hueco5",
+  "huella": "a090bfe603a2#hueco5:00fa600d",
+  "tipo": "elegir",
+  "pregunta": {
+   "texto": "Assistant: Good morning. How can I help you?\nYou: Good morning. I’ve lost my backpack.\nAssistant: I’m sorry to hear that. When did you last have it?\nYou: I had it on the bus this morning.\nAssistant: I see. Can you describe it?\nYou: It’s blue, with a white zip.\nAssistant: And what was inside?\nYou: My books and some money.\nAssistant: Let me look… Yes, I think this is yours.\nYou: Thank you so much! ___\nAssistant: Just here, please.",
+   "opciones": [
+    "Do I have to sign anything?",
+    "Do I must sign anything?",
+    "Must I to sign anything?",
+    "Have I sign anything?"
+   ]
+  },
+  "clave": {
+   "buena": "Do I have to sign anything?",
+   "regla": "do + subject + have to + verb"
+  }
+ }
+]

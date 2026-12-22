@@ -52,9 +52,10 @@ describe('Exam style', () => {
   it('PAU: la palabra está tal cual en el texto, una sola vez, y la prueba existe', () => {
     for (const t of PAU) {
       const todo = t.frases.join(' ').toLowerCase();
-      for (const [, w] of t.palabras) expect(todo.split(w).length - 1, w).toBe(1);
+      for (const [, ws] of t.palabras) for (const w of ws.split('~').map((x) => x.trim())) expect(todo.split(w).length - 1, w).toBe(1);
       for (const [, , pr] of t.verdades) for (const n of pr) expect(t.frases[n]).toBeTruthy();
       const pasos = pasosDePau(t);
+      for (const p of pasos) if (p.tipo === 'escribir') expect(acierta(p, p.correctas[p.correctas.length - 1])).toBe(true);
       expect(pasos.map((p) => p.tipo)).toEqual(['verdad', 'verdad', 'verdad', 'escribir', 'escribir', 'escribir']);
       expect(pasos.filter((p) => p.tipo === 'verdad' && p.verdadera)).toHaveLength(1);
     }

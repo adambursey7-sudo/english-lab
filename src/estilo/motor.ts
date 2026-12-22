@@ -66,7 +66,10 @@ export function pasosDePau(t: TextoPau, azar: Azar = Math.random): Paso[] {
   const no = t.verdades.filter((v) => !v[1]);
   return [
     ...barajar([...si, ...barajar(no, azar).slice(0, 2)], azar).map(([frase, verdadera, pruebas]): Paso => ({ tipo: 'verdad', titulo, frase, frases, verdadera, pruebas, regla: `${verdadera ? 'TRUE' : 'FALSE'}: “${frases[pruebas[0]]}”` })),
-    ...barajar(t.palabras, azar).slice(0, 3).map(([def, palabra]): Paso => ({ tipo: 'escribir', titulo, frases, frase: `Find a word or expression in the text that means “${def}”: ___`, correctas: [palabra], regla: `“${frases.find((f) => f.toLowerCase().includes(palabra))}”` })),
+    ...barajar(t.palabras, azar).slice(0, 3).map(([def, palabras]): Paso => {
+      const correctas = palabras.split('~').map((s) => s.trim());
+      return { tipo: 'escribir', titulo, frases, frase: `Find a word or expression in the text that means “${def}”: ___`, correctas, regla: `“${frases.find((f) => f.toLowerCase().includes(correctas[0]))}”` };
+    }),
   ];
 }
 

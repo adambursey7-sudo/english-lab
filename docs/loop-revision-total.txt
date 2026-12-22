@@ -298,7 +298,20 @@ VUELTA 2 HECHA (22/12): JUEGOS CON FRASES de las listas de cada día. Cuaderno: 
   se rompieron 6 líneas por esto y se arreglaron). Comprobar con salida/errores-listas.mjs (V.errores e ids de grupos).
 - 814 pruebas OK, typecheck OK, auditar-juegos limpio.
 
-SIGUIENTE: bloque 1, EXAM STYLE entero (cloze B1/B2/C1, abierto, palabra clave B2/C1, textos de la PAU, conversaciones):
+VUELTA 3 HECHA (22/12): EXAM STYLE entero (45 líneas del cuaderno, 162 preguntas). A 164/638, nada por mirar.
+- scripts/tanda-estilo.mjs: cada hueco tal como lo ve el alumno; PAU con verdadero/falso, qué frase lo prueba y la palabra.
+- salida/estilo-acepta.mjs (no está en el repo): pasa las respuestas del revisor por acierta() de la app, para ver de
+  verdad cuáles se rechazarían (el revisor compara sin contracciones ni mayúsculas).
+- Haiku se pone ruidoso en la segunda pasada (propone respuestas sin la palabra clave): se miran a mano, no se aceptan.
+- Las palabras de la PAU admiten ahora «palabra ~ otra forma» (motor.ts, pasosDePau); la primera sale en la explicación.
+- Arreglos: ver ERRORES.txt vuelta 3. 814 pruebas OK, typecheck OK.
+
+SIGUIENTE: bloque 1, WORD FORMATION: las 250 familias una a una (que cada forma exista y sea de la clase que se dice,
+que la frase pida esa forma y no otra, que las formas falsas no existan, plurales y contrarios), el texto de ocho huecos
+y los tres juegos. Mirar dónde están (src/formacion o similar) y crear scripts/tanda-formacion.mjs. Las líneas del
+cuaderno son A.familia.<raiz> y A.formacion.frase.k. Después: verbos irregulares, y jugar lo nuevo en móvil.
+
+(Antes) SIGUIENTE: bloque 1, EXAM STYLE entero (cloze B1/B2/C1, abierto, palabra clave B2/C1, textos de la PAU, conversaciones):
 cada texto y cada hueco a ciegas; en palabra clave y huecos sin opciones, TODAS las respuestas posibles y el límite de
 palabras (src/estilo/textos.ts, motor en src/estilo/motor.ts: pasosDeTexto, pasosDeClave, pasosDePau, acierta). Después:
 Word formation (250 familias), verbos irregulares, y jugar lo nuevo en móvil.

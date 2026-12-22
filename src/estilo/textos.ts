@@ -15,7 +15,7 @@ export const CLOZE: Record<'b1' | 'b2' | 'c1', readonly Texto[]> = {
     { titulo: 'Why we leave things for tomorrow', texto: 'You have an essay to hand {in/off/up/down #hand in = give to the teacher} tomorrow, but suddenly cleaning your room seems a wonderful idea. We all do this from {time/day/moment/hour #from time to time = sometimes} to time, and it has very {little/few/less/least #have little to do with = not be related to} to do with being lazy. Experts say that we avoid a task because it makes us {feel/to feel/feeling/felt #make someone + verb, without “to”} bad. The problem is that the relief does not {last/take/spend/keep #last = continue for some time} long, and the task is still there. So what can you do? First, {break/fall/turn/shut #break down = divide into parts} the work down into small steps. Then promise yourself to work for just five minutes. {Once/Until/Unless/Whereas #once = as soon as} you have started, going on is much easier. Finally, do not be too {hard/strong/heavy/difficult #be hard on someone = be too strict} on yourself: nobody is perfect.' },
   ],
   c1: [
-    { titulo: 'The sound of silence', texto: 'True silence is surprisingly hard to {come/get/go/look #hard to come by = difficult to find} by. Even in the middle of a forest, the distant hum of a road is rarely out of {earshot/eyesight/sound/ear #out of earshot = too far away to hear}. Researchers have {drawn/pulled/taken/caught #draw attention to something} attention to the effects of noise on our health: people who live near airports are more {likely/probable/possible/capable #be likely to + verb} to suffer from high blood pressure. Small wonder, then, that some hotels now {charge/price/value/owe #charge a fortune = ask for a lot of money} a fortune for a weekend without phones or music. Not everyone enjoys it, {though/despite/whereas/unless #though can go at the end: = however}. Some guests find the quiet unsettling and leave before the weekend is {over/through/away/off #be over = have finished}. Those who stay, on the other {hand/side/part/way #on the other hand}, often book again.' },
+    { titulo: 'The sound of silence', texto: 'True silence is surprisingly hard to {come/get/go/look #hard to come by = difficult to find} by. Even in the middle of a forest, the distant hum of a road is rarely out of {earshot/eyesight/sound/ear #out of earshot = too far away to hear}. Researchers have {drawn/pulled/taken/caught #draw attention to something} attention to the effects of noise on our health: people who live near airports are more {likely/probable/possible/capable #be likely to + verb} to suffer from high blood pressure. Small wonder, then, that some hotels now {charge/price/value/owe #charge a fortune = ask for a lot of money} a fortune for a weekend without phones or music. Not everyone enjoys it, {though/despite/whereas/unless #though can go at the end: = however}. Some guests find the quiet unsettling and leave before the weekend is {over/down/away/off #be over = have finished}. Those who stay, on the other {hand/side/part/way #on the other hand}, often book again.' },
     { titulo: 'How to say sorry', texto: 'Saying sorry is harder than it looks. A good apology {calls/looks/stands/goes #call for = need} for three things: honesty, good timing and no excuses. The word “but” usually does more {harm/wrong/hurt/evil #do more harm than good} than good, as it shifts the {blame/fault/guilt/charge #shift the blame onto someone} onto the other person. Timing {matters/minds/cares/concerns #matter = be important} too. Apologise too soon and you may come {across/along/round/down #come across as = seem} as insincere; wait too long and the friendship may be damaged beyond {repair/fix/mend/solving #beyond repair = impossible to repair}. Above all, do not {expect/wait/hope/look #expect someone to do something} the other person to forgive you on the {spot/place/point/minute #on the spot = immediately}. An apology is a gift, not a deal.' },
   ],
 };
@@ -23,10 +23,10 @@ export const CLOZE: Record<'b1' | 'b2' | 'c1', readonly Texto[]> = {
 export const ABIERTO: Record<'b1' | 'b2' | 'c1', readonly Texto[]> = {
   b1: [
     { titulo: 'My grandmother’s garden', texto: 'My grandmother has lived in the same house {for #for + a period of time} fifty years. Behind it there is {a|one #a + singular noun, the first time you mention it} small garden {where #where = in which, for places} she grows tomatoes, beans and flowers. She gets up {at|before|around|about|after|by #at + a time} six every morning to water the plants. In summer there are so {many #many + plural noun} tomatoes that she gives them {to #give something to someone} the neighbours. I love helping her, but I’m not as patient as she is.' },
-    { titulo: 'Our trip to the volcano', texto: 'Last month our class went {on #go on a trip} a trip to a volcano. We {had #have to = it is necessary; in the past, had to} to get up very early, because the bus left at seven. {When|As #when = at the time that} we arrived, it was cold and windy, {so|and #so gives the result} the guide told us to put on our jackets. The volcano is much bigger {than #comparative + than} it looks in photos! We walked for two hours and had lunch at the top. I was very tired, but for me it was the best day {of|in #the best… of the year} the year.' },
+    { titulo: 'Our trip to the volcano', texto: 'Last month our class went {on #go on a trip} a trip to a volcano. We {had|needed #have to = it is necessary; in the past, had to} to get up very early, because the bus left at seven. {When|As|Once #when = at the time that} we arrived, it was cold and windy, {so|and #so gives the result} the guide told us to put on our jackets. The volcano is much bigger {than #comparative + than} it looks in photos! We walked for two hours and had lunch at the top. I was very tired, but for me it was the best day {of|in #the best… of the year} the year.' },
   ],
   b2: [
-    { titulo: 'The man who planted a forest', texto: 'When Tomás Vera retired, he did not want to spend his days in front {of #in front of} the television. {Instead #instead = in place of that}, he bought a bag of seeds and started planting trees {on|across|over|along #on a hill} the dry hill behind his village. At first people laughed {at #laugh at someone} him. They said that nothing {would|could|will|can #reported speech: will changes to would} ever grow there. Twenty years later, the hill is covered {with|in|by #covered with / in} trees, and birds that {had|have #past perfect passive: had not been seen} not been seen for decades have come back. Tomás, {who #who for people, after a comma} is now eighty-four, still walks up there every morning.' },
+    { titulo: 'The man who planted a forest', texto: 'When Tomás Vera retired, he did not want to spend his days in front {of #in front of} the television. {Instead|So #instead = in place of that}, he bought a bag of seeds and started planting trees {on|across|over|along #on a hill} the dry hill behind his village. At first people laughed {at #laugh at someone} him. They said that nothing {would|could|will|can #reported speech: will changes to would} ever grow there. Twenty years later, the hill is covered {with|in|by #covered with / in} trees, and birds that {had|have #past perfect passive: had not been seen} not been seen for decades have come back. Tomás, {who #who for people, after a comma} is now eighty-four, still walks up there every morning.' },
     { titulo: 'The good side of mistakes', texto: 'Nobody likes making mistakes, but they may be the best way {to #the best way to + verb} learn. In one study, students {were #passive: were asked} asked to guess the answers before reading a text. {Although|Though|While|Whilst #although + subject + verb} most of their guesses were wrong, they remembered more {than #more… than} the students {who|that #who / that for people} had only read it. It seems that the brain pays more attention {to #pay attention to} something that surprises it. So the next time you get an answer wrong, do not worry {about #worry about} it. Look {at|up|for #look at} the correct answer, think about why yours was different, and try again.' },
   ],
   c1: [
@@ -41,7 +41,7 @@ export const LIMITE = { b2: [2, 5], c1: [3, 6] } as const;
 const B2 = `
 I haven’t seen Marta for two years. | LAST | The ___ Marta was two years ago. | last time I saw ~ last time that I saw | I haven’t… for… = the last time I… was… ago.
 It was such a boring film that we left. | SO | The film ___ we left. | was so boring that ~ was so boring | such a + adjective + noun; so + adjective.
-They are building a new hospital. | BEING | A new hospital ___ in the town. | is being built | Present continuous passive: is being + participle.
+They are building a new hospital in the town. | BEING | A new hospital ___ in the town. | is being built | Present continuous passive: is being + participle.
 I didn’t study more, and now I’m sorry about it. | WISH | I ___ more. | wish I had studied ~ wish that I had studied ~ wish I’d studied | wish + had + participle for the past.
 “Did you lock the door?” my mother asked me. | IF | My mother asked me ___ the door. | if I had locked ~ if I’d locked ~ if I locked | Reported questions: if + subject + verb, one tense back.
 It’s possible that Luis forgot the meeting. | MIGHT | Luis ___ the meeting. | might have forgotten ~ might have forgotten about | might have + participle: maybe, in the past.
@@ -56,17 +56,17 @@ I prefer walking to driving. | RATHER | I ___ than drive. | would rather walk ~ 
 `;
 const C1 = `
 I had only just arrived when the phone rang. | SOONER | No ___ the phone rang. | sooner had I arrived than | No sooner + had + subject + participle + than.
-I’m sure it wasn’t Elena who called. | HAVE | It ___ Elena who called. | can’t have been ~ cannot have been ~ couldn’t have been ~ could not have been | can’t have + participle: you are sure it didn’t happen.
+I’m sure it wasn’t Elena who called. | HAVE | It ___ Elena who called. | can’t have been ~ cannot have been ~ can not have been ~ couldn’t have been ~ could not have been | can’t have + participle: you are sure it didn’t happen.
 She didn’t realise her mistake until much later. | ONLY | It ___ that she realised her mistake. | was only much later | It was only… that…
 They say that he is living abroad. | SAID | He ___ abroad. | is said to be living ~ is said to live | Reporting passive: is said to + be + -ing.
-I’d prefer you not to smoke here. | RATHER | I ___ smoke here. | would rather you didn’t ~ would rather you did not ~ ’d rather you didn’t ~ ’d rather you did not | would rather + person + past.
+I’d prefer you not to smoke here. | RATHER | I ___ smoke here. | would rather you didn’t ~ would rather you did not ~ ’d rather you didn’t ~ ’d rather you did not ~ would rather you not ~ ’d rather you not ~ would rather that you didn’t ~ would rather that you did not | would rather + person + past.
 The manager succeeded in calming everyone down. | MANAGED | The manager ___ everyone down. | managed to calm | succeed in + -ing = manage to + verb.
-If you hadn’t helped us, we would have failed. | BUT | We ___ your help. | would have failed but for ~ would’ve failed but for | but for = if it hadn’t been for.
+If you hadn’t helped us, we would have failed. | BUT | We ___ your help. | would have failed but for ~ would’ve failed but for ~ ’d have failed but for | but for = if it hadn’t been for.
 His first novel made him famous. | THAT | It ___ made him famous. | was his first novel that | It was… that… gives emphasis.
 We really should leave now. | TIME | It’s ___. | high time we left ~ about time we left ~ time we were leaving ~ high time we were leaving ~ time that we left ~ high time that we left ~ time we left ~ time for us to leave ~ high time for us to leave | It’s (high) time + subject + past.
 There’s no point in complaining about it. | WORTH | It ___ about it. | isn’t worth complaining ~ is not worth complaining ~ ’s not worth complaining | worth + -ing.
 Getting up early still feels strange to me. | USED | I’m ___ up early. | not used to getting ~ still not used to getting ~ not yet used to getting | It still feels strange, so you are NOT used to it yet: be (not) used to + -ing.
-Although he was tired, he finished the race. | SPITE | He finished the race ___ tired. | in spite of being ~ in spite of feeling ~ in spite of having been | in spite of + -ing.
+Although he was tired, he finished the race. | SPITE | He finished the race ___ tired. | in spite of being ~ in spite of feeling ~ in spite of having been ~ in spite of his being ~ in spite of him being | in spite of + -ing.
 We couldn’t leave because of the storm. | MADE | The storm ___ for us to leave. | made it impossible | make it + adjective + for someone to.
 People think that the painting was stolen in 1980. | THOUGHT | The painting ___ stolen in 1980. | is thought to have been | is thought to have + participle for the past.
 `;
@@ -78,7 +78,7 @@ export interface TextoPau {
   frases: readonly string[];
   /** [afirmación, ¿verdadera?, frase o frases que lo demuestran]. */
   verdades: readonly (readonly [string, boolean, readonly number[]])[];
-  /** [definición, palabra o expresión tal cual está en el texto]. */
+  /** [definición, palabra o expresión tal cual está en el texto ~ otras formas que se aceptan]. La primera sale en la explicación. */
   palabras: readonly (readonly [string, string])[];
 }
 
@@ -101,7 +101,7 @@ export const PAU: readonly TextoPau[] = [
       ['The bus was popular from the very beginning.', false, [4]],
       ['Carla wants to go on with the project.', true, [7]],
     ],
-    palabras: [['no longer working because of your age', 'retired'], ['almost nobody', 'hardly anyone'], ['a line of people who are waiting', 'queue'], ['the time when the sun goes down', 'sunset']],
+    palabras: [['no longer working because of your age', 'retired'], ['almost nobody', 'hardly anyone'], ['a line of people who are waiting', 'queue ~ a queue'], ['the time when the sun goes down', 'sunset']],
   },
   {
     titulo: 'A later start',
@@ -121,7 +121,7 @@ export const PAU: readonly TextoPau[] = [
       ['Families have to pay for the breakfast.', false, [4]],
       ['No other school is interested in the idea.', false, [7]],
     ],
-    palabras: [['seen or become aware of', 'noticed'], ['young people between thirteen and nineteen', 'teenagers'], ['agreed with and helped', 'supported'], ['become better', 'improved']],
+    palabras: [['seen or become aware of', 'noticed ~ had noticed'], ['young people between thirteen and nineteen', 'teenagers'], ['agreed with and helped', 'supported'], ['become better', 'improved ~ have improved']],
   },
   {
     titulo: 'Shoes from the sea',
