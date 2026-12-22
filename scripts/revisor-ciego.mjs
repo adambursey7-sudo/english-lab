@@ -10,6 +10,7 @@
 //   escribir    pregunta {frase con ___, pista?, limite?}             clave {correctas[]}
 //   clave       pregunta {primera, palabra, segunda con ___, limite}  clave {correctas[]}
 //   palabra     pregunta {definicion, frase con ___, tipo?}            clave {palabra, vale[]}
+//   clasificar  pregunta {palabra, categorias[]}                    clave {categoria, tambien[]}
 //   vf          pregunta {texto, afirmacion}                          clave {verdad: true|false}
 // Salida: por cada id, {estado: coincide|por-mirar, nota, huella, por}. Con --marcas, en ese archivo (para cuaderno --marcar).
 import { spawn } from 'node:child_process';
@@ -51,6 +52,10 @@ const ENCARGO = {
     '"answer" (the word or phrase exactly as it fits the gap), "alsoCorrect" (other words that fit BOTH the definition and the gap ' +
     'equally well; [] if none), "definitionOk" (true/false: is the definition accurate for the word that fits?), ' +
     '"problem" (null, or a short note if the sentence is unnatural, ambiguous or wrong).',
+  clasificar:
+    'Each question gives an English word or phrase and a list of categories. For each one give: "answer" (the category it ' +
+    'belongs to most typically, copied exactly from the list), "alsoFits" (EVERY other category from the list it is also commonly ' +
+    'used for, so that a student could reasonably put it there; [] if none), "problem" (null, or a short note).',
   vf:
     'Each question gives a text and a statement. For each one give: "answer" (TRUE or FALSE according to the text only), ' +
     '"problem" (null, or a short note if it cannot be decided from the text or both readings are possible).',
@@ -78,7 +83,7 @@ function juzgar(q, r) {
   switch (q.tipo) {
     case 'elegir': {
       if (norm(r.answer) !== norm(q.clave.buena)) notas.push(`Eligió «${r.answer}», la clave dice «${q.clave.buena}».`);
-      const otras = (r.alsoCorrect ?? []).filter((o) => norm(o) !== norm(q.clave.buena));
+      const otras = (r.alsoCorrect ?? []).filter((o) => norm(o) !== norm(q.clave.buena) && q.pregunta.opciones.some((x) => norm(x) === norm(o)));
       if (otras.length) notas.push(`Dice que también valdría: ${otras.map((o) => `«${o}»`).join(', ')}.`);
       break;
     }
@@ -92,9 +97,15 @@ function juzgar(q, r) {
     case 'palabra': {
       const buenas = [q.clave.palabra, ...(q.clave.vale ?? [])];
       if (!en(buenas, r.answer)) notas.push(`Puso «${r.answer}», la palabra es «${q.clave.palabra}».`);
-      const otras = (r.alsoCorrect ?? []).filter((o) => !en(buenas, o));
+      const otras = (r.alsoCorrect ?? []).filter((o) => !en(buenas, o) && (!q.clave.candidatas || en(q.clave.candidatas, o)));
       if (otras.length) notas.push(`Dice que también valdría: ${otras.map((o) => `«${o}»`).join(', ')}.`);
       if (r.definitionOk === false) notas.push('Dice que la definición no corresponde.');
+      break;
+    }
+    case 'clasificar': {
+      if (norm(r.answer) !== norm(q.clave.categoria)) notas.push(`Lo puso en «${r.answer}», la app dice «${q.clave.categoria}».`);
+      const otras = (r.alsoFits ?? []).filter((o) => norm(o) !== norm(q.clave.categoria) && q.pregunta.categorias.some((x) => norm(x) === norm(o)) && !(q.clave.tambien ?? []).some((t) => norm(t) === norm(o)));
+      if (otras.length) notas.push(`Dice que también cabría en: ${otras.map((o) => `«${o}»`).join(', ')}.`);
       break;
     }
     case 'vf':
@@ -106,7 +117,8 @@ function juzgar(q, r) {
 }
 
 // ---------- En marcha ----------
-const pendientes = tanda.filter((q) => sinCache || !cache[q.huella + ':' + q.tipo]);
+const clave = (q) => `${q.id}|${q.huella}|${q.tipo}`;
+const pendientes = tanda.filter((q) => sinCache || !cache[clave(q)]);
 console.log(`${tanda.length} preguntas, ${tanda.length - pendientes.length} ya en caché, ${pendientes.length} por resolver con ${modelo}.`);
 const porTipo = {};
 for (const q of pendientes) (porTipo[q.tipo] ??= []).push(q);
@@ -117,7 +129,7 @@ for (const [tipo, qs] of Object.entries(porTipo)) {
     for (let intento = 1; intento <= 2; intento++) {
       try {
         const r = extraer(await preguntar(`${COMUN}\n\n${ENCARGO[tipo]}\n\n${JSON.stringify(cuerpo, null, 1)}`));
-        for (const q of trozo) if (r[q.id]) cache[q.huella + ':' + q.tipo] = { r: r[q.id], modelo };
+        for (const q of trozo) if (r[q.id]) cache[clave(q)] = { r: r[q.id], modelo };
         writeFileSync(RUTA_CACHE, JSON.stringify(cache, null, 1) + '\n');
         process.stdout.write(`${tipo} ${Math.min(k + lote, qs.length)}/${qs.length}\n`);
         break;
@@ -128,9 +140,9 @@ for (const [tipo, qs] of Object.entries(porTipo)) {
 const marcas = {};
 let malas = 0;
 for (const q of tanda) {
-  const c = cache[q.huella + ':' + q.tipo];
+  const c = cache[clave(q)];
   const j = juzgar(q, c?.r);
-  marcas[q.id] = { ...j, huella: q.huella, por: `ciego-${c?.modelo ?? modelo}` };
+  marcas[q.id] = { ...j, huella: q.huella.split('#')[0], por: `ciego-${c?.modelo ?? modelo}` };
   if (j.estado !== 'coincide') { malas++; console.log(`✘ ${q.id}: ${j.nota}`); }
 }
 console.log(`\nCoinciden ${tanda.length - malas} de ${tanda.length}; por mirar ${malas}.`);

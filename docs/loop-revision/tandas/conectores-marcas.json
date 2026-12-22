@@ -1,0 +1,3026 @@
+{
+ "A.conector.also#frase": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: Minor: 'also' comes before 'some' with the verb left out. 'and also speaks some Italian' reads more naturally.",
+  "huella": "d04dc07ec5d7",
+  "por": "ciego-haiku"
+ },
+ "A.conector.also#def": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: Elliptical: \"speaks French and also some Italian\" is slightly awkward. \"and also speaks some Italian\" is more natural.",
+  "huella": "d04dc07ec5d7",
+  "por": "ciego-haiku"
+ },
+ "A.conector.also#funcion": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "d04dc07ec5d7",
+  "por": "ciego-haiku"
+ },
+ "A.conector.also#detras": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: The list mixes what follows the word with where it goes. 'also' sits directly before the main verb (she also plays). Lo puso en «+ verb», la app dice «goes inside or at the end of the sentence». Dice que también cabría en: «starts a new sentence, with a comma after it».",
+  "huella": "d04dc07ec5d7",
+  "por": "ciego-haiku"
+ },
+ "A.conector.as well#frase": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "08f845e3f459",
+  "por": "ciego-haiku"
+ },
+ "A.conector.as well#def": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: \"too\" fits the definition and the gap equally well. \"Also\" cannot go at the end, so the gap is ambiguous between \"as well\" and \"too\".",
+  "huella": "08f845e3f459",
+  "por": "ciego-haiku"
+ },
+ "A.conector.as well#funcion": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "08f845e3f459",
+  "por": "ciego-haiku"
+ },
+ "A.conector.as well#detras": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: 'as well' normally goes at the end of the clause (she plays tennis as well). It is not followed by a verb. Dice que también cabría en: «starts a new sentence, with a comma after it».",
+  "huella": "08f845e3f459",
+  "por": "ciego-haiku"
+ },
+ "A.conector.besides#frase": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "fc518247e911",
+  "por": "ciego-haiku"
+ },
+ "A.conector.besides#def": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: \"besides\" is the most natural choice in speech. \"moreover\" and \"furthermore\" also fit but are formal, so the gap does not single out one answer.",
+  "huella": "fc518247e911",
+  "por": "ciego-haiku"
+ },
+ "A.conector.besides#funcion": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: Often used to add a further reason or opinion (I'm not going; besides, it's raining). Dice que también cabría en: «Give a reason», «Explain or give your opinion».",
+  "huella": "fc518247e911",
+  "por": "ciego-haiku"
+ },
+ "A.conector.besides#detras": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: Only the linking use is considered here. As a preposition (besides tennis) it takes a noun or -ing. Dice que también cabría en: «goes inside or at the end of the sentence».",
+  "huella": "fc518247e911",
+  "por": "ciego-haiku"
+ },
+ "A.conector.moreover#frase": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "0a58169dadc6",
+  "por": "ciego-haiku"
+ },
+ "A.conector.moreover#def": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: Several linking words fit the gap equally well, so the item does not discriminate. Acceptable only if the key lists all of them.",
+  "huella": "0a58169dadc6",
+  "por": "ciego-haiku"
+ },
+ "A.conector.moreover#funcion": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: Common in essays to add a supporting argument, which can also state a reason. Dice que también cabría en: «Give a reason».",
+  "huella": "0a58169dadc6",
+  "por": "ciego-haiku"
+ },
+ "A.conector.moreover#detras": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "0a58169dadc6",
+  "por": "ciego-haiku"
+ },
+ "A.conector.furthermore#frase": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "8be4aaa14206",
+  "por": "ciego-haiku"
+ },
+ "A.conector.furthermore#def": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: Several linking words fit equally well. The gap does not single out \"furthermore\".",
+  "huella": "8be4aaa14206",
+  "por": "ciego-haiku"
+ },
+ "A.conector.furthermore#funcion": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: Common in essays to add a supporting argument, which can also state a reason. Dice que también cabría en: «Give a reason».",
+  "huella": "8be4aaa14206",
+  "por": "ciego-haiku"
+ },
+ "A.conector.furthermore#detras": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "8be4aaa14206",
+  "por": "ciego-haiku"
+ },
+ "A.conector.in addition#frase": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "33733feb0db4",
+  "por": "ciego-haiku"
+ },
+ "A.conector.in addition#def": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: Several linking words fit equally well. The gap does not single out \"in addition\".",
+  "huella": "33733feb0db4",
+  "por": "ciego-haiku"
+ },
+ "A.conector.in addition#funcion": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "33733feb0db4",
+  "por": "ciego-haiku"
+ },
+ "A.conector.in addition#detras": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "33733feb0db4",
+  "por": "ciego-haiku"
+ },
+ "A.conector.what's more#frase": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "014606e219e6",
+  "por": "ciego-haiku"
+ },
+ "A.conector.what's more#def": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: \"what's more\" is the best fit for the \"stronger point\" definition, but \"moreover\" and \"furthermore\" also fit the sentence.",
+  "huella": "014606e219e6",
+  "por": "ciego-haiku"
+ },
+ "A.conector.what's more#funcion": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "014606e219e6",
+  "por": "ciego-haiku"
+ },
+ "A.conector.what's more#detras": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "014606e219e6",
+  "por": "ciego-haiku"
+ },
+ "A.conector.on top of that#frase": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "79801378f209",
+  "por": "ciego-haiku"
+ },
+ "A.conector.on top of that#def": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: \"usually bad\" describes a tendency, not the meaning. \"on top of that\" can also add a neutral or positive point. \"what's more\" and \"besides\" also fit the gap.",
+  "huella": "79801378f209",
+  "por": "ciego-haiku"
+ },
+ "A.conector.on top of that#funcion": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "79801378f209",
+  "por": "ciego-haiku"
+ },
+ "A.conector.on top of that#detras": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "79801378f209",
+  "por": "ciego-haiku"
+ },
+ "A.conector.apart from#frase": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "5c2490b03bc8",
+  "por": "ciego-haiku"
+ },
+ "A.conector.apart from#def": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: The sentence only works with the \"except\" sense; the \"in addition to\" sense of \"apart from\" does not fit here. \"except for\" also fits the gap equally well.",
+  "huella": "5c2490b03bc8",
+  "por": "ciego-haiku"
+ },
+ "A.conector.apart from#detras": {
+  "estado": "por-mirar",
+  "nota": "Dice que también cabría en: «starts a new sentence, with a comma after it».",
+  "huella": "5c2490b03bc8",
+  "por": "ciego-haiku"
+ },
+ "A.conector.in addition to#frase": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "e2cc9588482c",
+  "por": "ciego-haiku"
+ },
+ "A.conector.in addition to#def": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: \"as well as\" matches the definition almost word for word and fits the gap. \"besides\" and \"apart from\" also fit, so the gap does not single out one answer.",
+  "huella": "e2cc9588482c",
+  "por": "ciego-haiku"
+ },
+ "A.conector.in addition to#funcion": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "e2cc9588482c",
+  "por": "ciego-haiku"
+ },
+ "A.conector.in addition to#detras": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: Sentence-initial use ('In addition to X, ...') is common, so the 'starts a new sentence' category also fits. Dice que también cabría en: «starts a new sentence, with a comma after it».",
+  "huella": "e2cc9588482c",
+  "por": "ciego-haiku"
+ },
+ "A.conector.as well as#frase": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "f14cc3335974",
+  "por": "ciego-haiku"
+ },
+ "A.conector.as well as#def": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "f14cc3335974",
+  "por": "ciego-haiku"
+ },
+ "A.conector.as well as#funcion": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "f14cc3335974",
+  "por": "ciego-haiku"
+ },
+ "A.conector.as well as#detras": {
+  "estado": "por-mirar",
+  "nota": "Dice que también cabría en: «+ subject + verb, a noun or -ing».",
+  "huella": "f14cc3335974",
+  "por": "ciego-haiku"
+ },
+ "A.conector.not only#frase": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "758cf2c83010",
+  "por": "ciego-haiku"
+ },
+ "A.conector.not only#def": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "758cf2c83010",
+  "por": "ciego-haiku"
+ },
+ "A.conector.not only#detras": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: Depends on the sentence: inverted after it at the start (Not only did she...), or placed before a verb or noun in the middle (She not only sings but also plays). Lo puso en «+ subject + verb», la app dice «goes inside or at the end of the sentence». Dice que también cabría en: «+ verb», «+ noun or -ing», «+ subject + verb, a noun or -ing».",
+  "huella": "758cf2c83010",
+  "por": "ciego-haiku"
+ },
+ "A.conector.along with#frase": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "68972951ca60",
+  "por": "ciego-haiku"
+ },
+ "A.conector.along with#def": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: «together with» también encaja en la frase y en la definición.",
+  "huella": "68972951ca60",
+  "por": "ciego-haiku"
+ },
+ "A.conector.along with#funcion": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "68972951ca60",
+  "por": "ciego-haiku"
+ },
+ "A.conector.along with#detras": {
+  "estado": "por-mirar",
+  "nota": "Dice que también cabría en: «starts a new sentence, with a comma after it», «+ subject + verb, a noun or -ing».",
+  "huella": "68972951ca60",
+  "por": "ciego-haiku"
+ },
+ "A.conector.similarly#frase": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "83f7b16f832d",
+  "por": "ciego-haiku"
+ },
+ "A.conector.similarly#def": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: «Likewise» encaja igual de bien al principio de la frase; la pregunta es ambigua.",
+  "huella": "83f7b16f832d",
+  "por": "ciego-haiku"
+ },
+ "A.conector.similarly#detras": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "83f7b16f832d",
+  "por": "ciego-haiku"
+ },
+ "A.conector.likewise#frase": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "efb7d2151107",
+  "por": "ciego-haiku"
+ },
+ "A.conector.likewise#def": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: «Do the same» también es natural aquí, aunque no es exactamente la definición.",
+  "huella": "efb7d2151107",
+  "por": "ciego-haiku"
+ },
+ "A.conector.likewise#detras": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: At the end it means 'in the same way' (I did likewise), which is more a manner adverb than a linking word. Dice que también cabría en: «goes inside or at the end of the sentence».",
+  "huella": "efb7d2151107",
+  "por": "ciego-haiku"
+ },
+ "A.conector.but#frase": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "020900855376",
+  "por": "ciego-haiku"
+ },
+ "A.conector.but#def": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: «Yet» encaja en la frase y en la definición («I called her, yet she didn't answer»). «Though» también es posible, aunque menos natural con coma.",
+  "huella": "020900855376",
+  "por": "ciego-haiku"
+ },
+ "A.conector.but#funcion": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "020900855376",
+  "por": "ciego-haiku"
+ },
+ "A.conector.but#detras": {
+  "estado": "por-mirar",
+  "nota": "Dice que también cabría en: «+ noun or -ing», «+ subject + verb, a noun or -ing».",
+  "huella": "020900855376",
+  "por": "ciego-haiku"
+ },
+ "A.conector.however#frase": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "8382de772c45",
+  "por": "ciego-haiku"
+ },
+ "A.conector.however#def": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: La definición usa «but», así que «But» al inicio de la frase también encaja; la pregunta es ambigua.",
+  "huella": "8382de772c45",
+  "por": "ciego-haiku"
+ },
+ "A.conector.however#funcion": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "8382de772c45",
+  "por": "ciego-haiku"
+ },
+ "A.conector.however#detras": {
+  "estado": "por-mirar",
+  "nota": "Dice que también cabría en: «goes inside or at the end of the sentence».",
+  "huella": "8382de772c45",
+  "por": "ciego-haiku"
+ },
+ "A.conector.although#frase": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: The sentence is identical to the \"even though\" item. In this gap \"even though\" and \"though\" also work, but neither is an option here, so the item is still unambiguous. Changing one of the two sentences would avoid confusion.",
+  "huella": "b48556fe753a",
+  "por": "ciego-haiku"
+ },
+ "A.conector.although#def": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: La frase es idéntica a la de «A.conector.even though#def»: las dos respuestas sirven para ambas preguntas. Hay que cambiar una de las dos frases.",
+  "huella": "b48556fe753a",
+  "por": "ciego-haiku"
+ },
+ "A.conector.although#funcion": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "b48556fe753a",
+  "por": "ciego-haiku"
+ },
+ "A.conector.although#detras": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: Although is a subordinating conjunction: it takes a clause (+ subject + verb) and can go at the start, with a comma, or in the middle or end. It is not followed by a noun or -ing, so the answer is correct only as a sentence opener. Lo puso en «starts a new sentence, with a comma after it», la app dice «+ subject + verb». Dice que también cabría en: «goes inside or at the end of the sentence», «+ subject + verb, a noun or -ing».",
+  "huella": "b48556fe753a",
+  "por": "ciego-haiku"
+ },
+ "A.conector.though#frase": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "4359ee6e942a",
+  "por": "ciego-haiku"
+ },
+ "A.conector.though#def": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "4359ee6e942a",
+  "por": "ciego-haiku"
+ },
+ "A.conector.though#detras": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: Though works like although in clause position, but it is the usual choice at the end of a sentence (\"It was cold. I went out, though.\"), where although is less natural. Also has the sentence-initial use with a comma. Lo puso en «goes inside or at the end of the sentence», la app dice «+ subject + verb». Dice que también cabría en: «starts a new sentence, with a comma after it», «+ subject + verb, a noun or -ing».",
+  "huella": "4359ee6e942a",
+  "por": "ciego-haiku"
+ },
+ "A.conector.even though#frase": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: The sentence is identical to the \"although\" item. \"Although\" and \"though\" are also correct here but are not options, so the item works. Students who see both items may be confused, so one sentence should be changed.",
+  "huella": "0e72df135422",
+  "por": "ciego-haiku"
+ },
+ "A.conector.even though#def": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: La frase es idéntica a la de «A.conector.although#def»; «although» y «though» encajan igual. Hay que cambiar una de las dos frases.",
+  "huella": "0e72df135422",
+  "por": "ciego-haiku"
+ },
+ "A.conector.even though#funcion": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "0e72df135422",
+  "por": "ciego-haiku"
+ },
+ "A.conector.even though#detras": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: Even though is followed by a clause, so the correct pattern is + subject + verb. It can also start the sentence with a comma or sit in the middle or end. Dice que también cabría en: «starts a new sentence, with a comma after it», «goes inside or at the end of the sentence», «+ subject + verb, a noun or -ing».",
+  "huella": "0e72df135422",
+  "por": "ciego-haiku"
+ },
+ "A.conector.despite#frase": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: Ambiguous: \"We went out in spite of the rain\" is equally natural. Both express the same concession.",
+  "huella": "c068b26fa4fc",
+  "por": "ciego-haiku"
+ },
+ "A.conector.despite#def": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: La definición es una paráfrasis algo libre («without being stopped by something»); «in spite of» encaja igual en el hueco.",
+  "huella": "c068b26fa4fc",
+  "por": "ciego-haiku"
+ },
+ "A.conector.despite#funcion": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "c068b26fa4fc",
+  "por": "ciego-haiku"
+ },
+ "A.conector.despite#detras": {
+  "estado": "por-mirar",
+  "nota": "Dice que también cabría en: «+ subject + verb, a noun or -ing».",
+  "huella": "c068b26fa4fc",
+  "por": "ciego-haiku"
+ },
+ "A.conector.in spite of#frase": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: Ambiguous: \"Despite the rain, we went out\" is equally natural. Same pair as the 'despite' item.",
+  "huella": "80a97405aeac",
+  "por": "ciego-haiku"
+ },
+ "A.conector.in spite of#def": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: The definition 'despite' is a synonym, so 'Despite' fits equally well. Two answers fit the gap.",
+  "huella": "80a97405aeac",
+  "por": "ciego-haiku"
+ },
+ "A.conector.in spite of#funcion": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "80a97405aeac",
+  "por": "ciego-haiku"
+ },
+ "A.conector.in spite of#detras": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: In spite of takes a noun or -ing only, never a clause directly (\"in spite of it raining\" is fine, \"in spite of it rained\" is wrong). Like despite, it can take the fact that + clause, which is a noun phrase, so the subject + verb option is only correct with that construction. Dice que también cabría en: «+ subject + verb, a noun or -ing».",
+  "huella": "80a97405aeac",
+  "por": "ciego-haiku"
+ },
+ "A.conector.whereas#frase": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: \"while\" also fits as a contrast between two clauses here, so the gap has two valid answers.",
+  "huella": "c10b322993ef",
+  "por": "ciego-haiku"
+ },
+ "A.conector.whereas#def": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: 'While' also fits the gap with the same contrastive meaning, so the item is not unique.",
+  "huella": "c10b322993ef",
+  "por": "ciego-haiku"
+ },
+ "A.conector.whereas#funcion": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "c10b322993ef",
+  "por": "ciego-haiku"
+ },
+ "A.conector.whereas#detras": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: Formal. Mid-sentence it sits between two clauses; sentence-initial use with a comma is also correct, so the category is not exclusive. Dice que también cabría en: «starts a new sentence, with a comma after it».",
+  "huella": "c10b322993ef",
+  "por": "ciego-haiku"
+ },
+ "A.conector.while#frase": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: \"whereas\" also fits as a contrast here, so the gap has two valid answers.",
+  "huella": "5ea540925c1e",
+  "por": "ciego-haiku"
+ },
+ "A.conector.while#def": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: 'Whereas' also fits the gap and the definition equally well.",
+  "huella": "5ea540925c1e",
+  "por": "ciego-haiku"
+ },
+ "A.conector.while#detras": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: Also starts a clause in mid-sentence (contrast or time). Sentence-initial 'While…,' is common too. Dice que también cabría en: «starts a new sentence, with a comma after it».",
+  "huella": "5ea540925c1e",
+  "por": "ciego-haiku"
+ },
+ "A.conector.nevertheless#frase": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: Cross-item: 'nonetheless' (a synonym) fits this gap too and appears as the answer of another item with the same sentence. Only an issue if both appear in the same exam.",
+  "huella": "786db143e231",
+  "por": "ciego-haiku"
+ },
+ "A.conector.nevertheless#def": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: 'Nonetheless' is an exact synonym and fits the gap. 'However' is looser (contrast) but could fit; the definition 'despite what has just been said' matches 'nevertheless' and 'nonetheless' best.",
+  "huella": "786db143e231",
+  "por": "ciego-haiku"
+ },
+ "A.conector.nevertheless#funcion": {
+  "estado": "por-mirar",
+  "nota": "Dice que también cabría en: «Sum up».",
+  "huella": "786db143e231",
+  "por": "ciego-haiku"
+ },
+ "A.conector.nevertheless#detras": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: Formal. Typically sentence-initial with a comma; can also go mid-sentence between commas, or at the end after a comma. Dice que también cabría en: «goes inside or at the end of the sentence».",
+  "huella": "786db143e231",
+  "por": "ciego-haiku"
+ },
+ "A.conector.nonetheless#frase": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: Cross-item: 'nevertheless' (a synonym) fits this gap too and appears as the answer of another item with the same sentence. Only an issue if both appear in the same exam.",
+  "huella": "170bc390745a",
+  "por": "ciego-haiku"
+ },
+ "A.conector.nonetheless#def": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: 'Nevertheless' is an exact synonym and fits the gap equally well, so the item is not unique.",
+  "huella": "170bc390745a",
+  "por": "ciego-haiku"
+ },
+ "A.conector.nonetheless#funcion": {
+  "estado": "por-mirar",
+  "nota": "Dice que también cabría en: «Sum up».",
+  "huella": "170bc390745a",
+  "por": "ciego-haiku"
+ },
+ "A.conector.nonetheless#detras": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: Formal. Typically sentence-initial with a comma; can also go mid-sentence between commas. Dice que también cabría en: «goes inside or at the end of the sentence».",
+  "huella": "170bc390745a",
+  "por": "ciego-haiku"
+ },
+ "A.conector.even so#frase": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "8f3e3f77be4c",
+  "por": "ciego-haiku"
+ },
+ "A.conector.even so#def": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: Several synonyms fit the gap and the definition equally well. The sentence is natural.",
+  "huella": "8f3e3f77be4c",
+  "por": "ciego-haiku"
+ },
+ "A.conector.even so#funcion": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: Informal to neutral; 'even so' means 'despite that'. The 'Sum up' fit is weak. Dice que también cabría en: «Sum up».",
+  "huella": "8f3e3f77be4c",
+  "por": "ciego-haiku"
+ },
+ "A.conector.even so#detras": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: Usually sentence-initial with a comma; also occurs at the end of a sentence after a comma. Dice que también cabría en: «goes inside or at the end of the sentence».",
+  "huella": "8f3e3f77be4c",
+  "por": "ciego-haiku"
+ },
+ "A.conector.on the one hand#frase": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "b76daca74766",
+  "por": "ciego-haiku"
+ },
+ "A.conector.on the one hand#def": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: Natural and unique given the 'On the other' that follows. The definition is accurate enough for the first of two views.",
+  "huella": "b76daca74766",
+  "por": "ciego-haiku"
+ },
+ "A.conector.on the one hand#detras": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: Always sentence-initial, followed by a comma, and paired with 'on the other hand' later. Position is firm.",
+  "huella": "b76daca74766",
+  "por": "ciego-haiku"
+ },
+ "A.conector.on the other hand#frase": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "d128e1fca68b",
+  "por": "ciego-haiku"
+ },
+ "A.conector.on the other hand#def": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: 'However' and 'whereas' also introduce the contrasting side, though 'whereas' does not fit a semicolon-plus-clause pattern in the same way. The definition 'used to give the opposite side of an argument' fits well.",
+  "huella": "d128e1fca68b",
+  "por": "ciego-haiku"
+ },
+ "A.conector.on the other hand#funcion": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: Used to balance two points (one hand / other hand); it is a contrast marker too, but its main use is ordering the two sides of an argument. Lo puso en «Put ideas in order», la app dice «Contrast».",
+  "huella": "d128e1fca68b",
+  "por": "ciego-haiku"
+ },
+ "A.conector.on the other hand#detras": {
+  "estado": "por-mirar",
+  "nota": "Dice que también cabría en: «goes inside or at the end of the sentence».",
+  "huella": "d128e1fca68b",
+  "por": "ciego-haiku"
+ },
+ "A.conector.in contrast#frase": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "b9a540094fc3",
+  "por": "ciego-haiku"
+ },
+ "A.conector.in contrast#def": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: 'By contrast' is an exact synonym and fits the gap. 'In comparison' is a weaker match for showing a big difference.",
+  "huella": "b9a540094fc3",
+  "por": "ciego-haiku"
+ },
+ "A.conector.in contrast#funcion": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "b9a540094fc3",
+  "por": "ciego-haiku"
+ },
+ "A.conector.in contrast#detras": {
+  "estado": "por-mirar",
+  "nota": "Dice que también cabría en: «goes inside or at the end of the sentence».",
+  "huella": "b9a540094fc3",
+  "por": "ciego-haiku"
+ },
+ "A.conector.on the contrary#frase": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "358c4eeacd42",
+  "por": "ciego-haiku"
+ },
+ "A.conector.on the contrary#def": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "358c4eeacd42",
+  "por": "ciego-haiku"
+ },
+ "A.conector.on the contrary#funcion": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "358c4eeacd42",
+  "por": "ciego-haiku"
+ },
+ "A.conector.on the contrary#detras": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "358c4eeacd42",
+  "por": "ciego-haiku"
+ },
+ "A.conector.unlike#frase": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "09228c641521",
+  "por": "ciego-haiku"
+ },
+ "A.conector.unlike#def": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "09228c641521",
+  "por": "ciego-haiku"
+ },
+ "A.conector.unlike#detras": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "09228c641521",
+  "por": "ciego-haiku"
+ },
+ "A.conector.instead of#frase": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "3fe87c3de9ab",
+  "por": "ciego-haiku"
+ },
+ "A.conector.instead of#def": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "3fe87c3de9ab",
+  "por": "ciego-haiku"
+ },
+ "A.conector.instead of#detras": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "3fe87c3de9ab",
+  "por": "ciego-haiku"
+ },
+ "A.conector.rather than#frase": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "9b17d18b5b27",
+  "por": "ciego-haiku"
+ },
+ "A.conector.rather than#def": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: 'And not' is not an accurate definition. 'Rather than' means 'instead of' or 'as opposed to', and it is followed by a bare infinitive or -ing form, as in 'rather than take'. Dice que la definición no corresponde.",
+  "huella": "9b17d18b5b27",
+  "por": "ciego-haiku"
+ },
+ "A.conector.rather than#detras": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: Also takes a bare infinitive (\"rather than wait\"), so both fit. Lo puso en «+ noun or -ing», la app dice «+ verb».",
+  "huella": "9b17d18b5b27",
+  "por": "ciego-haiku"
+ },
+ "A.conector.instead#frase": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: Context missing: 'instead' needs an implied alternative (e.g. 'instead of taking the bus'). As written, 'Let's walk instead.' is under-specified and could confuse students.",
+  "huella": "ac9126591136",
+  "por": "ciego-haiku"
+ },
+ "A.conector.instead#def": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "ac9126591136",
+  "por": "ciego-haiku"
+ },
+ "A.conector.instead#detras": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: Usually at the end (\"I stayed home instead\"), so the sentence-start placement is less typical. Lo puso en «starts a new sentence, with a comma after it», la app dice «goes inside or at the end of the sentence».",
+  "huella": "ac9126591136",
+  "por": "ciego-haiku"
+ },
+ "A.conector.because#frase": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "f4b71652b780",
+  "por": "ciego-haiku"
+ },
+ "A.conector.because#def": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: 'As' and 'since' also fit the gap and the definition. The item is open to more than one answer.",
+  "huella": "f4b71652b780",
+  "por": "ciego-haiku"
+ },
+ "A.conector.because#funcion": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "f4b71652b780",
+  "por": "ciego-haiku"
+ },
+ "A.conector.because#detras": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: Also goes at the end of the sentence, which is a placement rule, not a grammar pattern. Dice que también cabría en: «goes inside or at the end of the sentence».",
+  "huella": "f4b71652b780",
+  "por": "ciego-haiku"
+ },
+ "A.conector.because of#frase": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "6b072418a956",
+  "por": "ciego-haiku"
+ },
+ "A.conector.because of#def": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "6b072418a956",
+  "por": "ciego-haiku"
+ },
+ "A.conector.because of#funcion": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "6b072418a956",
+  "por": "ciego-haiku"
+ },
+ "A.conector.because of#detras": {
+  "estado": "por-mirar",
+  "nota": "Dice que también cabría en: «goes inside or at the end of the sentence».",
+  "huella": "6b072418a956",
+  "por": "ciego-haiku"
+ },
+ "A.conector.since#frase": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "f8a9cbca0ad3",
+  "por": "ciego-haiku"
+ },
+ "A.conector.since#def": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: 'As' and 'because' also fit the gap. The item is open to more than one answer, though 'since' and 'as' suit the 'already known' sense best.",
+  "huella": "f8a9cbca0ad3",
+  "por": "ciego-haiku"
+ },
+ "A.conector.since#detras": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: As a linking word for reason only. With a noun (\"since Monday\") it is a time preposition, not a linking word. Dice que también cabría en: «goes inside or at the end of the sentence», «starts a new sentence, with a comma after it».",
+  "huella": "f8a9cbca0ad3",
+  "por": "ciego-haiku"
+ },
+ "A.conector.due to#frase": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "adb607cdecd8",
+  "por": "ciego-haiku"
+ },
+ "A.conector.due to#def": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: 'Due to' after a verb ('was cancelled due to') is accepted in modern usage, but traditional style guides prefer 'because of' here. Note this in the explanation.",
+  "huella": "adb607cdecd8",
+  "por": "ciego-haiku"
+ },
+ "A.conector.due to#funcion": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "adb607cdecd8",
+  "por": "ciego-haiku"
+ },
+ "A.conector.due to#detras": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: Strictly a noun-phrase form. Before a clause it needs \"due to the fact that\", so \"due to\" alone does not take a subject + verb. Dice que también cabría en: «goes inside or at the end of the sentence».",
+  "huella": "adb607cdecd8",
+  "por": "ciego-haiku"
+ },
+ "A.conector.owing to#frase": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "0d1565f4f973",
+  "por": "ciego-haiku"
+ },
+ "A.conector.owing to#def": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "0d1565f4f973",
+  "por": "ciego-haiku"
+ },
+ "A.conector.owing to#funcion": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "0d1565f4f973",
+  "por": "ciego-haiku"
+ },
+ "A.conector.owing to#detras": {
+  "estado": "por-mirar",
+  "nota": "Dice que también cabría en: «goes inside or at the end of the sentence».",
+  "huella": "0d1565f4f973",
+  "por": "ciego-haiku"
+ },
+ "A.conector.thanks to#frase": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "eea907da492e",
+  "por": "ciego-haiku"
+ },
+ "A.conector.thanks to#def": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: \"Because of you, we won\" also fits; the definition does not separate them.",
+  "huella": "eea907da492e",
+  "por": "ciego-haiku"
+ },
+ "A.conector.thanks to#funcion": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "eea907da492e",
+  "por": "ciego-haiku"
+ },
+ "A.conector.thanks to#detras": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: Positive reasons only (\"Thanks to you, I passed\"). Not used with a clause. Dice que también cabría en: «goes inside or at the end of the sentence».",
+  "huella": "eea907da492e",
+  "por": "ciego-haiku"
+ },
+ "A.conector.on account of#frase": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "f2f6ab2be3c3",
+  "por": "ciego-haiku"
+ },
+ "A.conector.on account of#def": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: «because of» encaja igual en el hueco. La marca «formal» de la definición no distingue «on account of» de «because of»; es un registro, no un significado.",
+  "huella": "f2f6ab2be3c3",
+  "por": "ciego-haiku"
+ },
+ "A.conector.on account of#funcion": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "f2f6ab2be3c3",
+  "por": "ciego-haiku"
+ },
+ "A.conector.on account of#detras": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "f2f6ab2be3c3",
+  "por": "ciego-haiku"
+ },
+ "A.conector.so#frase": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "e8cd8ded51c8",
+  "por": "ciego-haiku"
+ },
+ "A.conector.so#def": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: \"Therefore\" and \"and so\" both fit. \"So\" is the natural choice in this informal sentence, but the item alone does not rule out the others.",
+  "huella": "e8cd8ded51c8",
+  "por": "ciego-haiku"
+ },
+ "A.conector.so#funcion": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: 'so' is also a plain reason link in speech, but 'Give a result' is the standard function.",
+  "huella": "e8cd8ded51c8",
+  "por": "ciego-haiku"
+ },
+ "A.conector.so#detras": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: 'so' is used before a clause (so + subject + verb, e.g. 'It rained, so we stayed in') and also starts sentences with a comma. The answer is the sentence-initial use. Lo puso en «starts a new sentence, with a comma after it», la app dice «+ subject + verb».",
+  "huella": "e8cd8ded51c8",
+  "por": "ciego-haiku"
+ },
+ "A.conector.therefore#frase": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "205c1aa71f11",
+  "por": "ciego-haiku"
+ },
+ "A.conector.therefore#def": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: Several formal linkers fit the gap after the semicolon. The item is ambiguous unless a register or style hint is added.",
+  "huella": "205c1aa71f11",
+  "por": "ciego-haiku"
+ },
+ "A.conector.therefore#funcion": {
+  "estado": "por-mirar",
+  "nota": "Dice que también cabría en: «Sum up».",
+  "huella": "205c1aa71f11",
+  "por": "ciego-haiku"
+ },
+ "A.conector.therefore#detras": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "205c1aa71f11",
+  "por": "ciego-haiku"
+ },
+ "A.conector.as a result#frase": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "7d1ed82fbd54",
+  "por": "ciego-haiku"
+ },
+ "A.conector.as a result#def": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: \"And so\" and \"consequently\" also fit the gap. The definition \"because of what was just said\" is loose: it describes a cause, while \"as a result\" marks the consequence.",
+  "huella": "7d1ed82fbd54",
+  "por": "ciego-haiku"
+ },
+ "A.conector.as a result#funcion": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "7d1ed82fbd54",
+  "por": "ciego-haiku"
+ },
+ "A.conector.as a result#detras": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: 'As a result' can also come at the end of a clause ('The roads were closed as a result.'). Dice que también cabría en: «goes inside or at the end of the sentence».",
+  "huella": "7d1ed82fbd54",
+  "por": "ciego-haiku"
+ },
+ "A.conector.as a consequence#frase": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "5094d3bf48ad",
+  "por": "ciego-haiku"
+ },
+ "A.conector.as a consequence#def": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: \"As a result\" and \"consequently\" fit equally well. Only the formal register separates them, and the definition does not state it clearly.",
+  "huella": "5094d3bf48ad",
+  "por": "ciego-haiku"
+ },
+ "A.conector.as a consequence#funcion": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "5094d3bf48ad",
+  "por": "ciego-haiku"
+ },
+ "A.conector.as a consequence#detras": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: 'As a consequence' can also close a clause ('Many jobs were lost as a consequence.'). Dice que también cabría en: «goes inside or at the end of the sentence».",
+  "huella": "5094d3bf48ad",
+  "por": "ciego-haiku"
+ },
+ "A.conector.consequently#frase": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "dd02cb78199d",
+  "por": "ciego-haiku"
+ },
+ "A.conector.consequently#def": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: Several formal linkers fit the gap after the semicolon. The item does not single out \"consequently\".",
+  "huella": "dd02cb78199d",
+  "por": "ciego-haiku"
+ },
+ "A.conector.consequently#funcion": {
+  "estado": "por-mirar",
+  "nota": "Dice que también cabría en: «Give a reason».",
+  "huella": "dd02cb78199d",
+  "por": "ciego-haiku"
+ },
+ "A.conector.consequently#detras": {
+  "estado": "por-mirar",
+  "nota": "Dice que también cabría en: «goes inside or at the end of the sentence».",
+  "huella": "dd02cb78199d",
+  "por": "ciego-haiku"
+ },
+ "A.conector.thus#frase": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "6dca6093d03d",
+  "por": "ciego-haiku"
+ },
+ "A.conector.thus#def": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: Several linkers fit. The definition \"formal: used to give a logical result\" points to \"thus\", but the item cannot force it.",
+  "huella": "6dca6093d03d",
+  "por": "ciego-haiku"
+ },
+ "A.conector.thus#funcion": {
+  "estado": "por-mirar",
+  "nota": "Dice que también cabría en: «Give a reason», «Sum up».",
+  "huella": "6dca6093d03d",
+  "por": "ciego-haiku"
+ },
+ "A.conector.thus#detras": {
+  "estado": "por-mirar",
+  "nota": "Dice que también cabría en: «+ subject + verb, a noun or -ing».",
+  "huella": "6dca6093d03d",
+  "por": "ciego-haiku"
+ },
+ "A.conector.hence#frase": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: 'Hence' followed directly by a noun ('hence the delay') is stiff and unusual. 'Because of', 'due to', 'owing to' and 'on account of' fit grammatically but reverse the meaning (the delay is the effect, not the cause). A clause such as 'which caused the delay' reads more naturally.",
+  "huella": "ca8b3c02ed46",
+  "por": "ciego-haiku"
+ },
+ "A.conector.hence#def": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: \"Hence the delay\" is elliptical. It is acceptable in journalistic or very formal style but is unnatural in a plain sentence. A clearer version would be \"…, hence the delay\" with a full clause, or \"…, causing the delay\".",
+  "huella": "ca8b3c02ed46",
+  "por": "ciego-haiku"
+ },
+ "A.conector.hence#funcion": {
+  "estado": "por-mirar",
+  "nota": "Dice que también cabría en: «Give a reason».",
+  "huella": "ca8b3c02ed46",
+  "por": "ciego-haiku"
+ },
+ "A.conector.hence#detras": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: Formal register; 'hence' is usually a sentence opener, not placed mid-sentence after a clause. Lo puso en «starts a new sentence, with a comma after it», la app dice «+ noun or -ing». Dice que también cabría en: «goes inside or at the end of the sentence».",
+  "huella": "ca8b3c02ed46",
+  "por": "ciego-haiku"
+ },
+ "A.conector.for this reason#frase": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "603eba38b280",
+  "por": "ciego-haiku"
+ },
+ "A.conector.for this reason#def": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: Several linkers fit the gap. The definition is accurate, but the sentence does not require this exact phrase.",
+  "huella": "603eba38b280",
+  "por": "ciego-haiku"
+ },
+ "A.conector.for this reason#funcion": {
+  "estado": "por-mirar",
+  "nota": "Lo puso en «Give a reason», la app dice «Give a result».",
+  "huella": "603eba38b280",
+  "por": "ciego-haiku"
+ },
+ "A.conector.for this reason#detras": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "603eba38b280",
+  "por": "ciego-haiku"
+ },
+ "A.conector.that's why#frase": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "e813b950f004",
+  "por": "ciego-haiku"
+ },
+ "A.conector.that's why#def": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: \"So\" also fits the gap, but it is a general link, not the reason-focused phrase the definition describes.",
+  "huella": "e813b950f004",
+  "por": "ciego-haiku"
+ },
+ "A.conector.that's why#funcion": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: Informal, spoken register; 'that's why' is a common result marker in conversation. Dice que también cabría en: «Give a reason».",
+  "huella": "e813b950f004",
+  "por": "ciego-haiku"
+ },
+ "A.conector.that's why#detras": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: Not a formal linking word in writing; it is a spoken connector and cannot be placed mid-sentence. Lo puso en «starts a new sentence, with a comma after it», la app dice «+ subject + verb».",
+  "huella": "e813b950f004",
+  "por": "ciego-haiku"
+ },
+ "A.conector.so that#frase": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "6d5cad3aa518",
+  "por": "ciego-haiku"
+ },
+ "A.conector.so that#def": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "6d5cad3aa518",
+  "por": "ciego-haiku"
+ },
+ "A.conector.so that#funcion": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: Purpose and reason overlap; 'so that' is purpose. Dice que también cabría en: «Give a reason».",
+  "huella": "6d5cad3aa518",
+  "por": "ciego-haiku"
+ },
+ "A.conector.so that#detras": {
+  "estado": "por-mirar",
+  "nota": "Dice que también cabría en: «goes inside or at the end of the sentence».",
+  "huella": "6d5cad3aa518",
+  "por": "ciego-haiku"
+ },
+ "A.conector.in order to#frase": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "1fc359f78718",
+  "por": "ciego-haiku"
+ },
+ "A.conector.in order to#def": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: Bare \"to\" also fits, but \"moved to Dublin to improve\" is repetitive.",
+  "huella": "1fc359f78718",
+  "por": "ciego-haiku"
+ },
+ "A.conector.in order to#funcion": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: Purpose and reason overlap; 'in order to' is purpose. Dice que también cabría en: «Give a reason».",
+  "huella": "1fc359f78718",
+  "por": "ciego-haiku"
+ },
+ "A.conector.in order to#detras": {
+  "estado": "por-mirar",
+  "nota": "Dice que también cabría en: «starts a new sentence, with a comma after it», «goes inside or at the end of the sentence».",
+  "huella": "1fc359f78718",
+  "por": "ciego-haiku"
+ },
+ "A.conector.so as to#frase": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "f4874a8098f3",
+  "por": "ciego-haiku"
+ },
+ "A.conector.so as to#def": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "f4874a8098f3",
+  "por": "ciego-haiku"
+ },
+ "A.conector.so as to#funcion": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: Purpose and reason overlap; 'so as to' is purpose and formal. Dice que también cabría en: «Give a reason».",
+  "huella": "f4874a8098f3",
+  "por": "ciego-haiku"
+ },
+ "A.conector.so as to#detras": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: Starting a sentence with 'So as to' is rare. Dice que también cabría en: «goes inside or at the end of the sentence».",
+  "huella": "f4874a8098f3",
+  "por": "ciego-haiku"
+ },
+ "A.conector.in order that#frase": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "381cb33a9049",
+  "por": "ciego-haiku"
+ },
+ "A.conector.in order that#def": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: \"So that\" fits the gap with the same meaning; only the \"formal\" label separates them.",
+  "huella": "381cb33a9049",
+  "por": "ciego-haiku"
+ },
+ "A.conector.in order that#funcion": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: Purpose and reason overlap; very formal and rare in exams. Dice que también cabría en: «Give a reason».",
+  "huella": "381cb33a9049",
+  "por": "ciego-haiku"
+ },
+ "A.conector.in order that#detras": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: Very formal and rare in exams. Dice que también cabría en: «goes inside or at the end of the sentence».",
+  "huella": "381cb33a9049",
+  "por": "ciego-haiku"
+ },
+ "A.conector.in case#frase": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: 'when' is grammatical with a habitual meaning ('whenever it rains'). The meaning differs, but the gap is slightly ambiguous.",
+  "huella": "86720a3177c3",
+  "por": "ciego-haiku"
+ },
+ "A.conector.in case#def": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "86720a3177c3",
+  "por": "ciego-haiku"
+ },
+ "A.conector.in case#detras": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: 'in case of' + noun is a different structure, not this linker. Dice que también cabría en: «starts a new sentence, with a comma after it», «goes inside or at the end of the sentence».",
+  "huella": "86720a3177c3",
+  "por": "ciego-haiku"
+ },
+ "A.conector.if#frase": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "af00444f21b4",
+  "por": "ciego-haiku"
+ },
+ "A.conector.if#def": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: The definition is generic: it could also describe \"as long as\", \"unless\" or \"provided\". It should say that the first clause is a condition for the second.",
+  "huella": "af00444f21b4",
+  "por": "ciego-haiku"
+ },
+ "A.conector.if#funcion": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: 'if' also means 'whether' (not a linker); 'even if' is concessive (Contrast).",
+  "huella": "af00444f21b4",
+  "por": "ciego-haiku"
+ },
+ "A.conector.if#detras": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "af00444f21b4",
+  "por": "ciego-haiku"
+ },
+ "A.conector.unless#frase": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "7d8ac05b7c7c",
+  "por": "ciego-haiku"
+ },
+ "A.conector.unless#def": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: \"If not\" is a simplification: \"unless\" means \"except if\" and is not a literal swap in every sentence.",
+  "huella": "7d8ac05b7c7c",
+  "por": "ciego-haiku"
+ },
+ "A.conector.unless#funcion": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "7d8ac05b7c7c",
+  "por": "ciego-haiku"
+ },
+ "A.conector.unless#detras": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "7d8ac05b7c7c",
+  "por": "ciego-haiku"
+ },
+ "A.conector.as long as#frase": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "60b8c539e8df",
+  "por": "ciego-haiku"
+ },
+ "A.conector.as long as#def": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "60b8c539e8df",
+  "por": "ciego-haiku"
+ },
+ "A.conector.as long as#funcion": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "60b8c539e8df",
+  "por": "ciego-haiku"
+ },
+ "A.conector.as long as#detras": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "60b8c539e8df",
+  "por": "ciego-haiku"
+ },
+ "A.conector.provided that#frase": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: La frase no tiene 'as long as' ni 'providing' entre las opciones; las alternativas de esta lista no están disponibles como tal.",
+  "huella": "3ed407078bf3",
+  "por": "ciego-haiku"
+ },
+ "A.conector.provided that#def": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: «as long as» y «on condition that» encajan igual en el hueco. La definición «only if» es una equivalencia aproximada: «provided that» expresa condición.",
+  "huella": "3ed407078bf3",
+  "por": "ciego-haiku"
+ },
+ "A.conector.provided that#funcion": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "3ed407078bf3",
+  "por": "ciego-haiku"
+ },
+ "A.conector.provided that#detras": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "3ed407078bf3",
+  "por": "ciego-haiku"
+ },
+ "A.conector.providing#frase": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "05121342881a",
+  "por": "ciego-haiku"
+ },
+ "A.conector.providing#def": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "05121342881a",
+  "por": "ciego-haiku"
+ },
+ "A.conector.providing#funcion": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "05121342881a",
+  "por": "ciego-haiku"
+ },
+ "A.conector.providing#detras": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "05121342881a",
+  "por": "ciego-haiku"
+ },
+ "A.conector.on condition that#frase": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: Tense: \"I paid him back\" reads as something already done. \"I would pay him back\" or \"I pay him back\" fits a condition better.",
+  "huella": "e5e552cb33ba",
+  "por": "ciego-haiku"
+ },
+ "A.conector.on condition that#def": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "e5e552cb33ba",
+  "por": "ciego-haiku"
+ },
+ "A.conector.on condition that#funcion": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "e5e552cb33ba",
+  "por": "ciego-haiku"
+ },
+ "A.conector.on condition that#detras": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: Mezcla de cosas: 'on condition that' es un conector que va dentro de la oración (o al principio, con coma), por eso se admite que vaya en ambas posiciones. Revisar si la categoría 'starts a new sentence' es realmente la más típica. Lo puso en «starts a new sentence, with a comma after it», la app dice «+ subject + verb». Dice que también cabría en: «goes inside or at the end of the sentence».",
+  "huella": "e5e552cb33ba",
+  "por": "ciego-haiku"
+ },
+ "A.conector.even if#frase": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "3a1ec3d1e651",
+  "por": "ciego-haiku"
+ },
+ "A.conector.even if#def": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "3a1ec3d1e651",
+  "por": "ciego-haiku"
+ },
+ "A.conector.even if#detras": {
+  "estado": "por-mirar",
+  "nota": "Lo puso en «goes inside or at the end of the sentence», la app dice «+ subject + verb». Dice que también cabría en: «starts a new sentence, with a comma after it».",
+  "huella": "3a1ec3d1e651",
+  "por": "ciego-haiku"
+ },
+ "A.conector.whether#frase": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: Minor: \"when\" also makes a grammatical sentence (\"I don't know when she's coming\"), but with a different meaning (time, not yes/no).",
+  "huella": "8f7f46396dc1",
+  "por": "ciego-haiku"
+ },
+ "A.conector.whether#def": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: 'if' also fits the gap and means the same here, so the item does not separate them.",
+  "huella": "8f7f46396dc1",
+  "por": "ciego-haiku"
+ },
+ "A.conector.whether#detras": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: Como conector de 'whether ... or not' se usa dentro de la oración; no encaja con 'starts a new sentence' salvo en un uso más formal o raro. Lo puso en «goes inside or at the end of the sentence», la app dice «+ subject + verb».",
+  "huella": "8f7f46396dc1",
+  "por": "ciego-haiku"
+ },
+ "A.conector.otherwise#frase": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "7b5a109f78ed",
+  "por": "ciego-haiku"
+ },
+ "A.conector.otherwise#def": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "7b5a109f78ed",
+  "por": "ciego-haiku"
+ },
+ "A.conector.otherwise#detras": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: Como conector 'otherwise' suele ir al inicio de una oración con coma ('Otherwise, ...'); en medio de la oración también es posible en un uso más literario. Dice que también cabría en: «goes inside or at the end of the sentence».",
+  "huella": "7b5a109f78ed",
+  "por": "ciego-haiku"
+ },
+ "A.conector.for example#frase": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "484e01e7557f",
+  "por": "ciego-haiku"
+ },
+ "A.conector.for example#def": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "484e01e7557f",
+  "por": "ciego-haiku"
+ },
+ "A.conector.for example#funcion": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "484e01e7557f",
+  "por": "ciego-haiku"
+ },
+ "A.conector.for example#detras": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: 'For example' suele ir al principio de una oración con coma, pero también se usa dentro o al final ('... fruits, for example.'), por lo que las dos posiciones son válidas. Dice que también cabría en: «goes inside or at the end of the sentence».",
+  "huella": "484e01e7557f",
+  "por": "ciego-haiku"
+ },
+ "A.conector.for instance#frase": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "420bdf2d586e",
+  "por": "ciego-haiku"
+ },
+ "A.conector.for instance#def": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: 'for example' fits the gap and the definition equally well, so the item does not separate the two.",
+  "huella": "420bdf2d586e",
+  "por": "ciego-haiku"
+ },
+ "A.conector.for instance#funcion": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "420bdf2d586e",
+  "por": "ciego-haiku"
+ },
+ "A.conector.for instance#detras": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: Igual que 'for example': puede ir al inicio con coma o dentro/al final de la oración. Dice que también cabría en: «goes inside or at the end of the sentence».",
+  "huella": "420bdf2d586e",
+  "por": "ciego-haiku"
+ },
+ "A.conector.such as#frase": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "200559ed23f2",
+  "por": "ciego-haiku"
+ },
+ "A.conector.such as#def": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: A comma before 'such as' is unusual (normally 'water sports such as surfing'). 'including' and 'like' also fit the gap and the definition.",
+  "huella": "200559ed23f2",
+  "por": "ciego-haiku"
+ },
+ "A.conector.such as#funcion": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: 'Such as' se usa para dar ejemplos dentro de una frase (no al inicio de oración), por lo que la posición de esta pregunta no es la típica de la lista de funciones.",
+  "huella": "200559ed23f2",
+  "por": "ciego-haiku"
+ },
+ "A.conector.such as#detras": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: 'Such as' no es un conector que vaya al inicio de una oración con coma; siempre va dentro de la frase, unido a su ejemplo. Lo puso en «goes inside or at the end of the sentence», la app dice «+ noun or -ing».",
+  "huella": "200559ed23f2",
+  "por": "ciego-haiku"
+ },
+ "A.conector.in particular#frase": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "28413aebd187",
+  "por": "ciego-haiku"
+ },
+ "A.conector.in particular#def": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: 'more than the others' describes 'especially' (degree). 'in particular' means singling out one thing from a group. 'especially' and 'particularly' also fit the gap. Dice que la definición no corresponde.",
+  "huella": "28413aebd187",
+  "por": "ciego-haiku"
+ },
+ "A.conector.in particular#funcion": {
+  "estado": "por-mirar",
+  "nota": "Dice que también cabría en: «Add an idea».",
+  "huella": "28413aebd187",
+  "por": "ciego-haiku"
+ },
+ "A.conector.in particular#detras": {
+  "estado": "por-mirar",
+  "nota": "Lo puso en «starts a new sentence, with a comma after it», la app dice «goes inside or at the end of the sentence».",
+  "huella": "28413aebd187",
+  "por": "ciego-haiku"
+ },
+ "A.conector.especially#frase": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "6fadbc4a6fdd",
+  "por": "ciego-haiku"
+ },
+ "A.conector.especially#def": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: Overlaps with 'in particular': both fit the definition and the gap, so this item and the 'in particular' item share the same accepted answers.",
+  "huella": "6fadbc4a6fdd",
+  "por": "ciego-haiku"
+ },
+ "A.conector.especially#funcion": {
+  "estado": "por-mirar",
+  "nota": "Dice que también cabría en: «Add an idea», «Give a reason».",
+  "huella": "6fadbc4a6fdd",
+  "por": "ciego-haiku"
+ },
+ "A.conector.especially#detras": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: Also used before a clause (\"especially if...\"), which the list doesn't cover.",
+  "huella": "6fadbc4a6fdd",
+  "por": "ciego-haiku"
+ },
+ "A.conector.namely#frase": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "583799a6c410",
+  "por": "ciego-haiku"
+ },
+ "A.conector.namely#def": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "583799a6c410",
+  "por": "ciego-haiku"
+ },
+ "A.conector.namely#detras": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: Followed by a noun phrase; the list has no plain \"+ noun\" option for this. Lo puso en «goes inside or at the end of the sentence», la app dice «+ noun or -ing».",
+  "huella": "583799a6c410",
+  "por": "ciego-haiku"
+ },
+ "A.conector.first of all#frase": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "4b6a0229d7f1",
+  "por": "ciego-haiku"
+ },
+ "A.conector.first of all#def": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "4b6a0229d7f1",
+  "por": "ciego-haiku"
+ },
+ "A.conector.first of all#funcion": {
+  "estado": "por-mirar",
+  "nota": "Dice que también cabría en: «Explain or give your opinion».",
+  "huella": "4b6a0229d7f1",
+  "por": "ciego-haiku"
+ },
+ "A.conector.first of all#detras": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "4b6a0229d7f1",
+  "por": "ciego-haiku"
+ },
+ "A.conector.firstly#frase": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "b8ed53e329ac",
+  "por": "ciego-haiku"
+ },
+ "A.conector.firstly#def": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "b8ed53e329ac",
+  "por": "ciego-haiku"
+ },
+ "A.conector.firstly#funcion": {
+  "estado": "por-mirar",
+  "nota": "Dice que también cabría en: «Explain or give your opinion».",
+  "huella": "b8ed53e329ac",
+  "por": "ciego-haiku"
+ },
+ "A.conector.firstly#detras": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "b8ed53e329ac",
+  "por": "ciego-haiku"
+ },
+ "A.conector.secondly#frase": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "a837c83087f7",
+  "por": "ciego-haiku"
+ },
+ "A.conector.secondly#def": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "a837c83087f7",
+  "por": "ciego-haiku"
+ },
+ "A.conector.secondly#funcion": {
+  "estado": "por-mirar",
+  "nota": "Dice que también cabría en: «Add an idea».",
+  "huella": "a837c83087f7",
+  "por": "ciego-haiku"
+ },
+ "A.conector.secondly#detras": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "a837c83087f7",
+  "por": "ciego-haiku"
+ },
+ "A.conector.thirdly#frase": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "1b43968b1611",
+  "por": "ciego-haiku"
+ },
+ "A.conector.thirdly#def": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "1b43968b1611",
+  "por": "ciego-haiku"
+ },
+ "A.conector.thirdly#funcion": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "1b43968b1611",
+  "por": "ciego-haiku"
+ },
+ "A.conector.thirdly#detras": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "1b43968b1611",
+  "por": "ciego-haiku"
+ },
+ "A.conector.to begin with#frase": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "9918401c251d",
+  "por": "ciego-haiku"
+ },
+ "A.conector.to begin with#def": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "9918401c251d",
+  "por": "ciego-haiku"
+ },
+ "A.conector.to begin with#funcion": {
+  "estado": "por-mirar",
+  "nota": "Dice que también cabría en: «Add an idea».",
+  "huella": "9918401c251d",
+  "por": "ciego-haiku"
+ },
+ "A.conector.to begin with#detras": {
+  "estado": "por-mirar",
+  "nota": "Dice que también cabría en: «goes inside or at the end of the sentence».",
+  "huella": "9918401c251d",
+  "por": "ciego-haiku"
+ },
+ "A.conector.lastly#frase": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "9fda351de1ae",
+  "por": "ciego-haiku"
+ },
+ "A.conector.lastly#def": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "9fda351de1ae",
+  "por": "ciego-haiku"
+ },
+ "A.conector.lastly#detras": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "9fda351de1ae",
+  "por": "ciego-haiku"
+ },
+ "A.conector.finally#frase": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "07dd0901d4a9",
+  "por": "ciego-haiku"
+ },
+ "A.conector.finally#def": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: The definition's 'last' is a loose paraphrase of the sequence sense; the main sense is 'after a long time or delay'.",
+  "huella": "07dd0901d4a9",
+  "por": "ciego-haiku"
+ },
+ "A.conector.finally#detras": {
+  "estado": "por-mirar",
+  "nota": "Dice que también cabría en: «goes inside or at the end of the sentence».",
+  "huella": "07dd0901d4a9",
+  "por": "ciego-haiku"
+ },
+ "A.conector.above all#frase": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "61a8c30bfa77",
+  "por": "ciego-haiku"
+ },
+ "A.conector.above all#def": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "61a8c30bfa77",
+  "por": "ciego-haiku"
+ },
+ "A.conector.above all#detras": {
+  "estado": "por-mirar",
+  "nota": "Lo puso en «goes inside or at the end of the sentence», la app dice «starts a new sentence, with a comma after it».",
+  "huella": "61a8c30bfa77",
+  "por": "ciego-haiku"
+ },
+ "A.conector.when#frase": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: Con 'as soon as' o 'by the time' la frase cambia de sentido pero sigue siendo gramatical y casi natural; 'by the time' apunta a un momento anterior, no encaja del todo con la idea de salir del cine.",
+  "huella": "f7708a9fd065",
+  "por": "ciego-haiku"
+ },
+ "A.conector.when#def": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: «as» encaja también («It was raining as we left the cinema»).",
+  "huella": "f7708a9fd065",
+  "por": "ciego-haiku"
+ },
+ "A.conector.when#funcion": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "f7708a9fd065",
+  "por": "ciego-haiku"
+ },
+ "A.conector.when#detras": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: 'When' is a subordinating conjunction introducing a clause; it does not work as a sentence-initial linking adverb with a comma after it, so this category as a linking word is not a fit. Its position is before a subject + verb clause.",
+  "huella": "f7708a9fd065",
+  "por": "ciego-haiku"
+ },
+ "A.conector.before#frase": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "7b0deaed0be8",
+  "por": "ciego-haiku"
+ },
+ "A.conector.before#def": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "7b0deaed0be8",
+  "por": "ciego-haiku"
+ },
+ "A.conector.before#funcion": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "7b0deaed0be8",
+  "por": "ciego-haiku"
+ },
+ "A.conector.before#detras": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: La categoría combinada «+ subject + verb, a noun or -ing» solapa con «+ subject + verb» y «+ noun or -ing»; conviene separarla o quitarla. Lo puso en «+ subject + verb», la app dice «+ subject + verb, a noun or -ing». Dice que también cabría en: «+ noun or -ing», «goes inside or at the end of the sentence».",
+  "huella": "7b0deaed0be8",
+  "por": "ciego-haiku"
+ },
+ "A.conector.after#frase": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "f7276c4ffab0",
+  "por": "ciego-haiku"
+ },
+ "A.conector.after#def": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "f7276c4ffab0",
+  "por": "ciego-haiku"
+ },
+ "A.conector.after#funcion": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "f7276c4ffab0",
+  "por": "ciego-haiku"
+ },
+ "A.conector.after#detras": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: Como adverbio va al final («He left soon after»); la categoría combinada solapa con las otras dos. Lo puso en «+ subject + verb», la app dice «+ subject + verb, a noun or -ing». Dice que también cabría en: «+ noun or -ing», «goes inside or at the end of the sentence».",
+  "huella": "f7276c4ffab0",
+  "por": "ciego-haiku"
+ },
+ "A.conector.after that#frase": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "916d2502bf64",
+  "por": "ciego-haiku"
+ },
+ "A.conector.after that#def": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: The gap also takes 'then' and 'afterwards' (and 'then' is the commonest choice), so the sentence does not single out 'after that'.",
+  "huella": "916d2502bf64",
+  "por": "ciego-haiku"
+ },
+ "A.conector.after that#funcion": {
+  "estado": "por-mirar",
+  "nota": "Lo puso en «Put ideas in order», la app dice «Say when».",
+  "huella": "916d2502bf64",
+  "por": "ciego-haiku"
+ },
+ "A.conector.after that#detras": {
+  "estado": "por-mirar",
+  "nota": "Dice que también cabría en: «goes inside or at the end of the sentence».",
+  "huella": "916d2502bf64",
+  "por": "ciego-haiku"
+ },
+ "A.conector.then#frase": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "16f954d1d1ec",
+  "por": "ciego-haiku"
+ },
+ "A.conector.then#def": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "16f954d1d1ec",
+  "por": "ciego-haiku"
+ },
+ "A.conector.then#detras": {
+  "estado": "por-mirar",
+  "nota": "Lo puso en «starts a new sentence, with a comma after it», la app dice «goes inside or at the end of the sentence».",
+  "huella": "16f954d1d1ec",
+  "por": "ciego-haiku"
+ },
+ "A.conector.as soon as#frase": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "dbea700d7521",
+  "por": "ciego-haiku"
+ },
+ "A.conector.as soon as#def": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "dbea700d7521",
+  "por": "ciego-haiku"
+ },
+ "A.conector.as soon as#funcion": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "dbea700d7521",
+  "por": "ciego-haiku"
+ },
+ "A.conector.as soon as#detras": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: «as soon as possible» va al final como adverbio, no como conjunción con sujeto y verbo. Dice que también cabría en: «goes inside or at the end of the sentence».",
+  "huella": "dbea700d7521",
+  "por": "ciego-haiku"
+ },
+ "A.conector.until#frase": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "37e893ab8cb7",
+  "por": "ciego-haiku"
+ },
+ "A.conector.until#def": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "37e893ab8cb7",
+  "por": "ciego-haiku"
+ },
+ "A.conector.until#detras": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: Con sustantivo funciona como preposición («until Monday»); la categoría combinada solapa con las otras dos. Lo puso en «+ subject + verb», la app dice «+ subject + verb, a noun or -ing». Dice que también cabría en: «+ noun or -ing».",
+  "huella": "37e893ab8cb7",
+  "por": "ciego-haiku"
+ },
+ "A.conector.by the time#frase": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "9b370a656ff1",
+  "por": "ciego-haiku"
+ },
+ "A.conector.by the time#def": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "9b370a656ff1",
+  "por": "ciego-haiku"
+ },
+ "A.conector.by the time#funcion": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: by the time is a time conjunction (until a moment), not a connector of ideas; 'Say when' fits best. 'Set a condition' and 'Give a result' do not apply.",
+  "huella": "9b370a656ff1",
+  "por": "ciego-haiku"
+ },
+ "A.conector.by the time#detras": {
+  "estado": "por-mirar",
+  "nota": "Dice que también cabría en: «+ subject + verb, a noun or -ing».",
+  "huella": "9b370a656ff1",
+  "por": "ciego-haiku"
+ },
+ "A.conector.meanwhile#frase": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "26fefd8d950e",
+  "por": "ciego-haiku"
+ },
+ "A.conector.meanwhile#def": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: 'In the meantime' also fits this gap ('In the meantime, make the sauce'), so items meanwhile and in the meantime overlap.",
+  "huella": "26fefd8d950e",
+  "por": "ciego-haiku"
+ },
+ "A.conector.meanwhile#funcion": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: Meanwhile means 'at the same time', so 'Say when' is its main use; it can also add a parallel idea. Dice que también cabría en: «Add an idea».",
+  "huella": "26fefd8d950e",
+  "por": "ciego-haiku"
+ },
+ "A.conector.meanwhile#detras": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "26fefd8d950e",
+  "por": "ciego-haiku"
+ },
+ "A.conector.in the meantime#frase": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "4869024c253f",
+  "por": "ciego-haiku"
+ },
+ "A.conector.in the meantime#def": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: 'Meanwhile' and 'Until then' also fit the gap and the definition, so this item overlaps with the meanwhile item.",
+  "huella": "4869024c253f",
+  "por": "ciego-haiku"
+ },
+ "A.conector.in the meantime#funcion": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: Same as 'meanwhile': 'at the same time' is the core meaning, so 'Say when' is primary. Dice que también cabría en: «Add an idea».",
+  "huella": "4869024c253f",
+  "por": "ciego-haiku"
+ },
+ "A.conector.in the meantime#detras": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "4869024c253f",
+  "por": "ciego-haiku"
+ },
+ "A.conector.afterwards#frase": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "56f16cdc0c33",
+  "por": "ciego-haiku"
+ },
+ "A.conector.afterwards#def": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: 'We had lunch and afterwards went to the beach' is awkward; 'and then went' is more natural, and the gap is weaker than the definition suggests.",
+  "huella": "56f16cdc0c33",
+  "por": "ciego-haiku"
+ },
+ "A.conector.afterwards#funcion": {
+  "estado": "por-mirar",
+  "nota": "Lo puso en «Put ideas in order», la app dice «Say when».",
+  "huella": "56f16cdc0c33",
+  "por": "ciego-haiku"
+ },
+ "A.conector.afterwards#detras": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: Usually at the end ('We ate, and afterwards we left') or as an opening adverb with a comma; both are correct. Dice que también cabría en: «starts a new sentence, with a comma after it».",
+  "huella": "56f16cdc0c33",
+  "por": "ciego-haiku"
+ },
+ "A.conector.eventually#frase": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "9c6113c044c1",
+  "por": "ciego-haiku"
+ },
+ "A.conector.eventually#def": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: «finally» fits the gap and the definition too, so the key needs a note.",
+  "huella": "9c6113c044c1",
+  "por": "ciego-haiku"
+ },
+ "A.conector.eventually#detras": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: Typically opens a sentence with a comma; mid-sentence placement (after the subject or verb) is also natural. Dice que también cabría en: «goes inside or at the end of the sentence».",
+  "huella": "9c6113c044c1",
+  "por": "ciego-haiku"
+ },
+ "A.conector.in the end#frase": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "38dbe97009ed",
+  "por": "ciego-haiku"
+ },
+ "A.conector.in the end#def": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "38dbe97009ed",
+  "por": "ciego-haiku"
+ },
+ "A.conector.in the end#detras": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: Typically opens a sentence with a comma; 'In the end' at the end of a sentence is also possible. Dice que también cabría en: «goes inside or at the end of the sentence».",
+  "huella": "38dbe97009ed",
+  "por": "ciego-haiku"
+ },
+ "A.conector.at first#frase": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "fc307aa8a641",
+  "por": "ciego-haiku"
+ },
+ "A.conector.at first#def": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "fc307aa8a641",
+  "por": "ciego-haiku"
+ },
+ "A.conector.at first#funcion": {
+  "estado": "por-mirar",
+  "nota": "Lo puso en «Put ideas in order», la app dice «Say when». Dice que también cabría en: «Contrast».",
+  "huella": "fc307aa8a641",
+  "por": "ciego-haiku"
+ },
+ "A.conector.at first#detras": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: Also works at the end of a sentence without a comma (\"I didn't like it at first\"). Dice que también cabría en: «goes inside or at the end of the sentence».",
+  "huella": "fc307aa8a641",
+  "por": "ciego-haiku"
+ },
+ "A.conector.at last#frase": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "f002749b5645",
+  "por": "ciego-haiku"
+ },
+ "A.conector.at last#def": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "f002749b5645",
+  "por": "ciego-haiku"
+ },
+ "A.conector.at last#funcion": {
+  "estado": "por-mirar",
+  "nota": "Lo puso en «Put ideas in order», la app dice «Say when».",
+  "huella": "f002749b5645",
+  "por": "ciego-haiku"
+ },
+ "A.conector.at last#detras": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: Also works at the end of a sentence without a comma (\"We got there at last\"). Lo puso en «starts a new sentence, with a comma after it», la app dice «goes inside or at the end of the sentence».",
+  "huella": "f002749b5645",
+  "por": "ciego-haiku"
+ },
+ "A.conector.in other words#frase": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "e679ad915e16",
+  "por": "ciego-haiku"
+ },
+ "A.conector.in other words#def": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "e679ad915e16",
+  "por": "ciego-haiku"
+ },
+ "A.conector.in other words#funcion": {
+  "estado": "por-mirar",
+  "nota": "Dice que también cabría en: «Sum up».",
+  "huella": "e679ad915e16",
+  "por": "ciego-haiku"
+ },
+ "A.conector.in other words#detras": {
+  "estado": "por-mirar",
+  "nota": "Dice que también cabría en: «goes inside or at the end of the sentence».",
+  "huella": "e679ad915e16",
+  "por": "ciego-haiku"
+ },
+ "A.conector.that is to say#frase": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "0d8862e813e0",
+  "por": "ciego-haiku"
+ },
+ "A.conector.that is to say#def": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: Correct but very formal; «that is» works equally well in the gap.",
+  "huella": "0d8862e813e0",
+  "por": "ciego-haiku"
+ },
+ "A.conector.that is to say#funcion": {
+  "estado": "por-mirar",
+  "nota": "Dice que también cabría en: «Sum up».",
+  "huella": "0d8862e813e0",
+  "por": "ciego-haiku"
+ },
+ "A.conector.that is to say#detras": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: Formal register; mid-sentence use is between commas. Dice que también cabría en: «goes inside or at the end of the sentence».",
+  "huella": "0d8862e813e0",
+  "por": "ciego-haiku"
+ },
+ "A.conector.in fact#frase": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "2087a8ded5b9",
+  "por": "ciego-haiku"
+ },
+ "A.conector.in fact#def": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "2087a8ded5b9",
+  "por": "ciego-haiku"
+ },
+ "A.conector.in fact#detras": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: Also used between commas mid-sentence (\"It was, in fact, cheap\"). Dice que también cabría en: «goes inside or at the end of the sentence».",
+  "huella": "2087a8ded5b9",
+  "por": "ciego-haiku"
+ },
+ "A.conector.as a matter of fact#frase": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "2d0ac5689ee6",
+  "por": "ciego-haiku"
+ },
+ "A.conector.as a matter of fact#def": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: Without context the sentence is ambiguous; the phrase usually answers a question or corrects an assumption, and the definition omits that.",
+  "huella": "2d0ac5689ee6",
+  "por": "ciego-haiku"
+ },
+ "A.conector.as a matter of fact#detras": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: Also used between commas mid-sentence or at the end. Dice que también cabría en: «goes inside or at the end of the sentence».",
+  "huella": "2d0ac5689ee6",
+  "por": "ciego-haiku"
+ },
+ "A.conector.actually#frase": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "30307cfba9db",
+  "por": "ciego-haiku"
+ },
+ "A.conector.actually#def": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "30307cfba9db",
+  "por": "ciego-haiku"
+ },
+ "A.conector.actually#detras": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: Sentence adverb; the linking use overlaps with 'in fact' and 'really'. Dice que también cabría en: «goes inside or at the end of the sentence».",
+  "huella": "30307cfba9db",
+  "por": "ciego-haiku"
+ },
+ "A.conector.indeed#frase": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "f910668ab851",
+  "por": "ciego-haiku"
+ },
+ "A.conector.indeed#def": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: «really» also fits the gap and the gloss; the key needs a note.",
+  "huella": "f910668ab851",
+  "por": "ciego-haiku"
+ },
+ "A.conector.indeed#detras": {
+  "estado": "por-mirar",
+  "nota": "Dice que también cabría en: «goes inside or at the end of the sentence».",
+  "huella": "f910668ab851",
+  "por": "ciego-haiku"
+ },
+ "A.conector.in my opinion#frase": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "25309af09ef2",
+  "por": "ciego-haiku"
+ },
+ "A.conector.in my opinion#def": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: Several phrases in this set fit the gap equally well, so the item doesn't have one answer.",
+  "huella": "25309af09ef2",
+  "por": "ciego-haiku"
+ },
+ "A.conector.in my opinion#funcion": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "25309af09ef2",
+  "por": "ciego-haiku"
+ },
+ "A.conector.in my opinion#detras": {
+  "estado": "por-mirar",
+  "nota": "Dice que también cabría en: «goes inside or at the end of the sentence».",
+  "huella": "25309af09ef2",
+  "por": "ciego-haiku"
+ },
+ "A.conector.in my view#frase": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "bf996d521aaa",
+  "por": "ciego-haiku"
+ },
+ "A.conector.in my view#def": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: Several phrases in this set fit the gap equally well. The definition 'give your own ideas' is vague; 'give your opinion' is closer.",
+  "huella": "bf996d521aaa",
+  "por": "ciego-haiku"
+ },
+ "A.conector.in my view#funcion": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "bf996d521aaa",
+  "por": "ciego-haiku"
+ },
+ "A.conector.in my view#detras": {
+  "estado": "por-mirar",
+  "nota": "Dice que también cabría en: «goes inside or at the end of the sentence».",
+  "huella": "bf996d521aaa",
+  "por": "ciego-haiku"
+ },
+ "A.conector.from my point of view#frase": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "103ebf619693",
+  "por": "ciego-haiku"
+ },
+ "A.conector.from my point of view#def": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: Several phrases in this set fit the gap equally well. The definition 'the way I see it' is itself a near-synonym rather than a definition.",
+  "huella": "103ebf619693",
+  "por": "ciego-haiku"
+ },
+ "A.conector.from my point of view#funcion": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "103ebf619693",
+  "por": "ciego-haiku"
+ },
+ "A.conector.from my point of view#detras": {
+  "estado": "por-mirar",
+  "nota": "Dice que también cabría en: «goes inside or at the end of the sentence».",
+  "huella": "103ebf619693",
+  "por": "ciego-haiku"
+ },
+ "A.conector.as far as I'm concerned#frase": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "6ef8ebc0c627",
+  "por": "ciego-haiku"
+ },
+ "A.conector.as far as I'm concerned#def": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: Several phrases in this set fit the gap equally well. The phrase also carries a 'I don't mind' nuance that the definition doesn't mention.",
+  "huella": "6ef8ebc0c627",
+  "por": "ciego-haiku"
+ },
+ "A.conector.as far as I'm concerned#funcion": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "6ef8ebc0c627",
+  "por": "ciego-haiku"
+ },
+ "A.conector.as far as I'm concerned#detras": {
+  "estado": "por-mirar",
+  "nota": "Lo puso en «goes inside or at the end of the sentence», la app dice «starts a new sentence, with a comma after it».",
+  "huella": "6ef8ebc0c627",
+  "por": "ciego-haiku"
+ },
+ "A.conector.personally#frase": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "606eeb8b1179",
+  "por": "ciego-haiku"
+ },
+ "A.conector.personally#def": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: Several phrases in this set fit the gap equally well.",
+  "huella": "606eeb8b1179",
+  "por": "ciego-haiku"
+ },
+ "A.conector.personally#funcion": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: Personally is a comment adverb, not a linking word for the listed functions; it fits best as opinion marker.",
+  "huella": "606eeb8b1179",
+  "por": "ciego-haiku"
+ },
+ "A.conector.personally#detras": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: Personally is an adverb of viewpoint and goes mid-sentence or at the end, not as a linking word starting a sentence. Lo puso en «goes inside or at the end of the sentence», la app dice «starts a new sentence, with a comma after it».",
+  "huella": "606eeb8b1179",
+  "por": "ciego-haiku"
+ },
+ "A.conector.according to#frase": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "037ef5c80a99",
+  "por": "ciego-haiku"
+ },
+ "A.conector.according to#def": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "037ef5c80a99",
+  "por": "ciego-haiku"
+ },
+ "A.conector.according to#detras": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "037ef5c80a99",
+  "por": "ciego-haiku"
+ },
+ "A.conector.as for#frase": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: 'Unlike' also works as a contrast ('Unlike her brother, he's a chef'). 'Apart from' and 'instead of' do not fit the meaning. Dice que también valdría: «unlike».",
+  "huella": "0e4deb5f49c1",
+  "por": "ciego-haiku"
+ },
+ "A.conector.as for#def": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: 'Regarding' and 'Concerning' also fit the gap, though they are more formal. Several answers are possible.",
+  "huella": "0e4deb5f49c1",
+  "por": "ciego-haiku"
+ },
+ "A.conector.as for#detras": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: As for is normally followed by a noun or -ing, but it also begins a sentence with a comma (\"As for the price, ...\"). Dice que también cabría en: «starts a new sentence, with a comma after it».",
+  "huella": "0e4deb5f49c1",
+  "por": "ciego-haiku"
+ },
+ "A.conector.regarding#frase": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "61c7f6f9b05a",
+  "por": "ciego-haiku"
+ },
+ "A.conector.regarding#def": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: En este hueco encajan igual «about», «concerning» y «with regard to»; la frase no separa «regarding» de «with regard to» (ver siguiente ítem).",
+  "huella": "61c7f6f9b05a",
+  "por": "ciego-haiku"
+ },
+ "A.conector.regarding#detras": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "61c7f6f9b05a",
+  "por": "ciego-haiku"
+ },
+ "A.conector.with regard to#frase": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "0f25a3ad3944",
+  "por": "ciego-haiku"
+ },
+ "A.conector.with regard to#def": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: En esta frase «regarding» y «about» dan el mismo sentido; el hueco no distingue «with regard to» de «regarding» (ambas son formales).",
+  "huella": "0f25a3ad3944",
+  "por": "ciego-haiku"
+ },
+ "A.conector.with regard to#detras": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "0f25a3ad3944",
+  "por": "ciego-haiku"
+ },
+ "A.conector.unfortunately#frase": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "59456d08b08b",
+  "por": "ciego-haiku"
+ },
+ "A.conector.unfortunately#def": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: 'Sadly' and 'Regrettably' fit the gap and the definition equally well.",
+  "huella": "59456d08b08b",
+  "por": "ciego-haiku"
+ },
+ "A.conector.unfortunately#detras": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: Sentence adverb; it can also go mid-sentence after the subject, but the usual position is at the start with a comma.",
+  "huella": "59456d08b08b",
+  "por": "ciego-haiku"
+ },
+ "A.conector.fortunately#frase": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "26b9b9a704ac",
+  "por": "ciego-haiku"
+ },
+ "A.conector.fortunately#def": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: Luckily is a near-synonym that fits equally well; if the exercise accepts only one, the gap needs a more specific context.",
+  "huella": "26b9b9a704ac",
+  "por": "ciego-haiku"
+ },
+ "A.conector.fortunately#detras": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: Sentence adverb; it can also go mid-sentence after the subject, but the usual position is at the start with a comma.",
+  "huella": "26b9b9a704ac",
+  "por": "ciego-haiku"
+ },
+ "A.conector.to sum up#frase": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "6c4a2a95ac55",
+  "por": "ciego-haiku"
+ },
+ "A.conector.to sum up#def": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: The definition says 'you give the main points at the end', which fits 'To sum up' and 'In summary' best. But 'we need more time' is a conclusion, not a summary of main points. 'To sum up' is a summary, so the sentence is only loosely natural; 'In conclusion' or 'So' would fit better. Dice que la definición no corresponde.",
+  "huella": "6c4a2a95ac55",
+  "por": "ciego-haiku"
+ },
+ "A.conector.to sum up#funcion": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "6c4a2a95ac55",
+  "por": "ciego-haiku"
+ },
+ "A.conector.to sum up#detras": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: To sum up is a phrase that starts a sentence with a comma; it is not followed by a verb or noun directly.",
+  "huella": "6c4a2a95ac55",
+  "por": "ciego-haiku"
+ },
+ "A.conector.in conclusion#frase": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "c9f0b0dd08f5",
+  "por": "ciego-haiku"
+ },
+ "A.conector.in conclusion#def": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: 'All things considered' is not a formal opener for a last paragraph; 'To conclude' fits the definition and the gap, so the exercise may accept more than one answer.",
+  "huella": "c9f0b0dd08f5",
+  "por": "ciego-haiku"
+ },
+ "A.conector.in conclusion#funcion": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "c9f0b0dd08f5",
+  "por": "ciego-haiku"
+ },
+ "A.conector.in conclusion#detras": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "c9f0b0dd08f5",
+  "por": "ciego-haiku"
+ },
+ "A.conector.in short#frase": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "ab784ccb3820",
+  "por": "ciego-haiku"
+ },
+ "A.conector.in short#def": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: 'Briefly' is an adverb and would not fit the sentence frame as naturally; 'In a word' is a bit informal and may not fit 'it was a disaster' well.",
+  "huella": "ab784ccb3820",
+  "por": "ciego-haiku"
+ },
+ "A.conector.in short#funcion": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "ab784ccb3820",
+  "por": "ciego-haiku"
+ },
+ "A.conector.in short#detras": {
+  "estado": "por-mirar",
+  "nota": "Dice que también cabría en: «goes inside or at the end of the sentence».",
+  "huella": "ab784ccb3820",
+  "por": "ciego-haiku"
+ },
+ "A.conector.all in all#frase": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "7d3bd91ac2be",
+  "por": "ciego-haiku"
+ },
+ "A.conector.all in all#def": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: 'Overall' and 'On balance' fit the definition and the gap equally well, so the gap is ambiguous among these.",
+  "huella": "7d3bd91ac2be",
+  "por": "ciego-haiku"
+ },
+ "A.conector.all in all#funcion": {
+  "estado": "por-mirar",
+  "nota": "Dice que también cabría en: «Explain or give your opinion».",
+  "huella": "7d3bd91ac2be",
+  "por": "ciego-haiku"
+ },
+ "A.conector.all in all#detras": {
+  "estado": "por-mirar",
+  "nota": "Dice que también cabría en: «goes inside or at the end of the sentence».",
+  "huella": "7d3bd91ac2be",
+  "por": "ciego-haiku"
+ },
+ "A.conector.on the whole#frase": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "efc88b81e7aa",
+  "por": "ciego-haiku"
+ },
+ "A.conector.on the whole#def": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: «Overall» y «generally» encajan igual al inicio de la frase; la frase no distingue «on the whole» de esos sinónimos.",
+  "huella": "efc88b81e7aa",
+  "por": "ciego-haiku"
+ },
+ "A.conector.on the whole#funcion": {
+  "estado": "por-mirar",
+  "nota": "Lo puso en «Explain or give your opinion», la app dice «Sum up».",
+  "huella": "efc88b81e7aa",
+  "por": "ciego-haiku"
+ },
+ "A.conector.on the whole#detras": {
+  "estado": "por-mirar",
+  "nota": "Dice que también cabría en: «goes inside or at the end of the sentence».",
+  "huella": "efc88b81e7aa",
+  "por": "ciego-haiku"
+ },
+ "A.conector.overall#frase": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "744b5cea63e1",
+  "por": "ciego-haiku"
+ },
+ "A.conector.overall#def": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: Several phrases here fit the definition and the gap equally well, so the question is ambiguous.",
+  "huella": "744b5cea63e1",
+  "por": "ciego-haiku"
+ },
+ "A.conector.overall#funcion": {
+  "estado": "por-mirar",
+  "nota": "Dice que también cabría en: «Explain or give your opinion».",
+  "huella": "744b5cea63e1",
+  "por": "ciego-haiku"
+ },
+ "A.conector.overall#detras": {
+  "estado": "por-mirar",
+  "nota": "Dice que también cabría en: «goes inside or at the end of the sentence».",
+  "huella": "744b5cea63e1",
+  "por": "ciego-haiku"
+ },
+ "A.conector.in general#frase": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "70a5d62980c7",
+  "por": "ciego-haiku"
+ },
+ "A.conector.in general#def": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: The definition 'in most cases' fits 'Generally speaking' and 'As a rule' just as well; 'in general' here is ambiguous.",
+  "huella": "70a5d62980c7",
+  "por": "ciego-haiku"
+ },
+ "A.conector.in general#funcion": {
+  "estado": "por-mirar",
+  "nota": "Lo puso en «Explain or give your opinion», la app dice «Sum up».",
+  "huella": "70a5d62980c7",
+  "por": "ciego-haiku"
+ },
+ "A.conector.in general#detras": {
+  "estado": "por-mirar",
+  "nota": "Dice que también cabría en: «goes inside or at the end of the sentence».",
+  "huella": "70a5d62980c7",
+  "por": "ciego-haiku"
+ },
+ "A.conector.generally speaking#frase": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "b1e534b0bf37",
+  "por": "ciego-haiku"
+ },
+ "A.conector.generally speaking#def": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: 'In general' and 'As a rule' fit the definition and the gap equally well, so the question is ambiguous.",
+  "huella": "b1e534b0bf37",
+  "por": "ciego-haiku"
+ },
+ "A.conector.generally speaking#funcion": {
+  "estado": "por-mirar",
+  "nota": "Lo puso en «Explain or give your opinion», la app dice «Sum up».",
+  "huella": "b1e534b0bf37",
+  "por": "ciego-haiku"
+ },
+ "A.conector.generally speaking#detras": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: Mid-sentence use is rare and less natural than at the start. Dice que también cabría en: «goes inside or at the end of the sentence».",
+  "huella": "b1e534b0bf37",
+  "por": "ciego-haiku"
+ },
+ "D.conectores.0#elegir": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: 'Despite' and 'In spite of' must be followed by a noun or -ing form, not 'it was very cold'. 'However' needs the structure 'However cold it was'. Only 'Although' fits the clause.",
+  "huella": "b5e014655b6e",
+  "por": "ciego-haiku"
+ },
+ "D.conectores.1#elegir": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "0c122a15e0c5",
+  "por": "ciego-haiku"
+ },
+ "D.conectores.2#elegir": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "0927f91cbe97",
+  "por": "ciego-haiku"
+ },
+ "D.conectores.3#elegir": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "ad18e1e108c5",
+  "por": "ciego-haiku"
+ },
+ "D.conectores.4#elegir": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "cf525869fe19",
+  "por": "ciego-haiku"
+ },
+ "D.conectores.5#elegir": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "0aba17c518cd",
+  "por": "ciego-haiku"
+ },
+ "D.conectores.6#elegir": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "47386f328c2a",
+  "por": "ciego-haiku"
+ },
+ "D.conectores.7#elegir": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "0dca9ccb3d26",
+  "por": "ciego-haiku"
+ },
+ "D.conectores.8#elegir": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "be260a6ce7c7",
+  "por": "ciego-haiku"
+ },
+ "D.conectores.9#elegir": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "53e125f54414",
+  "por": "ciego-haiku"
+ },
+ "D.conectores.10#elegir": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "1a1969bd892d",
+  "por": "ciego-haiku"
+ },
+ "D.conectores.11#elegir": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "af3410b693ac",
+  "por": "ciego-haiku"
+ },
+ "D.conectores.12#elegir": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "a42ce902fbf5",
+  "por": "ciego-haiku"
+ },
+ "D.conectores.13#elegir": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "d352c4803063",
+  "por": "ciego-haiku"
+ },
+ "D.conectores.14#elegir": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "dc564d6efba3",
+  "por": "ciego-haiku"
+ },
+ "D.conectores.15#elegir": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "d8a0c741849a",
+  "por": "ciego-haiku"
+ },
+ "D.conectores.16#elegir": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "c0b4b707865c",
+  "por": "ciego-haiku"
+ },
+ "D.conectores.17#elegir": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "d757f6001884",
+  "por": "ciego-haiku"
+ },
+ "D.conectores.18#elegir": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "9aed5a7bc13c",
+  "por": "ciego-haiku"
+ },
+ "D.conectores.19#elegir": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "caa5c4d16a28",
+  "por": "ciego-haiku"
+ },
+ "D.conectores.20#elegir": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "48b41f4ce975",
+  "por": "ciego-haiku"
+ },
+ "D.conectores.21#elegir": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "7846fa8be478",
+  "por": "ciego-haiku"
+ },
+ "D.conectores.22#reescribir": {
+  "estado": "por-mirar",
+  "nota": "Propone respuestas que no se aceptan: «despite».",
+  "huella": "cdb050f80683",
+  "por": "ciego-haiku"
+ },
+ "D.conectores.23#reescribir": {
+  "estado": "por-mirar",
+  "nota": "Propone respuestas que no se aceptan: «although».",
+  "huella": "25a87d104653",
+  "por": "ciego-haiku"
+ },
+ "D.conectores.24#reescribir": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "c1a3913c8a45",
+  "por": "ciego-haiku"
+ },
+ "D.conectores.25#reescribir": {
+  "estado": "por-mirar",
+  "nota": "Propone respuestas que no se aceptan: «so as to not».",
+  "huella": "6f27c41dd099",
+  "por": "ciego-haiku"
+ },
+ "D.conectores.26#reescribir": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "af7a633aec2b",
+  "por": "ciego-haiku"
+ },
+ "D.conectores.27#reescribir": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "c1d0f047f738",
+  "por": "ciego-haiku"
+ },
+ "D.conectores.28#reescribir": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "cf6ebae530f0",
+  "por": "ciego-haiku"
+ },
+ "D.conectores.29#reescribir": {
+  "estado": "por-mirar",
+  "nota": "Propone respuestas que no se aceptan: «in case I might forget».",
+  "huella": "dc1839bc6e93",
+  "por": "ciego-haiku"
+ },
+ "D.conectores.30#reescribir": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "0491ba71c846",
+  "por": "ciego-haiku"
+ },
+ "D.conectores.31#reescribir": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "8178239ee42a",
+  "por": "ciego-haiku"
+ },
+ "D.conectores.parrafo.0#hueco1": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "7c04ac471d91",
+  "por": "ciego-haiku"
+ },
+ "D.conectores.parrafo.0#hueco2": {
+  "estado": "por-mirar",
+  "nota": "El revisor avisa: Whereas and Although are grammatical here but the contrast is weak: being unhappy with the rule doesn't contrast with wanting to call the children.",
+  "huella": "7c04ac471d91",
+  "por": "ciego-haiku"
+ },
+ "D.conectores.parrafo.0#hueco3": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "7c04ac471d91",
+  "por": "ciego-haiku"
+ },
+ "D.conectores.parrafo.0#hueco4": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "7c04ac471d91",
+  "por": "ciego-haiku"
+ },
+ "D.conectores.parrafo.0#hueco5": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "7c04ac471d91",
+  "por": "ciego-haiku"
+ },
+ "D.conectores.parrafo.1#hueco1": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "e4a546daa8dd",
+  "por": "ciego-haiku"
+ },
+ "D.conectores.parrafo.1#hueco2": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "e4a546daa8dd",
+  "por": "ciego-haiku"
+ },
+ "D.conectores.parrafo.1#hueco3": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "e4a546daa8dd",
+  "por": "ciego-haiku"
+ },
+ "D.conectores.parrafo.1#hueco4": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "e4a546daa8dd",
+  "por": "ciego-haiku"
+ },
+ "D.conectores.parrafo.1#hueco5": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "e4a546daa8dd",
+  "por": "ciego-haiku"
+ },
+ "D.conectores.parrafo.2#hueco1": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "f3a40775434d",
+  "por": "ciego-haiku"
+ },
+ "D.conectores.parrafo.2#hueco2": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "f3a40775434d",
+  "por": "ciego-haiku"
+ },
+ "D.conectores.parrafo.2#hueco3": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "f3a40775434d",
+  "por": "ciego-haiku"
+ },
+ "D.conectores.parrafo.2#hueco4": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "f3a40775434d",
+  "por": "ciego-haiku"
+ },
+ "D.conectores.parrafo.2#hueco5": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "f3a40775434d",
+  "por": "ciego-haiku"
+ },
+ "D.conectores.parrafo.3#hueco1": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "0b5ce06591e6",
+  "por": "ciego-haiku"
+ },
+ "D.conectores.parrafo.3#hueco2": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "0b5ce06591e6",
+  "por": "ciego-haiku"
+ },
+ "D.conectores.parrafo.3#hueco3": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "0b5ce06591e6",
+  "por": "ciego-haiku"
+ },
+ "D.conectores.parrafo.3#hueco4": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "0b5ce06591e6",
+  "por": "ciego-haiku"
+ },
+ "D.conectores.parrafo.3#hueco5": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "0b5ce06591e6",
+  "por": "ciego-haiku"
+ },
+ "D.conectores.parrafo.4#hueco1": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "b145922161db",
+  "por": "ciego-haiku"
+ },
+ "D.conectores.parrafo.4#hueco2": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "b145922161db",
+  "por": "ciego-haiku"
+ },
+ "D.conectores.parrafo.4#hueco3": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "b145922161db",
+  "por": "ciego-haiku"
+ },
+ "D.conectores.parrafo.4#hueco4": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "b145922161db",
+  "por": "ciego-haiku"
+ },
+ "D.conectores.parrafo.4#hueco5": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "b145922161db",
+  "por": "ciego-haiku"
+ },
+ "D.conectores.parrafo.5#hueco1": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "ae3b2dfa1088",
+  "por": "ciego-haiku"
+ },
+ "D.conectores.parrafo.5#hueco2": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "ae3b2dfa1088",
+  "por": "ciego-haiku"
+ },
+ "D.conectores.parrafo.5#hueco3": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "ae3b2dfa1088",
+  "por": "ciego-haiku"
+ },
+ "D.conectores.parrafo.5#hueco4": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "ae3b2dfa1088",
+  "por": "ciego-haiku"
+ },
+ "D.conectores.parrafo.5#hueco5": {
+  "estado": "coincide",
+  "nota": "",
+  "huella": "ae3b2dfa1088",
+  "por": "ciego-haiku"
+ }
+}

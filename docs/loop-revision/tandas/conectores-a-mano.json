@@ -1,0 +1,704 @@
+{
+ "A.conector.also": {
+  "estado": "arreglado",
+  "nota": "Mirado a mano en la vuelta 1. frase: El revisor avisa: Minor: 'also' comes before 'some' with the verb left out. 'and also speaks some Italian' reads more naturally. | def: El revisor avisa: Elliptical: \"speaks French and also some Italian\" is slightly awkward. \"and also speaks some Italian\" is more natural. | detras: El revisor",
+  "huella": "d04dc07ec5d7",
+  "por": "sesion-principal"
+ },
+ "A.conector.as well": {
+  "estado": "arreglado",
+  "nota": "Mirado a mano en la vuelta 1. def: El revisor avisa: \"too\" fits the definition and the gap equally well. \"Also\" cannot go at the end, so the gap is ambiguous between \"as well\" and \"too\". | detras: El revisor avisa: 'as well' normally goes at the end of the clause (she plays tennis as well). It is not followed by a verb. Dice que",
+  "huella": "08f845e3f459",
+  "por": "sesion-principal"
+ },
+ "A.conector.besides": {
+  "estado": "arreglado",
+  "nota": "Mirado a mano en la vuelta 1. def: El revisor avisa: \"besides\" is the most natural choice in speech. \"moreover\" and \"furthermore\" also fit but are formal, so the gap does not single out one answer. | funcion: El revisor avisa: Often used to add a further reason or opinion (I'm not going; besides, it's raining). Dice que también ",
+  "huella": "fc518247e911",
+  "por": "sesion-principal"
+ },
+ "A.conector.moreover": {
+  "estado": "arreglado",
+  "nota": "Mirado a mano en la vuelta 1. def: El revisor avisa: Several linking words fit the gap equally well, so the item does not discriminate. Acceptable only if the key lists all of them. | funcion: El revisor avisa: Common in essays to add a supporting argument, which can also state a reason. Dice que también cabría en: «Give a reaso",
+  "huella": "0a58169dadc6",
+  "por": "sesion-principal"
+ },
+ "A.conector.furthermore": {
+  "estado": "arreglado",
+  "nota": "Mirado a mano en la vuelta 1. def: El revisor avisa: Several linking words fit equally well. The gap does not single out \"furthermore\". | funcion: El revisor avisa: Common in essays to add a supporting argument, which can also state a reason. Dice que también cabría en: «Give a reason».",
+  "huella": "8be4aaa14206",
+  "por": "sesion-principal"
+ },
+ "A.conector.in addition": {
+  "estado": "arreglado",
+  "nota": "Mirado a mano en la vuelta 1. def: El revisor avisa: Several linking words fit equally well. The gap does not single out \"in addition\".",
+  "huella": "33733feb0db4",
+  "por": "sesion-principal"
+ },
+ "A.conector.what's more": {
+  "estado": "arreglado",
+  "nota": "Mirado a mano en la vuelta 1. def: El revisor avisa: \"what's more\" is the best fit for the \"stronger point\" definition, but \"moreover\" and \"furthermore\" also fit the sentence.",
+  "huella": "014606e219e6",
+  "por": "sesion-principal"
+ },
+ "A.conector.on top of that": {
+  "estado": "arreglado",
+  "nota": "Mirado a mano en la vuelta 1. def: El revisor avisa: \"usually bad\" describes a tendency, not the meaning. \"on top of that\" can also add a neutral or positive point. \"what's more\" and \"besides\" also fit the gap.",
+  "huella": "79801378f209",
+  "por": "sesion-principal"
+ },
+ "A.conector.apart from": {
+  "estado": "arreglado",
+  "nota": "Mirado a mano en la vuelta 1. def: El revisor avisa: The sentence only works with the \"except\" sense; the \"in addition to\" sense of \"apart from\" does not fit here. \"except for\" also fits the gap equally well. | detras: Dice que también cabría en: «starts a new sentence, with a comma after it».",
+  "huella": "5c2490b03bc8",
+  "por": "sesion-principal"
+ },
+ "A.conector.in addition to": {
+  "estado": "arreglado",
+  "nota": "Mirado a mano en la vuelta 1. def: El revisor avisa: \"as well as\" matches the definition almost word for word and fits the gap. \"besides\" and \"apart from\" also fit, so the gap does not single out one answer. | detras: El revisor avisa: Sentence-initial use ('In addition to X, ...') is common, so the 'starts a new sentence' categ",
+  "huella": "e2cc9588482c",
+  "por": "sesion-principal"
+ },
+ "A.conector.as well as": {
+  "estado": "arreglado",
+  "nota": "Mirado a mano en la vuelta 1. detras: Dice que también cabría en: «+ subject + verb, a noun or -ing».",
+  "huella": "f14cc3335974",
+  "por": "sesion-principal"
+ },
+ "A.conector.not only": {
+  "estado": "bien-tras-mirar",
+  "nota": "Mirado a mano en la vuelta 1. detras: El revisor avisa: Depends on the sentence: inverted after it at the start (Not only did she...), or placed before a verb or noun in the middle (She not only sings but also plays). Lo puso en «+ subject + verb», la app dice «goes inside or at the end of the sentence». Dice que también cabría ",
+  "huella": "758cf2c83010",
+  "por": "sesion-principal"
+ },
+ "A.conector.along with": {
+  "estado": "bien-tras-mirar",
+  "nota": "Mirado a mano en la vuelta 1. def: El revisor avisa: «together with» también encaja en la frase y en la definición. | detras: Dice que también cabría en: «starts a new sentence, with a comma after it», «+ subject + verb, a noun or -ing».",
+  "huella": "68972951ca60",
+  "por": "sesion-principal"
+ },
+ "A.conector.similarly": {
+  "estado": "bien-tras-mirar",
+  "nota": "Mirado a mano en la vuelta 1. def: El revisor avisa: «Likewise» encaja igual de bien al principio de la frase; la pregunta es ambigua.",
+  "huella": "83f7b16f832d",
+  "por": "sesion-principal"
+ },
+ "A.conector.likewise": {
+  "estado": "bien-tras-mirar",
+  "nota": "Mirado a mano en la vuelta 1. def: El revisor avisa: «Do the same» también es natural aquí, aunque no es exactamente la definición. | detras: El revisor avisa: At the end it means 'in the same way' (I did likewise), which is more a manner adverb than a linking word. Dice que también cabría en: «goes inside or at the end of the s",
+  "huella": "efb7d2151107",
+  "por": "sesion-principal"
+ },
+ "A.conector.but": {
+  "estado": "bien-tras-mirar",
+  "nota": "Mirado a mano en la vuelta 1. def: El revisor avisa: «Yet» encaja en la frase y en la definición («I called her, yet she didn't answer»). «Though» también es posible, aunque menos natural con coma. | detras: Dice que también cabría en: «+ noun or -ing», «+ subject + verb, a noun or -ing».",
+  "huella": "020900855376",
+  "por": "sesion-principal"
+ },
+ "A.conector.however": {
+  "estado": "arreglado",
+  "nota": "Mirado a mano en la vuelta 1. def: El revisor avisa: La definición usa «but», así que «But» al inicio de la frase también encaja; la pregunta es ambigua. | detras: Dice que también cabría en: «goes inside or at the end of the sentence».",
+  "huella": "8382de772c45",
+  "por": "sesion-principal"
+ },
+ "A.conector.although": {
+  "estado": "bien-tras-mirar",
+  "nota": "Mirado a mano en la vuelta 1. frase: El revisor avisa: The sentence is identical to the \"even though\" item. In this gap \"even though\" and \"though\" also work, but neither is an option here, so the item is still unambiguous. Changing one of the two sentences would avoid confusion. | def: El revisor avisa: La frase es idéntica a la",
+  "huella": "b48556fe753a",
+  "por": "sesion-principal"
+ },
+ "A.conector.though": {
+  "estado": "bien-tras-mirar",
+  "nota": "Mirado a mano en la vuelta 1. detras: El revisor avisa: Though works like although in clause position, but it is the usual choice at the end of a sentence (\"It was cold. I went out, though.\"), where although is less natural. Also has the sentence-initial use with a comma. Lo puso en «goes inside or at the end of the sentence», l",
+  "huella": "4359ee6e942a",
+  "por": "sesion-principal"
+ },
+ "A.conector.even though": {
+  "estado": "bien-tras-mirar",
+  "nota": "Mirado a mano en la vuelta 1. frase: El revisor avisa: The sentence is identical to the \"although\" item. \"Although\" and \"though\" are also correct here but are not options, so the item works. Students who see both items may be confused, so one sentence should be changed. | def: El revisor avisa: La frase es idéntica a la de «A.co",
+  "huella": "0e72df135422",
+  "por": "sesion-principal"
+ },
+ "A.conector.despite": {
+  "estado": "arreglado",
+  "nota": "Mirado a mano en la vuelta 1. frase: El revisor avisa: Ambiguous: \"We went out in spite of the rain\" is equally natural. Both express the same concession. | def: El revisor avisa: La definición es una paráfrasis algo libre («without being stopped by something»); «in spite of» encaja igual en el hueco. | detras: Dice que también ",
+  "huella": "c068b26fa4fc",
+  "por": "sesion-principal"
+ },
+ "A.conector.in spite of": {
+  "estado": "bien-tras-mirar",
+  "nota": "Mirado a mano en la vuelta 1. frase: El revisor avisa: Ambiguous: \"Despite the rain, we went out\" is equally natural. Same pair as the 'despite' item. | def: El revisor avisa: The definition 'despite' is a synonym, so 'Despite' fits equally well. Two answers fit the gap. | detras: El revisor avisa: In spite of takes a noun or -i",
+  "huella": "80a97405aeac",
+  "por": "sesion-principal"
+ },
+ "A.conector.whereas": {
+  "estado": "bien-tras-mirar",
+  "nota": "Mirado a mano en la vuelta 1. frase: El revisor avisa: \"while\" also fits as a contrast between two clauses here, so the gap has two valid answers. | def: El revisor avisa: 'While' also fits the gap with the same contrastive meaning, so the item is not unique. | detras: El revisor avisa: Formal. Mid-sentence it sits between two c",
+  "huella": "c10b322993ef",
+  "por": "sesion-principal"
+ },
+ "A.conector.while": {
+  "estado": "arreglado",
+  "nota": "Mirado a mano en la vuelta 1. frase: El revisor avisa: \"whereas\" also fits as a contrast here, so the gap has two valid answers. | def: El revisor avisa: 'Whereas' also fits the gap and the definition equally well. | detras: El revisor avisa: Also starts a clause in mid-sentence (contrast or time). Sentence-initial 'While…,' is ",
+  "huella": "5ea540925c1e",
+  "por": "sesion-principal"
+ },
+ "A.conector.nevertheless": {
+  "estado": "arreglado",
+  "nota": "Mirado a mano en la vuelta 1. frase: El revisor avisa: Cross-item: 'nonetheless' (a synonym) fits this gap too and appears as the answer of another item with the same sentence. Only an issue if both appear in the same exam. | def: El revisor avisa: 'Nonetheless' is an exact synonym and fits the gap. 'However' is looser (contrast",
+  "huella": "786db143e231",
+  "por": "sesion-principal"
+ },
+ "A.conector.nonetheless": {
+  "estado": "arreglado",
+  "nota": "Mirado a mano en la vuelta 1. frase: El revisor avisa: Cross-item: 'nevertheless' (a synonym) fits this gap too and appears as the answer of another item with the same sentence. Only an issue if both appear in the same exam. | def: El revisor avisa: 'Nevertheless' is an exact synonym and fits the gap equally well, so the item is",
+  "huella": "170bc390745a",
+  "por": "sesion-principal"
+ },
+ "A.conector.even so": {
+  "estado": "arreglado",
+  "nota": "Mirado a mano en la vuelta 1. def: El revisor avisa: Several synonyms fit the gap and the definition equally well. The sentence is natural. | funcion: El revisor avisa: Informal to neutral; 'even so' means 'despite that'. The 'Sum up' fit is weak. Dice que también cabría en: «Sum up». | detras: El revisor avisa: Usually sentence",
+  "huella": "8f3e3f77be4c",
+  "por": "sesion-principal"
+ },
+ "A.conector.on the one hand": {
+  "estado": "bien-tras-mirar",
+  "nota": "Mirado a mano en la vuelta 1. def: El revisor avisa: Natural and unique given the 'On the other' that follows. The definition is accurate enough for the first of two views. | detras: El revisor avisa: Always sentence-initial, followed by a comma, and paired with 'on the other hand' later. Position is firm.",
+  "huella": "b76daca74766",
+  "por": "sesion-principal"
+ },
+ "A.conector.on the other hand": {
+  "estado": "arreglado",
+  "nota": "Mirado a mano en la vuelta 1. def: El revisor avisa: 'However' and 'whereas' also introduce the contrasting side, though 'whereas' does not fit a semicolon-plus-clause pattern in the same way. The definition 'used to give the opposite side of an argument' fits well. | funcion: El revisor avisa: Used to balance two points (one ha",
+  "huella": "d128e1fca68b",
+  "por": "sesion-principal"
+ },
+ "A.conector.in contrast": {
+  "estado": "bien-tras-mirar",
+  "nota": "Mirado a mano en la vuelta 1. def: El revisor avisa: 'By contrast' is an exact synonym and fits the gap. 'In comparison' is a weaker match for showing a big difference. | detras: Dice que también cabría en: «goes inside or at the end of the sentence».",
+  "huella": "b9a540094fc3",
+  "por": "sesion-principal"
+ },
+ "A.conector.rather than": {
+  "estado": "arreglado",
+  "nota": "Mirado a mano en la vuelta 1. def: El revisor avisa: 'And not' is not an accurate definition. 'Rather than' means 'instead of' or 'as opposed to', and it is followed by a bare infinitive or -ing form, as in 'rather than take'. Dice que la definición no corresponde. | detras: El revisor avisa: Also takes a bare infinitive (\"rathe",
+  "huella": "9b17d18b5b27",
+  "por": "sesion-principal"
+ },
+ "A.conector.instead": {
+  "estado": "arreglado",
+  "nota": "Mirado a mano en la vuelta 1. frase: El revisor avisa: Context missing: 'instead' needs an implied alternative (e.g. 'instead of taking the bus'). As written, 'Let's walk instead.' is under-specified and could confuse students. | detras: El revisor avisa: Usually at the end (\"I stayed home instead\"), so the sentence-start placem",
+  "huella": "ac9126591136",
+  "por": "sesion-principal"
+ },
+ "A.conector.because": {
+  "estado": "bien-tras-mirar",
+  "nota": "Mirado a mano en la vuelta 1. def: El revisor avisa: 'As' and 'since' also fit the gap and the definition. The item is open to more than one answer. | detras: El revisor avisa: Also goes at the end of the sentence, which is a placement rule, not a grammar pattern. Dice que también cabría en: «goes inside or at the end of the sen",
+  "huella": "f4b71652b780",
+  "por": "sesion-principal"
+ },
+ "A.conector.because of": {
+  "estado": "arreglado",
+  "nota": "Mirado a mano en la vuelta 1. detras: Dice que también cabría en: «goes inside or at the end of the sentence».",
+  "huella": "6b072418a956",
+  "por": "sesion-principal"
+ },
+ "A.conector.since": {
+  "estado": "arreglado",
+  "nota": "Mirado a mano en la vuelta 1. def: El revisor avisa: 'As' and 'because' also fit the gap. The item is open to more than one answer, though 'since' and 'as' suit the 'already known' sense best. | detras: El revisor avisa: As a linking word for reason only. With a noun (\"since Monday\") it is a time preposition, not a linking word.",
+  "huella": "f8a9cbca0ad3",
+  "por": "sesion-principal"
+ },
+ "A.conector.due to": {
+  "estado": "bien-tras-mirar",
+  "nota": "Mirado a mano en la vuelta 1. def: El revisor avisa: 'Due to' after a verb ('was cancelled due to') is accepted in modern usage, but traditional style guides prefer 'because of' here. Note this in the explanation. | detras: El revisor avisa: Strictly a noun-phrase form. Before a clause it needs \"due to the fact that\", so \"due to",
+  "huella": "adb607cdecd8",
+  "por": "sesion-principal"
+ },
+ "A.conector.owing to": {
+  "estado": "arreglado",
+  "nota": "Mirado a mano en la vuelta 1. detras: Dice que también cabría en: «goes inside or at the end of the sentence».",
+  "huella": "0d1565f4f973",
+  "por": "sesion-principal"
+ },
+ "A.conector.thanks to": {
+  "estado": "bien-tras-mirar",
+  "nota": "Mirado a mano en la vuelta 1. def: El revisor avisa: \"Because of you, we won\" also fits; the definition does not separate them. | detras: El revisor avisa: Positive reasons only (\"Thanks to you, I passed\"). Not used with a clause. Dice que también cabría en: «goes inside or at the end of the sentence».",
+  "huella": "eea907da492e",
+  "por": "sesion-principal"
+ },
+ "A.conector.on account of": {
+  "estado": "arreglado",
+  "nota": "Mirado a mano en la vuelta 1. def: El revisor avisa: «because of» encaja igual en el hueco. La marca «formal» de la definición no distingue «on account of» de «because of»; es un registro, no un significado.",
+  "huella": "f2f6ab2be3c3",
+  "por": "sesion-principal"
+ },
+ "A.conector.so": {
+  "estado": "arreglado",
+  "nota": "Mirado a mano en la vuelta 1. def: El revisor avisa: \"Therefore\" and \"and so\" both fit. \"So\" is the natural choice in this informal sentence, but the item alone does not rule out the others. | funcion: El revisor avisa: 'so' is also a plain reason link in speech, but 'Give a result' is the standard function. | detras: El revisor",
+  "huella": "e8cd8ded51c8",
+  "por": "sesion-principal"
+ },
+ "A.conector.therefore": {
+  "estado": "arreglado",
+  "nota": "Mirado a mano en la vuelta 1. def: El revisor avisa: Several formal linkers fit the gap after the semicolon. The item is ambiguous unless a register or style hint is added. | funcion: Dice que también cabría en: «Sum up».",
+  "huella": "205c1aa71f11",
+  "por": "sesion-principal"
+ },
+ "A.conector.as a result": {
+  "estado": "bien-tras-mirar",
+  "nota": "Mirado a mano en la vuelta 1. def: El revisor avisa: \"And so\" and \"consequently\" also fit the gap. The definition \"because of what was just said\" is loose: it describes a cause, while \"as a result\" marks the consequence. | detras: El revisor avisa: 'As a result' can also come at the end of a clause ('The roads were closed as a r",
+  "huella": "7d1ed82fbd54",
+  "por": "sesion-principal"
+ },
+ "A.conector.as a consequence": {
+  "estado": "bien-tras-mirar",
+  "nota": "Mirado a mano en la vuelta 1. def: El revisor avisa: \"As a result\" and \"consequently\" fit equally well. Only the formal register separates them, and the definition does not state it clearly. | detras: El revisor avisa: 'As a consequence' can also close a clause ('Many jobs were lost as a consequence.'). Dice que también cabría e",
+  "huella": "5094d3bf48ad",
+  "por": "sesion-principal"
+ },
+ "A.conector.consequently": {
+  "estado": "arreglado",
+  "nota": "Mirado a mano en la vuelta 1. def: El revisor avisa: Several formal linkers fit the gap after the semicolon. The item does not single out \"consequently\". | funcion: Dice que también cabría en: «Give a reason». | detras: Dice que también cabría en: «goes inside or at the end of the sentence».",
+  "huella": "dd02cb78199d",
+  "por": "sesion-principal"
+ },
+ "A.conector.thus": {
+  "estado": "bien-tras-mirar",
+  "nota": "Mirado a mano en la vuelta 1. def: El revisor avisa: Several linkers fit. The definition \"formal: used to give a logical result\" points to \"thus\", but the item cannot force it. | funcion: Dice que también cabría en: «Give a reason», «Sum up». | detras: Dice que también cabría en: «+ subject + verb, a noun or -ing».",
+  "huella": "6dca6093d03d",
+  "por": "sesion-principal"
+ },
+ "A.conector.hence": {
+  "estado": "bien-tras-mirar",
+  "nota": "Mirado a mano en la vuelta 1. frase: El revisor avisa: 'Hence' followed directly by a noun ('hence the delay') is stiff and unusual. 'Because of', 'due to', 'owing to' and 'on account of' fit grammatically but reverse the meaning (the delay is the effect, not the cause). A clause such as 'which caused the delay' reads more natur",
+  "huella": "ca8b3c02ed46",
+  "por": "sesion-principal"
+ },
+ "A.conector.for this reason": {
+  "estado": "bien-tras-mirar",
+  "nota": "Mirado a mano en la vuelta 1. def: El revisor avisa: Several linkers fit the gap. The definition is accurate, but the sentence does not require this exact phrase. | funcion: Lo puso en «Give a reason», la app dice «Give a result».",
+  "huella": "603eba38b280",
+  "por": "sesion-principal"
+ },
+ "A.conector.that's why": {
+  "estado": "bien-tras-mirar",
+  "nota": "Mirado a mano en la vuelta 1. def: El revisor avisa: \"So\" also fits the gap, but it is a general link, not the reason-focused phrase the definition describes. | funcion: El revisor avisa: Informal, spoken register; 'that's why' is a common result marker in conversation. Dice que también cabría en: «Give a reason». | detras: El r",
+  "huella": "e813b950f004",
+  "por": "sesion-principal"
+ },
+ "A.conector.so that": {
+  "estado": "arreglado",
+  "nota": "Mirado a mano en la vuelta 1. funcion: El revisor avisa: Purpose and reason overlap; 'so that' is purpose. Dice que también cabría en: «Give a reason». | detras: Dice que también cabría en: «goes inside or at the end of the sentence».",
+  "huella": "6d5cad3aa518",
+  "por": "sesion-principal"
+ },
+ "A.conector.in order to": {
+  "estado": "bien-tras-mirar",
+  "nota": "Mirado a mano en la vuelta 1. def: El revisor avisa: Bare \"to\" also fits, but \"moved to Dublin to improve\" is repetitive. | funcion: El revisor avisa: Purpose and reason overlap; 'in order to' is purpose. Dice que también cabría en: «Give a reason». | detras: Dice que también cabría en: «starts a new sentence, with a comma after",
+  "huella": "1fc359f78718",
+  "por": "sesion-principal"
+ },
+ "A.conector.so as to": {
+  "estado": "bien-tras-mirar",
+  "nota": "Mirado a mano en la vuelta 1. funcion: El revisor avisa: Purpose and reason overlap; 'so as to' is purpose and formal. Dice que también cabría en: «Give a reason». | detras: El revisor avisa: Starting a sentence with 'So as to' is rare. Dice que también cabría en: «goes inside or at the end of the sentence».",
+  "huella": "f4874a8098f3",
+  "por": "sesion-principal"
+ },
+ "A.conector.in order that": {
+  "estado": "arreglado",
+  "nota": "Mirado a mano en la vuelta 1. def: El revisor avisa: \"So that\" fits the gap with the same meaning; only the \"formal\" label separates them. | funcion: El revisor avisa: Purpose and reason overlap; very formal and rare in exams. Dice que también cabría en: «Give a reason». | detras: El revisor avisa: Very formal and rare in exams.",
+  "huella": "381cb33a9049",
+  "por": "sesion-principal"
+ },
+ "A.conector.in case": {
+  "estado": "bien-tras-mirar",
+  "nota": "Mirado a mano en la vuelta 1. frase: El revisor avisa: 'when' is grammatical with a habitual meaning ('whenever it rains'). The meaning differs, but the gap is slightly ambiguous. | detras: El revisor avisa: 'in case of' + noun is a different structure, not this linker. Dice que también cabría en: «starts a new sentence, with a ",
+  "huella": "86720a3177c3",
+  "por": "sesion-principal"
+ },
+ "A.conector.if": {
+  "estado": "bien-tras-mirar",
+  "nota": "Mirado a mano en la vuelta 1. def: El revisor avisa: The definition is generic: it could also describe \"as long as\", \"unless\" or \"provided\". It should say that the first clause is a condition for the second. | funcion: El revisor avisa: 'if' also means 'whether' (not a linker); 'even if' is concessive (Contrast).",
+  "huella": "af00444f21b4",
+  "por": "sesion-principal"
+ },
+ "A.conector.unless": {
+  "estado": "bien-tras-mirar",
+  "nota": "Mirado a mano en la vuelta 1. def: El revisor avisa: \"If not\" is a simplification: \"unless\" means \"except if\" and is not a literal swap in every sentence.",
+  "huella": "7d8ac05b7c7c",
+  "por": "sesion-principal"
+ },
+ "A.conector.provided that": {
+  "estado": "arreglado",
+  "nota": "Mirado a mano en la vuelta 1. frase: El revisor avisa: La frase no tiene 'as long as' ni 'providing' entre las opciones; las alternativas de esta lista no están disponibles como tal. | def: El revisor avisa: «as long as» y «on condition that» encajan igual en el hueco. La definición «only if» es una equivalencia aproximada: «pro",
+  "huella": "3ed407078bf3",
+  "por": "sesion-principal"
+ },
+ "A.conector.on condition that": {
+  "estado": "bien-tras-mirar",
+  "nota": "Mirado a mano en la vuelta 1. frase: El revisor avisa: Tense: \"I paid him back\" reads as something already done. \"I would pay him back\" or \"I pay him back\" fits a condition better. | detras: El revisor avisa: Mezcla de cosas: 'on condition that' es un conector que va dentro de la oración (o al principio, con coma), por eso se ad",
+  "huella": "e5e552cb33ba",
+  "por": "sesion-principal"
+ },
+ "A.conector.even if": {
+  "estado": "bien-tras-mirar",
+  "nota": "Mirado a mano en la vuelta 1. detras: Lo puso en «goes inside or at the end of the sentence», la app dice «+ subject + verb». Dice que también cabría en: «starts a new sentence, with a comma after it».",
+  "huella": "3a1ec3d1e651",
+  "por": "sesion-principal"
+ },
+ "A.conector.whether": {
+  "estado": "bien-tras-mirar",
+  "nota": "Mirado a mano en la vuelta 1. frase: El revisor avisa: Minor: \"when\" also makes a grammatical sentence (\"I don't know when she's coming\"), but with a different meaning (time, not yes/no). | def: El revisor avisa: 'if' also fits the gap and means the same here, so the item does not separate them. | detras: El revisor avisa: Como ",
+  "huella": "8f7f46396dc1",
+  "por": "sesion-principal"
+ },
+ "A.conector.otherwise": {
+  "estado": "bien-tras-mirar",
+  "nota": "Mirado a mano en la vuelta 1. detras: El revisor avisa: Como conector 'otherwise' suele ir al inicio de una oración con coma ('Otherwise, ...'); en medio de la oración también es posible en un uso más literario. Dice que también cabría en: «goes inside or at the end of the sentence».",
+  "huella": "7b5a109f78ed",
+  "por": "sesion-principal"
+ },
+ "A.conector.for example": {
+  "estado": "arreglado",
+  "nota": "Mirado a mano en la vuelta 1. detras: El revisor avisa: 'For example' suele ir al principio de una oración con coma, pero también se usa dentro o al final ('... fruits, for example.'), por lo que las dos posiciones son válidas. Dice que también cabría en: «goes inside or at the end of the sentence».",
+  "huella": "484e01e7557f",
+  "por": "sesion-principal"
+ },
+ "A.conector.for instance": {
+  "estado": "arreglado",
+  "nota": "Mirado a mano en la vuelta 1. def: El revisor avisa: 'for example' fits the gap and the definition equally well, so the item does not separate the two. | detras: El revisor avisa: Igual que 'for example': puede ir al inicio con coma o dentro/al final de la oración. Dice que también cabría en: «goes inside or at the end of the se",
+  "huella": "420bdf2d586e",
+  "por": "sesion-principal"
+ },
+ "A.conector.such as": {
+  "estado": "bien-tras-mirar",
+  "nota": "Mirado a mano en la vuelta 1. def: El revisor avisa: A comma before 'such as' is unusual (normally 'water sports such as surfing'). 'including' and 'like' also fit the gap and the definition. | funcion: El revisor avisa: 'Such as' se usa para dar ejemplos dentro de una frase (no al inicio de oración), por lo que la posición de e",
+  "huella": "200559ed23f2",
+  "por": "sesion-principal"
+ },
+ "A.conector.in particular": {
+  "estado": "arreglado",
+  "nota": "Mirado a mano en la vuelta 1. def: El revisor avisa: 'more than the others' describes 'especially' (degree). 'in particular' means singling out one thing from a group. 'especially' and 'particularly' also fit the gap. Dice que la definición no corresponde. | funcion: Dice que también cabría en: «Add an idea». | detras: Lo puso e",
+  "huella": "28413aebd187",
+  "por": "sesion-principal"
+ },
+ "A.conector.especially": {
+  "estado": "arreglado",
+  "nota": "Mirado a mano en la vuelta 1. def: El revisor avisa: Overlaps with 'in particular': both fit the definition and the gap, so this item and the 'in particular' item share the same accepted answers. | funcion: Dice que también cabría en: «Add an idea», «Give a reason». | detras: El revisor avisa: Also used before a clause (\"especia",
+  "huella": "6fadbc4a6fdd",
+  "por": "sesion-principal"
+ },
+ "A.conector.namely": {
+  "estado": "bien-tras-mirar",
+  "nota": "Mirado a mano en la vuelta 1. detras: El revisor avisa: Followed by a noun phrase; the list has no plain \"+ noun\" option for this. Lo puso en «goes inside or at the end of the sentence», la app dice «+ noun or -ing».",
+  "huella": "583799a6c410",
+  "por": "sesion-principal"
+ },
+ "A.conector.first of all": {
+  "estado": "arreglado",
+  "nota": "Mirado a mano en la vuelta 1. funcion: Dice que también cabría en: «Explain or give your opinion».",
+  "huella": "4b6a0229d7f1",
+  "por": "sesion-principal"
+ },
+ "A.conector.firstly": {
+  "estado": "bien-tras-mirar",
+  "nota": "Mirado a mano en la vuelta 1. funcion: Dice que también cabría en: «Explain or give your opinion».",
+  "huella": "b8ed53e329ac",
+  "por": "sesion-principal"
+ },
+ "A.conector.secondly": {
+  "estado": "arreglado",
+  "nota": "Mirado a mano en la vuelta 1. funcion: Dice que también cabría en: «Add an idea».",
+  "huella": "a837c83087f7",
+  "por": "sesion-principal"
+ },
+ "A.conector.to begin with": {
+  "estado": "arreglado",
+  "nota": "Mirado a mano en la vuelta 1. funcion: Dice que también cabría en: «Add an idea». | detras: Dice que también cabría en: «goes inside or at the end of the sentence».",
+  "huella": "9918401c251d",
+  "por": "sesion-principal"
+ },
+ "A.conector.finally": {
+  "estado": "arreglado",
+  "nota": "Mirado a mano en la vuelta 1. def: El revisor avisa: The definition's 'last' is a loose paraphrase of the sequence sense; the main sense is 'after a long time or delay'. | detras: Dice que también cabría en: «goes inside or at the end of the sentence».",
+  "huella": "07dd0901d4a9",
+  "por": "sesion-principal"
+ },
+ "A.conector.above all": {
+  "estado": "arreglado",
+  "nota": "Mirado a mano en la vuelta 1. detras: Lo puso en «goes inside or at the end of the sentence», la app dice «starts a new sentence, with a comma after it».",
+  "huella": "61a8c30bfa77",
+  "por": "sesion-principal"
+ },
+ "A.conector.when": {
+  "estado": "arreglado",
+  "nota": "Mirado a mano en la vuelta 1. frase: El revisor avisa: Con 'as soon as' o 'by the time' la frase cambia de sentido pero sigue siendo gramatical y casi natural; 'by the time' apunta a un momento anterior, no encaja del todo con la idea de salir del cine. | def: El revisor avisa: «as» encaja también («It was raining as we left the",
+  "huella": "f7708a9fd065",
+  "por": "sesion-principal"
+ },
+ "A.conector.before": {
+  "estado": "arreglado",
+  "nota": "Mirado a mano en la vuelta 1. detras: El revisor avisa: La categoría combinada «+ subject + verb, a noun or -ing» solapa con «+ subject + verb» y «+ noun or -ing»; conviene separarla o quitarla. Lo puso en «+ subject + verb», la app dice «+ subject + verb, a noun or -ing». Dice que también cabría en: «+ noun or -ing», «goes insi",
+  "huella": "7b0deaed0be8",
+  "por": "sesion-principal"
+ },
+ "A.conector.after": {
+  "estado": "arreglado",
+  "nota": "Mirado a mano en la vuelta 1. detras: El revisor avisa: Como adverbio va al final («He left soon after»); la categoría combinada solapa con las otras dos. Lo puso en «+ subject + verb», la app dice «+ subject + verb, a noun or -ing». Dice que también cabría en: «+ noun or -ing», «goes inside or at the end of the sentence».",
+  "huella": "f7276c4ffab0",
+  "por": "sesion-principal"
+ },
+ "A.conector.after that": {
+  "estado": "arreglado",
+  "nota": "Mirado a mano en la vuelta 1. def: El revisor avisa: The gap also takes 'then' and 'afterwards' (and 'then' is the commonest choice), so the sentence does not single out 'after that'. | funcion: Lo puso en «Put ideas in order», la app dice «Say when». | detras: Dice que también cabría en: «goes inside or at the end of the senten",
+  "huella": "916d2502bf64",
+  "por": "sesion-principal"
+ },
+ "A.conector.then": {
+  "estado": "arreglado",
+  "nota": "Mirado a mano en la vuelta 1. detras: Lo puso en «starts a new sentence, with a comma after it», la app dice «goes inside or at the end of the sentence».",
+  "huella": "16f954d1d1ec",
+  "por": "sesion-principal"
+ },
+ "A.conector.as soon as": {
+  "estado": "bien-tras-mirar",
+  "nota": "Mirado a mano en la vuelta 1. detras: El revisor avisa: «as soon as possible» va al final como adverbio, no como conjunción con sujeto y verbo. Dice que también cabría en: «goes inside or at the end of the sentence».",
+  "huella": "dbea700d7521",
+  "por": "sesion-principal"
+ },
+ "A.conector.until": {
+  "estado": "arreglado",
+  "nota": "Mirado a mano en la vuelta 1. detras: El revisor avisa: Con sustantivo funciona como preposición («until Monday»); la categoría combinada solapa con las otras dos. Lo puso en «+ subject + verb», la app dice «+ subject + verb, a noun or -ing». Dice que también cabría en: «+ noun or -ing».",
+  "huella": "37e893ab8cb7",
+  "por": "sesion-principal"
+ },
+ "A.conector.by the time": {
+  "estado": "arreglado",
+  "nota": "Mirado a mano en la vuelta 1. funcion: El revisor avisa: by the time is a time conjunction (until a moment), not a connector of ideas; 'Say when' fits best. 'Set a condition' and 'Give a result' do not apply. | detras: Dice que también cabría en: «+ subject + verb, a noun or -ing».",
+  "huella": "9b370a656ff1",
+  "por": "sesion-principal"
+ },
+ "A.conector.meanwhile": {
+  "estado": "arreglado",
+  "nota": "Mirado a mano en la vuelta 1. def: El revisor avisa: 'In the meantime' also fits this gap ('In the meantime, make the sauce'), so items meanwhile and in the meantime overlap. | funcion: El revisor avisa: Meanwhile means 'at the same time', so 'Say when' is its main use; it can also add a parallel idea. Dice que también cabría en",
+  "huella": "26fefd8d950e",
+  "por": "sesion-principal"
+ },
+ "A.conector.in the meantime": {
+  "estado": "arreglado",
+  "nota": "Mirado a mano en la vuelta 1. def: El revisor avisa: 'Meanwhile' and 'Until then' also fit the gap and the definition, so this item overlaps with the meanwhile item. | funcion: El revisor avisa: Same as 'meanwhile': 'at the same time' is the core meaning, so 'Say when' is primary. Dice que también cabría en: «Add an idea».",
+  "huella": "4869024c253f",
+  "por": "sesion-principal"
+ },
+ "A.conector.afterwards": {
+  "estado": "arreglado",
+  "nota": "Mirado a mano en la vuelta 1. def: El revisor avisa: 'We had lunch and afterwards went to the beach' is awkward; 'and then went' is more natural, and the gap is weaker than the definition suggests. | funcion: Lo puso en «Put ideas in order», la app dice «Say when». | detras: El revisor avisa: Usually at the end ('We ate, and aft",
+  "huella": "56f16cdc0c33",
+  "por": "sesion-principal"
+ },
+ "A.conector.eventually": {
+  "estado": "arreglado",
+  "nota": "Mirado a mano en la vuelta 1. def: El revisor avisa: «finally» fits the gap and the definition too, so the key needs a note. | detras: El revisor avisa: Typically opens a sentence with a comma; mid-sentence placement (after the subject or verb) is also natural. Dice que también cabría en: «goes inside or at the end of the senten",
+  "huella": "9c6113c044c1",
+  "por": "sesion-principal"
+ },
+ "A.conector.in the end": {
+  "estado": "arreglado",
+  "nota": "Mirado a mano en la vuelta 1. detras: El revisor avisa: Typically opens a sentence with a comma; 'In the end' at the end of a sentence is also possible. Dice que también cabría en: «goes inside or at the end of the sentence».",
+  "huella": "38dbe97009ed",
+  "por": "sesion-principal"
+ },
+ "A.conector.at first": {
+  "estado": "arreglado",
+  "nota": "Mirado a mano en la vuelta 1. funcion: Lo puso en «Put ideas in order», la app dice «Say when». Dice que también cabría en: «Contrast». | detras: El revisor avisa: Also works at the end of a sentence without a comma (\"I didn't like it at first\"). Dice que también cabría en: «goes inside or at the end of the sentence».",
+  "huella": "fc307aa8a641",
+  "por": "sesion-principal"
+ },
+ "A.conector.at last": {
+  "estado": "bien-tras-mirar",
+  "nota": "Mirado a mano en la vuelta 1. funcion: Lo puso en «Put ideas in order», la app dice «Say when». | detras: El revisor avisa: Also works at the end of a sentence without a comma (\"We got there at last\"). Lo puso en «starts a new sentence, with a comma after it», la app dice «goes inside or at the end of the sentence».",
+  "huella": "f002749b5645",
+  "por": "sesion-principal"
+ },
+ "A.conector.in other words": {
+  "estado": "arreglado",
+  "nota": "Mirado a mano en la vuelta 1. funcion: Dice que también cabría en: «Sum up». | detras: Dice que también cabría en: «goes inside or at the end of the sentence».",
+  "huella": "e679ad915e16",
+  "por": "sesion-principal"
+ },
+ "A.conector.that is to say": {
+  "estado": "bien-tras-mirar",
+  "nota": "Mirado a mano en la vuelta 1. def: El revisor avisa: Correct but very formal; «that is» works equally well in the gap. | funcion: Dice que también cabría en: «Sum up». | detras: El revisor avisa: Formal register; mid-sentence use is between commas. Dice que también cabría en: «goes inside or at the end of the sentence».",
+  "huella": "0d8862e813e0",
+  "por": "sesion-principal"
+ },
+ "A.conector.in fact": {
+  "estado": "arreglado",
+  "nota": "Mirado a mano en la vuelta 1. detras: El revisor avisa: Also used between commas mid-sentence (\"It was, in fact, cheap\"). Dice que también cabría en: «goes inside or at the end of the sentence».",
+  "huella": "2087a8ded5b9",
+  "por": "sesion-principal"
+ },
+ "A.conector.as a matter of fact": {
+  "estado": "arreglado",
+  "nota": "Mirado a mano en la vuelta 1. def: El revisor avisa: Without context the sentence is ambiguous; the phrase usually answers a question or corrects an assumption, and the definition omits that. | detras: El revisor avisa: Also used between commas mid-sentence or at the end. Dice que también cabría en: «goes inside or at the end of",
+  "huella": "2d0ac5689ee6",
+  "por": "sesion-principal"
+ },
+ "A.conector.actually": {
+  "estado": "arreglado",
+  "nota": "Mirado a mano en la vuelta 1. detras: El revisor avisa: Sentence adverb; the linking use overlaps with 'in fact' and 'really'. Dice que también cabría en: «goes inside or at the end of the sentence».",
+  "huella": "30307cfba9db",
+  "por": "sesion-principal"
+ },
+ "A.conector.indeed": {
+  "estado": "arreglado",
+  "nota": "Mirado a mano en la vuelta 1. def: El revisor avisa: «really» also fits the gap and the gloss; the key needs a note. | detras: Dice que también cabría en: «goes inside or at the end of the sentence».",
+  "huella": "f910668ab851",
+  "por": "sesion-principal"
+ },
+ "A.conector.in my opinion": {
+  "estado": "arreglado",
+  "nota": "Mirado a mano en la vuelta 1. def: El revisor avisa: Several phrases in this set fit the gap equally well, so the item doesn't have one answer. | detras: Dice que también cabría en: «goes inside or at the end of the sentence».",
+  "huella": "25309af09ef2",
+  "por": "sesion-principal"
+ },
+ "A.conector.in my view": {
+  "estado": "arreglado",
+  "nota": "Mirado a mano en la vuelta 1. def: El revisor avisa: Several phrases in this set fit the gap equally well. The definition 'give your own ideas' is vague; 'give your opinion' is closer. | detras: Dice que también cabría en: «goes inside or at the end of the sentence».",
+  "huella": "bf996d521aaa",
+  "por": "sesion-principal"
+ },
+ "A.conector.from my point of view": {
+  "estado": "arreglado",
+  "nota": "Mirado a mano en la vuelta 1. def: El revisor avisa: Several phrases in this set fit the gap equally well. The definition 'the way I see it' is itself a near-synonym rather than a definition. | detras: Dice que también cabría en: «goes inside or at the end of the sentence».",
+  "huella": "103ebf619693",
+  "por": "sesion-principal"
+ },
+ "A.conector.as far as I'm concerned": {
+  "estado": "arreglado",
+  "nota": "Mirado a mano en la vuelta 1. def: El revisor avisa: Several phrases in this set fit the gap equally well. The phrase also carries a 'I don't mind' nuance that the definition doesn't mention. | detras: Lo puso en «goes inside or at the end of the sentence», la app dice «starts a new sentence, with a comma after it».",
+  "huella": "6ef8ebc0c627",
+  "por": "sesion-principal"
+ },
+ "A.conector.personally": {
+  "estado": "arreglado",
+  "nota": "Mirado a mano en la vuelta 1. def: El revisor avisa: Several phrases in this set fit the gap equally well. | funcion: El revisor avisa: Personally is a comment adverb, not a linking word for the listed functions; it fits best as opinion marker. | detras: El revisor avisa: Personally is an adverb of viewpoint and goes mid-sentenc",
+  "huella": "606eeb8b1179",
+  "por": "sesion-principal"
+ },
+ "A.conector.as for": {
+  "estado": "bien-tras-mirar",
+  "nota": "Mirado a mano en la vuelta 1. frase: El revisor avisa: 'Unlike' also works as a contrast ('Unlike her brother, he's a chef'). 'Apart from' and 'instead of' do not fit the meaning. Dice que también valdría: «unlike». | def: El revisor avisa: 'Regarding' and 'Concerning' also fit the gap, though they are more formal. Several answe",
+  "huella": "0e4deb5f49c1",
+  "por": "sesion-principal"
+ },
+ "A.conector.regarding": {
+  "estado": "arreglado",
+  "nota": "Mirado a mano en la vuelta 1. def: El revisor avisa: En este hueco encajan igual «about», «concerning» y «with regard to»; la frase no separa «regarding» de «with regard to» (ver siguiente ítem).",
+  "huella": "61c7f6f9b05a",
+  "por": "sesion-principal"
+ },
+ "A.conector.with regard to": {
+  "estado": "arreglado",
+  "nota": "Mirado a mano en la vuelta 1. def: El revisor avisa: En esta frase «regarding» y «about» dan el mismo sentido; el hueco no distingue «with regard to» de «regarding» (ambas son formales).",
+  "huella": "0f25a3ad3944",
+  "por": "sesion-principal"
+ },
+ "A.conector.unfortunately": {
+  "estado": "arreglado",
+  "nota": "Mirado a mano en la vuelta 1. def: El revisor avisa: 'Sadly' and 'Regrettably' fit the gap and the definition equally well. | detras: El revisor avisa: Sentence adverb; it can also go mid-sentence after the subject, but the usual position is at the start with a comma.",
+  "huella": "59456d08b08b",
+  "por": "sesion-principal"
+ },
+ "A.conector.fortunately": {
+  "estado": "arreglado",
+  "nota": "Mirado a mano en la vuelta 1. def: El revisor avisa: Luckily is a near-synonym that fits equally well; if the exercise accepts only one, the gap needs a more specific context. | detras: El revisor avisa: Sentence adverb; it can also go mid-sentence after the subject, but the usual position is at the start with a comma.",
+  "huella": "26b9b9a704ac",
+  "por": "sesion-principal"
+ },
+ "A.conector.to sum up": {
+  "estado": "arreglado",
+  "nota": "Mirado a mano en la vuelta 1. def: El revisor avisa: The definition says 'you give the main points at the end', which fits 'To sum up' and 'In summary' best. But 'we need more time' is a conclusion, not a summary of main points. 'To sum up' is a summary, so the sentence is only loosely natural; 'In conclusion' or 'So' would fit ",
+  "huella": "6c4a2a95ac55",
+  "por": "sesion-principal"
+ },
+ "A.conector.in conclusion": {
+  "estado": "arreglado",
+  "nota": "Mirado a mano en la vuelta 1. def: El revisor avisa: 'All things considered' is not a formal opener for a last paragraph; 'To conclude' fits the definition and the gap, so the exercise may accept more than one answer.",
+  "huella": "c9f0b0dd08f5",
+  "por": "sesion-principal"
+ },
+ "A.conector.in short": {
+  "estado": "arreglado",
+  "nota": "Mirado a mano en la vuelta 1. def: El revisor avisa: 'Briefly' is an adverb and would not fit the sentence frame as naturally; 'In a word' is a bit informal and may not fit 'it was a disaster' well. | detras: Dice que también cabría en: «goes inside or at the end of the sentence».",
+  "huella": "ab784ccb3820",
+  "por": "sesion-principal"
+ },
+ "A.conector.all in all": {
+  "estado": "arreglado",
+  "nota": "Mirado a mano en la vuelta 1. def: El revisor avisa: 'Overall' and 'On balance' fit the definition and the gap equally well, so the gap is ambiguous among these. | funcion: Dice que también cabría en: «Explain or give your opinion». | detras: Dice que también cabría en: «goes inside or at the end of the sentence».",
+  "huella": "7d3bd91ac2be",
+  "por": "sesion-principal"
+ },
+ "A.conector.on the whole": {
+  "estado": "arreglado",
+  "nota": "Mirado a mano en la vuelta 1. def: El revisor avisa: «Overall» y «generally» encajan igual al inicio de la frase; la frase no distingue «on the whole» de esos sinónimos. | funcion: Lo puso en «Explain or give your opinion», la app dice «Sum up». | detras: Dice que también cabría en: «goes inside or at the end of the sentence».",
+  "huella": "efc88b81e7aa",
+  "por": "sesion-principal"
+ },
+ "A.conector.overall": {
+  "estado": "arreglado",
+  "nota": "Mirado a mano en la vuelta 1. def: El revisor avisa: Several phrases here fit the definition and the gap equally well, so the question is ambiguous. | funcion: Dice que también cabría en: «Explain or give your opinion». | detras: Dice que también cabría en: «goes inside or at the end of the sentence».",
+  "huella": "744b5cea63e1",
+  "por": "sesion-principal"
+ },
+ "A.conector.in general": {
+  "estado": "arreglado",
+  "nota": "Mirado a mano en la vuelta 1. def: El revisor avisa: The definition 'in most cases' fits 'Generally speaking' and 'As a rule' just as well; 'in general' here is ambiguous. | funcion: Lo puso en «Explain or give your opinion», la app dice «Sum up». | detras: Dice que también cabría en: «goes inside or at the end of the sentence».",
+  "huella": "70a5d62980c7",
+  "por": "sesion-principal"
+ },
+ "A.conector.generally speaking": {
+  "estado": "arreglado",
+  "nota": "Mirado a mano en la vuelta 1. def: El revisor avisa: 'In general' and 'As a rule' fit the definition and the gap equally well, so the question is ambiguous. | funcion: Lo puso en «Explain or give your opinion», la app dice «Sum up». | detras: El revisor avisa: Mid-sentence use is rare and less natural than at the start. Dice que",
+  "huella": "b1e534b0bf37",
+  "por": "sesion-principal"
+ },
+ "D.conectores.0": {
+  "estado": "bien-tras-mirar",
+  "nota": "Mirado a mano en la vuelta 1.",
+  "huella": "b5e014655b6e",
+  "por": "sesion-principal"
+ },
+ "D.conectores.22": {
+  "estado": "bien-tras-mirar",
+  "nota": "Mirado a mano en la vuelta 1.",
+  "huella": "cdb050f80683",
+  "por": "sesion-principal"
+ },
+ "D.conectores.23": {
+  "estado": "bien-tras-mirar",
+  "nota": "Mirado a mano en la vuelta 1.",
+  "huella": "25a87d104653",
+  "por": "sesion-principal"
+ },
+ "D.conectores.25": {
+  "estado": "bien-tras-mirar",
+  "nota": "Mirado a mano en la vuelta 1.",
+  "huella": "6f27c41dd099",
+  "por": "sesion-principal"
+ },
+ "D.conectores.29": {
+  "estado": "bien-tras-mirar",
+  "nota": "Mirado a mano en la vuelta 1.",
+  "huella": "dc1839bc6e93",
+  "por": "sesion-principal"
+ },
+ "D.conectores.parrafo.0": {
+  "estado": "bien-tras-mirar",
+  "nota": "Mirado a mano en la vuelta 1.",
+  "huella": "7c04ac471d91",
+  "por": "sesion-principal"
+ }
+}

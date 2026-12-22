@@ -32,7 +32,7 @@ const PARRAFOS: readonly Parrafo[] = [
       { opciones: ['To begin with', 'In conclusion', 'As a result', 'On the contrary'], regla: 'The first reason in a list: to begin with.' },
       { opciones: ['In addition', 'However', 'Instead', 'Otherwise'], regla: 'Another advantage: in addition.' },
       { opciones: ['such as', 'for example of', 'as for', 'so as'], regla: 'such as + examples.' },
-      { opciones: ['As soon as', 'By the time', 'Until', 'In case'], regla: 'as soon as = immediately after you can do it.' },
+      { opciones: ['As soon as', 'Before', 'Until', 'In case'], regla: 'as soon as = immediately after you can do it.' },
       { opciones: ['unless', 'if', 'as long as', 'whether'], regla: 'unless = if not: if you don’t make mistakes, you won’t improve.' },
     ],
   },

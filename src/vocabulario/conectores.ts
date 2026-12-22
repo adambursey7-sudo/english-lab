@@ -14,7 +14,7 @@ export const DETRAS = {
   coma: 'starts a new sentence, with a comma after it',
   verbo: '+ verb',
   dentro: 'goes inside or at the end of the sentence',
-  dos: '+ subject + verb, or + -ing',
+  dos: '+ subject + verb, a noun or -ing',
 } as const;
 export type Detras = keyof typeof DETRAS;
 

@@ -607,14 +607,20 @@ function tableroTipos(palabras: Ficha[], todas: Ficha[], azar: Azar): Grupo[] | 
 }
 
 /** Los que hacen dos cosas (since: causa y tiempo; finally: orden, tiempo y cierre): cabrían en dos grupos. */
-const DOS_USOS = new Set(['since', 'while', 'in case', 'otherwise', 'even if', 'whether', 'then', 'finally', 'lastly', 'above all', 'on the one hand', 'according to', 'as for', 'regarding', 'with regard to', 'indeed', 'namely', 'unfortunately', 'fortunately', 'apart from', 'instead', 'instead of', 'rather than', 'unlike', 'similarly', 'likewise', 'not only', 'until', 'though', 'in the end', 'eventually']);
+const DOS_USOS = new Set(['since', 'while', 'in case', 'otherwise', 'even if', 'whether', 'then', 'finally', 'lastly', 'above all', 'on the one hand', 'according to', 'as for', 'regarding', 'with regard to', 'indeed', 'namely', 'unfortunately', 'fortunately', 'apart from', 'instead', 'instead of', 'rather than', 'unlike', 'similarly', 'likewise', 'not only', 'until', 'though', 'in the end', 'eventually',
+  // Revisión total (22/12): también se leen como «Add an idea» o «Contrast».
+  'in fact', 'as a matter of fact', 'actually']);
 
-/** Conectores: cuatro funciones distintas. Orden y tiempo nunca juntos (first of all / at first). */
+/** Funciones que no salen en el mismo tablero: orden y tiempo (first of all / at first); opinión y resumen
+ * (on the whole / in my opinion, in conclusion: revisión total del 22/12). */
+const NUNCA_JUNTAS: [Funcion, Funcion][] = [['time', 'order'], ['clarify', 'sum']];
+
+/** Conectores: cuatro funciones distintas que no se confundan. */
 function tableroUsos(palabras: Ficha[], azar: Azar): Grupo[] | null {
   const deUso = (f: Funcion) => palabras.filter((p) => !DOS_USOS.has(p.id) && conector(p.id)?.hace === f);
   const usos: Funcion[] = [];
   for (const f of barajar(Object.keys(FUNCIONES) as Funcion[], azar)) {
-    if (usos.length < 4 && deUso(f).length >= POR_GRUPO && !(f === 'time' && usos.includes('order')) && !(f === 'order' && usos.includes('time'))) usos.push(f);
+    if (usos.length < 4 && deUso(f).length >= POR_GRUPO && !NUNCA_JUNTAS.some(([a, b]) => (f === a && usos.includes(b)) || (f === b && usos.includes(a)))) usos.push(f);
   }
   return usos.length === 4 ? usos.map((f) => ({ titulo: FUNCIONES[f], palabras: barajar(deUso(f), azar).slice(0, POR_GRUPO) })) : null;
 }

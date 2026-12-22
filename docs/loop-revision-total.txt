@@ -247,7 +247,12 @@ REGLAS
 ================================================================================
 DECISIONES TOMADAS SIN ADAM
 ================================================================================
-(vacío)
+1. (22/12, vuelta 1) En «Complete the sentence», los conectores que van con coma o dentro de la frase (however, in my
+   opinion, as well, finally…) ya no se juegan contra otros conectores sueltos, sino contra los que no caben ahí por
+   estructura (despite, because of, in order to…). Motivo: en una frase corta sin contexto casi cualquier otro conector
+   suelto también vale; quitar parejas una a una no se acababa nunca (al quitar unas aparecían otras). El significado se
+   sigue practicando en Match up, True or false, Fill the paragraph y el tema de gramática. Se puede deshacer en
+   vecinasDeFrase (src/vocabulario/formas.ts) si Adam prefiere otra cosa, pero entonces hay que escribir frases con más contexto.
 
 ================================================================================
 ESTADO
@@ -267,7 +272,28 @@ VUELTA 0 HECHA (22/12): rama loop/revision-total (ya estaba al día con origin/m
   republicar con publish_files y slug 8ecd54a7-dbc7-4a01-8222-c5004f578e9e). Mapa de avance: array PARTES en su script.
 - ERRORES.txt empezado.
 
-SIGUIENTE: bloque 1, vuelta de CONECTORES. Hace falta un script que saque las preguntas tal como las monta cada juego
+VUELTA 1 HECHA (22/12): CONECTORES. Cuaderno: A 119/638, D 38/186, nada por mirar.
+- scripts/tanda-conectores.mjs: por conector #frase (contra TODAS las falsas posibles), #def, #funcion, #detras; y el
+  tema de gramática (elegir, reescribir, huecos de los párrafos). La huella de cada pregunta lleva la pregunta tal como
+  sale (si cambian frase u opciones, se vuelve a preguntar). Revisor: encargo nuevo «clasificar»; solo cuenta como
+  alternativa lo que el juego puede ofrecer de verdad (opciones / categorías / candidatas).
+- OJO con el revisor: con 40 opciones a la vez haiku no es constante, y su campo «problem» mete mucho ruido
+  (comentarios que confirman la buena). La sesión principal tiene que leer «Dice que también valdría» y las
+  disagreements de la casilla principal; el resto se mira por encima.
+- Arreglos: ver ERRORES.txt (vuelta 1) y DECISIONES 1. vecinasDeFrase en formas.ts; 175 parejas «=» al final de
+  conectores.txt; DOS_USOS + NUNCA_JUNTAS en motor.ts (Four groups); DETRAS.dos; 11 definiciones y 3 frases; párrafo
+  de cocina (By the time → Before). Prueba nueva src/vocabulario/conectores-revision.test.ts. 811 pruebas OK, typecheck OK.
+- Al marcar a mano: cuaderno.mjs --marcar con un JSON {id: {estado, nota, huella, por}} (ver tandas/conectores-a-mano.json).
+- Pendiente del bloque 1 para conectores: jugarlos en móvil (va con la vuelta de «jugar cada actividad nueva»).
+
+SIGUIENTE: bloque 1, segunda vuelta: JUEGOS CON FRASES (Complete the sentence, Which preposition?, Build the phrasal
+verb, Word families) con unidades 4, 5 y 6, phrasal verbs, preposiciones y expresiones, frase a frase y a ciegas.
+Hacer scripts/tanda-frases.mjs al estilo de tanda-conectores (opciones reales: opcionesFrase, opcionesPreposicion,
+lo de phrasal y familias; mirar Juegos.tsx líneas ~155-165). Marcar en las líneas C.palabra.<id> SOLO lo de frase/def
+(el audio va en el bloque 4): poner en la nota «falta audio» o crear sub-estado. Revisar con cuidado: ~2.000 palabras,
+máximo 1.500 por vuelta → partir en dos vueltas si hace falta.
+
+(Antes) SIGUIENTE: bloque 1, vuelta de CONECTORES. Hace falta un script que saque las preguntas tal como las monta cada juego
 (con sus opciones, usando las funciones de la app y semilla fija) para los 119 conectores: frase de cada uno en
 Complete the sentence / Four groups / lo que salga, «qué lleva detrás», el tema de gramática Linking words (preguntas y
 Fill the paragraph) y los tres del writing. Pasarlas por el revisor, mirar a mano lo que no coincida, arreglar, marcar.

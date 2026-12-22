@@ -20,13 +20,23 @@ const huella = (x) => createHash('sha1').update(JSON.stringify(x)).digest('hex')
 const viejo = existsSync(RUTA) ? JSON.parse(readFileSync(RUTA, 'utf8')) : { lineas: {} };
 
 if (args[0] === '--marcar') {
-  const marcas = JSON.parse(readFileSync(args[1], 'utf8'));
+  // «A.conector.although#frase» y «…#funcion» van a la misma línea: por mirar si alguna lo está.
+  const sueltas = JSON.parse(readFileSync(args[1], 'utf8'));
+  const marcas = {};
+  for (const [sub, m] of Object.entries(sueltas)) {
+    const [id, que] = sub.split('#');
+    const j = (marcas[id] ??= { estado: 'coincide', notas: [], huella: m.huella, por: m.por });
+    if (m.estado !== 'coincide') { j.estado = m.estado; j.notas.push(`${que ? que + ': ' : ''}${m.nota}`); }
+  }
+  for (const m of Object.values(marcas)) m.nota = m.notas.join(' | ');
   let n = 0;
   for (const [id, m] of Object.entries(marcas)) {
     const l = viejo.lineas[id];
     if (!l) { console.log(`¡No existe ${id}!`); continue; }
     if (!ESTADOS.has(m.estado)) { console.log(`¡Estado raro en ${id}: ${m.estado}!`); continue; }
     if (m.huella && m.huella !== l.huella) { console.log(`Saltada ${id}: la revisaron con otro contenido.`); continue; }
+    // Lo que ya se miró a mano con este mismo contenido no vuelve a «por mirar» por repetir el revisor.
+    if (m.estado === 'por-mirar' && ['bien-tras-mirar', 'arreglado'].includes(l.estado) && m.huella === l.huella) continue;
     Object.assign(l, { estado: m.estado, nota: m.nota ?? l.nota, por: m.por ?? l.por, fecha: new Date().toISOString().slice(0, 10) });
     n++;
   }

@@ -2,6 +2,7 @@
 // verdad en el hueco y se buscan opciones falsas en esa misma forma (approached, arrived, escaped…), sin conjugar nada
 // por regla: solo valen formas que ya están escritas en la frase de otra palabra.
 import { vecinas, VOCABULARIO, type Ficha } from './datos';
+import { conector } from './conectores';
 import { barajar, distractores, normaliza, primera, seConfunden, tapada, variantes, type Azar } from './motor';
 
 /** «s» (plural o tercera persona), «ing», «ed» (pasado y participio iguales), «pas» o «par» si el verbo los distingue. */
@@ -32,8 +33,21 @@ const clases = new Map(VOCABULARIO.palabras.map((p) => [p, p.formas ? null : cla
 /** «ed» vale para cualquiera de los dos pasados; «went» y «gone», no. */
 const mismaClase = (a: Clase, b: Clase) => a === b || (b === 'ed' && (a === 'pas' || a === 'par'));
 
+/**
+ * Las palabras entre las que se buscan las falsas de una frase. Los conectores que van con coma o dentro de la frase
+ * (however, in my opinion, as well) se juegan contra los que no caben ahí por estructura (despite, because of, in order to):
+ * en una frase corta, sin contexto, casi cualquier otro conector suelto también valía (revisión total del 22/12).
+ * Fuera «hence» y «namely», que también pueden abrir una frase.
+ */
+export function vecinasDeFrase(p: Ficha, todas: Ficha[] = vecinas(p)): Ficha[] {
+  const suelto = (d?: string) => d === 'coma' || d === 'dentro';
+  if (!suelto(conector(p.id)?.detras)) return todas;
+  return todas.filter((q) => { const d = conector(q.id)?.detras; return (d === 'nombre' || d === 'verbo') && q.id !== 'hence' && q.id !== 'namely'; });
+}
+
 /** Cuatro opciones para «Complete the sentence»: la que falta y tres en su misma forma que no se confunden con ella. */
-export function opcionesFrase(p: Ficha, azar: Azar = Math.random, todas: Ficha[] = vecinas(p)): string[] {
+export function opcionesFrase(p: Ficha, azar: Azar = Math.random, vecinasDe: Ficha[] = vecinas(p)): string[] {
+  const todas = vecinasDeFrase(p, vecinasDe);
   const buena = respuesta(p);
   const clase = clases.get(p);
   const fuera: Ficha[] = [];

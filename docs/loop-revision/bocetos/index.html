@@ -47,6 +47,21 @@ ul{padding-inline-start:20px}li{margin:3px 0}
   <h2>Vueltas</h2>
 
   <section class="vuelta">
+    <h3>Vuelta 1 · Conectores: aquí estaban tus errores</h3>
+    <div class="fecha">22 de diciembre</div>
+    <p>Los 119 conectores, en todos los juegos donde salen. A cada frase le puse delante <b>todas</b> las opciones falsas que el juego le puede sacar, no una muestra.</p>
+    <div class="err"><b>Se daban por malas respuestas buenas, en 44 conectores.</b> Los que hacen lo mismo nunca salían juntos, pero las falsas venían de otros grupos y las frases son cortas, sin contexto:<br>
+    «_____, she is right.» buena <i>In my opinion</i> · también valían <i>In fact, Overall, On the whole…</i><br>
+    «It was raining. _____, we went out.» buena <i>Nevertheless</i> · también valía <i>In the end</i><br>
+    «He spoke slowly _____ we could understand.» buena <i>so that</i> · también valía <i>so</i></div>
+    <p><b>Primer arreglo:</b> separar cada pareja comprobada (170). No bastó: al quitar unas aparecían otras.</p>
+    <div class="ok"><b>Cómo queda:</b> los conectores que van con coma o dentro de la frase se juegan contra otros que no caben ahí por estructura. «_____, she is right.» → <i>In my opinion / Despite / Because of / In order to</i>. Solo vale uno. Los que unen dos partes (<i>although, because, unless…</i>) siguen por el significado, sin las parejas dudosas. El significado se sigue practicando en Match up, True or false, Fill the paragraph y el tema de gramática.</div>
+    <p><b>Esto lo he decidido sin ti.</b> Si prefieres que se sigan eligiendo por el significado, hay que escribir frases con más contexto: dímelo y lo cambio.</p>
+    <p><b>Además:</b> tres frases reescritas (<i>when, apart from, in addition</i>), once definiciones flojas («for the reason of» no es inglés natural; «for instance» hablaba de «the other one»), «Four groups» sin conectores que caben en dos grupos ni «resumen» junto a «opinión», y una opción del párrafo de cocina que también valía.</p>
+    <p><b>Para que no vuelva:</b> una prueba automática nueva que falla si un conector suelto vuelve a tener de falso otro que cabe en su sitio. Las 811 pruebas pasan.</p>
+  </section>
+
+  <section class="vuelta">
     <h3>Vuelta 0 · Mapa y punto de partida</h3>
     <div class="fecha">22 de diciembre</div>
     <p><b>Cómo estaba todo antes de tocar nada:</b> las 809 pruebas automáticas pasan, la app compila sin errores, el repaso automático de los exámenes no da errores (54 avisos menores, casi todos de letras correctas poco repartidas) y el de los juegos tampoco. Ojo: estas comprobaciones miran la forma, no si el inglés está bien; por eso no cuentan como revisión.</p>
@@ -67,10 +82,10 @@ ul{padding-inline-start:20px}li{margin:3px 0}
 <script>
 {
   const PARTES = [
-    { k: 'A', nombre: 'Lo nuevo', color: '#b24d1a', total: 638, hecho: 0 },
+    { k: 'A', nombre: 'Lo nuevo', color: '#b24d1a', total: 638, hecho: 119 },
     { k: 'B', nombre: 'Los 16 juegos, jugados', color: '#2a6390', total: 97, hecho: 0 },
     { k: 'C', nombre: 'Las palabras', color: '#3f6b2f', total: 7546, hecho: 0 },
-    { k: 'D', nombre: 'Gramática', color: '#85600c', total: 186, hecho: 0 },
+    { k: 'D', nombre: 'Gramática', color: '#85600c', total: 186, hecho: 38 },
     { k: 'E', nombre: 'Exámenes (preguntas)', color: '#6b3760', total: 8103, hecho: 0 },
     { k: 'F', nombre: 'Lo de alrededor', color: '#1d3557', total: 11, hecho: 0 },
   ];

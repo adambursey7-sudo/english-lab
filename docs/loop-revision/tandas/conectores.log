@@ -1,0 +1,242 @@
+504 preguntas, 490 ya en caché, 14 por resolver con haiku.
+(node:31012) [DEP0190] DeprecationWarning: Passing args to a child process with shell option true can lead to security vulnerabilities, as the arguments are not escaped, only concatenated.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+palabra 8/8
+elegir 6/6
+✘ A.conector.also#frase: El revisor avisa: Minor: 'also' comes before 'some' with the verb left out. 'and also speaks some Italian' reads more naturally.
+✘ A.conector.also#def: El revisor avisa: Elliptical: "speaks French and also some Italian" is slightly awkward. "and also speaks some Italian" is more natural.
+✘ A.conector.also#detras: El revisor avisa: The list mixes what follows the word with where it goes. 'also' sits directly before the main verb (she also plays). Lo puso en «+ verb», la app dice «goes inside or at the end of the sentence». Dice que también cabría en: «starts a new sentence, with a comma after it».
+✘ A.conector.as well#def: El revisor avisa: "too" fits the definition and the gap equally well. "Also" cannot go at the end, so the gap is ambiguous between "as well" and "too".
+✘ A.conector.as well#detras: El revisor avisa: 'as well' normally goes at the end of the clause (she plays tennis as well). It is not followed by a verb. Dice que también cabría en: «starts a new sentence, with a comma after it».
+✘ A.conector.besides#def: El revisor avisa: "besides" is the most natural choice in speech. "moreover" and "furthermore" also fit but are formal, so the gap does not single out one answer.
+✘ A.conector.besides#funcion: El revisor avisa: Often used to add a further reason or opinion (I'm not going; besides, it's raining). Dice que también cabría en: «Give a reason», «Explain or give your opinion».
+✘ A.conector.besides#detras: El revisor avisa: Only the linking use is considered here. As a preposition (besides tennis) it takes a noun or -ing. Dice que también cabría en: «goes inside or at the end of the sentence».
+✘ A.conector.moreover#def: El revisor avisa: Several linking words fit the gap equally well, so the item does not discriminate. Acceptable only if the key lists all of them.
+✘ A.conector.moreover#funcion: El revisor avisa: Common in essays to add a supporting argument, which can also state a reason. Dice que también cabría en: «Give a reason».
+✘ A.conector.furthermore#def: El revisor avisa: Several linking words fit equally well. The gap does not single out "furthermore".
+✘ A.conector.furthermore#funcion: El revisor avisa: Common in essays to add a supporting argument, which can also state a reason. Dice que también cabría en: «Give a reason».
+✘ A.conector.in addition#def: El revisor avisa: Several linking words fit equally well. The gap does not single out "in addition".
+✘ A.conector.what's more#def: El revisor avisa: "what's more" is the best fit for the "stronger point" definition, but "moreover" and "furthermore" also fit the sentence.
+✘ A.conector.on top of that#def: El revisor avisa: "usually bad" describes a tendency, not the meaning. "on top of that" can also add a neutral or positive point. "what's more" and "besides" also fit the gap.
+✘ A.conector.apart from#def: El revisor avisa: The sentence only works with the "except" sense; the "in addition to" sense of "apart from" does not fit here. "except for" also fits the gap equally well.
+✘ A.conector.apart from#detras: Dice que también cabría en: «starts a new sentence, with a comma after it».
+✘ A.conector.in addition to#def: El revisor avisa: "as well as" matches the definition almost word for word and fits the gap. "besides" and "apart from" also fit, so the gap does not single out one answer.
+✘ A.conector.in addition to#detras: El revisor avisa: Sentence-initial use ('In addition to X, ...') is common, so the 'starts a new sentence' category also fits. Dice que también cabría en: «starts a new sentence, with a comma after it».
+✘ A.conector.as well as#detras: Dice que también cabría en: «+ subject + verb, a noun or -ing».
+✘ A.conector.not only#detras: El revisor avisa: Depends on the sentence: inverted after it at the start (Not only did she...), or placed before a verb or noun in the middle (She not only sings but also plays). Lo puso en «+ subject + verb», la app dice «goes inside or at the end of the sentence». Dice que también cabría en: «+ verb», «+ noun or -ing», «+ subject + verb, a noun or -ing».
+✘ A.conector.along with#def: El revisor avisa: «together with» también encaja en la frase y en la definición.
+✘ A.conector.along with#detras: Dice que también cabría en: «starts a new sentence, with a comma after it», «+ subject + verb, a noun or -ing».
+✘ A.conector.similarly#def: El revisor avisa: «Likewise» encaja igual de bien al principio de la frase; la pregunta es ambigua.
+✘ A.conector.likewise#def: El revisor avisa: «Do the same» también es natural aquí, aunque no es exactamente la definición.
+✘ A.conector.likewise#detras: El revisor avisa: At the end it means 'in the same way' (I did likewise), which is more a manner adverb than a linking word. Dice que también cabría en: «goes inside or at the end of the sentence».
+✘ A.conector.but#def: El revisor avisa: «Yet» encaja en la frase y en la definición («I called her, yet she didn't answer»). «Though» también es posible, aunque menos natural con coma.
+✘ A.conector.but#detras: Dice que también cabría en: «+ noun or -ing», «+ subject + verb, a noun or -ing».
+✘ A.conector.however#def: El revisor avisa: La definición usa «but», así que «But» al inicio de la frase también encaja; la pregunta es ambigua.
+✘ A.conector.however#detras: Dice que también cabría en: «goes inside or at the end of the sentence».
+✘ A.conector.although#frase: El revisor avisa: The sentence is identical to the "even though" item. In this gap "even though" and "though" also work, but neither is an option here, so the item is still unambiguous. Changing one of the two sentences would avoid confusion.
+✘ A.conector.although#def: El revisor avisa: La frase es idéntica a la de «A.conector.even though#def»: las dos respuestas sirven para ambas preguntas. Hay que cambiar una de las dos frases.
+✘ A.conector.although#detras: El revisor avisa: Although is a subordinating conjunction: it takes a clause (+ subject + verb) and can go at the start, with a comma, or in the middle or end. It is not followed by a noun or -ing, so the answer is correct only as a sentence opener. Lo puso en «starts a new sentence, with a comma after it», la app dice «+ subject + verb». Dice que también cabría en: «goes inside or at the end of the sentence», «+ subject + verb, a noun or -ing».
+✘ A.conector.though#detras: El revisor avisa: Though works like although in clause position, but it is the usual choice at the end of a sentence ("It was cold. I went out, though."), where although is less natural. Also has the sentence-initial use with a comma. Lo puso en «goes inside or at the end of the sentence», la app dice «+ subject + verb». Dice que también cabría en: «starts a new sentence, with a comma after it», «+ subject + verb, a noun or -ing».
+✘ A.conector.even though#frase: El revisor avisa: The sentence is identical to the "although" item. "Although" and "though" are also correct here but are not options, so the item works. Students who see both items may be confused, so one sentence should be changed.
+✘ A.conector.even though#def: El revisor avisa: La frase es idéntica a la de «A.conector.although#def»; «although» y «though» encajan igual. Hay que cambiar una de las dos frases.
+✘ A.conector.even though#detras: El revisor avisa: Even though is followed by a clause, so the correct pattern is + subject + verb. It can also start the sentence with a comma or sit in the middle or end. Dice que también cabría en: «starts a new sentence, with a comma after it», «goes inside or at the end of the sentence», «+ subject + verb, a noun or -ing».
+✘ A.conector.despite#frase: El revisor avisa: Ambiguous: "We went out in spite of the rain" is equally natural. Both express the same concession.
+✘ A.conector.despite#def: El revisor avisa: La definición es una paráfrasis algo libre («without being stopped by something»); «in spite of» encaja igual en el hueco.
+✘ A.conector.despite#detras: Dice que también cabría en: «+ subject + verb, a noun or -ing».
+✘ A.conector.in spite of#frase: El revisor avisa: Ambiguous: "Despite the rain, we went out" is equally natural. Same pair as the 'despite' item.
+✘ A.conector.in spite of#def: El revisor avisa: The definition 'despite' is a synonym, so 'Despite' fits equally well. Two answers fit the gap.
+✘ A.conector.in spite of#detras: El revisor avisa: In spite of takes a noun or -ing only, never a clause directly ("in spite of it raining" is fine, "in spite of it rained" is wrong). Like despite, it can take the fact that + clause, which is a noun phrase, so the subject + verb option is only correct with that construction. Dice que también cabría en: «+ subject + verb, a noun or -ing».
+✘ A.conector.whereas#frase: El revisor avisa: "while" also fits as a contrast between two clauses here, so the gap has two valid answers.
+✘ A.conector.whereas#def: El revisor avisa: 'While' also fits the gap with the same contrastive meaning, so the item is not unique.
+✘ A.conector.whereas#detras: El revisor avisa: Formal. Mid-sentence it sits between two clauses; sentence-initial use with a comma is also correct, so the category is not exclusive. Dice que también cabría en: «starts a new sentence, with a comma after it».
+✘ A.conector.while#frase: El revisor avisa: "whereas" also fits as a contrast here, so the gap has two valid answers.
+✘ A.conector.while#def: El revisor avisa: 'Whereas' also fits the gap and the definition equally well.
+✘ A.conector.while#detras: El revisor avisa: Also starts a clause in mid-sentence (contrast or time). Sentence-initial 'While…,' is common too. Dice que también cabría en: «starts a new sentence, with a comma after it».
+✘ A.conector.nevertheless#frase: El revisor avisa: Cross-item: 'nonetheless' (a synonym) fits this gap too and appears as the answer of another item with the same sentence. Only an issue if both appear in the same exam.
+✘ A.conector.nevertheless#def: El revisor avisa: 'Nonetheless' is an exact synonym and fits the gap. 'However' is looser (contrast) but could fit; the definition 'despite what has just been said' matches 'nevertheless' and 'nonetheless' best.
+✘ A.conector.nevertheless#funcion: Dice que también cabría en: «Sum up».
+✘ A.conector.nevertheless#detras: El revisor avisa: Formal. Typically sentence-initial with a comma; can also go mid-sentence between commas, or at the end after a comma. Dice que también cabría en: «goes inside or at the end of the sentence».
+✘ A.conector.nonetheless#frase: El revisor avisa: Cross-item: 'nevertheless' (a synonym) fits this gap too and appears as the answer of another item with the same sentence. Only an issue if both appear in the same exam.
+✘ A.conector.nonetheless#def: El revisor avisa: 'Nevertheless' is an exact synonym and fits the gap equally well, so the item is not unique.
+✘ A.conector.nonetheless#funcion: Dice que también cabría en: «Sum up».
+✘ A.conector.nonetheless#detras: El revisor avisa: Formal. Typically sentence-initial with a comma; can also go mid-sentence between commas. Dice que también cabría en: «goes inside or at the end of the sentence».
+✘ A.conector.even so#def: El revisor avisa: Several synonyms fit the gap and the definition equally well. The sentence is natural.
+✘ A.conector.even so#funcion: El revisor avisa: Informal to neutral; 'even so' means 'despite that'. The 'Sum up' fit is weak. Dice que también cabría en: «Sum up».
+✘ A.conector.even so#detras: El revisor avisa: Usually sentence-initial with a comma; also occurs at the end of a sentence after a comma. Dice que también cabría en: «goes inside or at the end of the sentence».
+✘ A.conector.on the one hand#def: El revisor avisa: Natural and unique given the 'On the other' that follows. The definition is accurate enough for the first of two views.
+✘ A.conector.on the one hand#detras: El revisor avisa: Always sentence-initial, followed by a comma, and paired with 'on the other hand' later. Position is firm.
+✘ A.conector.on the other hand#def: El revisor avisa: 'However' and 'whereas' also introduce the contrasting side, though 'whereas' does not fit a semicolon-plus-clause pattern in the same way. The definition 'used to give the opposite side of an argument' fits well.
+✘ A.conector.on the other hand#funcion: El revisor avisa: Used to balance two points (one hand / other hand); it is a contrast marker too, but its main use is ordering the two sides of an argument. Lo puso en «Put ideas in order», la app dice «Contrast».
+✘ A.conector.on the other hand#detras: Dice que también cabría en: «goes inside or at the end of the sentence».
+✘ A.conector.in contrast#def: El revisor avisa: 'By contrast' is an exact synonym and fits the gap. 'In comparison' is a weaker match for showing a big difference.
+✘ A.conector.in contrast#detras: Dice que también cabría en: «goes inside or at the end of the sentence».
+✘ A.conector.rather than#def: El revisor avisa: 'And not' is not an accurate definition. 'Rather than' means 'instead of' or 'as opposed to', and it is followed by a bare infinitive or -ing form, as in 'rather than take'. Dice que la definición no corresponde.
+✘ A.conector.rather than#detras: El revisor avisa: Also takes a bare infinitive ("rather than wait"), so both fit. Lo puso en «+ noun or -ing», la app dice «+ verb».
+✘ A.conector.instead#frase: El revisor avisa: Context missing: 'instead' needs an implied alternative (e.g. 'instead of taking the bus'). As written, 'Let's walk instead.' is under-specified and could confuse students.
+✘ A.conector.instead#detras: El revisor avisa: Usually at the end ("I stayed home instead"), so the sentence-start placement is less typical. Lo puso en «starts a new sentence, with a comma after it», la app dice «goes inside or at the end of the sentence».
+✘ A.conector.because#def: El revisor avisa: 'As' and 'since' also fit the gap and the definition. The item is open to more than one answer.
+✘ A.conector.because#detras: El revisor avisa: Also goes at the end of the sentence, which is a placement rule, not a grammar pattern. Dice que también cabría en: «goes inside or at the end of the sentence».
+✘ A.conector.because of#detras: Dice que también cabría en: «goes inside or at the end of the sentence».
+✘ A.conector.since#def: El revisor avisa: 'As' and 'because' also fit the gap. The item is open to more than one answer, though 'since' and 'as' suit the 'already known' sense best.
+✘ A.conector.since#detras: El revisor avisa: As a linking word for reason only. With a noun ("since Monday") it is a time preposition, not a linking word. Dice que también cabría en: «goes inside or at the end of the sentence», «starts a new sentence, with a comma after it».
+✘ A.conector.due to#def: El revisor avisa: 'Due to' after a verb ('was cancelled due to') is accepted in modern usage, but traditional style guides prefer 'because of' here. Note this in the explanation.
+✘ A.conector.due to#detras: El revisor avisa: Strictly a noun-phrase form. Before a clause it needs "due to the fact that", so "due to" alone does not take a subject + verb. Dice que también cabría en: «goes inside or at the end of the sentence».
+✘ A.conector.owing to#detras: Dice que también cabría en: «goes inside or at the end of the sentence».
+✘ A.conector.thanks to#def: El revisor avisa: "Because of you, we won" also fits; the definition does not separate them.
+✘ A.conector.thanks to#detras: El revisor avisa: Positive reasons only ("Thanks to you, I passed"). Not used with a clause. Dice que también cabría en: «goes inside or at the end of the sentence».
+✘ A.conector.on account of#def: El revisor avisa: «because of» encaja igual en el hueco. La marca «formal» de la definición no distingue «on account of» de «because of»; es un registro, no un significado.
+✘ A.conector.so#def: El revisor avisa: "Therefore" and "and so" both fit. "So" is the natural choice in this informal sentence, but the item alone does not rule out the others.
+✘ A.conector.so#funcion: El revisor avisa: 'so' is also a plain reason link in speech, but 'Give a result' is the standard function.
+✘ A.conector.so#detras: El revisor avisa: 'so' is used before a clause (so + subject + verb, e.g. 'It rained, so we stayed in') and also starts sentences with a comma. The answer is the sentence-initial use. Lo puso en «starts a new sentence, with a comma after it», la app dice «+ subject + verb».
+✘ A.conector.therefore#def: El revisor avisa: Several formal linkers fit the gap after the semicolon. The item is ambiguous unless a register or style hint is added.
+✘ A.conector.therefore#funcion: Dice que también cabría en: «Sum up».
+✘ A.conector.as a result#def: El revisor avisa: "And so" and "consequently" also fit the gap. The definition "because of what was just said" is loose: it describes a cause, while "as a result" marks the consequence.
+✘ A.conector.as a result#detras: El revisor avisa: 'As a result' can also come at the end of a clause ('The roads were closed as a result.'). Dice que también cabría en: «goes inside or at the end of the sentence».
+✘ A.conector.as a consequence#def: El revisor avisa: "As a result" and "consequently" fit equally well. Only the formal register separates them, and the definition does not state it clearly.
+✘ A.conector.as a consequence#detras: El revisor avisa: 'As a consequence' can also close a clause ('Many jobs were lost as a consequence.'). Dice que también cabría en: «goes inside or at the end of the sentence».
+✘ A.conector.consequently#def: El revisor avisa: Several formal linkers fit the gap after the semicolon. The item does not single out "consequently".
+✘ A.conector.consequently#funcion: Dice que también cabría en: «Give a reason».
+✘ A.conector.consequently#detras: Dice que también cabría en: «goes inside or at the end of the sentence».
+✘ A.conector.thus#def: El revisor avisa: Several linkers fit. The definition "formal: used to give a logical result" points to "thus", but the item cannot force it.
+✘ A.conector.thus#funcion: Dice que también cabría en: «Give a reason», «Sum up».
+✘ A.conector.thus#detras: Dice que también cabría en: «+ subject + verb, a noun or -ing».
+✘ A.conector.hence#frase: El revisor avisa: 'Hence' followed directly by a noun ('hence the delay') is stiff and unusual. 'Because of', 'due to', 'owing to' and 'on account of' fit grammatically but reverse the meaning (the delay is the effect, not the cause). A clause such as 'which caused the delay' reads more naturally.
+✘ A.conector.hence#def: El revisor avisa: "Hence the delay" is elliptical. It is acceptable in journalistic or very formal style but is unnatural in a plain sentence. A clearer version would be "…, hence the delay" with a full clause, or "…, causing the delay".
+✘ A.conector.hence#funcion: Dice que también cabría en: «Give a reason».
+✘ A.conector.hence#detras: El revisor avisa: Formal register; 'hence' is usually a sentence opener, not placed mid-sentence after a clause. Lo puso en «starts a new sentence, with a comma after it», la app dice «+ noun or -ing». Dice que también cabría en: «goes inside or at the end of the sentence».
+✘ A.conector.for this reason#def: El revisor avisa: Several linkers fit the gap. The definition is accurate, but the sentence does not require this exact phrase.
+✘ A.conector.for this reason#funcion: Lo puso en «Give a reason», la app dice «Give a result».
+✘ A.conector.that's why#def: El revisor avisa: "So" also fits the gap, but it is a general link, not the reason-focused phrase the definition describes.
+✘ A.conector.that's why#funcion: El revisor avisa: Informal, spoken register; 'that's why' is a common result marker in conversation. Dice que también cabría en: «Give a reason».
+✘ A.conector.that's why#detras: El revisor avisa: Not a formal linking word in writing; it is a spoken connector and cannot be placed mid-sentence. Lo puso en «starts a new sentence, with a comma after it», la app dice «+ subject + verb».
+✘ A.conector.so that#funcion: El revisor avisa: Purpose and reason overlap; 'so that' is purpose. Dice que también cabría en: «Give a reason».
+✘ A.conector.so that#detras: Dice que también cabría en: «goes inside or at the end of the sentence».
+✘ A.conector.in order to#def: El revisor avisa: Bare "to" also fits, but "moved to Dublin to improve" is repetitive.
+✘ A.conector.in order to#funcion: El revisor avisa: Purpose and reason overlap; 'in order to' is purpose. Dice que también cabría en: «Give a reason».
+✘ A.conector.in order to#detras: Dice que también cabría en: «starts a new sentence, with a comma after it», «goes inside or at the end of the sentence».
+✘ A.conector.so as to#funcion: El revisor avisa: Purpose and reason overlap; 'so as to' is purpose and formal. Dice que también cabría en: «Give a reason».
+✘ A.conector.so as to#detras: El revisor avisa: Starting a sentence with 'So as to' is rare. Dice que también cabría en: «goes inside or at the end of the sentence».
+✘ A.conector.in order that#def: El revisor avisa: "So that" fits the gap with the same meaning; only the "formal" label separates them.
+✘ A.conector.in order that#funcion: El revisor avisa: Purpose and reason overlap; very formal and rare in exams. Dice que también cabría en: «Give a reason».
+✘ A.conector.in order that#detras: El revisor avisa: Very formal and rare in exams. Dice que también cabría en: «goes inside or at the end of the sentence».
+✘ A.conector.in case#frase: El revisor avisa: 'when' is grammatical with a habitual meaning ('whenever it rains'). The meaning differs, but the gap is slightly ambiguous.
+✘ A.conector.in case#detras: El revisor avisa: 'in case of' + noun is a different structure, not this linker. Dice que también cabría en: «starts a new sentence, with a comma after it», «goes inside or at the end of the sentence».
+✘ A.conector.if#def: El revisor avisa: The definition is generic: it could also describe "as long as", "unless" or "provided". It should say that the first clause is a condition for the second.
+✘ A.conector.if#funcion: El revisor avisa: 'if' also means 'whether' (not a linker); 'even if' is concessive (Contrast).
+✘ A.conector.unless#def: El revisor avisa: "If not" is a simplification: "unless" means "except if" and is not a literal swap in every sentence.
+✘ A.conector.provided that#frase: El revisor avisa: La frase no tiene 'as long as' ni 'providing' entre las opciones; las alternativas de esta lista no están disponibles como tal.
+✘ A.conector.provided that#def: El revisor avisa: «as long as» y «on condition that» encajan igual en el hueco. La definición «only if» es una equivalencia aproximada: «provided that» expresa condición.
+✘ A.conector.on condition that#frase: El revisor avisa: Tense: "I paid him back" reads as something already done. "I would pay him back" or "I pay him back" fits a condition better.
+✘ A.conector.on condition that#detras: El revisor avisa: Mezcla de cosas: 'on condition that' es un conector que va dentro de la oración (o al principio, con coma), por eso se admite que vaya en ambas posiciones. Revisar si la categoría 'starts a new sentence' es realmente la más típica. Lo puso en «starts a new sentence, with a comma after it», la app dice «+ subject + verb». Dice que también cabría en: «goes inside or at the end of the sentence».
+✘ A.conector.even if#detras: Lo puso en «goes inside or at the end of the sentence», la app dice «+ subject + verb». Dice que también cabría en: «starts a new sentence, with a comma after it».
+✘ A.conector.whether#frase: El revisor avisa: Minor: "when" also makes a grammatical sentence ("I don't know when she's coming"), but with a different meaning (time, not yes/no).
+✘ A.conector.whether#def: El revisor avisa: 'if' also fits the gap and means the same here, so the item does not separate them.
+✘ A.conector.whether#detras: El revisor avisa: Como conector de 'whether ... or not' se usa dentro de la oración; no encaja con 'starts a new sentence' salvo en un uso más formal o raro. Lo puso en «goes inside or at the end of the sentence», la app dice «+ subject + verb».
+✘ A.conector.otherwise#detras: El revisor avisa: Como conector 'otherwise' suele ir al inicio de una oración con coma ('Otherwise, ...'); en medio de la oración también es posible en un uso más literario. Dice que también cabría en: «goes inside or at the end of the sentence».
+✘ A.conector.for example#detras: El revisor avisa: 'For example' suele ir al principio de una oración con coma, pero también se usa dentro o al final ('... fruits, for example.'), por lo que las dos posiciones son válidas. Dice que también cabría en: «goes inside or at the end of the sentence».
+✘ A.conector.for instance#def: El revisor avisa: 'for example' fits the gap and the definition equally well, so the item does not separate the two.
+✘ A.conector.for instance#detras: El revisor avisa: Igual que 'for example': puede ir al inicio con coma o dentro/al final de la oración. Dice que también cabría en: «goes inside or at the end of the sentence».
+✘ A.conector.such as#def: El revisor avisa: A comma before 'such as' is unusual (normally 'water sports such as surfing'). 'including' and 'like' also fit the gap and the definition.
+✘ A.conector.such as#funcion: El revisor avisa: 'Such as' se usa para dar ejemplos dentro de una frase (no al inicio de oración), por lo que la posición de esta pregunta no es la típica de la lista de funciones.
+✘ A.conector.such as#detras: El revisor avisa: 'Such as' no es un conector que vaya al inicio de una oración con coma; siempre va dentro de la frase, unido a su ejemplo. Lo puso en «goes inside or at the end of the sentence», la app dice «+ noun or -ing».
+✘ A.conector.in particular#def: El revisor avisa: 'more than the others' describes 'especially' (degree). 'in particular' means singling out one thing from a group. 'especially' and 'particularly' also fit the gap. Dice que la definición no corresponde.
+✘ A.conector.in particular#funcion: Dice que también cabría en: «Add an idea».
+✘ A.conector.in particular#detras: Lo puso en «starts a new sentence, with a comma after it», la app dice «goes inside or at the end of the sentence».
+✘ A.conector.especially#def: El revisor avisa: Overlaps with 'in particular': both fit the definition and the gap, so this item and the 'in particular' item share the same accepted answers.
+✘ A.conector.especially#funcion: Dice que también cabría en: «Add an idea», «Give a reason».
+✘ A.conector.especially#detras: El revisor avisa: Also used before a clause ("especially if..."), which the list doesn't cover.
+✘ A.conector.namely#detras: El revisor avisa: Followed by a noun phrase; the list has no plain "+ noun" option for this. Lo puso en «goes inside or at the end of the sentence», la app dice «+ noun or -ing».
+✘ A.conector.first of all#funcion: Dice que también cabría en: «Explain or give your opinion».
+✘ A.conector.firstly#funcion: Dice que también cabría en: «Explain or give your opinion».
+✘ A.conector.secondly#funcion: Dice que también cabría en: «Add an idea».
+✘ A.conector.to begin with#funcion: Dice que también cabría en: «Add an idea».
+✘ A.conector.to begin with#detras: Dice que también cabría en: «goes inside or at the end of the sentence».
+✘ A.conector.finally#def: El revisor avisa: The definition's 'last' is a loose paraphrase of the sequence sense; the main sense is 'after a long time or delay'.
+✘ A.conector.finally#detras: Dice que también cabría en: «goes inside or at the end of the sentence».
+✘ A.conector.above all#detras: Lo puso en «goes inside or at the end of the sentence», la app dice «starts a new sentence, with a comma after it».
+✘ A.conector.when#frase: El revisor avisa: Con 'as soon as' o 'by the time' la frase cambia de sentido pero sigue siendo gramatical y casi natural; 'by the time' apunta a un momento anterior, no encaja del todo con la idea de salir del cine.
+✘ A.conector.when#def: El revisor avisa: «as» encaja también («It was raining as we left the cinema»).
+✘ A.conector.when#detras: El revisor avisa: 'When' is a subordinating conjunction introducing a clause; it does not work as a sentence-initial linking adverb with a comma after it, so this category as a linking word is not a fit. Its position is before a subject + verb clause.
+✘ A.conector.before#detras: El revisor avisa: La categoría combinada «+ subject + verb, a noun or -ing» solapa con «+ subject + verb» y «+ noun or -ing»; conviene separarla o quitarla. Lo puso en «+ subject + verb», la app dice «+ subject + verb, a noun or -ing». Dice que también cabría en: «+ noun or -ing», «goes inside or at the end of the sentence».
+✘ A.conector.after#detras: El revisor avisa: Como adverbio va al final («He left soon after»); la categoría combinada solapa con las otras dos. Lo puso en «+ subject + verb», la app dice «+ subject + verb, a noun or -ing». Dice que también cabría en: «+ noun or -ing», «goes inside or at the end of the sentence».
+✘ A.conector.after that#def: El revisor avisa: The gap also takes 'then' and 'afterwards' (and 'then' is the commonest choice), so the sentence does not single out 'after that'.
+✘ A.conector.after that#funcion: Lo puso en «Put ideas in order», la app dice «Say when».
+✘ A.conector.after that#detras: Dice que también cabría en: «goes inside or at the end of the sentence».
+✘ A.conector.then#detras: Lo puso en «starts a new sentence, with a comma after it», la app dice «goes inside or at the end of the sentence».
+✘ A.conector.as soon as#detras: El revisor avisa: «as soon as possible» va al final como adverbio, no como conjunción con sujeto y verbo. Dice que también cabría en: «goes inside or at the end of the sentence».
+✘ A.conector.until#detras: El revisor avisa: Con sustantivo funciona como preposición («until Monday»); la categoría combinada solapa con las otras dos. Lo puso en «+ subject + verb», la app dice «+ subject + verb, a noun or -ing». Dice que también cabría en: «+ noun or -ing».
+✘ A.conector.by the time#funcion: El revisor avisa: by the time is a time conjunction (until a moment), not a connector of ideas; 'Say when' fits best. 'Set a condition' and 'Give a result' do not apply.
+✘ A.conector.by the time#detras: Dice que también cabría en: «+ subject + verb, a noun or -ing».
+✘ A.conector.meanwhile#def: El revisor avisa: 'In the meantime' also fits this gap ('In the meantime, make the sauce'), so items meanwhile and in the meantime overlap.
+✘ A.conector.meanwhile#funcion: El revisor avisa: Meanwhile means 'at the same time', so 'Say when' is its main use; it can also add a parallel idea. Dice que también cabría en: «Add an idea».
+✘ A.conector.in the meantime#def: El revisor avisa: 'Meanwhile' and 'Until then' also fit the gap and the definition, so this item overlaps with the meanwhile item.
+✘ A.conector.in the meantime#funcion: El revisor avisa: Same as 'meanwhile': 'at the same time' is the core meaning, so 'Say when' is primary. Dice que también cabría en: «Add an idea».
+✘ A.conector.afterwards#def: El revisor avisa: 'We had lunch and afterwards went to the beach' is awkward; 'and then went' is more natural, and the gap is weaker than the definition suggests.
+✘ A.conector.afterwards#funcion: Lo puso en «Put ideas in order», la app dice «Say when».
+✘ A.conector.afterwards#detras: El revisor avisa: Usually at the end ('We ate, and afterwards we left') or as an opening adverb with a comma; both are correct. Dice que también cabría en: «starts a new sentence, with a comma after it».
+✘ A.conector.eventually#def: El revisor avisa: «finally» fits the gap and the definition too, so the key needs a note.
+✘ A.conector.eventually#detras: El revisor avisa: Typically opens a sentence with a comma; mid-sentence placement (after the subject or verb) is also natural. Dice que también cabría en: «goes inside or at the end of the sentence».
+✘ A.conector.in the end#detras: El revisor avisa: Typically opens a sentence with a comma; 'In the end' at the end of a sentence is also possible. Dice que también cabría en: «goes inside or at the end of the sentence».
+✘ A.conector.at first#funcion: Lo puso en «Put ideas in order», la app dice «Say when». Dice que también cabría en: «Contrast».
+✘ A.conector.at first#detras: El revisor avisa: Also works at the end of a sentence without a comma ("I didn't like it at first"). Dice que también cabría en: «goes inside or at the end of the sentence».
+✘ A.conector.at last#funcion: Lo puso en «Put ideas in order», la app dice «Say when».
+✘ A.conector.at last#detras: El revisor avisa: Also works at the end of a sentence without a comma ("We got there at last"). Lo puso en «starts a new sentence, with a comma after it», la app dice «goes inside or at the end of the sentence».
+✘ A.conector.in other words#funcion: Dice que también cabría en: «Sum up».
+✘ A.conector.in other words#detras: Dice que también cabría en: «goes inside or at the end of the sentence».
+✘ A.conector.that is to say#def: El revisor avisa: Correct but very formal; «that is» works equally well in the gap.
+✘ A.conector.that is to say#funcion: Dice que también cabría en: «Sum up».
+✘ A.conector.that is to say#detras: El revisor avisa: Formal register; mid-sentence use is between commas. Dice que también cabría en: «goes inside or at the end of the sentence».
+✘ A.conector.in fact#detras: El revisor avisa: Also used between commas mid-sentence ("It was, in fact, cheap"). Dice que también cabría en: «goes inside or at the end of the sentence».
+✘ A.conector.as a matter of fact#def: El revisor avisa: Without context the sentence is ambiguous; the phrase usually answers a question or corrects an assumption, and the definition omits that.
+✘ A.conector.as a matter of fact#detras: El revisor avisa: Also used between commas mid-sentence or at the end. Dice que también cabría en: «goes inside or at the end of the sentence».
+✘ A.conector.actually#detras: El revisor avisa: Sentence adverb; the linking use overlaps with 'in fact' and 'really'. Dice que también cabría en: «goes inside or at the end of the sentence».
+✘ A.conector.indeed#def: El revisor avisa: «really» also fits the gap and the gloss; the key needs a note.
+✘ A.conector.indeed#detras: Dice que también cabría en: «goes inside or at the end of the sentence».
+✘ A.conector.in my opinion#def: El revisor avisa: Several phrases in this set fit the gap equally well, so the item doesn't have one answer.
+✘ A.conector.in my opinion#detras: Dice que también cabría en: «goes inside or at the end of the sentence».
+✘ A.conector.in my view#def: El revisor avisa: Several phrases in this set fit the gap equally well. The definition 'give your own ideas' is vague; 'give your opinion' is closer.
+✘ A.conector.in my view#detras: Dice que también cabría en: «goes inside or at the end of the sentence».
+✘ A.conector.from my point of view#def: El revisor avisa: Several phrases in this set fit the gap equally well. The definition 'the way I see it' is itself a near-synonym rather than a definition.
+✘ A.conector.from my point of view#detras: Dice que también cabría en: «goes inside or at the end of the sentence».
+✘ A.conector.as far as I'm concerned#def: El revisor avisa: Several phrases in this set fit the gap equally well. The phrase also carries a 'I don't mind' nuance that the definition doesn't mention.
+✘ A.conector.as far as I'm concerned#detras: Lo puso en «goes inside or at the end of the sentence», la app dice «starts a new sentence, with a comma after it».
+✘ A.conector.personally#def: El revisor avisa: Several phrases in this set fit the gap equally well.
+✘ A.conector.personally#funcion: El revisor avisa: Personally is a comment adverb, not a linking word for the listed functions; it fits best as opinion marker.
+✘ A.conector.personally#detras: El revisor avisa: Personally is an adverb of viewpoint and goes mid-sentence or at the end, not as a linking word starting a sentence. Lo puso en «goes inside or at the end of the sentence», la app dice «starts a new sentence, with a comma after it».
+✘ A.conector.as for#frase: El revisor avisa: 'Unlike' also works as a contrast ('Unlike her brother, he's a chef'). 'Apart from' and 'instead of' do not fit the meaning. Dice que también valdría: «unlike».
+✘ A.conector.as for#def: El revisor avisa: 'Regarding' and 'Concerning' also fit the gap, though they are more formal. Several answers are possible.
+✘ A.conector.as for#detras: El revisor avisa: As for is normally followed by a noun or -ing, but it also begins a sentence with a comma ("As for the price, ..."). Dice que también cabría en: «starts a new sentence, with a comma after it».
+✘ A.conector.regarding#def: El revisor avisa: En este hueco encajan igual «about», «concerning» y «with regard to»; la frase no separa «regarding» de «with regard to» (ver siguiente ítem).
+✘ A.conector.with regard to#def: El revisor avisa: En esta frase «regarding» y «about» dan el mismo sentido; el hueco no distingue «with regard to» de «regarding» (ambas son formales).
+✘ A.conector.unfortunately#def: El revisor avisa: 'Sadly' and 'Regrettably' fit the gap and the definition equally well.
+✘ A.conector.unfortunately#detras: El revisor avisa: Sentence adverb; it can also go mid-sentence after the subject, but the usual position is at the start with a comma.
+✘ A.conector.fortunately#def: El revisor avisa: Luckily is a near-synonym that fits equally well; if the exercise accepts only one, the gap needs a more specific context.
+✘ A.conector.fortunately#detras: El revisor avisa: Sentence adverb; it can also go mid-sentence after the subject, but the usual position is at the start with a comma.
+✘ A.conector.to sum up#def: El revisor avisa: The definition says 'you give the main points at the end', which fits 'To sum up' and 'In summary' best. But 'we need more time' is a conclusion, not a summary of main points. 'To sum up' is a summary, so the sentence is only loosely natural; 'In conclusion' or 'So' would fit better. Dice que la definición no corresponde.
+✘ A.conector.to sum up#detras: El revisor avisa: To sum up is a phrase that starts a sentence with a comma; it is not followed by a verb or noun directly.
+✘ A.conector.in conclusion#def: El revisor avisa: 'All things considered' is not a formal opener for a last paragraph; 'To conclude' fits the definition and the gap, so the exercise may accept more than one answer.
+✘ A.conector.in short#def: El revisor avisa: 'Briefly' is an adverb and would not fit the sentence frame as naturally; 'In a word' is a bit informal and may not fit 'it was a disaster' well.
+✘ A.conector.in short#detras: Dice que también cabría en: «goes inside or at the end of the sentence».
+✘ A.conector.all in all#def: El revisor avisa: 'Overall' and 'On balance' fit the definition and the gap equally well, so the gap is ambiguous among these.
+✘ A.conector.all in all#funcion: Dice que también cabría en: «Explain or give your opinion».
+✘ A.conector.all in all#detras: Dice que también cabría en: «goes inside or at the end of the sentence».
+✘ A.conector.on the whole#def: El revisor avisa: «Overall» y «generally» encajan igual al inicio de la frase; la frase no distingue «on the whole» de esos sinónimos.
+✘ A.conector.on the whole#funcion: Lo puso en «Explain or give your opinion», la app dice «Sum up».
+✘ A.conector.on the whole#detras: Dice que también cabría en: «goes inside or at the end of the sentence».
+✘ A.conector.overall#def: El revisor avisa: Several phrases here fit the definition and the gap equally well, so the question is ambiguous.
+✘ A.conector.overall#funcion: Dice que también cabría en: «Explain or give your opinion».
+✘ A.conector.overall#detras: Dice que también cabría en: «goes inside or at the end of the sentence».
+✘ A.conector.in general#def: El revisor avisa: The definition 'in most cases' fits 'Generally speaking' and 'As a rule' just as well; 'in general' here is ambiguous.
+✘ A.conector.in general#funcion: Lo puso en «Explain or give your opinion», la app dice «Sum up».
+✘ A.conector.in general#detras: Dice que también cabría en: «goes inside or at the end of the sentence».
+✘ A.conector.generally speaking#def: El revisor avisa: 'In general' and 'As a rule' fit the definition and the gap equally well, so the question is ambiguous.
+✘ A.conector.generally speaking#funcion: Lo puso en «Explain or give your opinion», la app dice «Sum up».
+✘ A.conector.generally speaking#detras: El revisor avisa: Mid-sentence use is rare and less natural than at the start. Dice que también cabría en: «goes inside or at the end of the sentence».
+✘ D.conectores.0#elegir: El revisor avisa: 'Despite' and 'In spite of' must be followed by a noun or -ing form, not 'it was very cold'. 'However' needs the structure 'However cold it was'. Only 'Although' fits the clause.
+✘ D.conectores.22#reescribir: Propone respuestas que no se aceptan: «despite».
+✘ D.conectores.23#reescribir: Propone respuestas que no se aceptan: «although».
+✘ D.conectores.25#reescribir: Propone respuestas que no se aceptan: «so as to not».
+✘ D.conectores.29#reescribir: Propone respuestas que no se aceptan: «in case I might forget».
+✘ D.conectores.parrafo.0#hueco2: El revisor avisa: Whereas and Although are grammatical here but the contrast is weak: being unhappy with the rule doesn't contrast with wanting to call the children.
+
+Coinciden 269 de 504; por mirar 235.
