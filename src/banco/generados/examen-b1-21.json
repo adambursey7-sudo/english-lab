@@ -751,8 +751,8 @@
     "correcta": 3,
     "explica": {
      "regla": {
-      "en": "'Before' at the end of a sentence means 'until that time'. It works with 'had never played'.",
-      "es": "«Before» al final de la frase significa «hasta ese momento». Funciona con «had never played»."
+      "en": "'Before' at the end of a sentence means 'at any earlier time'. It works with 'had never played'.",
+      "es": "«Before» al final de la frase significa «en ningún momento anterior». Funciona con «had never played»."
      },
      "correcto": {
       "en": "'I had never played in a real match before' means it was the first time.",
@@ -774,7 +774,7 @@
       null
      ]
     },
-    "explicacion": "'Before' at the end of a sentence means 'until that time'. It works with 'had never played'. 'I had never played in a real match before' means it was the first time."
+    "explicacion": "'Before' at the end of a sentence means 'at any earlier time'. It works with 'had never played'. 'I had never played in a real match before' means it was the first time."
    },
    {
     "n": 3,
@@ -1139,7 +1139,7 @@
     "enunciado": "Write a story (about 100 words) that begins with this sentence:\n\nThe voice assistant said my name at three in the morning.",
     "minPalabras": 90,
     "maxPalabras": 130,
-    "modelo": "The voice assistant said my name at three in the morning. I sat up in bed, afraid. \"Good morning,\" it said softly. \"Your alarm is ready.\" I had not set any alarm. I picked up my phone and checked the settings. Then I understood. My little brother had played with the speaker the night before and chosen a wake-up call for three o'clock. I laughed quietly, turned the alarm off and put the speaker in a drawer. At breakfast, I told him that machines do not need to be woken up, and neither do I. He promised never to touch it again.",
+    "modelo": "The voice assistant said my name at three in the morning. I sat up in bed, afraid. \"Good morning,\" it said softly. \"Your alarm is ready.\" I had not set any alarm. I picked up my phone and checked the settings. Then I understood. My little brother had played with the speaker the night before and set an alarm for three o'clock. I laughed quietly, turned the alarm off and put the speaker in a drawer. At breakfast, I told him that I do not need a speaker to wake me up at night. He promised never to touch it again.",
     "criterios": [
      "Begins with the given sentence",
      "Tells a clear story with a beginning, a problem and an ending",

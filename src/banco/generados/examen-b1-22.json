@@ -659,8 +659,8 @@
         "correcta": 0,
         "explica": {
           "error": {
-            "en": "Students may choose \"She put one on every lamp post...\" because it starts with \"She\", but \"one\" would have no poster to refer to here.",
-            "es": "Se puede elegir «She put one on every lamp post...» porque empieza por «She», pero aquí «one» no tendría ningún cartel al que referirse."
+            "en": "Students may choose \"She put one on every lamp post...\" because it starts with \"She\", but the gap must first bring in the woman who shouts, and that sentence does not.",
+            "es": "Se puede elegir «She put one on every lamp post...» porque empieza por «She», pero el hueco tiene que presentar antes a la mujer que grita, y esa frase no lo hace."
           },
           "regla": {
             "en": "The sentence after the gap says \"she shouted\", so the gap must introduce a new woman who arrives with news.",
@@ -749,7 +749,7 @@
         "tipo": "opciones",
         "opciones": [
           "allows",
-          "lets",
+          "keeps",
           "makes",
           "gives"
         ],
@@ -766,8 +766,8 @@
           "porOpcion": [
             null,
             {
-              "en": "The meaning is right, but “lets” has no “to” after it: “lets us water”.",
-              "es": "El significado vale, pero «lets» va sin «to»: «lets us water»."
+              "en": "“Keeps” does not go with “us to water”: we say “keeps us busy”, not “keeps us to do”.",
+              "es": "«Keeps» no va con «us to water»: se dice «keeps us busy», no «keeps us to do»."
             },
             {
               "en": "“Makes us” also has no “to”, and nobody is forcing them.",
@@ -2131,7 +2131,8 @@
         "n": 1,
         "tipo": "palabra",
         "correctas": [
-          "lifeguard"
+          "lifeguard",
+          "life guard"
         ],
         "pregunta": "Speaker's job",
         "explica": {
