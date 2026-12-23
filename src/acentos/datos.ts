@@ -144,7 +144,7 @@ export const SITIOS: Sitio[] = [
       { estandar: 'A coffee with milk and sugar, please.', local: 'Lemme get a regular coffee.' },
       { estandar: 'We sat on the front steps.', local: 'We sat on the stoop.' },
       { estandar: 'I had to carry this bag all the way.', local: 'I had to schlep this bag all the way.' },
-      { estandar: 'Seriously, it’s true.', local: 'Deadass, it’s true.' },
+      { estandar: 'That pizza was really good.', local: 'That pizza was mad good.' },
     ],
     muestras: [
       { id: 'ny-1', archivo: 'acentos/ny/ny-1.mp3', quien: 'A New Yorker reading a sentence', texto: 'But the same day Cathy comes into his life.', pista: 'Listen to “day” and the end of the sentence.', autor: 'Mozilla Common Voice (anonymous speaker, “New York City”)', licencia: 'CC0', enlace: CV },
