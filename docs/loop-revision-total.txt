@@ -458,7 +458,15 @@ VITE_URL_SERVIDOR. Arreglado: espacios que se borraban en la prueba de TRUE/FALS
 apóstrofo en exámenes (corregir.ts) y ortografías válidas que faltaban (equivalentes.ts). Pregunta para Adam: el +10 del
 día cuenta preguntas en blanco. 818 pruebas, tsc OK. Marcas en tandas/alrededor-v31.json.
 
-SIGUIENTE: BLOQUE 7 (2), vuelta 32: diccionario y My words (guardar una palabra desde el resultado y una ronda diaria),
+VUELTA 32 HECHA (23/12): BLOQUE 7 (2) CERRADO: F 11/11. Diccionario, ronda diaria, sin conexión (vite build + preview
+y apagar la app) y recorrido en móvil con un iframe de 390 px dentro de la pestaña (la ventana de Chrome no se estrecha).
+Sin errores; dos detalles para Adam (Mis palabras / My words y el texto del buscador cortado). Marcas en
+tandas/alrededor-v32.json.
+
+SIGUIENTE: BLOQUE 8 (que no vuelva a pasar), vuelta 33: el comando único de antes de publicar, la regla en el CLAUDE.md
+del proyecto y leer primero los avisos de la bandera al abrir una sesión de English Lab.
+
+(Antes) SIGUIENTE: BLOQUE 7 (2), vuelta 32: diccionario y My words (guardar una palabra desde el resultado y una ronda diaria),
 uso sin conexión (npx vite build + vite preview, cortar la red y abrir) y un recorrido entero en móvil (Chrome no baja
 de ~1.390 de ancho: usar el modo móvil de las herramientas o la vista estrecha). Luego BLOQUE 8.
 
