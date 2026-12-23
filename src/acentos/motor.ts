@@ -84,7 +84,7 @@ function preguntasGramatica(sitios: Sitio[]): Pregunta[] {
 
 function preguntasSignifica(sitios: Sitio[], azar: Azar): Pregunta[] {
   return sitios.flatMap((s) => s.palabras.map((p) => {
-    const falsas = barajar(s.palabras.filter((o) => o.significa !== p.significa), azar).slice(0, 2).map((o) => o.significa);
+    const falsas = barajar(distintas(s.palabras.map((o) => o.significa)).filter((x) => x !== p.significa), azar).slice(0, 2);
     return {
       enunciado: p.ejemplo, instruccion: `${s.nombre}: what does “${p.palabra}” mean?`,
       opciones: [p.significa, ...falsas], buena: p.significa, explica: `“${p.palabra}” = ${p.significa} (${p.es}).`, sitio: s.id, clave: `${s.id} ${p.palabra}`,

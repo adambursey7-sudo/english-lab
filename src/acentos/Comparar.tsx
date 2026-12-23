@@ -100,7 +100,7 @@ export function TuTurno({ inicial }: { inicial: SitioId | null }) {
   // Al salir se suelta el micro (si no, el iPhone sigue con el punto naranja) y se borra la grabación.
   useEffect(() => {
     viva.current = true;
-    return () => { viva.current = false; soltar(); if (url.current) URL.revokeObjectURL(url.current); };
+    return () => { viva.current = false; reproducir(null); soltar(); if (url.current) URL.revokeObjectURL(url.current); };
   }, []);
   useEffect(() => {
     if (!grabando) return;

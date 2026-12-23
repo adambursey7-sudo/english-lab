@@ -170,3 +170,7 @@ La licencia va **archivo por archivo** (el campo de licencia de la ficha del hab
 - CC0 y dominio público: no hace falta citar, pero conviene guardar la fuente.
 - CC BY / CC BY-SA: poner autor, título, licencia y enlace en la pantalla de créditos de la sala. Con **CC BY-SA**, si se edita el audio (recorte, mp3) el archivo editado también queda con CC BY-SA: hay que decirlo en los créditos. El código de la app no se ve afectado.
 - Las «voces» de Commons son de **personas conocidas**: la licencia cubre la grabación, pero no conviene usar su nombre o su imagen para anunciar la app (derechos de imagen). En el juego basta con «hablante de Birmingham» y los créditos aparte.
+
+## Voces que leen las mismas frases (desde el 23/12/2026)
+
+CSTR VCTK Corpus 0.92, Universidad de Edimburgo (Yamagishi, Veaux y MacDonald, 2019), CC BY 4.0, doi 10.7488/ds/2645. Hablantes: Nueva York p297 p306; Birmingham p256; Mánchester p236 p244; Dublín p245 p288 p295 p340; Australia p326 (Sídney) p374; Edimburgo p262 p285; Belfast p238 p304; Newcastle p282 p286; Cardiff p253. Recortadas y niveladas (dicho en el crédito). Charlas de Dublín: EdAcc C50, CC BY-SA 4.0. Cómo se preparan: scripts/voces-acentos/LEEME.md.

@@ -36,7 +36,7 @@ export const SITIOS_NUEVOS: Sitio[] = [
     ],
     gramatica: [
       { id: 'edi-needs', titulo: '“It needs washed”', explica: 'After “need”, Scots often use the past participle, with no “to be”.', ejemplos: [
-        { local: 'The car needs washed.', estandar: 'The car needs to be washed.', trampas: ['The car has been washed.', 'The car needs a wash machine.'] },
+        { local: 'The car needs washed.', estandar: 'The car needs to be washed.', trampas: ['The car has been washed.', 'I need to buy a new car.'] },
         { local: 'My hair needs cut.', estandar: 'My hair needs to be cut.', trampas: ['I have cut my hair.', 'I don’t need to cut my hair.'] },
       ] },
       { id: 'edi-nae', titulo: '“-nae” for “-n’t”', explica: 'In Scots, the negative ending is “-nae”: didnae, cannae, wasnae.', ejemplos: [
@@ -49,31 +49,31 @@ export const SITIOS_NUEVOS: Sitio[] = [
     ],
     palabras: [
       { palabra: 'wee', significa: 'small, little', es: 'pequeño', ejemplo: 'Would you like a wee biscuit?', tambien: ['bel'] },
-      { palabra: 'aye', significa: 'yes', es: 'sí', ejemplo: 'Aye, that’s right.', tambien: ['bel', 'new'] },
+      { palabra: 'aye', significa: 'yes', es: 'sí', ejemplo: 'Aye, that’s right.', tambien: ['bel', 'new', 'man'] },
       { palabra: 'ken', significa: 'to know', es: 'saber, conocer', ejemplo: 'I dinnae ken where he is.' },
       { palabra: 'bairn', significa: 'a child', es: 'niño, niña', ejemplo: 'The bairns are playing outside.', tambien: ['new'] },
       { palabra: 'dreich', significa: 'grey, wet and miserable (weather)', es: 'gris y lluvioso', ejemplo: 'What a dreich day!', tambien: ['bel'] },
       { palabra: 'barry', significa: 'great, excellent (Edinburgh slang)', es: 'genial', ejemplo: 'We had a barry time at the beach.' },
       { palabra: 'outwith', significa: 'outside, not in', es: 'fuera de', ejemplo: 'Please don’t call outwith office hours.' },
       { palabra: 'piece', significa: 'a sandwich', es: 'bocadillo', ejemplo: 'I’ve got a jam piece for my lunch.', tambien: ['bel'] },
-      { palabra: 'glaikit', significa: 'silly, not paying attention', es: 'atontado', ejemplo: 'Don’t just stand there looking glaikit!' },
-      { palabra: 'scunnered', significa: 'fed up', es: 'harto', ejemplo: 'I’m scunnered with this rain.' },
+      { palabra: 'glaikit', significa: 'silly, not paying attention', es: 'atontado', ejemplo: 'Don’t just stand there looking glaikit!', tambien: ['bel'] },
+      { palabra: 'scunnered', significa: 'fed up', es: 'harto', ejemplo: 'I’m scunnered with this rain.', tambien: ['bel'] },
       { palabra: 'the messages', significa: 'the shopping', es: 'la compra', ejemplo: 'I’m away to get the messages.', tambien: ['dub', 'bel'] },
     ],
     frases: [
       { estandar: 'I don’t know.', local: 'I dinnae ken.' },
-      { estandar: 'The windows need to be cleaned.', local: 'The windows need cleaned.', tambien: ['bel'] },
+      { estandar: 'The windows need to be cleaned.', local: 'The windows need cleaned.', tambien: ['bel', 'new'] },
       { estandar: 'What horrible, wet weather!', local: 'It’s awfy dreich!' },
       { estandar: 'Yes, just a little one, please.', local: 'Aye, just a wee one.', tambien: ['bel'] },
       { estandar: 'I can’t do it.', local: 'I cannae do it.' },
-      { estandar: 'Where do you live?', local: 'Where do you stay?' },
+      { estandar: 'Where do you live?', local: 'Where dae ye stay?' },
       { estandar: 'We had a great time.', local: 'We had a barry time.' },
     ],
     muestras: leidas('edi', 'Someone from Edinburgh reading a sentence', [2, 5, 9]),
   },
   {
     id: 'bel', nombre: 'Belfast', acento: 'Belfast English', codigo: 'BEL', color: '#7a3a12', x: 32, y: 25,
-    intro: 'The capital of Northern Ireland. The accent mixes Irish and Scottish sounds, and its tune goes up at the end of the sentence, even when it isn’t a question.',
+    intro: 'The capital of Northern Ireland. The accent mixes Irish and Scottish sounds, and its tune often goes up at the end of the sentence, even when it isn’t a question.',
     sonidos: [
       { id: 'bel-ow', titulo: '“now” is the big clue', explica: 'The vowel in now, house and about moves to the front of the mouth. To other people it sounds almost like “nigh” or “noy”.', ejemplos: [
         { palabra: 'now', suena: 'almost “nigh”', trampas: ['noo', 'naw'] },
@@ -97,7 +97,7 @@ export const SITIOS_NUEVOS: Sitio[] = [
     ],
     gramatica: [
       { id: 'bel-whenever', titulo: '“Whenever” for “when”', explica: 'In Northern Ireland, “whenever” can talk about one single time in the past, not “every time”.', ejemplos: [
-        { local: 'Whenever I was born, we lived in Belfast.', estandar: 'When I was born, we lived in Belfast.', trampas: ['Every time I was in Belfast, we lived there.', 'I was never born in Belfast.'] },
+        { local: 'Whenever I was born, we lived in Belfast.', estandar: 'When I was born, we lived in Belfast.', trampas: ['We lived in Belfast until I was born.', 'I was never born in Belfast.'] },
         { local: 'Whenever I was five, we moved house.', estandar: 'When I was five, we moved house.', trampas: ['We moved house five times.', 'We move house every five years.'] },
       ] },
       { id: 'bel-yous', titulo: '“Yous” for more than one person', explica: 'Standard English has one “you”. In Belfast, “yous” is for two or more people.', ejemplos: [
@@ -113,20 +113,20 @@ export const SITIOS_NUEVOS: Sitio[] = [
     ],
     palabras: [
       { palabra: 'What about ye?', significa: 'Hello, how are you?', es: 'hola, ¿qué tal?', ejemplo: 'What about ye, big lad?' },
-      { palabra: 'dead on', significa: 'OK, fine; also a nice person', es: 'vale; buena gente', ejemplo: 'Seven o’clock? Dead on, see you then.' },
+      { palabra: 'dead on', significa: 'OK, fine; also “nice, friendly” (about a person)', es: 'vale; buena gente', ejemplo: 'Seven o’clock? Dead on, see you then.' },
       { palabra: 'wee', significa: 'small, little (they say it all the time!)', es: 'pequeño', ejemplo: 'Do you want a wee bag for that?', tambien: ['edi'] },
       { palabra: 'the craic', significa: 'fun, news', es: 'el buen rollo; las novedades', ejemplo: 'The craic was great last night.', tambien: ['dub'] },
       { palabra: 'scundered', significa: 'very embarrassed', es: 'muerto de vergüenza', ejemplo: 'I fell in front of everyone. I was scundered!' },
       { palabra: 'poke', significa: 'an ice cream cone', es: 'cucurucho de helado', ejemplo: 'It’s sunny, let’s get a poke.' },
-      { palabra: 'Baltic', significa: 'very cold', es: 'helado, muy frío', ejemplo: 'Put your coat on, it’s Baltic!', tambien: ['edi', 'dub'] },
-      { palabra: 'catch yourself on', significa: 'don’t be silly', es: 'no digas tonterías', ejemplo: 'Fifty pounds for that? Catch yourself on!', tambien: ['dub'] },
+      { palabra: 'Baltic', significa: 'very cold', es: 'helado, muy frío', ejemplo: 'Put your coat on, it’s Baltic!', tambien: ['edi', 'dub', 'new', 'man'] },
+      { palabra: 'catch yourself on', significa: 'don’t be silly', es: 'no digas tonterías', ejemplo: 'Fifty pounds for that? Catch yourself on!', tambien: ['dub', 'edi'] },
       { palabra: 'wee buns', significa: 'very easy', es: 'pan comido', ejemplo: 'The exam was wee buns.' },
-      { palabra: 'boggin’', significa: 'very dirty, disgusting', es: 'asqueroso', ejemplo: 'Your football boots are boggin’.', tambien: ['edi'] },
+      { palabra: 'boggin’', significa: 'very dirty, disgusting', es: 'asqueroso', ejemplo: 'Your football boots are boggin’.', tambien: ['edi', 'man'] },
       { palabra: 'gutties', significa: 'trainers, sports shoes', es: 'zapatillas de deporte', ejemplo: 'Bring your gutties for PE.', tambien: ['edi'] },
     ],
     frases: [
       { estandar: 'Hello, how are you?', local: 'What about ye?' },
-      { estandar: 'Don’t be silly!', local: 'Catch yourself on!', tambien: ['dub'] },
+      { estandar: 'Don’t be silly!', local: 'Catch yourself on!', tambien: ['dub', 'edi'] },
       { estandar: 'That’s very easy.', local: 'That’s wee buns.' },
       { estandar: 'I was so embarrassed.', local: 'I was scundered.' },
       { estandar: 'When I was five, we moved house.', local: 'Whenever I was five, we moved house.' },
@@ -143,9 +143,9 @@ export const SITIOS_NUEVOS: Sitio[] = [
         { palabra: 'bus', suena: 'with the short vowel of “push”', trampas: ['bahs', 'bess'] },
         { palabra: 'love', suena: 'with the short vowel of “good”', trampas: ['lahv', 'lev'] },
       ] },
-      { id: 'new-ay', titulo: 'Long, still vowels in day and face', explica: 'The vowel in day can be one long, pure sound. In the strongest accents, face splits in two: “fee-us”.', ejemplos: [
+      { id: 'new-ay', titulo: 'A long, still “day” and a split “face”', explica: 'The vowel in day can be one long, pure sound. In the strongest accents, face splits in two: “fee-us”.', ejemplos: [
         { palabra: 'day', suena: 'dehh (long and still)', trampas: ['die', 'doy'] },
-        { palabra: 'face', suena: 'fee-us', trampas: ['fice', 'fass'] },
+        { palabra: 'face', suena: 'fee-us (strong accent)', trampas: ['fice', 'fass'] },
       ] },
       { id: 'new-er', titulo: '“-er” ends in “ah”', explica: 'The last vowel in water or better is open, almost “ah”. The “r” is not said.', ejemplos: [
         { palabra: 'better', suena: 'bet-ah', trampas: ['bet-urr', 'bet-ee'] },
@@ -180,7 +180,7 @@ export const SITIOS_NUEVOS: Sitio[] = [
       { palabra: 'canny', significa: 'nice, good', es: 'majo, bueno', ejemplo: 'She’s a canny lass.' },
       { palabra: 'howay', significa: 'come on!', es: '¡venga!, ¡vamos!', ejemplo: 'Howay, we’re going to be late!' },
       { palabra: 'why aye', significa: 'yes, of course', es: 'claro que sí', ejemplo: '“Are you coming?” “Why aye!”' },
-      { palabra: 'pet', significa: 'love, dear (a friendly way to talk to someone)', es: 'cariño', ejemplo: 'Are you all right, pet?' },
+      { palabra: 'pet', significa: 'love, dear (a friendly way to talk to someone)', es: 'cariño', ejemplo: 'Are you all right, pet?', tambien: ['bel', 'dub', 'edi'] },
       { palabra: 'gan', significa: 'to go', es: 'ir', ejemplo: 'I’m gannin’ to the match.' },
       { palabra: 'the Toon', significa: 'the centre of Newcastle; also its football team', es: 'el centro de Newcastle; su equipo de fútbol', ejemplo: 'We’re off to the Toon on Saturday.' },
       { palabra: 'bairn', significa: 'a child', es: 'niño, niña', ejemplo: 'The bairn’s got a cold.', tambien: ['edi'] },
@@ -195,14 +195,14 @@ export const SITIOS_NUEVOS: Sitio[] = [
       { estandar: 'Don’t worry about it.', local: 'Divvent worry about it.' },
       { estandar: 'I’m going home.', local: 'I’m gannin’ hyem.' },
       { estandar: 'She’s really nice.', local: 'She’s dead canny.' },
-      { estandar: 'Are you OK, love?', local: 'Are you all right, pet?' },
+      { estandar: 'Are you OK, love?', local: 'Are you all right, pet?', tambien: ['bel', 'dub', 'edi'] },
       { estandar: 'Where’s the toilet?', local: 'Where’s the netty?' },
     ],
     muestras: leidas('new', 'Someone from Newcastle reading a sentence', [3, 5, 10]),
   },
   {
     id: 'car', nombre: 'Cardiff', acento: 'Welsh English (Cardiff)', codigo: 'CDF', color: '#8c1d40', x: 51, y: 65,
-    intro: 'The capital of Wales. Most people speak English, and many speak Welsh too. Cardiff has its own accent, different from the famous sing-song accent of the Welsh Valleys.',
+    intro: 'The capital of Wales. Most people speak English, and about one in eight can speak Welsh too. Cardiff has its own accent, different from the famous sing-song accent of the Welsh Valleys.',
     sonidos: [
       { id: 'car-a', titulo: 'The Cardiff “ah”', explica: 'The long vowel in Cardiff, park and dark goes to the front of the mouth, close to a long “a” of “cat”.', ejemplos: [
         { palabra: 'park', suena: 'paaak (the “a” of “cat”, but long)', trampas: ['pork', 'parrk (strong r)'] },
@@ -216,7 +216,7 @@ export const SITIOS_NUEVOS: Sitio[] = [
         { palabra: 'better', suena: 'be-ra (quick tap)', trampas: ['be’-eh', 'bet-ter (strong t)'] },
         { palabra: 'a lot of', suena: 'a lo-ra (quick tap)', trampas: ['a lo’-ah', 'a lot-tof (strong t)'] },
       ] },
-      { id: 'car-oh', titulo: 'A tight “oh”', explica: 'The vowel in go and home moves very little.', ejemplos: [
+      { id: 'car-oh', titulo: 'A tight “oh”', explica: 'The vowel in go and home moves, but less than in the south of England.', ejemplos: [
         { palabra: 'go', suena: 'goh (it moves very little)', trampas: ['gow', 'goo'] },
         { palabra: 'home', suena: 'hohm (it moves very little)', trampas: ['howm', 'hoom'] },
       ] },
@@ -238,14 +238,14 @@ export const SITIOS_NUEVOS: Sitio[] = [
       ] },
     ],
     palabras: [
-      { palabra: 'cwtch', significa: 'a warm hug (it rhymes with “butch”)', es: 'abrazo, achuchón', ejemplo: 'Come here and give me a cwtch.' },
-      { palabra: 'tidy', significa: 'great, very good', es: 'genial', ejemplo: 'The food was tidy.' },
-      { palabra: 'lush', significa: 'lovely, really nice', es: 'precioso, buenísimo', ejemplo: 'That cake is lush!' },
+      { palabra: 'cwtch', significa: 'a warm hug (say it with the short vowel of “put”)', es: 'abrazo, achuchón', ejemplo: 'Come here and give me a cwtch.' },
+      { palabra: 'tidy', significa: 'great, lovely, really good', es: 'genial', ejemplo: 'The food was tidy.' },
+      { palabra: 'lush', significa: 'great, lovely, really good', es: 'precioso, buenísimo', ejemplo: 'That cake is lush!', tambien: ['new'] },
       { palabra: 'butt', significa: 'friend, mate', es: 'colega', ejemplo: 'All right, butt?' },
       { palabra: 'chopsy', significa: 'talking too much, or in a rude way', es: 'respondón, bocazas', ejemplo: 'Don’t get chopsy with me!' },
       { palabra: 'daps', significa: 'trainers, simple sports shoes', es: 'zapatillas de deporte', ejemplo: 'I forgot my daps for PE.' },
       { palabra: 'ach-y-fi', significa: 'yuck!', es: '¡qué asco!', ejemplo: 'Ach-y-fi! Don’t eat that!' },
-      { palabra: 'mitch', significa: 'to miss school without permission', es: 'hacer pellas', ejemplo: 'They were mitching from school again.', tambien: ['dub', 'bel'] },
+      { palabra: 'mitch', significa: 'to miss school without permission', es: 'fugarse de clase, hacer pellas', ejemplo: 'They were mitching from school again.', tambien: ['dub', 'bel'] },
       { palabra: 'by there', significa: 'there', es: 'ahí', ejemplo: 'Put it down by there.' },
       { palabra: 'now in a minute', significa: 'soon, but not right now', es: 'ahora, dentro de un rato', ejemplo: 'I’ll be there now in a minute.' },
     ],
@@ -253,7 +253,7 @@ export const SITIOS_NUEVOS: Sitio[] = [
       { estandar: 'Where is that?', local: 'Where’s that to?' },
       { estandar: 'I’ll do it soon.', local: 'I’ll do it now in a minute.' },
       { estandar: 'Give me a hug.', local: 'Give us a cwtch.' },
-      { estandar: 'That’s really nice.', local: 'That’s lush.' },
+      { estandar: 'That’s really nice.', local: 'That’s lush.', tambien: ['new'] },
       { estandar: 'That’s disgusting!', local: 'Ach-y-fi!' },
       { estandar: 'Put it there.', local: 'Put it by there.' },
       { estandar: 'I like chips.', local: 'I likes chips.' },
