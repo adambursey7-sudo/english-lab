@@ -4,7 +4,9 @@
 // Rasgos sacados de docs/loop-acentos/rasgos.md (Wells, Labov, Clark, Baranowski, Hickey, Cox y Palethorpe).
 // Los «suena» son pistas para un alumno español, no transcripciones fonéticas.
 
-export type SitioId = 'ny' | 'bir' | 'man' | 'dub' | 'aus';
+import { SITIOS_NUEVOS } from './nuevos';
+
+export type SitioId = 'ny' | 'bir' | 'man' | 'dub' | 'aus' | 'edi' | 'bel' | 'new' | 'car';
 
 export interface Ejemplo {
   palabra: string;
@@ -93,7 +95,7 @@ export const AVISO_GRAMATICA = 'This is how many locals talk. It’s real Englis
 
 export const SITIOS: Sitio[] = [
   {
-    id: 'ny', nombre: 'New York', acento: 'New York City English', codigo: 'NYC', color: '#b23b0e', x: 15, y: 52,
+    id: 'ny', nombre: 'New York', acento: 'New York City English', codigo: 'NYC', color: '#b23b0e', x: 15, y: 78,
     intro: 'Eight million people, and an accent everyone knows from films. Older New Yorkers drop the “r”; younger ones often keep it. Lots of words come from Yiddish, Italian and Spanish.',
     sonidos: [
       { id: 'ny-r', titulo: 'No “r” after a vowel', explica: 'In the traditional accent, the “r” at the end of a word or before a consonant is not said. Many young New Yorkers say it again.', ejemplos: [
@@ -153,7 +155,7 @@ export const SITIOS: Sitio[] = [
     ],
   },
   {
-    id: 'bir', nombre: 'Birmingham', acento: 'Brummie', codigo: 'BHM', color: '#5e2f56', x: 63, y: 50,
+    id: 'bir', nombre: 'Birmingham', acento: 'Brummie', codigo: 'BHM', color: '#5e2f56', x: 70, y: 51,
     intro: 'England’s second city, in the Midlands. People from Birmingham are “Brummies”. Their accent has a sing-song tune that goes up at the end, and its own words.',
     sonidos: [
       { id: 'bir-oi', titulo: '“i” sounds like “oi”', explica: 'The vowel in nice, line and my moves towards “oi”. It’s the clearest sign of a Brummie.', ejemplos: [
@@ -210,7 +212,7 @@ export const SITIOS: Sitio[] = [
       { estandar: 'Turn left at the roundabout.', local: 'Turn left at the island.' },
       { estandar: 'He’s in a bad mood.', local: 'He’s got a cob on.' },
       { estandar: 'That’s brilliant!', local: 'That’s bostin!' },
-      { estandar: 'Give it to me.', local: 'Give it us.', tambien: ['man'] },
+      { estandar: 'Give it to me.', local: 'Give it us.', tambien: ['man', 'new'] },
       { estandar: 'Are you OK, love?', local: 'Alright, bab?' },
       { estandar: 'Stop crying.', local: 'Stop blarting.' },
     ],
@@ -221,7 +223,7 @@ export const SITIOS: Sitio[] = [
     ],
   },
   {
-    id: 'man', nombre: 'Manchester', acento: 'Mancunian (Manc)', codigo: 'MAN', color: '#9a1026', x: 61, y: 22,
+    id: 'man', nombre: 'Manchester', acento: 'Mancunian (Manc)', codigo: 'MAN', color: '#9a1026', x: 62, y: 38,
     intro: 'A big city in the north-west of England, home of famous bands and football clubs. People from Manchester are “Mancunians”, or “Mancs”.',
     sonidos: [
       { id: 'man-u', titulo: '“luck” sounds like “look”', explica: 'As in all the north of England, there’s no difference between the vowels in put and but: luck sounds like look.', ejemplos: [
@@ -271,20 +273,20 @@ export const SITIOS: Sitio[] = [
       { palabra: 'barm', significa: 'a soft bread roll', es: 'panecillo blando', ejemplo: 'A chip barm, please.' },
       { palabra: 'buzzin’', significa: 'really happy, excited', es: 'contentísimo', ejemplo: 'I passed! I’m buzzin’!' },
       { palabra: 'sound', significa: 'a good, reliable person', es: 'buena persona, de fiar', ejemplo: 'He’s sound, you’ll like him.', tambien: ['dub'] },
-      { palabra: 'scran', significa: 'food', es: 'comida', ejemplo: 'I’m starving, let’s get some scran.' },
+      { palabra: 'scran', significa: 'food', es: 'comida', ejemplo: 'I’m starving, let’s get some scran.', tambien: ['edi', 'new'] },
       { palabra: 'bobbins', significa: 'rubbish, no good', es: 'una porquería', ejemplo: 'That match was bobbins.' },
-      { palabra: 'hangin’', significa: 'disgusting', es: 'asqueroso', ejemplo: 'This milk’s gone off, it’s hangin’.', tambien: ['dub'] },
-      { palabra: 'mint', significa: 'great, excellent', es: 'genial', ejemplo: 'Your new trainers are mint.' },
-      { palabra: 'gaff', significa: 'house, home', es: 'casa', ejemplo: 'Come round to my gaff later.', tambien: ['dub'] },
+      { palabra: 'hangin’', significa: 'disgusting', es: 'asqueroso', ejemplo: 'This milk’s gone off, it’s hangin’.', tambien: ['dub', 'edi'] },
+      { palabra: 'mint', significa: 'great, excellent', es: 'genial', ejemplo: 'Your new trainers are mint.', tambien: ['new'] },
+      { palabra: 'gaff', significa: 'house, home', es: 'casa', ejemplo: 'Come round to my gaff later.', tambien: ['dub', 'bel'] },
     ],
     frases: [
       { estandar: 'My brother is coming.', local: 'Our kid’s coming.', tambien: ['bir'] },
       { estandar: 'Stop annoying me.', local: 'Stop mithering me.' },
-      { estandar: 'That’s really good.', local: 'That’s dead good.' },
+      { estandar: 'That’s really good.', local: 'That’s dead good.', tambien: ['new', 'bel'] },
       { estandar: 'I’m so happy!', local: 'I’m buzzin’!' },
-      { estandar: 'That’s disgusting.', local: 'That’s hangin’.', tambien: ['dub'] },
-      { estandar: 'I don’t know anything about it.', local: 'I know nowt about it.' },
-      { estandar: 'Let’s get some food.', local: 'Let’s get some scran.' },
+      { estandar: 'That’s disgusting.', local: 'That’s hangin’.', tambien: ['dub', 'edi'] },
+      { estandar: 'I don’t know anything about it.', local: 'I know nowt about it.', tambien: ['new'] },
+      { estandar: 'Let’s get some food.', local: 'Let’s get some scran.', tambien: ['edi', 'new'] },
     ],
     muestras: [
       { id: 'man-1', archivo: 'acentos/man/man-1.mp3', quien: 'A Mancunian reading a sentence', texto: 'South Africa has a long tradition of alternative culture.', pista: 'Listen to the “u” in “culture” (like “put”) and its open last vowel.', autor: 'Mozilla Common Voice (anonymous speaker, “Manchester, Mancunian”)', licencia: 'CC0', enlace: CV },
@@ -293,7 +295,7 @@ export const SITIOS: Sitio[] = [
     ],
   },
   {
-    id: 'dub', nombre: 'Dublin', acento: 'Dublin English', codigo: 'DUB', color: '#23652f', x: 33, y: 36,
+    id: 'dub', nombre: 'Dublin', acento: 'Dublin English', codigo: 'DUB', color: '#23652f', x: 32, y: 43,
     intro: 'The capital of Ireland. Irish English has grammar that comes from the Irish language, and Dubliners are famous for their humour and their words.',
     sonidos: [
       { id: 'dub-th', titulo: '“th” becomes “t” or “d”', explica: 'Dubliners often say “th” with the tongue behind the teeth, so it sounds like “t” or “d”. It’s the easiest Dublin clue.', ejemplos: [
@@ -337,28 +339,28 @@ export const SITIOS: Sitio[] = [
       ] },
     ],
     palabras: [
-      { palabra: 'grand', significa: 'fine, OK', es: 'bien, vale', ejemplo: 'Don’t worry, I’m grand.' },
-      { palabra: 'the craic', significa: 'fun, a good time, news', es: 'el buen rollo; las novedades', ejemplo: 'What’s the craic? Are you coming out?' },
+      { palabra: 'grand', significa: 'fine, OK', es: 'bien, vale', ejemplo: 'Don’t worry, I’m grand.', tambien: ['bel'] },
+      { palabra: 'the craic', significa: 'fun, a good time, news', es: 'el buen rollo; las novedades', ejemplo: 'What’s the craic? Are you coming out?', tambien: ['bel'] },
       { palabra: 'gas', significa: 'very funny', es: 'gracioso', ejemplo: 'Your brother is gas!' },
       { palabra: 'deadly', significa: 'great, excellent', es: 'genial', ejemplo: 'The concert was deadly.' },
-      { palabra: 'your man', significa: 'that man (the one we are talking about)', es: 'ese hombre', ejemplo: 'Your man at the bar keeps looking at us.' },
+      { palabra: 'your man', significa: 'that man (the one we are talking about)', es: 'ese hombre', ejemplo: 'Your man at the bar keeps looking at us.', tambien: ['bel'] },
       { palabra: 'the jacks', significa: 'the toilet', es: 'el baño', ejemplo: 'Where’s the jacks?' },
       { palabra: 'press', significa: 'a kitchen cupboard', es: 'armario de cocina', ejemplo: 'The cups are in the press.' },
       { palabra: 'yoke', significa: 'a thing, a gadget', es: 'cosa, chisme', ejemplo: 'Pass me that yoke there.' },
-      { palabra: 'the messages', significa: 'the shopping', es: 'la compra', ejemplo: 'I have to do the messages.' },
-      { palabra: 'eejit', significa: 'a silly person (friendly)', es: 'tonto (cariñoso)', ejemplo: 'Ah, you eejit, you forgot your keys!' },
-      { palabra: 'giving out', significa: 'complaining, telling someone off', es: 'quejarse, echar la bronca', ejemplo: 'My mam was giving out to me for being late.' },
-      { palabra: 'banjaxed', significa: 'broken, ruined', es: 'roto', ejemplo: 'My phone is banjaxed.' },
+      { palabra: 'the messages', significa: 'the shopping', es: 'la compra', ejemplo: 'I have to do the messages.', tambien: ['edi', 'bel'] },
+      { palabra: 'eejit', significa: 'a silly person (friendly)', es: 'tonto (cariñoso)', ejemplo: 'Ah, you eejit, you forgot your keys!', tambien: ['bel', 'edi'] },
+      { palabra: 'giving out', significa: 'complaining, telling someone off', es: 'quejarse, echar la bronca', ejemplo: 'My mam was giving out to me for being late.', tambien: ['bel'] },
+      { palabra: 'banjaxed', significa: 'broken, ruined', es: 'roto', ejemplo: 'My phone is banjaxed.', tambien: ['bel'] },
       { palabra: 'Story?', significa: 'Hi, how are things?', es: '¿qué tal?', ejemplo: 'Story, bud? Long time no see.' },
     ],
     frases: [
-      { estandar: 'Don’t worry, I’m fine.', local: 'Ah, I’m grand.' },
-      { estandar: 'How are things? What’s new?', local: 'What’s the craic?' },
-      { estandar: 'I have just eaten.', local: 'I’m after eating.' },
+      { estandar: 'Don’t worry, I’m fine.', local: 'Ah, I’m grand.', tambien: ['bel'] },
+      { estandar: 'How are things? What’s new?', local: 'What’s the craic?', tambien: ['bel'] },
+      { estandar: 'I have just eaten.', local: 'I’m after eating.', tambien: ['bel'] },
       { estandar: 'That’s really funny.', local: 'That’s gas.' },
       { estandar: 'Where’s the toilet?', local: 'Where’s the jacks?' },
-      { estandar: 'She was telling me off.', local: 'She was giving out to me.' },
-      { estandar: 'It’s really freezing.', local: 'It’s freezing, so it is.' },
+      { estandar: 'She was telling me off.', local: 'She was giving out to me.', tambien: ['bel'] },
+      { estandar: 'It’s really freezing.', local: 'It’s freezing, so it is.', tambien: ['bel'] },
     ],
     muestras: [
       { id: 'dub-1', archivo: 'acentos/dub/dub-1.mp3', quien: 'A Dubliner chatting with a friend', texto: '… my girlfriend’s after spending like over a grand on Candy Crush …', pista: 'Listen for “after spending” (= has just spent) and “a grand” (= a thousand).', autor: 'Edinburgh International Accents of English Corpus (EdAcc), University of Edinburgh (edited: one name silenced)', licencia: 'CC BY-SA 4.0', enlace: EDACC },
@@ -367,7 +369,7 @@ export const SITIOS: Sitio[] = [
     ],
   },
   {
-    id: 'aus', nombre: 'Australia', acento: 'Australian English (Strine)', codigo: 'AUS', color: '#8a5d00', x: 84, y: 76,
+    id: 'aus', nombre: 'Australia', acento: 'Australian English (Strine)', codigo: 'AUS', color: '#8a5d00', x: 83, y: 82,
     intro: 'A whole continent, but the accent is quite similar from Sydney to Perth. Australians love shortening words, and their sentences often go up at the end.',
     sonidos: [
       { id: 'aus-ai', titulo: '“day” sounds close to “die”', explica: 'The vowel in day, mate and today moves towards “eye”. To British ears, “today” can sound like “to die”.', ejemplos: [
@@ -437,6 +439,7 @@ export const SITIOS: Sitio[] = [
       { id: 'aus-3', archivo: 'acentos/aus/aus-3.mp3', quien: 'Alan Coates, from Sydney', texto: 'Hello, my name is Alan Coates. I come from Sydney, Australia. I’m a semi-retired medical oncologist and biostatistician with a particular interest in clinical trials in early breast cancer. As a retirement hobby, I ring church bells and I’ve developed quite an interest in birdwatching.', pista: 'He says where he comes from: listen to “Australia”.', autor: 'Wittylama, on Wikimedia Commons', licencia: 'CC BY-SA 4.0', enlace: COMMONS('Alan Coates voice.flac') },
     ],
   },
+  ...SITIOS_NUEVOS,
 ];
 
 export const sitioPorId = (id: string): Sitio | undefined => SITIOS.find((s) => s.id === id);

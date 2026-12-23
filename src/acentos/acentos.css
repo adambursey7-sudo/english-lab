@@ -1,9 +1,9 @@
 /* La sala de acentos. Cada sitio trae su color en --c (oscuro a propósito: lleva letra blanca encima). */
-.ace-mapa { position: relative; aspect-ratio: 100 / 60; border-radius: 16px; background: #d6e6f1; overflow: hidden; border: 1.5px solid var(--line); }
+.ace-mapa { position: relative; aspect-ratio: 100 / 92; border-radius: 16px; background: #d6e6f1; overflow: hidden; border: 1.5px solid var(--line); }
 .ace-mapa svg { position: absolute; inset: 0; width: 100%; height: 100%; }
 .ace-mapa path { fill: #b7cdaa; stroke: #93ad85; stroke-width: .4; }
 .ace-mapa .zoom { fill: #e6f0f7; stroke: #7e9bb0; stroke-width: .4; stroke-dasharray: 1.5 1; }
-.ace-mapa-zoom { position: absolute; left: 49%; top: 0%; transform: translateX(-50%); font-size: 10.5px; font-weight: 600; color: #4b6476; white-space: nowrap; }
+.ace-mapa-zoom { position: absolute; left: 3%; top: 1.5%; font-size: 10.5px; font-weight: 600; color: #4b6476; white-space: nowrap; }
 .ace-pin { position: absolute; transform: translate(-50%, -50%); border: 2px solid #fff; border-radius: 999px; padding: 3px 8px; min-height: 28px; background: var(--c); color: #fff; font: inherit; font-size: 12px; font-weight: 700; box-shadow: 0 2px 6px #0004; cursor: pointer; white-space: nowrap; }
 .ace-pin:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; }
 
@@ -43,3 +43,27 @@
 .ace-oir.error i { background: #f6c9bb; }
 .ace-credito { margin: 0; font-size: 12px; color: var(--ink2); }
 .ace-credito a { color: inherit; }
+
+/* Idea de Adam del 23/12: comparar la misma frase, voz en «Sounds», escribir lo que se oye, grabarse y niveles de oído. */
+.ace-comparar { display: grid; gap: 10px; }
+.ace-comparar p { margin: 0; }
+.ace-elegir { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.ace-elegir .btn { width: 48px; min-height: 44px; padding: 0; font-size: 22px; line-height: 1; }
+.ace-frase mark { background: #f3d27c; color: #3a2a00; border-radius: 4px; padding: 0 3px; }
+.ace-pista { min-height: 3em; font-size: 15px; line-height: 1.45; }
+.ace-voces { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.ace-voz { display: flex; align-items: center; gap: 8px; min-height: 56px; padding: 8px; text-align: left; border: 2px solid var(--line); border-left: 6px solid var(--c); border-radius: 12px; background: var(--paper2); color: var(--ink); font: inherit; font-size: 15px; font-weight: 700; cursor: pointer; min-width: 0; }
+.ace-voz i { flex: none; width: 1.1em; font-style: normal; color: var(--c); }
+.ace-voz small { display: block; font-weight: 400; font-size: 12px; color: var(--ink2); }
+.ace-voz.act { border-color: var(--c); }
+.ace-sonido-voz { display: grid; gap: 6px; margin-top: 10px; }
+.ace-sonido-voz .ace-oir { min-height: 52px; padding: 6px 10px; }
+.ace-sonido-voz .ace-oir i { width: 34px; height: 34px; font-size: 14px; }
+.voc-pregunta .ace-oir + .ace-oir { margin-top: 8px; }
+.ace-escribir { display: grid; gap: 8px; }
+.ace-escribir input, .ace-escribir textarea { width: 100%; min-height: 48px; padding: 10px 12px; border: 1.5px solid var(--line); border-radius: 12px; background: var(--paper); color: var(--ink); font: inherit; font-size: 17px; resize: vertical; }
+.ace-oido { display: grid; gap: 10px; }
+.ace-oido p, .ace-nivel-fin p { margin: 0; }
+.ace-niveles { display: flex; gap: 6px; }
+.ace-niveles i { flex: 1; height: 10px; border-radius: 5px; background: var(--line); }
+.ace-niveles i.ok { background: #4a7a2c; }

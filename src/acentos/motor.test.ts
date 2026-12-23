@@ -1,7 +1,9 @@
 import { existsSync } from 'node:fs';
 import { beforeEach, describe, expect, it, vi } from 'vitest';
+import { CHARLAS, PREGUNTAS_CHARLA } from './charlas';
 import { SITIOS } from './datos';
-import { apuntarSello, JUEGOS_ACENTO, juegoDeRonda, leerSellos, montarPartida, POR_PARTIDA } from './motor';
+import { apuntarOido, apuntarSello, escritoBien, hayJuego, JUEGOS_ACENTO, juegoDeRonda, leerOido, leerSellos, masConfundidos, montarPartida, NIVELES_OIDO, POR_PARTIDA, subirOido } from './motor';
+import { archivoDeVoz, COMUNES, SONIDO_CON_VOZ, VOCES, vocesDe } from './voces';
 
 beforeEach(() => {
   const m = new Map<string, string>();
@@ -12,8 +14,8 @@ beforeEach(() => {
 const semilla = (n: number) => () => { n = (n * 9301 + 49297) % 233280; return n / 233280; };
 
 describe('datos de los acentos', () => {
-  it('cinco sitios con todo lo que pidió Adam: sonidos, gramática, palabras y frases', () => {
-    expect(SITIOS.map((s) => s.id)).toEqual(['ny', 'bir', 'man', 'dub', 'aus']);
+  it('nueve sitios con todo lo que pidió Adam: sonidos, gramática, palabras y frases', () => {
+    expect(SITIOS.map((s) => s.id)).toEqual(['ny', 'bir', 'man', 'dub', 'aus', 'edi', 'bel', 'new', 'car']);
     for (const s of SITIOS) {
       expect(s.sonidos.length, s.nombre).toBeGreaterThanOrEqual(4);
       expect(s.gramatica.length, s.nombre).toBeGreaterThanOrEqual(2);
@@ -50,7 +52,7 @@ describe('datos de los acentos', () => {
 });
 
 describe('partidas', () => {
-  const casos = JUEGOS_ACENTO.flatMap((j) => (j.mezcla ? [null] : [null, ...SITIOS.map((s) => s.id)]).map((sitio) => ({ juego: j.id, sitio })));
+  const casos = JUEGOS_ACENTO.flatMap((j) => (j.mezcla ? [null] : [null, ...SITIOS.map((s) => s.id).filter((s) => hayJuego(j.id, s))]).map((sitio) => ({ juego: j.id, sitio })));
 
   it.each(casos)('$juego en $sitio: preguntas válidas, sin repetir', ({ juego, sitio }) => {
     for (let n = 1; n <= 20; n++) {
@@ -59,8 +61,9 @@ describe('partidas', () => {
       expect(ps.length).toBeLessThanOrEqual(POR_PARTIDA);
       expect(new Set(ps.map((p) => p.clave)).size).toBe(ps.length);
       for (const p of ps) {
+        if (p.escribir) { expect(escritoBien(p, p.escribir.entera ? [p.buena] : p.escribir.huecos), p.clave).toBe(true); continue; }
         expect(p.opciones).toContain(p.buena);
-        expect(p.opciones.length).toBeGreaterThanOrEqual(3);
+        expect(p.opciones.length).toBeGreaterThanOrEqual(juego === 'oido' ? 2 : 3);
         expect(new Set(p.opciones).size).toBe(p.opciones.length);
         if (sitio) expect(p.sitio).toBe(sitio);
       }
@@ -104,5 +107,111 @@ describe('sellos', () => {
     expect(leerSellos('a')).toEqual([]);
     localStorage.setItem('english-lab.acentos:a', '["dub","xx"]');
     expect(leerSellos('a')).toEqual(['dub']);
+  });
+});
+
+describe('voces que leen las mismas frases', () => {
+  it('cada voz tiene su audio de cada frase, y cada sitio al menos una voz', () => {
+    for (const v of VOCES) for (const n of [...COMUNES.map((f) => f.n), ...v.propias.map(([m]) => m)]) expect(existsSync(`public/${archivoDeVoz(v.id, n)}`), `${v.id} ${n}`).toBe(true);
+    for (const s of SITIOS) expect(vocesDe(s.id).length, s.nombre).toBeGreaterThan(0);
+  });
+
+  it('cada frase común dice en qué fijarse en los nueve sitios, con una palabra que está en la frase', () => {
+    for (const f of COMUNES) for (const s of SITIOS) { expect(f.clave[s.id], `${f.n} ${s.id}`).toBeTruthy(); expect(f.texto).toContain(f.clave[s.id]![0]); }
+  });
+
+  it('los sonidos con voz existen y su palabra está en la frase', () => {
+    const ids = SITIOS.flatMap((s) => s.sonidos.map((x) => x.id));
+    for (const [id, v] of Object.entries(SONIDO_CON_VOZ)) {
+      expect(ids).toContain(id);
+      expect(id.startsWith(v.contra)).toBe(false);
+      expect(COMUNES.find((f) => f.n === v.n)?.texto).toContain(v.palabra);
+    }
+  });
+});
+
+describe('«Odd one out»', () => {
+  it('dos del mismo sitio y una de otro, la misma frase, y el sexo de la voz no da la respuesta', () => {
+    for (let n = 1; n <= 60; n++) for (const sitio of [null, ...SITIOS.map((s) => s.id)]) for (const p of montarPartida('distinto', sitio, semilla(n))) {
+      const ids = p.voces!.map((m) => VOCES.find((v) => m.id.startsWith(`${v.id}-`))!);
+      const rara = ids[p.opciones.indexOf(p.buena)];
+      const otras = ids.filter((v) => v !== rara);
+      expect(otras).toHaveLength(2);
+      expect(otras[0].sitio).toBe(otras[1].sitio);
+      expect(rara.sitio).not.toBe(otras[0].sitio);
+      expect(otras.some((v) => v.sexo === rara.sexo)).toBe(true);
+      expect(new Set(p.voces!.map((m) => m.texto)).size).toBe(1);
+      if (sitio) expect(ids.some((v) => v.sitio === sitio)).toBe(true);
+    }
+  });
+});
+
+describe('«Write what you hear»', () => {
+  it('huecos primero y dos frases enteras al final; mayúsculas, signos y apóstrofos dan igual', () => {
+    for (let n = 1; n <= 40; n++) {
+      const ps = montarPartida('escribe', null, semilla(n));
+      expect(ps).toHaveLength(POR_PARTIDA);
+      expect(ps.map((p) => p.escribir!.entera)).toEqual([false, false, false, false, false, false, true, true]);
+      for (const p of ps.slice(0, 6)) {
+        expect(p.enunciado.match(/____/g)).toHaveLength(2);
+        expect(p.escribir!.huecos).toHaveLength(2);
+        expect(escritoBien(p, p.escribir!.huecos.map((h) => ` ${h.toUpperCase()}. `))).toBe(true);
+        expect(escritoBien(p, [...p.escribir!.huecos].reverse())).toBe(false);
+        expect(escritoBien(p, ['', ''])).toBe(false);
+      }
+      for (const p of ps.slice(6)) {
+        expect(escritoBien(p, [p.buena.replace(/’/g, "'").toLowerCase()])).toBe(true);
+        expect(escritoBien(p, [''])).toBe(false);
+        expect(escritoBien(p, ['something completely different'])).toBe(false);
+      }
+    }
+  });
+});
+
+describe('«Real talk»', () => {
+  it('cada pregunta tiene su grabación, y cada charla su pregunta', () => {
+    const muestras = [...CHARLAS, ...SITIOS.flatMap((s) => s.muestras)];
+    for (const p of PREGUNTAS_CHARLA) { const m = muestras.find((x) => x.id === p.muestra); expect(m, p.muestra).toBeTruthy(); expect(existsSync(`public/${m!.archivo}`)).toBe(true); }
+    for (const c of CHARLAS) expect(PREGUNTAS_CHARLA.some((p) => p.muestra === c.id), c.id).toBe(true);
+    expect(hayJuego('charla', 'dub')).toBe(true);
+    expect(hayJuego('charla', 'ny')).toBe(false);
+    expect(hayJuego('escribe', 'ny')).toBe(true);
+  });
+});
+
+describe('«Train your ear»', () => {
+  it('cada nivel usa solo sus sitios; sube con el 80 % de una partida entera', () => {
+    NIVELES_OIDO.forEach((ids, i) => {
+      for (let n = 1; n <= 30; n++) for (const p of montarPartida('oido', null, semilla(n), { nivel: i + 1, confunde: {} })) for (const o of p.opciones) expect(ids.map((x) => SITIOS.find((s) => s.id === x)!.nombre)).toContain(o);
+    });
+    expect(subirOido('a', 6, 8)).toEqual({ nivel: 1, sube: false });
+    expect(subirOido('a', 3, 3)).toEqual({ nivel: 1, sube: false });
+    expect(subirOido('a', 7, 8)).toEqual({ nivel: 2, sube: true });
+    for (let i = 0; i < 9; i++) subirOido('a', 8, 8);
+    expect(leerOido('a').nivel).toBe(NIVELES_OIDO.length);
+    expect(leerOido('b').nivel).toBe(1);
+  });
+
+  it('recuerda lo que confunde, lo pregunta más y lo olvida al acertar', () => {
+    apuntarOido('a', 'man', 'bir');
+    expect(masConfundidos(leerOido('a'))).toBeNull();
+    apuntarOido('a', 'bir', 'man');
+    expect(masConfundidos(leerOido('a'))!.map((s) => s.id).sort()).toEqual(['bir', 'man']);
+    for (let n = 1; n <= 20; n++) {
+      const ps = montarPartida('oido', null, semilla(n), { nivel: 5, confunde: { 'bir|man': 2 } }).filter((p) => p.sitio === 'bir' || p.sitio === 'man');
+      expect(ps.length).toBeGreaterThanOrEqual(3);
+      for (const p of ps) expect(p.opciones).toEqual(expect.arrayContaining(['Birmingham', 'Manchester']));
+    }
+    for (let i = 0; i < 4; i++) apuntarOido('a', 'man', 'man');
+    expect(leerOido('a').confunde).toEqual({});
+  });
+
+  it('aguanta datos rotos', () => {
+    for (const roto of ['{roto', 'null', '[]', '{"nivel":99,"confunde":{"x|y":3,"ny|edi":"a"}}']) {
+      localStorage.setItem('english-lab.acentos-oido:a', roto);
+      expect(leerOido('a').nivel).toBeGreaterThanOrEqual(1);
+      expect(leerOido('a').nivel).toBeLessThanOrEqual(NIVELES_OIDO.length);
+      expect(leerOido('a').confunde).toEqual({});
+    }
   });
 });
