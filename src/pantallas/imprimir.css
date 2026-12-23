@@ -38,7 +38,7 @@ body:has(.imprimir) { background: #fff; }
 .imprimir section.papel, .imprimir section.portada { break-before: page; page-break-before: always; }
 .imprimir section.portada:first-child { break-before: auto; page-break-before: auto; }
 .imprimir article.parte { break-inside: auto; margin-top: 18pt; }
-.imprimir .hoja-papel > h3, .imprimir .hoja-parte-nombre { break-after: avoid; page-break-after: avoid; }
+.imprimir .hoja-papel > h3, .imprimir .hoja-parte-nombre, .imprimir .parte > h3, .imprimir .parte-instrucciones { break-after: avoid; page-break-after: avoid; }
 .imprimir .item-impreso, .imprimir .seccion-impresa, .imprimir .comun-impresa, .imprimir .hoja-parte, .imprimir table tr { break-inside: avoid; page-break-inside: avoid; }
 
 /* Portada */

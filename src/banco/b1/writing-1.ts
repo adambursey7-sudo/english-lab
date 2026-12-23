@@ -38,7 +38,7 @@ export const WRITING_B1_1: Ejercicio[] = [
           'Hi Sam,\n\n' +
           'Thanks for your message! I’m really happy that you are coming to visit me next month.\n\n' +
           'I have some ideas for your stay. On Saturday we can go to the beach in the morning and have lunch in a small restaurant near the port. On Sunday there is a market in the old town, and you can buy presents for your family there.\n\n' +
-          'Please tell me what time your plane arrives. I’ll wait for you at the airport, next to the information desk. Remember to bring a light jacket for the evenings and a swimsuit, of course!\n\n' +
+          'Please come on Friday the 12th and tell me what time your plane arrives. I’ll wait for you at the airport, next to the information desk. Remember to bring a light jacket for the evenings and a swimsuit, of course!\n\n' +
           'See you soon,\nLucía',
         criterios: CRITERIOS_B1,
         explicacion:
