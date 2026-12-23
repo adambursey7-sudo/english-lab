@@ -20,6 +20,15 @@ describe('puntos de la semana', () => {
     expect(p.dias).toBe(2);
     expect(p.puntos).toBe(7 + 70 + 2 * BONO_DIA);
   });
+  it('el +10 del día solo cuenta las preguntas contestadas, no las que se entregan en blanco', () => {
+    const vacio = alumno('ana', { intentos: [intento(en(15), [{ ...parte('pau', 0), vacias: 10 }])] });
+    const casi = alumno('bea', { intentos: [intento(en(15), [{ ...parte('pau', 1), vacias: 6 }])] });
+    const bien = alumno('cris', { intentos: [intento(en(15), [{ ...parte('pau', 2), vacias: 5 }])] });
+    const desde = new Date(2026, 11, 14).getTime();
+    expect(puntosEntre(vacio.hechos, 'pau', vacio.suyos, desde, AHORA + 1).puntos).toBe(0);
+    expect(puntosEntre(casi.hechos, 'pau', casi.suyos, desde, AHORA + 1).puntos).toBe(1);
+    expect(puntosEntre(bien.hechos, 'pau', bien.suyos, desde, AHORA + 1).puntos).toBe(2 + BONO_DIA);
+  });
   it('de cada ejercicio cuenta la mejor vez, pero el porcentaje mira todas', () => {
     const a = alumno('ana', { intentos: [intento(en(15), [parte('pau', 3)]), intento(en(15, 13), [parte('pau', 9)])] });
     const p = puntosEntre(a.hechos, 'pau', a.suyos, new Date(2026, 11, 14).getTime(), AHORA + 1);
