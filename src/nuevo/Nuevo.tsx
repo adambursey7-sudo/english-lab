@@ -1,6 +1,7 @@
 // Something new: temas nuevos que explica Kate. Ahora mismo, los verbos irregulares por familias que riman (ver, decir el
 // estribillo, probarse) y la entrada a la gramática. Suma puntos a la clasificación como la gramática (juego «g-vb-…»).
 
+import { Acentos } from '../acentos/Pantalla';
 import { AvisoJuego } from '../componentes/AvisoJuego';
 import { Formacion } from '../formacion/Pantalla';
 import { useEffect, useMemo, useRef, useState } from 'react';
@@ -42,7 +43,7 @@ function decirEstribillo(lineas: readonly string[], alLinea: (i: number) => void
 export function Nuevo({ perfil, onSalir, onGramatica, abrir }: { perfil: Perfil; onSalir: () => void; onGramatica: () => void; abrir?: string }) {
   const [repaso, setRepaso] = useState<Repaso>(() => leerRepaso(perfil.id));
   const [grupo, setGrupo] = useState<GrupoVerbos | null>(() => (abrir ? grupoPorId(abrir) ?? null : null));
-  const [seccion, setSeccion] = useState<'inicio' | 'verbos' | 'formacion'>(abrir ? 'verbos' : 'inicio');
+  const [seccion, setSeccion] = useState<'inicio' | 'verbos' | 'formacion' | 'acentos'>(abrir ? 'verbos' : 'inicio');
 
   const atras = grupo ? () => { setGrupo(null); arriba(); } : seccion === 'verbos' ? () => { setSeccion('inicio'); arriba(); } : onSalir;
   const cabecera = (
@@ -68,6 +69,7 @@ export function Nuevo({ perfil, onSalir, onGramatica, abrir }: { perfil: Perfil;
     );
   }
 
+  if (seccion === 'acentos') return <Acentos perfil={perfil} onSalir={() => { setSeccion('inicio'); arriba(); }} />;
   if (seccion === 'formacion') return <Formacion perfil={perfil} onSalir={() => { setSeccion('inicio'); arriba(); }} />;
 
   if (seccion === 'verbos') {
@@ -125,6 +127,11 @@ export function Nuevo({ perfil, onSalir, onGramatica, abrir }: { perfil: Perfil;
             <span className="nue-icono" aria-hidden="true">🧱</span>
             <b>Word formation</b>
             <small>DECIDE → decision, as in the exam</small>
+          </button>
+          <button type="button" className="nue-tema t-acentos" onClick={() => { setSeccion('acentos'); arriba(); }}>
+            <span className="nue-icono" aria-hidden="true">🗺️</span>
+            <b>Accents</b>
+            <small>How they talk in New York, Birmingham, Manchester, Dublin and Australia</small>
           </button>
           <div className="nue-tema pronto" aria-disabled="true">
             <span className="nue-icono" aria-hidden="true">🔗</span>

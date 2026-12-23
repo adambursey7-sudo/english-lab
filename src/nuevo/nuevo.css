@@ -10,14 +10,15 @@
 .nue-tema.t-verbos { background: #fde9c9; border-color: #e5b66d; }
 .nue-tema.t-gramatica { background: #dbeaf7; border-color: #8fb7da; }
 .nue-tema.t-formacion { background: #e0eed3; border-color: #9dc07f; }
+.nue-tema.t-acentos { background: #f6dfd6; border-color: #d99a84; }
 .nue-tema.pronto { opacity: .55; cursor: default; }
 @media (prefers-color-scheme: dark) {
-:root:not([data-tema="light"]) .nue-tema.t-verbos, :root:not([data-tema="light"]) .nue-tema.t-gramatica, :root:not([data-tema="light"]) .nue-tema.t-formacion { color: #2a2118; }
-:root:not([data-tema="light"]) .nue-tema.t-verbos small, :root:not([data-tema="light"]) .nue-tema.t-gramatica small, :root:not([data-tema="light"]) .nue-tema.t-formacion small { color: #54483a; }
+:root:not([data-tema="light"]) .nue-tema.t-verbos, :root:not([data-tema="light"]) .nue-tema.t-gramatica, :root:not([data-tema="light"]) .nue-tema.t-formacion, :root:not([data-tema="light"]) .nue-tema.t-acentos { color: #2a2118; }
+:root:not([data-tema="light"]) .nue-tema.t-verbos small, :root:not([data-tema="light"]) .nue-tema.t-gramatica small, :root:not([data-tema="light"]) .nue-tema.t-formacion small, :root:not([data-tema="light"]) .nue-tema.t-acentos small { color: #54483a; }
 }
 
-:root[data-tema="dark"] .nue-tema.t-verbos, :root[data-tema="dark"] .nue-tema.t-gramatica, :root[data-tema="dark"] .nue-tema.t-formacion { color: #2a2118; }
-:root[data-tema="dark"] .nue-tema.t-verbos small, :root[data-tema="dark"] .nue-tema.t-gramatica small, :root[data-tema="dark"] .nue-tema.t-formacion small { color: #54483a; }
+:root[data-tema="dark"] .nue-tema.t-verbos, :root[data-tema="dark"] .nue-tema.t-gramatica, :root[data-tema="dark"] .nue-tema.t-formacion, :root[data-tema="dark"] .nue-tema.t-acentos { color: #2a2118; }
+:root[data-tema="dark"] .nue-tema.t-verbos small, :root[data-tema="dark"] .nue-tema.t-gramatica small, :root[data-tema="dark"] .nue-tema.t-formacion small, :root[data-tema="dark"] .nue-tema.t-acentos small { color: #54483a; }
 
 .nue-icono { font-size: 28px; }
 .nue-grupo.toca { border-color: #d98a2b; }

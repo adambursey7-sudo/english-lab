@@ -71,8 +71,10 @@ export interface Sitio {
   nombre: string;
   /** Cómo llaman al acento. */
   acento: string;
+  /** Tres letras para el sello. */
+  codigo: string;
   color: string;
-  /** Posición en el mapa (0-100). */
+  /** Posición en el mapa (0-100). Las islas van ampliadas: no es un mapa a escala. */
   x: number;
   y: number;
   intro: string;
@@ -91,7 +93,7 @@ export const AVISO_GRAMATICA = 'This is how many locals talk. It’s real Englis
 
 export const SITIOS: Sitio[] = [
   {
-    id: 'ny', nombre: 'New York', acento: 'New York City English', color: '#b23b0e', x: 25, y: 36,
+    id: 'ny', nombre: 'New York', acento: 'New York City English', codigo: 'NYC', color: '#b23b0e', x: 15, y: 52,
     intro: 'Eight million people, and an accent everyone knows from films. Older New Yorkers drop the “r”; younger ones often keep it. Lots of words come from Yiddish, Italian and Spanish.',
     sonidos: [
       { id: 'ny-r', titulo: 'No “r” after a vowel', explica: 'In the traditional accent, the “r” at the end of a word or before a consonant is not said. Many young New Yorkers say it again.', ejemplos: [
@@ -151,7 +153,7 @@ export const SITIOS: Sitio[] = [
     ],
   },
   {
-    id: 'bir', nombre: 'Birmingham', acento: 'Brummie', color: '#5e2f56', x: 50.5, y: 33,
+    id: 'bir', nombre: 'Birmingham', acento: 'Brummie', codigo: 'BHM', color: '#5e2f56', x: 63, y: 50,
     intro: 'England’s second city, in the Midlands. People from Birmingham are “Brummies”. Their accent has a sing-song tune that goes up at the end, and its own words.',
     sonidos: [
       { id: 'bir-oi', titulo: '“i” sounds like “oi”', explica: 'The vowel in nice, line and my moves towards “oi”. It’s the clearest sign of a Brummie.', ejemplos: [
@@ -223,7 +225,7 @@ export const SITIOS: Sitio[] = [
     ],
   },
   {
-    id: 'man', nombre: 'Manchester', acento: 'Mancunian (Manc)', color: '#9a1026', x: 51.5, y: 25,
+    id: 'man', nombre: 'Manchester', acento: 'Mancunian (Manc)', codigo: 'MAN', color: '#9a1026', x: 61, y: 22,
     intro: 'A big city in the north-west of England, home of famous bands and football clubs. People from Manchester are “Mancunians”, or “Mancs”.',
     sonidos: [
       { id: 'man-u', titulo: '“bus” rhymes with “push”', explica: 'As in all the north of England, there’s no difference between the vowels in put and but: luck sounds like look.', ejemplos: [
@@ -296,7 +298,7 @@ export const SITIOS: Sitio[] = [
     ],
   },
   {
-    id: 'dub', nombre: 'Dublin', acento: 'Dublin English', color: '#23652f', x: 46, y: 27,
+    id: 'dub', nombre: 'Dublin', acento: 'Dublin English', codigo: 'DUB', color: '#23652f', x: 33, y: 36,
     intro: 'The capital of Ireland. Irish English has grammar that comes from the Irish language, and Dubliners are famous for their humour and their words.',
     sonidos: [
       { id: 'dub-th', titulo: '“th” becomes “t” or “d”', explica: 'Dubliners often say “th” with the tongue behind the teeth, so it sounds like “t” or “d”. It’s the easiest Dublin clue.', ejemplos: [
@@ -370,7 +372,7 @@ export const SITIOS: Sitio[] = [
     ],
   },
   {
-    id: 'aus', nombre: 'Australia', acento: 'Australian English (Strine)', color: '#8a5d00', x: 84, y: 76,
+    id: 'aus', nombre: 'Australia', acento: 'Australian English (Strine)', codigo: 'AUS', color: '#8a5d00', x: 84, y: 76,
     intro: 'A whole continent, but the accent is quite similar from Sydney to Perth. Australians love shortening words, and their sentences often go up at the end.',
     sonidos: [
       { id: 'aus-ai', titulo: '“day” sounds close to “die”', explica: 'The vowel in day, mate and today moves towards “eye”. To British ears, “today” can sound like “to die”.', ejemplos: [
