@@ -18,7 +18,7 @@
     "correcta": 3,
     "explica": {
      "regla": {
-      "en": "‘Regardless of’ means ‘whatever the situation is’. Check the small word after the gap: only one of the four adjectives goes with ‘of’.",
+      "en": "‘Regardless of’ means ‘whatever the situation is’. Check the small word after the gap: only one of the four words goes with ‘of’.",
       "es": "«Regardless of» significa «sea cual sea la situación». Mira la palabra que va después del hueco: solo una de las cuatro se combina con «of»."
      },
      "correcto": {
@@ -41,7 +41,7 @@
       null
      ]
     },
-    "explicacion": "‘Regardless of’ means ‘whatever the situation is’. Check the small word after the gap: only one of the four adjectives goes with ‘of’. ‘Regardless of the weather, the opponent or the importance of the match’ means the glove routine never changes."
+    "explicacion": "‘Regardless of’ means ‘whatever the situation is’. Check the small word after the gap: only one of the four words goes with ‘of’. ‘Regardless of the weather, the opponent or the importance of the match’ means the glove routine never changes."
    },
    {
     "n": 2,
@@ -767,7 +767,9 @@
      "does not deserve the blame for",
      "doesn't deserve the blame for",
      "does not deserve any blame for",
-     "doesn't deserve any blame for"
+     "doesn't deserve any blame for",
+     "isn't the one to blame for",
+     "is not the one to blame for"
     ],
     "explica": {
      "error": {
@@ -2330,8 +2332,7 @@
     "n": 7,
     "tipo": "palabra",
     "correctas": [
-     "skips",
-     "skip"
+     "skips"
     ],
     "maxPalabras": 1,
     "explica": {
@@ -3110,7 +3111,7 @@
    {
     "n": 1,
     "tipo": "hablar",
-    "interlocutor": "Now I'd like you to talk about something together for about two minutes. Here is a question for you to discuss, and some ideas to help you. You have fifteen seconds to read them first. Afterwards, you will have about one minute to decide which one matters most.",
+    "interlocutor": "Now I'd like you to talk about something together for about two minutes. Here is a question for you to discuss, and some ideas to help you. You have fifteen seconds to read them first. After you have talked for about two minutes, you will have about one minute to decide which one matters most.",
     "preguntaCentral": "How might these things affect what young scientists learn from their failures?",
     "ideas": [
      "Honest feedback from supervisors",

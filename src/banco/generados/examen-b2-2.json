@@ -661,7 +661,7 @@
       "es": "Se suele escribir «creation» o «creatively», pero tras «is also» hace falta un adjetivo."
      },
      "regla": {
-      "en": "Add -ive to 'create' to describe a person: creative.",
+      "en": "Drop the final -e of 'create' and add -ive to describe a person: creative.",
       "es": "Añade -ive a «create» para describir a una persona: creative."
      },
      "correcto": {
@@ -669,7 +669,7 @@
       "es": "«She is also creative with flavours» describe que añade piel de naranja o cebollas."
      }
     },
-    "explicacion": "Add -ive to 'create' to describe a person: creative. 'She is also creative with flavours' describes her adding orange peel or onions."
+    "explicacion": "Drop the final -e of 'create' and add -ive to describe a person: creative. 'She is also creative with flavours' describes her adding orange peel or onions."
    },
    {
     "n": 8,
@@ -745,7 +745,9 @@
     "fin": "by a technician last week.",
     "correctas": [
      "had our oven repaired",
-     "had the oven repaired"
+     "had the oven repaired",
+     "had our oven fixed",
+     "had the oven fixed"
     ],
     "explica": {
      "error": {
@@ -823,7 +825,8 @@
     "inicio": "The bread turned out perfectly",
     "fin": "of the recipe.",
     "correctas": [
-     "despite the difficulty"
+     "despite the difficulty",
+     "despite the complexity"
     ],
     "explica": {
      "error": {
@@ -1223,8 +1226,8 @@
     "correcta": 5,
     "explica": {
      "error": {
-      "en": "Some pick D because it is about the future, but the paragraph is about the present work in school.",
-      "es": "Algunos eligen D por hablar del futuro, pero el párrafo trata de su trabajo actual en el colegio."
+      "en": "Some pick D, but D answers the question 'Does she regret the long road?' in the last paragraph; this paragraph is about her present work in school.",
+      "es": "Algunos eligen D, pero D responde a «Does she regret the long road?» del último párrafo; este trata de su trabajo actual en el colegio."
      },
      "regla": {
       "en": "A general statement is often followed by a concrete example.",

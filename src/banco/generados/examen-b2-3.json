@@ -760,7 +760,8 @@
     "inicio": "We",
     "fin": "yesterday.",
     "correctas": [
-     "had the robot's arm repaired"
+     "had the robot's arm repaired",
+     "had the robot arm repaired"
     ],
     "explica": {
      "error": {
@@ -843,7 +844,9 @@
      "despite being so fast",
      "despite being fast",
      "despite its speed",
-     "despite its great speed"
+     "despite its great speed",
+     "despite its high speed",
+     "despite its very high speed"
     ],
     "explica": {
      "error": {
@@ -1612,7 +1615,7 @@
     "enunciado": "The village council has asked you to write a report on how the community can cope with health care once its only doctor retires next month. You have talked to thirty residents. Describe their main worries and make suggestions that the council could carry out. Write 140–190 words.",
     "minPalabras": 140,
     "maxPalabras": 190,
-    "modelo": "Report: Health care after Dr Lind's retirement\n\nIntroduction\nThe aim of this report is to suggest how the village can cope when Dr Lind retires next month. It is based on conversations with thirty residents.\n\nMain concerns\nMost people worry about travelling to the town for appointments, as the bus runs only twice a day. Older residents also fear that a new doctor will not know their medical history.\n\nSuggestions\nFirst, the council could ask the bus company to add an afternoon service on weekdays. Second, volunteers with cars could take people who cannot use public transport. Finally, Dr Lind could spend his last month introducing patients to the new doctor and helping to transfer records.\n\nConclusion\nThese changes would not be expensive, and they would reassure residents that the village will continue to be well looked after. I recommend that the council discusses them at its next meeting.",
+    "modelo": "Report: Health care after Dr Lind's retirement\n\nIntroduction\nThe aim of this report is to suggest how the village can cope when Dr Lind retires next month. It is based on conversations with thirty residents.\n\nMain concerns\nMost people worry about travelling to the town for appointments, as the bus runs only twice a day. Older residents also fear that a new doctor will not know their medical history, and several parents said they would not know where to take a sick child at night.\n\nSuggestions\nFirst, the council could ask the bus company to add an afternoon service on weekdays. Second, volunteers with cars could take people who cannot use public transport. Finally, Dr Lind could spend his last month introducing patients to the new doctor and helping to transfer records.\n\nConclusion\nThese changes would not be expensive, and they would reassure residents that the village will continue to be well looked after. I recommend that the council discuss them at its next meeting.",
     "criterios": [
      "Uses a report format with headings such as Introduction, Concerns, Suggestions and Conclusion",
      "Describes the residents' main worries with concrete detail",
@@ -1961,8 +1964,8 @@
       "es": "En diálogos de decisión, los regalos rechazados van primero; el elegido es el que recibe «Now that's an idea»."
      },
      "correcto": {
-      "en": "Neil suggests 'a bench by the river, with his name on a little plaque' and Rosa answers 'Now that's an idea. I'll ask the council.'",
-      "es": "Neil propone «a bench by the river, with his name on a little plaque» y Rosa responde «Now that's an idea. I'll ask the council»."
+      "en": "One neighbour suggests 'a bench by the river, with his name on a little plaque' and the other answers 'Now that's an idea. I'll ask the council.'",
+      "es": "Un vecino propone «a bench by the river, with his name on a little plaque» y el otro responde «Now that's an idea. I'll ask the council»."
      },
      "porOpcion": [
       {
@@ -1976,7 +1979,7 @@
       null
      ]
     },
-    "explicacion": "In decision dialogues, the gifts that are rejected come first; the one that gets 'Now that's an idea' is the choice. Neil suggests 'a bench by the river, with his name on a little plaque' and Rosa answers 'Now that's an idea. I'll ask the council.'"
+    "explicacion": "In decision dialogues, the gifts that are rejected come first; the one that gets 'Now that's an idea' is the choice. One neighbour suggests 'a bench by the river, with his name on a little plaque' and the other answers 'Now that's an idea. I'll ask the council.'"
    },
    {
     "n": 7,
@@ -2490,8 +2493,8 @@
     "correcta": 5,
     "explica": {
      "error": {
-      "en": "Some students choose C because the panel uses so many different words. But Priya's point is that people do not agree, not that words are hard to find.",
-      "es": "Algunos eligen C porque el grupo usa palabras muy distintas. Pero lo que dice Priya es que la gente no coincide, no que cueste encontrar palabras."
+      "en": "Some students choose C because the panel uses so many different words. But this speaker's point is that people do not agree, not that words are hard to find.",
+      "es": "Algunos eligen C porque el grupo usa palabras muy distintas. Pero lo que dice esta hablante es que la gente no coincide, no que cueste encontrar palabras."
      },
      "regla": {
       "en": "The main idea is repeated in different words: here, people give different answers to the same jar.",

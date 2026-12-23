@@ -740,7 +740,9 @@
     "correctas": [
      "had his truck engine repaired",
      "had his truck's engine repaired",
-     "had the truck engine repaired"
+     "had the truck engine repaired",
+     "had his truck engine fixed",
+     "had his truck's engine fixed"
     ],
     "explica": {
      "error": {
@@ -767,7 +769,9 @@
     "fin": ".",
     "correctas": [
      "despite the terrible weather",
-     "despite the weather being terrible"
+     "despite the weather being terrible",
+     "despite the awful weather",
+     "despite terrible weather"
     ],
     "explica": {
      "error": {
@@ -775,7 +779,7 @@
       "es": "Se escribe 'despite of the weather', añadiendo 'of'."
      },
      "regla": {
-      "en": "'Despite' is followed by a noun phrase or -ing, never by 'of' or a full clause.",
+      "en": "'Despite' is followed by a noun phrase or -ing, never by 'of' or a full clause (unless you add 'the fact that').",
       "es": "'Despite' va seguido de un sintagma nominal o -ing, nunca de 'of' ni de una oración completa."
      },
      "correcto": {
@@ -783,7 +787,7 @@
       "es": "'The queue at the truck was long despite the terrible weather' sustituye a 'Although the weather was terrible'."
      }
     },
-    "explicacion": "'Despite' is followed by a noun phrase or -ing, never by 'of' or a full clause. 'The queue at the truck was long despite the terrible weather' replaces 'Although the weather was terrible'."
+    "explicacion": "'Despite' is followed by a noun phrase or -ing, never by 'of' or a full clause (unless you add 'the fact that'). 'The queue at the truck was long despite the terrible weather' replaces 'Although the weather was terrible'."
    },
    {
     "n": 4,
@@ -1185,8 +1189,8 @@
     "correcta": 0,
     "explica": {
      "error": {
-      "en": "Option F is tempting because it also gives a story detail, but it is about a painted door and would not answer 'Nobody remembers that the market hall was built in 1887'.",
-      "es": "La opción F tienta porque también da un detalle de historia, pero habla de una puerta pintada y no responde a 'Nobody remembers that the market hall was built in 1887'."
+      "en": "Option F is tempting because it also gives a story detail, but it is about the woman who sells flowers and would not answer 'Nobody remembers that the market hall was built in 1887'.",
+      "es": "La opción F tienta porque también da un detalle de historia, pero habla de la vendedora de flores y no responde a 'Nobody remembers that the market hall was built in 1887'."
      },
      "regla": {
       "en": "Lorcan is speaking. 'Nobody remembers...' needs an answer starting with 'They remember...' that is also in quotation marks.",
@@ -2939,7 +2943,7 @@
     ],
     "preguntas": [
      "Why might the people have chosen to learn these jobs?",
-     "Would you enjoy working with your hands like this?"
+     "Which of these two jobs do you think would be more interesting to learn? Why?"
     ],
     "segundos": 60,
     "modelo": "A good answer compares both photos (indoor building site and garage, a woman and a boy, an electrician and a mechanic), suggests reasons such as earning money early, liking practical work or following a family tradition, and speculates with might, perhaps and probably."
@@ -2954,7 +2958,7 @@
     ],
     "preguntas": [
      "How might the people be feeling while they study?",
-     "Do you prefer studying alone or with other people?"
+     "Which of these two places would you prefer to study in? Why?"
     ],
     "segundos": 60,
     "modelo": "A good answer compares the crowded hall with the quiet library, speculates about feelings (anonymous, bored, focused, tired, under pressure) and gives reasons, using phrases like she looks as if or he may be."

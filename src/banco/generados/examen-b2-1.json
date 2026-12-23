@@ -770,8 +770,7 @@
     "inicio": "I",
     "fin": "developed by a local photographer.",
     "correctas": [
-     "had all my holiday films",
-     "had all of my holiday films"
+     "had all my holiday films"
     ],
     "explicacion": "have + object + past participle = someone does it for you. The object goes in the middle: had my films developed. “I had all my holiday films developed by a local photographer.”",
     "explica": {
@@ -797,7 +796,8 @@
     "inicio": "The photos won't turn out well",
     "fin": "good.",
     "correctas": [
-     "unless the light is"
+     "unless the light is",
+     "unless the light's"
     ],
     "explicacion": "unless + present simple = if … not. “The photos won't turn out well unless the light is good.”",
     "explica": {
@@ -3369,7 +3369,7 @@
     "tipo": "emparejar",
     "pregunta": "Gap 33",
     "correcta": 6,
-    "explicacion": "After the gap: “We sat thirty metres away … while she dug”. “She” needs a turtle that appears in the missing paragraph. G: “Even that” is her delight at finding a nest, and the turtle nesting below the harbour wall is the “she” of the next paragraph.",
+    "explicacion": "After the gap: “We sat thirty metres away … while she dug”. “She” needs a turtle that appears in the missing paragraph. G: “Even that” is the writer’s delight at finding a nest, and the turtle nesting below the harbour wall is the “she” of the next paragraph.",
     "explica": {
      "error": {
       "en": "A is tempting because it mentions eggs, but “those eggs” needs eggs that have already been laid, and that happens after this gap.",
@@ -3380,8 +3380,8 @@
       "es": "Después del hueco: «We sat thirty metres away … while she dug». «She» necesita una tortuga que aparezca en el párrafo que falta."
      },
      "correcto": {
-      "en": "G: “Even that” is her delight at finding a nest, and the turtle nesting below the harbour wall is the “she” of the next paragraph.",
-      "es": "G: «Even that» es su alegría al encontrar un nido, y la tortuga que anida bajo el muro del puerto es el «she» del párrafo siguiente."
+      "en": "G: “Even that” is the writer’s delight at finding a nest, and the turtle nesting below the harbour wall is the “she” of the next paragraph.",
+      "es": "G: «Even that» es la alegría de quien escribe al encontrar un nido, y la tortuga que anida bajo el muro del puerto es el «she» del párrafo siguiente."
      }
     }
    },

@@ -368,7 +368,8 @@
     "tipo": "palabra",
     "correctas": [
      "put",
-     "stuck"
+     "stuck",
+     "pinned"
     ],
     "maxPalabras": 1,
     "explica": {
@@ -467,8 +468,8 @@
     "maxPalabras": 1,
     "explica": {
      "error": {
-      "en": "Students write 'the' or 'one', but the fixed phrase is 'not a single person'.",
-      "es": "Se escribe «the» o «one», pero la expresión fija es «not a single person»."
+      "en": "Students write 'the', but the fixed phrase is 'not a single person' ('not one single person' is also possible).",
+      "es": "Se escribe «the», pero la expresión fija es «not a single person» (también vale «not one single person»)."
      },
      "regla": {
       "en": "'Not a single' + singular noun means 'nobody at all' and adds emphasis.",
@@ -2137,8 +2138,7 @@
     "n": 1,
     "tipo": "palabra",
     "correctas": [
-     "market",
-     "the market"
+     "market"
     ],
     "maxPalabras": 2,
     "explica": {

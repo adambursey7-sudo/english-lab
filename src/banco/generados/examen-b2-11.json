@@ -460,8 +460,8 @@
     ],
     "explica": {
      "error": {
-      "en": "Students write 'when', but 'even when' does not show the idea of a possible disaster.",
-      "es": "Se escribe 'when', pero 'even when' no muestra la idea de un posible desastre."
+      "en": "Students write 'although', but 'even although' is not correct English.",
+      "es": "Se escribe 'although', pero 'even although' no es inglés correcto."
      },
      "regla": {
       "en": "'Even if' and 'even though' add a strong contrast.",
@@ -569,7 +569,7 @@
       "es": "Se escribe 'explained' o 'explaining', pero tras 'the' hace falta un nombre."
      },
      "regla": {
-      "en": "The noun is 'explanation' (note the change a → an before -ation).",
+      "en": "The noun is 'explanation' (note that the i of 'explain' is dropped).",
       "es": "El nombre es 'explanation' (cambia la vocal antes de -ation)."
      },
      "correcto": {
@@ -577,7 +577,7 @@
       "es": "La palabra es 'explanation': 'the explanation we were given' es la razón que les dieron para el retraso."
      }
     },
-    "explicacion": "The noun is 'explanation' (note the change a → an before -ation). The word is 'explanation': 'the explanation we were given' is the reason they gave for the delay."
+    "explicacion": "The noun is 'explanation' (note that the i of 'explain' is dropped). The word is 'explanation': 'the explanation we were given' is the reason they gave for the delay."
    },
    {
     "n": 4,
@@ -822,7 +822,8 @@
     "correctas": [
      "despite the noise in",
      "despite the noise of",
-     "despite all the noise in"
+     "despite all the noise in",
+     "despite the noise from"
     ],
     "explica": {
      "error": {

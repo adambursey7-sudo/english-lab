@@ -269,7 +269,7 @@
     "n": 8,
     "tipo": "opciones",
     "opciones": [
-     "highly",
+     "strongly",
      "deeply",
      "widely",
      "heavily"
@@ -437,8 +437,8 @@
     ],
     "explica": {
      "error": {
-      "en": "Students may write 'from', which is possible after 'sent' but not after 'written'.",
-      "es": "Algunos escriben 'from', posible tras 'sent' pero no tras 'written'."
+      "en": "Students may write 'from', but 'written from' tells us where a card was written, not who wrote it.",
+      "es": "Algunos escriben 'from', pero 'written from' dice desde dónde se escribió, no quién la escribió."
      },
      "regla": {
       "en": "In a passive sentence, 'by' introduces the person who did the action.",
@@ -1469,8 +1469,8 @@
     "correcta": 2,
     "explica": {
      "error": {
-      "en": "Some choose B because he calls the idea mad at first, but now he swims and writes about the water happily.",
-      "es": "Algunos eligen B porque al principio decía que estaba loco, pero ahora nada y escribe sobre el agua con gusto."
+      "en": "Some choose B because he laughed at the idea at first, but now he swims every morning and even feels the water is almost warm.",
+      "es": "Algunos eligen B porque al principio se reía de la idea, pero ahora nada cada mañana y el agua le parece casi templada."
      },
      "regla": {
       "en": "Dislike is shown by strong words like ‘hate’ and by counting seconds.",
@@ -2985,7 +2985,7 @@
     "tipo": "hablar",
     "interlocutor": "Now, to finish, we're going to talk about the same topic in a more general way. I'll ask each of you some questions, and you can also comment on your partner's answers.",
     "preguntas": [
-     "Do you or does anyone in your family have a car? What do you use it for?",
+     "Do you or anyone in your family have a car? What is it used for?",
      "What do young people in your country usually pay for when they first start driving?",
      "Do you think young people should wait until they can afford a car of their own, or borrow one from family? Why?",
      "Some people say a car is not necessary in a big city. How far do you agree?",
