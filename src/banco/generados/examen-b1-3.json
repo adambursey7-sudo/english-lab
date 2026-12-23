@@ -615,7 +615,7 @@
       "es": "Algunos eligen A, pero el día de pruebas llega más tarde, en febrero, no en esta parte de la historia."
      },
      "regla": {
-      "en": "\"Then\" in the next sentence shows that the missing sentence is a first step in time, and \"nothing worked\" tells you the team had many failed tries.",
+      "en": "\"Then\" in the next sentence shows that the missing sentence comes earlier in time, and \"nothing worked\" tells you the team had many failed tries.",
       "es": "«Then» en la frase siguiente indica que la que falta es un paso anterior en el tiempo, y «nothing worked» sugiere muchos intentos fallidos."
      },
      "correcto": {
@@ -623,7 +623,7 @@
       "es": "Encaja B: «We tried again and again, but every test ended in the same way» va antes de «Then Priya found the problem»."
      }
     },
-    "explicacion": "\"Then\" in the next sentence shows that the missing sentence is a first step in time, and \"nothing worked\" tells you the team had many failed tries. B fits: \"We tried again and again, but every test ended in the same way\" comes before \"Then Priya found the problem\"."
+    "explicacion": "\"Then\" in the next sentence shows that the missing sentence comes earlier in time, and \"nothing worked\" tells you the team had many failed tries. B fits: \"We tried again and again, but every test ended in the same way\" comes before \"Then Priya found the problem\"."
    },
    {
     "n": 3,
@@ -2532,7 +2532,7 @@
      "Do you enjoy school trips? Why, or why not?",
      "What is the best place you have visited with your class?",
      "Do you think students learn more on a trip than in a classroom? Why?",
-     "Would you like to work with science or space one day? Why?",
+     "Would you like to work in science or space one day? Why?",
      "How do you usually prepare for a day out, and what do you take with you?"
     ],
     "segundos": 180,
