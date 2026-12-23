@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sala de acentos: cuatro formas</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600;700&family=Zilla+Slab:wght@600;700&display=swap">
+<style>
+:root{color-scheme:light;--bg:#fff;--ink:#22303a;--ink2:#566571;--line:#d3dbe1;--mar:#1f4560;--mar2:#2a6390;--claro:#f6fbff;--claro2:#bfd6e6;
+--si:#3f6b2f;--si2:#e3eed9;--no:#b4472b;--no2:#f6e2d8;--papel:#fbfaf6;--sol:#f3d27c;--soltinta:#4a3300;--sobre:#fff;
+--ny:#c2410c;--bir:#6b3760;--man:#a3122a;--dub:#2f7a3b;--aus:#b07a00}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 'Libre Franklin',system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:'Zilla Slab',Georgia,serif;line-height:1.1;margin:0;text-wrap:balance}
+h1{font-size:clamp(32px,5vw,46px)}h2{font-size:30px}h3{font-size:24px}p{margin:0}
+.w{max-width:1320px;margin:auto;padding-inline:16px}
+header{background:var(--mar);color:var(--claro);padding:30px 0 150px}
+header p{max-width:74ch;color:var(--claro2);margin-top:10px}
+.todas{display:grid;gap:40px 24px;grid-template-columns:minmax(0,1fr);margin-top:-120px}
+@media(min-width:700px){.todas{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:1250px){.todas{grid-template-columns:repeat(4,minmax(0,1fr))}}
+article{display:grid;gap:12px;align-content:start}
+.num{font:700 14px 'Libre Franklin';letter-spacing:.06em;text-transform:uppercase;color:var(--mar2)}
+.movil{height:580px;width:100%;max-width:330px;margin-inline:auto;border:9px solid #0e1418;border-radius:34px;background:var(--papel);overflow:hidden;display:flex;flex-direction:column;box-shadow:0 14px 30px #0003}
+.cab{background:var(--mar2);color:var(--claro);padding:12px 14px;display:flex;justify-content:space-between;align-items:center;gap:8px;font-weight:600;min-height:52px}
+.cab span{font-size:13px;color:var(--claro2)}
+.pan{flex:1;padding:12px;display:flex;flex-direction:column;gap:9px;overflow:auto}
+button{font:inherit;color:inherit;cursor:pointer;touch-action:manipulation}
+.b{border:1.5px solid var(--line);background:var(--sobre);border-radius:10px;min-height:44px;padding:6px 8px;font-weight:600;font-size:14.5px;line-height:1.2;text-align:left}
+.b.si{background:var(--si2);border-color:var(--si);color:var(--si)}.b.no{background:var(--no2);border-color:var(--no);color:var(--no)}
+.b.p{background:var(--mar2);border-color:var(--mar2);color:var(--claro);text-align:center}
+.g1{display:grid;gap:7px}.g2{display:grid;grid-template-columns:1fr 1fr;gap:7px}
+.pq{font-size:13.5px;color:var(--ink2)}
+.frase{font-size:17px;line-height:1.45;background:var(--sobre);border:1.5px solid var(--line);border-radius:12px;padding:10px}
+.oir{display:flex;align-items:center;gap:10px;background:var(--mar);color:var(--claro);border-radius:14px;padding:12px;font-weight:600}
+.oir i{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--sol);color:var(--soltinta);font-style:normal;font-size:18px;flex:none}
+.oir small{display:block;font-weight:400;color:var(--claro2);font-size:12.5px}
+.mapa{position:relative;background:#dbe9f2;border-radius:14px;height:210px;overflow:hidden}
+.mapa svg{position:absolute;inset:0;width:100%;height:100%}
+.pin{position:absolute;transform:translate(-50%,-50%);border:0;border-radius:20px;padding:4px 9px;color:#fff;font-size:12.5px;font-weight:700;box-shadow:0 2px 6px #0004}
+.ficha{border-radius:12px;padding:10px;font-size:13.5px;color:#fff}
+.ficha b{font-size:16px;display:block}
+.sellos{display:grid;grid-template-columns:repeat(5,1fr);gap:6px}
+.sello{aspect-ratio:1;border-radius:50%;border:2.5px dashed var(--line);display:grid;place-items:center;font-size:11px;font-weight:700;text-align:center;line-height:1.1;color:var(--ink2)}
+.sello.ok{border-style:solid;color:#fff}
+.parada{display:flex;gap:10px;align-items:center;border:1.5px solid var(--line);border-radius:12px;padding:8px 10px;background:var(--sobre);font-size:14px}
+.parada .n{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;color:#fff;font-weight:700;flex:none}
+.parada.cerrada{opacity:.5}
+.tipos{display:grid;grid-template-columns:1fr 1fr;gap:7px}
+.tipo{border-radius:12px;color:#fff;padding:12px 10px;font-weight:700;font-size:14px;min-height:66px;display:flex;align-items:flex-end}
+.tipo.nuevo{outline:3px solid var(--sol);outline-offset:2px}
+.racha{display:flex;justify-content:space-between;font-weight:700;font-size:14px}
+.res{border-radius:12px;padding:9px 11px;font-size:14px;display:none}.res.si{display:block;background:var(--si2)}.res.no{display:block;background:var(--no2)}
+.res b{display:block}
+.abajo{margin-top:auto}
+dl{margin:0;display:grid;gap:8px;font-size:15.5px}dt{font-weight:700}dt.a{color:var(--si)}dt.c{color:var(--no)}dd{margin:0}
+.como{color:var(--ink2);font-size:15px}
+section.bloque{margin-top:56px}
+.juegos{display:grid;gap:24px;grid-template-columns:minmax(0,1fr);margin-top:18px}
+@media(min-width:700px){.juegos{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:1250px){.juegos{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.rec{background:var(--sol);color:var(--soltinta);margin-top:56px;padding:36px 0}
+.rec .w{display:grid;gap:14px;max-width:900px}.rec li+li{margin-top:6px}
+footer{background:var(--mar);color:var(--claro);padding:30px 0;margin-top:0}footer li+li{margin-top:6px}
+</style>
+</head>
+<body>
+<header><div class="w">
+  <h1>Sala de acentos: cuatro formas</h1>
+  <p>Cinco acentos para empezar: Nueva York, Birmingham, Manchester, Dublín y Australia, con voces de gente real de cada sitio. Abajo van cuatro formas de montar la sala y, más abajo, los juegos. Los botones de los móviles funcionan: tócalos para ver cómo responde. Elige una forma (o una mezcla) y los juegos que quieras.</p>
+</div></header>
+
+<main class="w">
+<div class="todas">
+
+<!-- A · MAPA -->
+<article>
+  <div class="num">Forma A · El mapa</div>
+  <div class="movil">
+    <div class="cab">Accents <span>5 places</span></div>
+    <div class="pan">
+      <p class="pq">Tap a place to meet the locals.</p>
+      <div class="mapa">
+        <svg viewBox="0 0 300 210" aria-hidden="true"><path d="M20 70 q30-30 70-10 q20 30 0 60 q-40 20-70-10z M150 40 q20-15 35 0 q5 25-10 40 q-25 5-25-40z M130 60 q8-6 14 2 q-2 12-12 10z M215 140 q35-15 65 5 q5 30-25 40 q-40 0-40-45z" fill="#b9cdb0"/></svg>
+        <button class="pin" style="left:22%;top:38%;background:var(--ny)" onclick="ficha('ny')">New York</button>
+        <button class="pin" style="left:61%;top:22%;background:var(--man)" onclick="ficha('man')">Manchester</button>
+        <button class="pin" style="left:57%;top:40%;background:var(--bir)" onclick="ficha('bir')">Birmingham</button>
+        <button class="pin" style="left:44%;top:30%;background:var(--dub)" onclick="ficha('dub')">Dublin</button>
+        <button class="pin" style="left:82%;top:78%;background:var(--aus)" onclick="ficha('aus')">Australia</button>
+      </div>
+      <div class="ficha" id="fichaA" style="background:var(--man)"><b>Manchester</b>“Our kid” = my brother. “Mint!” = great. Vowels in “bus” and “love” sound like “put”.</div>
+      <div class="oir"><i>▶</i><div>Listen to a local<small>Real speaker · 12 s</small></div></div>
+      <div class="g2"><button class="b">Learn</button><button class="b">Play</button></div>
+    </div>
+  </div>
+  <dl>
+    <dt class="a">Ventajas</dt><dd>Se ve de un vistazo de dónde es cada acento. Cada sitio tiene su ficha y su voz. Fácil sumar acentos (un punto más en el mapa).</dd>
+    <dt class="c">Inconvenientes</dt><dd>En el móvil el mapa es pequeño: Birmingham y Manchester quedan muy juntos. Los juegos quedan un paso más abajo.</dd>
+  </dl>
+</article>
+
+<!-- B · VIAJE -->
+<article>
+  <div class="num">Forma B · El viaje con pasaporte</div>
+  <div class="movil">
+    <div class="cab">Accent trip <span>2 / 5 stamps</span></div>
+    <div class="pan">
+      <div class="sellos">
+        <div class="sello ok" style="background:var(--dub)">DUB</div>
+        <div class="sello ok" style="background:var(--aus)">AUS</div>
+        <div class="sello">NYC</div><div class="sello">MAN</div><div class="sello">BIR</div>
+      </div>
+      <p class="pq">Each stop: listen, learn 10 local words, pass the challenge, get the stamp.</p>
+      <div class="parada"><div class="n" style="background:var(--dub)">1</div>Dublin · done</div>
+      <div class="parada"><div class="n" style="background:var(--aus)">2</div>Australia · done</div>
+      <div class="parada"><div class="n" style="background:var(--ny)">3</div><b>New York · now</b></div>
+      <div class="parada cerrada"><div class="n" style="background:var(--man)">4</div>Manchester</div>
+      <div class="parada cerrada"><div class="n" style="background:var(--bir)">5</div>Birmingham</div>
+      <button class="b p abajo">Continue in New York</button>
+    </div>
+  </div>
+  <dl>
+    <dt class="a">Ventajas</dt><dd>Engancha: hay una meta (los 5 sellos) y se va de fácil a difícil (Dublín y Australia, más claros; Birmingham, el más difícil).</dd>
+    <dt class="c">Inconvenientes</dt><dd>Obliga a ir en orden: quien quiera solo Nueva York tiene que esperar. Un acento nuevo alarga el viaje.</dd>
+  </dl>
+</article>
+
+<!-- C · SEXTO TIPO -->
+<article>
+  <div class="num">Forma C · Un tipo más en la sala</div>
+  <div class="movil">
+    <div class="cab">Games <span>Words · All</span></div>
+    <div class="pan">
+      <p class="pq">Same games room, one new big button.</p>
+      <div class="tipos">
+        <div class="tipo" style="background:#3f6b2f">Learn new words</div>
+        <div class="tipo" style="background:#2a6390">Listen</div>
+        <div class="tipo" style="background:#b24d1a">Against the clock</div>
+        <div class="tipo" style="background:#6b3760">Puzzles</div>
+        <div class="tipo" style="background:#85600c">Words and grammar</div>
+        <div class="tipo nuevo" style="background:#1f4560">Accents ✦</div>
+      </div>
+      <p class="pq">Inside: the accent games, mixing the 5 places.</p>
+    </div>
+  </div>
+  <dl>
+    <dt class="a">Ventajas</dt><dd>Lo más rápido y lo que menos cambia la app: se ve y se juega como lo que ya conocen. Suma puntos a la clasificación igual.</dd>
+    <dt class="c">Inconvenientes</dt><dd>Menos especial: los acentos se mezclan con el resto y no hay sitio para la ficha de cada lugar.</dd>
+  </dl>
+</article>
+
+<!-- D · RADIO -->
+<article>
+  <div class="num">Forma D · La radio (todo de oído)</div>
+  <div class="movil">
+    <div class="cab">Accent radio <span>Streak 4</span></div>
+    <div class="pan">
+      <div class="racha"><span>Round 5 / 10</span><span>★ 4 in a row</span></div>
+      <div class="oir"><i>▶</i><div>Who is talking?<small>Real speaker · tap to replay</small></div></div>
+      <div class="g1" id="radio">
+        <button class="b" onclick="radio(this,0)">New York</button>
+        <button class="b" onclick="radio(this,1)">Manchester</button>
+        <button class="b" onclick="radio(this,0)">Dublin</button>
+        <button class="b" onclick="radio(this,0)">Australia</button>
+        <button class="b" onclick="radio(this,0)">Birmingham</button>
+      </div>
+      <div class="res" id="resD"></div>
+    </div>
+  </div>
+  <dl>
+    <dt class="a">Ventajas</dt><dd>Va directo a lo que pediste: tener claros los acentos de oído. Partidas cortas, con racha, muy de móvil.</dd>
+    <dt class="c">Inconvenientes</dt><dd>Depende mucho de que haya bastantes grabaciones buenas de cada sitio; con pocas se repiten pronto.</dd>
+  </dl>
+</article>
+</div>
+
+<section class="bloque">
+  <h2>Los juegos</h2>
+  <p class="como" style="margin-top:8px;max-width:75ch">Valen para cualquiera de las cuatro formas. Elige los que quieras (puedes decir «todos»). Los marcados con 🎧 necesitan grabaciones; los demás funcionan con texto y la voz de apoyo.</p>
+  <div class="juegos">
+
+  <article>
+    <div class="num">1 · Where's this from? 🎧</div>
+    <div class="movil" style="height:430px">
+      <div class="cab">Where's this from? <span>3 / 10</span></div>
+      <div class="pan">
+        <div class="oir"><i>▶</i><div>Listen to the speaker<small>Real recording</small></div></div>
+        <div class="g2" id="j1">
+          <button class="b" onclick="marca(this,'j1',0)">New York</button><button class="b" onclick="marca(this,'j1',0)">Birmingham</button>
+          <button class="b" onclick="marca(this,'j1',1)">Dublin</button><button class="b" onclick="marca(this,'j1',0)">Australia</button>
+        </div>
+        <div class="res" id="r-j1"></div>
+      </div>
+    </div>
+    <p class="como">Oyen a una persona real y eligen de dónde es. Al acertar se explica la pista («fíjate en cómo dice <i>think</i>: suena <i>tink</i>»).</p>
+  </article>
+
+  <article>
+    <div class="num">2 · What do they mean?</div>
+    <div class="movil" style="height:430px">
+      <div class="cab">What do they mean? <span>Australia</span></div>
+      <div class="pan">
+        <div class="frase">“See you this <b>arvo</b>, mate.”</div>
+        <div class="g1" id="j2">
+          <button class="b" onclick="marca(this,'j2',0)">tomorrow morning</button>
+          <button class="b" onclick="marca(this,'j2',1)">this afternoon</button>
+          <button class="b" onclick="marca(this,'j2',0)">at the barbecue</button>
+        </div>
+        <div class="res" id="r-j2"></div>
+      </div>
+    </div>
+    <p class="como">Una frase con una palabra o expresión local y tres significados. Se aprende el vocabulario de cada sitio.</p>
+  </article>
+
+  <article>
+    <div class="num">3 · Say it like a local</div>
+    <div class="movil" style="height:430px">
+      <div class="cab">Say it like a local <span>Dublin</span></div>
+      <div class="pan">
+        <p class="pq">Standard English:</p>
+        <div class="frase">“Don't worry, it's fine.”</div>
+        <p class="pq">How would a Dubliner say it?</p>
+        <div class="g1" id="j3">
+          <button class="b" onclick="marca(this,'j3',1)">“Ah, you're grand.”</button>
+          <button class="b" onclick="marca(this,'j3',0)">“No worries, mate.”</button>
+          <button class="b" onclick="marca(this,'j3',0)">“Fuhgeddaboudit.”</button>
+        </div>
+        <div class="res" id="r-j3"></div>
+      </div>
+    </div>
+    <p class="como">Al revés que el anterior: de la frase normal a la local. Las opciones falsas son de otros acentos, así que también se aprende a distinguirlos.</p>
+  </article>
+
+  <article>
+    <div class="num">4 · Spot the sound 🎧</div>
+    <div class="movil" style="height:430px">
+      <div class="cab">Spot the sound <span>“bus”</span></div>
+      <div class="pan">
+        <p class="pq">Two people say the same word. Which one is from Manchester?</p>
+        <div class="oir"><i>A</i><div>Speaker A</div></div>
+        <div class="oir"><i>B</i><div>Speaker B</div></div>
+        <div class="g2" id="j4"><button class="b" onclick="marca(this,'j4',1)">A</button><button class="b" onclick="marca(this,'j4',0)">B</button></div>
+        <div class="res" id="r-j4"></div>
+      </div>
+    </div>
+    <p class="como">La misma palabra dicha por dos personas de sitios distintos. Entrena el oído en un sonido concreto de cada acento.</p>
+  </article>
+
+  <article>
+    <div class="num">5 · Who said it?</div>
+    <div class="movil" style="height:430px">
+      <div class="cab">Who said it? <span>Speed round</span></div>
+      <div class="pan">
+        <div class="frase">“That's well mint, our kid!”</div>
+        <div class="g2" id="j5">
+          <button class="b" onclick="marca(this,'j5',0)">New York</button><button class="b" onclick="marca(this,'j5',1)">Manchester</button>
+          <button class="b" onclick="marca(this,'j5',0)">Dublin</button><button class="b" onclick="marca(this,'j5',0)">Australia</button>
+        </div>
+        <div class="res" id="r-j5"></div>
+      </div>
+    </div>
+    <p class="como">Una frase escrita y adivinar de dónde es, contra reloj. Funciona sin audio, así que vale aunque falten grabaciones.</p>
+  </article>
+
+  <article>
+    <div class="num">6 · Meet the locals (ficha)</div>
+    <div class="movil" style="height:430px">
+      <div class="cab">New York <span>Learn</span></div>
+      <div class="pan">
+        <div class="oir"><i>▶</i><div>A New Yorker talks<small>Real recording · 20 s</small></div></div>
+        <div class="frase" style="font-size:14.5px"><b>How it sounds</b><br>“coffee” → “caw-fee” · “talk” → “tawk” · often no “r” at the end: “New Yawk”.</div>
+        <div class="frase" style="font-size:14.5px"><b>Local words</b><br>“on line” = in a queue · “schlep” = to carry something heavy</div>
+      </div>
+    </div>
+    <p class="como">No es un juego: la ficha de cada sitio, para aprender antes de jugar. Cómo suena, palabras propias y una grabación larga.</p>
+  </article>
+  </div>
+</section>
+
+<section class="bloque">
+  <h2>Las muestras: ¿se oye bien el acento?</h2>
+  <p class="como" style="margin-top:8px;max-width:75ch">Tres grabaciones reales por sitio, todas con licencia libre. Nadie las ha escuchado todavía: dime en cada una si se nota el acento («sí», «poco» o «no»). Birmingham y Manchester son los que tienen menos material.</p>
+  <div class="juegos" id="muestras"></div>
+</section>
+</main>
+
+<section class="rec"><div class="w">
+  <h2>Mi recomendación</h2>
+  <ul>
+    <li><b>Forma A (mapa) con los sellos de la B, pero sin obligar el orden:</b> el mapa como entrada, la ficha de cada sitio y un sello por sitio cuando superas su reto. Así hay meta sin bloquear nada.</li>
+    <li><b>Juegos 1, 2, 3, 5 y la ficha (6)</b> de entrada. El 4 (Spot the sound) solo si hay grabaciones de la misma palabra en varios acentos (se sabrá al terminar la búsqueda).</li>
+    <li>Australia y Nueva York tienen mucho material (Australia, miles de palabras y frases). Dublín, conversaciones reales muy buenas. Birmingham y Manchester, poco: unas pocas personas famosas hablando de sí mismas. Por eso el juego 4 (Spot the sound) lo dejaría para más adelante.</li>
+  </ul>
+</div></section>
+
+<footer><div class="w">
+  <h3>Qué necesito de ti</h3>
+  <ul>
+    <li>Qué forma (A, B, C, D o mezcla).</li>
+    <li>Qué juegos (números).</li>
+    <li>Cuando estén las muestras: si se oye bien el acento de cada sitio.</li>
+  </ul>
+</div></footer>
+
+<script>
+const fichas={ny:['var(--ny)','New York','“Fuhgeddaboudit” = forget about it. “coffee” sounds like “caw-fee”. Often drops the “r”: “New Yawk”.'],
+man:['var(--man)','Manchester','“Our kid” = my brother. “Mint!” = great. Vowels in “bus” and “love” sound like “put”.'],
+bir:['var(--bir)','Birmingham','“Tara-a-bit” = see you later. “Babby” = baby. “I” sounds close to “oy”: “noyce” for “nice”.'],
+dub:['var(--dub)','Dublin','“Grand” = fine, OK. “What's the craic?” = what\'s new? “th” often sounds like “t”: “tink”.'],
+aus:['var(--aus)','Australia','“Arvo” = afternoon. “No worries” = no problem. “day” sounds close to “die”.']};
+const M=[
+['nueva-york','New York','var(--ny)',[['nueva-york-1-cv-nyc','Frase leída · se declara de NYC · 5 s'],['nueva-york-2-cv-brooklyn','Frase leída · Brooklyn · 5 s'],['nueva-york-3-cv-brooklyn-suave','Frase leída · «Brooklyn suave», dice él · 7 s']]],
+['birmingham','Birmingham','var(--bir)',[['birmingham-1-carl-chinn','Carl Chinn, historiador de Birmingham · acento muy marcado · 22 s'],['birmingham-2-adil-ray','Adil Ray, presentador · 23 s'],['birmingham-3-trevor-beattie','Trevor Beattie, publicista · 14 s']]],
+['manchester','Manchester','var(--man)',[['manchester-1-cv-mancunian','Frase leída · se declara mancuniano · 5 s'],['manchester-2-peter-hook','Peter Hook (Joy Division) · acento muy marcado · 20 s'],['manchester-3-andy-votel','Andy Votel, DJ · 9 s']]],
+['dublin','Dublin','var(--dub)',[['dublin-1-edacc','Conversación real · «after spending…» · 18 s'],['dublin-2-edacc','Conversación real · «you\'ve after paying…» · 5 s'],['dublin-3-edacc','Sur de Dublín (acento más nuevo) · 10 s']]],
+['australia','Australia','var(--aus)',[['australia-1-carmen-lawrence','Carmen Lawrence, política · 15 s'],['australia-2-roos-top-paddock','Expresión «a few roos loose in the top paddock» · 3 s'],['australia-3-alan-coates','Alan Coates, de Sídney · 23 s']]]];
+document.getElementById('muestras').innerHTML=M.map(([d,n,c,l])=>'<article><div class="ficha" style="background:'+c+'"><b>'+n+'</b></div>'+
+l.map(([f,t],i)=>'<div style="display:grid;gap:4px"><span class="pq">'+(i+1)+' · '+t+'</span><audio controls preload="none" style="width:100%" src="../muestras/'+d+'/'+f+'.mp3"></audio></div>').join('')+'</article>').join('');
+function ficha(k){const f=fichas[k],e=document.getElementById('fichaA');e.style.background=f[0];e.innerHTML='<b>'+f[1]+'</b>'+f[2]}
+function marca(b,g,ok){document.querySelectorAll('#'+g+' .b').forEach(x=>x.classList.remove('si','no'));b.classList.add(ok?'si':'no');
+const r=document.getElementById('r-'+g);r.className='res '+(ok?'si':'no');r.innerHTML=ok?'<b>Correct!</b>That\'s how they say it there.':'<b>Not quite.</b>Try again.'}
+function radio(b,ok){document.querySelectorAll('#radio .b').forEach(x=>x.classList.remove('si','no'));b.classList.add(ok?'si':'no');
+const r=document.getElementById('resD');r.className='res '+(ok?'si':'no');r.innerHTML=ok?'<b>Yes, Manchester!</b>Listen to “bus”: it rhymes with “push”.':'<b>Not this time.</b>Listen again to the vowels.'}
+</script>
+</body>
+</html>
