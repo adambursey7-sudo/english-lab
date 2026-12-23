@@ -129,6 +129,11 @@ export function formasEquivalentes(texto: string): Set<string> {
   return new Set(largas(base).map((f) => cifras(f).replace(/\s+/g, ' ').trim()));
 }
 
+/** Solo la ortografía británica o americana (para los juegos de escribir la palabra: «80» no vale por «eighty»). */
+export function mismaOrtografia(dada: string, aceptada: string): boolean {
+  return dada === aceptada || ortografia(dada) === ortografia(aceptada);
+}
+
 /** true si `dada` y `aceptada` (ya normalizadas) son la misma respuesta escrita de otra forma válida. */
 export function mismaRespuesta(dada: string, aceptada: string): boolean {
   if (dada === aceptada) return true;

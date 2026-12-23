@@ -61,19 +61,35 @@ else {
 }
 
 paso('Datos de alumnos en lo que se sube');
-const base = ejecuta('git merge-base HEAD origin/master').stdout.trim();
-const diff = base ? ejecuta(`git diff ${base} HEAD --unified=0 -- . ":(exclude)docs/loop-revision/cuaderno.json"`).stdout : '';
+// Lo que se sube: de la base común con origin/master al commit que se publica (el hook pasa SUBIR_SHA).
+const SUBE = process.env.SUBIR_SHA || 'HEAD';
+const mb = ejecuta(`git merge-base ${SUBE} origin/master`);
+const base = mb.status === 0 ? mb.stdout.trim() : '';
+if (!base) fallos.push('no encuentro origin/master (haz git fetch): no puedo mirar lo que se sube');
+// perfiles.ts guarda los nombres de pila por decisión de Adam: ahí no se buscan.
+const diff = base ? ejecuta(`git diff ${base} ${SUBE} --unified=0 -- . ":(exclude)docs/loop-revision/cuaderno.json" ":(exclude)src/motor/perfiles.ts"`).stdout : '';
 const nuevas = diff.split('\n').filter((l) => l.startsWith('+') && !l.startsWith('+++'));
+const sinTildes = (t) => t.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase();
 const archivoPines = join(DATOS, 'pines.json');
-const nombres = existsSync(archivoPines) ? Object.keys(JSON.parse(readFileSync(archivoPines, 'utf8'))).filter((n) => n.length >= 3 && n !== 'adam') : [];
-if (!existsSync(archivoPines)) console.log(`(No encuentro ${archivoPines}: solo miro correos.)`);
+const nombres = new Set(existsSync(archivoPines) ? Object.keys(JSON.parse(readFileSync(archivoPines, 'utf8'))) : []);
+if (!existsSync(archivoPines)) console.log(`(No encuentro ${archivoPines}: solo miro correos y los nombres de los perfiles.)`);
+// Los nombres que se ven (nombre y otrosNombres de cada perfil), además de las claves de pines.json.
+const perfiles = readFileSync('src/motor/perfiles.ts', 'utf8');
+for (const m of perfiles.matchAll(/\b(?:nombre|otrosNombres)\s*:\s*(\[[^\]]*\]|'[^']*')/g)) for (const s of m[1].matchAll(/'([^']+)'/g)) nombres.add(s[1]);
+const buscar = [...new Set([...nombres].map(sinTildes))].filter((n) => n.length >= 3 && n !== 'adam');
+const escapa = (t) => t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+const PERMITIDOS = /noreply@anthropic\.com|[\w.+-]+@(?:example|ejemplo)\.[\w.]+/gi;
 const huellas = [];
 for (const l of nuevas) {
-  if (/[\w.+-]+@[\w-]+\.[\w.]+/.test(l) && !/noreply@anthropic\.com|@example\.|@ejemplo\./.test(l)) huellas.push(`correo: ${l.slice(0, 100)}`);
-  for (const n of nombres) if (new RegExp(`\\b${n.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\b`, 'i').test(l)) huellas.push(`un nombre de alumno en: ${l.slice(0, 60).replace(new RegExp(n, 'gi'), '***')}`);
+  if (/[\w.+-]+@[\w-]+\.[\w.]+/.test(l.replace(PERMITIDOS, ''))) huellas.push(`un correo en: ${l.replace(/[\w.+-]+@[\w-]+\.[\w.]+/g, '***@***').slice(0, 100)}`);
+  const plana = sinTildes(l);
+  for (const n of buscar) {
+    const re = new RegExp(`(?<!\\p{L})${escapa(n)}(?!\\p{L})`, 'giu');
+    if (re.test(plana)) huellas.push(`un nombre de alumno en: ${plana.replace(re, '***').slice(0, 80)}`);
+  }
 }
 if (huellas.length) { huellas.slice(0, 15).forEach((h) => console.log(h)); fallos.push(`${huellas.length} líneas con correos o nombres de alumnos`); }
-else console.log(`OK (${nuevas.length} líneas nuevas, ${nombres.length} nombres mirados)`);
+else console.log(`OK (${nuevas.length} líneas nuevas, ${buscar.length} nombres mirados)`);
 
 paso('Avisos de la bandera sin atender');
 const carpetaAvisos = join(DATOS, 'avisos');

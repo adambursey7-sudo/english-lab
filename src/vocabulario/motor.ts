@@ -1,7 +1,7 @@
 // Motor de los juegos de vocabulario: qué palabras tocan en cada ronda, qué opciones se ofrecen, cómo se corrige y el
 // progreso de cada alumno (guardado en su móvil). Sin React: todo se prueba en motor.test.ts.
 
-import { mismaRespuesta } from '../motor/equivalentes';
+import { mismaOrtografia } from '../motor/equivalentes';
 import type { Perfil } from '../motor/perfiles';
 import { FAMILIAS, type Clase, type Familia } from '../formacion/familias';
 import { conector, FUNCIONES, type Funcion } from './conectores';
@@ -67,7 +67,7 @@ function normalizar(s: string): string {
 export function aciertaEscrita(p: Ficha, dada: string): boolean {
   const buenas = [p.dice, sinParentesis(p.id), p.id.replace(/\((n|v)\)/g, ''), ...p.vale];
   const d = normaliza(dada);
-  return d !== '' && buenas.some((b) => mismaRespuesta(d, normaliza(b)));
+  return d !== '' && buenas.some((b) => mismaOrtografia(d, normaliza(b)));
 }
 
 const CORCHETES = /\[([^\]]+)\]/g;

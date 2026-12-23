@@ -1,10 +1,16 @@
 #!/bin/sh
-# Antes de subir a master (publicar), pasa el comando único. Si falla, no se sube.
+# Antes de subir a master (publicar), pasa el comando único. Si falla, no se sube. Nunca saltarlo con --no-verify.
 # Activarlo en una copia: git config core.hooksPath .githooks
+GENERADOS="docs/loop-revision/cuaderno.json docs/loop-revision/resumen.json docs/loop-mejora-total/calidad-auditoria.txt"
 while read local_ref local_sha remote_ref remote_sha; do
   if [ "$remote_ref" = "refs/heads/master" ]; then
+    # Las pruebas corren sobre los archivos del disco: tienen que ser justo lo que se sube.
+    if [ "$(git rev-parse HEAD)" != "$local_sha" ]; then echo "NO se publica: sube la rama en la que estás (HEAD), no otra."; exit 1; fi
+    if [ -n "$(git status --porcelain --untracked-files=no)" ]; then echo "NO se publica: hay cambios sin commit."; exit 1; fi
     echo "Subida a master: paso scripts/antes-de-publicar.mjs (unos minutos)..."
-    node scripts/antes-de-publicar.mjs || { echo "NO se publica: arregla lo de arriba."; exit 1; }
+    SUBIR_SHA="$local_sha" node scripts/antes-de-publicar.mjs; r=$?
+    git checkout -q -- $GENERADOS 2>/dev/null
+    if [ $r -ne 0 ]; then echo "NO se publica: arregla lo de arriba."; exit 1; fi
   fi
 done
 exit 0

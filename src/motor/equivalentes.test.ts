@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { formasEquivalentes, mismaRespuesta } from './equivalentes';
+import { formasEquivalentes, mismaRespuesta, mismaOrtografia } from './equivalentes';
 
 describe('mismaRespuesta', () => {
   it('acepta contracciones y formas largas en los dos sentidos', () => {
@@ -59,5 +59,13 @@ describe('mismaRespuesta', () => {
 
   it('deja igual lo que no tiene nada que cambiar', () => {
     expect([...formasEquivalentes('patience')]).toEqual(['patience']);
+  });
+});
+
+describe('mismaOrtografia (juegos de escribir la palabra)', () => {
+  it('vale la ortografía británica o americana, pero no cifras ni contracciones', () => {
+    expect(mismaOrtografia('favorite', 'favourite')).toBe(true);
+    expect(mismaOrtografia('80', 'eighty')).toBe(false);
+    expect(mismaOrtografia('cannot', "can't")).toBe(false);
   });
 });
