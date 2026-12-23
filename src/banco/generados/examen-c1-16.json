@@ -320,8 +320,7 @@
     "n": 1,
     "tipo": "palabra",
     "correctas": [
-     "so",
-     "too"
+     "so"
     ],
     "explica": {
      "error": {
@@ -391,7 +390,7 @@
     ],
     "explica": {
      "error": {
-      "en": "Students write 'they' again or 'did', but the auxiliary must be present and come before the subject.",
+      "en": "Students write 'they' again or 'did', but the next clause ('they also record') is in the present, so the auxiliary is 'do'.",
       "es": "Los alumnos repiten 'they' o escriben 'did', pero el auxiliar debe ir en presente y antes del sujeto."
      },
      "regla": {
@@ -653,7 +652,8 @@
     "n": 7,
     "tipo": "palabra",
     "correctas": [
-     "anxiety"
+     "anxiety",
+     "anxiousness"
     ],
     "raiz": "ANXIOUS",
     "explica": {
@@ -2336,8 +2336,8 @@
     "maxPalabras": 1,
     "explica": {
      "error": {
-      "en": "Students write 'bacteria' because it is the main topic, but she says the harmful bacteria cannot survive in the acid.",
-      "es": "Los alumnos escriben 'bacteria' porque es el tema principal, pero ella dice que las bacterias dañinas no sobreviven en el ácido."
+      "en": "Students write 'bacteria' because it is the main topic, but she says the acid makes it hard for harmful bacteria to survive.",
+      "es": "Los alumnos escriben 'bacteria' porque es el tema principal, pero ella dice que en el ácido a las bacterias dañinas les cuesta sobrevivir."
      },
      "regla": {
       "en": "The gap follows 'may grow', so listen for the thing that grows on food left exposed to air.",
@@ -2636,7 +2636,7 @@
     "pregunta": "What annoys Dana about some restaurants?",
     "opciones": [
      "They copy her recipes without asking.",
-     "They charge too much for simple dishes.",
+     "They serve portions that are too small.",
      "They call quickly prepared food fermented.",
      "They refuse to explain their ingredients."
     ],

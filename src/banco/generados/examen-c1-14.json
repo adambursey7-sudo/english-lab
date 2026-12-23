@@ -34,16 +34,18 @@
     "tipo": "palabra",
     "raiz": "CONSISTENT",
     "correctas": [
-     "inconsistencies"
+     "inconsistencies",
+     "inconsistency"
     ],
-    "explicacion": "A plural noun is needed after \"the\": negative prefix in- + consistent, then -ency changes to -encies in the plural."
+    "explicacion": "Sustantivo de «consistent» con prefijo negativo: «smooth out the inconsistencies» (limar las contradicciones). También vale en singular."
    },
    {
     "n": 20,
     "tipo": "palabra",
     "raiz": "PLACE",
     "correctas": [
-     "replaced"
+     "replaced",
+     "displaced"
     ],
     "explicacion": "Present perfect verb after \"has often\": re- + place + -d. The new version has taken the original's place."
    },
@@ -74,18 +76,18 @@
     "raiz": "QUESTION",
     "correctas": [
      "unquestionable",
-     "unquestionably"
+     "unquestioned"
     ],
     "explicacion": "Adjective after \"treat ... as\" needs a negative prefix: un- + question + -able. It means beyond doubt."
    },
    {
     "n": 24,
     "tipo": "palabra",
-    "raiz": "VALID",
+    "raiz": "ACCURACY",
     "correctas": [
-     "valid"
+     "accurate"
     ],
-    "explicacion": "Hmm: the root itself cannot be the answer. Use \"invalid\" only if the sense fits; here the intended answer is \"valid\", so this item needs a different root."
+    "explicacion": "Adjetivo de «accuracy» detrás de «just as»: el recuerdo de un amigo puede ser igual de «accurate» (exacto) que el nuestro."
    }
   ],
   "examenNumero": 14
@@ -104,13 +106,12 @@
     "tipo": "transformacion",
     "clave": "SOONER",
     "frase": "The curators had barely uploaded the collection when the website crashed.",
-    "inicio": "No sooner",
+    "inicio": "The curators had",
     "fin": "the website crashed.",
     "correctas": [
-     "had the curators uploaded the collection than",
-     "had the curators uploaded the collection, than"
+     "no sooner uploaded the collection than"
     ],
-    "explicacion": "\"No sooner\" at the start requires inversion with the past perfect, followed by \"than\": \"had the curators uploaded the collection than\"."
+    "explicacion": "«Had no sooner + participio + than» = nada más… cuando. Aquí «no sooner» va detrás del sujeto, así que no hay inversión."
    },
    {
     "n": 26,
@@ -134,7 +135,9 @@
     "fin": "the manuscripts before they were lost.",
     "correctas": [
      "wish I had photographed",
-     "wish I'd photographed"
+     "wish I'd photographed",
+     "wish I had taken photos of",
+     "wish I had taken photographs of"
     ],
     "explicacion": "A regret about the past: \"wish + past perfect\"."
    },
@@ -149,7 +152,8 @@
      "is bound to attract",
      "is bound to draw",
      "is bound to receive",
-     "is bound to get"
+     "is bound to get",
+     "is bound to gain"
     ],
     "explicacion": "\"Be bound to + infinitive\" expresses near certainty about the future."
    },
@@ -164,7 +168,9 @@
      "is well worth a",
      "is worth a",
      "is certainly worth a",
-     "is definitely worth a"
+     "is definitely worth a",
+     "is worth making a",
+     "is worth paying a"
     ],
     "explicacion": "\"Be worth a visit\" = be valuable enough to visit; the gap needs \"worth\" followed by \"a\"."
    },
@@ -231,7 +237,8 @@
     "n": 13,
     "tipo": "palabra",
     "correctas": [
-     "if"
+     "if",
+     "should"
     ],
     "explicacion": "\"If you expect fast action, you will be disappointed\" = first conditional."
    },
@@ -370,48 +377,48 @@
     "n": 1,
     "tipo": "opciones",
     "opciones": [
-     "convinced",
      "persuaded",
+     "convinced",
      "assured",
      "informed"
     ],
-    "correcta": 0,
+    "correcta": 1,
     "explicacion": "\"Were convinced that\" = estaban seguros de que. \"Persuaded\" y \"assured\" necesitarían un objeto (persuaded/assured someone) y \"informed\" no expresa una creencia propia."
    },
    {
     "n": 2,
     "tipo": "opciones",
     "opciones": [
-     "unfounded",
      "unsolved",
      "unaware",
+     "unfounded",
      "unwilling"
     ],
-    "correcta": 0,
+    "correcta": 2,
     "explicacion": "\"Unfounded fears\" = temores infundados. Los otros adjetivos no pueden describir \"fears\" con ese sentido."
    },
    {
     "n": 3,
     "tipo": "opciones",
     "opciones": [
-     "drawbacks",
      "disorders",
      "defaults",
-     "damages"
+     "damages",
+     "drawbacks"
     ],
-    "correcta": 0,
+    "correcta": 3,
     "explicacion": "\"Without its drawbacks\" = con sus inconvenientes. \"Disorders\" es trastorno, \"defaults\" es impago/valor predeterminado y \"damages\" es indemnización: ninguno encaja."
    },
    {
     "n": 4,
     "tipo": "opciones",
     "opciones": [
-     "off",
      "out",
+     "off",
      "away",
      "down"
     ],
-    "correcta": 0,
+    "correcta": 1,
     "explicacion": "\"Feel cut off from\" = sentirse aislado de. \"Cut out\", \"cut away\" y \"cut down\" tienen otros significados y no se usan con \"from\" así."
    },
    {
@@ -419,48 +426,48 @@
     "tipo": "opciones",
     "opciones": [
      "stresses",
-     "insists",
-     "maintains",
-     "emphasises"
+     "tells",
+     "speaks",
+     "talks"
     ],
     "correcta": 0,
-    "explicacion": "Con \"although it ___ that this is a temporary measure\" y sin preposición, \"stresses that\" es la opción natural en este uso de portavoz; \"insists\" suele ir con \"on\" o en tono de queja, \"maintains\" implica defender algo discutido y \"emphasises\" necesita la misma estructura pero con menos fuerza de advertencia; aquí se acepta \"stresses\" por el contexto de la advertencia oficial."
+    "explicacion": "«Stress that» = recalcar que. «Tell» necesita a alguien detrás («tells us that»), y «speak» y «talk» no van con «that»."
    },
    {
     "n": 6,
     "tipo": "opciones",
     "opciones": [
-     "out",
      "off",
      "away",
+     "out",
      "down"
     ],
-    "correcta": 0,
+    "correcta": 2,
     "explicacion": "\"Drowned out by traffic\" = ahogadas por el tráfico (el ruido tapa las voces). \"Drowned off/away/down\" no existen con este sentido."
    },
    {
     "n": 7,
     "tipo": "opciones",
     "opciones": [
-     "aback",
      "aside",
      "apart",
-     "across"
+     "across",
+     "aback"
     ],
-    "correcta": 0,
+    "correcta": 3,
     "explicacion": "\"Taken aback by\" = sorprendido por. Las otras combinaciones no forman una expresión con ese significado."
    },
    {
     "n": 8,
     "tipo": "opciones",
     "opciones": [
+     "built",
      "paved",
-     "opened",
-     "led",
-     "cleared"
+     "made",
+     "laid"
     ],
-    "correcta": 0,
-    "explicacion": "\"Pave the way for\" = preparar el terreno para. \"Open the way\" no lleva \"for\" así, \"led the way\" se usa con \"in\" y \"cleared the way\" es más literal."
+    "correcta": 1,
+    "explicacion": "«Pave the way for» = abrir el camino a algo. «Built», «made» y «laid» no forman esta expresión con «the way for»."
    }
   ],
   "examenNumero": 14
@@ -592,7 +599,7 @@
    "Nobody, however, would claim that the transformation had been effortless. A rival proposal for a ring-road tunnel had been dropped only after a bitter dispute, which cost the mayor of the time her seat on the council.",
    "Yet she remains convinced that the alternative would have been worse. \"We stopped asking whether people would cycle,\" she says, \"and started asking what was stopping them. Once you do that, most of the answers turn out to be fixable.\"",
    "Within days, the pavements outside the school were noticeably quieter, and parents who had previously driven a few hundred metres to the gate were seen strolling, scooters in hand, along the empty tarmac.",
-   "That began to change almost overnight, and the cause was surprisingly modest. Indeed, the old attitudes were hard to dislodge, as the few cyclists who did venture out were regularly forced onto the pavement by lorries.",
+   "That began to change almost overnight, and the cause was surprisingly modest.",
    "Nowadays, a visitor stepping off the train is greeted by a sea of handlebars, and the city has become a place of pilgrimage for delegations from as far afield as Seoul and Santiago."
   ],
   "items": [
@@ -600,7 +607,7 @@
     "n": 41,
     "tipo": "emparejar",
     "pregunta": "Gap 41",
-    "correcta": 6,
+    "correcta": 5,
     "explicacion": "«That began to change almost overnight» responde al párrafo inicial, que describe la ciudad de hace veinte años y su creencia sobre el coche; el párrafo siguiente aclara cuál fue el punto de inflexión."
    },
    {
@@ -693,7 +700,7 @@
    },
    {
     "letra": "D",
-    "texto": "Much of the debate treats noise as a single problem, when what matters is which sounds people choose to hear. Residents will forgive a festival or a busker, but not the constant rumble of traffic they cannot escape. The health evidence is persuasive, and I would back tougher limits on vehicles and construction. Where I part company with the campaigners is in wanting quiet everywhere. A city that sounded like a library would be dull, and the answer is to protect pockets of calm, such as courtyards and parks, rather than to muffle the whole. Planners who think good design can make the problem disappear are, I suspect, overselling their craft."
+    "texto": "Much of the debate treats noise as a single problem, when what matters is which sounds people choose to hear. Residents will forgive a festival or a busker, but not the constant rumble of traffic they cannot escape. The health evidence is persuasive, though I doubt that new rules would achieve much on their own. Where I part company with the campaigners is in wanting quiet everywhere. A city that sounded like a library would be dull, and the answer is to protect pockets of calm, such as courtyards and parks, rather than to muffle the whole. Planners who think good design can make the problem disappear are, I suspect, overselling their craft."
    }
   ],
   "opcionesComunes": [
@@ -713,23 +720,23 @@
    {
     "n": 38,
     "tipo": "emparejar",
-    "pregunta": "Which writer shares Writer A’s opinion that a noisy city centre is not necessarily a bad thing?",
+    "pregunta": "Which writer shares Writer A’s opinion that a completely quiet city would be undesirable?",
     "correcta": 3,
-    "explicacion": "A defiende que el ruido de un mercado hace una ciudad «alive». B también lo defiende, pero la pregunta busca a quien coincide con A en que el silencio total sería un defecto: D dice que una ciudad como una biblioteca sería «dull». C lo rechaza («romantic view»). B habla del ruido como precio de la vida urbana, no de que el silencio sea un defecto."
+    "explicacion": "A dice que un centro en silencio «would feel like a museum». D coincide: una ciudad «that sounded like a library would be dull». B defiende el ruido de la vida nocturna, pero no habla de una ciudad en silencio, y C prefiere el silencio."
    },
    {
     "n": 39,
     "tipo": "emparejar",
     "pregunta": "Which writer disagrees with Writer B about the value of good design as a way of reducing noise?",
     "correcta": 3,
-    "explicacion": "B confía en el diseño del sonido (plantas, agua, edificios). D discrepa: los planificadores que creen que el diseño lo resuelve «overselling their craft». A y C no cuestionan el diseño: A habla de ventanas y C de insulation, y ninguno lo critica."
+    "explicacion": "B confía en el diseño del sonido (plantas, agua, edificios). D discrepa: los planificadores que creen que el diseño lo resuelve están «overselling their craft». A y C hablan de ventanas y aislamiento, no del diseño de la calle."
    },
    {
     "n": 40,
     "tipo": "emparejar",
     "pregunta": "Which writer takes a similar view to Writer C on the need for firm regulation of noise?",
     "correcta": 0,
-    "explicacion": "C exige normas estrictas («Firm rules are the only answer»). A pide regulación («The obvious remedy is regulation… fines»). B la rechaza («strangle the nightlife»). D acepta límites más duros, pero solo a vehículos y obras, no una regulación general."
+    "explicacion": "C exige normas estrictas («Firm rules are the only answer»). A también pide regulación («The obvious remedy is regulation»). B la rechaza («strangle the nightlife») y D duda de que las normas sirvan de mucho."
    }
   ],
   "examenNumero": 14
@@ -884,7 +891,8 @@
     "correctas": [
      "fuel",
      "fuel supply",
-     "the fuel"
+     "the fuel",
+     "fuel supplies"
     ],
     "explicacion": "«The first real setback… Our fuel supply was left behind». El tiempo atmosférico no fue lo primero."
    },

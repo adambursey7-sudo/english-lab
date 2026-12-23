@@ -420,7 +420,14 @@ VUELTA 23 HECHA (23/12): BLOQUE 6 (5): las 29 por mirar de C1 resueltas, repaso 
 - imprimir.css: rayas de respuesta con borde (una y dos) y degradado en mosaico (writing). scripts/pdf.ps1 borra el
   perfil de Chrome en cada uso (la caché de la PWA servía la versión vieja).
 
-SIGUIENTE: BLOQUE 6 (6), vuelta 24: C1 11-22 a ciegas (12), mismo método.
+VUELTA 24 HECHA (23/12): BLOQUE 6 (6): C1 11-22 (1.188 líneas), 119 dudas miradas, repaso a ciegas de lo cambiado.
+E 3.152/8.103, 1 por mirar (g-c1-speaking-2-x22.2: mirar las fotos).
+- salida/arreglos-v24.mjs y arreglos-v24b.mjs (añaden clave, frase, correcta y opcion por pregunta, y cambia que
+  avisa si no cambia nada). Marcas a mano en tandas/examenes-v24-a-mano.json. 817 pruebas, tsc OK.
+
+SIGUIENTE: BLOQUE 6 (7), vuelta 25: mirar las fotos del speaking del C1 22; C1 23-35 a ciegas (12), mismo método.
+
+(Antes) SIGUIENTE: BLOQUE 6 (6), vuelta 24: C1 11-22 a ciegas (12), mismo método.
 
 (Antes) SIGUIENTE: BLOQUE 6 (5), vuelta 23: primero las 29 por mirar de C1 (lectura partes 5-8 y listening, con el texto y el
 guion delante); el PDF de C1 (npx vite build y scripts/pdf.ps1 -Examen c1), y C1 11-20 a ciegas.

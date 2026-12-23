@@ -112,7 +112,9 @@
     "correctas": [
      "far",
      "much",
-     "considerably"
+     "considerably",
+     "significantly",
+     "even"
     ],
     "explicacion": "\"Far / much more vinyl than CDs\" uses an intensifier before the comparative \"more\"."
    },
@@ -165,7 +167,7 @@
      "the",
      "this"
     ],
-    "explicacion": "\"Make that / the same mistake\" – here \"that mistake\" refers back to ignoring the trend. \"Same\" would not fit, as \"the\" already needs it."
+    "explicacion": "«Make that mistake» = cometer ese error, el de no hacer caso a la moda. También valen «the» y «this» con el mismo sentido."
    }
   ],
   "examenNumero": 12
@@ -286,8 +288,8 @@
     "n": 41,
     "tipo": "emparejar",
     "pregunta": "Gap 41",
-    "correcta": 5,
-    "explicacion": "«joining them» se refiere a las tiendas cerradas; el párrafo siguiente («The trouble began quietly») explica cómo empezó el problema, y «For a long while she kept the problem to herself» introduce ese problema. El párrafo E es tentador por el amanecer pero no conecta con lo que sigue."
+    "correcta": 4,
+    "explicacion": "«The idea that a baker should rise at that hour» retoma las cuatro de la mañana del primer párrafo, y el siguiente empieza a contar cuándo llegaron los problemas: «The trouble began quietly»."
    },
    {
     "n": 42,
@@ -343,7 +345,7 @@
     "enunciado": "Your class has attended a seminar on the choices facing young people once they finish secondary school. You have made the notes below:\n\nWays in which school leavers could begin their careers:\n• a university degree\n• a paid apprenticeship\n• a gap year combined with part-time work\n\nSome opinions expressed in the seminar:\n“A degree opens doors that stay shut for everyone else.”\n“I would rather earn a wage and learn on the job than sit in lectures for three years.”\n“Nobody should start a career owing tens of thousands of pounds.”\n\nWrite an essay for your tutor discussing two of the ways in your notes. You should explain which way would be better for a school leaver, giving reasons in support of your answer.\n\nYou may, if you wish, make use of the opinions expressed in the seminar, but you should use your own words as far as possible.",
     "minPalabras": 220,
     "maxPalabras": 260,
-    "modelo": "Few decisions weigh as heavily on a eighteen-year-old as the choice of what to do after school. Of the options mentioned, a university degree and a paid apprenticeship strike me as the most realistic, and I shall examine each in turn.\n\nA degree offers breadth and intellectual freedom. Students are encouraged to question assumptions, build a network of contacts and, in many professions such as medicine or law, acquire a qualification without which they could not practise at all. Nevertheless, the financial burden is considerable. Graduates may begin their working lives with substantial debt, and there is no guarantee that their studies will lead to a position matching their expectations.\n\nAn apprenticeship, by contrast, allows young people to earn while they learn. They gain practical experience from the outset, and employers frequently retain those who prove themselves, so the transition into permanent work is often seamless. The risk, however, is that training may be tailored too narrowly to one company. Should the business struggle or the industry change, apprentices could find their skills difficult to transfer elsewhere.\n\nOn balance, I would argue that an apprenticeship is the wiser choice for most school leavers, particularly in fields where practical competence matters more than academic theory. It spares them from crippling debt and rewards commitment with real responsibility. That said, those aiming for careers that demand a degree should not be discouraged, provided they are realistic about the costs involved.",
+    "modelo": "Few decisions weigh as heavily on an eighteen-year-old as the choice of what to do after school. Of the options mentioned, a university degree and a paid apprenticeship strike me as the most realistic, and I shall examine each in turn.\n\nA degree offers breadth and intellectual freedom. Students are encouraged to question assumptions, build a network of contacts and, in many professions such as medicine or law, acquire a qualification without which they could not practise at all. Nevertheless, the financial burden is considerable. Graduates may begin their working lives with substantial debt, and there is no guarantee that their studies will lead to a position matching their expectations.\n\nAn apprenticeship, by contrast, allows young people to earn while they learn. They gain practical experience from the outset, and employers frequently retain those who prove themselves, so the transition into permanent work is often seamless. The risk, however, is that training may be tailored too narrowly to one company. Should the business struggle or the industry change, apprentices could find their skills difficult to transfer elsewhere.\n\nOn balance, I would argue that an apprenticeship is the wiser choice for most school leavers, particularly in fields where practical competence matters more than academic theory. It spares them from crippling debt and rewards commitment with real responsibility. That said, those aiming for careers that demand a degree should not be discouraged, provided they are realistic about the costs involved.",
     "criterios": [
      "Content: he tratado dos de los tres puntos del enunciado, he dicho cuál es mejor para quien termina el colegio y lo he justificado con razones.",
      "Communicative Achievement: el registro es formal, adecuado para un tutor, sin contracciones ni lenguaje coloquial, y respeta las convenciones del essay.",
@@ -1747,19 +1749,19 @@
   "titulo": "The city that got back on its bike",
   "instrucciones": "For questions 1–8, read the text below and decide which answer (A, B, C or D) best fits each gap.",
   "minutos": 8,
-  "texto": "When the city council first proposed closing the main square to cars, local shopkeepers were {{1}} in their opposition. Trade would collapse, they warned, and customers would simply {{2}} their business elsewhere. A decade on, the scheme is widely regarded as a turning point. Cycling now accounts for nearly a third of all journeys, and the once-deserted side streets are {{3}} with cafés and repair workshops.\n\nThe transformation did not happen overnight. Planners had to {{4}} a good deal of scepticism, and early cycle lanes were criticised as badly designed and poorly connected. What eventually won people over was not a grand plan but a series of small, visible improvements: safer junctions, secure parking and routes that {{5}} the quietest streets. Once cycling felt like a sensible option rather than an act of bravery, the numbers began to {{6}} steadily.\n\nNot everyone is convinced. Some residents complain that the policy has been {{7}} at the expense of older people, who find it harder to get around. The council, however, insists that it is {{8}} to making the city accessible to everybody, and has recently introduced electric tricycles for hire.",
+  "texto": "When the city council first proposed closing the main square to cars, local shopkeepers were {{1}} in their opposition. Trade would collapse, they warned, and customers would simply {{2}} their business elsewhere. A decade on, the scheme is widely regarded as a turning point. Cycling now accounts for nearly a third of all journeys, and the once-deserted side streets are {{3}} with cafés and repair workshops.\n\nThe transformation did not happen overnight. Planners had to {{4}} a good deal of scepticism, and early cycle lanes were criticised as badly designed and poorly connected. What eventually won people over was not a grand plan but a series of small, visible improvements: safer junctions, secure parking and routes that {{5}} the busiest roads. Once cycling felt like a sensible option rather than an act of bravery, the numbers began to {{6}} steadily.\n\nNot everyone is convinced. Some residents complain that the policy has been {{7}} at the expense of older people, who find it harder to get around. The council, however, insists that it is {{8}} to making the city accessible to everybody, and has recently introduced electric tricycles for hire.",
   "items": [
    {
     "n": 1,
     "tipo": "opciones",
     "opciones": [
      "adamant",
-     "rigid",
-     "stubborn",
-     "obstinate"
+     "sturdy",
+     "solid",
+     "steep"
     ],
     "correcta": 0,
-    "explicacion": "\"Adamant in their opposition\" es la colocación natural: firmes e inflexibles en una postura. \"Rigid\" y \"stubborn\" no se usan así con \"opposition\" y \"obstinate\" tiene un matiz negativo y no suele ir con \"in\"."
+    "explicacion": "«Adamant in their opposition» = firmes en su rechazo. «Sturdy» y «solid» se dicen de cosas resistentes y «steep» de pendientes o precios."
    },
    {
     "n": 2,
@@ -1778,12 +1780,12 @@
     "tipo": "opciones",
     "opciones": [
      "teeming",
-     "bustling",
-     "crowded",
-     "thriving"
+     "heaped",
+     "piled",
+     "stacked"
     ],
     "correcta": 0,
-    "explicacion": "\"Teeming with\" significa estar lleno de gente o cosas; es la única que se construye con \"with\" en este sentido. \"Bustling\" y \"thriving\" no llevan \"with\" y \"crowded\" no encaja con la idea de calles antes desiertas que ahora se llenan de negocios."
+    "explicacion": "«Teeming with» = lleno a rebosar de gente o de vida. «Heaped», «piled» y «stacked» se dicen de cosas amontonadas unas encima de otras."
    },
    {
     "n": 4,
@@ -1807,19 +1809,19 @@
      "keep up with"
     ],
     "correcta": 0,
-    "explicacion": "\"Steer clear of\" = evitar. Los otros phrasal verbs significan conservar, compensar y seguir el ritmo, y no tienen sentido con \"the quietest streets\"; además, la idea es que las rutas recorren calles tranquilas, no que las eviten, así que aquí el sentido se interpreta como rutas que se desvían de las calles más transitadas."
+    "explicacion": "«Steer clear of» = evitar: las rutas evitan las calles con más tráfico. «Hold on to», «make up for» y «keep up with» significan conservar, compensar y seguir el ritmo."
    },
    {
     "n": 6,
     "tipo": "opciones",
     "opciones": [
      "climb",
-     "mount",
+     "raise",
      "soar",
      "lift"
     ],
     "correcta": 0,
-    "explicacion": "\"Climb steadily\" describe un aumento gradual. \"Soar\" implica una subida rápida, incompatible con \"steadily\"; \"mount\" se usa con tensión o presión y \"lift\" no se usa de forma intransitiva con cifras."
+    "explicacion": "«Climb steadily» = subir poco a poco. «Soar» es subir de golpe, que choca con «steadily», y «raise» y «lift» necesitan objeto."
    },
    {
     "n": 7,
@@ -1838,12 +1840,12 @@
     "tipo": "opciones",
     "opciones": [
      "committed",
-     "devoted",
-     "dedicated",
+     "bound",
+     "sworn",
      "pledged"
     ],
     "correcta": 0,
-    "explicacion": "\"Be committed to\" + gerundio = estar comprometido con. \"Devoted\" y \"dedicated\" se usan sobre todo con personas o causas concretas, y \"pledged\" necesita un infinitivo o un objeto directo, no \"to making\"."
+    "explicacion": "«Be committed to + -ing» = estar comprometido con algo. «Bound», «sworn» y «pledged» van con «to» + infinitivo, no con «to making»."
    }
   ],
   "examenNumero": 12
@@ -1860,15 +1862,16 @@
    {
     "n": 25,
     "tipo": "transformacion",
-    "clave": "HAD",
+    "clave": "DID",
     "frase": "We only realised how dangerous the junction was when a cyclist was knocked off her bike there.",
-    "inicio": "Not until a cyclist",
-    "fin": "we realise how dangerous the junction was.",
+    "inicio": "Not until a cyclist had been knocked off her bike there",
+    "fin": "how dangerous the junction was.",
     "correctas": [
-     "had been knocked off her bike did",
-     "had been knocked off her bike there did"
+     "did we realise",
+     "did we realize",
+     "did we really realise"
     ],
-    "explicacion": "\"Not until…\" at the start of a sentence requires inversion in the main clause: \"did we realise\". The earlier event takes the past perfect passive: \"had been knocked off her bike\"."
+    "explicacion": "Con «Not until…» al principio va la inversión en la otra parte: «did we realise» (no nos dimos cuenta hasta que…)."
    },
    {
     "n": 26,
@@ -1879,7 +1882,8 @@
     "fin": "protected lanes years ago.",
     "correctas": [
      "wish the council had built",
-     "wish the council had constructed"
+     "wish the council had constructed",
+     "wish that the council had built"
     ],
     "explicacion": "A regret about the past: \"wish + past perfect\"."
    },
@@ -1891,7 +1895,8 @@
     "inicio": "A sharp drop in car use in the city centre",
     "fin": "the introduction of a congestion charge.",
     "correctas": [
-     "was brought about by"
+     "was brought about by",
+     "was brought on by"
     ],
     "explicacion": "\"Bring about\" = cause, in the passive: \"was brought about by\"."
    },
@@ -1904,7 +1909,8 @@
     "fin": "than it attracted thousands of users.",
     "correctas": [
      "had the new bike-share scheme opened",
-     "had the new bike-share scheme opened up"
+     "had the new bike-share scheme opened up",
+     "had the bike-share scheme opened"
     ],
     "explicacion": "\"No sooner\" is followed by inversion with the past perfect: \"had the scheme opened\". Note that the key word SOONER is already given in the stem, so the gap tests the rest of the structure."
    },
@@ -1918,7 +1924,11 @@
     "correctas": [
      "make more people want",
      "make more people more likely",
-     "make more people inclined"
+     "make more people inclined",
+     "make more people willing",
+     "make people more likely",
+     "make people more willing",
+     "make it easier for more people"
     ],
     "explicacion": "\"Make someone want to do something\" = encourage. The causative \"make + object + bare/want to\" fits the gap."
    },
@@ -1930,7 +1940,8 @@
     "inicio": "Planners must",
     "fin": "the needs of older cyclists when designing new routes.",
     "correctas": [
-     "take into account"
+     "take into account",
+     "take account of"
     ],
     "explicacion": "\"Take into account\" = consider."
    }

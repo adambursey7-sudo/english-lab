@@ -397,8 +397,8 @@
     "maxPalabras": 1,
     "explica": {
      "error": {
-      "en": "Students write 'would' or 'was', but the verb 'sit' needs an auxiliary in a past inversion.",
-      "es": "Se escribe «would» o «was», pero «sit» necesita el auxiliar de una inversión en pasado."
+      "en": "Students write 'was', but 'sit' needs 'did' (or 'would', for a past habit) in the inversion.",
+      "es": "Se escribe «was», pero «sit» necesita «did» (o «would», para una costumbre del pasado) en la inversión."
      },
      "regla": {
       "en": "After negative adverbs such as 'rarely', the auxiliary comes before the subject: 'Rarely did X happen'.",
@@ -415,8 +415,7 @@
     "n": 5,
     "tipo": "palabra",
     "correctas": [
-     "as",
-     "like"
+     "as"
     ],
     "maxPalabras": 1,
     "explica": {
@@ -871,7 +870,10 @@
      "absence of an inn nearby",
      "absence of any inn nearby",
      "absence of a nearby inn",
-     "absence of any nearby inn"
+     "absence of any nearby inn",
+     "absence of inns nearby",
+     "absence of an inn close by",
+     "absence of any inn close by"
     ],
     "explica": {
      "error": {
@@ -1250,11 +1252,11 @@
       "es": "Busca el mismo tipo de prueba, no solo la misma conclusión. Los dos autores deben señalar cosas que ocurrieron antes."
      },
      "correcto": {
-      "en": "C asks 'which original it means' and lists the paddling pool, the moved bandstand and the changing flower beds, just as D mentions the paddling pool of the 1930s.",
+      "en": "C asks 'which original it means' and lists the paddling pool, the drinking fountain that was moved twice and the changing flower beds, just as D mentions the paddling pool of the 1930s.",
       "es": "C pregunta 'which original it means' y enumera la piscina infantil, el quiosco movido y los parterres cambiantes, igual que D menciona la piscina de los años treinta."
      }
     },
-    "explicacion": "Look for the same kind of evidence, not just the same conclusion. Both writers must point to things that happened earlier. C asks 'which original it means' and lists the paddling pool, the moved bandstand and the changing flower beds, just as D mentions the paddling pool of the 1930s."
+    "explicacion": "Look for the same kind of evidence, not just the same conclusion. Both writers must point to things that happened earlier. C asks 'which original it means' and lists the paddling pool, the drinking fountain that was moved twice and the changing flower beds, just as D mentions the paddling pool of the 1930s."
    }
   ],
   "examen": "c1",
@@ -1683,7 +1685,7 @@
     "enunciado": "Write an essay of 220–260 words discussing TWO of the points (scientific research, tourism and diving, natural life on the wreck) and say which is more important, giving reasons.",
     "minPalabras": 220,
     "maxPalabras": 260,
-    "modelo": "When a ship goes down, its story seems to end, yet in many cases a second life begins on the seabed. Today, divers, scientists and governments disagree about how best to treat such wrecks. I will discuss the contribution of wrecks to scientific knowledge and the role of tourism.\n\nFew sources tell us as much about everyday life in the past as a wreck does. Unlike a museum collection, a sunken cargo is a sealed moment: tools, dishes and personal belongings lie exactly where the crew left them. Researchers who record this evidence carefully can reconstruct trade routes and shipbuilding techniques that no written document describes. However, once an object is lifted, its context is lost, and, without costly treatment, the wood and metal may decay within months. This is why some experts argue that leaving a wreck alone is often the wisest choice.\n\nTourism, on the other hand, offers a different kind of value. Diving trips bring income to small coastal towns, and visitors who see a wreck with their own eyes tend to care more about protecting it. Nevertheless, careless crowds can damage fragile structures, and the pressure of souvenir hunting is hard to control.\n\nIn my view, the best approach combines both ideas. Wrecks should be studied first, then opened to visitors in small, supervised groups, with strict rules about touching anything. Although this requires funding, the knowledge and the local prosperity it creates justify the investment, and the sea itself, which turns each wreck into a reef, deserves a share of our respect.",
+    "modelo": "When a ship goes down, its story seems to end, yet in many cases a second life begins on the seabed. Today, divers, scientists and governments disagree about how best to treat such wrecks. I will discuss the contribution of wrecks to scientific knowledge and the role of tourism.\n\nFew sources tell us as much about everyday life in the past as a wreck does. Unlike a museum collection, a sunken cargo is a sealed moment: tools, dishes and personal belongings lie exactly where the crew left them. Researchers who record this evidence carefully can reconstruct trade routes and shipbuilding techniques that no written document describes. However, once an object is lifted, its context is lost, and, without costly treatment, the wood and metal may decay within months. This is why some experts argue that leaving a wreck alone is often the wisest choice.\n\nTourism, on the other hand, offers a different kind of value. Diving trips bring income to small coastal towns, and visitors who see a wreck with their own eyes tend to care more about protecting it. Nevertheless, careless crowds can damage fragile structures, and the pressure of souvenir hunting is hard to control.\n\nIn my view, research matters more, because a damaged wreck can never be studied again. Even so, the best approach combines both. Wrecks should be studied first, then opened to visitors in small, supervised groups, with strict rules about touching anything. Although this requires funding, the knowledge and the local prosperity it creates justify the investment.",
     "criterios": [
      "Discusses exactly two of the three points and says which is more important, with reasons",
      "Clear organisation: introduction, a paragraph for each point, and a conclusion that states an opinion",

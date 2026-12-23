@@ -8,7 +8,7 @@
   "titulo": "The garden that drinks less",
   "instrucciones": "For questions 9–16, read the text below and think of the word which best fits each gap. Use only one word in each gap.",
   "minutos": 8,
-  "texto": "When the council banned hosepipes during the dry summer, Greta Costa feared that the flower beds she had spent years tending would be lost. {{9}} of giving up, however, she decided to redesign the whole garden around plants that need very little water. Within two seasons, her neighbours were asking {{10}} she had done to make it look so lush.\n\nThe secret, she explains, lies not in the plants alone but in the soil. A thick layer of bark spread over the surface stops moisture from evaporating, {{11}} the roots stay cool even on the hottest days. She also collects rainwater from the roof, storing it in barrels so that nothing goes to {{12}}. Lavender, thyme and sedum, all of {{13}} thrive in poor, dry soil, now fill the borders where thirsty roses once stood.\n\nShe admits the change was not easy. Had she known how much work was involved, she would {{14}} have started so late. Yet she has no regrets. Her water bill has fallen sharply, and the garden attracts far {{15}} bees than it ever did before. \"People assume a dry garden must be dull,\" she says, \"but it is quite the opposite. Not {{16}} have I saved water, I have created something I am proud of.\"",
+  "texto": "When the council banned hosepipes during the dry summer, Greta Costa feared that the flower beds she had spent years tending would be lost. {{9}} of giving up, however, she decided to redesign the whole garden around plants that need very little water. Within two seasons, her neighbours were asking {{10}} she had done to make it look so lush.\n\nThe secret, she explains, lies not in the plants alone but in the soil. A thick layer of bark spread over the surface stops moisture from evaporating, {{11}} the roots stay cool even on the hottest days. She also collects rainwater from the roof, storing it in barrels so that nothing goes to {{12}}. Lavender, thyme and sedum, all of {{13}} thrive in poor, dry soil, now fill the borders where thirsty roses once stood.\n\nShe admits the change was not easy. Had she known how much work was involved, she would {{14}} have started so late. Yet she has no regrets. Her water bill has fallen sharply, and the garden attracts far {{15}} bees than it ever did before. \"People assume a dry garden must be dull,\" she says, \"but it is quite the opposite. Not {{16}} have I saved water, but I have also created something I am proud of.\"",
   "items": [
    {
     "n": 9,
@@ -54,7 +54,8 @@
     "n": 14,
     "tipo": "palabra",
     "correctas": [
-     "not"
+     "not",
+     "never"
     ],
     "explicacion": "\"She would not have started so late\" is the result clause of a third conditional with inverted \"Had she known\"."
    },
@@ -92,13 +93,13 @@
     "n": 1,
     "tipo": "opciones",
     "opciones": [
-     "identified",
+     "joined",
      "associated",
      "related",
-     "connected"
+     "coupled"
     ],
     "correcta": 1,
-    "explicacion": "\"Be associated with\" es la estructura habitual con un plato o idea. \"Identified\" no se usa así en pasiva con \"with\" en este sentido; \"related\" y \"connected\" no encajan con el matiz de asociación popular y \"related\" suele llevar \"to\"."
+    "explicacion": "«Be associated with» = ir unido a algo en la mente de la gente. «Related» va con «to», y «joined» y «coupled» se dicen de cosas que se unen físicamente."
    },
    {
     "n": 2,
@@ -141,24 +142,24 @@
     "tipo": "opciones",
     "opciones": [
      "keen",
-     "eager",
-     "willing",
-     "ready"
+     "fond",
+     "capable",
+     "used"
     ],
     "correcta": 0,
-    "explicacion": "\"Be keen to do something\" encaja con la idea de entusiasmo por probar. \"Eager\" es posible en significado pero aquí el contexto de \"too\" y la frase habitual favorece \"keen\"; \"willing\" y \"ready\" indican disposición sin entusiasmo."
+    "explicacion": "«Be keen to + infinitivo» = tener ganas de. «Fond» va con «of», «capable» con «of» y «are used to» iría con -ing."
    },
    {
     "n": 6,
     "tipo": "opciones",
     "opciones": [
-     "craze",
-     "fashion",
+     "flash",
+     "show",
      "fad",
-     "whim"
+     "pace"
     ],
     "correcta": 2,
-    "explicacion": "\"A passing fad\" es una colocación fija: moda pasajera. \"Whim\" es un capricho individual, \"craze\" suele ser muy intensa y \"fashion\" no suele llevar \"passing\" con este matiz despectivo."
+    "explicacion": "«A passing fad» = una moda pasajera. Las otras no forman expresión con «passing» con ese sentido."
    },
    {
     "n": 7,
@@ -212,8 +213,7 @@
     "tipo": "palabra",
     "raiz": "BELIEVE",
     "correctas": [
-     "unbelievable",
-     "unbelievably"
+     "unbelievable"
     ],
     "explicacion": "Negative adjective describing \"amounts\": un- + believe + -able, with the \"e\" dropped."
    },
@@ -229,11 +229,11 @@
    {
     "n": 20,
     "tipo": "palabra",
-    "raiz": "TRUST",
+    "raiz": "CONFIDE",
     "correctas": [
-     "trust"
+     "confidence"
     ],
-    "explicacion": "Trick-free check: a noun is needed after \"the\"; but TRUST cannot be the answer, so the intended form is below."
+    "explicacion": "Sustantivo de «confide»: «earning the confidence of the villagers» (ganarse la confianza de la gente del pueblo)."
    },
    {
     "n": 21,
@@ -267,7 +267,8 @@
     "tipo": "palabra",
     "raiz": "SPONTANEOUS",
     "correctas": [
-     "spontaneity"
+     "spontaneity",
+     "spontaneousness"
     ],
     "explicacion": "Noun after \"pure\": \"pure spontaneity\". The ending changes from -ous to -ity."
    }
@@ -1487,7 +1488,7 @@
    {
     "n": 1,
     "tipo": "hablar",
-    "interlocutor": "Now, I’d like you to talk about something together for about two minutes. Here are some ways in which museums are making their collections available online and a question for you to discuss. First you have some time to look at the task. … Now, talk to each other about how valuable these developments are for the public.",
+    "interlocutor": "Now, I’d like you to talk about something together for about two minutes. Here are some things to think about when museums put their collections online and a question for you to discuss. First you have some time to look at the task. … Now, talk to each other about how valuable these developments are for the public.",
     "preguntaCentral": "How valuable is it for museums to put their collections into digital archives?",
     "ideas": [
      "access for people who cannot travel",
@@ -1864,8 +1865,7 @@
     "fin": "monitored at the hospital's sleep clinic next week.",
     "correctas": [
      "have my brain activity",
-     "have my brainwaves",
-     "get my brain activity"
+     "have my brainwaves"
     ],
     "explicacion": "Causative: \"have + object + past participle\" for something done by somebody else: \"have my brain activity monitored\"."
    },

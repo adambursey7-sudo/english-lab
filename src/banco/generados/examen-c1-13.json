@@ -24,9 +24,7 @@
     "correctas": [
      "destroy",
      "kill",
-     "claim",
-     "wipe",
-     "take"
+     "claim"
     ],
     "explicacion": "After \"would otherwise\" a bare infinitive is needed; a verb meaning to destroy fits, but note that the grammar words are the focus elsewhere."
    },
@@ -110,13 +108,15 @@
     "clave": "HAD",
     "frase": "The council didn't consult residents, so the new flats have steps at every entrance.",
     "inicio": "If the council",
-    "fin": "residents, the new flats wouldn't have steps at every entrance.",
+    "fin": "the new flats wouldn't have steps at every entrance.",
     "correctas": [
-     "had consulted",
-     "had actually consulted",
-     "had bothered to consult"
+     "had consulted residents,",
+     "had consulted residents",
+     "had actually consulted residents",
+     "had bothered to consult residents",
+     "had involved residents"
     ],
-    "explicacion": "Third conditional: \"If + past perfect\" for an unreal past situation (had consulted)."
+    "explicacion": "Condicional mixto: «If + past perfect» (lo que no se hizo) con un resultado en presente («wouldn't have steps»)."
    },
    {
     "n": 27,
@@ -127,7 +127,6 @@
     "fin": "in my grandmother's house widened.",
     "correctas": [
      "get all the doorways",
-     "have all the doorways",
      "get all of the doorways"
     ],
     "explicacion": "Causative: \"get + object + past participle\" for something arranged with someone else doing it. The key word GET is used in the first answer."
@@ -142,7 +141,8 @@
     "correctas": [
      "is bound to rise",
      "is bound to increase",
-     "is bound to grow"
+     "is bound to grow",
+     "is bound to go up"
     ],
     "explicacion": "\"Be bound to + infinitive\" expresses near certainty about the future."
    },
@@ -155,7 +155,8 @@
     "fin": "into the cottage.",
     "correctas": [
      "prevented Mr Okafor from moving",
-     "prevented Mr Okafor from going"
+     "prevented Mr Okafor from going",
+     "prevented Mr. Okafor from moving"
     ],
     "explicacion": "\"Prevent someone from + -ing\" = make it impossible for them to do something."
    },
@@ -164,14 +165,14 @@
     "tipo": "transformacion",
     "clave": "MUCH",
     "frase": "Residents say they like the new communal garden far more than the old car park.",
-    "inicio": "Residents say they",
-    "fin": "the new communal garden than the old car park.",
+    "inicio": "Residents say they like the new communal garden",
+    "fin": "the old car park.",
     "correctas": [
-     "much prefer",
-     "would much prefer",
-     "far prefer"
+     "much more than",
+     "much better than",
+     "very much more than"
     ],
-    "explicacion": "\"Much prefer\" = like more. \"Prefer\" takes a direct object, and \"much\" intensifies it."
+    "explicacion": "«Like something much more than» = gustar mucho más que. «Much» refuerza el comparativo: «much more than the old car park»."
    }
   ],
   "examenNumero": 13
@@ -339,7 +340,8 @@
     "tipo": "palabra",
     "raiz": "GRATEFUL",
     "correctas": [
-     "gratitude"
+     "gratitude",
+     "gratefulness"
     ],
     "explicacion": "Noun after possessive \"walker's\": \"a rescued walker's gratitude\". Change of root: grateful becomes gratitude."
    },
@@ -407,12 +409,12 @@
     "tipo": "opciones",
     "opciones": [
      "soaked",
-     "drenched",
+     "wetted",
      "damp",
      "moist"
     ],
     "correcta": 0,
-    "explicacion": "\"Soaked to the bone\" es la expresión fija; \"drenched to the skin\" también existe, pero con \"bone\" solo funciona \"soaked\". \"Damp\" y \"moist\" son demasiado suaves y no admiten \"to the bone\"."
+    "explicacion": "«Soaked to the bone» = calado hasta los huesos. «Wetted» no se usa así, y «damp» y «moist» son solo húmedo, sin «to the bone»."
    },
    {
     "n": 5,
@@ -420,23 +422,23 @@
     "opciones": [
      "rounded",
      "crossed",
-     "skirted",
-     "passed"
+     "climbed",
+     "joined"
     ],
     "correcta": 0,
-    "explicacion": "\"Round the headland\" es el verbo náutico para doblar un cabo hasta perderse de vista. \"Crossed\" y \"passed\" no implican rodearlo, y \"skirted\" indica ir por el borde sin desaparecer tras él."
+    "explicacion": "«Round the headland» = dar la vuelta al cabo, y así el barco deja de verse. Un barco no «crosses», «climbs» ni «joins» un cabo."
    },
    {
     "n": 6,
     "tipo": "opciones",
     "opciones": [
      "steady",
-     "settle",
-     "soothe",
-     "calm"
+     "fix",
+     "stand",
+     "rest"
     ],
     "correcta": 0,
-    "explicacion": "\"Steady one's nerves\" es la colocación fija (recuperar la firmeza). \"Settle\" se usa con el estómago, \"soothe\" con dolor o miedo y \"calm\" con personas, no con \"nerves\" en esta expresión."
+    "explicacion": "«Steady one's nerves» = calmarse. «Fix», «stand» y «rest» no se usan con «nerves» con este sentido."
    },
    {
     "n": 7,
@@ -455,12 +457,12 @@
     "tipo": "opciones",
     "opciones": [
      "blur",
-     "melt",
+     "join",
      "fuse",
-     "merge"
+     "link"
     ],
     "correcta": 0,
-    "explicacion": "\"Days blur into one another\" es la colocación natural. \"Melt\", \"fuse\" y \"merge\" no se usan con días que se confunden entre sí."
+    "explicacion": "«Days blur into one another» = los días se confunden. «Join», «fuse» y «link» no tienen este sentido con «into one another»."
    }
   ],
   "examenNumero": 13
@@ -488,7 +490,7 @@
    {
     "letra": "C",
     "titulo": "Ingrid",
-    "texto": "My mistake, for years, was watering little and often, a habit I had inherited from my mother. A visiting horticulturalist pointed out that this simply teaches roots to stay near the surface, where they are first to suffer when the soil dries. Now I soak each bed thoroughly once a week, early in the morning, and leave it alone. I also mulch heavily with composted bark, which keeps the moisture in remarkably well. Some of my plants sulked for a season, and I lost a hydrangea I was fond of, but the rest have never looked better. I was surprised to find that I enjoy the garden more now that I am no longer tied to a daily ritual with a watering can. The principle seems almost too simple to be true."
+    "texto": "My mistake, for years, was watering little and often, a habit I had inherited from my mother. A visiting horticulturalist pointed out that this simply teaches roots to stay near the surface, where they are first to suffer when the soil dries. Now I soak each bed thoroughly once a week, early in the morning, and leave it alone. I also mulch heavily with composted bark, which keeps the moisture in remarkably well. Some of my plants sulked for a season, and I lost a hydrangea I was fond of, but the rest have never looked better. I was surprised to find how much healthier the plants look without my constant attention. The principle seems almost too simple to be true."
    },
    {
     "letra": "D",
@@ -1056,7 +1058,7 @@
     "tipo": "opciones",
     "pregunta": "What does she say about the reading corner?",
     "opciones": [
-     "It was set up as part of a official scheme.",
+     "It was set up as part of an official scheme.",
      "It has completely changed the village.",
      "It developed without anyone arranging it."
     ],
@@ -1068,12 +1070,12 @@
     "tipo": "opciones",
     "pregunta": "What do the friends agree about the talk?",
     "opciones": [
-     "The speaker was a very skilled performer.",
+     "The speaker did not present it well.",
      "The talk was better than they had expected.",
      "The photographs were its best feature."
     ],
-    "correcta": 1,
-    "explicacion": "Él esperaba que fuera aburrida pero la disfrutó; ella dice que casi se duerme pero que las fotos la mantuvieron: ambos están de acuerdo solo en que no fue tan mala, pero lo claro es el comentario de él «ended up quite enjoying it» (B). Ambos critican al ponente (A no) y él prefiere las historias a las fotos (C no)."
+    "correcta": 0,
+    "explicacion": "Uno dice «Not that the speaker was brilliant. He read most of it from his notes» y el otro «I know, I nearly dozed off» (A). Sobre las fotos no están de acuerdo (C), y solo uno dice que esperaba que fuera aburrida (B)."
    },
    {
     "n": 6,
@@ -1581,7 +1583,7 @@
    {
     "titulo": "Task One · the reason each speaker gives for delaying the task",
     "opciones": [
-     "fear of producing something imperfect",
+     "a lack of time because of work",
      "a belief that pressure improves performance",
      "uncertainty about where to begin",
      "the lure of more enjoyable activities",

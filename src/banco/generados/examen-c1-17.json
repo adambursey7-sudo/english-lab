@@ -321,7 +321,8 @@
     "tipo": "palabra",
     "correctas": [
      "among",
-     "of"
+     "of",
+     "amongst"
     ],
     "explica": {
      "error": {
@@ -460,11 +461,9 @@
     "correctas": [
      "on",
      "under",
-     "beneath",
-     "below",
-     "underneath",
      "across",
-     "over"
+     "beside",
+     "alongside"
     ],
     "explica": {
      "error": {
@@ -750,7 +749,9 @@
     "inicio": "Many more patients would have fallen ill",
     "fin": "hand-washing on the ward.",
     "correctas": [
-     "but for the introduction of"
+     "but for the introduction of",
+     "but for the adoption of",
+     "but for the"
     ],
     "explica": {
      "error": {
@@ -865,7 +866,10 @@
      "for lack of",
      "through lack of",
      "through a lack of",
-     "for a lack of"
+     "for a lack of",
+     "because of lack of",
+     "due to lack of",
+     "owing to lack of"
     ],
     "explica": {
      "error": {
