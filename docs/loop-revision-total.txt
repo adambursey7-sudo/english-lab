@@ -407,7 +407,16 @@ VUELTA 21 HECHA (23/12): BLOQUE 6 (3): PAU 24-35 (276 líneas). E 828/8.103, nad
 - salida/arreglos-v21.mjs (añade «modeloCambia» y «pruebas»). Lo cambiado eran respuestas añadidas: marcado a mano
   (tandas/examenes-v21-a-mano.json), sin repasar a ciegas otra vez. 817 pruebas, tsc OK.
 
-SIGUIENTE: BLOQUE 6 (4), vuelta 22: PAU 36 y el PDF de la PAU (scripts/pdf.ps1, abrirlo y mirarlo); C1 1-10 y el C1
+VUELTA 22 HECHA (23/12): BLOQUE 6 (4): PAU 36 (23) y C1 1-10 + C1 suelto (1.114). E 1.936/8.103, 29 por mirar.
+- PDF: el estilo de «Cómo llevas el examen» (.papel/.papeles de styles.css) rompía la hoja impresa; arreglado en
+  src/pantallas/imprimir.css. PAU 12 mirado: 8 páginas limpias.
+- salida/arreglos-v22.mjs (añade quita, solo, opciones, raiz, inicio/fin, lista y cambios sueltos de texto); lo de
+  src/banco/c1/*.ts, a mano. Marcas a mano en tandas/examenes-v22-a-mano.json. 817 pruebas, tsc OK.
+
+SIGUIENTE: BLOQUE 6 (5), vuelta 23: primero las 29 por mirar de C1 (lectura partes 5-8 y listening, con el texto y el
+guion delante); el PDF de C1 (npx vite build y scripts/pdf.ps1 -Examen c1), y C1 11-20 a ciegas.
+
+(Antes) SIGUIENTE: BLOQUE 6 (4), vuelta 22: PAU 36 y el PDF de la PAU (scripts/pdf.ps1, abrirlo y mirarlo); C1 1-10 y el C1
 suelto (los que nunca pasaron a ciegas). C1 tiene listening: comprobar audios.
 
 (Antes) SIGUIENTE: BLOQUE 6 (3), vuelta 21: PAU 24-35 (12). Luego PAU 36 y el PDF de PAU, y pasar a C1.

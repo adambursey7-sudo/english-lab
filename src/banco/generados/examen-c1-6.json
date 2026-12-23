@@ -34,8 +34,7 @@
     "tipo": "palabra",
     "raiz": "BELIEVE",
     "correctas": [
-     "unbelievably",
-     "incredibly"
+     "unbelievably"
     ],
     "explicacion": "Adverb modifying \"faster\" with the negative prefix un-: un- + believe + -ably. The \"e\" is dropped before -able and then -ly is added."
    },
@@ -102,7 +101,8 @@
     "n": 9,
     "tipo": "palabra",
     "correctas": [
-     "most"
+     "most",
+     "many"
     ],
     "explicacion": "\"Most of them\" = the majority of the diaries. A quantifier followed by \"of them\"."
    },
@@ -212,7 +212,8 @@
     "fin": "because it was getting dark.",
     "correctas": [
      "was called off by the leader",
-     "was called off"
+     "was called off",
+     "was called off by the team leader"
     ],
     "explicacion": "\"Call off\" = cancel, in the passive: \"was called off\"."
    },
@@ -744,8 +745,7 @@
     "tipo": "palabra",
     "frase": "Hannah says the most useful skill she has learned is how to {{13}}.",
     "correctas": [
-     "listen",
-     "listening"
+     "listen"
     ],
     "explicacion": "«the most useful thing was learning to listen». Catalogar libros era lo que esperaba aprender."
    },
@@ -1365,7 +1365,7 @@
      "consider what they could sell them for later."
     ],
     "correcta": 3,
-    "explicacion": "Leona: «it will hold its value»; Callum: «what a bag will fetch in two years before they pay» (D). Ninguno habla de decepción ni de engaños ni de comprar más barato; Callum dice «fewer impulse items»."
+    "explicacion": "Leona: «it will hold its value»; Callum: «what a bag will fetch in two years before they pay» (D). Leona sí dice que quien compra como inversión puede llevarse una decepción, pero no es algo que digan los dos; nadie habla de engaños ni de comprar más barato; Callum dice «fewer impulse items»."
    },
    {
     "n": 18,
@@ -1747,7 +1747,7 @@
      "limited access to telescopes and observatories"
     ],
     "preguntas": [
-     "Now you have about a minute to decide which of these did the most to change in order to help women succeed in astronomy."
+     "Now you have about a minute to decide which of these did the most to help women succeed in astronomy."
     ],
     "segundos": 180,
     "segundosLectura": 15,
@@ -1811,12 +1811,12 @@
     "tipo": "opciones",
     "opciones": [
      "seed",
-     "root",
+     "grain",
      "bed",
-     "core"
+     "crop"
     ],
     "correcta": 0,
-    "explicacion": "\"The seed of\" = el origen o germen de algo (\"the seed of creative thought\"). \"Root\" se usa en \"the root of the problem/cause\" y \"core\" significa lo esencial, no el origen; \"bed\" no forma la expresión."
+    "explicacion": "«The seed of» = el origen de algo que luego crece: un poco de aburrimiento es la semilla del pensamiento creativo. «Grain», «bed» y «crop» no se usan así con una idea."
    },
    {
     "n": 3,
@@ -1848,11 +1848,11 @@
     "opciones": [
      "search",
      "chase",
-     "hunt",
-     "seek"
+     "pursue",
+     "gain"
     ],
-    "correcta": 3,
-    "explicacion": "\"Seek\" lleva objeto directo (\"seek stimulation\"), pero con \"for\" el verbo adecuado es otro: aquí la estructura es \"push us to seek stimulation\" sin \"for\"; ver gap: la opción correcta es la única que no necesita preposición."
+    "correcta": 0,
+    "explicacion": "Detrás del hueco va «for»: «search for stimulation» (buscar estímulos). «Chase» y «pursue» llevan objeto directo sin «for», y «gain» no tiene sentido aquí."
    },
    {
     "n": 6,
@@ -1883,12 +1883,12 @@
     "tipo": "opciones",
     "opciones": [
      "allow",
-     "permit",
+     "admit",
      "let",
-     "grant"
+     "lend"
     ],
     "correcta": 0,
-    "explicacion": "\"Allow ourselves something\" es la construcción natural con doble objeto. \"Permit\" es más formal y raro así; \"let\" no admite este doble objeto; \"grant\" suena a conceder un favor o derecho."
+    "explicacion": "«Allow yourself something» = permitirte algo: «allow ourselves the occasional empty afternoon». «Let» necesita un verbo detrás («let ourselves rest»), y «admit» y «lend» no tienen este sentido."
    }
   ],
   "examenNumero": 6
@@ -1953,7 +1953,7 @@
     "tipo": "emparejar",
     "pregunta": "Gap 46",
     "correcta": 1,
-    "explicacion": "«Marta’s own case» cierra el artículo volviendo al brindis de la boda y a la idea de que los nervios no desaparecen. El párrafo A sobra: habla de la boda y del padrino, pero no enlaza con ningún hueco."
+    "explicacion": "«Marta’s own case» cierra el artículo con otro brindis suyo, en el décimo aniversario de su hermana, y a la idea de que los nervios no desaparecen. El párrafo A sobra: habla de la boda y del padrino, pero no enlaza con ningún hueco."
    }
   ],
   "examenNumero": 6

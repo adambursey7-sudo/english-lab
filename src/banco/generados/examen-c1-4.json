@@ -140,7 +140,9 @@
     "n": 10,
     "tipo": "palabra",
     "correctas": [
-     "out"
+     "out",
+     "outside",
+     "at"
     ],
     "explicacion": "\"Queuing out the door\" is the natural expression for a queue that extends outside."
    },
@@ -172,7 +174,8 @@
     "n": 14,
     "tipo": "palabra",
     "correctas": [
-     "that"
+     "that",
+     "which"
     ],
     "explicacion": "\"A richness that many meat dishes struggle to match\" uses a relative pronoun referring to \"richness\"."
    },
@@ -180,7 +183,8 @@
     "n": 15,
     "tipo": "palabra",
     "correctas": [
-     "trying"
+     "trying",
+     "attempting"
     ],
     "explicacion": "\"Rather than trying to follow\" requires the -ing form after the preposition-like \"rather than\"."
    },
@@ -188,7 +192,8 @@
     "n": 16,
     "tipo": "palabra",
     "correctas": [
-     "what"
+     "what",
+     "whatever"
     ],
     "explicacion": "\"Out of what is in the cupboard\" uses \"what\" as a free relative meaning \"the things that\"."
    }
@@ -1785,8 +1790,7 @@
     "inicio": "We",
     "fin": "repaired by a local mechanic.",
     "correctas": [
-     "had the generator",
-     "got the generator"
+     "had the generator"
     ],
     "explicacion": "Causative structure: \"have + object + past participle\" = \"had the generator\"."
    },
@@ -1812,8 +1816,7 @@
     "inicio": "The village elders",
     "fin": "our request to film the ceremony.",
     "correctas": [
-     "turned down",
-     "turned our request down"
+     "turned down"
     ],
     "explicacion": "\"Turn down\" = refuse, a phrasal verb: \"turned down\"."
    },
@@ -1848,13 +1851,13 @@
     "n": 1,
     "tipo": "opciones",
     "opciones": [
-     "loaded",
+     "stuffed",
      "crowded",
      "packed",
      "associated"
     ],
     "correcta": 3,
-    "explicacion": "\"Associated with dread\" es la estructura correcta (se asocia con). \"Loaded\", \"crowded\" y \"packed\" no se usan con \"with\" en este sentido: describen llenar algo físicamente."
+    "explicacion": "«Be associated with» = ir unido a: hablar en público va unido al miedo. «Stuffed», «crowded» y «packed» describen sitios llenos de cosas o de gente, no una idea."
    },
    {
     "n": 2,
@@ -1896,13 +1899,13 @@
     "n": 5,
     "tipo": "opciones",
     "opciones": [
-     "proportion",
+     "prospect",
      "perspective",
      "position",
      "proposal"
     ],
     "correcta": 1,
-    "explicacion": "\"Keep something in perspective\" = no darle más importancia de la que tiene. Las otras no forman esa expresión fija."
+    "explicacion": "«Keep something in perspective» = no darle más importancia de la que tiene. Con «keep mistakes in…» ninguna de las otras tiene ese sentido."
    },
    {
     "n": 6,
@@ -1921,12 +1924,12 @@
     "tipo": "opciones",
     "opciones": [
      "builds",
-     "grows",
-     "raises",
-     "lifts"
+     "mounts",
+     "rises",
+     "climbs"
     ],
     "correcta": 0,
-    "explicacion": "\"Builds confidence\" es la colocación natural, con sujeto \"practice\". \"Grows\" no se usa así con ese sujeto, y \"raises\" y \"lifts\" no colocan con \"confidence\" en este contexto."
+    "explicacion": "Hace falta un verbo con objeto: «practice builds confidence» (la práctica da confianza poco a poco). «Rises» y «climbs» no llevan objeto, y «mount» va con «a campaign» o «an attack», no con «confidence»."
    },
    {
     "n": 8,

@@ -28,6 +28,11 @@ body:has(.imprimir) { background: #fff; }
 .imprimir .barra-pdf .btn.sec { background: transparent; color: #fff; border-color: rgba(255,255,255,.5); }
 .imprimir .barra-pdf .btn:not(.sec) { background: #fff; color: #1b2742; border-color: #fff; }
 
+/* «.papel» y «.papeles» también son clases de la pantalla «Cómo llevas el examen» (styles.css): aquí se anulan,
+   o el cuadernillo sale en una columna estrecha con páginas en blanco (revisión total, 23/12). */
+.imprimir section.papel { display: block; padding: 0; min-height: 0; border: 0; border-radius: 0; background: none; text-align: inherit; }
+.imprimir table.papeles { display: table; }
+
 /* Página: en pantalla parece un folio; en papel es el folio */
 .imprimir .pagina { max-width: 180mm; margin: 24px auto 48px; padding: 0 16px; }
 .imprimir section.papel, .imprimir section.portada { break-before: page; page-break-before: always; }

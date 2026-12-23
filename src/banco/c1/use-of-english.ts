@@ -117,7 +117,7 @@ export const USE_OF_ENGLISH_C1: Ejercicio[] = [
         n: 27, tipo: 'transformacion', clave: 'PUT',
         frase: 'The company has decided to postpone the launch because of the technical problems.',
         inicio: 'The launch', fin: 'because of the technical problems.',
-        correctas: ['has been put off', 'is being put off', 'is going to be put off', 'is to be put off'],
+        correctas: ['has been put off', 'is being put off', 'is going to be put off', 'is to be put off', 'has been put back', 'is being put back'],
         explicacion: '"Put off" = postpone, in the passive: "has been put off".',
       },
       {
@@ -138,7 +138,7 @@ export const USE_OF_ENGLISH_C1: Ejercicio[] = [
         n: 30, tipo: 'transformacion', clave: 'FAR',
         frase: 'The hotel was much more expensive than we had expected.',
         inicio: 'The hotel turned out to be', fin: 'we had expected.',
-        correctas: ['far more expensive than'],
+        correctas: ['far more expensive than', 'far pricier than', 'far dearer than'],
         explicacion: '"Far more expensive than" = much more expensive than. "Far" strengthens the comparative.',
       },
     ],

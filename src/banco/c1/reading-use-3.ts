@@ -128,7 +128,7 @@ export const READING_USE_C1_3: Ejercicio[] = [
         n: 30, tipo: 'transformacion', clave: 'SUCH',
         frase: 'The film was so frightening that I could not watch the end.',
         inicio: 'It was', fin: 'that I could not watch the end.',
-        correctas: ['such a frightening film', 'such a frightening movie'],
+        correctas: ['such a frightening film', 'such a frightening movie', 'such a scary film', 'such a scary movie'],
         explicacion: '«Such a + adjetivo + sustantivo + that» = tan… que. Con «so» se usa el adjetivo solo; con «such» hace falta el sustantivo: «such a frightening film».',
       },
     ],

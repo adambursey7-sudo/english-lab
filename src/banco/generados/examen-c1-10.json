@@ -16,7 +16,7 @@
     "raiz": "QUESTION",
     "correctas": [
      "unquestionable",
-     "unquestionably"
+     "unquestioned"
     ],
     "explicacion": "An adjective is needed before \"route\": \"the unquestionable route\" (negative prefix un- + question + -able). Note the form \"unquestioned\" does not fit as well in meaning here, so \"unquestionable\" is the expected answer."
    },
@@ -79,7 +79,7 @@
    {
     "n": 24,
     "tipo": "palabra",
-    "raiz": "PLEMENT",
+    "raiz": "COMPLEMENT",
     "correctas": [
      "complementary"
     ],
@@ -115,13 +115,13 @@
     "n": 2,
     "tipo": "opciones",
     "opciones": [
-     "soared",
+     "elevated",
      "climbed",
      "lifted",
-     "mounted"
+     "raised"
     ],
     "correcta": 1,
-    "explicacion": "\"Climb sharply\" es la colocación natural para precios que suben. \"Soared\" ya implica subida enorme y rara vez va con \"sharply\"; \"lifted\" necesita objeto directo; \"mounted\" se usa para tensión o costes que se acumulan, sin \"sharply\" de este modo."
+    "explicacion": "Hace falta un verbo sin objeto que signifique subir: «bills have climbed sharply». «Elevate», «lift» y «raise» necesitan objeto (alguien sube algo)."
    },
    {
     "n": 3,
@@ -177,23 +177,23 @@
     "opciones": [
      "stream",
      "flood",
-     "trickle",
+     "drip",
      "wave"
     ],
     "correcta": 0,
-    "explicacion": "\"A steady stream of\" es la colocación fija: un flujo constante. \"Flood\" implica cantidad excesiva, \"trickle\" cantidad muy pequeña y \"wave\" un movimiento repentino, no algo continuo."
+    "explicacion": "«A steady stream of» = una llegada continua de gente. «Flood» y «wave» son llegadas de golpe, que no casan con «steady», y «drip» se dice del agua, no de personas."
    },
    {
     "n": 8,
     "tipo": "opciones",
     "opciones": [
-     "carry",
-     "pull",
+     "last",
+     "drive",
      "see",
-     "bring"
+     "hold"
     ],
     "correcta": 2,
-    "explicacion": "\"See someone through\" significa ayudarle a superar un periodo difícil. \"Carry through\" y \"pull through\" tienen otros usos o necesitan otra estructura, y \"bring through\" no encaja con este sentido."
+    "explicacion": "«See someone through a hard time» = ayudarle a superarlo: «enough to see the bakery through the winter». «Last» no lleva objeto así, y «drive» y «hold» no forman esta expresión con «through»."
    }
   ],
   "examenNumero": 10
@@ -258,7 +258,8 @@
     "correctas": [
      "had built a visitor centre",
      "had built a visitor centre,",
-     "had built a visitors' centre"
+     "had built a visitors' centre",
+     "had constructed a visitor centre"
     ],
     "explicacion": "Third conditional: \"If + past perfect\" (had built) with \"would not have missed\"."
    },
@@ -287,7 +288,8 @@
     "correctas": [
      "no point in asking",
      "little point in asking",
-     "not much point in asking"
+     "not much point in asking",
+     "no point asking"
     ],
     "explicacion": "\"There is no point in + -ing\" = it is useless to do something."
    }

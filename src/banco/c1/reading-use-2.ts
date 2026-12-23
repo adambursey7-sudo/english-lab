@@ -107,7 +107,7 @@ export const READING_USE_C1_2: Ejercicio[] = [
         n: 27, tipo: 'transformacion', clave: 'RATHER',
         frase: 'I would prefer to stay in tonight instead of going out.',
         inicio: 'I', fin: 'out tonight.',
-        correctas: ['would rather stay in than go', 'would rather stay home than go', 'would rather stay indoors than go', 'would rather stay inside than go', 'would sooner stay in than go', 'would sooner stay home than go', '’d rather stay in than go', "'d rather stay in than go", '’d rather stay home than go', "'d rather stay home than go"],
+        correctas: ['would rather stay in than go', 'would rather stay home than go', 'would rather stay indoors than go', 'would rather stay inside than go', '’d rather stay in than go', "'d rather stay in than go", '’d rather stay home than go', "'d rather stay home than go"],
         explicacion: '«Would rather + infinitivo sin to + than + infinitivo sin to»: «would rather stay in than go out». Ojo: después de «than» va «go», no «going».',
       },
       {
@@ -121,7 +121,7 @@ export const READING_USE_C1_2: Ejercicio[] = [
         n: 29, tipo: 'transformacion', clave: 'DESPITE',
         frase: 'Although he trained very hard, he was not picked for the team.',
         inicio: 'He was not picked for the team', fin: 'he trained.',
-        correctas: ['despite how hard', 'in spite of how hard', 'despite how much', 'in spite of how much', 'despite how long', 'in spite of how long', 'despite the way', 'in spite of the way'],
+        correctas: ['despite how hard', 'in spite of how hard', 'despite how much', 'in spite of how much'],
         explicacion: '«Despite» no puede ir seguido de «although» ni de una oración con sujeto y verbo: hace falta un sustantivo o una pregunta indirecta, «despite how hard he trained».',
       },
       {

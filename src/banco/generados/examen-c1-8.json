@@ -30,7 +30,8 @@
     "n": 11,
     "tipo": "palabra",
     "correctas": [
-     "so"
+     "so",
+     "ensuring"
     ],
     "explicacion": "\"So that\" introduces a purpose or result: staff explain the games so that beginners can join in."
    },
@@ -225,8 +226,7 @@
     "inicio": "You must",
     "fin": "that the water can be dangerously cold, even in summer.",
     "correctas": [
-     "take into account",
-     "take account of"
+     "take into account"
     ],
     "explicacion": "\"Take into account\" = consider or remember something when making a decision."
    },
@@ -239,9 +239,7 @@
     "fin": "the warning sign, or she wouldn't have jumped in.",
     "correctas": [
      "must not have seen",
-     "mustn't have seen",
-     "can't have seen",
-     "cannot have seen"
+     "mustn't have seen"
     ],
     "explicacion": "A negative deduction about the past: \"must not have seen\" (or \"can't have seen\")."
    },
@@ -383,12 +381,12 @@
     "tipo": "opciones",
     "opciones": [
      "return",
-     "exchange",
-     "payment",
+     "change",
+     "turn",
      "reward"
     ],
     "correcta": 0,
-    "explicacion": "\"In return for\" es la expresión fija correcta. \"In exchange for\" existe, pero aquí se necesita la preposición seguida de \"for\" tras \"in\" y \"exchange\" no admite \"in exchange for\" como \"in + a little data in exchange\" con este artículo; \"payment\" y \"reward\" no forman la locución con \"in\"."
+    "explicacion": "«In return for» = a cambio de. «In change» y «in reward» no existen con este sentido, e «in turn» significa «a su vez»."
    },
    {
     "n": 3,
@@ -431,12 +429,12 @@
     "tipo": "opciones",
     "opciones": [
      "agree",
-     "consent",
+     "attend",
      "accept",
      "comply"
     ],
     "correcta": 0,
-    "explicacion": "\"Agree to the terms\" es lo natural con \"to\". \"Consent\" necesita \"to\" pero es más formal y menos habitual con \"terms\"; \"accept\" no lleva \"to\" y \"comply\" requiere \"with\"."
+    "explicacion": "«Agree to the terms» = aceptar las condiciones. «Accept» va sin «to» («accept them»), «comply» va con «with» y «attend» no tiene sentido."
    },
    {
     "n": 7,
@@ -444,11 +442,11 @@
     "opciones": [
      "scrutinise",
      "glance",
-     "skim",
+     "sketch",
      "overlook"
     ],
     "correcta": 0,
-    "explicacion": "\"Scrutinise the small print\" = examinarla con detalle, que es lo que se pide a los consumidores. \"Glance\" y \"skim\" son lecturas rápidas y \"overlook\" significa pasar por alto."
+    "explicacion": "«Scrutinise» = leer con lupa, que es lo que se critica que se pida al consumidor. «Glance» necesita «at», «sketch» es dibujar y «overlook» es lo contrario (pasarlo por alto)."
    },
    {
     "n": 8,
@@ -1155,9 +1153,7 @@
     "frase": "The part of his practice routine that Daniel finds hardest is {{13}} himself.",
     "correctas": [
      "listening back to",
-     "listening back",
-     "recording and listening back to",
-     "recording"
+     "listening to"
     ],
     "explicacion": "«I finish by recording myself and listening back. That last part is the one I find hardest». Las notas largas son aburridas, pero no lo más difícil."
    },
@@ -1523,7 +1519,7 @@
      "employers offering shorter or rotating shifts"
     ],
     "preguntas": [
-     "Now you have about a minute to decide which of these would make the biggest difference to a nurse's health in the long term."
+     "Now you have about a minute to decide which of these would make the biggest difference to the health of people who work night shifts."
     ],
     "segundos": 180,
     "segundosLectura": 15,

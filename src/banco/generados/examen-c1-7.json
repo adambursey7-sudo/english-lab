@@ -8,7 +8,7 @@
   "titulo": "A novel about a translator",
   "instrucciones": "For questions 17–24, read the text below. Use the word given in capitals at the end of some of the lines to form a word that fits in the gap in the same line.",
   "minutos": 8,
-  "texto": "Few novels capture the quiet drama of language as {{17}} as Marta Veil's latest book. Its heroine, Ines, is a translator whose working life is spent in the {{18}} of other people's words, yet she has never managed to say anything of her own. Hired to render a famous poet's letters into English, she finds herself increasingly {{19}} with the writer's voice, to the point where she can no longer tell where his sentences end and hers begin.\n\nVeil is at her best when describing the small {{20}} of the job: the agonising over a single verb, the phrase that simply has no equivalent. The plot is, admittedly, rather {{21}}, and some readers may find the ending {{22}} abrupt. Yet the prose is so {{23}} precise that these flaws hardly matter. This is a thoughtful and {{24}} novel about what it means to be heard.",
+  "texto": "Few novels capture the quiet drama of language as {{17}} as Marta Veil's latest book. Its heroine, Ines, is a translator whose working life is spent in the {{18}} of other people's words, yet she has never managed to say anything of her own. Hired to render a famous poet's letters into English, she finds herself increasingly {{19}} with the writer's voice, to the point where she can no longer tell where his sentences end and hers begin.\n\nVeil is at her best when describing the small {{20}} of the job: the verb that finally feels right, the phrase that at last finds its equivalent. The plot is, admittedly, rather {{21}}, and some readers may find the ending {{22}} abrupt. Yet the prose is so {{23}} precise that these flaws hardly matter. This is a thoughtful and {{24}} novel about what it means to be heard.",
   "items": [
    {
     "n": 17,
@@ -42,8 +42,7 @@
     "tipo": "palabra",
     "raiz": "TRIUMPH",
     "correctas": [
-     "triumphs",
-     "triumphs and defeats"
+     "triumphs"
     ],
     "explicacion": "A plural noun is needed after \"small\": \"the small triumphs of the job\"."
    },
@@ -225,7 +224,6 @@
     "inicio": "If the author",
     "fin": "the facts before publishing her memoir, it might have been more accurate.",
     "correctas": [
-     "had checked",
      "had only checked"
     ],
     "explicacion": "Third conditional: \"If + past perfect\" (had checked) for an unreal past situation."
@@ -1850,25 +1848,25 @@
     "n": 1,
     "tipo": "opciones",
     "opciones": [
-     "coated",
+     "stocked",
      "clogged",
-     "layered",
-     "smeared"
+     "fitted",
+     "furnished"
     ],
     "correcta": 1,
-    "explicacion": "\"Clogged with\" = bloqueado o cubierto de una capa espesa de suciedad. \"Coated\" y \"smeared\" suelen ir con \"in\" o \"with\" pero no transmiten esa idea de acumulación espesa; \"layered\" no se usa con suciedad."
+    "explicacion": "«Clogged with grime» = cubierto y atascado de suciedad. «Stocked», «fitted» y «furnished» se dicen de tiendas, cocinas y casas, no de la suciedad."
    },
    {
     "n": 2,
     "tipo": "opciones",
     "opciones": [
      "reveal",
-     "expose",
+     "unfold",
      "disclose",
-     "betray"
+     "pretend"
     ],
     "correcta": 0,
-    "explicacion": "\"Reveal\" es lo que se hace al dejar ver algo que estaba oculto. \"Expose\" implica dejar a algo desprotegido o desenmascarar; \"disclose\" se usa con información; \"betray\" implica traición o delatar sin querer."
+    "explicacion": "«Reveal» = dejar ver algo que estaba tapado. «Disclose» se usa con información o secretos, «unfold» con historias o mapas, y «pretend» no tiene sentido."
    },
    {
     "n": 3,
@@ -1886,13 +1884,13 @@
     "n": 4,
     "tipo": "opciones",
     "opciones": [
-     "Despite",
+     "Instead",
      "Resisting",
      "Although",
      "Regardless"
     ],
     "correcta": 1,
-    "explicacion": "\"Resisting the temptation\" (participio) es la colocación natural. \"Despite\" necesitaría \"despite the temptation OF rushing\" y no encaja aquí; \"although\" requiere una oración; \"regardless\" necesita \"of\"."
+    "explicacion": "«Resisting the temptation to rush» = resistiendo la tentación de ir rápido; quien resiste es el equipo. «Although» necesita sujeto y verbo, y «Instead» y «Regardless» necesitan «of»."
    },
    {
     "n": 5,
@@ -1911,36 +1909,36 @@
     "tipo": "opciones",
     "opciones": [
      "thickly",
-     "heavily",
+     "steeply",
      "densely",
      "deeply"
     ],
     "correcta": 0,
-    "explicacion": "\"Thickly\" es el adverbio natural con pintura aplicada en capa gruesa (\"applied thickly\"). \"Heavily\" se usa más con \"rely\" o \"depend\"; \"densely\" describe cosas agrupadas; \"deeply\" no se usa con aplicar pintura."
+    "explicacion": "«Applied thickly» = puesta en capa gruesa, lo normal con la pintura. «Steeply», «densely» y «deeply» no se usan con «applied»."
    },
    {
     "n": 7,
     "tipo": "opciones",
     "opciones": [
-     "meant",
+     "minded",
      "aimed",
      "designed",
      "intended"
     ],
     "correcta": 3,
-    "explicacion": "\"As the painter intended\" = como el pintor quería. \"Meant\" necesitaría \"it to\" (\"as the painter meant it to\"); \"aimed\" y \"designed\" no forman esta construcción."
+    "explicacion": "«As the painter intended» = como el pintor quería. «Aimed» y «designed» necesitan un complemento detrás, y «minded» no se usa así."
    },
    {
     "n": 8,
     "tipo": "opciones",
     "opciones": [
-     "driven",
+     "sent",
      "moved",
      "taken",
-     "brought"
+     "led"
     ],
     "correcta": 1,
-    "explicacion": "\"Moved to tears\" es la expresión fija. \"Driven to tears\" sugiere desesperación o maltrato; \"taken\" y \"brought\" no funcionan con \"to tears\" en este sentido."
+    "explicacion": "«Moved to tears» = tan emocionado que llora, por la belleza del cielo. «Sent», «taken» y «led» no forman esta expresión."
    }
   ],
   "examenNumero": 7

@@ -42,7 +42,8 @@
     "tipo": "palabra",
     "raiz": "MISTAKE",
     "correctas": [
-     "unmistakable"
+     "unmistakable",
+     "unmistakeable"
     ],
     "explicacion": "Adjective with negative prefix and suffix: un- + mistake + -able, dropping the final \"e\" of \"mistake\" before -able."
    },
@@ -58,11 +59,11 @@
    {
     "n": 22,
     "tipo": "palabra",
-    "raiz": "CARE",
+    "raiz": "EASE",
     "correctas": [
-     "carelessly"
+     "easily"
     ],
-    "explicacion": "Adverb with -less + -ly: \"skipped carelessly\", meaning without paying attention."
+    "explicacion": "Adverbio de «ease»: «easily» (con facilidad). En un disco no se puede saltar de canción con facilidad, así que se escucha el álbum entero."
    },
    {
     "n": 23,
@@ -101,7 +102,8 @@
     "tipo": "palabra",
     "correctas": [
      "while",
-     "whereas"
+     "whereas",
+     "and"
     ],
     "explicacion": "\"While / whereas\" contrasts two groups: shopkeepers worried about customers, drivers about journey times."
    },
@@ -120,7 +122,8 @@
      "much",
      "considerably",
      "far",
-     "significantly"
+     "significantly",
+     "substantially"
     ],
     "explicacion": "\"Spend much more\" uses a quantifier to modify the comparative \"more\"."
    },
@@ -136,7 +139,8 @@
     "n": 13,
     "tipo": "palabra",
     "correctas": [
-     "from"
+     "from",
+     "of"
     ],
     "explicacion": "\"Free from problems\" is the fixed adjective + preposition: \"free from\" means without."
    },
@@ -302,11 +306,11 @@
     "opciones": [
      "likely",
      "prone",
-     "liable",
+     "inclined",
      "apt"
     ],
     "correcta": 1,
-    "explicacion": "\"Prone to\" + sustantivo = propenso a. \"Likely\" y \"apt\" van seguidos de \"to\" + infinitivo, y \"liable to\" no se usa de forma natural con un problema de salud como sustantivo."
+    "explicacion": "«Prone to» va con un sustantivo: «prone to high blood pressure» (con tendencia a padecerla). «Likely», «inclined» y «apt» van con «to» + verbo («likely to suffer»), no con un sustantivo."
    },
    {
     "n": 4,
@@ -348,13 +352,13 @@
     "n": 7,
     "tipo": "opciones",
     "opciones": [
-     "miracle",
-     "wonder",
-     "marvel",
+     "notion",
+     "version",
+     "verdict",
      "revelation"
     ],
     "correcta": 3,
-    "explicacion": "\"Nothing short of a revelation\" = una auténtica revelación (algo que abre los ojos). \"Miracle\" exigiría un tono religioso o exagerado y \"wonder\" o \"marvel\" no forman esta expresión con \"nothing short of a\" en este contexto."
+    "explicacion": "«Nothing short of a revelation» = toda una revelación, algo que le abrió los ojos. «Notion», «version» y «verdict» no tienen sentido en la frase."
    },
    {
     "n": 8,
@@ -690,7 +694,7 @@
     "enunciado": "You see this notice in an online magazine for young people who are about to leave school:\n\n“Which path would you choose? Every year, thousands of school leavers must decide between going to university and starting an apprenticeship. We are looking for articles that compare the two options, explain what each can offer a young person and say which you think is the better choice for most people.”\n\nWrite your article.",
     "minPalabras": 220,
     "maxPalabras": 260,
-    "modelo": "Classroom or workshop? Choosing your first step\n\nWhen I finished school, almost everyone I knew assumed they would go to university. Only later did I realise how many of my classmates had never actually weighed up the alternative.\n\nUniversity offers something an apprenticeship rarely can: time. Three or four years of reading widely, meeting people from every background and changing your mind about what you want to do. For careers such as medicine or law it is, of course, the only route. The downside is the price tag. Graduates often start working with substantial debts and, surprisingly often, with little practical experience to show employers.\n\nApprentices, by contrast, are paid from the first week. They learn alongside people who have done the job for decades, and by twenty-one they may hold a qualification, a decent salary and three years of genuine experience. Not only is the learning immediate, but mistakes are corrected on the spot, which makes lessons stick. On the other hand, an apprenticeship can narrow your options: switching to a completely different field later may prove harder than starting afresh.\n\nSo which is better? Were I forced to choose for everyone, I would refuse. What matters is how you learn best and how certain you are about your goals. Those who love theory and want to keep doors open will probably thrive at university; those who are eager to build something tangible should seriously consider the workshop. Whichever you pick, make the decision deliberately rather than by default.",
+    "modelo": "Classroom or workshop? Choosing your first step\n\nWhen I finished school, almost everyone I knew assumed they would go to university. Only later did I realise how many of my classmates had never actually weighed up the alternative.\n\nUniversity offers something an apprenticeship rarely can: time. Three or four years of reading widely, meeting people from every background and changing your mind about what you want to do. For careers such as medicine or law it is, of course, the only route. The downside is the price tag. Graduates often start working with substantial debts and, surprisingly often, with little practical experience to show employers.\n\nApprentices, by contrast, are paid from the first week. They learn alongside people who have done the job for decades, and by twenty-one they may hold a qualification, a decent salary and three years of genuine experience. Not only is the learning immediate, but mistakes are corrected on the spot, which makes lessons stick. On the other hand, an apprenticeship can narrow your options: switching to a completely different field later may prove harder than starting afresh.\n\nSo which is better? For most people, I would choose university, as it keeps more doors open. Still, what matters most is how you learn best and how certain you are about your goals. Those who love theory and want to keep doors open will probably thrive at university; those who are eager to build something tangible should seriously consider the workshop. Whichever you pick, make the decision deliberately rather than by default.",
     "criterios": [
      "Content: he hecho todo lo que pide la tarea (comparar las dos opciones, explicar qué ofrece cada una y decir cuál es mejor para la mayoría).",
      "Communicative Achievement: el registro es semiformal y atractivo para jóvenes lectores; el artículo engancha con un inicio claro y mantiene una opinión.",

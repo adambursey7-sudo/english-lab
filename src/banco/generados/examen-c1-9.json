@@ -22,9 +22,9 @@
     "n": 10,
     "tipo": "palabra",
     "correctas": [
-     "more"
+     "less"
     ],
-    "explicacion": "\"Far more to do with A than with B\" compares the two causes. \"Far\" modifies the comparative \"more\"."
+    "explicacion": "«Far less to do with A than with B»: según los psicólogos, aplazar las cosas tiene mucho menos que ver con organizar el tiempo que con manejar las emociones, como explica el resto del párrafo (la tarea incómoda y el alivio de evitarla)."
    },
    {
     "n": 11,
@@ -87,7 +87,7 @@
   "titulo": "A new kind of companion",
   "instrucciones": "For questions 17–24, read the text below. Use the word given in capitals at the end of some of the lines to form a word that fits in the gap in the same line.",
   "minutos": 8,
-  "texto": "When a small robot called Pip was first introduced to the residents of Maple Court, a care home on the south coast, the reaction was far from {{17}}. Several people declared it a gimmick, and one man refused even to look at it. Within weeks, however, the {{18}} had begun to melt. Pip, which reminds residents to take their medication and leads gentle exercise classes, proved to be remarkably {{19}} at holding their attention.\n\nStaff were quick to point out that the machine is not a replacement for human contact. \"It can't {{20}} anyone's hand when they are frightened,\" said one nurse, \"but it does free us from routine tasks so that we can spend more time talking to people.\" Some critics remain {{21}}, arguing that lonely residents may become too attached to a device that cannot truly care. Yet the {{22}} of those who live with Pip is overwhelmingly positive. One woman, who had previously been {{23}} to join in any activities, now greets it every morning, and relatives report that her general {{24}} has improved noticeably.",
+  "texto": "When a small robot called Pip was first introduced to the residents of Maple Court, a care home on the south coast, the reaction was far from {{17}}. Several people declared it a gimmick, and one man refused even to look at it. Within weeks, however, the {{18}} had begun to melt. Pip, which reminds residents to take their medication and leads gentle exercise classes, proved to be remarkably {{19}} at holding their attention.\n\nStaff were quick to point out that the machine is not a replacement for human contact. \"It is not a {{20}} presence when someone is frightened,\" said one nurse, \"but it does free us from routine tasks so that we can spend more time talking to people.\" Some critics remain {{21}}, arguing that lonely residents may become too attached to a device that cannot truly care. Yet the {{22}} of those who live with Pip is overwhelmingly positive. One woman, who had previously been {{23}} to join in any activities, now greets it every morning, and relatives report that her general {{24}} has improved noticeably.",
   "items": [
    {
     "n": 17,
@@ -122,9 +122,9 @@
     "tipo": "palabra",
     "raiz": "COMFORT",
     "correctas": [
-     "comfort"
+     "comforting"
     ],
-    "explicacion": "Trap: no change is needed. The verb \"comfort\" follows \"can't\", but the base form would be the root itself, so the accepted answer is the adjective-free verb form \"comfort\"."
+    "explicacion": "Adjetivo delante de «presence»: «comforting» (que consuela). La enfermera dice que el robot no consuela a nadie, pero les quita tareas."
    },
    {
     "n": 21,
@@ -161,7 +161,8 @@
     "raiz": "WELL",
     "correctas": [
      "wellbeing",
-     "well-being"
+     "well-being",
+     "wellness"
     ],
     "explicacion": "Noun: \"general wellbeing\". Both the one-word and hyphenated forms are accepted."
    }
@@ -249,7 +250,6 @@
     "fin": "renewed.",
     "correctas": [
      "the funding is not",
-     "the funding will not be",
      "funding is not"
     ],
     "explicacion": "\"Unless\" means \"if… not\", so the first condition can be rewritten as \"if the funding is not renewed\"."
@@ -331,7 +331,7 @@
      "She says his evidence is too limited to be taken seriously."
     ],
     "correcta": 1,
-    "explicacion": "Acepta que el punto es justo pero no que invalide su teoría; lo explica diciendo que se ríe unas treinta veces menos a solas (B). No dice que sea inexplicable (A) ni descalifica su evidencia (D)."
+    "explicacion": "Acepta que la crítica es justa, pero no que tumbe su teoría: según sus datos, la gente se ríe unas treinta veces menos a solas, que es lo esperable si la risa nació para estar en compañía (B). No dice que no pueda explicarlo (A) ni descalifica sus datos (D)."
    },
    {
     "n": 42,
@@ -365,12 +365,12 @@
     "tipo": "opciones",
     "opciones": [
      "describe",
-     "depict",
-     "portray",
+     "deliver",
+     "explain",
      "outline"
     ],
     "correcta": 0,
-    "explicacion": "\"Describe X as Y\" es la estructura natural. \"Depict\" y \"portray\" se usan para imágenes o personajes y \"outline\" significa esbozar, no calificar de algo."
+    "explicacion": "«Describe something as» = decir que algo es: «describe a marathon as the ultimate test». «Deliver», «explain» y «outline» no van con «as» en este sentido."
    },
    {
     "n": 2,
@@ -379,10 +379,10 @@
      "attract",
      "pull",
      "drag",
-     "draw"
+     "haul"
     ],
     "correcta": 0,
-    "explicacion": "\"Attract entrants\" es la colocación habitual para atraer participantes a un evento. \"Pull\" y \"drag\" implican esfuerzo o fuerza física, y \"draw\" suele usarse con \"crowds\" o \"attention\"; con \"thousands of entrants\" como objeto, \"attract\" es la opción natural."
+    "explicacion": "«Attract entrants» = atraer participantes. «Pull», «drag» y «haul» son tirar de algo con fuerza."
    },
    {
     "n": 3,
@@ -702,7 +702,7 @@
     "enunciado": "You work for a public library that is planning a project called “Stories of Our Street”, in which older residents record their memories for an audio archive. Your manager has asked you to write a report on a pilot version of the project, which you ran with a group of ten volunteers.\n\nWrite a report describing how the pilot went, evaluating its strengths and weaknesses, and recommending whether and how the full project should go ahead.\n\nWrite your report.",
     "minPalabras": 220,
     "maxPalabras": 260,
-    "modelo": "Report: “Stories of Our Street” pilot\n\nIntroduction\nThis report evaluates the pilot of the audio memory project, carried out over six weeks with ten volunteers aged between 68 and 91, and recommends how the full project should proceed.\n\nHow the pilot went\nEach volunteer took part in two recording sessions of about forty minutes, held in a quiet room at the library. A member of staff asked open questions about shops, schools and festivals in the neighbourhood. In total, nineteen hours of material were collected.\n\nStrengths\nParticipants were enthusiastic, and several said they had not spoken about their childhood for years. The recordings are rich in detail that appears in no official record, such as the names of long-closed businesses. Two volunteers also brought photographs, which greatly helped to prompt memories.\n\nWeaknesses\nHowever, transcribing the recordings proved far more time-consuming than expected, taking roughly four hours for every hour of audio. In addition, some accounts contradicted one another, and three volunteers found travelling to the library difficult.\n\nRecommendations\nThe project should go ahead, provided that a number of changes are made. Firstly, a volunteer team should be trained to carry out transcription. Secondly, interviews should take place in participants' homes or in local community centres. Finally, contradictory versions should be kept and labelled as such, since they reveal how people remember events differently.\n\nConclusion\nThe pilot demonstrated real public interest and clear historical value. With the adjustments outlined above, the full project would be both feasible and worthwhile.",
+    "modelo": "Report: “Stories of Our Street” pilot\n\nIntroduction\nThis report evaluates the pilot of the audio memory project, carried out over six weeks with ten volunteers aged between 68 and 91, and recommends how the full project should proceed.\n\nHow the pilot went\nEach volunteer took part in two recording sessions of about forty minutes, held in a quiet room at the library. A member of staff asked open questions about shops, schools and festivals in the neighbourhood. In total, about thirteen hours of material were collected.\n\nStrengths\nParticipants were enthusiastic, and several said they had not spoken about their childhood for years. The recordings are rich in detail that appears in no official record, such as the names of long-closed businesses. Two volunteers also brought photographs, which greatly helped to prompt memories.\n\nWeaknesses\nHowever, transcribing the recordings proved far more time-consuming than expected, taking roughly four hours for every hour of audio. In addition, some accounts contradicted one another, and three volunteers found travelling to the library difficult.\n\nRecommendations\nThe project should go ahead, provided that a number of changes are made. Firstly, a volunteer team should be trained to carry out transcription. Secondly, interviews should take place in participants' homes or in local community centres. Finally, contradictory versions should be kept and labelled as such, since they reveal how people remember events differently.\n\nConclusion\nThe pilot demonstrated real public interest and clear historical value. With the adjustments outlined above, the full project would be both feasible and worthwhile.",
     "criterios": [
      "Content: he hecho todo lo que pide la tarea (cada punto del enunciado) y quien lo lea queda bien informado.",
      "Communicative Achievement: el registro es el adecuado para el lector (formal con el tutor o el director; cercano con un amigo) y sigo las convenciones del tipo de texto.",
@@ -1797,7 +1797,7 @@
      "the sense of supporting local businesses"
     ],
     "preguntas": [
-     "Now you have about a minute to decide which of these is the main reason street food markets could help bring a neighbourhood back to life."
+     "Now you have about a minute to decide which of these contributes most to the appeal of street food."
     ],
     "segundos": 180,
     "segundosLectura": 15,

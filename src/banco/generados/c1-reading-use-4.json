@@ -16,8 +16,7 @@
     "inicio": "No",
     "fin": "the hive than the bees began to swarm out.",
     "correctas": [
-     "sooner had the beekeeper opened",
-     "sooner had the beekeeper open"
+     "sooner had the beekeeper opened"
     ],
     "explicacion": "\"No sooner … than\" with a negative adverbial at the start requires inversion: \"No sooner had the beekeeper opened the hive than…\"."
    },
@@ -46,7 +45,9 @@
     "correctas": [
      "had our front door repaired",
      "had the front door repaired",
-     "had our door repaired"
+     "had our door repaired",
+     "had our front door fixed",
+     "had the front door fixed"
     ],
     "explicacion": "Causative: \"have + object + past participle\" for a service done by someone else."
    },
@@ -58,8 +59,7 @@
     "inicio": "The museum",
     "fin": "very busy because the car park was full.",
     "correctas": [
-     "must have been",
-     "must have been really"
+     "must have been"
     ],
     "explicacion": "Deduction about the past: \"must have + past participle\"."
    },
@@ -87,7 +87,8 @@
     "correctas": [
      "much longer than",
      "far longer than",
-     "a lot longer than"
+     "a lot longer than",
+     "considerably longer than"
     ],
     "explicacion": "Comparative of \"long\": \"much / far longer than\" expresses a big difference."
    }
@@ -137,14 +138,14 @@
     "tipo": "transformacion",
     "clave": "HAD",
     "frase": "If the engineers hadn't spotted the fault, the bridge would have remained dangerous for years.",
-    "inicio": "Had",
-    "fin": "the bridge would have remained dangerous for years.",
+    "inicio": "The bridge would have remained dangerous for years",
+    "fin": "the fault.",
     "correctas": [
-     "the engineers not spotted the fault",
-     "the engineers not noticed the fault",
-     "the engineers not detected the fault"
+     "had the engineers not spotted",
+     "had the engineers not noticed",
+     "had the engineers not detected"
     ],
-    "explicacion": "Conditional without \"if\": inversion with \"Had + subject + not + past participle\"."
+    "explicacion": "Condicional sin «if»: inversión con «had + sujeto + not + participio» al final de la frase: «…for years had the engineers not spotted the fault»."
    },
    {
     "n": 28,
@@ -183,9 +184,7 @@
     "inicio": "We would have missed the last train",
     "fin": "the taxi arriving so quickly.",
     "correctas": [
-     "but for",
-     "if it had not been for",
-     "had it not been for"
+     "but for"
     ],
     "explicacion": "\"But for + noun/gerund phrase\" means \"if it hadn't been for\": \"but for the taxi arriving so quickly\"."
    }

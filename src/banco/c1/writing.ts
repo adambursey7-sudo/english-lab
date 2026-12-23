@@ -113,7 +113,7 @@ export const WRITING_C1: Ejercicio[] = [
           'The good first. The town is small enough to cross on foot in half an hour, which means you’ll bump into people constantly and feel at home within weeks. The weather is kind for most of the year, the coffee is cheap and the beach is a ten-minute bus ride away, which does wonders for your mood after a long day in the library.\n\n' +
           'Now the bad. Nightlife is limited to the same three bars, and if you want a proper concert or exhibition you’ll have to travel to the city. The buses stop running at eleven, so plan your evenings accordingly. And the summer heat in July and August is genuinely exhausting; you’ll understand why everyone disappears between two and five.\n\n' +
           'As for somewhere to live, avoid the flats near the port: they look charming online but they’re damp and noisy. The streets behind the university are ideal. Start looking in June, because by September the good rooms have gone, and never pay a deposit before you’ve seen the place in person or had someone you trust check it for you. If you like, I can go and look at a couple of flats on your behalf.\n\n' +
-          'Let me know when you’ve decided, and I’ll have a room on my sofa ready for your first week.\n\n' +
+          'Let me know when you’ve decided, and I’ll have the sofa bed ready for your first week.\n\n' +
           'All the best,\nLucía',
         criterios: CRITERIOS_C1,
         explicacion:
