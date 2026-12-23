@@ -716,7 +716,9 @@
      "regretted giving up",
      "regretted having given up",
      "regretted that he had given up",
-     "regretted that she had given up"
+     "regretted that she had given up",
+     "regretted having quit",
+     "regretted quitting"
     ],
     "explica": {
      "error": {
@@ -744,7 +746,9 @@
     "correctas": [
      "unless the oldest players stay",
      "unless the oldest players remain",
-     "unless the oldest players keep"
+     "unless the oldest players keep",
+     "unless the oldest players are",
+     "unless the older players stay"
     ],
     "explica": {
      "error": {
@@ -797,7 +801,8 @@
     "fin": "the champion announced a comeback.",
     "correctas": [
      "sooner had the match ended than",
-     "sooner was the match over than"
+     "sooner was the match over than",
+     "sooner had the match finished than"
     ],
     "explica": {
      "error": {
@@ -1199,7 +1204,7 @@
     "correcta": 3,
     "explica": {
      "error": {
-      "en": "Choosing B is tempting because B talks about people trusting the cook, but B never says the food should be hidden: its advice is to ‘leave’ the matter alone.",
+      "en": "Choosing B is tempting because B talks about people trusting the cook, but B never says the food should be hidden: its advice is not to force the issue.",
       "es": "Puede tentar elegir B porque habla de confiar en quien cocina, pero B nunca dice que haya que esconder la comida."
      },
      "regla": {

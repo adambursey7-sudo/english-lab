@@ -409,8 +409,7 @@
     "tipo": "palabra",
     "correctas": [
      "would",
-     "could",
-     "might"
+     "could"
     ],
     "explica": {
      "error": {
@@ -418,15 +417,15 @@
       "es": "Los alumnos escriben 'will', que no sirve para una situación irreal en el pasado."
      },
      "regla": {
-      "en": "'Had + subject + past participle' replaces 'if' in the third conditional; the result uses 'would/could/might have + participle'.",
-      "es": "'Had + sujeto + participio' sustituye a 'if' en el tercer condicional; el resultado usa 'would/could/might have + participio'."
+      "en": "'Had + subject + past participle' replaces 'if' in the third conditional; the result uses 'would/could have + participle' ('might' does not go with 'surely').",
+      "es": "'Had + sujeto + participio' sustituye a 'if' en el tercer condicional; el resultado usa 'would/could have + participio' ('might' no casa con 'surely')."
      },
      "correcto": {
       "en": "'Had the author intended a faithful chronicle, he would surely have chosen another genre': he did not intend it, so it did not happen.",
       "es": "'Had the author intended a faithful chronicle, he would surely have chosen another genre': no lo pretendió, así que no ocurrió."
      }
     },
-    "explicacion": "'Had + subject + past participle' replaces 'if' in the third conditional; the result uses 'would/could/might have + participle'. 'Had the author intended a faithful chronicle, he would surely have chosen another genre': he did not intend it, so it did not happen."
+    "explicacion": "'Had + subject + past participle' replaces 'if' in the third conditional; the result uses 'would/could have + participle' ('might' does not go with 'surely'). 'Had the author intended a faithful chronicle, he would surely have chosen another genre': he did not intend it, so it did not happen."
    },
    {
     "n": 6,
@@ -2839,8 +2838,8 @@
     "correcta": 2,
     "explica": {
      "error": {
-      "en": "Students may choose G (keep a partner happy) because Emil mentions his wife, but she thinks he is wasting money.",
-      "es": "Se puede elegir G (keep a partner happy) porque Emil menciona a su mujer, pero ella piensa que tira el dinero."
+      "en": "Students may choose G (keep a partner happy) because the speaker mentions his wife, but she thinks he is wasting money.",
+      "es": "Se puede elegir G (keep a partner happy) porque el hablante menciona a su mujer, pero ella piensa que tira el dinero."
      },
      "regla": {
       "en": "Ignore side details and listen for the sentence that says what the speaker enjoys or values most.",
@@ -2881,8 +2880,8 @@
     "correcta": 0,
     "explica": {
      "error": {
-      "en": "Students may choose B (family custom) because Jomo mentions his nephew.",
-      "es": "Se puede elegir B (family custom) porque Jomo menciona a su sobrino."
+      "en": "Students may choose B (family custom) because the speaker mentions his nephew.",
+      "es": "Se puede elegir B (family custom) porque el hablante menciona a su sobrino."
      },
      "regla": {
       "en": "A relative in the story does not make it a family tradition; listen for the reason the speaker states, here after 'chiefly because'.",
@@ -3169,7 +3168,7 @@
     "preguntas": [
      "Do you think spending time among plants can really make someone feel calmer? Why, or why not?",
      "How important is it for towns to keep old gardens and parks, rather than build on the land?",
-     "Some people say that hospitals should only spend money on medicine and equipment. What do you think about that view?",
+     "Thinking about public money more generally, some people say that hospitals should only spend money on medicine and equipment, not on gardens or green spaces. What do you think about that view?",
      "In what ways can older people and young people work together to look after a shared green space?",
      "How might cities change over the next fifty years to make sure that people still have access to nature?",
      "To what extent do we have a responsibility to protect places that earlier generations created for us?"

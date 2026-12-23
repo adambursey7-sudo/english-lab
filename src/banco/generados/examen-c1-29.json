@@ -375,15 +375,15 @@
       "es": "Se elige «what», pero «what» no puede ir detrás de un sustantivo como «communities»."
      },
      "regla": {
-      "en": "After a noun, use 'that' or 'which' to start a relative clause.",
-      "es": "Tras un sustantivo se usa «that» o «which» para abrir una oración de relativo."
+      "en": "After a noun, use 'that' or 'which' to start a relative clause ('who' is also possible here, as communities are people).",
+      "es": "Tras un sustantivo se usa «that» o «which» para abrir una oración de relativo (aquí también vale «who», porque las comunidades son personas)."
      },
      "correcto": {
       "en": "The communities that have formed around it behave like writing workshops.",
       "es": "Las comunidades que se han formado a su alrededor funcionan como talleres de escritura."
      }
     },
-    "explicacion": "After a noun, use 'that' or 'which' to start a relative clause. The communities that have formed around it behave like writing workshops."
+    "explicacion": "After a noun, use 'that' or 'which' to start a relative clause ('who' is also possible here, as communities are people). The communities that have formed around it behave like writing workshops."
    },
    {
     "n": 4,
@@ -487,19 +487,19 @@
     ],
     "explica": {
      "error": {
-      "en": "Students write 'At' because of 'at the end of', but here there is no 'of'.",
-      "es": "Se escribe «At» por «at the end of», pero aquí no hay «of»."
+      "en": "Students write 'At', but the sense here is 'finally', which is 'in the end'.",
+      "es": "Se escribe «At», pero aquí el sentido es «finalmente», que es «in the end»."
      },
      "regla": {
-      "en": "'In the end' means finally; 'at the end' needs 'of' after it.",
-      "es": "«In the end» significa al final; «at the end» necesita «of» detrás."
+      "en": "'In the end' means finally, after everything; 'at the end' means at the last moment or place of something.",
+      "es": "«In the end» significa al final, después de todo; «at the end» es en el último momento o lugar de algo."
      },
      "correcto": {
       "en": "In the end, a story only comes alive when someone else reads it.",
       "es": "Al final, una historia solo cobra vida cuando alguien más la lee."
      }
     },
-    "explicacion": "'In the end' means finally; 'at the end' needs 'of' after it. In the end, a story only comes alive when someone else reads it."
+    "explicacion": "'In the end' means finally, after everything; 'at the end' means at the last moment or place of something. In the end, a story only comes alive when someone else reads it."
    }
   ],
   "examen": "c1",
@@ -835,7 +835,8 @@
     "inicio": "No",
     "fin": "the jigsaw than her cat knocked the table over.",
     "correctas": [
-     "sooner had Astrid finished"
+     "sooner had Astrid finished",
+     "sooner had Astrid completed"
     ],
     "explica": {
      "error": {

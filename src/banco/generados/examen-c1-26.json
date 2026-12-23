@@ -442,19 +442,19 @@
     "maxPalabras": 1,
     "explica": {
      "error": {
-      "en": "Students write 'of' or 'by', but this verb has its own preposition.",
-      "es": "Se suele escribir 'of' o 'by', pero este verbo lleva su propia preposición."
+      "en": "Students write 'of', but 'gain' goes with 'from' or 'by'.",
+      "es": "Se suele escribir 'of', pero 'gain' va con 'from' o 'by'."
      },
      "regla": {
-      "en": "The verb 'gain' is followed by 'from' + -ing when we say what gives the benefit.",
-      "es": "El verbo 'gain' va seguido de 'from' + -ing cuando se indica qué produce el beneficio."
+      "en": "The verb 'gain' is followed by 'from' (or 'by') + -ing when we say what gives the benefit.",
+      "es": "El verbo 'gain' va seguido de 'from' (o 'by') + -ing cuando se indica qué produce el beneficio."
      },
      "correcto": {
       "en": "'people gain from being listened to' says what people get out of it.",
       "es": "'people gain from being listened to' dice lo que la gente obtiene."
      }
     },
-    "explicacion": "The verb 'gain' is followed by 'from' + -ing when we say what gives the benefit. 'people gain from being listened to' says what people get out of it."
+    "explicacion": "The verb 'gain' is followed by 'from' (or 'by') + -ing when we say what gives the benefit. 'people gain from being listened to' says what people get out of it."
    },
    {
     "n": 7,
@@ -846,7 +846,7 @@
     "fin": "ask patients about friendships.",
     "correctas": [
      "never used to",
-     "did not use to"
+     "used not to"
     ],
     "explica": {
      "error": {
@@ -3140,7 +3140,7 @@
      "Confidence in lessons"
     ],
     "preguntas": [
-     "Which one thing should the school consider the most important before making its decision?"
+     "Which of these should the school consider the most important before making its decision?"
     ],
     "segundos": 180,
     "segundosLectura": 15,

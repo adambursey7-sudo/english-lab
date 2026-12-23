@@ -48,7 +48,7 @@
     "tipo": "opciones",
     "opciones": [
      "led",
-     "followed",
+     "brought",
      "drawn",
      "traced"
     ],
@@ -750,7 +750,8 @@
      "had no choice but to",
      "had no other choice but to",
      "had little choice but to",
-     "had no choice except to"
+     "had no choice except to",
+     "had no choice other than to"
     ],
     "explica": {
      "error": {
@@ -809,8 +810,8 @@
     ],
     "explica": {
      "error": {
-      "en": "Students write 'time Kerrin's crew saw', but the earlier moment of seeing needs the past perfect.",
-      "es": "Los alumnos escriben «time Kerrin's crew saw», pero el momento anterior necesita el pasado perfecto."
+      "en": "Students write 'time Kerrin's crew saw', but after 'It was the first time' the usual form is the past perfect.",
+      "es": "Los alumnos escriben «time Kerrin's crew saw», pero tras «It was the first time» lo habitual es el pasado perfecto."
      },
      "regla": {
       "en": "'It was the first time' + subject + past perfect replaces 'had never ... before'.",
@@ -1317,8 +1318,8 @@
     "correcta": 0,
     "explica": {
      "error": {
-      "en": "The paragraph about travellers who refuse a guide also answers the critics, so it looks right. But the next paragraph says 'That claim of usefulness', and in that paragraph nobody claims the book is useful.",
-      "es": "El párrafo de los viajeros que rechazan la guía también responde a los críticos, y parece correcto. Pero el siguiente dice «That claim of usefulness», y en ese párrafo nadie afirma que el libro sea útil."
+      "en": "The paragraph about travellers who refuse a guide also answers the critics, so it looks right. But the next paragraph says 'That claim of usefulness', and in the travellers’ paragraph nobody claims the book is useful.",
+      "es": "El párrafo de los viajeros que rechazan la guía también responde a los críticos, y parece correcto. Pero el siguiente dice «That claim of usefulness», y en el párrafo de los viajeros nadie afirma que el libro sea útil."
      },
      "regla": {
       "en": "The word 'claim' points back to someone who argues for something. Find who makes that argument.",

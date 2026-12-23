@@ -269,7 +269,7 @@
     "n": 8,
     "tipo": "opciones",
     "opciones": [
-     "consider",
+     "know",
      "think",
      "believe",
      "regard"
@@ -2158,7 +2158,8 @@
     "n": 1,
     "tipo": "palabra",
     "correctas": [
-     "rucksack"
+     "rucksack",
+     "backpack"
     ],
     "explica": {
      "error": {
@@ -2202,7 +2203,8 @@
     "n": 3,
     "tipo": "palabra",
     "correctas": [
-     "tools"
+     "tools",
+     "a box of tools"
     ],
     "explica": {
      "error": {

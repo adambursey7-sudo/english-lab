@@ -533,15 +533,15 @@
       "es": "Se suele escribir 'original', pero el hueco necesita un adverbio antes de 'they were'."
      },
      "regla": {
-      "en": "Add -ally to words ending in -al to make adverbs: original, originally.",
-      "es": "Se añade -ally a las palabras en -al para formar adverbios: original, originally."
+      "en": "Add -ly to an adjective to make an adverb: original, originally.",
+      "es": "Se añade -ly al adjetivo para formar el adverbio: original, originally."
      },
      "correcto": {
       "en": "'Yet originally they were casual labels' means at the start, they were just casual labels.",
       "es": "'Yet originally they were casual labels' significa que al principio eran simples etiquetas informales."
      }
     },
-    "explicacion": "Add -ally to words ending in -al to make adverbs: original, originally. 'Yet originally they were casual labels' means at the start, they were just casual labels."
+    "explicacion": "Add -ly to an adjective to make an adverb: original, originally. 'Yet originally they were casual labels' means at the start, they were just casual labels."
    },
    {
     "n": 2,
@@ -732,7 +732,8 @@
     "inicio": "The child is",
     "fin": "named after her great-aunt.",
     "correctas": [
-     "said to have been"
+     "said to have been",
+     "said to be"
     ],
     "explica": {
      "error": {
@@ -866,7 +867,8 @@
     "inicio": "I would",
     "fin": "me by my full name, not my nickname.",
     "correctas": [
-     "rather you called"
+     "rather you called",
+     "rather you addressed"
     ],
     "explica": {
      "error": {
@@ -2944,8 +2946,8 @@
     "correcta": 3,
     "explica": {
      "error": {
-      "en": "Students may choose 'wants a law to limit this kind of tracking' because he mentions that colleagues dislike the readers. He does not share their view.",
-      "es": "Se puede elegir 'wants a law to limit this kind of tracking' porque menciona que a sus compañeros no les gustan los lectores. Él no comparte su opinión."
+      "en": "Students may choose an option about worries over tracking because he mentions that colleagues dislike the readers. He does not share their view.",
+      "es": "Se puede elegir una opción sobre la preocupación por el control porque menciona que a sus compañeros no les gustan los lectores. Él no comparte su opinión."
      },
      "regla": {
       "en": "Check whether the speaker is giving his own opinion or someone else's. Phrases like 'for me' show it.",

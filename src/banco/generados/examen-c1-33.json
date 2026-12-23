@@ -793,7 +793,8 @@
     "fin": "the ferry service.",
     "correctas": [
      "due to the cancellation of",
-     "due to the cancelling of"
+     "due to the cancelling of",
+     "due to cancellation of"
     ],
     "explica": {
      "error": {
@@ -820,7 +821,9 @@
     "fin": "the caretaker for a spare key, because he had already gone home.",
     "correctas": [
      "was not worth asking",
-     "wasn't worth asking"
+     "wasn't worth asking",
+     "was not worth bothering",
+     "wasn't worth bothering"
     ],
     "explica": {
      "error": {
@@ -851,7 +854,9 @@
      "does not take so long as",
      "doesn't take so long as",
      "is not as time-consuming as",
-     "isn't as time-consuming as"
+     "isn't as time-consuming as",
+     "does not take as much time as",
+     "doesn't take as much time as"
     ],
     "explica": {
      "error": {
@@ -878,7 +883,8 @@
     "fin": "on Sundays.",
     "correctas": [
      "done away with parking fees",
-     "done away with the parking fees"
+     "done away with the parking fees",
+     "done away with parking charges"
     ],
     "explica": {
      "error": {
@@ -1381,15 +1387,15 @@
       "es": "Puede tentar elegir E porque trata de cómo responden las autoridades a los rumores. Pero el párrafo siguiente empieza con 'Holm adds', así que Holm debe haber aparecido antes, y E no lo menciona."
      },
      "regla": {
-      "en": "A name used alone ('Holm adds') must have been introduced in the paragraph before the gap.",
-      "es": "Un nombre usado solo ('Holm adds') debe haberse presentado en el párrafo anterior al hueco."
+      "en": "A name used alone ('Holm adds') must have been introduced just before, so the missing paragraph has to name him.",
+      "es": "Un nombre usado solo ('Holm adds') debe haberse presentado justo antes, así que el párrafo que falta tiene que nombrarlo."
      },
      "correcto": {
       "en": "G names 'Cai Holm' and gives advice on how to avoid the problem of repeating the falsehood, and 'Holm adds' continues it.",
       "es": "G nombra a 'Cai Holm' y da un consejo para evitar el problema de repetir la falsedad, y 'Holm adds' lo continúa."
      }
     },
-    "explicacion": "A name used alone ('Holm adds') must have been introduced in the paragraph before the gap. G names 'Cai Holm' and gives advice on how to avoid the problem of repeating the falsehood, and 'Holm adds' continues it."
+    "explicacion": "A name used alone ('Holm adds') must have been introduced just before, so the missing paragraph has to name him. G names 'Cai Holm' and gives advice on how to avoid the problem of repeating the falsehood, and 'Holm adds' continues it."
    },
    {
     "n": 6,

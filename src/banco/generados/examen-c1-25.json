@@ -342,8 +342,7 @@
     "n": 2,
     "tipo": "palabra",
     "correctas": [
-     "did",
-     "would"
+     "did"
     ],
     "explica": {
      "error": {
@@ -355,11 +354,11 @@
       "es": "Tras «Not only» al inicio de la frase, se pone un auxiliar antes del sujeto."
      },
      "correcto": {
-      "en": "'Not only did the premium triple' (or 'would'), followed by 'but the company also announced…'.",
-      "es": "«Not only did the premium triple» (o «would»), seguido de «but the company also announced…»."
+      "en": "'Not only did the premium triple', followed by 'but the company also announced…'.",
+      "es": "«Not only did the premium triple», seguido de «but the company also announced…»."
      }
     },
-    "explicacion": "After 'Not only' at the start of a sentence, put an auxiliary before the subject. 'Not only did the premium triple' (or 'would'), followed by 'but the company also announced…'."
+    "explicacion": "After 'Not only' at the start of a sentence, put an auxiliary before the subject. 'Not only did the premium triple', followed by 'but the company also announced…'."
    },
    {
     "n": 3,
@@ -1662,7 +1661,7 @@
     "enunciado": "In many countries schools now offer lessons on budgeting, saving and debt, yet large numbers of young adults still struggle to manage their money. Your teacher has asked you to write an essay on the following question: Why do money lessons in schools so rarely change how young people behave?\n\nDiscuss TWO of the following points and explain which you think is more important:\n- the age at which money is taught\n- the influence of families and friends\n- the way teachers are trained and lessons are designed\n\nHere are some opinions expressed in a recent discussion:\n\"Pupils only learn about money when it is really their own.\"\n\"Habits are formed at home long before any lesson begins.\"\n\"A good teacher can make even a budget exciting.\"\n\nWrite your essay in 220–260 words. You may use the opinions above, but you should use your own words and add your own ideas.",
     "minPalabras": 220,
     "maxPalabras": 260,
-    "modelo": "It is often assumed that a few lessons on budgeting will produce sensible adults, yet the evidence suggests otherwise. Two factors seem particularly important: the age at which money is taught and the influence of families.\n\nBeginning with timing, many schools teach saving and interest to children who have never paid a bill. Many people argue that young people only take money seriously once it actually belongs to them, and I largely agree. A teenager who calculates a mortgage in a worksheet feels nothing, whereas the same teenager who must make a small allowance last a month feels the consequences at once. Lessons that arrive too early are therefore filed away with algebra and forgotten.\n\nThe second factor is the family. Habits around spending are formed at the kitchen table long before any teacher mentions a budget. If parents talk openly about costs and compromise, children absorb a realistic attitude; if money is a taboo subject, no classroom exercise can easily undo that silence. Some argue that teachers should simply be better trained, but I doubt that training alone would change much when the home sends a different message.\n\nIn conclusion, school lessons rarely work because they are detached from real decisions and from the habits pupils already have. A more promising approach would be to give young people small, genuine budgets to manage while involving parents, so that what is taught in the classroom is reinforced rather than contradicted at home.",
+    "modelo": "It is often assumed that a few lessons on budgeting will produce sensible adults, yet the evidence suggests otherwise. Two factors seem particularly important: the age at which money is taught and the influence of families.\n\nBeginning with timing, many schools teach saving and interest to children who have never paid a bill. Many people argue that young people only take money seriously once it actually belongs to them, and I largely agree. A teenager who calculates a mortgage in a worksheet feels nothing, whereas the same teenager who must make a small allowance last a month feels the consequences at once. Lessons that arrive too early are therefore filed away with algebra and forgotten.\n\nThe second factor is the family. Habits around spending are formed at the kitchen table long before any teacher mentions a budget. If parents talk openly about costs and compromise, children absorb a realistic attitude; if money is a taboo subject, no classroom exercise can easily undo that silence. Some argue that teachers should simply be better trained, but I doubt that training alone would change much when the home sends a different message.\n\nIn conclusion, the family is the more important of the two, since no lesson can easily undo habits formed at home. A more promising approach would be to give young people small, genuine budgets to manage while involving parents, so that what is taught in the classroom is reinforced rather than contradicted at home.",
     "criterios": [
      "Discusses exactly two of the three points and says which is more important",
      "Gives clear reasons and examples, not only opinions",
@@ -2301,15 +2300,15 @@
       "es": "Se escribe moments porque se oye 'a richly recorded moment', pero la palabra justo después de 'record more' es otra."
      },
      "regla": {
-      "en": "The gap follows 'record more' and needs a word that is not counted in the plural: listen for the word just after 'more'.",
-      "es": "El hueco sigue a 'record more' y pide una palabra que no se use en plural: hay que escuchar la palabra justo después de 'more'."
+      "en": "The gap follows 'record more' and needs a noun: listen for the word just after 'more'.",
+      "es": "El hueco sigue a 'record more' y pide un sustantivo: hay que escuchar la palabra justo después de 'more'."
      },
      "correcto": {
       "en": "She says: 'We simply record more detail.'",
       "es": "Dice que simplemente registramos más detalle."
      }
     },
-    "explicacion": "The gap follows 'record more' and needs a word that is not counted in the plural: listen for the word just after 'more'. She says: 'We simply record more detail.'"
+    "explicacion": "The gap follows 'record more' and needs a noun: listen for the word just after 'more'. She says: 'We simply record more detail.'"
    },
    {
     "n": 7,

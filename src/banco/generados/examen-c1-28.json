@@ -232,8 +232,8 @@
     "n": 7,
     "tipo": "opciones",
     "opciones": [
-     "likelihood",
-     "probability",
+     "luck",
+     "fortune",
      "chance",
      "possibility"
     ],
@@ -675,7 +675,8 @@
     "n": 8,
     "tipo": "palabra",
     "correctas": [
-     "ironic"
+     "ironic",
+     "ironical"
     ],
     "raiz": "IRONY",
     "explica": {
@@ -1672,7 +1673,7 @@
     "enunciado": "Your teacher has asked you to write an essay on the following topic.\n\nSome secondary schools have moved the start of the school day to ten o'clock so that teenagers can sleep longer.\n\nWrite an essay discussing TWO of the following points and explaining which of the two you consider more significant. Give reasons for your opinions.\n- the effect on students' concentration\n- the impact on family routines\n- the time left for activities after school\n\nHere are some opinions expressed by people in the town:\n\"A rested mind absorbs far more than a tired one.\"\n\"Parents who start work at eight cannot supervise a late morning.\"\n\"Clubs and sport will finish in the dark.\"\n\nYou may use some of these opinions, but you should use your own ideas as well. Write 220-260 words.",
     "minPalabras": 220,
     "maxPalabras": 260,
-    "modelo": "Moving the start of the school day to ten o'clock is an idea that has gained ground in recent years. Advocates claim that teenagers need more sleep, whereas critics point to the practical disruption it causes. Both arguments deserve careful consideration.\n\nFirstly, the effect on concentration could be considerable. As one student puts it, a rested mind absorbs far more than a tired one. Teenagers' body clocks naturally shift later, so those forced to sit in a classroom at eight often spend the first lesson half asleep. Were lessons to begin at ten, teachers might find pupils noticeably more alert, and even the most demanding subjects would be approached with greater enthusiasm.\n\nOn the other hand, the impact on family routines is harder to ignore. Many parents start work early and cannot supervise a late morning, which leaves teenagers at a loose end. Not only would breakfast become a rushed affair for some households, but transport arrangements would also need rethinking. Schools could offer supervised mornings, yet this would cost money that few can spare.\n\nIn my view, a later start is worthwhile, provided it is introduced gradually. The benefits to learning outweigh the inconvenience, which careful planning can largely solve. If schools consult families before making the change, it is far more likely to succeed. Ultimately, a student who learns effectively is surely worth a little reorganisation.",
+    "modelo": "Moving the start of the school day to ten o'clock is an idea that has gained ground in recent years. Advocates claim that teenagers need more sleep, whereas critics point to the practical disruption it causes. Both arguments deserve careful consideration.\n\nFirstly, the effect on concentration could be considerable. As one student puts it, a rested mind absorbs far more than a tired one. Teenagers' body clocks naturally shift later, so those forced to sit in a classroom at eight often spend the first lesson half asleep. Were lessons to begin at ten, teachers might find pupils noticeably more alert, and even the most demanding subjects would be approached with greater enthusiasm.\n\nOn the other hand, the impact on family routines is harder to ignore. Many parents start work early and cannot supervise a late morning, which leaves teenagers at a loose end. Not only would breakfast become a rushed affair for some households, but transport arrangements would also need rethinking. Schools could offer supervised mornings, yet this would cost money that few can spare.\n\nIn my view, a later start is worthwhile, provided it is introduced gradually. The effect on learning matters more than the disruption to family routines, which careful planning can largely solve. If schools consult families before making the change, it is far more likely to succeed. Ultimately, a student who learns effectively is surely worth a little reorganisation.",
     "criterios": [
      "Discusses exactly two of the three points, with reasons and examples",
      "Gives a clear opinion in the introduction or conclusion",
