@@ -301,7 +301,8 @@ function BotonAudio({ muestra, texto }: { muestra: Muestra; texto: string }) {
     sonando = audio.current;
     audio.current.currentTime = 0;
     setEstado('cargando');
-    audio.current.play().catch(() => setEstado('error'));
+    // Pararlo mientras carga rechaza play() con AbortError: eso no es un fallo de conexión.
+    audio.current.play().catch((e: unknown) => { if ((e as { name?: string })?.name !== 'AbortError') setEstado('error'); });
   };
   return (
     <button type="button" className={`ace-oir ${estado}`} onClick={tocar}>
