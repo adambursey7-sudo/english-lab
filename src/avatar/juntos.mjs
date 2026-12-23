@@ -11,14 +11,16 @@ import { suave } from './huesos.mjs';
 const V = (x, y, z) => new T.Vector3(x, y, z), Q = () => new T.Quaternion(), S = Math.sin, C = Math.cos, PI = Math.PI, PI2 = PI * 2, abs = Math.abs, max = Math.max, min = Math.min;
 const giroDe = (x, y, z) => Q().setFromEuler(new T.Euler(x, y, z, 'YXZ'));
 // Los sitios del suelo: dónde (x, z) y hacia dónde mira (gy)
-export const SITIO = { casa: { x: .37, z: .16, gy: -.3 }, mimos: { x: .30, z: .38, gy: -.45 }, galleta: { x: .14, z: .44, gy: -.15 }, gira: { x: .52, z: .26, gy: -.3 }, coge: { x: .06, z: .40, gy: 1.15 }, lejos: { x: 1.5, z: .12, gy: -1.5 }, pies: { x: .33, z: .20, gy: -.5 } };
+export const SITIO = { casa: { x: .41, z: .17, gy: -.3 }, mimos: { x: .33, z: .41, gy: -.45 }, galleta: { x: .0, z: .40, gy: .12 }, gira: { x: .49, z: .28, gy: -.3 }, coge: { x: .06, z: .45, gy: 1.15 }, lejos: { x: 1.5, z: .12, gy: -1.5 }, pies: { x: .40, z: .22, gy: -.5 } };
+// Cuánto mide Luke de pie, del suelo a lo alto de la cabeza (el modelo viene de 33 cm). Al cambiarlo, repasar SITIO, BRAZOS, HOMBRO y VIA.
+const ALTO = .45, K = ALTO / .33;
 // En Kate: el centro de Luke en un punto del pecho de Kate (de pie y quieta, en metros) y cómo va girado
-const BRAZOS = { p: [-.015, .925, .272], q: giroDe(-.42, 1.30, 0) }, HOMBRO = { p: [.152, 1.197, -.095], q: giroDe(-.30, 1.0, 0) };
+const BRAZOS = { p: [-.005, .895, .312], q: giroDe(-.42, 1.30, 0) }, HOMBRO = { p: [.170, 1.244, -.095], q: giroDe(-.30, 1.0, 0) };
 // De los brazos al hombro da la vuelta por fuera: por delante, al lado del hombro izquierdo y, de ahí, el trasero entra por detrás del cuello
-const VIA = [BRAZOS, { p: [.255, 1.09, .30], q: giroDe(-.50, .85, 0) }, { p: [.350, 1.245, .075], q: giroDe(-.40, .25, 0) }, HOMBRO], CURVA = new T.CatmullRomCurve3(VIA.map((x) => V(...x.p)), false, 'centripetal');
+const VIA = [BRAZOS, { p: [.285, 1.10, .345], q: giroDe(-.50, .85, 0) }, { p: [.395, 1.28, .085], q: giroDe(-.40, .25, 0) }, HOMBRO], CURVA = new T.CatmullRomCurve3(VIA.map((x) => V(...x.p)), false, 'centripetal');
 
 export function creaJuntos(kate, luke) {
-  const E = kate.E, H = kate.huesos, L = luke.huesos, cen = luke.altura, alto0 = cen.y;
+  const E = kate.E, H = kate.huesos, L = luke.huesos, cen = luke.altura, alto0 = cen.y; luke.scale.setScalar(K);
   const D = { donde: 'suelo', libre: true, sigue: false, escena: null }, cola = [];
   const v0 = V(), v1 = V(), q0 = Q(), m4 = new T.Matrix4(), inv = new T.Matrix4();
 
@@ -29,22 +31,22 @@ export function creaJuntos(kate, luke) {
   // ---------- Dónde está Luke ----------
   let giroV = 0, pasoV = 0, sitio = { ...SITIO.casa }, desde = 'suelo', hasta = 'suelo', cambio = { t: 1, d: 1, arco: 0 }, viaje = null, vueltas = 0;
   const lugar = (n, p, q, w = 0) => {
-    if (n === 'suelo') { q.setFromEuler(new T.Euler(0, sitio.gy, 0)); return p.set(0, alto0, cen.z).applyQuaternion(q).add(v1.set(sitio.x, 0, sitio.z)); }
+    if (n === 'suelo') { q.setFromEuler(new T.Euler(0, sitio.gy, 0)); return p.set(0, alto0 * K, cen.z * K).applyQuaternion(q).add(v1.set(sitio.x, 0, sitio.z)); }
     m4.multiplyMatrices(inv, H.Spine2.matrixWorld).multiply(E.reposo.Spine2).decompose(v1, q, v0);
     if (n === 'via') { const u = min(2.9999, max(0, w * 3)), i = Math.floor(u); CURVA.getPoint(u / 3, v1); q.multiply(q0.copy(VIA[i].q).slerp(VIA[i + 1].q, suave(0, 1, u - i) * .5 + (u - i) * .5)); return E.punto('Spine2', v1.x, v1.y, v1.z, p); }
     const A = n === 'brazos' ? BRAZOS : HOMBRO; q.multiply(A.q); E.punto('Spine2', ...A.p, p); p.y += .075 * de('alza'); p.z += .012 * de('alza'); return p; };
   const pA = V(), pB = V(), qA = Q(), qB = Q();
   const coloca = (dt) => {
     inv.copy(kate.matrixWorld).invert(); cambio.t += dt; const w = suave(0, cambio.d, cambio.t); if (w < 1 && cambio.via) lugar('via', pA, qA, cambio.via > 0 ? w : 1 - w); else if (lugar(hasta, pB, qB), w < 1) { lugar(desde, pA, qA); pA.lerp(pB, w); pA.y += cambio.arco * S(w * PI); pA.z += (cambio.sale || 0) * S(w * PI); pA.x += (cambio.lado || 0) * S(w * PI); qA.slerp(qB, w); } else { pA.copy(pB); qA.copy(qB); }
-    luke.quaternion.copy(qA); luke.position.copy(pA).sub(v0.copy(cen).applyQuaternion(qA)); luke.updateMatrixWorld(true); };
+    luke.quaternion.copy(qA); luke.position.copy(pA).sub(v0.copy(cen).multiplyScalar(K).applyQuaternion(qA)); luke.updateMatrixWorld(true); };
   const lleva = (n, d, mas = {}) => { desde = hasta; hasta = n; cambio = { t: 0, d, arco: 0, ...mas }; };
   // Andar o correr hasta un sitio: gira hacia él, va a la velocidad de sus patas y al llegar se coloca
   const ve = (s, modo = 'anda', luego = 'reposo') => { pasoV = 0; viaje = { s, modo, luego, gira: false }; if (luke.haciendo !== modo) luke.hace(modo); };
   const anda = (dt) => {
-    if (vueltas) { giroV += (min(5.4, 1.2 + abs(vueltas) * 3) - giroV) * min(1, dt * 7); const g = min(abs(vueltas), dt * giroV) * Math.sign(vueltas); vueltas -= g; sitio.gy += g; const r = .07; sitio.x += r * C(sitio.gy) * g * 1; sitio.z -= r * S(sitio.gy) * g * 1; if (!vueltas) { sitio.gy = Math.atan2(S(sitio.gy), C(sitio.gy)); if (!viaje) luke.hace('reposo'); } return; }
+    if (vueltas) { giroV += (min(5.4, 1.2 + abs(vueltas) * 3) - giroV) * min(1, dt * 7); const g = min(abs(vueltas), dt * giroV) * Math.sign(vueltas); vueltas -= g; sitio.gy += g; const r = .07 * K; sitio.x += r * C(sitio.gy) * g * 1; sitio.z -= r * S(sitio.gy) * g * 1; if (!vueltas) { sitio.gy = Math.atan2(S(sitio.gy), C(sitio.gy)); if (!viaje) luke.hace('reposo'); } return; }
     if (!viaje) return; if (luke.haciendo !== viaje.modo) luke.hace(viaje.modo); const { s, modo, luego } = viaje, dx = s.x - sitio.x, dz = s.z - sitio.z, r = Math.hypot(dx, dz), dif = (a, b) => Math.atan2(S(a - b), C(a - b)); if (r < .012) viaje.gira = true;
     const meta = viaje.gira ? s.gy : Math.atan2(dx, dz), e = dif(meta, sitio.gy), g = max(-dt * 5, min(dt * 5, e)); sitio.gy += g;
-    if (!viaje.gira) { pasoV = min(1, pasoV + dt * 4); const a = min(r, luke.vel * dt * pasoV * max(0, C(e)) ** 2 * (modo === 'corre' ? min(1, .25 + r * 3) : 1)); sitio.x += dx / r * a; sitio.z += dz / r * a; }
+    if (!viaje.gira) { pasoV = min(1, pasoV + dt * 4); const a = min(r, luke.vel * K * dt * pasoV * max(0, C(e)) ** 2 * (modo === 'corre' ? min(1, .25 + r * 3) : 1)); sitio.x += dx / r * a; sitio.z += dz / r * a; }
     else if (abs(e) < .02) { viaje = null; if (luego) luke.hace(luego); } };
   const lejos = (s) => Math.hypot(s.x - sitio.x, s.z - sitio.z) > .03 || abs(Math.atan2(S(s.gy - sitio.gy), C(s.gy - sitio.gy))) > .15;
 
@@ -96,7 +98,7 @@ export function creaJuntos(kate, luke) {
   // 8. Lo deja en el suelo
   anim('j lo deja', 4.8, [[1.1, { ...AG, tx: .46, cx: -.18, abre: .34, my: -.5 }], [2.1, { ...AG, tx: .46, cx: -.18, abre: .34, my: -.5 }], [2.65, { abre: .06 }], [3.3, { ...NO, cx: .10, my: -.4 }], [4.2, { cx: .10, cy: .15, my: -.4 }]], null, { cara: { so: .6, ce: .3 } });
   // 9. Le da una galleta: se agacha, le pide la pata y se la da
-  anim('j galleta', 9.6, [[.9, { ...AG, y: -.415, hx: .44, tx: .52, ty: .16, cy: .08, cx: -.56, abre: .30, my: -.5 }], [8, { ...AG, y: -.415, hx: .44, tx: .52, ty: .16, cy: .08, cx: -.56, abre: .30, my: -.5 }], [9.2, NO]], (t, P) => { P.cx += max(0, S((t - 7.2) * 9)) * .08 * suave(7, 7.2, t) * suave(8, 7.7, t); }, { rep: [6.2, 7.8], manos: [{ l: 'L', de: .3, a: 5.0, f: .62, en: (k) => k.de('Spine2', .20, .99, .40) }, { l: 'L', de: 4.5, a: 6.4, f: .55, gir: -.5, en: () => en('cabeza', .004, .192, .285) }, reposa('R', .5, 1.9), reposa('R', 4.6, 8.6)], cosas: (t, P, k) => k.lleva('galleta', 'L', t > .55 && t < 5.75), cara: { so: .8, ce: .5 } });
+  anim('j galleta', 9.6, [[.9, { ...AG, y: -.415, hx: .44, tx: .52, ty: .16, cy: .08, cx: -.56, abre: .30, my: -.5 }], [8, { ...AG, y: -.415, hx: .44, tx: .52, ty: .16, cy: .08, cx: -.56, abre: .30, my: -.5 }], [9.2, NO]], (t, P) => { P.cx += max(0, S((t - 7.2) * 9)) * .08 * suave(7, 7.2, t) * suave(8, 7.7, t); }, { rep: [6.2, 7.8], manos: [{ l: 'L', de: .3, a: 5.0, f: .62, en: (k) => k.de('Spine2', .20, .99, .40) }, { l: 'L', de: 4.5, a: 6.4, f: .55, gir: -.5, en: () => en('cabeza', .035, .185, .275) }, reposa('R', .5, 1.9), reposa('R', 4.6, 8.6)], cosas: (t, P, k) => k.lleva('galleta', 'L', t > .55 && t < 5.75), cara: { so: .8, ce: .5 } });
   // 11. Fallas: ánimo, con el puño y una sonrisa. Nada de burla
   anim('j fallas', 4.2, [[.6, { ld: .55, lo: .30, le: 1.05, lf: .95, lw: .6, cx: .02, v: 1 }], [3.3, { ld: .55, lo: .30, le: 1.05, lf: .95, lw: .6, v: 1 }]], (t, P) => { const k = S((t - .9) * PI2 / .8) * P.v * suave(.7, 1, t) * suave(3.3, 3.0, t); P.le += k * .20; P.ld += k * .10; P.cx += k * .05; P.tx += k * .012; P.cz -= .07 * P.v; }, { rep: [1.1, 2.7], cara: { so: .75, ce: .5 } });
   // 12. Piensa: la mano en la barbilla

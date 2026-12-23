@@ -204693,88 +204693,121 @@
    "grupo": "Lo de alrededor (probarlo)",
    "que": "corrección de lo escrito (mayúsculas, apóstrofos, contracciones, espacios, británico/americano)",
    "huella": "04b8fad3048a",
-   "estado": "sin-revisar",
-   "desde": "2026-12-22"
+   "estado": "arreglado",
+   "desde": "2026-12-22",
+   "nota": "Vuelta 31: probado con casos y con todas las respuestas escritas del banco. Arreglado: en los exámenes el acento del teclado (it´s) ya vale como apóstrofo; en los juegos y exámenes valen también judgment, toward, cozy, inquiry, mustache, yogurt, learned/spelled... Y el fallo gordo: en la prueba copiada de TRUE/FALSE de la PAU se borraban los espacios al escribir.",
+   "por": "claude-v31",
+   "fecha": "2026-12-23"
   },
   "F.resultado y nota": {
    "parte": "F",
    "grupo": "Lo de alrededor (probarlo)",
    "que": "resultado y nota",
    "huella": "6ab1e5e8f36b",
-   "estado": "sin-revisar",
-   "desde": "2026-12-22"
+   "estado": "bien-tras-mirar",
+   "desde": "2026-12-22",
+   "nota": "Vuelta 31: PAU 1-3 con 1 de 10: 1,0 sobre 10, viñeta 1 y lista de fallos con la explicación.",
+   "por": "claude-v31",
+   "fecha": "2026-12-23"
   },
   "F.Mi progreso": {
    "parte": "F",
    "grupo": "Lo de alrededor (probarlo)",
    "que": "Mi progreso",
    "huella": "03dc3d9705e3",
-   "estado": "sin-revisar",
-   "desde": "2026-12-22"
+   "estado": "bien-tras-mirar",
+   "desde": "2026-12-22",
+   "nota": "Vuelta 31: racha 1, 1 ejercicio, Best 1/10 y barra del día tras corregir.",
+   "por": "claude-v31",
+   "fecha": "2026-12-23"
   },
   "F.puntos y clasificación": {
    "parte": "F",
    "grupo": "Lo de alrededor (probarlo)",
    "que": "puntos y clasificación",
    "huella": "e7decb6d90e4",
-   "estado": "sin-revisar",
-   "desde": "2026-12-22"
+   "estado": "bien-tras-mirar",
+   "desde": "2026-12-22",
+   "nota": "Vuelta 31: sale con el nombre elegido y 11 puntos (1 + 10 del día). Apuntado para Adam: el +10 cuenta preguntas del ejercicio aunque estén en blanco.",
+   "por": "claude-v31",
+   "fecha": "2026-12-23"
   },
   "F.diccionario y My words": {
    "parte": "F",
    "grupo": "Lo de alrededor (probarlo)",
    "que": "diccionario y My words",
    "huella": "8fadf78d4884",
-   "estado": "sin-revisar",
-   "desde": "2026-12-22"
+   "estado": "bien-tras-mirar",
+   "desde": "2026-12-22",
+   "nota": "Vuelta 32: palabra buscada desde la lectura (seleccionar y tocar al ayudante), guardada con su frase en Mi progreso › Mis palabras; ronda diaria entera en tamaño móvil: 1/10 palabras hoy, +25 m, My words con las 10 y las falladas.",
+   "por": "claude-v32",
+   "fecha": "2026-12-23"
   },
   "F.seguir un ejercicio a medias": {
    "parte": "F",
    "grupo": "Lo de alrededor (probarlo)",
    "que": "seguir un ejercicio a medias",
    "huella": "51fac5f33cdb",
-   "estado": "sin-revisar",
-   "desde": "2026-12-22"
+   "estado": "bien-tras-mirar",
+   "desde": "2026-12-22",
+   "nota": "Vuelta 31: al recargar sale «Lo dejaste a medias» y vuelven las respuestas y el reloj.",
+   "por": "claude-v31",
+   "fecha": "2026-12-23"
   },
   "F.modo oscuro": {
    "parte": "F",
    "grupo": "Lo de alrededor (probarlo)",
    "que": "modo oscuro",
    "huella": "d7103e0a7130",
-   "estado": "sin-revisar",
-   "desde": "2026-12-22"
+   "estado": "bien-tras-mirar",
+   "desde": "2026-12-22",
+   "nota": "Vuelta 31: entrada, PIN, ejercicio, resultado y clasificación de noche; inicio y My words de día.",
+   "por": "claude-v31",
+   "fecha": "2026-12-23"
   },
   "F.uso sin conexión": {
    "parte": "F",
    "grupo": "Lo de alrededor (probarlo)",
    "que": "uso sin conexión",
    "huella": "9687a7fbef67",
-   "estado": "sin-revisar",
-   "desde": "2026-12-22"
+   "estado": "bien-tras-mirar",
+   "desde": "2026-12-22",
+   "nota": "Vuelta 32: app compilada, servidor de la app apagado: abre con la sesión y los ejercicios. Los audios (unos 460 MB) no se guardan; el reproductor avisa y ofrece la voz del móvil.",
+   "por": "claude-v32",
+   "fecha": "2026-12-23"
   },
   "F.entrada con un toque, sin PIN, y «Quitar»": {
    "parte": "F",
    "grupo": "Lo de alrededor (probarlo)",
    "que": "entrada con un toque, sin PIN, y «Quitar»",
    "huella": "8b333599498a",
-   "estado": "sin-revisar",
-   "desde": "2026-12-22"
+   "estado": "bien-tras-mirar",
+   "desde": "2026-12-22",
+   "nota": "Vuelta 31: dos hermanos en el mismo móvil, cada uno con lo suyo; PIN cambiado echa al alumno con aviso y no pierde nada.",
+   "por": "claude-v31",
+   "fecha": "2026-12-23"
   },
   "F.«Change my name» (saludo y clasificación)": {
    "parte": "F",
    "grupo": "Lo de alrededor (probarlo)",
    "que": "«Change my name» (saludo y clasificación)",
    "huella": "1415fb941ecf",
-   "estado": "sin-revisar",
-   "desde": "2026-12-22"
+   "estado": "bien-tras-mirar",
+   "desde": "2026-12-22",
+   "nota": "Vuelta 31: nombre de otro (en mayúsculas o con espacio), Adam, emoji, muy largo y vacío: rechazados con aviso claro. El bueno sale en el saludo, la clasificación y la búsqueda.",
+   "por": "claude-v31",
+   "fecha": "2026-12-23"
   },
   "F.cambio de nombre de un perfil sin perder progreso": {
    "parte": "F",
    "grupo": "Lo de alrededor (probarlo)",
    "que": "cambio de nombre de un perfil sin perder progreso",
    "huella": "2b91aab51c39",
-   "estado": "sin-revisar",
-   "desde": "2026-12-22"
+   "estado": "bien-tras-mirar",
+   "desde": "2026-12-22",
+   "nota": "Vuelta 31: tras cambiar de nombre y de PIN sigue la racha y el Best.",
+   "por": "claude-v31",
+   "fecha": "2026-12-23"
   }
  }
 }

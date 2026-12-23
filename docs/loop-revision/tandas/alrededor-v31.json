@@ -1,0 +1,56 @@
+{
+ "F.corrección de lo escrito (mayúsculas, apóstrofos, contracciones, espacios, británico/americano)": {
+  "estado": "arreglado",
+  "nota": "Vuelta 31: probado con casos y con todas las respuestas escritas del banco. Arreglado: en los exámenes el acento del teclado (it´s) ya vale como apóstrofo; en los juegos y exámenes valen también judgment, toward, cozy, inquiry, mustache, yogurt, learned/spelled... Y el fallo gordo: en la prueba copiada de TRUE/FALSE de la PAU se borraban los espacios al escribir.",
+  "huella": "04b8fad3048a",
+  "por": "claude-v31"
+ },
+ "F.resultado y nota": {
+  "estado": "bien-tras-mirar",
+  "nota": "Vuelta 31: PAU 1-3 con 1 de 10: 1,0 sobre 10, viñeta 1 y lista de fallos con la explicación.",
+  "huella": "6ab1e5e8f36b",
+  "por": "claude-v31"
+ },
+ "F.Mi progreso": {
+  "estado": "bien-tras-mirar",
+  "nota": "Vuelta 31: racha 1, 1 ejercicio, Best 1/10 y barra del día tras corregir.",
+  "huella": "03dc3d9705e3",
+  "por": "claude-v31"
+ },
+ "F.puntos y clasificación": {
+  "estado": "bien-tras-mirar",
+  "nota": "Vuelta 31: sale con el nombre elegido y 11 puntos (1 + 10 del día). Apuntado para Adam: el +10 cuenta preguntas del ejercicio aunque estén en blanco.",
+  "huella": "e7decb6d90e4",
+  "por": "claude-v31"
+ },
+ "F.seguir un ejercicio a medias": {
+  "estado": "bien-tras-mirar",
+  "nota": "Vuelta 31: al recargar sale «Lo dejaste a medias» y vuelven las respuestas y el reloj.",
+  "huella": "51fac5f33cdb",
+  "por": "claude-v31"
+ },
+ "F.modo oscuro": {
+  "estado": "bien-tras-mirar",
+  "nota": "Vuelta 31: entrada, PIN, ejercicio, resultado y clasificación de noche; inicio y My words de día.",
+  "huella": "d7103e0a7130",
+  "por": "claude-v31"
+ },
+ "F.entrada con un toque, sin PIN, y «Quitar»": {
+  "estado": "bien-tras-mirar",
+  "nota": "Vuelta 31: dos hermanos en el mismo móvil, cada uno con lo suyo; PIN cambiado echa al alumno con aviso y no pierde nada.",
+  "huella": "8b333599498a",
+  "por": "claude-v31"
+ },
+ "F.«Change my name» (saludo y clasificación)": {
+  "estado": "bien-tras-mirar",
+  "nota": "Vuelta 31: nombre de otro (en mayúsculas o con espacio), Adam, emoji, muy largo y vacío: rechazados con aviso claro. El bueno sale en el saludo, la clasificación y la búsqueda.",
+  "huella": "1415fb941ecf",
+  "por": "claude-v31"
+ },
+ "F.cambio de nombre de un perfil sin perder progreso": {
+  "estado": "bien-tras-mirar",
+  "nota": "Vuelta 31: tras cambiar de nombre y de PIN sigue la racha y el Best.",
+  "huella": "2b91aab51c39",
+  "por": "claude-v31"
+ }
+}

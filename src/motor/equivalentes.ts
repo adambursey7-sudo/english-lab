@@ -22,7 +22,13 @@ const ESCALAS: Record<string, number> = { hundred: 100, thousand: 1000, million:
 const ORTOGRAFIA: [RegExp, string][] = [
   [/\b(col|fav|behavi|hon|lab|neighb|flav|hum|rum|harb|vap|arm|rig|vig|sav|endeav|clam|glam|od|hum)our(s|ed|ing|ite|ites|able|hood|hoods|less|ful)?\b/g, '$1or$2'],
   [/\b(cent|theat|met|lit|fib|somb|spect|calib|sab)re(s|d)?\b/g, '$1er$2'],
-  [/\b(travel|cancel|label|model|fuel|signal|channel|level|quarrel|tunnel|marvel|counsel|dial|total|jewel)l(ed|ing|er|ers)\b/g, '$1$2'],
+  [/\b(travel|cancel|label|model|fuel|signal|channel|level|quarrel|tunnel|marvel|counsel|dial|total|jewel)l(ed|ing|er|ers|or|ors|ous)\b/g, '$1$2'],
+  [/\bsaviour(s)?\b/g, 'savior$1'], [/\bjudgement(s)?\b/g, 'judgment$1'], [/\btowards\b/g, 'toward'],
+  [/\baeroplane(s)?\b/g, 'airplane$1'], [/\bmoustache(s)?\b/g, 'mustache$1'], [/\bcos(y|ier|iest|ily|iness)\b/g, 'coz$1'],
+  [/\byoghurt(s)?\b/g, 'yogurt$1'], [/\benquir(e|ed|es|ing|y|ies)\b/g, 'inquir$1'], [/\barchaeolog(y|ist|ists|ical)\b/g, 'archeolog$1'],
+  [/\bwhisky\b/g, 'whiskey'], [/\baxe\b/g, 'ax'],
+  // Pasados en -t de los británicos: los dos valen en cualquier respuesta.
+  [/\b(learn|dream|burn|spoil|leap)t\b/g, '$1ed'], [/\b(spel|spil)t\b/g, '$1led'],
   [/\b(catalog|dialog|monolog|prolog|analog)ue(s)?\b/g, '$1$2'],
   [/\b(licen|defen|offen|preten)ce(s)?\b/g, '$1se$2'],
   [/\b(organ|real|recogn|apolog|critic|special|emphas|memor|priorit|summar|categor|minim|maxim|modern|custom|personal|visual|standard|harmon|sympath|util|civil|global|social|final|symbol|optim|mobil|neutral|central|legal|normal|author|fertil|stabil|subsid|hospital|immun|monopol|patron|terror|tranquil|vandal|energ|jeopard|scrutin|agon|fantas|familiar|capital|commercial|ideal|industrial|natural|private|public|rational|revolution|sanit|steril|synchron|theor|urban|western|computer|human|digit|motor|pressur|equal|local|real)is(e|ed|es|ing|ation|ations|er|ers)\b/g, '$1iz$2'],

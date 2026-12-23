@@ -46,14 +46,14 @@ export function hechosDe(intentos, rondas) {
     if (!Number.isFinite(t)) continue;
     for (const p of i.partes) {
       if (!(p.total > 0)) continue; // writing y speaking no se corrigen solos: no puntúan
-      hechos.push({ t, tipo: 'examen', examen: p.examen, cat: CAT_DE_DESTREZA[p.destreza] ?? 'reading', ejercicio: p.ejercicio, intento: i.id, aciertos: p.aciertos, total: p.total });
+      hechos.push({ t, tipo: 'examen', examen: p.examen, cat: CAT_DE_DESTREZA[p.destreza] ?? 'reading', ejercicio: p.ejercicio, intento: i.id, aciertos: p.aciertos, total: p.total, contestadas: Math.max(0, p.total - (Number(p.vacias) || 0)) });
     }
   }
   for (const r of rondas) {
     const t = Date.parse(r.fecha);
     if (!Number.isFinite(t) || !(r.total > 0)) continue;
     const gram = String(r.juego ?? '').startsWith('g-');
-    hechos.push({ t, tipo: 'ronda', cat: gram ? 'grammar' : 'vocab', juego: String(r.juego ?? ''), aciertos: Math.min(r.aciertos, r.total), total: r.total });
+    hechos.push({ t, tipo: 'ronda', cat: gram ? 'grammar' : 'vocab', juego: String(r.juego ?? ''), aciertos: Math.min(r.aciertos, r.total), total: r.total, contestadas: r.total });
   }
   return hechos.sort((a, b) => a.t - b.t);
 }
@@ -83,7 +83,8 @@ export function puntosEntre(hechos, tabla, suyos, desde, hasta) {
   for (const h of hechos) {
     if (h.t < desde || h.t >= hasta || !cuenta(h, tabla, suyos)) continue;
     const dia = diaDe(h.t);
-    preguntasDia.set(dia, (preguntasDia.get(dia) ?? 0) + h.total);
+    // El +10 del día pide 5 preguntas CONTESTADAS: un ejercicio entregado en blanco no cuenta (Adam, 23/12).
+    preguntasDia.set(dia, (preguntasDia.get(dia) ?? 0) + (h.contestadas ?? h.total));
     aciertos += h.aciertos;
     preguntas += h.total;
     if (h.tipo === 'examen') {
