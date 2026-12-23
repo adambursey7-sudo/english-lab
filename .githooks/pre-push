@@ -1,0 +1,10 @@
+#!/bin/sh
+# Antes de subir a master (publicar), pasa el comando único. Si falla, no se sube.
+# Activarlo en una copia: git config core.hooksPath .githooks
+while read local_ref local_sha remote_ref remote_sha; do
+  if [ "$remote_ref" = "refs/heads/master" ]; then
+    echo "Subida a master: paso scripts/antes-de-publicar.mjs (unos minutos)..."
+    node scripts/antes-de-publicar.mjs || { echo "NO se publica: arregla lo de arriba."; exit 1; }
+  fi
+done
+exit 0

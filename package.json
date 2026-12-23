@@ -12,6 +12,7 @@
     "preview": "vite preview --host",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
+    "antes-de-publicar": "node scripts/antes-de-publicar.mjs",
     "test:producto": "node scripts/comprobar-producto.mjs",
     "iconos": "python scripts/iconos.py"
   },

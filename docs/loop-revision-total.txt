@@ -468,7 +468,19 @@ ADAM (23/12): «que solo cuenten las contestadas, y publica». Hecho: el +10 del
 FALTA: que el servidor 4180 (sale de english-lab-t-vocabulario) coja el cambio de la clasificación: pedir el sí de Adam
 para actualizar esa carpeta y reiniciarlo.
 
-SIGUIENTE: BLOQUE 8 (que no vuelva a pasar), vuelta 33: el comando único de antes de publicar, la regla en el CLAUDE.md
+VUELTA 33 HECHA (23/12): BLOQUE 8 CERRADO. scripts/antes-de-publicar.mjs (npm run antes-de-publicar; --rapido sin tsc
+ni pruebas): tsc, vitest, auditar-banco 0 errores, auditar-juegos, cuaderno sin «sin revisar»/«por mirar», sin correos
+ni nombres de pines.json en el diff con origin/master, y lista los avisos de la bandera. Probado: limpio (819 pruebas,
+16.587 líneas) y con una línea puesta a «sin revisar» sale NO PUBLICAR. Hook .githooks/pre-push (solo al subir a
+master; core.hooksPath puesto en esta copia). Norma en el CLAUDE.md del proyecto y en la memoria (al abrir sesión,
+--rapido y leer los avisos). Aviso pendiente: 1, el de USED de Adam (22/12), ya atendido en la vuelta 0: falta que
+Adam lo marque resuelto en la página del profe.
+
+SIGUIENTE: BLOQUE 9 (cierre), vuelta 34: todas las pruebas, las tres compilaciones (build, build:pages, build:producto),
+recorrido del móvil, /code-review low (medium: se tocó la clasificación) y /security-review, página final, ERRORES.txt
+completo y nota de voz.
+
+(Antes) SIGUIENTE: BLOQUE 8 (que no vuelva a pasar), vuelta 33: el comando único de antes de publicar, la regla en el CLAUDE.md
 del proyecto y leer primero los avisos de la bandera al abrir una sesión de English Lab.
 
 (Antes) SIGUIENTE: BLOQUE 7 (2), vuelta 32: diccionario y My words (guardar una palabra desde el resultado y una ronda diaria),
