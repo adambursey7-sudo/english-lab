@@ -10,7 +10,11 @@ interface Props {
 
 /** PAU, pregunta 1: TRUE o FALSE y la prueba copiada del texto. La respuesta se guarda como «TRUE\nprueba». */
 export function EntradaVerdaderoFalso({ item, valor, onCambia }: Props) {
-  const { valor: elegido, prueba } = partesVerdaderoFalso(valor);
+  const { valor: elegido } = partesVerdaderoFalso(valor);
+  // La prueba tal cual, sin recortar: recortada, el espacio que se acaba de escribir al final se borraba en cada tecla
+  // y las palabras salían pegadas («thefirstmonth»). Se recorta solo al corregir.
+  const salto = valor.indexOf('\n');
+  const prueba = salto < 0 ? '' : valor.slice(salto + 1);
   const guardar = (nuevo: boolean | null, nuevaPrueba: string) => {
     if (nuevo === null && nuevaPrueba.trim() === '') return onCambia('');
     onCambia(`${nuevo === null ? '' : nuevo ? 'TRUE' : 'FALSE'}\n${nuevaPrueba}`);

@@ -29,6 +29,11 @@ describe('normaliza', () => {
     expect(normaliza('“Physical copies are available”,')).toBe('physical copies are available');
     expect(normaliza('')).toBe('');
   });
+  it('acepta el acento y la tilde invertida del teclado en vez del apóstrofo', () => {
+    expect(normaliza('it´s')).toBe("it's");
+    expect(normaliza('don`t')).toBe("don't");
+    expect(normaliza('Iʼm')).toBe("i'm");
+  });
 });
 
 describe('corrigeItem', () => {

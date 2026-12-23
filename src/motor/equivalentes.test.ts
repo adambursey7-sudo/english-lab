@@ -32,6 +32,18 @@ describe('mismaRespuesta', () => {
     expect(mismaRespuesta('traveled', 'travelled')).toBe(true);
     expect(mismaRespuesta('dialog', 'dialogue')).toBe(true);
     expect(mismaRespuesta('analyze', 'analyse')).toBe(true);
+    expect(mismaRespuesta('judgment', 'judgement')).toBe(true);
+    expect(mismaRespuesta('toward', 'towards')).toBe(true);
+    expect(mismaRespuesta('cozy', 'cosy')).toBe(true);
+    expect(mismaRespuesta('inquiry', 'enquiry')).toBe(true);
+    expect(mismaRespuesta('marvelous', 'marvellous')).toBe(true);
+    expect(mismaRespuesta('counselor', 'counsellor')).toBe(true);
+    expect(mismaRespuesta('learned', 'learnt')).toBe(true);
+    expect(mismaRespuesta('spelled', 'spelt')).toBe(true);
+    // Palabras distintas, no ortografías: no se dan por iguales.
+    expect(mismaRespuesta('story', 'storey')).toBe(false);
+    expect(mismaRespuesta('draft', 'draught')).toBe(false);
+    expect(mismaRespuesta('curb', 'kerb')).toBe(false);
   });
 
   it('no confunde palabras distintas', () => {

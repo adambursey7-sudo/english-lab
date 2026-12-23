@@ -452,7 +452,17 @@ EXÁMENES TERMINADOS: E 8.103/8.103, nada por mirar. Marcas en tandas/examenes-v
 PARADA 2 AVISADA (23/12). RESPUESTA DE ADAM: «sí, publica». PUBLICADO: master f4a03df0, push hecho, GitHub Pages
 construido y comprobado en la web (los textos nuevos están en la versión pública). El servidor no cambia: sin reinicio.
 
-SIGUIENTE: BLOQUE 7 (lo de alrededor): líneas F, entrada y nombres, y un recorrido entero de alumno en el móvil.
+VUELTA 31 HECHA (23/12): BLOQUE 7 (1): F 9/11. Servidor de prueba en 4191 (ENTREGAS_DIR en el scratchpad, pines.json
+hecho a mano con fichaPin: NUNCA scripts/pin.mjs, que escribe en el .txt de PIN del Escritorio) y app en 5191 con
+VITE_URL_SERVIDOR. Arreglado: espacios que se borraban en la prueba de TRUE/FALSE (VerdaderoFalso.tsx), tilde ´ como
+apóstrofo en exámenes (corregir.ts) y ortografías válidas que faltaban (equivalentes.ts). Pregunta para Adam: el +10 del
+día cuenta preguntas en blanco. 818 pruebas, tsc OK. Marcas en tandas/alrededor-v31.json.
+
+SIGUIENTE: BLOQUE 7 (2), vuelta 32: diccionario y My words (guardar una palabra desde el resultado y una ronda diaria),
+uso sin conexión (npx vite build + vite preview, cortar la red y abrir) y un recorrido entero en móvil (Chrome no baja
+de ~1.390 de ancho: usar el modo móvil de las herramientas o la vista estrecha). Luego BLOQUE 8.
+
+(Antes) SIGUIENTE: BLOQUE 7 (lo de alrededor): líneas F, entrada y nombres, y un recorrido entero de alumno en el móvil.
 
 (Antes) SIGUIENTE: PARADA 2: avisar a Adam con lo encontrado en el bloque 6 y preguntarle si se publica. Sin su sí no se
 publica ni se sigue. Después, BLOQUE 7 (lo de alrededor).

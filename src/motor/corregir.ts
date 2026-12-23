@@ -5,7 +5,8 @@ import { mismaRespuesta } from './equivalentes';
 /** Deja una respuesta escrita lista para comparar: minúsculas, sin espacios de más, sin puntuación de los extremos, comillas rectas. */
 export function normaliza(texto: string): string {
   return texto
-    .replace(/[‘’]/g, "'")
+    // ´ y ` salen en el teclado español del ordenador al lado del apóstrofo; ʼ, en algunos móviles.
+    .replace(/[‘’ʼ´`]/g, "'")
     .replace(/[“”]/g, '"')
     .toLowerCase()
     .replace(/\s+/g, ' ')
