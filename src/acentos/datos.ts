@@ -98,7 +98,7 @@ export const SITIOS: Sitio[] = [
     sonidos: [
       { id: 'ny-r', titulo: 'No “r” after a vowel', explica: 'In the traditional accent, the “r” at the end of a word or before a consonant is not said. Many young New Yorkers say it again.', ejemplos: [
         { palabra: 'car', suena: 'cah', trampas: ['carr (strong r)', 'cay'] },
-        { palabra: 'New York', suena: 'New Yawk', trampas: ['New Yoyk', 'New Yorrk'] },
+        { palabra: 'New York', suena: 'New Yawk', trampas: ['New Yeek', 'New Yorrk'] },
         { palabra: 'four', suena: 'faw-uh', trampas: ['forr', 'foe'] },
       ] },
       { id: 'ny-aw', titulo: 'The long “aw” in coffee and talk', explica: 'The vowel in coffee, talk, all and dog goes up and gets longer, almost “aw-uh”. It’s the most famous New York sound.', ejemplos: [
@@ -130,12 +130,12 @@ export const SITIOS: Sitio[] = [
       { palabra: 'stoop', significa: 'the steps at the front door of a building', es: 'escalones de la entrada', ejemplo: 'We sat on the stoop all evening.' },
       { palabra: 'hero', significa: 'a long sandwich', es: 'bocadillo largo', ejemplo: 'Can I get a turkey hero?' },
       { palabra: 'regular coffee', significa: 'coffee with milk and sugar', es: 'café con leche y azúcar', ejemplo: 'A regular coffee and a bagel, please.' },
-      { palabra: 'the city', significa: 'Manhattan (said by people from the other boroughs)', es: 'Manhattan', ejemplo: 'I’m going into the city tomorrow.' },
+      { palabra: 'the city', significa: 'Manhattan (said by people from the other boroughs)', es: 'Manhattan', ejemplo: 'I’m taking the subway into the city tomorrow.' },
       { palabra: 'schlep', significa: 'to carry something heavy, or to make a long, tiring trip', es: 'cargar con algo, ir a cuestas', ejemplo: 'I had to schlep my bags up five floors.' },
       { palabra: 'schmooze', significa: 'to chat with people so they like you', es: 'charlar para caer bien', ejemplo: 'He’s schmoozing with the boss again.' },
       { palabra: 'bubkes', significa: 'nothing at all', es: 'nada de nada', ejemplo: 'I worked all day and got bubkes.' },
       { palabra: 'have a catch', significa: 'to throw a ball to each other', es: 'pasarse la pelota', ejemplo: 'Let’s go to the park and have a catch.' },
-      { palabra: 'deadass', significa: 'seriously, for real (young people’s slang)', es: 'en serio', ejemplo: 'Deadass, that was the best pizza ever.' },
+      { palabra: 'mad', significa: 'very, really (young people’s slang)', es: 'muy', ejemplo: 'That pizza was mad good.' },
       { palabra: 'fuhgeddaboudit', significa: 'forget about it; no way', es: 'olvídalo, ni lo pienses', ejemplo: 'Park here on a Saturday? Fuhgeddaboudit.' },
     ],
     frases: [
@@ -166,17 +166,13 @@ export const SITIOS: Sitio[] = [
         { palabra: 'late', suena: 'lite', trampas: ['let', 'loat'] },
         { palabra: 'rain', suena: 'rine', trampas: ['ran', 'reen'] },
       ] },
-      { id: 'bir-u', titulo: '“bus” rhymes with “push”', explica: 'Like all of the Midlands and the north of England, “u” in but, bus and love sounds like the “u” in put.', ejemplos: [
-        { palabra: 'bus', suena: 'like “push” without the p: “boos” (short)', trampas: ['bahs', 'bess'] },
-        { palabra: 'love', suena: 'rhymes with “good”: “loov” (short)', trampas: ['lahv', 'lev'] },
+      { id: 'bir-u', titulo: '“bus” has the vowel of “push”', explica: 'Like all of the Midlands and the north of England, “u” in but, bus and love sounds like the “u” in put.', ejemplos: [
+        { palabra: 'bus', suena: 'with the short vowel of “push”', trampas: ['bahs', 'bess'] },
+        { palabra: 'love', suena: 'with the short vowel of “good”', trampas: ['lahv', 'lev'] },
       ] },
       { id: 'bir-ng', titulo: 'You can hear the “g” in “-ng”', explica: 'In singer or thing, Brummies say the “g” at the end: “sing-ger”, “thingg”.', ejemplos: [
         { palabra: 'singing', suena: 'sing-ging', trampas: ['sin-in', 'sing-ink'] },
         { palabra: 'thing', suena: 'thingg', trampas: ['fin', 'think'] },
-      ] },
-      { id: 'bir-r', titulo: '“t” between vowels becomes a quick “r”', explica: 'In fast speech, “t” between two vowels becomes a quick tap, like the Spanish “r” in “pero”.', ejemplos: [
-        { palabra: 'get off', suena: 'gerroff', trampas: ['geh-off', 'get-toff'] },
-        { palabra: 'a lot of', suena: 'a lorra', trampas: ['a loh-of', 'a lodda'] },
       ] },
     ],
     gramatica: [
@@ -214,7 +210,7 @@ export const SITIOS: Sitio[] = [
       { estandar: 'Turn left at the roundabout.', local: 'Turn left at the island.' },
       { estandar: 'He’s in a bad mood.', local: 'He’s got a cob on.' },
       { estandar: 'That’s brilliant!', local: 'That’s bostin!' },
-      { estandar: 'Give it to me.', local: 'Give it us.' },
+      { estandar: 'Give it to me.', local: 'Give it us.', tambien: ['man'] },
       { estandar: 'Are you OK, love?', local: 'Alright, bab?' },
       { estandar: 'Stop crying.', local: 'Stop blarting.' },
     ],
@@ -228,9 +224,9 @@ export const SITIOS: Sitio[] = [
     id: 'man', nombre: 'Manchester', acento: 'Mancunian (Manc)', codigo: 'MAN', color: '#9a1026', x: 61, y: 22,
     intro: 'A big city in the north-west of England, home of famous bands and football clubs. People from Manchester are “Mancunians”, or “Mancs”.',
     sonidos: [
-      { id: 'man-u', titulo: '“bus” rhymes with “push”', explica: 'As in all the north of England, there’s no difference between the vowels in put and but: luck sounds like look.', ejemplos: [
+      { id: 'man-u', titulo: '“luck” sounds like “look”', explica: 'As in all the north of England, there’s no difference between the vowels in put and but: luck sounds like look.', ejemplos: [
         { palabra: 'luck', suena: 'like “look”', trampas: ['like “lack”', 'like “lock”'] },
-        { palabra: 'cup', suena: 'like “cook” without the k: “coop” (short)', trampas: ['cahp', 'cap'] },
+        { palabra: 'cup', suena: 'with the short vowel of “put”', trampas: ['cahp', 'cap'] },
       ] },
       { id: 'man-a', titulo: 'Short “a” in bath and dance', explica: 'In the south of England, bath and dance have a long “ah”. In Manchester they have the short “a” of cat.', ejemplos: [
         { palabra: 'bath', suena: 'with the “a” of “cat”', trampas: ['bahth (long)', 'beth'] },
@@ -269,16 +265,15 @@ export const SITIOS: Sitio[] = [
       ] },
     ],
     palabras: [
-      { palabra: 'our kid', significa: 'my brother or sister; also a very close friend', es: 'mi hermano; un amigo íntimo', ejemplo: 'I’m going to the match with our kid.', tambien: ['bir'] },
+      { palabra: 'our kid', significa: 'my brother or sister; also a very close friend', es: 'mi hermano o hermana; un amigo íntimo', ejemplo: 'I’m going to the match with our kid.', tambien: ['bir'] },
       { palabra: 'mither', significa: 'to annoy someone, to keep asking', es: 'dar la lata', ejemplo: 'Stop mithering me, I’m busy!' },
       { palabra: 'ginnel', significa: 'a narrow path between houses', es: 'callejón', ejemplo: 'Take the ginnel, it’s quicker.' },
       { palabra: 'barm', significa: 'a soft bread roll', es: 'panecillo blando', ejemplo: 'A chip barm, please.' },
       { palabra: 'buzzin’', significa: 'really happy, excited', es: 'contentísimo', ejemplo: 'I passed! I’m buzzin’!' },
-      { palabra: 'sound', significa: 'OK, fine; also a good person', es: 'vale; buena persona', ejemplo: 'He’s sound, you’ll like him.' },
-      { palabra: 'sorted', significa: 'solved, all fine', es: 'resuelto', ejemplo: 'Tickets? Sorted.' },
+      { palabra: 'sound', significa: 'a good, reliable person', es: 'buena persona, de fiar', ejemplo: 'He’s sound, you’ll like him.', tambien: ['dub'] },
       { palabra: 'scran', significa: 'food', es: 'comida', ejemplo: 'I’m starving, let’s get some scran.' },
       { palabra: 'bobbins', significa: 'rubbish, no good', es: 'una porquería', ejemplo: 'That match was bobbins.' },
-      { palabra: 'hangin’', significa: 'disgusting', es: 'asqueroso', ejemplo: 'This milk’s gone off, it’s hangin’.' },
+      { palabra: 'hangin’', significa: 'disgusting', es: 'asqueroso', ejemplo: 'This milk’s gone off, it’s hangin’.', tambien: ['dub'] },
       { palabra: 'mint', significa: 'great, excellent', es: 'genial', ejemplo: 'Your new trainers are mint.' },
       { palabra: 'gaff', significa: 'house, home', es: 'casa', ejemplo: 'Come round to my gaff later.', tambien: ['dub'] },
     ],
@@ -287,12 +282,12 @@ export const SITIOS: Sitio[] = [
       { estandar: 'Stop annoying me.', local: 'Stop mithering me.' },
       { estandar: 'That’s really good.', local: 'That’s dead good.' },
       { estandar: 'I’m so happy!', local: 'I’m buzzin’!' },
-      { estandar: 'That’s disgusting.', local: 'That’s hangin’.' },
+      { estandar: 'That’s disgusting.', local: 'That’s hangin’.', tambien: ['dub'] },
       { estandar: 'I don’t know anything about it.', local: 'I know nowt about it.' },
       { estandar: 'Let’s get some food.', local: 'Let’s get some scran.' },
     ],
     muestras: [
-      { id: 'man-1', archivo: 'acentos/man/man-1.mp3', quien: 'A Mancunian reading a sentence', texto: 'South Africa has a long tradition of alternative culture.', pista: 'Listen to the short “a” in “Africa” and the last vowel of “culture”.', autor: 'Mozilla Common Voice (anonymous speaker, “Manchester, Mancunian”)', licencia: 'CC0', enlace: CV },
+      { id: 'man-1', archivo: 'acentos/man/man-1.mp3', quien: 'A Mancunian reading a sentence', texto: 'South Africa has a long tradition of alternative culture.', pista: 'Listen to the “u” in “culture” (like “put”) and its open last vowel.', autor: 'Mozilla Common Voice (anonymous speaker, “Manchester, Mancunian”)', licencia: 'CC0', enlace: CV },
       { id: 'man-2', archivo: 'acentos/man/man-2.mp3', quien: 'Peter Hook, bass player of Joy Division and New Order, from Salford', pista: 'A strong Manc accent: listen to the “u” sounds and the open endings.', autor: 'BBC Radio 4 (donated to Wikimedia Commons)', licencia: 'CC BY 3.0', enlace: COMMONS('Peter Hook BBC Radio4 Great Lives 6 May 2008 b00b4wty.flac') },
       { id: 'man-3', archivo: 'acentos/man/man-3.mp3', quien: 'Andy Votel, DJ from Manchester', pista: 'Listen to how the words end.', autor: 'Kippelboy, on Wikimedia Commons', licencia: 'CC BY 4.0', enlace: COMMONS('Andy Votel voice.ogg') },
     ],
@@ -330,9 +325,9 @@ export const SITIOS: Sitio[] = [
         { local: 'You’re after paying six hundred euros for that!', estandar: 'You have just paid six hundred euros for that!', trampas: ['You will pay six hundred euros after.', 'You should pay six hundred euros.'] },
       ] },
       { id: 'dub-doesbe', titulo: '“Does be” for things that happen often', explica: 'In popular Dublin speech, “do be” shows a habit: something that happens again and again.', ejemplos: [
-        { local: 'He does be working every Saturday.', estandar: 'He usually works on Saturdays.', trampas: ['He is working this Saturday.', 'He worked last Saturday.'] },
+        { local: 'He does be working every Saturday.', estandar: 'He works every Saturday (as a habit).', trampas: ['He is working this Saturday.', 'He worked last Saturday.'] },
       ] },
-      { id: 'dub-soitis', titulo: '“…so it is”', explica: 'Dubliners repeat the subject and verb at the end to make a sentence stronger: “It’s freezing, so it is.”', ejemplos: [
+      { id: 'dub-soitis', titulo: '“…so it is”', explica: 'In Ireland, especially in the north, people repeat the subject and verb at the end to make a sentence stronger. You hear it in Dublin too.', ejemplos: [
         { local: 'It’s freezing, so it is.', estandar: 'It’s really freezing.', trampas: ['So, is it freezing?', 'It was freezing, but not now.'] },
         { local: 'I told him, so I did.', estandar: 'I really did tell him.', trampas: ['So I told him what to do.', 'I didn’t tell him.'] },
       ] },
@@ -367,7 +362,7 @@ export const SITIOS: Sitio[] = [
     ],
     muestras: [
       { id: 'dub-1', archivo: 'acentos/dub/dub-1.mp3', quien: 'A Dubliner chatting with a friend', texto: '… my girlfriend’s after spending like over a grand on Candy Crush …', pista: 'Listen for “after spending” (= has just spent) and “a grand” (= a thousand).', autor: 'Edinburgh International Accents of English Corpus (EdAcc), University of Edinburgh', licencia: 'CC BY-SA 4.0', enlace: EDACC },
-      { id: 'dub-2', archivo: 'acentos/dub/dub-2.mp3', quien: 'The same Dubliner', texto: '… you’ve after paying six hundred euros for that …', pista: 'Perfect Irish grammar: “after paying” = you have just paid.', autor: 'EdAcc, University of Edinburgh', licencia: 'CC BY-SA 4.0', enlace: EDACC },
+      { id: 'dub-2', archivo: 'acentos/dub/dub-2.mp3', quien: 'The same Dubliner', texto: '… you’ve after paying six hundred euros for that …', pista: 'Typical Irish grammar: “after paying” = has just paid.', autor: 'EdAcc, University of Edinburgh', licencia: 'CC BY-SA 4.0', enlace: EDACC },
       { id: 'dub-3', archivo: 'acentos/dub/dub-3.mp3', quien: 'Someone from south Dublin (a newer, softer accent)', texto: '… it is always like a Aldi next to a SuperValu to a Lidl …', pista: 'Compare: the newer Dublin accent is softer and says the “r” clearly.', autor: 'EdAcc, University of Edinburgh', licencia: 'CC BY-SA 4.0', enlace: EDACC },
     ],
   },
@@ -398,7 +393,7 @@ export const SITIOS: Sitio[] = [
       ] },
     ],
     gramatica: [
-      { id: 'aus-o', titulo: 'Shortening words with -o and -ie', explica: 'Australians shorten lots of words and add -o or -ie: afternoon → arvo, breakfast → brekkie, Australia → Straya. It’s the most typical Aussie habit.', ejemplos: [
+      { id: 'aus-o', titulo: 'Shortening words with -o and -ie', explica: 'Australians shorten lots of words and add -o or -ie: afternoon → arvo, breakfast → brekkie, sunglasses → sunnies. It’s the most typical Aussie habit.', ejemplos: [
         { local: 'Let’s have brekkie at the servo.', estandar: 'Let’s have breakfast at the petrol station.', trampas: ['Let’s have a break at the service.', 'Let’s serve breakfast.'] },
         { local: 'See you this arvo.', estandar: 'See you this afternoon.', trampas: ['See you this evening at the barbecue.', 'See you tomorrow morning.'] },
         { local: 'Grab your sunnies.', estandar: 'Take your sunglasses.', trampas: ['Go out in the sun.', 'Take your Sunday clothes.'] },
@@ -421,13 +416,12 @@ export const SITIOS: Sitio[] = [
       { palabra: 'barbie', significa: 'barbecue', es: 'barbacoa', ejemplo: 'Come over Saturday, we’re having a barbie.' },
       { palabra: 'thongs', significa: 'flip-flops (in the UK and US it’s underwear!)', es: 'chanclas', ejemplo: 'Don’t forget your thongs for the beach.' },
       { palabra: 'doona', significa: 'a duvet', es: 'edredón nórdico', ejemplo: 'It’s cold, grab another doona.' },
-      { palabra: 'ute', significa: 'a small truck with an open back', es: 'camioneta', ejemplo: 'Chuck the bikes in the back of the ute.' },
+      { palabra: 'ute', significa: 'a small truck with an open back', es: 'camioneta pick-up (con caja abierta)', ejemplo: 'Chuck the bikes in the back of the ute.' },
       { palabra: 'smoko', significa: 'a short break at work', es: 'descanso del trabajo', ejemplo: 'Let’s finish this before smoko.' },
       { palabra: 'hard yakka', significa: 'hard work', es: 'trabajo duro', ejemplo: 'Building that fence was hard yakka.' },
       { palabra: 'fair dinkum', significa: 'real, true; also “really?”', es: 'auténtico; ¿en serio?', ejemplo: 'He’s a fair dinkum hero.' },
       { palabra: 'no worries', significa: 'no problem, you’re welcome', es: 'no pasa nada; de nada', ejemplo: '“Thanks for the lift.” “No worries.”' },
       { palabra: 'heaps', significa: 'a lot, very much', es: 'mucho', ejemplo: 'Thanks heaps for your help.' },
-      { palabra: 'reckon', significa: 'to think, to believe', es: 'creer, pensar', ejemplo: 'I reckon it’ll rain later.' },
     ],
     frases: [
       { estandar: 'See you this afternoon.', local: 'See you this arvo.' },
@@ -435,7 +429,6 @@ export const SITIOS: Sitio[] = [
       { estandar: 'Thanks a lot.', local: 'Thanks heaps.' },
       { estandar: 'Let’s have a barbecue.', local: 'Let’s have a barbie.' },
       { estandar: 'Everything will be fine.', local: 'She’ll be right.' },
-      { estandar: 'I think it’ll rain.', local: 'I reckon it’ll rain.' },
       { estandar: 'We stopped at the petrol station.', local: 'We stopped at the servo.' },
     ],
     muestras: [

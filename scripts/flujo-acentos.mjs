@@ -27,7 +27,7 @@ await contexto.route('http://127.0.0.1:59999/**', (ruta) => {
   const entrar = pedido.url().endsWith('/api/entrar');
   return ruta.fulfill({ status: entrar ? 200 : 404, headers: cors, contentType: 'application/json', body: entrar ? '{"ok":true}' : '{}' });
 });
-await contexto.addInitScript(() => localStorage.setItem('english-lab.sesion', 'maria:1234'));
+await contexto.addInitScript(() => localStorage.setItem('english-lab.sesion', 'adam:1234'));
 const p = await contexto.newPage();
 const errores = [];
 p.on('pageerror', (e) => errores.push(e.message));
@@ -95,7 +95,7 @@ await p.getByRole('button', { name: 'Back' }).click();
 await p.waitForSelector('.ace-mapa');
 
 // Con el sello puesto a mano (80 %): se ve en el pasaporte.
-await p.evaluate(() => localStorage.setItem('english-lab.acentos:maria', '["dub","aus"]'));
+await p.evaluate(() => localStorage.setItem('english-lab.acentos:adam', '["dub","aus"]'));
 await p.getByRole('button', { name: 'Back' }).click();
 await p.locator('.nue-tema.t-acentos').click();
 await p.waitForSelector('.ace-mapa');
