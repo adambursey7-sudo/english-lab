@@ -31,7 +31,11 @@ if (!rapido) {
   r = ejecuta('npx vitest run');
   const linea = (r.stdout.match(/Tests\s+.*$/m) || [''])[0].trim();
   console.log(linea || r.stdout.slice(-2000));
-  if (r.status !== 0) fallos.push(`pruebas fallidas (${linea})`);
+  if (r.status !== 0) {
+    // Qué prueba ha fallado (para saber si es de verdad o una que se pasa de tiempo con el portátil cargado).
+    console.log((r.stdout + r.stderr).split('\n').filter((l) => /FAIL|×|timed out|AssertionError/.test(l)).slice(0, 12).join('\n'));
+    fallos.push(`pruebas fallidas (${linea})`);
+  }
 }
 
 paso('Revisor del banco de exámenes');
