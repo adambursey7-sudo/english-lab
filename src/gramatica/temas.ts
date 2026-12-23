@@ -34,7 +34,7 @@ const CONDICIONALES: Tema = {
     'First: if + present, will + verb. A real possibility in the future. Never “will” after if.',
     'Second: if + past, would + verb. Something unreal now or unlikely. If I were you…',
     'Third: if + had + participle, would have + participle. A past that didn’t happen.',
-    'Mixed: if + had + participle, would + verb (past cause, result now).',
+    'Mixed: if + had + participle, would + verb (past cause, result now); or if + past, would have + participle (how things are, past result).',
     'Unless = if not. As long as / provided (that) = only if.',
   ],
   ejemplos: [
@@ -61,7 +61,7 @@ const CONDICIONALES: Tema = {
     { tipo: 'reescribir', frase: 'I don’t have a car, so I can’t drive you home.', clave: 'HAD', inicio: 'If I', fin: 'drive you home.', correctas: ['had a car, I could', 'had a car, I might', 'had a car, I would', 'had a car, I’d'], regla: 'Second conditional: if + past, could / would + verb.' },
     { tipo: 'reescribir', frase: 'Take an umbrella, or you’ll get wet.', clave: 'UNLESS', inicio: 'You’ll get wet', fin: 'an umbrella.', correctas: ['unless you take', 'unless you bring', 'unless you carry', 'unless you have'], regla: 'Unless = if not: unless you take = if you don’t take.' },
     { tipo: 'reescribir', frase: 'We didn’t go out because it was raining.', clave: 'IF', inicio: 'We would have gone out', fin: 'raining.', correctas: ['if it hadn’t been', 'if it had not been'], regla: 'Third conditional: if + hadn’t been, would have + participle.' },
-    { tipo: 'reescribir', frase: 'You can stay here, but only if you keep quiet.', clave: 'LONG', inicio: 'You can stay here', fin: 'quiet.', correctas: ['as long as you keep', 'so long as you keep', 'as long as you stay', 'as long as you are', 'as long as you’re'], regla: 'As long as = only if.' },
+    { tipo: 'reescribir', frase: 'You can stay here, but only if you keep quiet.', clave: 'LONG', inicio: 'You can stay here', fin: 'quiet.', correctas: ['as long as you keep', 'so long as you keep', 'as long as you stay', 'as long as you are', 'as long as you’re', 'as long as you remain'], regla: 'As long as = only if.' },
   ],
 };
 
@@ -93,8 +93,8 @@ const CAUSATIVAS: Tema = {
     { tipo: 'elegir', frase: 'I can’t open this file. I’ll get the IT department ___ at it.', opciones: ['to look', 'look', 'looked', 'that looks'], regla: 'get + person + to + verb.' },
     { tipo: 'elegir', frase: 'Ana is ___ at the moment, so she’s using her sister’s laptop.', opciones: ['having her computer fixed', 'having fixed her computer', 'having her computer fix', 'having her computer to fix'], regla: 'The tense goes on have: is having + thing + participle.' },
     { tipo: 'reescribir', frase: 'A mechanic is checking my brakes.', clave: 'HAVING', inicio: 'I', fin: 'by a mechanic.', correctas: ['am having my brakes checked', '’m having my brakes checked'], regla: 'The tense goes on have: I am having + thing + participle.' },
-    { tipo: 'reescribir', frase: 'Someone stole my phone on the bus.', clave: 'HAD', inicio: 'I', fin: 'on the bus.', correctas: ['had my phone stolen'], regla: 'have + thing + participle for a bad experience.' },
-    { tipo: 'reescribir', frase: 'A professional photographer took our wedding photos.', clave: 'HAD', inicio: 'We', fin: 'by a professional photographer.', correctas: ['had our wedding photos taken'], regla: 'have + thing + participle (take → taken).' },
+    { tipo: 'reescribir', frase: 'Someone stole my phone on the bus.', clave: 'HAD', inicio: 'I', fin: 'on the bus.', correctas: ['had my phone stolen', 'had my mobile stolen', 'had my mobile phone stolen'], regla: 'have + thing + participle for a bad experience.' },
+    { tipo: 'reescribir', frase: 'A professional photographer took our wedding photos.', clave: 'HAD', inicio: 'We', fin: 'by a professional photographer.', correctas: ['had our wedding photos taken', 'had our wedding pictures taken'], regla: 'have + thing + participle (take → taken).' },
     { tipo: 'reescribir', frase: 'I persuaded my sister to lend me her jacket.', clave: 'GOT', inicio: 'I', fin: 'me her jacket.', correctas: ['got my sister to lend'], regla: 'get + person + to + verb.' },
     { tipo: 'reescribir', frase: 'The hairdresser is going to dye my hair red.', clave: 'HAVE', inicio: 'I’m going to', fin: 'red.', correctas: ['have my hair dyed'], regla: 'have + thing + participle.' },
     { tipo: 'reescribir', frase: 'The manager made the waiter apologise to us.', clave: 'HAD', inicio: 'The manager', fin: 'to us.', correctas: ['had the waiter apologise', 'had the waiter say sorry', 'had the waiter apologize'], regla: 'have + person + verb, without “to”.' },
@@ -131,12 +131,12 @@ const PASIVA: Tema = {
     { tipo: 'elegir', frase: 'I don’t like ___ what to do.', opciones: ['being told', 'telling', 'be told', 'told'], regla: 'After like / hate / enjoy: being + participle.' },
     { tipo: 'elegir', frase: 'The new hospital ___ by the King next month.', opciones: ['is going to be opened', 'is going to open', 'is opening', 'will open'], regla: '“By the King” tells you it is passive: is going to be + participle.' },
     { tipo: 'elegir', frase: 'My bike ___ while I was in the supermarket.', opciones: ['was stolen', 'stole', 'has been stealing', 'was stealing'], regla: 'Past simple passive: was + participle.' },
-    { tipo: 'reescribir', frase: 'They built this bridge in 1890.', clave: 'WAS', inicio: 'This bridge', fin: 'in 1890.', correctas: ['was built'], regla: 'Past simple passive: was + participle.' },
+    { tipo: 'reescribir', frase: 'They built this bridge in 1890.', clave: 'WAS', inicio: 'This bridge', fin: 'in 1890.', correctas: ['was built', 'was constructed'], regla: 'Past simple passive: was + participle.' },
     { tipo: 'reescribir', frase: 'People say that the castle is haunted.', clave: 'SAID', inicio: 'The castle', fin: 'haunted.', correctas: ['is said to be'], regla: 'People say that X is… → X is said to be…' },
-    { tipo: 'reescribir', frase: 'Someone has broken the window.', clave: 'BEEN', inicio: 'The window', fin: '.', correctas: ['has been broken', 'has been broken by someone'], regla: 'Present perfect passive: has been + participle.' },
-    { tipo: 'reescribir', frase: 'They are repairing my laptop.', clave: 'BEING', inicio: 'My laptop', fin: '.', correctas: ['is being repaired', 'is being fixed'], regla: 'Present continuous passive: is being + participle.' },
+    { tipo: 'reescribir', frase: 'Someone has broken the window.', clave: 'BEEN', inicio: 'The window', fin: '.', correctas: ['has been broken', 'has been broken by someone', '’s been broken'], regla: 'Present perfect passive: has been + participle.' },
+    { tipo: 'reescribir', frase: 'They are repairing my laptop.', clave: 'BEING', inicio: 'My laptop', fin: '.', correctas: ['is being repaired', 'is being fixed', '’s being repaired', '’s being fixed'], regla: 'Present continuous passive: is being + participle.' },
     { tipo: 'reescribir', frase: 'Police believe that the man escaped through the window.', clave: 'BELIEVED', inicio: 'The man', fin: 'through the window.', correctas: ['is believed to have escaped'], regla: 'A past action: is believed to have + participle.' },
-    { tipo: 'reescribir', frase: 'You must switch off your phones during the exam.', clave: 'BE', inicio: 'Phones', fin: 'during the exam.', correctas: ['must be switched off', 'have to be switched off', 'must be turned off'], regla: 'Modal passive: must be + participle.' },
+    { tipo: 'reescribir', frase: 'You must switch off your phones during the exam.', clave: 'BE', inicio: 'Phones', fin: 'during the exam.', correctas: ['must be switched off', 'have to be switched off', 'must be turned off', 'have to be turned off'], regla: 'Modal passive: must be + participle.' },
   ],
 };
 
@@ -145,7 +145,7 @@ const ESTILO_INDIRECTO: Tema = {
   titulo: 'Reported speech',
   resumen: 'Tenses go back; questions, orders and verbs like suggest, deny, warn.',
   reglas: [
-    'The tense goes back: present → past, past and present perfect → past perfect, will → would, can → could.',
+    'The tense usually goes back: present → past, past and present perfect → past perfect, will → would, can → could. If it is still true, it can stay: She said she lives in Madrid.',
     'Time and place change: tomorrow → the next day, yesterday → the day before, ago → before, here → there.',
     'Questions: normal word order, no do / did. Yes / no questions with if or whether.',
     'Orders: tell / ask + person + (not) to + verb.',
@@ -296,7 +296,7 @@ const MODALES: Tema = {
     { tipo: 'elegir', frase: 'You ___ to apologise. It wasn’t your fault.', opciones: ['don’t need', 'mustn’t', 'needn’t', 'shouldn’t'], regla: 'don’t need to + verb = it is not necessary. needn’t goes without “to”.' },
     { tipo: 'reescribir', frase: 'I’m sure she forgot about the meeting.', clave: 'MUST', inicio: 'She', fin: 'about the meeting.', correctas: ['must have forgotten'], regla: 'Sure about the past: must have + participle.' },
     { tipo: 'reescribir', frase: 'It’s impossible that he saw us. It was too dark.', clave: 'HAVE', inicio: 'He', fin: 'us. It was too dark.', correctas: ['can’t have seen', 'cannot have seen', 'couldn’t have seen', 'could not have seen'], regla: 'Sure it didn’t happen: can’t / couldn’t have + participle.' },
-    { tipo: 'reescribir', frase: 'It was a mistake to shout at him, but you did.', clave: 'HAVE', inicio: 'You', fin: 'at him.', correctas: ['shouldn’t have shouted', 'should not have shouted', 'ought not to have shouted'], regla: 'shouldn’t have + participle: a criticism of the past.' },
+    { tipo: 'reescribir', frase: 'It was a mistake to shout at him, but you did.', clave: 'HAVE', inicio: 'You', fin: 'at him.', correctas: ['shouldn’t have shouted', 'should not have shouted', 'ought not to have shouted', 'shouldn’t have yelled', 'should not have yelled'], regla: 'shouldn’t have + participle: a criticism of the past.' },
     { tipo: 'reescribir', frase: 'It isn’t necessary to wear a tie.', clave: 'HAVE', inicio: 'You', fin: 'wear a tie.', correctas: ['don’t have to', 'do not have to'], regla: 'don’t have to: it is not necessary.' },
     { tipo: 'reescribir', frase: 'Perhaps they missed the bus.', clave: 'MIGHT', inicio: 'They', fin: 'the bus.', correctas: ['might have missed'], regla: 'Maybe, in the past: might have + participle.' },
     { tipo: 'reescribir', frase: 'It is forbidden to take photos in the museum.', clave: 'ALLOWED', inicio: 'You', fin: 'take photos in the museum.', correctas: ['aren’t allowed to', 'are not allowed to', '’re not allowed to'], regla: 'not allowed to = mustn’t.' },

@@ -380,7 +380,18 @@ VUELTA 17 HECHA (23/12): BLOQUE 4 (6): frecuencia-5000/5500/6000 (1.500 palabras
 
 BLOQUE 4 CERRADO (23/12): todas las palabras revisadas (frase, opciones, definición, tipo y audios).
 
-SIGUIENTE: BLOQUE 5 (gramática): las 4 salas de gramática (D 38/186 hechas). Cada ejercicio resuelto a ciegas, como
+VUELTA 18 HECHA (23/12): BLOQUE 5 (gramática) en una vuelta. D 186/186, nada por mirar.
+- scripts/tanda-gramatica.mjs (nuevo): las preguntas de los 7 temas (conectores ya en la vuelta 1). Tandas gramatica-v18
+  y v18b. 8 preguntas con más respuestas buenas; aciertaReescritura quita lo copiado del principio o del final que ya
+  se ve (prueba nueva en motor.test.ts); reglas de condicionales mixtos y de reported speech completadas. 817 pruebas,
+  tsc OK.
+
+BLOQUE 5 CERRADO (23/12).
+
+SIGUIENTE: BLOQUE 6 (exámenes), vuelta 19: los primeros 12 exámenes en el orden PAU, C1, B2, B1, Canarias (primero los
+que nunca pasaron a ciegas). E 0/8.103.
+
+(Antes) SIGUIENTE: BLOQUE 5 (gramática): las 4 salas de gramática (D 38/186 hechas). Cada ejercicio resuelto a ciegas, como
 en el bloque 4, y se apunta si la respuesta buena no es la única o la explicación falla.
 
 (Antes) SIGUIENTE: BLOQUE 4 (6), ÚLTIMA: frecuencia-5000, 5500 y 6000 (~1.500). Mismo método. Al acabar, BLOQUE 4 CERRADO

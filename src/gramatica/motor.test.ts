@@ -124,6 +124,9 @@ describe('Corregir lo escrito', () => {
     expect(aciertaReescritura(p('condicionales', 'IF'), "if you don't work")).toBe(true);
     expect(aciertaReescritura(p('condicionales', 'IF'), 'if you do not work')).toBe(true);
     expect(aciertaReescritura(p('estilo-indirecto', 'TOLD'), 'told us not to be.')).toBe(true);
+    // Revisión total: si copia también lo que ya se ve después del hueco, vale igual.
+    expect(aciertaReescritura(p('estilo-indirecto', 'TOLD'), 'told us not to be late')).toBe(true);
+    expect(aciertaReescritura(p('pasiva', 'BEEN'), '’s been broken')).toBe(true);
   });
 
   it('acepta ortografía americana y otras respuestas buenas', () => {

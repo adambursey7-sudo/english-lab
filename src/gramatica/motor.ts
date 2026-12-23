@@ -65,7 +65,12 @@ const limpia = (t: string) => normaliza(t).replace(/,/g, '').replace(/\s+/g, ' '
 export function aciertaReescritura(p: Reescribir, escrito: string): boolean {
   const dada = limpia(escrito);
   if (!dada) return false;
-  return p.correctas.some((c) => mismaRespuesta(dada, limpia(c)));
+  // Si el alumno copia también el principio o el final que ya se ven, se le quitan antes de comparar.
+  const inicio = limpia(p.inicio), fin = limpia(p.fin);
+  let sola = dada;
+  if (inicio && sola.startsWith(`${inicio} `)) sola = sola.slice(inicio.length + 1);
+  if (fin && sola.endsWith(` ${fin}`)) sola = sola.slice(0, -fin.length - 1);
+  return [dada, sola].some((d) => p.correctas.some((c) => mismaRespuesta(d, limpia(c))));
 }
 
 /** Id de la ronda para la clasificación (el servidor guarda hasta 20 letras). */

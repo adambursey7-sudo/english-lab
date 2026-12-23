@@ -1,0 +1,2427 @@
+[
+ {
+  "id": "D.condicionales.0#elegir",
+  "huella": "60cdf851fa23#elegir:702e577c",
+  "tipo": "elegir",
+  "pregunta": {
+   "frase": "If you heat water to 100°C, it ___.",
+   "opciones": [
+    "boils",
+    "would boil",
+    "would have boiled",
+    "had boiled"
+   ]
+  },
+  "clave": {
+   "buena": "boils"
+  }
+ },
+ {
+  "id": "D.condicionales.1#elegir",
+  "huella": "dad53448ba43#elegir:6c5b778e",
+  "tipo": "elegir",
+  "pregunta": {
+   "frase": "If it ___ tomorrow, we’ll cancel the picnic.",
+   "opciones": [
+    "rains",
+    "will rain",
+    "would rain",
+    "rained"
+   ]
+  },
+  "clave": {
+   "buena": "rains"
+  }
+ },
+ {
+  "id": "D.condicionales.2#elegir",
+  "huella": "4b8bef7f637b#elegir:52e2b6c7",
+  "tipo": "elegir",
+  "pregunta": {
+   "frase": "If I ___ you, I would apologise to her.",
+   "opciones": [
+    "were",
+    "am",
+    "would be",
+    "will be"
+   ]
+  },
+  "clave": {
+   "buena": "were"
+  }
+ },
+ {
+  "id": "D.condicionales.3#elegir",
+  "huella": "381ba7dc8fd1#elegir:a5e45f8e",
+  "tipo": "elegir",
+  "pregunta": {
+   "frase": "If she had left earlier, she ___ the train.",
+   "opciones": [
+    "would have caught",
+    "would catch",
+    "will catch",
+    "had caught"
+   ]
+  },
+  "clave": {
+   "buena": "would have caught"
+  }
+ },
+ {
+  "id": "D.condicionales.4#elegir",
+  "huella": "bb902e98b0d1#elegir:7477825c",
+  "tipo": "elegir",
+  "pregunta": {
+   "frase": "If we ___ more money, we would buy a bigger flat.",
+   "opciones": [
+    "had",
+    "have",
+    "would have",
+    "will have"
+   ]
+  },
+  "clave": {
+   "buena": "had"
+  }
+ },
+ {
+  "id": "D.condicionales.5#elegir",
+  "huella": "62524c000bc7#elegir:6f1ce298",
+  "tipo": "elegir",
+  "pregunta": {
+   "frase": "I won’t go to the party unless you ___ too.",
+   "opciones": [
+    "come",
+    "don’t come",
+    "will come",
+    "came"
+   ]
+  },
+  "clave": {
+   "buena": "come"
+  }
+ },
+ {
+  "id": "D.condicionales.6#elegir",
+  "huella": "5b3a5499050d#elegir:78b991f5",
+  "tipo": "elegir",
+  "pregunta": {
+   "frase": "You can borrow my car ___ you bring it back before eight.",
+   "opciones": [
+    "as long as",
+    "unless",
+    "even if",
+    "in case"
+   ]
+  },
+  "clave": {
+   "buena": "as long as"
+  }
+ },
+ {
+  "id": "D.condicionales.7#elegir",
+  "huella": "47da2be90d5f#elegir:4b9e4fef",
+  "tipo": "elegir",
+  "pregunta": {
+   "frase": "If I had taken that job in London, I ___ there now.",
+   "opciones": [
+    "would be living",
+    "would have lived",
+    "will live",
+    "had lived"
+   ]
+  },
+  "clave": {
+   "buena": "would be living"
+  }
+ },
+ {
+  "id": "D.condicionales.8#elegir",
+  "huella": "17ad76b4900c#elegir:36b03162",
+  "tipo": "elegir",
+  "pregunta": {
+   "frase": "If he ___ so lazy, he would have finished the project last week.",
+   "opciones": [
+    "weren’t",
+    "isn’t",
+    "won’t be",
+    "wouldn’t be"
+   ]
+  },
+  "clave": {
+   "buena": "weren’t"
+  }
+ },
+ {
+  "id": "D.condicionales.9#elegir",
+  "huella": "85b9ab3a4588#elegir:107aca8f",
+  "tipo": "elegir",
+  "pregunta": {
+   "frase": "What would you do if you ___ the lottery?",
+   "opciones": [
+    "won",
+    "win",
+    "will win",
+    "would win"
+   ]
+  },
+  "clave": {
+   "buena": "won"
+  }
+ },
+ {
+  "id": "D.condicionales.10#elegir",
+  "huella": "6cea527ecfe6#elegir:49da0ea5",
+  "tipo": "elegir",
+  "pregunta": {
+   "frase": "If they ___ the instructions, they wouldn’t have broken the machine.",
+   "opciones": [
+    "had followed",
+    "followed",
+    "would follow",
+    "have followed"
+   ]
+  },
+  "clave": {
+   "buena": "had followed"
+  }
+ },
+ {
+  "id": "D.condicionales.11#elegir",
+  "huella": "e348b7823186#elegir:770cfe8f",
+  "tipo": "elegir",
+  "pregunta": {
+   "frase": "___ you need any help, just give me a call.",
+   "opciones": [
+    "Should",
+    "Would",
+    "Will",
+    "Had"
+   ]
+  },
+  "clave": {
+   "buena": "Should"
+  }
+ },
+ {
+  "id": "D.condicionales.12#elegir",
+  "huella": "2fec7ad6191b#elegir:44d0c57d",
+  "tipo": "elegir",
+  "pregunta": {
+   "frase": "I’ll lend you the book provided that you ___ it.",
+   "opciones": [
+    "don’t lose",
+    "won’t lose",
+    "didn’t lose",
+    "wouldn’t lose"
+   ]
+  },
+  "clave": {
+   "buena": "don’t lose"
+  }
+ },
+ {
+  "id": "D.condicionales.13#elegir",
+  "huella": "de732e8d07c2#elegir:21a6d0aa",
+  "tipo": "elegir",
+  "pregunta": {
+   "frase": "If you mix red and white, you ___ pink.",
+   "opciones": [
+    "get",
+    "would get",
+    "got",
+    "will have got"
+   ]
+  },
+  "clave": {
+   "buena": "get"
+  }
+ },
+ {
+  "id": "D.condicionales.14#reescribir",
+  "huella": "1c90efec6026#reescribir:0c4fdcdb",
+  "tipo": "clave",
+  "pregunta": {
+   "primera": "I didn’t study, so I failed the exam.",
+   "palabra": "HAD",
+   "segunda": "If I ___ , I wouldn’t have failed the exam.",
+   "limite": "as needed"
+  },
+  "clave": {
+   "correctas": [
+    "had studied",
+    "had studied more",
+    "had studied harder",
+    "had studied for it"
+   ]
+  }
+ },
+ {
+  "id": "D.condicionales.15#reescribir",
+  "huella": "07a5fb1380ad#reescribir:973b0cf4",
+  "tipo": "clave",
+  "pregunta": {
+   "primera": "You won’t pass unless you work harder.",
+   "palabra": "IF",
+   "segunda": "You won’t pass ___ harder.",
+   "limite": "as needed"
+  },
+  "clave": {
+   "correctas": [
+    "if you don’t work",
+    "if you do not work"
+   ]
+  }
+ },
+ {
+  "id": "D.condicionales.16#reescribir",
+  "huella": "3fef9b3bd9bf#reescribir:7fbeb530",
+  "tipo": "clave",
+  "pregunta": {
+   "primera": "I don’t have a car, so I can’t drive you home.",
+   "palabra": "HAD",
+   "segunda": "If I ___ drive you home.",
+   "limite": "as needed"
+  },
+  "clave": {
+   "correctas": [
+    "had a car, I could",
+    "had a car, I might",
+    "had a car, I would",
+    "had a car, I’d"
+   ]
+  }
+ },
+ {
+  "id": "D.condicionales.17#reescribir",
+  "huella": "c844e25af26e#reescribir:c912d520",
+  "tipo": "clave",
+  "pregunta": {
+   "primera": "Take an umbrella, or you’ll get wet.",
+   "palabra": "UNLESS",
+   "segunda": "You’ll get wet ___ an umbrella.",
+   "limite": "as needed"
+  },
+  "clave": {
+   "correctas": [
+    "unless you take",
+    "unless you bring",
+    "unless you carry",
+    "unless you have"
+   ]
+  }
+ },
+ {
+  "id": "D.condicionales.18#reescribir",
+  "huella": "ed179b04bb53#reescribir:151ad77e",
+  "tipo": "clave",
+  "pregunta": {
+   "primera": "We didn’t go out because it was raining.",
+   "palabra": "IF",
+   "segunda": "We would have gone out ___ raining.",
+   "limite": "as needed"
+  },
+  "clave": {
+   "correctas": [
+    "if it hadn’t been",
+    "if it had not been"
+   ]
+  }
+ },
+ {
+  "id": "D.condicionales.19#reescribir",
+  "huella": "f5c2f773a07b#reescribir:0d789fc5",
+  "tipo": "clave",
+  "pregunta": {
+   "primera": "You can stay here, but only if you keep quiet.",
+   "palabra": "LONG",
+   "segunda": "You can stay here ___ quiet.",
+   "limite": "as needed"
+  },
+  "clave": {
+   "correctas": [
+    "as long as you keep",
+    "so long as you keep",
+    "as long as you stay",
+    "as long as you are",
+    "as long as you’re",
+    "as long as you remain"
+   ]
+  }
+ },
+ {
+  "id": "D.causativas.0#elegir",
+  "huella": "46c64c729c33#elegir:ba07f2ec",
+  "tipo": "elegir",
+  "pregunta": {
+   "frase": "My car broke down, so I ___ at the garage yesterday.",
+   "opciones": [
+    "had it repaired",
+    "had repaired it",
+    "have it repaired",
+    "had it repair"
+   ]
+  },
+  "clave": {
+   "buena": "had it repaired"
+  }
+ },
+ {
+  "id": "D.causativas.1#elegir",
+  "huella": "114de7f04ab4#elegir:19e761a6",
+  "tipo": "elegir",
+  "pregunta": {
+   "frase": "I’m going to ___ before the wedding.",
+   "opciones": [
+    "have my hair cut",
+    "get cut my hair",
+    "have my hair cutting",
+    "have my hair to cut"
+   ]
+  },
+  "clave": {
+   "buena": "have my hair cut"
+  }
+ },
+ {
+  "id": "D.causativas.2#elegir",
+  "huella": "5552cf93eca1#elegir:7d19cd24",
+  "tipo": "elegir",
+  "pregunta": {
+   "frase": "She ___ while she was on holiday in Rome.",
+   "opciones": [
+    "had her bag stolen",
+    "had stolen her bag",
+    "has her bag stole",
+    "had her bag steal"
+   ]
+  },
+  "clave": {
+   "buena": "had her bag stolen"
+  }
+ },
+ {
+  "id": "D.causativas.3#elegir",
+  "huella": "375ec4c5490c#elegir:815fe2e6",
+  "tipo": "elegir",
+  "pregunta": {
+   "frase": "We’re ___ next week, so the kitchen will be a mess.",
+   "opciones": [
+    "having the walls painted",
+    "having painted the walls",
+    "having the walls paint",
+    "having the walls to paint"
+   ]
+  },
+  "clave": {
+   "buena": "having the walls painted"
+  }
+ },
+ {
+  "id": "D.causativas.4#elegir",
+  "huella": "99f69ea973a1#elegir:93cb9c47",
+  "tipo": "elegir",
+  "pregunta": {
+   "frase": "I got my brother ___ me with my homework.",
+   "opciones": [
+    "to help",
+    "help",
+    "helped",
+    "that he helped"
+   ]
+  },
+  "clave": {
+   "buena": "to help"
+  }
+ },
+ {
+  "id": "D.causativas.5#elegir",
+  "huella": "4922d312e2f1#elegir:4305d55f",
+  "tipo": "elegir",
+  "pregunta": {
+   "frase": "The teacher had the students ___ the essay again.",
+   "opciones": [
+    "write",
+    "to write",
+    "written",
+    "wrote"
+   ]
+  },
+  "clave": {
+   "buena": "write"
+  }
+ },
+ {
+  "id": "D.causativas.6#elegir",
+  "huella": "6cd044c66f92#elegir:bec1db92",
+  "tipo": "elegir",
+  "pregunta": {
+   "frase": "Your tooth still hurts? Have you ___ yet?",
+   "opciones": [
+    "had it checked",
+    "had checked it",
+    "got checked it",
+    "had it check"
+   ]
+  },
+  "clave": {
+   "buena": "had it checked"
+  }
+ },
+ {
+  "id": "D.causativas.7#elegir",
+  "huella": "c506fda5bdc5#elegir:64540049",
+  "tipo": "elegir",
+  "pregunta": {
+   "frase": "These trousers are too long. I need to ___.",
+   "opciones": [
+    "get them shortened",
+    "get shortened them",
+    "get them shorten",
+    "get them to shorten"
+   ]
+  },
+  "clave": {
+   "buena": "get them shortened"
+  }
+ },
+ {
+  "id": "D.causativas.8#elegir",
+  "huella": "c81a694da0c3#elegir:d2d372c8",
+  "tipo": "elegir",
+  "pregunta": {
+   "frase": "They ___ by a famous architect in 2019.",
+   "opciones": [
+    "had their house designed",
+    "had designed their house",
+    "had their house design",
+    "have their house designed"
+   ]
+  },
+  "clave": {
+   "buena": "had their house designed"
+  }
+ },
+ {
+  "id": "D.causativas.9#elegir",
+  "huella": "5f286ad9bd8f#elegir:97d3e8d5",
+  "tipo": "elegir",
+  "pregunta": {
+   "frase": "When did you last ___?",
+   "opciones": [
+    "have your eyes tested",
+    "have tested your eyes",
+    "have your eyes testing",
+    "had your eyes tested"
+   ]
+  },
+  "clave": {
+   "buena": "have your eyes tested"
+  }
+ },
+ {
+  "id": "D.causativas.10#elegir",
+  "huella": "c6333430ce0e#elegir:bde928f3",
+  "tipo": "elegir",
+  "pregunta": {
+   "frase": "I can’t open this file. I’ll get the IT department ___ at it.",
+   "opciones": [
+    "to look",
+    "look",
+    "looked",
+    "that looks"
+   ]
+  },
+  "clave": {
+   "buena": "to look"
+  }
+ },
+ {
+  "id": "D.causativas.11#elegir",
+  "huella": "feb7aa6293d1#elegir:3d6ed83e",
+  "tipo": "elegir",
+  "pregunta": {
+   "frase": "Ana is ___ at the moment, so she’s using her sister’s laptop.",
+   "opciones": [
+    "having her computer fixed",
+    "having fixed her computer",
+    "having her computer fix",
+    "having her computer to fix"
+   ]
+  },
+  "clave": {
+   "buena": "having her computer fixed"
+  }
+ },
+ {
+  "id": "D.causativas.12#reescribir",
+  "huella": "69c6a0869e7e#reescribir:0a3f6349",
+  "tipo": "clave",
+  "pregunta": {
+   "primera": "A mechanic is checking my brakes.",
+   "palabra": "HAVING",
+   "segunda": "I ___ by a mechanic.",
+   "limite": "as needed"
+  },
+  "clave": {
+   "correctas": [
+    "am having my brakes checked",
+    "’m having my brakes checked"
+   ]
+  }
+ },
+ {
+  "id": "D.causativas.13#reescribir",
+  "huella": "f749d3fb398b#reescribir:3132e0d1",
+  "tipo": "clave",
+  "pregunta": {
+   "primera": "Someone stole my phone on the bus.",
+   "palabra": "HAD",
+   "segunda": "I ___ on the bus.",
+   "limite": "as needed"
+  },
+  "clave": {
+   "correctas": [
+    "had my phone stolen",
+    "had my mobile stolen",
+    "had my mobile phone stolen"
+   ]
+  }
+ },
+ {
+  "id": "D.causativas.14#reescribir",
+  "huella": "a801e3caf5c8#reescribir:95278c6c",
+  "tipo": "clave",
+  "pregunta": {
+   "primera": "A professional photographer took our wedding photos.",
+   "palabra": "HAD",
+   "segunda": "We ___ by a professional photographer.",
+   "limite": "as needed"
+  },
+  "clave": {
+   "correctas": [
+    "had our wedding photos taken",
+    "had our wedding pictures taken"
+   ]
+  }
+ },
+ {
+  "id": "D.causativas.15#reescribir",
+  "huella": "8ff9e14c491e#reescribir:b0cca61d",
+  "tipo": "clave",
+  "pregunta": {
+   "primera": "I persuaded my sister to lend me her jacket.",
+   "palabra": "GOT",
+   "segunda": "I ___ me her jacket.",
+   "limite": "as needed"
+  },
+  "clave": {
+   "correctas": [
+    "got my sister to lend"
+   ]
+  }
+ },
+ {
+  "id": "D.causativas.16#reescribir",
+  "huella": "47e779f5eb07#reescribir:9c4b98aa",
+  "tipo": "clave",
+  "pregunta": {
+   "primera": "The hairdresser is going to dye my hair red.",
+   "palabra": "HAVE",
+   "segunda": "I’m going to ___ red.",
+   "limite": "as needed"
+  },
+  "clave": {
+   "correctas": [
+    "have my hair dyed"
+   ]
+  }
+ },
+ {
+  "id": "D.causativas.17#reescribir",
+  "huella": "24695539040c#reescribir:f93b22d3",
+  "tipo": "clave",
+  "pregunta": {
+   "primera": "The manager made the waiter apologise to us.",
+   "palabra": "HAD",
+   "segunda": "The manager ___ to us.",
+   "limite": "as needed"
+  },
+  "clave": {
+   "correctas": [
+    "had the waiter apologise",
+    "had the waiter say sorry",
+    "had the waiter apologize"
+   ]
+  }
+ },
+ {
+  "id": "D.pasiva.0#elegir",
+  "huella": "6dbacbb4ac8e#elegir:bb5e74f3",
+  "tipo": "elegir",
+  "pregunta": {
+   "frase": "This church ___ in the 12th century.",
+   "opciones": [
+    "was built",
+    "built",
+    "has been built",
+    "is built"
+   ]
+  },
+  "clave": {
+   "buena": "was built"
+  }
+ },
+ {
+  "id": "D.pasiva.1#elegir",
+  "huella": "9377efbc8e44#elegir:df765c5b",
+  "tipo": "elegir",
+  "pregunta": {
+   "frase": "The road is closed because it ___ at the moment.",
+   "opciones": [
+    "is being repaired",
+    "is repaired",
+    "has repaired",
+    "is repairing"
+   ]
+  },
+  "clave": {
+   "buena": "is being repaired"
+  }
+ },
+ {
+  "id": "D.pasiva.2#elegir",
+  "huella": "b45490eb64b3#elegir:8344d7d5",
+  "tipo": "elegir",
+  "pregunta": {
+   "frase": "All the tickets ___ already. We’re too late!",
+   "opciones": [
+    "have been sold",
+    "have sold",
+    "were selling",
+    "had sold"
+   ]
+  },
+  "clave": {
+   "buena": "have been sold"
+  }
+ },
+ {
+  "id": "D.pasiva.3#elegir",
+  "huella": "de97a04f0c4f#elegir:b3fd06a0",
+  "tipo": "elegir",
+  "pregunta": {
+   "frase": "The results ___ next Friday.",
+   "opciones": [
+    "will be published",
+    "will publish",
+    "are publishing",
+    "will been published"
+   ]
+  },
+  "clave": {
+   "buena": "will be published"
+  }
+ },
+ {
+  "id": "D.pasiva.4#elegir",
+  "huella": "c15eec826220#elegir:772773dc",
+  "tipo": "elegir",
+  "pregunta": {
+   "frase": "The homework must ___ by Monday.",
+   "opciones": [
+    "be handed in",
+    "hand in",
+    "be hand in",
+    "have handed in"
+   ]
+  },
+  "clave": {
+   "buena": "be handed in"
+  }
+ },
+ {
+  "id": "D.pasiva.5#elegir",
+  "huella": "12f1532a1c6c#elegir:062b3a4b",
+  "tipo": "elegir",
+  "pregunta": {
+   "frase": "English ___ all over the world.",
+   "opciones": [
+    "is spoken",
+    "speaks",
+    "is speaking",
+    "has spoke"
+   ]
+  },
+  "clave": {
+   "buena": "is spoken"
+  }
+ },
+ {
+  "id": "D.pasiva.6#elegir",
+  "huella": "11db57a43106#elegir:496f6789",
+  "tipo": "elegir",
+  "pregunta": {
+   "frase": "The thief ___ by the police yet.",
+   "opciones": [
+    "hasn’t been caught",
+    "hasn’t caught",
+    "wasn’t caught",
+    "isn’t caught"
+   ]
+  },
+  "clave": {
+   "buena": "hasn’t been caught"
+  }
+ },
+ {
+  "id": "D.pasiva.7#elegir",
+  "huella": "b37ec42d5a43#elegir:7975463b",
+  "tipo": "elegir",
+  "pregunta": {
+   "frase": "It ___ that the company will close next year.",
+   "opciones": [
+    "is said",
+    "says",
+    "is saying",
+    "has said"
+   ]
+  },
+  "clave": {
+   "buena": "is said"
+  }
+ },
+ {
+  "id": "D.pasiva.8#elegir",
+  "huella": "1e28e1e5bb9e#elegir:441b48e0",
+  "tipo": "elegir",
+  "pregunta": {
+   "frase": "The singer is believed ___ the country last night.",
+   "opciones": [
+    "to have left",
+    "to leave",
+    "leaving",
+    "that she left"
+   ]
+  },
+  "clave": {
+   "buena": "to have left"
+  }
+ },
+ {
+  "id": "D.pasiva.9#elegir",
+  "huella": "9765913e2d05#elegir:6c9df94b",
+  "tipo": "elegir",
+  "pregunta": {
+   "frase": "He is thought ___ one of the richest men in Spain.",
+   "opciones": [
+    "to be",
+    "being",
+    "that is",
+    "be"
+   ]
+  },
+  "clave": {
+   "buena": "to be"
+  }
+ },
+ {
+  "id": "D.pasiva.10#elegir",
+  "huella": "44945e8c16fa#elegir:d209e3c7",
+  "tipo": "elegir",
+  "pregunta": {
+   "frase": "When we got to the hotel, our room ___ yet.",
+   "opciones": [
+    "hadn’t been cleaned",
+    "hadn’t cleaned",
+    "wasn’t cleaning",
+    "hasn’t been cleaned"
+   ]
+  },
+  "clave": {
+   "buena": "hadn’t been cleaned"
+  }
+ },
+ {
+  "id": "D.pasiva.11#elegir",
+  "huella": "ebb645afc69f#elegir:f6a589e2",
+  "tipo": "elegir",
+  "pregunta": {
+   "frase": "I don’t like ___ what to do.",
+   "opciones": [
+    "being told",
+    "telling",
+    "be told",
+    "told"
+   ]
+  },
+  "clave": {
+   "buena": "being told"
+  }
+ },
+ {
+  "id": "D.pasiva.12#elegir",
+  "huella": "7a66292778c7#elegir:bca6466e",
+  "tipo": "elegir",
+  "pregunta": {
+   "frase": "The new hospital ___ by the King next month.",
+   "opciones": [
+    "is going to be opened",
+    "is going to open",
+    "is opening",
+    "will open"
+   ]
+  },
+  "clave": {
+   "buena": "is going to be opened"
+  }
+ },
+ {
+  "id": "D.pasiva.13#elegir",
+  "huella": "560e446e5f60#elegir:bcffc61c",
+  "tipo": "elegir",
+  "pregunta": {
+   "frase": "My bike ___ while I was in the supermarket.",
+   "opciones": [
+    "was stolen",
+    "stole",
+    "has been stealing",
+    "was stealing"
+   ]
+  },
+  "clave": {
+   "buena": "was stolen"
+  }
+ },
+ {
+  "id": "D.pasiva.14#reescribir",
+  "huella": "109021c0719d#reescribir:4a7aeadf",
+  "tipo": "clave",
+  "pregunta": {
+   "primera": "They built this bridge in 1890.",
+   "palabra": "WAS",
+   "segunda": "This bridge ___ in 1890.",
+   "limite": "as needed"
+  },
+  "clave": {
+   "correctas": [
+    "was built",
+    "was constructed"
+   ]
+  }
+ },
+ {
+  "id": "D.pasiva.15#reescribir",
+  "huella": "1163d2a6eee5#reescribir:dd8892e6",
+  "tipo": "clave",
+  "pregunta": {
+   "primera": "People say that the castle is haunted.",
+   "palabra": "SAID",
+   "segunda": "The castle ___ haunted.",
+   "limite": "as needed"
+  },
+  "clave": {
+   "correctas": [
+    "is said to be"
+   ]
+  }
+ },
+ {
+  "id": "D.pasiva.16#reescribir",
+  "huella": "d994de6423de#reescribir:f5c3ca51",
+  "tipo": "clave",
+  "pregunta": {
+   "primera": "Someone has broken the window.",
+   "palabra": "BEEN",
+   "segunda": "The window ___ .",
+   "limite": "as needed"
+  },
+  "clave": {
+   "correctas": [
+    "has been broken",
+    "has been broken by someone",
+    "’s been broken"
+   ]
+  }
+ },
+ {
+  "id": "D.pasiva.17#reescribir",
+  "huella": "b049305de489#reescribir:8b42a5e6",
+  "tipo": "clave",
+  "pregunta": {
+   "primera": "They are repairing my laptop.",
+   "palabra": "BEING",
+   "segunda": "My laptop ___ .",
+   "limite": "as needed"
+  },
+  "clave": {
+   "correctas": [
+    "is being repaired",
+    "is being fixed",
+    "’s being repaired",
+    "’s being fixed"
+   ]
+  }
+ },
+ {
+  "id": "D.pasiva.18#reescribir",
+  "huella": "9a56cae164bd#reescribir:c83587c3",
+  "tipo": "clave",
+  "pregunta": {
+   "primera": "Police believe that the man escaped through the window.",
+   "palabra": "BELIEVED",
+   "segunda": "The man ___ through the window.",
+   "limite": "as needed"
+  },
+  "clave": {
+   "correctas": [
+    "is believed to have escaped"
+   ]
+  }
+ },
+ {
+  "id": "D.pasiva.19#reescribir",
+  "huella": "64b08a4647ad#reescribir:2e083079",
+  "tipo": "clave",
+  "pregunta": {
+   "primera": "You must switch off your phones during the exam.",
+   "palabra": "BE",
+   "segunda": "Phones ___ during the exam.",
+   "limite": "as needed"
+  },
+  "clave": {
+   "correctas": [
+    "must be switched off",
+    "have to be switched off",
+    "must be turned off",
+    "have to be turned off"
+   ]
+  }
+ },
+ {
+  "id": "D.estilo-indirecto.0#elegir",
+  "huella": "f175cebf7b98#elegir:d0c20565",
+  "tipo": "elegir",
+  "pregunta": {
+   "frase": "“I’m very tired,” said Laura. → Laura said that she ___ very tired.",
+   "opciones": [
+    "was",
+    "were",
+    "has been",
+    "will be"
+   ]
+  },
+  "clave": {
+   "buena": "was"
+  }
+ },
+ {
+  "id": "D.estilo-indirecto.1#elegir",
+  "huella": "b1add7b0c834#elegir:b3d57980",
+  "tipo": "elegir",
+  "pregunta": {
+   "frase": "“We will call you tomorrow.” → They said they ___ me the next day.",
+   "opciones": [
+    "would call",
+    "will call",
+    "called",
+    "are calling"
+   ]
+  },
+  "clave": {
+   "buena": "would call"
+  }
+ },
+ {
+  "id": "D.estilo-indirecto.2#elegir",
+  "huella": "59a772c5c296#elegir:ff70b10a",
+  "tipo": "elegir",
+  "pregunta": {
+   "frase": "“Where do you live?” → He asked me where ___.",
+   "opciones": [
+    "I lived",
+    "did I live",
+    "do I live",
+    "lived I"
+   ]
+  },
+  "clave": {
+   "buena": "I lived"
+  }
+ },
+ {
+  "id": "D.estilo-indirecto.3#elegir",
+  "huella": "33d3e4eeb6e1#elegir:1ad1cf58",
+  "tipo": "elegir",
+  "pregunta": {
+   "frase": "“Are you coming to the party?” → She asked me ___ to the party.",
+   "opciones": [
+    "if I was coming",
+    "was I coming",
+    "if was I coming",
+    "that I was coming"
+   ]
+  },
+  "clave": {
+   "buena": "if I was coming"
+  }
+ },
+ {
+  "id": "D.estilo-indirecto.4#elegir",
+  "huella": "1ed92f991bcb#elegir:edc438fc",
+  "tipo": "elegir",
+  "pregunta": {
+   "frase": "“Don’t touch the oven!” → My mum told me ___ the oven.",
+   "opciones": [
+    "not to touch",
+    "don’t touch",
+    "to not touching",
+    "not touch"
+   ]
+  },
+  "clave": {
+   "buena": "not to touch"
+  }
+ },
+ {
+  "id": "D.estilo-indirecto.5#elegir",
+  "huella": "325de423b96e#elegir:fab561ad",
+  "tipo": "elegir",
+  "pregunta": {
+   "frase": "“Let’s go to the cinema.” → Pedro ___ to the cinema.",
+   "opciones": [
+    "suggested going",
+    "suggested to go",
+    "suggested us to go",
+    "said us to go"
+   ]
+  },
+  "clave": {
+   "buena": "suggested going"
+  }
+ },
+ {
+  "id": "D.estilo-indirecto.6#elegir",
+  "huella": "2573b520b413#elegir:c60348ca",
+  "tipo": "elegir",
+  "pregunta": {
+   "frase": "“I didn’t break the vase.” → Tom denied ___ the vase.",
+   "opciones": [
+    "breaking",
+    "to break",
+    "that break",
+    "break"
+   ]
+  },
+  "clave": {
+   "buena": "breaking"
+  }
+ },
+ {
+  "id": "D.estilo-indirecto.7#elegir",
+  "huella": "1ae2a39b1d1a#elegir:54c989e4",
+  "tipo": "elegir",
+  "pregunta": {
+   "frase": "“I have finished my essay.” → She said she ___ her essay.",
+   "opciones": [
+    "had finished",
+    "has finished",
+    "have finished",
+    "was finishing"
+   ]
+  },
+  "clave": {
+   "buena": "had finished"
+  }
+ },
+ {
+  "id": "D.estilo-indirecto.8#elegir",
+  "huella": "aab5ca836219#elegir:8c6ef297",
+  "tipo": "elegir",
+  "pregunta": {
+   "frase": "“I can’t swim.” → He told us he ___ swim.",
+   "opciones": [
+    "couldn’t",
+    "mightn’t",
+    "not could",
+    "wasn’t"
+   ]
+  },
+  "clave": {
+   "buena": "couldn’t"
+  }
+ },
+ {
+  "id": "D.estilo-indirecto.9#elegir",
+  "huella": "28bf1e326f2f#elegir:89797d9b",
+  "tipo": "elegir",
+  "pregunta": {
+   "frase": "“Be careful with the dog.” → The farmer warned us ___ careful with the dog.",
+   "opciones": [
+    "to be",
+    "being",
+    "that be",
+    "be"
+   ]
+  },
+  "clave": {
+   "buena": "to be"
+  }
+ },
+ {
+  "id": "D.estilo-indirecto.10#elegir",
+  "huella": "80bf94a3f6cb#elegir:773fb548",
+  "tipo": "elegir",
+  "pregunta": {
+   "frase": "“What time does the train leave?” → I asked ___.",
+   "opciones": [
+    "what time the train left",
+    "what time did the train leave",
+    "what time left the train",
+    "the train what time left"
+   ]
+  },
+  "clave": {
+   "buena": "what time the train left"
+  }
+ },
+ {
+  "id": "D.estilo-indirecto.11#elegir",
+  "huella": "832196b34595#elegir:752c4130",
+  "tipo": "elegir",
+  "pregunta": {
+   "frase": "“I’ll help you with the boxes.” → My neighbour ___ me with the boxes.",
+   "opciones": [
+    "offered to help",
+    "offered helping",
+    "offered me helping",
+    "suggested to help"
+   ]
+  },
+  "clave": {
+   "buena": "offered to help"
+  }
+ },
+ {
+  "id": "D.estilo-indirecto.12#elegir",
+  "huella": "1f931b4c973d#elegir:d66b42a4",
+  "tipo": "elegir",
+  "pregunta": {
+   "frase": "“I saw him two days ago.” → She said she had seen him two days ___.",
+   "opciones": [
+    "before",
+    "since",
+    "after",
+    "yet"
+   ]
+  },
+  "clave": {
+   "buena": "before"
+  }
+ },
+ {
+  "id": "D.estilo-indirecto.13#elegir",
+  "huella": "31cfb084fa9e#elegir:0bd85618",
+  "tipo": "elegir",
+  "pregunta": {
+   "frase": "“I’ll see you tomorrow,” he said on Monday. → On Friday I remembered he had said he would see me ___.",
+   "opciones": [
+    "the next day",
+    "tomorrow",
+    "yesterday",
+    "the day before"
+   ]
+  },
+  "clave": {
+   "buena": "the next day"
+  }
+ },
+ {
+  "id": "D.estilo-indirecto.14#reescribir",
+  "huella": "b7bae7c64460#reescribir:d11f2825",
+  "tipo": "clave",
+  "pregunta": {
+   "primera": "“Are you tired?” Ana asked me.",
+   "palabra": "IF",
+   "segunda": "Ana asked me ___ tired.",
+   "limite": "as needed"
+  },
+  "clave": {
+   "correctas": [
+    "if I was",
+    "if I were"
+   ]
+  }
+ },
+ {
+  "id": "D.estilo-indirecto.15#reescribir",
+  "huella": "450824dbba09#reescribir:b03c2956",
+  "tipo": "clave",
+  "pregunta": {
+   "primera": "“Don’t be late,” the teacher said to us.",
+   "palabra": "TOLD",
+   "segunda": "The teacher ___ late.",
+   "limite": "as needed"
+  },
+  "clave": {
+   "correctas": [
+    "told us not to be"
+   ]
+  }
+ },
+ {
+  "id": "D.estilo-indirecto.16#reescribir",
+  "huella": "39ee2f19635d#reescribir:3fe53a21",
+  "tipo": "clave",
+  "pregunta": {
+   "primera": "“Let’s eat out tonight,” said Marta.",
+   "palabra": "SUGGESTED",
+   "segunda": "Marta ___ out that night.",
+   "limite": "as needed"
+  },
+  "clave": {
+   "correctas": [
+    "suggested eating",
+    "suggested that we ate",
+    "suggested we ate",
+    "suggested that they ate",
+    "suggested they ate",
+    "suggested that we eat",
+    "suggested that we should eat",
+    "suggested we eat",
+    "suggested we should eat",
+    "suggested that they eat",
+    "suggested that they should eat",
+    "suggested they eat",
+    "suggested they should eat"
+   ]
+  }
+ },
+ {
+  "id": "D.estilo-indirecto.17#reescribir",
+  "huella": "e84709f10c7c#reescribir:35bb0981",
+  "tipo": "clave",
+  "pregunta": {
+   "primera": "“I didn’t take the money,” said the boy.",
+   "palabra": "DENIED",
+   "segunda": "The boy ___ the money.",
+   "limite": "as needed"
+  },
+  "clave": {
+   "correctas": [
+    "denied taking",
+    "denied stealing",
+    "denied having stolen",
+    "denied that he took",
+    "denied he took",
+    "denied having taken",
+    "denied that he had taken",
+    "denied he had taken"
+   ]
+  }
+ },
+ {
+  "id": "D.estilo-indirecto.18#reescribir",
+  "huella": "3fe15c56f77c#reescribir:83b70f4f",
+  "tipo": "clave",
+  "pregunta": {
+   "primera": "“Where did you buy that jacket?” she asked me.",
+   "palabra": "WHERE",
+   "segunda": "She asked me ___ that jacket.",
+   "limite": "as needed"
+  },
+  "clave": {
+   "correctas": [
+    "where I had bought",
+    "where I bought"
+   ]
+  }
+ },
+ {
+  "id": "D.estilo-indirecto.19#reescribir",
+  "huella": "2007ee2ccedd#reescribir:244fa9ea",
+  "tipo": "clave",
+  "pregunta": {
+   "primera": "“I won’t lend you my car,” my dad said.",
+   "palabra": "REFUSED",
+   "segunda": "My dad ___ me his car.",
+   "limite": "as needed"
+  },
+  "clave": {
+   "correctas": [
+    "refused to lend"
+   ]
+  }
+ },
+ {
+  "id": "D.wish.0#elegir",
+  "huella": "1c3ff60efe37#elegir:343e78c4",
+  "tipo": "elegir",
+  "pregunta": {
+   "frase": "I don’t have a car. I wish I ___ one.",
+   "opciones": [
+    "had",
+    "have",
+    "would have",
+    "will have"
+   ]
+  },
+  "clave": {
+   "buena": "had"
+  }
+ },
+ {
+  "id": "D.wish.1#elegir",
+  "huella": "04ec07629f4f#elegir:8b8adc72",
+  "tipo": "elegir",
+  "pregunta": {
+   "frase": "I failed the exam. I wish I ___ harder.",
+   "opciones": [
+    "had studied",
+    "studied",
+    "would study",
+    "have studied"
+   ]
+  },
+  "clave": {
+   "buena": "had studied"
+  }
+ },
+ {
+  "id": "D.wish.2#elegir",
+  "huella": "0d3ac63fc0cf#elegir:3e1c6768",
+  "tipo": "elegir",
+  "pregunta": {
+   "frase": "My neighbour plays loud music every night. I wish he ___ it down.",
+   "opciones": [
+    "would turn",
+    "turns",
+    "has turned",
+    "is turning"
+   ]
+  },
+  "clave": {
+   "buena": "would turn"
+  }
+ },
+ {
+  "id": "D.wish.3#elegir",
+  "huella": "d5f68725b997#elegir:6d9d14bb",
+  "tipo": "elegir",
+  "pregunta": {
+   "frase": "I wish I ___ taller. I could play basketball better.",
+   "opciones": [
+    "were",
+    "am",
+    "would be",
+    "will be"
+   ]
+  },
+  "clave": {
+   "buena": "were"
+  }
+ },
+ {
+  "id": "D.wish.4#elegir",
+  "huella": "5507a00f3a02#elegir:57954246",
+  "tipo": "elegir",
+  "pregunta": {
+   "frase": "If only I ___ that email! Now my boss is angry.",
+   "opciones": [
+    "hadn’t sent",
+    "didn’t send",
+    "wouldn’t send",
+    "haven’t sent"
+   ]
+  },
+  "clave": {
+   "buena": "hadn’t sent"
+  }
+ },
+ {
+  "id": "D.wish.5#elegir",
+  "huella": "6ed6216f15c7#elegir:6fc892cd",
+  "tipo": "elegir",
+  "pregunta": {
+   "frase": "I wish I ___ speak Chinese. It would help me at work.",
+   "opciones": [
+    "could",
+    "can",
+    "will",
+    "would"
+   ]
+  },
+  "clave": {
+   "buena": "could"
+  }
+ },
+ {
+  "id": "D.wish.6#elegir",
+  "huella": "b62f1f6b84d6#elegir:33f942a9",
+  "tipo": "elegir",
+  "pregunta": {
+   "frase": "It’s been raining all week. I wish it ___.",
+   "opciones": [
+    "would stop",
+    "stops",
+    "will stop",
+    "has stopped"
+   ]
+  },
+  "clave": {
+   "buena": "would stop"
+  }
+ },
+ {
+  "id": "D.wish.7#elegir",
+  "huella": "5165de17a5b7#elegir:a6b9d336",
+  "tipo": "elegir",
+  "pregunta": {
+   "frase": "You’re 25! It’s high time you ___ a job.",
+   "opciones": [
+    "got",
+    "will get",
+    "have got",
+    "getting"
+   ]
+  },
+  "clave": {
+   "buena": "got"
+  }
+ },
+ {
+  "id": "D.wish.8#elegir",
+  "huella": "06cc75e56cb9#elegir:a20ae329",
+  "tipo": "elegir",
+  "pregunta": {
+   "frase": "I’d rather you ___ smoke in the house.",
+   "opciones": [
+    "didn’t",
+    "won’t",
+    "wouldn’t",
+    "not to"
+   ]
+  },
+  "clave": {
+   "buena": "didn’t"
+  }
+ },
+ {
+  "id": "D.wish.9#elegir",
+  "huella": "f6fbb4e23625#elegir:b4f8762b",
+  "tipo": "elegir",
+  "pregunta": {
+   "frase": "She wishes she ___ to the party last night, but she was ill.",
+   "opciones": [
+    "had gone",
+    "went",
+    "would go",
+    "has gone"
+   ]
+  },
+  "clave": {
+   "buena": "had gone"
+  }
+ },
+ {
+  "id": "D.wish.10#elegir",
+  "huella": "c254aebed2df#elegir:d61ea505",
+  "tipo": "elegir",
+  "pregunta": {
+   "frase": "I wish you ___ leaving your clothes on the floor!",
+   "opciones": [
+    "would stop",
+    "stop",
+    "will stop",
+    "are stopping"
+   ]
+  },
+  "clave": {
+   "buena": "would stop"
+  }
+ },
+ {
+  "id": "D.wish.11#elegir",
+  "huella": "fa7352739585#elegir:c4565a54",
+  "tipo": "elegir",
+  "pregunta": {
+   "frase": "Do you ever wish you ___ in a big city instead of a village?",
+   "opciones": [
+    "lived",
+    "live",
+    "will live",
+    "would live"
+   ]
+  },
+  "clave": {
+   "buena": "lived"
+  }
+ },
+ {
+  "id": "D.wish.12#elegir",
+  "huella": "a5a354e6116b#elegir:e0390504",
+  "tipo": "elegir",
+  "pregunta": {
+   "frase": "If only we ___ more time! The exam starts in five minutes.",
+   "opciones": [
+    "had",
+    "have",
+    "will have",
+    "would have"
+   ]
+  },
+  "clave": {
+   "buena": "had"
+  }
+ },
+ {
+  "id": "D.wish.13#elegir",
+  "huella": "bbaad7fcb091#elegir:2de3c90a",
+  "tipo": "elegir",
+  "pregunta": {
+   "frase": "I wish I ___ to him like that yesterday. Now he won’t speak to me.",
+   "opciones": [
+    "hadn’t spoken",
+    "didn’t speak",
+    "wouldn’t speak",
+    "haven’t spoken"
+   ]
+  },
+  "clave": {
+   "buena": "hadn’t spoken"
+  }
+ },
+ {
+  "id": "D.wish.14#elegir",
+  "huella": "fead4eb5f861#elegir:542fb67f",
+  "tipo": "elegir",
+  "pregunta": {
+   "frase": "I’d rather ___ at home tonight, if you don’t mind.",
+   "opciones": [
+    "stay",
+    "to stay",
+    "stayed",
+    "staying"
+   ]
+  },
+  "clave": {
+   "buena": "stay"
+  }
+ },
+ {
+  "id": "D.wish.15#reescribir",
+  "huella": "28906bf27ea8#reescribir:068c7948",
+  "tipo": "clave",
+  "pregunta": {
+   "primera": "I’m sorry I didn’t go to your party.",
+   "palabra": "WISH",
+   "segunda": "I ___ to your party.",
+   "limite": "as needed"
+  },
+  "clave": {
+   "correctas": [
+    "wish I had gone",
+    "wish I had been",
+    "wish I’d been",
+    "wish I had come",
+    "wish I’d come",
+    "wish I’d gone"
+   ]
+  }
+ },
+ {
+  "id": "D.wish.16#reescribir",
+  "huella": "8a8b883a4d4c#reescribir:724de30e",
+  "tipo": "clave",
+  "pregunta": {
+   "primera": "It’s a pity I can’t drive.",
+   "palabra": "ONLY",
+   "segunda": "If ___ drive.",
+   "limite": "as needed"
+  },
+  "clave": {
+   "correctas": [
+    "only I could",
+    "only I were able to",
+    "only I was able to",
+    "only I knew how to"
+   ]
+  }
+ },
+ {
+  "id": "D.wish.17#reescribir",
+  "huella": "fa216d0c32c9#reescribir:0e4ccfdf",
+  "tipo": "clave",
+  "pregunta": {
+   "primera": "My brother keeps taking my things. It’s so annoying.",
+   "palabra": "WOULD",
+   "segunda": "I wish my brother ___ taking my things.",
+   "limite": "as needed"
+  },
+  "clave": {
+   "correctas": [
+    "would stop",
+    "would quit"
+   ]
+  }
+ },
+ {
+  "id": "D.wish.18#reescribir",
+  "huella": "d3c143400c5a#reescribir:971c1f5b",
+  "tipo": "clave",
+  "pregunta": {
+   "primera": "It’s late: you should go to bed now.",
+   "palabra": "TIME",
+   "segunda": "It’s ___ to bed.",
+   "limite": "as needed"
+  },
+  "clave": {
+   "correctas": [
+    "time you went",
+    "about time you went",
+    "time that you went",
+    "high time that you went",
+    "time to go",
+    "high time you went",
+    "time for you to go"
+   ]
+  }
+ },
+ {
+  "id": "D.wish.19#reescribir",
+  "huella": "5eb5e7a79a7d#reescribir:bcd8f61f",
+  "tipo": "clave",
+  "pregunta": {
+   "primera": "I’d prefer you not to tell anyone.",
+   "palabra": "RATHER",
+   "segunda": "I’d ___ anyone.",
+   "limite": "as needed"
+  },
+  "clave": {
+   "correctas": [
+    "rather you didn’t tell",
+    "rather you did not tell"
+   ]
+  }
+ },
+ {
+  "id": "D.wish.20#reescribir",
+  "huella": "72e66964f936#reescribir:09ef0dde",
+  "tipo": "clave",
+  "pregunta": {
+   "primera": "I regret not taking that job.",
+   "palabra": "WISH",
+   "segunda": "I ___ that job.",
+   "limite": "as needed"
+  },
+  "clave": {
+   "correctas": [
+    "wish I had taken",
+    "wish I had accepted",
+    "wish I’d accepted",
+    "wish I’d taken"
+   ]
+  }
+ },
+ {
+  "id": "D.relativos.0#elegir",
+  "huella": "d33bda07d1f4#elegir:bd465c76",
+  "tipo": "elegir",
+  "pregunta": {
+   "frase": "The woman ___ lives next door is a nurse.",
+   "opciones": [
+    "who",
+    "which",
+    "whose",
+    "where"
+   ]
+  },
+  "clave": {
+   "buena": "who"
+  }
+ },
+ {
+  "id": "D.relativos.1#elegir",
+  "huella": "bf7f8da4193a#elegir:7209cbf7",
+  "tipo": "elegir",
+  "pregunta": {
+   "frase": "That’s the boy ___ father is a famous chef.",
+   "opciones": [
+    "whose",
+    "who",
+    "who’s",
+    "which"
+   ]
+  },
+  "clave": {
+   "buena": "whose"
+  }
+ },
+ {
+  "id": "D.relativos.2#elegir",
+  "huella": "d17059e26878#elegir:18ee920b",
+  "tipo": "elegir",
+  "pregunta": {
+   "frase": "This is the village ___ my grandparents were born.",
+   "opciones": [
+    "where",
+    "which",
+    "when",
+    "who"
+   ]
+  },
+  "clave": {
+   "buena": "where"
+  }
+ },
+ {
+  "id": "D.relativos.3#elegir",
+  "huella": "7217a08931a1#elegir:80b08a53",
+  "tipo": "elegir",
+  "pregunta": {
+   "frase": "I’ll never forget the day ___ I met your mother.",
+   "opciones": [
+    "when",
+    "where",
+    "which",
+    "whose"
+   ]
+  },
+  "clave": {
+   "buena": "when"
+  }
+ },
+ {
+  "id": "D.relativos.4#elegir",
+  "huella": "c838f05b3cf0#elegir:2faba5ce",
+  "tipo": "elegir",
+  "pregunta": {
+   "frase": "My laptop, ___ I bought last year, has already broken.",
+   "opciones": [
+    "which",
+    "that",
+    "what",
+    "who"
+   ]
+  },
+  "clave": {
+   "buena": "which"
+  }
+ },
+ {
+  "id": "D.relativos.5#elegir",
+  "huella": "f5bca5c2b60e#elegir:3cb8e4a0",
+  "tipo": "elegir",
+  "pregunta": {
+   "frase": "Madrid, ___ is the capital of Spain, has more than three million people.",
+   "opciones": [
+    "which",
+    "that",
+    "where",
+    "what"
+   ]
+  },
+  "clave": {
+   "buena": "which"
+  }
+ },
+ {
+  "id": "D.relativos.6#elegir",
+  "huella": "d1c68fdc1777#elegir:bd5a9db8",
+  "tipo": "elegir",
+  "pregunta": {
+   "frase": "He failed the exam, ___ surprised everyone.",
+   "opciones": [
+    "which",
+    "that",
+    "what",
+    "who"
+   ]
+  },
+  "clave": {
+   "buena": "which"
+  }
+ },
+ {
+  "id": "D.relativos.7#elegir",
+  "huella": "c04991784f2d#elegir:9924f391",
+  "tipo": "elegir",
+  "pregunta": {
+   "frase": "___ I need now is a long holiday.",
+   "opciones": [
+    "What",
+    "That",
+    "Which",
+    "Who"
+   ]
+  },
+  "clave": {
+   "buena": "What"
+  }
+ },
+ {
+  "id": "D.relativos.8#elegir",
+  "huella": "b5a0eb59086a#elegir:7901cd0b",
+  "tipo": "elegir",
+  "pregunta": {
+   "frase": "The film ___ last night was really boring.",
+   "opciones": [
+    "we saw",
+    "what we saw",
+    "we saw it",
+    "which we saw it"
+   ]
+  },
+  "clave": {
+   "buena": "we saw"
+  }
+ },
+ {
+  "id": "D.relativos.9#elegir",
+  "huella": "4dff9e6044ef#elegir:1e6372fc",
+  "tipo": "elegir",
+  "pregunta": {
+   "frase": "This is the house ___ I grew up.",
+   "opciones": [
+    "in which",
+    "which",
+    "in that",
+    "where in"
+   ]
+  },
+  "clave": {
+   "buena": "in which"
+  }
+ },
+ {
+  "id": "D.relativos.10#elegir",
+  "huella": "c17a958c30c6#elegir:b45a57c1",
+  "tipo": "elegir",
+  "pregunta": {
+   "frase": "My brother, ___ you met at my party, is getting married.",
+   "opciones": [
+    "who",
+    "that",
+    "which",
+    "whose"
+   ]
+  },
+  "clave": {
+   "buena": "who"
+  }
+ },
+ {
+  "id": "D.relativos.11#elegir",
+  "huella": "29caeff9c1cc#elegir:bc3abecd",
+  "tipo": "elegir",
+  "pregunta": {
+   "frase": "The person to ___ I spoke was very helpful.",
+   "opciones": [
+    "whom",
+    "who",
+    "that",
+    "which"
+   ]
+  },
+  "clave": {
+   "buena": "whom"
+  }
+ },
+ {
+  "id": "D.relativos.12#elegir",
+  "huella": "379de48df5a3#elegir:a81e5c74",
+  "tipo": "elegir",
+  "pregunta": {
+   "frase": "Is there a shop near here ___ sells stamps?",
+   "opciones": [
+    "that",
+    "where",
+    "what",
+    "who"
+   ]
+  },
+  "clave": {
+   "buena": "that"
+  }
+ },
+ {
+  "id": "D.relativos.13#elegir",
+  "huella": "6e4614d7d072#elegir:f836be66",
+  "tipo": "elegir",
+  "pregunta": {
+   "frase": "The reason ___ I called is to invite you to dinner.",
+   "opciones": [
+    "why",
+    "which",
+    "what",
+    "where"
+   ]
+  },
+  "clave": {
+   "buena": "why"
+  }
+ },
+ {
+  "id": "D.relativos.14#reescribir",
+  "huella": "f770e1094f75#reescribir:d6dfff98",
+  "tipo": "clave",
+  "pregunta": {
+   "primera": "I met a girl. Her brother plays for Real Madrid.",
+   "palabra": "WHOSE",
+   "segunda": "I met a girl ___ plays for Real Madrid.",
+   "limite": "as needed"
+  },
+  "clave": {
+   "correctas": [
+    "whose brother"
+   ]
+  }
+ },
+ {
+  "id": "D.relativos.15#reescribir",
+  "huella": "933bcaf15b56#reescribir:6ca88a2c",
+  "tipo": "clave",
+  "pregunta": {
+   "primera": "That’s the hotel. We stayed there last summer.",
+   "palabra": "WHERE",
+   "segunda": "That’s the hotel ___ last summer.",
+   "limite": "as needed"
+  },
+  "clave": {
+   "correctas": [
+    "where we stayed"
+   ]
+  }
+ },
+ {
+  "id": "D.relativos.16#reescribir",
+  "huella": "6fd3c3f73e9a#reescribir:425bd994",
+  "tipo": "clave",
+  "pregunta": {
+   "primera": "My aunt is a doctor. She lives in Paris.",
+   "palabra": "WHO",
+   "segunda": "My aunt, ___ in Paris, is a doctor.",
+   "limite": "as needed"
+  },
+  "clave": {
+   "correctas": [
+    "who lives"
+   ]
+  }
+ },
+ {
+  "id": "D.relativos.17#reescribir",
+  "huella": "164199a314f6#reescribir:5bcfc080",
+  "tipo": "clave",
+  "pregunta": {
+   "primera": "She didn’t call me, and that made me angry.",
+   "palabra": "WHICH",
+   "segunda": "She didn’t call me, ___ me angry.",
+   "limite": "as needed"
+  },
+  "clave": {
+   "correctas": [
+    "which made"
+   ]
+  }
+ },
+ {
+  "id": "D.relativos.18#reescribir",
+  "huella": "72469f69c8af#reescribir:f63cdfee",
+  "tipo": "clave",
+  "pregunta": {
+   "primera": "I want some peace and quiet.",
+   "palabra": "WHAT",
+   "segunda": "Some peace and quiet is ___ .",
+   "limite": "as needed"
+  },
+  "clave": {
+   "correctas": [
+    "what I want",
+    "what I would like",
+    "what I’d like",
+    "what I need"
+   ]
+  }
+ },
+ {
+  "id": "D.relativos.19#reescribir",
+  "huella": "e85a9fcfc6a9#reescribir:1fffaaf4",
+  "tipo": "clave",
+  "pregunta": {
+   "primera": "I spoke to a man. He was very kind.",
+   "palabra": "WHOM",
+   "segunda": "The man to ___ was very kind.",
+   "limite": "as needed"
+  },
+  "clave": {
+   "correctas": [
+    "whom I spoke",
+    "whom I talked",
+    "whom I was speaking",
+    "whom I was talking"
+   ]
+  }
+ },
+ {
+  "id": "D.modales.0#elegir",
+  "huella": "7c03c5ac1dcd#elegir:6bc6a0a9",
+  "tipo": "elegir",
+  "pregunta": {
+   "frase": "You ___ use your phone during the exam. It’s forbidden.",
+   "opciones": [
+    "mustn’t",
+    "don’t have to",
+    "needn’t",
+    "shouldn’t have"
+   ]
+  },
+  "clave": {
+   "buena": "mustn’t"
+  }
+ },
+ {
+  "id": "D.modales.1#elegir",
+  "huella": "89f57752d463#elegir:38b1466d",
+  "tipo": "elegir",
+  "pregunta": {
+   "frase": "Tomorrow is Sunday, so I ___ get up early.",
+   "opciones": [
+    "don’t have to",
+    "mustn’t",
+    "can’t",
+    "shouldn’t have"
+   ]
+  },
+  "clave": {
+   "buena": "don’t have to"
+  }
+ },
+ {
+  "id": "D.modales.2#elegir",
+  "huella": "3f91a38fcaa2#elegir:9795341d",
+  "tipo": "elegir",
+  "pregunta": {
+   "frase": "He’s been working all day. He ___ be exhausted.",
+   "opciones": [
+    "must",
+    "can’t",
+    "mustn’t",
+    "should have"
+   ]
+  },
+  "clave": {
+   "buena": "must"
+  }
+ },
+ {
+  "id": "D.modales.3#elegir",
+  "huella": "34b2468b8b47#elegir:11811fab",
+  "tipo": "elegir",
+  "pregunta": {
+   "frase": "That ___ be Laura. She’s in London this week.",
+   "opciones": [
+    "can’t",
+    "must",
+    "mustn’t",
+    "has to"
+   ]
+  },
+  "clave": {
+   "buena": "can’t"
+  }
+ },
+ {
+  "id": "D.modales.4#elegir",
+  "huella": "a8a368afcd3c#elegir:120c66b4",
+  "tipo": "elegir",
+  "pregunta": {
+   "frase": "You look ill. You ___ see a doctor.",
+   "opciones": [
+    "should",
+    "mustn’t",
+    "can’t",
+    "needn’t"
+   ]
+  },
+  "clave": {
+   "buena": "should"
+  }
+ },
+ {
+  "id": "D.modales.5#elegir",
+  "huella": "2bf7a8b4209b#elegir:ec14bfcb",
+  "tipo": "elegir",
+  "pregunta": {
+   "frase": "I failed. I ___ studied more.",
+   "opciones": [
+    "should have",
+    "must have",
+    "can’t have",
+    "might"
+   ]
+  },
+  "clave": {
+   "buena": "should have"
+  }
+ },
+ {
+  "id": "D.modales.6#elegir",
+  "huella": "0deb6ccceb25#elegir:1d9c1b12",
+  "tipo": "elegir",
+  "pregunta": {
+   "frase": "She didn’t answer the phone. She ___ been asleep.",
+   "opciones": [
+    "might have",
+    "could",
+    "can’t be",
+    "must"
+   ]
+  },
+  "clave": {
+   "buena": "might have"
+  }
+ },
+ {
+  "id": "D.modales.7#elegir",
+  "huella": "41317e6ac039#elegir:28ea4322",
+  "tipo": "elegir",
+  "pregunta": {
+   "frase": "The streets are wet. It ___ rained last night.",
+   "opciones": [
+    "must have",
+    "can’t have",
+    "should have",
+    "must"
+   ]
+  },
+  "clave": {
+   "buena": "must have"
+  }
+ },
+ {
+  "id": "D.modales.8#elegir",
+  "huella": "5d97029490d5#elegir:b66632db",
+  "tipo": "elegir",
+  "pregunta": {
+   "frase": "He ___ stolen the money. He was with me all evening.",
+   "opciones": [
+    "can’t have",
+    "must have",
+    "should have",
+    "mustn’t have"
+   ]
+  },
+  "clave": {
+   "buena": "can’t have"
+  }
+ },
+ {
+  "id": "D.modales.9#elegir",
+  "huella": "e5721d847597#elegir:3b7e11e9",
+  "tipo": "elegir",
+  "pregunta": {
+   "frase": "The fire spread quickly, but everyone ___ escape.",
+   "opciones": [
+    "managed to",
+    "could",
+    "can",
+    "might"
+   ]
+  },
+  "clave": {
+   "buena": "managed to"
+  }
+ },
+ {
+  "id": "D.modales.10#elegir",
+  "huella": "6d468b652bbc#elegir:8db8117b",
+  "tipo": "elegir",
+  "pregunta": {
+   "frase": "You ___ have bought bread. We already had some.",
+   "opciones": [
+    "needn’t",
+    "mustn’t",
+    "don’t need",
+    "didn’t"
+   ]
+  },
+  "clave": {
+   "buena": "needn’t"
+  }
+ },
+ {
+  "id": "D.modales.11#elegir",
+  "huella": "95b16bdcbfaa#elegir:1c5a9b37",
+  "tipo": "elegir",
+  "pregunta": {
+   "frase": "When I was five, I ___ swim.",
+   "opciones": [
+    "could",
+    "must",
+    "was able",
+    "managed"
+   ]
+  },
+  "clave": {
+   "buena": "could"
+  }
+ },
+ {
+  "id": "D.modales.12#elegir",
+  "huella": "5804a6d5e018#elegir:10e889da",
+  "tipo": "elegir",
+  "pregunta": {
+   "frase": "In my school we ___ wear a uniform. It’s the rule.",
+   "opciones": [
+    "have to",
+    "mustn’t",
+    "don’t have to",
+    "should have"
+   ]
+  },
+  "clave": {
+   "buena": "have to"
+  }
+ },
+ {
+  "id": "D.modales.13#elegir",
+  "huella": "bda9d146c91d#elegir:ead73a38",
+  "tipo": "elegir",
+  "pregunta": {
+   "frase": "I’m not sure where Tom is. He ___ be at the gym.",
+   "opciones": [
+    "might",
+    "must",
+    "can’t",
+    "should have"
+   ]
+  },
+  "clave": {
+   "buena": "might"
+  }
+ },
+ {
+  "id": "D.modales.14#elegir",
+  "huella": "0d12bab26a84#elegir:02d22d63",
+  "tipo": "elegir",
+  "pregunta": {
+   "frase": "You ___ to apologise. It wasn’t your fault.",
+   "opciones": [
+    "don’t need",
+    "mustn’t",
+    "needn’t",
+    "shouldn’t"
+   ]
+  },
+  "clave": {
+   "buena": "don’t need"
+  }
+ },
+ {
+  "id": "D.modales.15#reescribir",
+  "huella": "a057a4a466cd#reescribir:debdd966",
+  "tipo": "clave",
+  "pregunta": {
+   "primera": "I’m sure she forgot about the meeting.",
+   "palabra": "MUST",
+   "segunda": "She ___ about the meeting.",
+   "limite": "as needed"
+  },
+  "clave": {
+   "correctas": [
+    "must have forgotten"
+   ]
+  }
+ },
+ {
+  "id": "D.modales.16#reescribir",
+  "huella": "3ddc789142cf#reescribir:d0a13e71",
+  "tipo": "clave",
+  "pregunta": {
+   "primera": "It’s impossible that he saw us. It was too dark.",
+   "palabra": "HAVE",
+   "segunda": "He ___ us. It was too dark.",
+   "limite": "as needed"
+  },
+  "clave": {
+   "correctas": [
+    "can’t have seen",
+    "cannot have seen",
+    "couldn’t have seen",
+    "could not have seen"
+   ]
+  }
+ },
+ {
+  "id": "D.modales.17#reescribir",
+  "huella": "f87b8c4d3f73#reescribir:36b8a7ec",
+  "tipo": "clave",
+  "pregunta": {
+   "primera": "It was a mistake to shout at him, but you did.",
+   "palabra": "HAVE",
+   "segunda": "You ___ at him.",
+   "limite": "as needed"
+  },
+  "clave": {
+   "correctas": [
+    "shouldn’t have shouted",
+    "should not have shouted",
+    "ought not to have shouted",
+    "shouldn’t have yelled",
+    "should not have yelled"
+   ]
+  }
+ },
+ {
+  "id": "D.modales.18#reescribir",
+  "huella": "4d140924d0be#reescribir:c34d0187",
+  "tipo": "clave",
+  "pregunta": {
+   "primera": "It isn’t necessary to wear a tie.",
+   "palabra": "HAVE",
+   "segunda": "You ___ wear a tie.",
+   "limite": "as needed"
+  },
+  "clave": {
+   "correctas": [
+    "don’t have to",
+    "do not have to"
+   ]
+  }
+ },
+ {
+  "id": "D.modales.19#reescribir",
+  "huella": "af8fc3fefc33#reescribir:95b74e47",
+  "tipo": "clave",
+  "pregunta": {
+   "primera": "Perhaps they missed the bus.",
+   "palabra": "MIGHT",
+   "segunda": "They ___ the bus.",
+   "limite": "as needed"
+  },
+  "clave": {
+   "correctas": [
+    "might have missed"
+   ]
+  }
+ },
+ {
+  "id": "D.modales.20#reescribir",
+  "huella": "8d8f63b324ec#reescribir:a3a9f09a",
+  "tipo": "clave",
+  "pregunta": {
+   "primera": "It is forbidden to take photos in the museum.",
+   "palabra": "ALLOWED",
+   "segunda": "You ___ take photos in the museum.",
+   "limite": "as needed"
+  },
+  "clave": {
+   "correctas": [
+    "aren’t allowed to",
+    "are not allowed to",
+    "’re not allowed to"
+   ]
+  }
+ }
+]
