@@ -463,6 +463,11 @@ y apagar la app) y recorrido en móvil con un iframe de 390 px dentro de la pest
 Sin errores; dos detalles para Adam (Mis palabras / My words y el texto del buscador cortado). Marcas en
 tandas/alrededor-v32.json.
 
+ADAM (23/12): «que solo cuenten las contestadas, y publica». Hecho: el +10 del día cuenta total − vacías
+(servidor/clasificacion.mjs, con prueba). PUBLICADO master bd0acfd3 (con el Luke de otra sesión unido), Pages comprobado.
+FALTA: que el servidor 4180 (sale de english-lab-t-vocabulario) coja el cambio de la clasificación: pedir el sí de Adam
+para actualizar esa carpeta y reiniciarlo.
+
 SIGUIENTE: BLOQUE 8 (que no vuelva a pasar), vuelta 33: el comando único de antes de publicar, la regla en el CLAUDE.md
 del proyecto y leer primero los avisos de la bandera al abrir una sesión de English Lab.
 
