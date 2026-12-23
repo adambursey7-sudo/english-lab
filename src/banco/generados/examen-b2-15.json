@@ -368,8 +368,8 @@
     ],
     "explica": {
      "error": {
-      "en": "'Such' or 'in' look possible, but they do not join with 'that they know'.",
-      "es": "'Such' o 'in' parecen posibles, pero no se unen con 'that they know'."
+      "en": "'Such' or 'in' look possible, but 'such that' and 'in that' do not express a purpose here.",
+      "es": "'Such' o 'in' parecen posibles, pero 'such that' e 'in that' no expresan finalidad aquí."
      },
      "regla": {
       "en": "'So that' introduces a purpose.",
@@ -2276,7 +2276,8 @@
     "n": 7,
     "tipo": "palabra",
     "correctas": [
-     "insult"
+     "insult",
+     "offend"
     ],
     "maxPalabras": 1,
     "explica": {

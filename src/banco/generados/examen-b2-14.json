@@ -481,11 +481,11 @@
       "es": "El verbo «recommend» va con adverbios como «highly» y «strongly»."
      },
      "correcto": {
-      "en": "The answer is 'highly': 'I can highly recommend it' ends the text with a strong opinion.",
-      "es": "La respuesta es «highly»: «I can highly recommend it» cierra el texto con una opinión firme."
+      "en": "The answer is 'highly': 'I can highly recommend it' gives a strong opinion near the end of the text.",
+      "es": "La respuesta es «highly»: «I can highly recommend it» da una opinión firme casi al final del texto."
      }
     },
-    "explicacion": "The verb 'recommend' goes with adverbs such as 'highly' and 'strongly'. The answer is 'highly': 'I can highly recommend it' ends the text with a strong opinion."
+    "explicacion": "The verb 'recommend' goes with adverbs such as 'highly' and 'strongly'. The answer is 'highly': 'I can highly recommend it' gives a strong opinion near the end of the text."
    },
    {
     "n": 8,
@@ -755,7 +755,8 @@
     "inicio": "Kemal's dining table",
     "fin": "by a neighbour at the moment.",
     "correctas": [
-     "is being repaired"
+     "is being repaired",
+     "is being fixed"
     ],
     "explica": {
      "error": {
@@ -2246,19 +2247,19 @@
     "maxPalabras": 1,
     "explica": {
      "error": {
-      "en": "Students write 'money', because it is mentioned first, but the speaker says that this was not what she heard.",
-      "es": "Se escribe «money», porque se menciona primero, pero la ponente dice que no era lo que oyeron."
+      "en": "Students write 'money', because it is mentioned first, but the speaker says that this was not what they heard.",
+      "es": "Se escribe «money», porque se menciona primero, pero quien habla dice que no era lo que oyeron."
      },
      "regla": {
-      "en": "The sentence says 'not money', so the answer is the thing that comes after 'but'.",
-      "es": "La frase dice «not money», así que la respuesta es lo que viene tras «but»."
+      "en": "The sentence says 'not money', so listen for what the speaker names after rejecting money: 'The greatest worry was…'.",
+      "es": "La frase dice «not money», así que escucha lo que se nombra después de descartar el dinero: «The greatest worry was…»."
      },
      "correcto": {
       "en": "The answer is 'health': 'The greatest worry was health'.",
       "es": "La respuesta es «health»: «The greatest worry was health»."
      }
     },
-    "explicacion": "The sentence says 'not money', so the answer is the thing that comes after 'but'. The answer is 'health': 'The greatest worry was health'."
+    "explicacion": "The sentence says 'not money', so listen for what the speaker names after rejecting money: 'The greatest worry was…'. The answer is 'health': 'The greatest worry was health'."
    },
    {
     "n": 8,
@@ -2916,7 +2917,7 @@
     ],
     "preguntas": [
      "What might the people enjoy about doing these things?",
-     "Do you like cooking for other people? Why, or why not?"
+     "Which of these two places would you prefer to be in? Why?"
     ],
     "segundos": 60,
     "modelo": "A good answer compares the lively public market with the small shared student kitchen. It speculates about enjoying fresh food, chatting with others, sharing a task and learning from each other, and compares the busy, noisy atmosphere of both with phrases like 'both pictures show', 'while', 'in contrast'."

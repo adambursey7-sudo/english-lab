@@ -590,15 +590,15 @@
       "es": "Se escribe «reliable», pero tras «the» y ante «of» hace falta un sustantivo."
      },
      "regla": {
-      "en": "The noun from 'rely' is 'reliability'.",
-      "es": "El sustantivo de «rely» es «reliability»."
+      "en": "The noun from 'reliable' (from 'rely') is 'reliability'.",
+      "es": "El sustantivo de «reliable» (de «rely») es «reliability»."
      },
      "correcto": {
       "en": "'Collectors test the reliability of a pen' because one that leaks cannot be trusted.",
       "es": "«Collectors test the reliability of a pen» porque no te puedes fiar de una pluma que pierde tinta."
      }
     },
-    "explicacion": "The noun from 'rely' is 'reliability'. 'Collectors test the reliability of a pen' because one that leaks cannot be trusted."
+    "explicacion": "The noun from 'reliable' (from 'rely') is 'reliability'. 'Collectors test the reliability of a pen' because one that leaks cannot be trusted."
    },
    {
     "n": 5,
@@ -805,7 +805,8 @@
     "inicio": "The storm",
     "fin": "turn back.",
     "correctas": [
-     "made the cyclists"
+     "made the cyclists",
+     "made the riders"
     ],
     "explica": {
      "error": {
@@ -860,7 +861,9 @@
     "inicio": "The teacher",
     "fin": "their passports for the school trip.",
     "correctas": [
-     "reminded the class to bring"
+     "reminded the class to bring",
+     "reminded the students to bring",
+     "reminded them to bring"
     ],
     "explica": {
      "error": {

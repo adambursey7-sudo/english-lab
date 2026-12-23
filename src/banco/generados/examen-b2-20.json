@@ -479,7 +479,8 @@
     "tipo": "palabra",
     "correctas": [
      "except",
-     "save"
+     "save",
+     "bar"
     ],
     "explica": {
      "error": {
@@ -1570,7 +1571,7 @@
     "enunciado": "You recently saw a free puppet show that a small theatre puts on every Saturday morning. Your local youth website has asked readers to send in reviews of free things to do in the area.\n\nWrite a review of the show. In your review, you should:\n• describe what happens in the show\n• say what you liked and disliked\n• explain who you would recommend it to.\n\nWrite your review in 140–190 words.",
     "minPalabras": 140,
     "maxPalabras": 190,
-    "modelo": "Free Saturday fun at the Little Thread Theatre\n\nEvery Saturday at eleven, a tiny theatre behind the town hall opens its doors for a free puppet show. I went last weekend expecting a children's entertainment, but I left smiling more than I had for weeks.\n\nThe story follows a clumsy puppet gardener who is determined to grow the biggest pumpkin in the village. Everything goes wrong: the rain arrives late, a hungry snail appears, and his neighbour keeps giving him terrible advice. What impressed me most was the puppeteers' skill. They moved the figures so carefully that I forgot I could see their hands.\n\nThere were a few weaknesses. The seats are hard, and the room became uncomfortably warm. The sound system also made some of the jokes difficult to hear at the back.\n\nEven so, I would recommend the show to families, but also to anyone who feels stressed at the end of a long week. Arrive twenty minutes early, because the small room fills up fast, and bring a cushion.",
+    "modelo": "Free Saturday fun at the Little Thread Theatre\n\nEvery Saturday at eleven, a tiny theatre behind the town hall opens its doors for a free puppet show. I went last weekend expecting something just for young children, but I left smiling more than I had for weeks.\n\nThe story follows a clumsy puppet gardener who is determined to grow the biggest pumpkin in the village. Everything goes wrong: the rain arrives late, a hungry snail appears, and his neighbour keeps giving him terrible advice. What impressed me most was the puppeteers' skill. They moved the figures so carefully that I forgot I could see their hands.\n\nThere were a few weaknesses. The seats are hard, and the room became uncomfortably warm. The sound system also made some of the jokes difficult to hear at the back.\n\nEven so, I would recommend the show to families, but also to anyone who feels stressed at the end of a long week. Arrive twenty minutes early, because the small room fills up fast, and bring a cushion.",
     "criterios": [
      "Describes the story or what happens in the show",
      "Gives at least one thing you liked and one you disliked, with reasons",

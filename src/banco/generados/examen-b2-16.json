@@ -244,8 +244,8 @@
       "es": "'Compensate for' significa suplir algo que falta. Fíjate en el 'for' tras el hueco."
      },
      "correcto": {
-      "en": "'it can't compensate for the pleasure of fixing something' means money cannot give that pleasure.",
-      "es": "'it can't compensate for the pleasure of fixing something' quiere decir que el dinero no da ese placer."
+      "en": "'it can't compensate for the pleasure of a good conversation across the counter' means money cannot give that pleasure.",
+      "es": "'it can't compensate for the pleasure of a good conversation across the counter' quiere decir que el dinero no da ese placer."
      },
      "porOpcion": [
       {
@@ -263,7 +263,7 @@
       }
      ]
     },
-    "explicacion": "'Compensate for' means to make up for something lost. Note the 'for' after the gap. 'it can't compensate for the pleasure of fixing something' means money cannot give that pleasure."
+    "explicacion": "'Compensate for' means to make up for something lost. Note the 'for' after the gap. 'it can't compensate for the pleasure of a good conversation across the counter' means money cannot give that pleasure."
    },
    {
     "n": 8,
@@ -281,8 +281,8 @@
       "es": "'Preserve' significa conservar algo antiguo, como el 'heritage'."
      },
      "correcto": {
-      "en": "The street should 'preserve the shop as part of its heritage'.",
-      "es": "La calle debería 'preserve the shop as part of its heritage'."
+      "en": "The council should 'preserve the shop as part of its heritage'.",
+      "es": "El ayuntamiento debería 'preserve the shop as part of its heritage'."
      },
      "porOpcion": [
       null,
@@ -300,7 +300,7 @@
       }
      ]
     },
-    "explicacion": "'Preserve' means to keep something old safe, as in 'heritage'. The street should 'preserve the shop as part of its heritage'."
+    "explicacion": "'Preserve' means to keep something old safe, as in 'heritage'. The council should 'preserve the shop as part of its heritage'."
    }
   ],
   "examen": "b2",
@@ -369,8 +369,8 @@
     ],
     "explica": {
      "error": {
-      "en": "Students write 'with', but then the sentence would say that the neighbours' help was not needed.",
-      "es": "Se escribe 'with', pero entonces la frase diría que la ayuda de los vecinos no hacía falta."
+      "en": "Students write 'with', but 'would never have managed with' their help makes no sense: the help is what made it possible.",
+      "es": "Se escribe 'with', pero «would never have managed with» su ayuda no tiene sentido: esa ayuda es lo que lo hizo posible."
      },
      "regla": {
       "en": "'Would never have managed without + noun' says that you needed that thing to succeed.",
@@ -561,7 +561,8 @@
     "tipo": "palabra",
     "raiz": "SURPRISE",
     "correctas": [
-     "surprisingly"
+     "surprisingly",
+     "unsurprisingly"
     ],
     "explica": {
      "error": {
@@ -865,7 +866,8 @@
     "inicio": "It was",
     "fin": "novel that Matteo needed a month to finish it.",
     "correctas": [
-     "such a long"
+     "such a long",
+     "such a lengthy"
     ],
     "explica": {
      "error": {
@@ -1545,7 +1547,7 @@
     "enunciado": "In your English class you have been talking about sleep and young people. Now, your English teacher has asked you to write an essay.\n\n\"Many teenagers do not sleep enough, and the habits they have in the evening at home are the main reason.\" Do you agree?\n\nNotes. Write about:\n1. what teenagers do in the hour before bed\n2. noise and light in their bedrooms\n3. ………… (your own idea)\n\nWrite your essay in 140–190 words.",
     "minPalabras": 140,
     "maxPalabras": 190,
-    "modelo": "It is often said that teenagers sleep too little because of what they do in the evening. In my opinion, this is partly true, although it is not the whole story.\n\nFirst, the hour before bed matters a great deal. Many young people watch videos or chat with friends until they feel sleepy, but their brains stay busy, so they fall asleep late. A quiet routine, such as reading or listening to calm music, would help them relax.\n\nSecond, the bedroom itself can be a problem. Street noise, a bright lamp or a blinking charger can wake a person without them noticing. Thick curtains and a dark, quiet room make deep sleep much easier.\n\nHowever, evening habits are not the only reason. Early school start times and a lot of homework also force teenagers to go to bed later than they should, whatever their routines are.\n\nTo sum up, good habits can improve sleep, but families and schools must also take responsibility. If both sides make small changes, teenagers will feel less tired and more ready to learn.",
+    "modelo": "It is often said that teenagers sleep too little because of what they do in the evening. In my opinion, this is partly true, although it is not the whole story.\n\nFirst, the hour before bed matters a great deal. Many young people watch videos or chat with friends until they feel sleepy, but their brains stay busy, so they fall asleep late. A quiet routine, such as reading or listening to calm music, would help them relax.\n\nSecond, the bedroom itself can be a problem. Street noise, a bright lamp or a blinking charger can wake a person without them noticing. Thick curtains and a dark, quiet room make deep sleep much easier.\n\nHowever, evening habits are not the only reason. A lot of homework also keeps teenagers up late, and early school start times make them get up before they have rested enough, whatever their routines are.\n\nTo sum up, good habits can improve sleep, but families and schools must also take responsibility. If both sides make small changes, teenagers will feel less tired and more ready to learn.",
     "criterios": [
      "Gives a clear opinion on the statement and keeps it throughout the essay",
      "Covers note 1 (the hour before bed) and note 2 (noise and light) with reasons or examples",
@@ -1589,7 +1591,7 @@
     "enunciado": "Your head teacher has asked students for ideas on how to use an empty room next to the gym.\n\nWrite a letter to the head teacher proposing one use for the room. Explain why it is needed and how it would work.\n\nWrite your letter in 140–190 words.",
     "minPalabras": 140,
     "maxPalabras": 190,
-    "modelo": "Dear Head Teacher,\n\nI am writing to suggest a use for the empty room beside the gym. In my opinion, it could become a quiet study room that students may use at lunchtime and after lessons.\n\nMany of us find it hard to concentrate at home, where brothers, sisters or televisions are often noisy. The corridors and the canteen are also too busy to work in. A calm room with tables and good lighting would give us a real place to revise and finish projects.\n\nI imagine a simple system. Students would sign in at the door, and a teacher on duty would make sure the room stays silent. Older students could take turns to keep it tidy. The furniture could come from the old classroom store, so the cost would be very small.\n\nI believe the room would help students of all ages, especially those preparing for tests. If you agree, I would be happy to organise a trial of two weeks and report the results to you.\n\nThank you for considering my idea.\n\nYours sincerely",
+    "modelo": "Dear Head Teacher,\n\nI am writing to suggest a use for the empty room beside the gym. In my opinion, it could become a quiet study room that students may use at lunchtime and after lessons.\n\nMany of us find it hard to concentrate at home, where brothers, sisters or televisions are often noisy. The corridors and the canteen are also too busy to work in. A calm room with tables and good lighting would give us a real place to revise and finish projects.\n\nI imagine a simple system. Students would sign in at the door, and a teacher on duty would make sure the room stays silent. Older students could take turns to keep it tidy. The furniture could come from the old classroom store, so the cost would be very small.\n\nI believe the room would help students of all ages, especially those preparing for tests. If you agree, I would be happy to organise a trial of two weeks and report the results to you.\n\nThank you for considering my idea.\n\nYours faithfully",
     "criterios": [
      "Uses a suitable letter format with a greeting, a clear purpose and a polite ending",
      "Proposes one use for the room and gives reasons why it is needed",
@@ -2736,8 +2738,8 @@
       "es": "Fíjate en quién tiene cada opinión: la de los compañeros y la suya son distintas."
      },
      "correcto": {
-      "en": "A is right: 'leave whatever shows its age'.",
-      "es": "A es correcta: 'leave whatever shows its age'."
+      "en": "B is right: 'leave whatever shows its age'.",
+      "es": "B es correcta: 'leave whatever shows its age'."
      },
      "porOpcion": [
       {
@@ -2751,7 +2753,7 @@
       }
      ]
     },
-    "explicacion": "Notice who holds which opinion: the colleagues' view and his own are different. A is right: 'leave whatever shows its age'."
+    "explicacion": "Notice who holds which opinion: the colleagues' view and his own are different. B is right: 'leave whatever shows its age'."
    },
    {
     "n": 6,
@@ -2769,8 +2771,8 @@
       "es": "Mira los detalles finales: negaciones como 'Nobody was recorded again' descartan opciones."
      },
      "correcto": {
-      "en": "C is right: 'using pieces from three damaged copies'.",
-      "es": "C es correcta: 'using pieces from three damaged copies'."
+      "en": "A is right: 'using pieces from three damaged copies'.",
+      "es": "A es correcta: 'using pieces from three damaged copies'."
      },
      "porOpcion": [
       null,
@@ -2784,7 +2786,7 @@
       }
      ]
     },
-    "explicacion": "Check the final details: negatives such as 'Nobody was recorded again' rule options out. C is right: 'using pieces from three damaged copies'."
+    "explicacion": "Check the final details: negatives such as 'Nobody was recorded again' rule options out. A is right: 'using pieces from three damaged copies'."
    },
    {
     "n": 7,

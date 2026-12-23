@@ -418,7 +418,10 @@
     "tipo": "palabra",
     "correctas": [
      "never",
-     "not"
+     "not",
+     "hardly",
+     "barely",
+     "scarcely"
     ],
     "explica": {
      "error": {
@@ -1388,11 +1391,11 @@
       "es": "«Abandoned» puede ser «give up»; la causa son las horas de trabajo."
      },
      "correcto": {
-      "en": "Lotte says “I tried to join a choir, but I had to give it up after three weeks”, since her friends meet when she leaves for work.",
-      "es": "Lotte dice «I tried to join a choir, but I had to give it up after three weeks», ya que sus amigos quedan cuando ella sale a trabajar."
+      "en": "Lotte says “I tried to join a choir, but I had to give it up after three weeks”, right after explaining that she leaves for work when other people meet in the evening.",
+      "es": "Lotte dice «I tried to join a choir, but I had to give it up after three weeks», justo después de contar que sale a trabajar cuando los demás quedan por la tarde."
      }
     },
-    "explicacion": "“Abandoned” can be “give up”; the cause is the working hours. Lotte says “I tried to join a choir, but I had to give it up after three weeks”, since her friends meet when she leaves for work."
+    "explicacion": "“Abandoned” can be “give up”; the cause is the working hours. Lotte says “I tried to join a choir, but I had to give it up after three weeks”, right after explaining that she leaves for work when other people meet in the evening."
    },
    {
     "n": 5,
@@ -1422,8 +1425,8 @@
     "correcta": 3,
     "explica": {
      "error": {
-      "en": "B also finishes work in the early morning, but only Ravi talks about the journey home and asking his employer for taxis.",
-      "es": "B también acaba de madrugada, pero solo Ravi habla del viaje a casa y de pedir taxis a su empresa."
+      "en": "B also works at night, but only Ravi talks about the journey home and asking his employer for taxis.",
+      "es": "B también trabaja de noche, pero solo Ravi habla del viaje a casa y de pedir taxis a su empresa."
      },
      "regla": {
       "en": "Two details must match: the request and the lack of result.",
@@ -2278,7 +2281,6 @@
     "correctas": [
      "laughing",
      "laughter",
-     "laugh",
      "a laugh"
     ],
     "maxPalabras": 2,
@@ -2326,8 +2328,7 @@
     "tipo": "palabra",
     "correctas": [
      "newspaper article",
-     "newspaper",
-     "a newspaper article"
+     "newspaper"
     ],
     "maxPalabras": 2,
     "explica": {
