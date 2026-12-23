@@ -50,7 +50,7 @@ const sinComas = (t: string) => t.replace(/,/g, '').replace(/\s+/g, ' ').trim();
 const palabrasDe = (t: string) => normaliza(t).replace(/["(),;:!?]/g, ' ').replace(/(?<!\d)\.|\.(?!\d)/g, ' ').split(/\s+/).filter(Boolean);
 
 /**
- * PAU 1: la prueba copiada vale si es un trozo de la prueba aceptada (de 4 palabras o más y al menos la mitad de ella),
+ * PAU 1: la prueba copiada vale si es un trozo de la prueba aceptada (de 6 palabras o más, o de 4 si es al menos la mitad),
  * o si la contiene sin añadir mucho más (como mucho 15 palabras). Así vale «almost closed the station» aunque la
  * prueba guardada sea «the headteacher almost closed the station», como lo corregiría un profesor.
  */
@@ -58,7 +58,7 @@ export function pruebaQueVale(copiada: string, aceptada: string): boolean {
   const c = palabrasDe(copiada), a = palabrasDe(aceptada);
   if (!c.length || !a.length) return false;
   const cs = ` ${c.join(' ')} `, as = ` ${a.join(' ')} `;
-  if (as.includes(cs)) return c.length >= 4 && c.length * 2 >= a.length;
+  if (as.includes(cs)) return c.length >= 6 || (c.length >= 4 && c.length * 2 >= a.length);
   if (cs.includes(as)) return c.length <= a.length + 15;
   return false;
 }

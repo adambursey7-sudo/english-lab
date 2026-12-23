@@ -398,7 +398,14 @@ VUELTA 19 HECHA (23/12): BLOQUE 6 (1): PAU 1-12 (276 líneas). E 276/8.103, nada
 - OJO: haiku a veces deja un ejercicio largo sin contestar («no la contestó»): se relanza ese ejercicio.
 - Quedan en el banco respuestas aceptadas más largas que el límite (no se pueden dar, no hacen daño): listening de B2.
 
-SIGUIENTE: BLOQUE 6 (2), vuelta 20: PAU 13, 14, la PAU sin número y PAU 15-23 (12). Al acabar la PAU, el PDF de PAU.
+VUELTA 20 HECHA (23/12): BLOQUE 6 (2): PAU 13, 14, la suelta y 15-23 (276 líneas). E 552/8.103, nada por mirar.
+- revisor-examenes.mjs: «sin» para los sueltos; el modelo de diálogo con « / » cuenta la réplica más larga.
+- corregir.ts: pruebaQueVale también con 6 palabras o más. Datos: salida/arreglos-v20.mjs (busca el id en todos los
+  JSON de generados). Tandas examenes-v20, v20b, v20-a-mano. 817 pruebas, tsc OK.
+
+SIGUIENTE: BLOQUE 6 (3), vuelta 21: PAU 24-35 (12). Luego PAU 36 y el PDF de PAU, y pasar a C1.
+
+(Antes) SIGUIENTE: BLOQUE 6 (2), vuelta 20: PAU 13, 14, la PAU sin número y PAU 15-23 (12). Al acabar la PAU, el PDF de PAU.
 
 (Antes) SIGUIENTE: BLOQUE 6 (exámenes), vuelta 19: los primeros 12 exámenes en el orden PAU, C1, B2, B1, Canarias (primero los
 que nunca pasaron a ciegas). E 0/8.103.

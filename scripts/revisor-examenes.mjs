@@ -1,5 +1,5 @@
 // Revisor de EXÁMENES (loop «Revisión total», bloque 6). Gasta cuota de Claude (modelo barato por defecto).
-//   node scripts/revisor-examenes.mjs <examen> <números, p. ej. 1-12 o 3,5> [--modelo haiku] [--marcas salida.json] [--paralelo 3]
+//   node scripts/revisor-examenes.mjs <examen> <números, p. ej. 1-12, 3,5 o sin> [--modelo haiku] [--marcas salida.json] [--paralelo 3]
 //
 // Por cada ejercicio, dos encargos:
 //   A, a ciegas: el ejercicio entero (texto, guion del audio si lo hay) SIN la clave. Lo que contesta se corrige con la
@@ -15,7 +15,8 @@ import { createServer } from 'vite';
 const args = process.argv.slice(2);
 const opt = (n, d) => { const i = args.indexOf(n); return i >= 0 ? args[i + 1] : d; };
 const [examen, rango] = args.filter((a, i) => !a.startsWith('--') && !args[i - 1]?.startsWith('--'));
-const numeros = new Set(String(rango).split(',').flatMap((r) => { const [a, b] = r.split('-').map(Number); return b ? Array.from({ length: b - a + 1 }, (_, k) => a + k) : [a]; }));
+// «sin» = los ejercicios sueltos, sin número de examen.
+const numeros = new Set(String(rango).split(',').flatMap((r) => { if (r === 'sin') return [undefined]; const [a, b] = r.split('-').map(Number); return b ? Array.from({ length: b - a + 1 }, (_, k) => a + k) : [a]; }));
 const modelo = opt('--modelo', 'haiku');
 const rutaMarcas = opt('--marcas', `docs/loop-revision/tandas/examenes-${examen}.json`);
 const paralelo = Number(opt('--paralelo', 3));
@@ -128,7 +129,8 @@ async function revisar(e) {
     const d = b[String(i.n)];
     if (d && d.ok === false) notas[i.n].push(`Con la clave: ${d.problem ?? 'algo falla'}`);
     if (i.tipo === 'redaccion' && i.modelo) {
-      const p = C.palabrasRedaccion(i.modelo);
+      // En el diálogo, el modelo trae dos réplicas posibles separadas por « / »: cuenta la más larga.
+      const p = Math.max(...i.modelo.split(/\s+\/\s+/).map((x) => C.palabrasRedaccion(x)));
       if (p < i.minPalabras * 0.9 || p > i.maxPalabras * 1.1) notas[i.n].push(`El modelo tiene ${p} palabras; pide ${i.minPalabras}-${i.maxPalabras}.`);
     }
   }
@@ -149,7 +151,7 @@ async function revisar(e) {
 
 const lista = BANCO.filter((e) => e.examen === examen && numeros.has(e.examenNumero));
 const pendientes = lista.filter((e) => cache[e.id]?.huella !== cuaderno[`E.${e.id}.${e.items[0].n}`]?.huella);
-console.log(`${lista.length} ejercicios (${pendientes.length} por revisar) de ${examen} ${[...numeros].join(',')}`);
+console.log(`${lista.length} ejercicios (${pendientes.length} por revisar) de ${examen} ${rango}`);
 let siguiente = 0;
 async function trabajador() {
   while (siguiente < pendientes.length) {
