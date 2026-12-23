@@ -403,7 +403,14 @@ VUELTA 20 HECHA (23/12): BLOQUE 6 (2): PAU 13, 14, la suelta y 15-23 (276 línea
 - corregir.ts: pruebaQueVale también con 6 palabras o más. Datos: salida/arreglos-v20.mjs (busca el id en todos los
   JSON de generados). Tandas examenes-v20, v20b, v20-a-mano. 817 pruebas, tsc OK.
 
-SIGUIENTE: BLOQUE 6 (3), vuelta 21: PAU 24-35 (12). Luego PAU 36 y el PDF de PAU, y pasar a C1.
+VUELTA 21 HECHA (23/12): BLOQUE 6 (3): PAU 24-35 (276 líneas). E 828/8.103, nada por mirar.
+- salida/arreglos-v21.mjs (añade «modeloCambia» y «pruebas»). Lo cambiado eran respuestas añadidas: marcado a mano
+  (tandas/examenes-v21-a-mano.json), sin repasar a ciegas otra vez. 817 pruebas, tsc OK.
+
+SIGUIENTE: BLOQUE 6 (4), vuelta 22: PAU 36 y el PDF de la PAU (scripts/pdf.ps1, abrirlo y mirarlo); C1 1-10 y el C1
+suelto (los que nunca pasaron a ciegas). C1 tiene listening: comprobar audios.
+
+(Antes) SIGUIENTE: BLOQUE 6 (3), vuelta 21: PAU 24-35 (12). Luego PAU 36 y el PDF de PAU, y pasar a C1.
 
 (Antes) SIGUIENTE: BLOQUE 6 (2), vuelta 20: PAU 13, 14, la PAU sin número y PAU 15-23 (12). Al acabar la PAU, el PDF de PAU.
 
