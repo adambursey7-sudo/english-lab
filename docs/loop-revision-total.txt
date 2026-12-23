@@ -484,6 +484,9 @@ de publicar: nombres con tilde y de perfiles, sin origin/master falla, hook mira
 tapa correos y nombres). 821 pruebas. /security-review NO se puede lanzar: la sesión está abierta en C:\Users\adamg, que
 no es un repositorio: Adam tiene que abrir la sesión en C:\dev\english-lab-t-mejoras y lanzarlo él.
 FALTA: /security-review, página final, ERRORES.txt completo y nota de voz.
+→ HECHO luego: página final (Resultado final), ERRORES.txt con RESUMEN FINAL y nota de voz enviada.
+LOOP TERMINADO (23/12) salvo lo que es de Adam: sí para publicar los arreglos del cierre (616dd6b2 en adelante), sí
+para actualizar y reiniciar el servidor 4180, marcar resuelto su aviso de USED, y /security-review desde la carpeta.
 
 (Antes) SIGUIENTE: BLOQUE 9 (cierre), vuelta 34: todas las pruebas, las tres compilaciones (build, build:pages, build:producto),
 recorrido del móvil, /code-review low (medium: se tocó la clasificación) y /security-review, página final, ERRORES.txt
