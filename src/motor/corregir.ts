@@ -44,6 +44,25 @@ export function solucionDe(item: Item, comunes: string[] = []): string {
 }
 
 /** Separa una respuesta de verdadero/falso en las dos partes: la palabra y la prueba copiada. */
+const sinComas = (t: string) => t.replace(/,/g, '').replace(/\s+/g, ' ').trim();
+
+/** Las palabras de un trozo de texto, sin comillas ni signos (el punto de «5.8» se queda). */
+const palabrasDe = (t: string) => normaliza(t).replace(/["(),;:!?]/g, ' ').replace(/(?<!\d)\.|\.(?!\d)/g, ' ').split(/\s+/).filter(Boolean);
+
+/**
+ * PAU 1: la prueba copiada vale si es un trozo de la prueba aceptada (de 4 palabras o más y al menos la mitad de ella),
+ * o si la contiene sin añadir mucho más (como mucho 15 palabras). Así vale «almost closed the station» aunque la
+ * prueba guardada sea «the headteacher almost closed the station», como lo corregiría un profesor.
+ */
+export function pruebaQueVale(copiada: string, aceptada: string): boolean {
+  const c = palabrasDe(copiada), a = palabrasDe(aceptada);
+  if (!c.length || !a.length) return false;
+  const cs = ` ${c.join(' ')} `, as = ` ${a.join(' ')} `;
+  if (as.includes(cs)) return c.length >= 4 && c.length * 2 >= a.length;
+  if (cs.includes(as)) return c.length <= a.length + 15;
+  return false;
+}
+
 export function partesVerdaderoFalso(respuesta: string): { valor: boolean | null; prueba: string } {
   const [primera = '', ...resto] = respuesta.split('\n');
   const palabra = primera.trim().toUpperCase();
@@ -63,7 +82,7 @@ export function corrigeItem(item: Item, respuesta: string | undefined, comunes: 
     case 'palabra': {
       const limpia = normaliza(dada);
       const cabe = item.maxPalabras === undefined || cuentaPalabras(limpia) <= item.maxPalabras;
-      correcto = limpia !== '' && cabe && item.correctas.some((c) => mismaRespuesta(limpia, normaliza(c)));
+      correcto = limpia !== '' && cabe && item.correctas.some((c) => mismaRespuesta(limpia, normaliza(c)) || mismaRespuesta(sinComas(limpia), sinComas(normaliza(c))));
       break;
     }
     case 'transformacion': {
@@ -74,7 +93,7 @@ export function corrigeItem(item: Item, respuesta: string | undefined, comunes: 
     case 'verdaderoFalso': {
       const { valor, prueba } = partesVerdaderoFalso(dada);
       const limpia = normaliza(prueba);
-      correcto = valor === item.correcta && limpia !== '' && item.pruebas.some((p) => normaliza(p) === limpia);
+      correcto = valor === item.correcta && limpia !== '' && item.pruebas.some((p) => normaliza(p) === limpia || pruebaQueVale(prueba, p));
       break;
     }
     case 'redaccion':

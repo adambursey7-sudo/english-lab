@@ -388,7 +388,19 @@ VUELTA 18 HECHA (23/12): BLOQUE 5 (gramática) en una vuelta. D 186/186, nada po
 
 BLOQUE 5 CERRADO (23/12).
 
-SIGUIENTE: BLOQUE 6 (exámenes), vuelta 19: los primeros 12 exámenes en el orden PAU, C1, B2, B1, Canarias (primero los
+VUELTA 19 HECHA (23/12): BLOQUE 6 (1): PAU 1-12 (276 líneas). E 276/8.103, nada por mirar.
+- scripts/revisor-examenes.mjs (nuevo): por ejercicio, A a ciegas (corregido con corrigeItem de la app) y B con la clave
+  (explicaciones, enunciados, modelos), más audio (existe y dura lo que pide el guion, con ffprobe) y palabras del
+  modelo. Caché: docs/loop-revision/examenes-cache.json. Tandas examenes-v19, v19b, v19c y v19-a-mano.
+- corregir.ts: pruebaQueVale (trozo suficiente de la prueba del TRUE/FALSE) y comparación sin comas en «palabra».
+  Pruebas nuevas en corregir.test.ts (también: la primera respuesta cabe en maxPalabras, en todo el banco).
+- Datos: salida/arreglos-v19.mjs (JSON de generados) y examen-2.ts. 817 pruebas, tsc OK.
+- OJO: haiku a veces deja un ejercicio largo sin contestar («no la contestó»): se relanza ese ejercicio.
+- Quedan en el banco respuestas aceptadas más largas que el límite (no se pueden dar, no hacen daño): listening de B2.
+
+SIGUIENTE: BLOQUE 6 (2), vuelta 20: PAU 13, 14, la PAU sin número y PAU 15-23 (12). Al acabar la PAU, el PDF de PAU.
+
+(Antes) SIGUIENTE: BLOQUE 6 (exámenes), vuelta 19: los primeros 12 exámenes en el orden PAU, C1, B2, B1, Canarias (primero los
 que nunca pasaron a ciegas). E 0/8.103.
 
 (Antes) SIGUIENTE: BLOQUE 5 (gramática): las 4 salas de gramática (D 38/186 hechas). Cada ejercicio resuelto a ciegas, como

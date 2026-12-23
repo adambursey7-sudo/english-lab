@@ -135,7 +135,7 @@
     "enunciado": "Hueco 3",
     "minPalabras": 2,
     "maxPalabras": 25,
-    "modelo": "Don’t you think it might affect your studies?  /  Do your parents agree with your plan?",
+    "modelo": "Don’t you think it might affect your studies?  /  Doesn’t it worry your parents?",
     "criterios": [
      "Lo que escribo encaja con la situación o con la conversación (si el hueco acaba en «?», es una pregunta).",
      "Sin errores de gramática ni de ortografía: cada error baja la nota (0,25 → 0,20 → 0,15 → 0).",
@@ -244,7 +244,10 @@
      "three hours of lessons",
      "three hours",
      "the students had three hours of lessons",
-     "Each morning the students had three hours of lessons"
+     "Each morning the students had three hours of lessons",
+     "three",
+     "3",
+     "3 hours"
     ],
     "maxPalabras": 10,
     "explicacion": "«Each morning the students had three hours of lessons». Hay que copiar del texto, no parafrasear."
@@ -256,7 +259,9 @@
     "correctas": [
      "between 2,000 and 3,000 euros",
      "A two-week course can cost between 2,000 and 3,000 euros",
-     "can cost between 2,000 and 3,000 euros"
+     "can cost between 2,000 and 3,000 euros",
+     "2,000 and 3,000 euros",
+     "between 2,000 and 3,000"
     ],
     "maxPalabras": 10,
     "explicacion": "«A two-week course can cost between 2,000 and 3,000 euros» (hasta 10 palabras copiadas)."

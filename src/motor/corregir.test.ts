@@ -71,6 +71,11 @@ describe('corrigeItem', () => {
     expect(corrigeItem(verdaderoFalso, 'TRUE\nPhysical copies of the soundtrack are available').correcto).toBe(false);
     expect(corrigeItem(verdaderoFalso, 'FALSE').correcto).toBe(false);
     expect(corrigeItem(verdaderoFalso, 'F\nPhysical copies').correcto).toBe(false);
+    // Revisión total: un trozo suficiente de la prueba, o la prueba con algo más del texto, también vale.
+    expect(corrigeItem(verdaderoFalso, 'FALSE\ncopies of the soundtrack are available').correcto).toBe(true);
+    expect(corrigeItem(verdaderoFalso, 'FALSE\nPhysical copies of the soundtrack are available in shops').correcto).toBe(true);
+    expect(corrigeItem(verdaderoFalso, 'FALSE\ncopies of the').correcto).toBe(false);
+    expect(corrigeItem(verdaderoFalso, 'FALSE\nthe soundtrack').correcto).toBe(false);
     expect(textoRespuesta(corrigeItem(verdaderoFalso, 'FALSE\nPhysical copies'))).toBe('FALSE — “Physical copies”');
     expect(corrigeItem(verdaderoFalso, '').solucion).toContain('FALSE');
     expect(alternativasDe(verdaderoFalso)).toHaveLength(1);
@@ -145,6 +150,8 @@ describe('banco', () => {
           case 'palabra':
             expect(item.correctas.length, donde).toBeGreaterThan(0);
             if (item.frase) expect(item.frase, donde).toContain(`{{${item.n}}}`);
+            // La primera (la que se enseña) cabe en el límite de palabras, si lo hay.
+            if (item.maxPalabras) expect(cuentaPalabras(normaliza(item.correctas[0])), `${donde}: "${item.correctas[0]}"`).toBeLessThanOrEqual(item.maxPalabras);
             break;
           case 'transformacion':
             // La principal (la primera) cumple la regla de 2 a 7 palabras (igual que el validador); las variantes aceptadas pueden ser más largas.

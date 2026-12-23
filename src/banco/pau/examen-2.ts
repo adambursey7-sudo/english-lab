@@ -77,7 +77,7 @@ export const PAU_EXAMEN_2: Ejercicio[] = [
         n: 7,
         tipo: 'palabra',
         pregunta: '3. FIND a word or expression in the text that means… (1 point)\nd) the person in charge of a school (paragraph 1)',
-        correctas: ['head teacher'],
+        correctas: ['head teacher', 'headteacher'],
         explicacion: '«asked the head teacher for permission». Son dos palabras y hay que escribirlas tal cual.',
       },
       {
