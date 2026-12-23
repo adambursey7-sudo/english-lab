@@ -80,13 +80,14 @@ const buscar = [...new Set([...nombres].map(sinTildes))].filter((n) => n.length 
 const escapa = (t) => t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 const PERMITIDOS = /noreply@anthropic\.com|[\w.+-]+@(?:example|ejemplo)\.[\w.]+/gi;
 const huellas = [];
+const reNombres = buscar.map((n) => new RegExp(`(?<!\\p{L})${escapa(n)}(?!\\p{L})`, 'giu'));
 for (const l of nuevas) {
-  if (/[\w.+-]+@[\w-]+\.[\w.]+/.test(l.replace(PERMITIDOS, ''))) huellas.push(`un correo en: ${l.replace(/[\w.+-]+@[\w-]+\.[\w.]+/g, '***@***').slice(0, 100)}`);
-  const plana = sinTildes(l);
-  for (const n of buscar) {
-    const re = new RegExp(`(?<!\\p{L})${escapa(n)}(?!\\p{L})`, 'giu');
-    if (re.test(plana)) huellas.push(`un nombre de alumno en: ${plana.replace(re, '***').slice(0, 80)}`);
-  }
+  // Lo que se enseña va siempre con correos y nombres tapados.
+  let tapada = sinTildes(l).replace(/[\w.+-]+@[\w-]+\.[\w.]+/g, '***@***');
+  const conCorreo = /[\w.+-]+@[\w-]+\.[\w.]+/.test(l.replace(PERMITIDOS, ''));
+  const conNombre = reNombres.some((re) => new RegExp(re.source, 'iu').test(sinTildes(l)));
+  for (const re of reNombres) tapada = tapada.replace(re, '***');
+  if (conCorreo || conNombre) huellas.push(`${conCorreo ? 'correo' : ''}${conCorreo && conNombre ? ' y ' : ''}${conNombre ? 'nombre de alumno' : ''} en: ${tapada.slice(0, 100)}`);
 }
 if (huellas.length) { huellas.slice(0, 15).forEach((h) => console.log(h)); fallos.push(`${huellas.length} líneas con correos o nombres de alumnos`); }
 else console.log(`OK (${nuevas.length} líneas nuevas, ${buscar.length} nombres mirados)`);
