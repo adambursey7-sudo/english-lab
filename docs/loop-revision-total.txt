@@ -373,7 +373,17 @@ preguntas). C 5.679/7.546, nada por mirar.
 - salida/arreglos-v16.py: 32 frases, 5 definiciones (violin, butterfly, crab, vegetarian, tornado), 237 parejas «=» al
   final de frecuencia-4500.txt. Repaso a ciegas: tandas/frases-v16b. 817 pruebas, tsc OK.
 
-SIGUIENTE: BLOQUE 4 (6), ÚLTIMA: frecuencia-5000, 5500 y 6000 (~1.500). Mismo método. Al acabar, BLOQUE 4 CERRADO
+VUELTA 17 HECHA (23/12): BLOQUE 4 (6): frecuencia-5000/5500/6000 (1.500 palabras, 3.000 preguntas). C 7.546/7.546.
+- salida/arreglos-v17.py: 6 frases, 1 definición (wasp), 278 parejas «=» al final de frecuencia-6000.txt. Repaso a
+  ciegas: tandas/frases-v17b. Las 374 palabras que cambiaron por arreglos de las vueltas 12-17 se marcaron
+  arregladas (tandas/frases-v17-cambiadas.json). 817 pruebas, tsc OK.
+
+BLOQUE 4 CERRADO (23/12): todas las palabras revisadas (frase, opciones, definición, tipo y audios).
+
+SIGUIENTE: BLOQUE 5 (gramática): las 4 salas de gramática (D 38/186 hechas). Cada ejercicio resuelto a ciegas, como
+en el bloque 4, y se apunta si la respuesta buena no es la única o la explicación falla.
+
+(Antes) SIGUIENTE: BLOQUE 4 (6), ÚLTIMA: frecuencia-5000, 5500 y 6000 (~1.500). Mismo método. Al acabar, BLOQUE 4 CERRADO
 («buen momento para /compact») y pasar al bloque 5 (gramática).
 
 (Antes) PARADO POR ADAM (22/12, ~23:05) a mitad de la vuelta 16 (revisor en 1.125/1.502 frases de frecuencia-3500/4000/4500).
