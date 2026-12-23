@@ -31,6 +31,11 @@ App web instalable (PWA, React 19 + TypeScript + Vite) de Adam para practicar ex
 - Audios del listening: `node scripts/exportar-guiones.mjs` (guiones del banco → `salida/guiones.json`) y `python scripts/audios.py` (edge-tts + ffmpeg → `public/audio/<id>.mp3`, con caché en `node_modules/.cache/english-lab/tts`; `--forzar` rehace). `src/componentes/Reproductor.tsx` los reproduce o, si faltan, lee el guion con la voz del móvil.
 - `scripts/capturas.mjs`: capturas para los bocetos del loop (playwright-core fuera del repo, variable `PLAYWRIGHT_CORE`).
 
+## Antes de nada y antes de publicar (NORMA, 23/12/2026, tras el loop «Revisión total»)
+- **Al abrir cualquier sesión de English Lab, lo primero:** `node scripts/antes-de-publicar.mjs --rapido` y leer el final, «Avisos de la bandera sin atender» (los manda el alumno con la bandera; viven en `C:\dev\english-lab-entregas\avisos`, solo lectura). Cada aviso se comprueba con dos fuentes serias antes de tocar nada; Adam lo marca resuelto en la página del profe.
+- **Nada nuevo se publica sin las tres cosas:** (1) resuelto por el revisor a ciegas (`scripts/revisor-ciego.mjs`) y marcado en el cuaderno (`scripts/cuaderno.mjs`); (2) una partida en móvil (390 px de ancho, de día y de noche); (3) una lista de cambios para Adam en llano.
+- **Comando único:** `npm run antes-de-publicar` (tipos, pruebas, `auditar-banco`, `auditar-juegos`, cuaderno sin nada «sin revisar» ni «por mirar», sin correos ni nombres de alumnos en lo que se sube). Si sale «NO PUBLICAR», no se publica. El hook `.githooks/pre-push` lo pasa solo al subir a master (activar en cada copia con `git config core.hooksPath .githooks`). Nunca saltarlo con `--no-verify`.
+
 ## Comandos
 - `npm run dev` (abierto a la wifi para probar en el iPhone), `npm run build`, `npm run build:pages`, `npm test`, `npm run typecheck`.
 - Al añadir ejercicios: `npm test` comprueba ids únicos, huecos que existen, transformaciones de 3–6 palabras y explicaciones.

@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { alternativasDe, comunesDe, corrigeEjercicio, corrigeItem, cuentaPalabras, normaliza, palabrasRedaccion, textoRespuesta, vinetaDe, bandaDe } from './corregir';
+import { alternativasDe, comunesDe, corrigeEjercicio, corrigeItem, cuentaPalabras, normaliza, palabrasRedaccion, textoRespuesta, vinetaDe, bandaDe, pruebaQueVale } from './corregir';
 import { elegir, montarExamen, practicarParte, montarExamenNumero, numerosExamen } from './examen';
 import { BANCO, partesDe } from '../banco';
 import { TIPOS_EVALUABLES, type Ejercicio, type Item } from '../banco/tipos';
@@ -256,5 +256,14 @@ describe('bandaDe', () => {
     expect(bandaDe('b1can', 72).etiqueta).toBe('7,2 sobre 10');
     expect(bandaDe('b2can', 49).detalle).toContain('Por debajo del 5');
     expect(bandaDe('b2can', 50).detalle).toContain('Aprobada');
+  });
+});
+
+describe('pruebaQueVale', () => {
+  const buena = 'Physical copies of the soundtrack are not available in shops';
+  it('un trozo largo vale, pero no si deja fuera la palabra que decide', () => {
+    expect(pruebaQueVale('copies of the soundtrack are not available', buena)).toBe(true);
+    expect(pruebaQueVale('Physical copies of the soundtrack are', buena)).toBe(false);
+    expect(pruebaQueVale('almost closed the station', 'the headteacher almost closed the station')).toBe(true);
   });
 });

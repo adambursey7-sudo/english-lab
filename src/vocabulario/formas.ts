@@ -42,7 +42,9 @@ const mismaClase = (a: Clase, b: Clase) => a === b || (b === 'ed' && (a === 'pas
 export function vecinasDeFrase(p: Ficha, todas: Ficha[] = vecinas(p)): Ficha[] {
   const suelto = (d?: string) => d === 'coma' || d === 'dentro';
   if (!suelto(conector(p.id)?.detras)) return todas;
-  return todas.filter((q) => { const d = conector(q.id)?.detras; return (d === 'nombre' || d === 'verbo') && q.id !== 'hence' && q.id !== 'namely'; });
+  const otras = todas.filter((q) => { const d = conector(q.id)?.detras; return (d === 'nombre' || d === 'verbo') && q.id !== 'hence' && q.id !== 'namely'; });
+  // En una lista que no es la de conectores puede no quedar ninguna: entonces, las de siempre (para que haya 4 opciones).
+  return otras.length >= 3 ? otras : todas;
 }
 
 /** Cuatro opciones para «Complete the sentence»: la que falta y tres en su misma forma que no se confunden con ella. */

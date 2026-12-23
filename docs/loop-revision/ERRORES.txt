@@ -2,6 +2,38 @@ ENGLISH LAB · ERRORES ENCONTRADOS EN LA REVISIÓN TOTAL
 Lo último, arriba. Dónde estaba, qué pasaba y cómo queda.
 
 ================================================================================
+RESUMEN FINAL · 23/12
+================================================================================
+
+Se revisó TODO lo publicado, una cosa por línea: 16.587 cosas. Ninguna queda sin revisar.
+- 10.389 las resolvió un revisor a ciegas y coincidieron con la app.
+-  4.501 no coincidían, se miraron a mano con diccionarios o gramáticas y estaban bien.
+-  1.697 estaban MAL y se arreglaron.
+
+Dónde estaban los errores arreglados:
+- Palabras de los juegos (frase, hueco, definición, traducción): 1.300. Sobre todo Academic words, Everyday B1 y B2,
+  las listas de frecuencia, expresiones y phrasal verbs del habla.
+- Exámenes: 270 (respuestas que también valían y no se aceptaban, claves y explicaciones).
+- Exam style, Word formation, conectores y verbos irregulares: 117 (74 de ellos en los conectores).
+- Gramática: 9.
+- Lo de alrededor: 1 (la prueba del TRUE/FALSE de la PAU perdía los espacios al escribir).
+
+En el cierre, la revisión de código encontró además 3 fallos en la corrección, ya arreglados y SIN PUBLICAR:
+- PAU, TRUE/FALSE: valía una prueba copiada a la que le faltaba justo la palabra que decide («not», «only»…).
+- Juegos de escribir la palabra: se aceptaba «80» por «eighty». Ahora solo valen la ortografía británica y la americana.
+- «Complete the sentence» con conectores en listas sueltas podía salir con menos de 4 opciones.
+
+Para que no vuelva a pasar: un solo comando antes de publicar (pruebas, revisores, nada nuevo sin resolver a ciegas,
+sin nombres ni correos de alumnos) que frena la subida si falta algo, y la norma escrita en el proyecto.
+
+PARA EL PRÓXIMO: lo nuevo, que pase por el revisor a ciegas ANTES de publicarlo y no después; y con la lista grande de
+3.500 palabras, los juegos se prueban de uno en uno (todos a la vez se quedan sin memoria en el portátil).
+
+FALTA DE ADAM: el sí para publicar los arreglos del cierre y para reiniciar el servidor de los alumnos (clasificación),
+marcar como resuelto su aviso de «USED» en la página del profe, y lanzar /security-review en una sesión abierta en la
+carpeta del proyecto.
+
+================================================================================
 VUELTA 32 · 23/12 · LO DE ALREDEDOR (2): DICCIONARIO, SIN CONEXIÓN Y RECORRIDO EN EL MÓVIL
 ================================================================================
 
