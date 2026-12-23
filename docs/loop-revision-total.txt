@@ -476,7 +476,16 @@ master; core.hooksPath puesto en esta copia). Norma en el CLAUDE.md del proyecto
 --rapido y leer los avisos). Aviso pendiente: 1, el de USED de Adam (22/12), ya atendido en la vuelta 0: falta que
 Adam lo marque resuelto en la página del profe.
 
-SIGUIENTE: BLOQUE 9 (cierre), vuelta 34: todas las pruebas, las tres compilaciones (build, build:pages, build:producto),
+VUELTA 34 A MEDIAS (23/12): las tres compilaciones OK; prueba de producto limpia; móvil: flujo-juegos 66/66 y
+flujo-especiales con las 6 listas sin fallos (la de 3.500 juego a juego: con todos a la vez se cae el navegador por
+memoria). /code-review medium (ea496f6..HEAD): 9 hallazgos, arreglados 7 con prueba (prueba de TRUE/FALSE que deja fuera
+«not/only…», escribir la palabra solo con ortografía GB/US, opciones de conectores en listas sueltas, y el comando de antes
+de publicar: nombres con tilde y de perfiles, sin origin/master falla, hook mira el commit que sube y es ejecutable,
+tapa correos y nombres). 821 pruebas. /security-review NO se puede lanzar: la sesión está abierta en C:\Users\adamg, que
+no es un repositorio: Adam tiene que abrir la sesión en C:\dev\english-lab-t-mejoras y lanzarlo él.
+FALTA: /security-review, página final, ERRORES.txt completo y nota de voz.
+
+(Antes) SIGUIENTE: BLOQUE 9 (cierre), vuelta 34: todas las pruebas, las tres compilaciones (build, build:pages, build:producto),
 recorrido del móvil, /code-review low (medium: se tocó la clasificación) y /security-review, página final, ERRORES.txt
 completo y nota de voz.
 
