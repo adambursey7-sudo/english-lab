@@ -102,7 +102,9 @@
     "tipo": "palabra",
     "correctas": [
      "most",
-     "many"
+     "many",
+     "several",
+     "some"
     ],
     "explicacion": "\"Most of them\" = the majority of the diaries. A quantifier followed by \"of them\"."
    },
@@ -136,7 +138,8 @@
     "n": 13,
     "tipo": "palabra",
     "correctas": [
-     "despite"
+     "despite",
+     "notwithstanding"
     ],
     "explicacion": "\"Despite his grumbling\" expresses contrast; \"in spite of\" would need more than one word."
    },
@@ -144,7 +147,8 @@
     "n": 14,
     "tipo": "palabra",
     "correctas": [
-     "at"
+     "at",
+     "around"
     ],
     "explicacion": "\"At dusk\" is the fixed expression for the time of day."
    },
@@ -186,7 +190,8 @@
     "correctas": [
      "would not have reached",
      "wouldn't have reached",
-     "would never have reached"
+     "would never have reached",
+     "wouldn't have been able to reach"
     ],
     "explicacion": "A third conditional with inversion: \"Had + subject + not + past participle…, … would not have reached\". The key word HAD is already in the first part, so the gap needs the result clause. NOTE: the answer must still make sense with the key word given in the sentence start."
    },
@@ -515,7 +520,7 @@
    },
    {
     "letra": "D",
-    "texto": "What fascinates me about improvisation is how much of it is a negotiation. A solo is rarely a monologue; the drummer responds, the bassist shifts the harmony, and the player in the spotlight must listen as much as play. Preparation matters, certainly, yet I have seen thoroughly schooled musicians freeze because they could not respond to what was happening around them. The audience belongs to that negotiation too, and the best bands treat it as a fifth member, feeding on its energy. I would not dismiss recordings, however. They have introduced the music to millions who would never enter a club, and a great album can capture a rapport between players that deserves to be heard again and again. Still, I would be the first to admit that nothing matches being in the room when a risky idea suddenly comes off, and the whole place gasps."
+    "texto": "What fascinates me about improvisation is how much of it is a negotiation. A solo is rarely a monologue; the drummer responds, the bassist shifts the harmony, and the player in the spotlight must listen as much as play. Preparation matters, certainly, yet I have seen thoroughly schooled musicians freeze because they could not respond to what was happening around them. The audience belongs to that negotiation too, and the best bands treat it as a fifth member, feeding on its energy. I would not dismiss recordings, however. They have introduced the music to millions who would never enter a club, and a great album can capture a rapport between players that deserves to be heard again and again. Nor would I say that a live night is always the better experience: some of my favourite moments in jazz are ones I have only ever heard on record."
    }
   ],
   "opcionesComunes": [
@@ -551,7 +556,7 @@
     "tipo": "emparejar",
     "pregunta": "Which writer takes a similar view to Writer A on the superiority of live performance over recordings?",
     "correcta": 1,
-    "explicacion": "A prefiere una noche en directo a las grabaciones. C defiende el disco. D admite que nada iguala estar en la sala, pero valora los discos; B coincide plenamente con A: la grabación «can never reproduce the electricity of a single, unrepeatable evening»."
+    "explicacion": "A prefiere una noche en directo a los discos («never… quite as satisfying as a live night»). B coincide: la grabación «can never reproduce the electricity of a single, unrepeatable evening». C y D defienden los discos."
    }
   ],
   "examenNumero": 6
@@ -1747,7 +1752,7 @@
      "limited access to telescopes and observatories"
     ],
     "preguntas": [
-     "Now you have about a minute to decide which of these did the most to help women succeed in astronomy."
+     "Now you have about a minute to decide which of these held the first women astronomers back the most."
     ],
     "segundos": 180,
     "segundosLectura": 15,

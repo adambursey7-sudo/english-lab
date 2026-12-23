@@ -30,6 +30,8 @@ if (-not $puerto) {
 }
 
 $perfil = Join-Path $env:TEMP 'english-lab-pdf-chrome'
+# Perfil limpio en cada uso: la app es una PWA y su caché serviría una versión vieja ya compilada.
+if (Test-Path $perfil) { Remove-Item $perfil -Recurse -Force -ErrorAction SilentlyContinue }
 foreach ($modo in @(@{ sufijo = ''; ruta = '' }, @{ sufijo = '-clave'; ruta = '/clave' })) {
   $url = "http://localhost:$puerto/#/imprimir/$Examen/$Numero$($modo.ruta)"
   $pdf = Join-Path $salida "$Examen-examen-$Numero$($modo.sufijo).pdf"

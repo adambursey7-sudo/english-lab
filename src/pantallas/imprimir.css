@@ -107,9 +107,12 @@ body:has(.imprimir) { background: #fff; }
 .imprimir .vf-impreso .cajita { margin: 0 4pt 0 0; }
 .imprimir .linea-respuesta { display: inline-block; min-width: 110pt; border-bottom: 1px solid var(--linea); height: 12pt; vertical-align: baseline; margin: 0 3pt; }
 .imprimir .linea-respuesta.larga { min-width: 160pt; }
-.imprimir .lineas-respuesta { margin-top: 4pt; background: repeating-linear-gradient(to bottom, transparent 0, transparent 19pt, var(--linea-suave) 19pt, var(--linea-suave) 20pt); }
-.imprimir .lineas-respuesta.una { height: 20pt; }
-.imprimir .lineas-respuesta.dos { height: 40pt; }
+.imprimir .lineas-respuesta { margin-top: 4pt; background-image: linear-gradient(to bottom, transparent 19pt, var(--linea-suave) 19pt); background-size: 100% 20pt; background-repeat: repeat-y; }
+/* Una o dos rayas: con borde, porque el degradado de 1pt a veces no sale en el PDF. */
+.imprimir .lineas-respuesta.una, .imprimir .lineas-respuesta.dos { background: none; border-bottom: 1px solid var(--linea-suave); position: relative; }
+.imprimir .lineas-respuesta.una { height: 19pt; }
+.imprimir .lineas-respuesta.dos { height: 39pt; }
+.imprimir .lineas-respuesta.dos::before { content: ''; position: absolute; left: 0; right: 0; top: 19pt; border-top: 1px solid var(--linea-suave); }
 .imprimir .lineas-respuesta.varias { height: 120pt; }
 .imprimir .lineas-respuesta.muchas { height: 300pt; }
 .imprimir .transformacion-impresa p { margin-bottom: 2pt; }

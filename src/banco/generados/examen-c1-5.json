@@ -103,7 +103,8 @@
     "correctas": [
      "while",
      "whereas",
-     "and"
+     "and",
+     "whilst"
     ],
     "explicacion": "\"While / whereas\" contrasts two groups: shopkeepers worried about customers, drivers about journey times."
    },
@@ -123,7 +124,8 @@
      "considerably",
      "far",
      "significantly",
-     "substantially"
+     "substantially",
+     "noticeably"
     ],
     "explicacion": "\"Spend much more\" uses a quantifier to modify the comparative \"more\"."
    },
@@ -203,12 +205,12 @@
     "pregunta": "How did Tomasz react to the young man's suggestion about truffle?",
     "opciones": [
      "He was offended by the criticism of his menu.",
-     "He seemed to consider it carefully before rejecting it.",
+     "He argued with the young man about the idea.",
      "He politely ignored it while continuing his work.",
      "He promised to think about it in the future."
     ],
     "correcta": 2,
-    "explicacion": "Escuchó, asintió con gravedad y «went on turning the dumplings» (C): lo ignoró con educación. No se ofende (A) ni promete nada (D); la explicación llega solo después, a la narradora (B no)."
+    "explicacion": "Escuchó, asintió con gravedad y «went on turning the dumplings» (C): lo ignoró con educación. No se ofende (A), no discute con él (B) ni promete nada (D)."
    },
    {
     "n": 33,
@@ -294,11 +296,11 @@
     "opciones": [
      "underestimate",
      "undervalue",
-     "underrate",
+     "underline",
      "undermine"
     ],
     "correcta": 0,
-    "explicacion": "\"Underestimate the effects\" = subestimar los efectos. \"Undervalue\" y \"underrate\" se aplican a la valía de algo o alguien, no a efectos o riesgos; \"undermine\" significa socavar."
+    "explicacion": "«Underestimate the effects» = creer que son menores de lo que son. «Undervalue» se usa con lo que tiene valor (una persona, un trabajo), «underline» es subrayar y «undermine» es debilitar."
    },
    {
     "n": 3,
@@ -493,7 +495,7 @@
    },
    {
     "letra": "C",
-    "texto": "The sight of birds swirling in a column of floodlight is arresting, and I understand why it has become a rallying point for conservationists. But I think we risk overstating the case. Many species adapt remarkably well to urban conditions, and the fatalities from light, while regrettable, are small beside those caused by roaming cats and habitat loss. My own preference would be for a measured response: encourage owners to dim their lights where it is cheap and easy, and invest the savings elsewhere. As for public attitudes, I find that people care deeply once the facts are put in front of them, so I doubt that an information campaign is the weak link. Compulsion strikes me as heavy-handed for a hazard whose true extent we are still measuring."
+    "texto": "The sight of birds swirling in a column of floodlight is arresting, and I understand why it has become a rallying point for conservationists. But I think we risk overstating the case. Many species adapt remarkably well to urban conditions, and the fatalities from light, while regrettable, are small beside those caused by roaming cats and habitat loss. My own preference would be for a measured response: voluntary dimming already works well wherever owners have been asked, so encourage it where it is cheap and easy. As for public attitudes, I suspect most people simply do not care very much, and I doubt that an information campaign would change that. Compulsion strikes me as heavy-handed for a hazard whose true extent we are still measuring."
    },
    {
     "letra": "D",
@@ -519,14 +521,14 @@
     "tipo": "emparejar",
     "pregunta": "Which writer shares Writer A’s view on the effectiveness of voluntary dimming schemes?",
     "correcta": 2,
-    "explicacion": "A defiende los programas voluntarios («far more effective than anyone expected»). B y D los consideran insuficientes («a request for goodwill will ever be enough», «appeals to conscience… leave the large corporate towers untouched»). C coincide con A: «encourage owners to dim their lights where it is cheap and easy» y ve la obligación como exagerada."
+    "explicacion": "A defiende los programas voluntarios («far more effective than anyone expected»). C coincide: «voluntary dimming already works well wherever owners have been asked». B y D los ven insuficientes («a request for goodwill», «appeals to conscience»)."
    },
    {
     "n": 39,
     "tipo": "emparejar",
     "pregunta": "Which writer takes a similar view to Writer B on whether the public is indifferent to the problem?",
     "correcta": 3,
-    "explicacion": "B rechaza que el público sea indiferente («I would also push back against the idea that the public is indifferent»). A cree que la gente ve el edificio iluminado como símbolo de prosperidad. C dice que la gente se preocupa pero no habla de indiferencia como B; el que coincide claramente es D: «I part company with colleagues who say the public does not care»."
+    "explicacion": "B rechaza que al público le dé igual («I would also push back against the idea that the public is indifferent»). D coincide: «I part company with colleagues who say the public does not care». C cree que a la mayoría no le importa mucho, y A habla de cómo se ve un edificio iluminado."
    },
    {
     "n": 40,
@@ -1609,9 +1611,9 @@
    {
     "titulo": "Task Two · what each speaker says about the data the device collects",
     "opciones": [
-     "It revealed a habit they had not noticed.",
+     "It made them doubt their doctor's advice.",
      "They worry it could be sold to advertisers.",
-     "They have stopped looking at it.",
+     "They worry it could be stolen by hackers.",
      "It has helped them talk to their doctor.",
      "They share it willingly with friends.",
      "It made them feel unnecessarily anxious.",
@@ -1871,7 +1873,7 @@
     "lista": 1,
     "pregunta": "Speaker 2",
     "correcta": 4,
-    "explicacion": "«We all post our totals in a group chat, and I have no problem with that»: los comparte de buen grado (E). Las bromas sobre los miércoles no son un hábito que no hubiera notado como tema central; el distractor A no encaja."
+    "explicacion": "«We all post our totals in a group chat, and I have no problem with that»: los comparte de buen grado (E)."
    },
    {
     "n": 28,
@@ -1887,7 +1889,7 @@
     "lista": 1,
     "pregunta": "Speaker 4",
     "correcta": 7,
-    "explicacion": "«The numbers it gave me for deep sleep were all over the place… they disagreed completely»: resultó poco fiable (H). Ya no lo usa (C), pero la razón que da sobre los datos es su inexactitud."
+    "explicacion": "«The numbers it gave me for deep sleep were all over the place… they disagreed completely»: resultó menos fiable de lo que esperaba (H)."
    },
    {
     "n": 30,

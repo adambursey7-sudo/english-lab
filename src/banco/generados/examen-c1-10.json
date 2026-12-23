@@ -83,7 +83,7 @@
     "correctas": [
      "complementary"
     ],
-    "explicacion": "Adjective after \"as\": routes that complement each other. The root is changed with the prefix com- and the ending -ary."
+    "explicacion": "«Complementary» = COMPLEMENT + -ary: que se completan entre sí, lo contrario de rivales."
    }
   ],
   "examenNumero": 10
@@ -154,10 +154,10 @@
      "wait",
      "hold",
      "delay",
-     "pause"
+     "still"
     ],
     "correcta": 1,
-    "explicacion": "\"Put something on hold\" significa aplazarlo. \"Put on wait\", \"on delay\" y \"on pause\" no son expresiones fijas en este uso."
+    "explicacion": "«Put something on hold» = aplazarlo. «Put on wait», «put on delay» y «put on still» no existen."
    },
    {
     "n": 6,
@@ -231,7 +231,8 @@
     "fin": "before the festival.",
     "correctas": [
      "had their boats repainted",
-     "had all their boats repainted"
+     "had all their boats repainted",
+     "had a firm repaint their boats"
     ],
     "explicacion": "Causative: \"have + object + past participle\" for a service arranged by someone else."
    },
@@ -391,7 +392,7 @@
    },
    {
     "letra": "B",
-    "texto": "Historians love to emphasise the glamour of the clipper races, yet the real story of tea lies in the fields and the ports. It was the labour of countless pickers, rarely named in any account, that made every cargo possible. I part company with those who see the drink's early medical claims as mere salesmanship; many people genuinely felt better for substituting boiled, flavoured water for what came out of the local well, and that was no small thing. Commerce certainly drove the trade, but I think it is a mistake to suggest that the ritual of the teapot was merely a by-product of profit. Households adopted it because it brought order and warmth to the day, and the habit spread upwards and downwards through society with astonishing speed."
+    "texto": "Historians love to emphasise the glamour of the clipper races, yet the real story of tea lies in the fields and the ports. It was the labour of countless pickers, rarely named in any account, that made every cargo possible. I part company with those who see the drink's early medical claims as mere salesmanship; many people genuinely felt better for substituting boiled, flavoured water for what came out of the local well, and that was no small thing. Commerce certainly drove the trade, and it was often a brutal business. The habit itself, though, spread upwards and downwards through society with astonishing speed."
    },
    {
     "letra": "C",
@@ -399,7 +400,7 @@
    },
    {
     "letra": "D",
-    "texto": "There is a danger in treating the history of tea as a morality tale. Yes, the trade was driven by profit, but so was the trade in almost everything else, and it seems unfair to single out this humble leaf. I am more struck by the way in which the drink changed daily life. Boiling water for a pot of tea probably did more for public health than many doctors of the day, a point too often ignored by those who dismiss its medicinal image as hype. The ritual itself, though, I regard as overrated: much of what is written about elegant tea tables describes the habits of a thin upper layer of society. For most households, tea was a hurried, practical drink, taken strong and sweet to get through a long working day."
+    "texto": "There is a danger in treating the history of tea as a morality tale. Yes, the trade was driven by profit, but so was the trade in almost everything else, and it seems unfair to single out this humble leaf. I am more struck by the way in which the drink changed daily life. As for its medicinal image, that was largely invented by the merchants who sold it. The ritual itself, though, I regard as overrated: much of what is written about elegant tea tables describes the habits of a thin upper layer of society, and for a long time that layer was almost the only one that could afford tea at all."
    }
   ],
   "opcionesComunes": [
@@ -414,28 +415,28 @@
     "tipo": "emparejar",
     "pregunta": "Which writer has a different opinion from the others about whether the early medical claims for tea were justified?",
     "correcta": 1,
-    "explicacion": "A, C y D ven la fama medicinal como publicidad («clever marketing», «little more than a sales pitch»; D habla de «hype», aunque valora el agua hervida). B es la única que defiende que había beneficios reales: «many people genuinely felt better… and that was no small thing». Nota: D matiza que el agua hervida mejoró la salud, pero solo B rechaza explícitamente la idea de mera venta."
+    "explicacion": "A, C y D ven la fama medicinal como publicidad («clever marketing», «little more than a sales pitch», «largely invented by the merchants»). B es la única que cree que había beneficios reales: «many people genuinely felt better… and that was no small thing»."
    },
    {
     "n": 38,
     "tipo": "emparejar",
     "pregunta": "Which writer shares Writer A’s view that the ritual of tea drinking was a valuable social habit?",
     "correcta": 2,
-    "explicacion": "A valora el ritual («that small act of civility has outlasted the empires»). B lo defiende también, pero la pregunta se centra en quien lo ve como avance social en las costumbres: C lo describe como «a quiet revolution in manners». D lo considera «overrated»."
+    "explicacion": "A valora el ritual («that small act of civility has outlasted the empires»). C también: «a quiet revolution in manners». D lo considera «overrated» y B no habla de su valor, solo de lo rápido que se extendió."
    },
    {
     "n": 39,
     "tipo": "emparejar",
     "pregunta": "Which writer takes a similar view to Writer C about how widely tea was drunk in Britain from the start?",
     "correcta": 3,
-    "explicacion": "C sostiene que el té fue durante décadas cosa de ricos. D coincide en que lo refinado afectaba solo a «a thin upper layer of society». A y B, en cambio, hablan de una rápida difusión general («absorbed into ordinary British habit», «spread… with astonishing speed»)."
+    "explicacion": "C sostiene que durante décadas el té fue cosa de ricos. D coincide: durante mucho tiempo esa capa alta «was almost the only one that could afford tea at all». A y B hablan de una difusión rápida («absorbed into ordinary British habit», «spread… with astonishing speed»)."
    },
    {
     "n": 40,
     "tipo": "emparejar",
-    "pregunta": "Which writer disagrees with Writer B about the role of commerce in the spread of tea?",
-    "correcta": 0,
-    "explicacion": "B rechaza que el ritual fuera solo un subproducto del beneficio. A insiste en que el té llegó por «hard-nosed commerce» y «ruthless trading companies», y que las fortunas dependían de ello, lo que contradice a B. D acepta el papel del beneficio pero sin condenarlo, y C también lo critica, pero A es el más directo en esa tesis."
+    "pregunta": "Which writer has a different opinion from the others about whether the tea trade deserves particular criticism?",
+    "correcta": 3,
+    "explicacion": "A («ruthless trading companies»), B («often a brutal business») y C («an aggressive trade») critican el comercio del té. D no: «it seems unfair to single out this humble leaf», porque todo el comercio buscaba beneficio."
    }
   ],
   "examenNumero": 10
@@ -546,7 +547,7 @@
    "Her own conclusion is modest. Nothing illegal has happened, she says, and nobody has been harmed. But she wants people to ask what they are trading away when something is offered for free, because the answer is rarely as small as it looks.",
    "It was not the first time she had felt uneasy, though. Looking back, she realised there had been small signs: adverts that seemed to know about a holiday she had only discussed with friends, and a message about running shoes the day after a minor injury.",
    "None of this struck her as sinister at the time. The watch was cheap, the app was free, and the long document she had agreed to when setting it up was one she, like almost everyone, had never read.",
-   "She published her findings in a short online article, expecting a handful of readers. Instead it was shared thousands of times, and she now receives messages from strangers asking how to request their own files.",
+   "She cleared a weekend to go through it, a notebook at her side, determined to mark anything she had never knowingly agreed to share.",
    "That was the point at which her unease turned to something closer to alarm. She had not simply been counting steps; she had been handing over a detailed diary of her health, her habits and her moods, and she had not been asked in any meaningful way.",
    "It also raised a practical problem for the watch company, which struggled to hire enough staff to answer the flood of similar requests that followed in the weeks after the article appeared.",
    "Her response was to test the claim. Using the files she had, she showed that a stranger with access to just three of the data sets could identify her correctly, which, she argued, made the word \"anonymised\" more of a comfort than a guarantee."
@@ -570,15 +571,15 @@
     "n": 43,
     "tipo": "emparejar",
     "pregunta": "Gap 43",
-    "correcta": 4,
-    "explicacion": "«That was the point» se refiere a recibir el archivo de más de dos mil páginas y abrirlo; «detailed diary of her health, her habits and her moods» conecta con el contenido que se describe después."
+    "correcta": 3,
+    "explicacion": "«Go through it» es leer el archivo de más de dos mil páginas que acaba de llegar, y el párrafo siguiente cuenta lo que encontró: «Most of it was dull, as she had expected»."
    },
    {
     "n": 44,
     "tipo": "emparejar",
     "pregunta": "Gap 44",
     "correcta": 4,
-    "explicacion": "Ver el diario de salud y estado de ánimo lleva a preguntar a la empresa; sin embargo este hueco encaja con el párrafo sobre el diario porque el siguiente empieza «The company, when she contacted it»."
+    "explicacion": "«That was the point at which her unease turned to something closer to alarm» reacciona a los patrones que acaba de descubrir (cuándo estaba despierta, qué semanas fueron de estrés), y lleva a que escriba a la empresa: «The company, when she contacted it…»."
    },
    {
     "n": 45,
@@ -592,7 +593,7 @@
     "tipo": "emparejar",
     "pregunta": "Gap 46",
     "correcta": 0,
-    "explicacion": "«Her own conclusion is modest» cierra el artículo con la valoración final de Priya. El párrafo F sobra: habla de un problema de la empresa que no se relaciona con el resto del artículo."
+    "explicacion": "«Her own conclusion is modest» cierra el artículo con la valoración final de Priya. El párrafo F sobra: habla de un artículo que en el texto no aparece."
    }
   ],
   "examenNumero": 10

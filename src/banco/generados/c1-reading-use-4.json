@@ -143,7 +143,9 @@
     "correctas": [
      "had the engineers not spotted",
      "had the engineers not noticed",
-     "had the engineers not detected"
+     "had the engineers not detected",
+     "had the engineers failed to spot",
+     "had the engineers failed to notice"
     ],
     "explicacion": "Condicional sin «if»: inversión con «had + sujeto + not + participio» al final de la frase: «…for years had the engineers not spotted the fault»."
    },
@@ -182,11 +184,11 @@
     "clave": "BUT",
     "frase": "We would have missed the last train if the taxi hadn't arrived so quickly.",
     "inicio": "We would have missed the last train",
-    "fin": "the taxi arriving so quickly.",
+    "fin": "arriving so quickly.",
     "correctas": [
-     "but for"
+     "but for the taxi"
     ],
-    "explicacion": "\"But for + noun/gerund phrase\" means \"if it hadn't been for\": \"but for the taxi arriving so quickly\"."
+    "explicacion": "«But for + sustantivo» = si no hubiera sido por: «but for the taxi arriving so quickly»."
    }
   ]
  }

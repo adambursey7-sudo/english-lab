@@ -239,7 +239,10 @@
     "fin": "the warning sign, or she wouldn't have jumped in.",
     "correctas": [
      "must not have seen",
-     "mustn't have seen"
+     "mustn't have seen",
+     "must have missed",
+     "must have overlooked",
+     "must not have noticed"
     ],
     "explicacion": "A negative deduction about the past: \"must not have seen\" (or \"can't have seen\")."
    },
@@ -406,11 +409,11 @@
     "opciones": [
      "consent",
      "permit",
-     "approval",
-     "agreement"
+     "allowance",
+     "admission"
     ],
     "correcta": 0,
-    "explicacion": "\"Without the user's full consent\" es la colocación habitual en protección de datos. \"Permit\" es un documento, y \"approval\" y \"agreement\" no suenan naturales con \"full\" y \"user's\" en este contexto."
+    "explicacion": "«Without the user's full consent» = sin su permiso pleno, la palabra que se usa con los datos personales. «Permit» es un documento, «allowance» es una asignación o un margen y «admission» es una entrada o una confesión."
    },
    {
     "n": 5,
@@ -546,7 +549,7 @@
    {
     "n": 53,
     "tipo": "emparejar",
-    "pregunta": "Which person concealed their emotional struggles from their employer?",
+    "pregunta": "Which person kept quiet about their difficulties for fear of being judged unable to do the job?",
     "correcta": 0,
     "explicacion": "Marguerite: «I never told the mainland supervisor. I was afraid they would think I was unfit»."
    },
@@ -672,7 +675,7 @@
   "titulo": "The case for doing nothing",
   "instrucciones": "You are going to read an article about a teacher who gave her pupils time with nothing to do. Six paragraphs have been removed from the article. Choose from the paragraphs A–G the one which fits each gap (41–46). There is one extra paragraph which you do not need to use.",
   "minutos": 15,
-  "texto": "When Priya Nair began teaching at a primary school in Leeds, she assumed the hardest part of the job would be keeping children busy. It turned out to be the opposite. Given ten spare minutes, her pupils would form a queue at her desk, all with the same question: what shall I do now?\n\n{{41}}\n\nTheir days, she realised, had been organised so thoroughly that nobody had ever left them alone with an empty afternoon. Boredom, that most ordinary of childhood experiences, had been quietly engineered out of their lives.\n\n{{42}}\n\nParents were sceptical, and a few wrote to the head to say so. The first weeks were, by Nair's own admission, painful. The children sighed, stared out of the window and complained loudly that this was the worst lesson they had ever had.\n\n{{43}}\n\nBy December the classroom was full of invented games, and the walls were covered with maps, comics and board designs that no one had asked for.\n\n{{44}}\n\nNair's pupils would agree on that point. “The first ten minutes are awful,” says one eleven-year-old, “and then your head just starts.”\n\n{{45}}\n\nFor Nair, the whole value of the hour lies in the absence of a plan. The moment an adult steps in with a suggestion, she argues, the children stop looking for their own, and the hour becomes one more activity on the timetable.\n\n{{46}}",
+  "texto": "When Priya Nair began teaching at a primary school in Leeds, she assumed the hardest part of the job would be keeping children busy. It turned out to be the opposite. Given ten spare minutes, her pupils would form a queue at her desk, all with the same question: what shall I do now?\n\n{{41}}\n\nTheir days, she realised, had been organised so thoroughly that nobody had ever left them alone with an empty afternoon. Boredom, that most ordinary of childhood experiences, had been quietly engineered out of their lives.\n\n{{42}}\n\nParents were sceptical, and a few wrote to the head to say so. The first weeks were, by Nair's own admission, painful. The children sighed, stared out of the window and complained loudly that this was the worst lesson they had ever had.\n\n{{43}}\n\nBy December the classroom was full of invented games, and the walls were covered with maps, comics and board designs that no one had asked for.\n\n{{44}}\n\nNair's pupils would agree on that point. “The first ten minutes are awful,” says one eleven-year-old, “and then your head just starts.”\n\n{{45}}\n\nFor Nair, such additions miss what matters: the whole value of the hour lies in the absence of a plan. The moment an adult steps in with a suggestion, she argues, the children stop looking for their own, and the hour becomes one more activity on the timetable.\n\n{{46}}",
   "opcionesComunes": [
    "Her own childhood, by contrast, had been spent in a village with one bus a day, and she still remembers long afternoons spent staring at the ceiling and making up stories about the cracks.",
    "Word of the experiment has since spread, and several other schools have taken up the idea, though not always with the same discipline. Some have shortened the sessions; others have slipped in “optional activities”, which, Nair says, rather defeats the point.",
@@ -716,7 +719,7 @@
     "tipo": "emparejar",
     "pregunta": "Gap 45",
     "correcta": 1,
-    "explicacion": "Tras la cita del alumno, «Word of the experiment has since spread» amplía el alcance, y las «optional activities» preparan la idea de Nair de que el valor está en «the absence of a plan»."
+    "explicacion": "Tras la cita del alumno, «Word of the experiment has since spread» cuenta que otros colegios lo copian con «optional activities», y el párrafo siguiente responde a eso: «such additions miss what matters»."
    },
    {
     "n": 46,
@@ -1929,9 +1932,9 @@
    {
     "n": 40,
     "tipo": "emparejar",
-    "pregunta": "Which writer disagrees with Writer B about the historical value of such letters?",
+    "pregunta": "Which writer shares Writer D’s view on the historical worth of such letters?",
     "correcta": 0,
-    "explicacion": "B niega que sean fuentes históricas («I would not call such letters historical sources»). A las considera documentos históricos («a small historical document»). C no se pronuncia («a question for archivists») y D sí coincide con A, pero A es quien discrepa de B de forma directa y sin reservas; D también lo haría, así que la respuesta es la que primero lo afirma como opinión propia: A."
+    "explicacion": "D cree que estas cartas son justo el tipo de prueba cotidiana que buscan los historiadores. A coincide: «I treat it as a small historical document». B dice que no son fuentes históricas y C deja la pregunta a los archiveros."
    }
   ],
   "examenNumero": 8

@@ -413,7 +413,16 @@ VUELTA 22 HECHA (23/12): BLOQUE 6 (4): PAU 36 (23) y C1 1-10 + C1 suelto (1.114)
 - salida/arreglos-v22.mjs (añade quita, solo, opciones, raiz, inicio/fin, lista y cambios sueltos de texto); lo de
   src/banco/c1/*.ts, a mano. Marcas a mano en tandas/examenes-v22-a-mano.json. 817 pruebas, tsc OK.
 
-SIGUIENTE: BLOQUE 6 (5), vuelta 23: primero las 29 por mirar de C1 (lectura partes 5-8 y listening, con el texto y el
+VUELTA 23 HECHA (23/12): BLOQUE 6 (5): las 29 por mirar de C1 resueltas, repaso a ciegas de lo cambiado (520 líneas,
+46 dudas miradas) y PDF de C1 mirado. E 1.965/8.103, nada por mirar.
+- salida/arreglos-v23.mjs (textos de secciones, opciones comunes, listas) y arreglos-v23b.mjs. Marcas a mano en
+  tandas/examenes-v23-a-mano.json. 817 pruebas, tsc OK.
+- imprimir.css: rayas de respuesta con borde (una y dos) y degradado en mosaico (writing). scripts/pdf.ps1 borra el
+  perfil de Chrome en cada uso (la caché de la PWA servía la versión vieja).
+
+SIGUIENTE: BLOQUE 6 (6), vuelta 24: C1 11-22 a ciegas (12), mismo método.
+
+(Antes) SIGUIENTE: BLOQUE 6 (5), vuelta 23: primero las 29 por mirar de C1 (lectura partes 5-8 y listening, con el texto y el
 guion delante); el PDF de C1 (npx vite build y scripts/pdf.ps1 -Examen c1), y C1 11-20 a ciegas.
 
 (Antes) SIGUIENTE: BLOQUE 6 (4), vuelta 22: PAU 36 y el PDF de la PAU (scripts/pdf.ps1, abrirlo y mirarlo); C1 1-10 y el C1
