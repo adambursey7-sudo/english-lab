@@ -156,15 +156,24 @@ export function trozos(texto: string, n = 6): Set<string> {
   return r;
 }
 
+// Al validar el banco entero, cada texto se compara con todos los demás: se trocea una vez y se recuerda.
+const troceados = new Map<string, Set<string>>();
+function trozosDe(texto: string): Set<string> {
+  let r = troceados.get(texto);
+  if (!r) troceados.set(texto, (r = trozos(texto)));
+  return r;
+}
+
 /** Parte (0–1) de los trozos del ejercicio que ya salen en otros textos: sirve para no copiar ni repetirse. */
 export function solapamiento(e: Ejercicio, otros: Iterable<string>): number {
   const mios = trozos(textoDe(e));
   if (mios.size === 0) return 0;
-  const ajenos = new Set<string>();
-  for (const t of otros) for (const x of trozos(t)) ajenos.add(x);
-  let comunes = 0;
-  for (const x of mios) if (ajenos.has(x)) comunes++;
-  return comunes / mios.size;
+  const comunes = new Set<string>();
+  for (const t of new Set(otros)) {
+    const suyos = trozosDe(t);
+    if (suyos.size) for (const x of mios) if (suyos.has(x)) comunes.add(x);
+  }
+  return comunes.size / mios.size;
 }
 
 /**
