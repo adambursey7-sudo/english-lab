@@ -13,10 +13,10 @@ import './acentos.css';
 import { BotonAudio, Credito } from './Audio';
 import { AVISO_GRAMATICA, SITIOS, sitioPorId, type Sitio, type SitioId } from './datos';
 import { apuntarOido, apuntarSello, escritoBien, hayJuego, JUEGOS_ACENTO, juegoDeRonda, leerOido, leerSellos, masConfundidos, montarPartida, NIVELES_OIDO, PARA_SELLO, subirOido, type JuegoAcento, type Pregunta } from './motor';
-import { muestraDeVoz, SONIDO_CON_VOZ, vocesDe } from './voces';
+import { conComunes, muestraDeVoz, primeraDe, SONIDO_CON_VOZ, vocesDe } from './voces';
 import { MismaFrase, TuTurno } from './Comparar';
 import { Globo, type LugarId } from './Globo';
-import { Icono } from './Iconos';
+import { Emblema } from './Emblema';
 
 type Pestana = 'sonidos' | 'gramatica' | 'palabras' | 'oir';
 const PESTANAS: { id: Pestana; titulo: string }[] = [
@@ -150,7 +150,7 @@ export function Acentos({ perfil, onSalir }: { perfil: Perfil; onSalir: () => vo
         {cabecera}
         <main className="contenido">
           <div className="ace-intro" style={{ ['--c' as string]: sitio.color }}>
-            <span className="ace-logo"><Icono sitio={sitio.id} /></span>
+            <Emblema lugar={sitio.id} />
             <p lang="en">{sitio.intro}</p>
             <span className={`ace-sello${sellos.includes(sitio.id) ? ' ok' : ''}`} title={sellos.includes(sitio.id) ? 'Stamp won' : 'No stamp yet'}>{sitio.codigo}</span>
           </div>
@@ -198,7 +198,7 @@ export function Acentos({ perfil, onSalir }: { perfil: Perfil; onSalir: () => vo
           <div className="lista">
             <button type="button" className="tarjeta" onClick={() => verVista('comparar')}>
               <b>The same sentence 🎧</b>
-              <small>The same words in all {SITIOS.length} places</small>
+              <small>The same words in {SITIOS.filter((s) => conComunes(s.id)).length} places</small>
               <span className="flecha" aria-hidden="true">›</span>
             </button>
             <Turno onAbrir={() => verVista('turno')} />
@@ -222,7 +222,7 @@ export function Acentos({ perfil, onSalir }: { perfil: Perfil; onSalir: () => vo
           <div className="lista">
             {SITIOS.map((s) => (
               <button key={s.id} type="button" className="tarjeta ace-sitio" style={{ ['--c' as string]: s.color }} onClick={() => { setSitioId(s.id); setPestana('sonidos'); arriba(); }}>
-                <span className="ace-logo"><Icono sitio={s.id} /></span>
+                <Emblema lugar={s.id} />
                 <b>{s.nombre}</b>
                 <small>{s.acento}{sellos.includes(s.id) ? ' · stamp won' : ''}</small>
                 <span className="flecha" aria-hidden="true">›</span>
@@ -288,7 +288,7 @@ function Sonidos({ sitio }: { sitio: Sitio }) {
         </div>
       ))}
       <p className="silencio pequeno">Not everyone from {sitio.nombre} has a strong accent, so some sounds are easier to hear than others. There are more voices under “Listen”.</p>
-      <Credito m={muestraDeVoz(vocesDe(sitio.id)[0], 2, '')} />
+      <Credito m={primeraDe(sitio.id, '')} />
     </section>
   );
 }

@@ -4,22 +4,19 @@ import { useEffect, useMemo, useRef, useState, type CSSProperties } from 'react'
 import { BotonAudio, Credito } from './Audio';
 import { SITIOS, sitioPorId, type SitioId } from './datos';
 import { arrastrar, girar, GRADOS, leerMundo, matriz, paisEn, proyectar, volar, type Pais, type PaisCrudo, type Vista } from './bola';
+import { Bandera, DE_PAIS, Emblema, PAIS_DE, type LugarId } from './Emblema';
 import { Icono } from './Iconos';
 import mundoCrudo from './mundo.json';
-import { HABLAN, INGLES, paisCortoPorId, PAISES_CORTOS, PAPELES, SIN_DATO, TRAMOS, type PaisId } from './paises';
-import { muestraDeVoz, vocesDe } from './voces';
+import { HABLAN, INGLES, paisCortoPorId, PAISES_CORTOS, PAPELES, SIN_DATO, TRAMOS } from './paises';
+import { primeraDe } from './voces';
 
-// El azul dice cuánta gente habla inglés (paises.ts, con leyenda debajo); en gris, sin datos fiables. El mar va en crema para no confundirse.
-const colorDe = (clave: string) => (clave === 'ATA' ? '#fff' : (TRAMOS[HABLAN[clave]] ?? SIN_DATO).color);
+// Rojo o naranja donde el inglés es lengua del país; en el resto, un azul según cuánta gente lo habla, o gris sin datos fiables
+// (paises.ts, con leyenda debajo). El mar va en crema para no confundirse.
+const colorDe = (clave: string) => (clave === 'ATA' ? '#fff' : (INGLES[clave] && PAPELES[INGLES[clave].papel].color) ?? (TRAMOS[HABLAN[clave]] ?? SIN_DATO).color);
 
-/** Un sitio completo (con juegos) o un país en corto. */
-export type LugarId = SitioId | PaisId;
+export type { LugarId };
 const lugarPorId = (id: string) => sitioPorId(id) ?? paisCortoPorId(id);
 const LUGARES = [...SITIOS, ...PAISES_CORTOS];
-/** Países que en el globo son un solo sitio: tocar el país es tocar su dibujo. */
-const DE_PAIS: Record<string, LugarId> = { CAN: 'can', AUS: 'aus', NZL: 'nzl', IND: 'ind', ZAF: 'zaf', JAM: 'jam', NGA: 'nga', KEN: 'ken', SGP: 'sgp', PHL: 'phl' };
-/** El país del mapa de cada sitio: de ahí salen su azul y el papel del inglés. */
-const PAIS_DE = { ...Object.fromEntries(Object.entries(DE_PAIS).map(([clave, id]) => [id, clave])), ny: 'USA', bir: 'England', man: 'England', new: 'England', dub: 'IRL', edi: 'Scotland', bel: 'N. Ireland', car: 'Wales' } as Record<LugarId, string>;
 
 const ISLAS: SitioId[] = ['edi', 'new', 'man', 'bir', 'car', 'bel', 'dub'];
 const A_LA_IZQUIERDA: SitioId[] = ['bel', 'dub', 'car'];
@@ -294,7 +291,7 @@ export function Globo({ sellos, elegido, onElegir, onAbrir }: { sellos: SitioId[
   const s = elegido ? sitioPorId(elegido) ?? null : null;
   const corto = elegido ? paisCortoPorId(elegido) ?? null : null;
   const lugar = s ?? corto;
-  const voz = useMemo(() => (s ? muestraDeVoz(vocesDe(s.id)[0], 2, s.nombre) : corto?.muestra ?? null), [s, corto]);
+  const voz = useMemo(() => (s ? primeraDe(s.id, s.nombre) : corto?.muestra ?? null), [s, corto]);
 
   return (
     <div className="ace-mundo">
@@ -306,7 +303,7 @@ export function Globo({ sellos, elegido, onElegir, onAbrir }: { sellos: SitioId[
         </button>
         {LUGARES.map((x) => (
           <button key={x.id} type="button" ref={pin(x.id)} data-sitio={x.id} aria-pressed={elegido === x.id} className={`ace-pin${A_LA_IZQUIERDA.includes(x.id as SitioId) ? ' izq' : ''}${elegido === x.id ? ' act' : ''}`} style={{ '--c': x.color } as CSSProperties} onClick={() => tocar(x.id)}>
-            <i><Icono sitio={x.id} />{sellos.includes(x.id as SitioId) && <b title="Stamp won">✓</b>}</i><span>{x.nombre}</span>
+            <i>{DE_PAIS[PAIS_DE[x.id]] ? <Bandera clave={PAIS_DE[x.id]} /> : <Icono sitio={x.id} />}{sellos.includes(x.id as SitioId) && <b title="Stamp won">✓</b>}</i><span>{x.nombre}</span>
           </button>
         ))}
       </div>
@@ -315,18 +312,22 @@ export function Globo({ sellos, elegido, onElegir, onAbrir }: { sellos: SitioId[
         <button type="button" aria-label="Zoom out" onClick={() => mando.current?.acercar(0.5)}>−</button>
         <button type="button" aria-label="See the whole world" onClick={() => { elegir(null); mando.current?.entero(); }}>🌍</button>
       </div>
-      <ul className="ace-leyenda" aria-label="How many people speak English in each country">
+      <ul className="ace-leyenda" aria-label="Countries where English is their own language">
+        {[PAPELES.principal, PAPELES.oficial].map((t) => <li key={t.titulo}><i style={{ background: t.color }} aria-hidden="true" />{t.titulo}</li>)}
+      </ul>
+      <p className="silencio pequeno ace-guia">Everywhere else, darker blue = more people speak English:</p>
+      <ul className="ace-leyenda" aria-label="How many people speak English in the other countries">
         {[...TRAMOS, SIN_DATO].map((t) => <li key={t.titulo}><i style={{ background: t.color }} aria-hidden="true" />{t.titulo}</li>)}
       </ul>
-      <p className="silencio pequeno ace-guia">Darker blue = more people speak English. These are rough figures from different years; some include creoles. Main sources: Eurobarometer 2023 and Wikipedia.</p>
+      <p className="silencio pequeno ace-guia">These are rough figures from different years; some include creoles. Main sources: Eurobarometer 2023 and Wikipedia.</p>
       {lugar ? (
         <div className="hoja ace-ficha" style={{ '--c': lugar.color } as CSSProperties}>
           <div className="ace-ficha-cab">
-            <span className="ace-logo"><Icono sitio={lugar.id} /></span>
+            <Emblema lugar={lugar.id} />
             <p><b>{lugar.nombre}</b><small>{lugar.acento}</small></p>
           </div>
           <Uso clave={PAIS_DE[lugar.id]} />
-          <p lang="en">{lugar.famoso}.</p>
+          <div className="ace-famoso">{DE_PAIS[PAIS_DE[lugar.id]] && <Icono sitio={lugar.id} />}<p lang="en">{lugar.famoso}.</p></div>
           {corto && <p lang="en">{corto.intro}</p>}
           {voz && <><BotonAudio key={lugar.id} muestra={voz} texto="Hear the accent" />{corto && <p className="voc-frase" lang="en">“{voz.texto}”</p>}<Credito m={voz} /></>}
           {s && <Claves sonidos={s.sonidos.slice(0, 2).map((x) => ({ titulo: x.titulo }))} gramatica={s.gramatica.slice(0, 1).map((g) => g.ejemplos[0])} palabras={s.palabras.slice(0, 3)} />}
@@ -335,18 +336,18 @@ export function Globo({ sellos, elegido, onElegir, onAbrir }: { sellos: SitioId[
         </div>
       ) : pais ? (
         <div className="hoja ace-ficha" style={{ '--c': colorDe(pais) } as CSSProperties} role="status">
-          <div className="ace-ficha-cab"><p><b>{INGLES[pais].nombre.replace(/^the /, 'The ')}</b></p></div>
+          <div className="ace-ficha-cab"><span className="ace-logo"><Bandera clave={pais} /></span><p><b>{INGLES[pais].nombre.replace(/^the /, 'The ')}</b></p></div>
           <Uso clave={pais} />
           <p lang="en">{PAPELES[INGLES[pais].papel].frase}</p>
         </div>
       ) : (
-        <p className="silencio pequeno ace-guia">{cerca ? 'Tap a place to hear it.' : 'Spin the world with your finger. Tap a picture to hear the accent, or a blue country to see how it uses English.'}</p>
+        <p className="silencio pequeno ace-guia">{cerca ? 'Tap a place to hear it.' : 'Spin the world with your finger. Tap a flag or a picture to hear the accent, or any coloured country to see how it uses English.'}</p>
       )}
     </div>
   );
 }
 
-/** El papel del inglés en el país y cuánta gente lo habla, con su azul. */
+/** El papel del inglés en el país y cuánta gente lo habla, con su color del globo. */
 function Uso({ clave }: { clave: string }) {
   const tramo = TRAMOS[HABLAN[clave]];
   return (

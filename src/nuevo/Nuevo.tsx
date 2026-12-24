@@ -131,7 +131,7 @@ export function Nuevo({ perfil, onSalir, onGramatica, abrir }: { perfil: Perfil;
           <button type="button" className="nue-tema t-acentos" onClick={() => { setSeccion('acentos'); arriba(); }}>
             <span className="nue-icono" aria-hidden="true">🗺️</span>
             <b>Accents</b>
-            <small>How they talk in nine places, from New York to Australia</small>
+            <small>How they talk in fifteen places, from New York to Singapore</small>
           </button>
           <div className="nue-tema pronto" aria-disabled="true">
             <span className="nue-icono" aria-hidden="true">🔗</span>

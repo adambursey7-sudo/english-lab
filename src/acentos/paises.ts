@@ -1,5 +1,6 @@
-// Cuánta gente habla inglés en cada país (los azules del globo), qué papel tiene allí (lo dice la ficha) y los países con su
-// propio inglés que van en corto: dibujo, claves y voz. Sin juegos: no hay gente suya leyendo las mismas frases (los que sí, en mas.ts).
+// Qué papel tiene el inglés en cada país y cuánta gente lo habla (los colores del globo), y los países con su propio inglés que van
+// en corto: dibujo, claves y voz, sin juegos (los que sí los llevan, en mas.ts y asia.ts).
+// Colores (Adam, 24/12/2026): rojo donde es la primera lengua, naranja donde es oficial junto a otras y, en el resto, azules según cuánta gente lo habla.
 // Papeles: lista de países con el inglés como lengua oficial de Wikipedia (24/12/2026), con este criterio:
 //   principal  = lo que habla la mayoría en su día a día (también donde lo de casa es un criollo de base inglesa);
 //   oficial    = oficial junto a otras lenguas o segunda lengua del país;
@@ -8,14 +9,14 @@
 import type { Muestra } from './datos';
 
 export type Papel = 'principal' | 'oficial' | 'comun' | 'extranjera';
-export const PAPELES: Record<Papel, { titulo: string; frase: string }> = {
-  principal: { titulo: 'Main language', frase: 'Most people here speak English, or a creole that grew from it, every day.' },
-  oficial: { titulo: 'Official, with other languages', frase: 'English is an official language here, but many people speak another language at home.' },
+export const PAPELES: Record<Papel, { titulo: string; frase: string; color?: string }> = {
+  principal: { titulo: 'Main language', color: '#c81e2c', frase: 'Most people here speak English, or a creole that grew from it, every day.' },
+  oficial: { titulo: 'Official, with other languages', color: '#f59a23', frase: 'English is an official language here, but many people speak another language at home.' },
   comun: { titulo: 'Not official, but common', frase: 'English isn’t official here, but people use it a lot at work or at university.' },
   extranjera: { titulo: 'Foreign language', frase: 'English isn’t an official language here. Most people who speak it learned it at school.' },
 };
 
-/** Tramos de población que dice hablar inglés, de menos a más. Un solo azul, cada vez más oscuro (validado sobre el color del mar). */
+/** Tramos de población que dice hablar inglés, de menos a más: el color de los países donde no es oficial. Un solo azul, cada vez más oscuro (validado sobre el color del mar). */
 export const TRAMOS = [
   { titulo: 'Under 10%', color: '#86b6ea' },
   { titulo: '10–29%', color: '#5a94db' },
@@ -48,7 +49,7 @@ export const INGLES: Record<string, { nombre: string; papel: Papel }> = Object.f
   ...lista('extranjera', 'BEL=Belgium;BGR=Bulgaria;CZE=the Czech Republic;DNK=Denmark;DEU=Germany;EST=Estonia;GRC=Greece;ESP=Spain;FRA=France;HRV=Croatia;ITA=Italy;CYP=Cyprus;LVA=Latvia;LTU=Lithuania;LUX=Luxembourg;HUN=Hungary;NLD=the Netherlands;AUT=Austria;POL=Poland;PRT=Portugal;ROU=Romania;SVN=Slovenia;SVK=Slovakia;FIN=Finland;SWE=Sweden;NOR=Norway;ISL=Iceland;CHE=Switzerland;AND=Andorra;RUS=Russia;TUR=Turkey;KAZ=Kazakhstan;ISR=Israel;JOR=Jordan;LBN=Lebanon;YEM=Yemen;EGY=Egypt;MAR=Morocco;DZA=Algeria;TUN=Tunisia;MDG=Madagascar;AFG=Afghanistan;NPL=Nepal;CHN=China;JPN=Japan;THA=Thailand;KHM=Cambodia;MMR=Myanmar;MEX=Mexico;GTM=Guatemala;SLV=El Salvador;CRI=Costa Rica;PAN=Panama;COL=Colombia;ECU=Ecuador;PER=Peru;BRA=Brazil;CHL=Chile;ARG=Argentina;URY=Uruguay;ABW=Aruba'),
 ]);
 
-export type PaisId = 'jam' | 'nga' | 'ken' | 'sgp' | 'phl';
+export type PaisId = 'jam' | 'nga' | 'ken';
 
 export interface PaisCorto {
   id: PaisId;
@@ -131,50 +132,6 @@ export const PAISES_CORTOS: PaisCorto[] = [
       { palabra: 'chai', significa: 'tea with milk', es: 'té con leche' },
     ],
     muestra: { id: 'ken-1', archivo: 'acentos/ken/ken-1.mp3', quien: 'A Kenyan woman reading a sentence', texto: 'They have five sons and three grandchildren.', pista: '', autor: 'Mozilla Common Voice, volunteer speaker', licencia: 'CC0', enlace: 'https://commonvoice.mozilla.org/en/datasets' },
-  },
-  {
-    id: 'sgp', nombre: 'Singapore', acento: 'Singapore English (Singlish)', color: '#9d174d', lat: 1.35, lon: 103.8,
-    famoso: 'Marina Bay, spotless streets and street food',
-    intro: 'English is one of four official languages, with Malay, Mandarin and Tamil, and it’s the one everybody shares. With friends, people switch to Singlish, which mixes all of them.',
-    sonidos: [
-      { titulo: 'The last consonants are cut', explica: 'cold → “col”, just → “jus”' },
-      { titulo: '“th” becomes “t”, “d” or “f”', explica: 'three → “tree”, with → “wif”' },
-      { titulo: 'Every syllable counts', explica: 'The rhythm is quick and even, with no long and short beats.' },
-    ],
-    gramatica: [
-      { local: 'Can or not?', estandar: 'Is that possible?' },
-      { local: 'He go home already.', estandar: 'He’s already gone home.' },
-    ],
-    palabras: [
-      { palabra: '…lah', significa: 'a small word at the end that makes it friendlier or stronger: “OK lah!”', es: 'coletilla, como «¡hombre!»' },
-      { palabra: 'shiok', significa: 'really good, delicious', es: 'buenísimo' },
-      { palabra: 'to chope', significa: 'to keep a seat, often with a packet of tissues', es: 'guardar sitio' },
-      { palabra: 'kiasu', significa: 'afraid of missing out or losing to others', es: 'que no quiere quedarse atrás' },
-      { palabra: 'makan', significa: 'to eat; food', es: 'comer; comida' },
-    ],
-    muestra: { id: 'sgp-1', archivo: 'acentos/sgp/sgp-1.mp3', quien: 'A man with a Singaporean accent reading a sentence', texto: 'Only a few of the nearest villages are shown.', pista: '', autor: 'Mozilla Common Voice, volunteer speaker', licencia: 'CC0', enlace: 'https://commonvoice.mozilla.org/en/datasets' },
-  },
-  {
-    id: 'phl', nombre: 'The Philippines', acento: 'Philippine English', color: '#0369a1', lat: 13.5, lon: 122,
-    famoso: 'More than 7,000 islands and very colourful jeepneys',
-    intro: 'English and Filipino are both official. The USA governed the islands for almost fifty years, so the English here is closer to American than to British. Before that they were Spanish, and hundreds of words still are!',
-    sonidos: [
-      { titulo: '“f” and “p” can change places', explica: 'Filipino has no “f” of its own, so some people say “pamily” for family.' },
-      { titulo: '“v” sounds like “b”', explica: 'very → “bery”, just as in Spanish.' },
-      { titulo: 'You can hear every “r”', explica: 'As in the USA, the “r” in car and water is said.' },
-    ],
-    gramatica: [
-      { local: 'Open the light, please.', estandar: 'Turn on the light, please.' },
-      { local: 'I’ll go ahead.', estandar: 'I’m leaving now. Goodbye!' },
-    ],
-    palabras: [
-      { palabra: 'comfort room (CR)', significa: 'a public toilet', es: 'baño público' },
-      { palabra: 'gimmick', significa: 'a night out with friends', es: 'salida con amigos' },
-      { palabra: 'jeepney', significa: 'a long, painted jeep that works as a bus', es: 'jeep pintado que hace de guagua' },
-      { palabra: 'merienda', significa: 'an afternoon snack (yes, the same word!)', es: 'merienda' },
-      { palabra: 'barkada', significa: 'your group of friends', es: 'pandilla' },
-    ],
-    muestra: { id: 'phl-1', archivo: 'acentos/phl/phl-1.mp3', quien: 'A woman with a Filipino accent reading a sentence', texto: 'Other interests include meeting people, and travelling the world.', pista: '', autor: 'Mozilla Common Voice, volunteer speaker', licencia: 'CC0', enlace: 'https://commonvoice.mozilla.org/en/datasets' },
   },
 ];
 

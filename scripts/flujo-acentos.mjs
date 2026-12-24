@@ -48,8 +48,8 @@ await p.locator('.nue-tema.t-acentos').click();
 await p.waitForSelector('.ace-mapa');
 await foto('1-mapa');
 await foto('1-mapa-entera', true);
-anota('El globo tiene los dieciocho sitios (13 completos y 5 en corto)', (await p.locator('.ace-pin[data-sitio]').count()) === 18);
-anota('Pasaporte con trece sellos vacíos', (await p.locator('.ace-pasaporte .ace-sello').count()) === 13 && (await p.locator('.ace-pasaporte .ace-sello.ok').count()) === 0);
+anota('El globo tiene los dieciocho sitios (15 completos y 3 en corto)', (await p.locator('.ace-pin[data-sitio]').count()) === 18);
+anota('Pasaporte con quince sellos vacíos', (await p.locator('.ace-pasaporte .ace-sello').count()) === 15 && (await p.locator('.ace-pasaporte .ace-sello.ok').count()) === 0);
 anota('Nueve juegos con todos los sitios', (await p.locator('section.bloque', { hasText: 'Play with all' }).locator('.tarjeta').count()) === 9);
 anota('Cabe en el móvil', await cabe());
 // El globo: gira con el dedo, no deja de bajar la página y las islas se abren en siete sitios que no se pisan.
@@ -88,7 +88,7 @@ const irA = async (id) => {
 };
 anota('El botón del mundo vuelve al principio', (await visibles()) === inicio, await visibles());
 // Los colores del inglés (24/12): leyenda, un país en corto con sus claves, un país sin dibujo y uno sin inglés.
-anota('Leyenda con los cinco azules y el gris', (await p.locator('.ace-leyenda li').count()) === 6);
+anota('Leyenda con el rojo, el naranja, los cinco azules y el gris', (await p.locator('.ace-leyenda li').count()) === 8);
 await p.locator('.ace-pin[data-sitio="jam"]').click();
 await p.waitForTimeout(1300);
 anota('Jamaica: papel, sonidos, gramática y palabras', /Main language[\s\S]*80% or more[\s\S]*Sounds[\s\S]*Grammar[\s\S]*Words/.test(await p.locator('.ace-ficha').innerText()));
@@ -102,7 +102,7 @@ for (const id of ['ken', 'sgp', 'phl', 'jam']) {
   }
   await p.locator(`.ace-pin[data-sitio="${id}"]`).click();
   await p.waitForTimeout(1300);
-  const suena = p.waitForResponse((r) => r.url().includes(`/acentos/${id}/`) && r.url().endsWith('.mp3')).catch(() => null);
+  const suena = p.waitForResponse((r) => (r.url().includes(`/acentos/${id}/`) || r.url().includes(`/acentos/voces/${id}-`)) && r.url().endsWith('.mp3')).catch(() => null);
   await p.locator('.ace-ficha .ace-oir').click();
   const r = await suena;
   await p.waitForTimeout(500);
@@ -243,13 +243,29 @@ for (let k = 0; k < 20; k++) {
 await p.waitForSelector('.ace-nivel-fin');
 await foto('18-oido-fin', true);
 await alMapa();
-anota('Oído: vuelve al mapa con su nivel', /Level [12] of 7/.test(await p.locator('.ace-oido').innerText()));
+anota('Oído: vuelve al mapa con su nivel', /Level [12] of 8/.test(await p.locator('.ace-oido').innerText()));
 await foto('19-mapa-final', true);
 await irA('car');
 await p.waitForSelector('.ace-sonido-voz');
 anota('Cardiff: sonidos con voz', (await p.locator('.ace-sonido-voz').count()) === 3 && await sonado(p.locator('.ace-sonido-voz .ace-oir').first()));
 await foto('20-cardiff', true);
 anota('Cardiff: sin «Real talk»', (await p.locator('.tarjeta', { hasText: 'Real talk' }).count()) === 0);
+// Singapur y Filipinas (24/12): completos, con voces de Common Voice y sin «Odd one out».
+for (const [id, nombre] of [['sgp', 'Singapore'], ['phl', 'The Philippines']]) {
+  await alMapa();
+  await p.locator('.tarjeta.ace-sitio', { hasText: nombre }).click();
+  await p.getByRole('tab', { name: 'Listen' }).click();
+  anota(`${nombre}: tres voces suyas con crédito CC0`, (await p.locator('.ace-muestra').count()) === 3 && /CC0/.test(await p.locator('.ace-muestra .ace-credito').first().innerText()) && await sonado(p.locator('.ace-muestra .ace-oir').first()));
+  await foto(`21-${id}`, true);
+  anota(`${nombre}: bandera y juegos, sin «Odd one out»`, (await p.locator('.ace-intro .ace-bandera').evaluate((e) => e.naturalWidth > 0)) && (await p.locator('.tarjeta', { hasText: 'Write what you hear' }).count()) === 1 && (await p.locator('.tarjeta', { hasText: 'Odd one out' }).count()) === 0);
+  await p.locator('.tarjeta', { hasText: 'Write what you hear' }).click();
+  await p.waitForSelector('.ace-escribir');
+  anota(`${nombre}: se juega con su voz`, await sonado(p.locator('.voc-pregunta .ace-oir')));
+  await p.locator('.cabecera button').last().click();
+  await p.locator('.tarjeta', { hasText: 'Your turn' }).click();
+  anota(`${nombre}: «Your turn» con sus frases`, /Sentence 1 of 1[0-9]/.test(await p.locator('.ace-elegir').innerText()) && await sonado(p.locator('.ace-comparar .ace-oir')));
+  anota(`${nombre}: cabe`, await cabe());
+}
 anota('Sin errores en la página', errores.length === 0, errores.join(' | '));
 await navegador.close();
 console.log(fallos ? `\n${fallos} fallos` : '\nTodo bien');

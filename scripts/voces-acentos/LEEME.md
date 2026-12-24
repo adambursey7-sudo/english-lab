@@ -12,6 +12,8 @@ Tanda del 24/12 (mismos guiones, cambiando `H_` y `P`): can-a p303, can-b p363, 
 Voces de los países en corto (24/12), con el mismo filtro de audio que `2-preparar.py`:
 - `jam-1`: EdAcc (CC BY-SA 4.0), split validation, fila 7487, hablante EDACC-C49-A («Jamaican»).
 - `ken-1`: Common Voice (CC0), `common_voice_en_36802751.mp3`, «Kenyan English accent».
-- `sgp-1`: Common Voice (CC0), `common_voice_en_27392706.mp3`, «Singaporean English».
-- `phl-1`: Common Voice (CC0), `common_voice_en_28186498.mp3`, «Filipino».
 Sin bajar nada grande: `datasets-server.huggingface.co/filter` sobre `fixie-ai/common_voice_17_0` (columna `accent`) y `edinburghcstr/edacc` (`raw_accent`) da la fila con su audio.
+
+Singapur y Filipinas (24/12, `public/acentos/voces/`), Common Voice (CC0), `common_voice_en_<número>.mp3`, mismo filtro, cada una comprobada por transcripción:
+sgp-a (hombre): 201 27392706, 202 27391613, 203 27391675, 204 27392776. sgp-b (mujer): 201 23954706, 202 23954711, 203 23954697. sgp-c (chico): 201 20859917, 202 20882899, 203 20858311, 204 21275151, 205 20858283, 206 20865838. sgp-d (hombre): 201 23841275, 202 23841198.
+phl-a (mujer): 201 28186498, 202 28186619, 203 28106810, 205 28107567 (quitadas 204 y 206: «makeup» y «Janey» se escriben de varias formas). phl-b (hombre): 201 20040094, 202 20040064, 203 20057427, 204 20040223, 205 20057264. phl-c (hombre): 201 25947591, 202 25947943, 203 25947630, 204 25947968.

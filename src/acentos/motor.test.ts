@@ -3,7 +3,7 @@ import { beforeEach, describe, expect, it, vi } from 'vitest';
 import { CHARLAS, PREGUNTAS_CHARLA } from './charlas';
 import { SITIOS } from './datos';
 import { apuntarOido, apuntarSello, escritoBien, hayJuego, JUEGOS_ACENTO, juegoDeRonda, leerOido, leerSellos, masConfundidos, montarPartida, NIVELES_OIDO, POR_PARTIDA, subirOido } from './motor';
-import { archivoDeVoz, COMUNES, comunesDe, SONIDO_CON_VOZ, VOCES, vocesDe } from './voces';
+import { archivoDeVoz, COMUNES, comunesDe, muestraDeVoz, primeraDe, SONIDO_CON_VOZ, VOCES, vocesDe } from './voces';
 
 beforeEach(() => {
   const m = new Map<string, string>();
@@ -14,8 +14,8 @@ beforeEach(() => {
 const semilla = (n: number) => () => { n = (n * 9301 + 49297) % 233280; return n / 233280; };
 
 describe('datos de los acentos', () => {
-  it('trece sitios con todo lo que pidió Adam: sonidos, gramática, palabras y frases', () => {
-    expect(SITIOS.map((s) => s.id)).toEqual(['ny', 'bir', 'man', 'dub', 'aus', 'edi', 'bel', 'new', 'car', 'can', 'ind', 'zaf', 'nzl']);
+  it('quince sitios con todo lo que pidió Adam: sonidos, gramática, palabras y frases', () => {
+    expect(SITIOS.map((s) => s.id)).toEqual(['ny', 'bir', 'man', 'dub', 'aus', 'edi', 'bel', 'new', 'car', 'can', 'ind', 'zaf', 'nzl', 'sgp', 'phl']);
     for (const s of SITIOS) {
       expect(s.sonidos.length, s.nombre).toBeGreaterThanOrEqual(4);
       expect(s.gramatica.length, s.nombre).toBeGreaterThanOrEqual(2);
@@ -120,6 +120,14 @@ describe('voces que leen las mismas frases', () => {
     for (const f of COMUNES) for (const s of SITIOS.filter((x) => vocesDe(x.id).some((v) => comunesDe(v).includes(f)))) { expect(f.clave[s.id], `${f.n} ${s.id}`).toBeTruthy(); expect(f.texto).toContain(f.clave[s.id]![0]); }
   });
 
+  it('cada voz lleva el crédito de donde salió y ninguna frase propia pisa el número de una común', () => {
+    for (const v of VOCES) {
+      for (const [n] of v.propias) expect(COMUNES.some((f) => f.n === n), `${v.id} ${n}`).toBe(false);
+      expect(muestraDeVoz(v, v.propias[0][0], '').licencia, v.id).toBe(v.cv ? 'CC0' : 'CC BY 4.0');
+    }
+    for (const s of SITIOS) { const m = primeraDe(s.id, s.nombre); expect(m.texto, s.nombre).toBeTruthy(); expect(existsSync(`public/${m.archivo}`), s.nombre).toBe(true); }
+  });
+
   it('los sonidos con voz existen y su palabra está en la frase', () => {
     const ids = SITIOS.flatMap((s) => s.sonidos.map((x) => x.id));
     for (const [id, v] of Object.entries(SONIDO_CON_VOZ)) {
@@ -142,7 +150,7 @@ describe('Canadá y Nueva York suenan casi igual', () => {
 
 describe('«Odd one out»', () => {
   it('dos del mismo sitio y una de otro, la misma frase, y el sexo de la voz no da la respuesta', () => {
-    for (let n = 1; n <= 60; n++) for (const sitio of [null, ...SITIOS.map((s) => s.id)]) for (const p of montarPartida('distinto', sitio, semilla(n))) {
+    for (let n = 1; n <= 60; n++) for (const sitio of [null, ...SITIOS.map((s) => s.id).filter((s) => hayJuego('distinto', s))]) for (const p of montarPartida('distinto', sitio, semilla(n))) {
       const ids = p.voces!.map((m) => VOCES.find((v) => m.id.startsWith(`${v.id}-`))!);
       const rara = ids[p.opciones.indexOf(p.buena)];
       const otras = ids.filter((v) => v !== rara);
@@ -186,6 +194,8 @@ describe('«Real talk»', () => {
     expect(hayJuego('charla', 'dub')).toBe(true);
     expect(hayJuego('charla', 'ny')).toBe(false);
     expect(hayJuego('escribe', 'ny')).toBe(true);
+    expect(hayJuego('distinto', 'ny')).toBe(true);
+    for (const s of ['sgp', 'phl'] as const) { expect(hayJuego('distinto', s)).toBe(false); expect(hayJuego('escribe', s)).toBe(true); }
   });
 });
 

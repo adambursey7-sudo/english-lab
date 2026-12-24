@@ -1,6 +1,6 @@
 // Los cuatro países que se sumaron el 24/12/2026 (Adam: «mira dónde más el inglés es idioma principal o secundario»):
 // Canadá, India, Sudáfrica y Nueva Zelanda. Son los que tienen gente en VCTK leyendo las mismas frases que los demás.
-// Los otros países con su propio inglés, más cortos y sin juegos, están en paises.ts.
+// Los otros países con su propio inglés, más cortos y sin juegos, están en paises.ts; Singapur y Filipinas, en asia.ts.
 import type { Sitio } from './datos';
 import { leidas } from './leidas';
 
@@ -44,7 +44,7 @@ export const SITIOS_MAS: Sitio[] = [
       { palabra: 'loonie', significa: 'a one-dollar coin (it has a bird called a loon on it)', es: 'moneda de un dólar', ejemplo: 'Do you have a loonie for the machine?' },
       { palabra: 'toonie', significa: 'a two-dollar coin', es: 'moneda de dos dólares', ejemplo: 'The bus fare is a toonie and a loonie.' },
       { palabra: 'double-double', significa: 'a coffee with two creams and two sugars', es: 'café con dos de nata y dos de azúcar', ejemplo: 'A double-double to go, please.' },
-      { palabra: 'washroom', significa: 'a public toilet', es: 'baño público', ejemplo: 'Excuse me, where’s the washroom?' },
+      { palabra: 'washroom', significa: 'a public toilet', es: 'baño público', ejemplo: 'Excuse me, where’s the washroom?', tambien: ['phl'] },
       { palabra: 'pencil crayon', significa: 'a coloured pencil', es: 'lápiz de color', ejemplo: 'Can I borrow your red pencil crayon?', tambien: ['man', 'bir', 'new'] },
       { palabra: 'keener', significa: 'a student who is too keen to please the teacher', es: 'empollón, pelota', ejemplo: 'She sits at the front. What a keener!' },
       { palabra: 'parkade', significa: 'a car park with several floors', es: 'aparcamiento de varias plantas', ejemplo: 'We left the car in the parkade.', tambien: ['zaf'] },
@@ -56,7 +56,7 @@ export const SITIOS_MAS: Sitio[] = [
       { estandar: 'I’ve finished my homework.', local: 'I’m done my homework.' },
       { estandar: 'It’s a nice day, isn’t it?', local: 'Nice day, eh?', tambien: ['aus', 'nzl', 'edi', 'man', 'new'] },
       { estandar: 'A coffee with two creams and two sugars, please.', local: 'A double-double, please.' },
-      { estandar: 'Where’s the public toilet?', local: 'Where’s the washroom?' },
+      { estandar: 'Where’s the public toilet?', local: 'Where’s the washroom?', tambien: ['phl'] },
       { estandar: 'Put on your woollen hat.', local: 'Put on your toque.' },
       { estandar: 'It costs three dollars.', local: 'It’s a toonie and a loonie.' },
     ],
@@ -106,11 +106,11 @@ export const SITIOS_MAS: Sitio[] = [
       { palabra: 'prepone', significa: 'to move something to an earlier time (the opposite of “postpone”)', es: 'adelantar (una cita)', ejemplo: 'Can we prepone the meeting to Monday?' },
       { palabra: 'lakh', significa: 'one hundred thousand (100,000)', es: 'cien mil', ejemplo: 'Two lakh people live in this town.' },
       { palabra: 'crore', significa: 'ten million (10,000,000)', es: 'diez millones', ejemplo: 'The film made fifty crore rupees.' },
-      { palabra: 'out of station', significa: 'away from the town where you live or work', es: 'fuera de la ciudad', ejemplo: 'The doctor is out of station until Friday.' },
+      { palabra: 'out of station', significa: 'away from the town where you live or work', es: 'fuera de la ciudad', ejemplo: 'The doctor is out of station until Friday.', tambien: ['sgp'] },
       { palabra: 'cousin brother', significa: 'a male cousin', es: 'primo', ejemplo: 'My cousin brother lives in Delhi.', tambien: ['zaf'] },
-      { palabra: 'tiffin', significa: 'a light meal, or the box you carry it in', es: 'comida ligera; fiambrera', ejemplo: 'What’s in your tiffin today?' },
+      { palabra: 'tiffin', significa: 'a light meal, or the box you carry it in', es: 'comida ligera; fiambrera', ejemplo: 'What’s in your tiffin today?', tambien: ['sgp'] },
       { palabra: 'timepass', significa: 'something you do just to pass the time', es: 'pasatiempo, algo para matar el rato', ejemplo: 'The film was silly, but good timepass.' },
-      { palabra: 'brinjal', significa: 'an aubergine', es: 'berenjena', ejemplo: 'Mum is making brinjal curry.', tambien: ['zaf'] },
+      { palabra: 'brinjal', significa: 'an aubergine', es: 'berenjena', ejemplo: 'Mum is making brinjal curry.', tambien: ['zaf', 'sgp'] },
       { palabra: 'pass out', significa: 'to finish school or university (elsewhere it means “to faint”!)', es: 'graduarse', ejemplo: 'She passed out of college last year.' },
       { palabra: 'auto', significa: 'a small taxi with three wheels', es: 'mototaxi de tres ruedas', ejemplo: 'Let’s take an auto to the station.' },
       { palabra: 'good name', significa: 'your name (a polite way to ask)', es: 'su nombre (muy educado)', ejemplo: 'What is your good name, please?' },
@@ -118,7 +118,7 @@ export const SITIOS_MAS: Sitio[] = [
     frases: [
       { estandar: 'Can we have the meeting earlier?', local: 'Can we prepone the meeting?' },
       { estandar: 'What’s your name, please?', local: 'What is your good name, please?' },
-      { estandar: 'He’s away this week.', local: 'He is out of station this week.' },
+      { estandar: 'He’s away this week.', local: 'He is out of station this week.', tambien: ['sgp'] },
       { estandar: 'That’s just how he is.', local: 'He is like that only.' },
       { estandar: 'I have a question.', local: 'I have a doubt.' },
       { estandar: 'It cost a hundred thousand rupees.', local: 'It cost one lakh rupees.' },

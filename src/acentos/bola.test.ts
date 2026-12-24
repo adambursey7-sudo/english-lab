@@ -3,7 +3,8 @@ import { arrastrar, GRADOS, LAT_MAX, leerMundo, paisEn, proyectar, volar, type P
 import { SITIOS } from './datos';
 import mundoCrudo from './mundo.json';
 import { existsSync } from 'node:fs';
-import { HABLAN, INGLES, PAISES_CORTOS, SIN_DATO, TRAMOS } from './paises';
+import banderas from './banderas.json';
+import { HABLAN, INGLES, PAISES_CORTOS, PAPELES, SIN_DATO, TRAMOS } from './paises';
 
 const v: Vista = { lon: -4, lat: 54, escala: 3 };
 
@@ -37,7 +38,7 @@ describe('el globo de los acentos', () => {
 
   it('cada sitio cae dentro de su país', () => {
     const mundo = leerMundo(mundoCrudo as unknown as PaisCrudo[]);
-    const pais = { ny: 'USA', aus: 'AUS', dub: 'IRL', bel: 'N. Ireland', edi: 'Scotland', car: 'Wales', bir: 'England', man: 'England', new: 'England', can: 'CAN', ind: 'IND', zaf: 'ZAF', nzl: 'NZL' };
+    const pais = { ny: 'USA', aus: 'AUS', dub: 'IRL', bel: 'N. Ireland', edi: 'Scotland', car: 'Wales', bir: 'England', man: 'England', new: 'England', can: 'CAN', ind: 'IND', zaf: 'ZAF', nzl: 'NZL', sgp: 'SGP', phl: 'PHL' };
     for (const s of SITIOS) {
       const vista = { lon: s.lon, lat: s.lat, escala: 1 };
       let mejor = 9, cual = '';
@@ -92,7 +93,15 @@ describe('el globo de los acentos', () => {
     for (const [c, { papel }] of Object.entries(INGLES)) if (papel === 'extranjera') expect(c in HABLAN, c).toBe(true);
     expect([HABLAN.SWE, HABLAN.NLD, HABLAN.DEU, HABLAN.ESP, HABLAN.IND, HABLAN.CHN]).toEqual([4, 4, 3, 2, 1, 0]);
     for (const c of ['VEN', 'IDN', 'GMB', 'ZWE', 'KEN', 'UKR', 'SLB']) expect(c in HABLAN, c).toBe(false);
-    expect(new Set([...TRAMOS, SIN_DATO].map((t) => t.color)).size).toBe(6);
+    expect(new Set([...TRAMOS, SIN_DATO, PAPELES.principal, PAPELES.oficial].map((t) => t.color)).size).toBe(8);
+    // Rojo y naranja van por papel; cada azul de la leyenda sale en algún país donde no es oficial.
+    expect(PAPELES.comun.color ?? PAPELES.extranjera.color).toBeUndefined();
+    expect(new Set(Object.entries(HABLAN).filter(([c]) => !PAPELES[INGLES[c].papel].color).map(([, t]) => t)).size).toBe(5);
+  });
+
+  it('cada país que se puede tocar tiene su bandera', () => {
+    expect(Object.keys(banderas).sort()).toEqual(Object.keys(INGLES).sort());
+    for (const [c, svg] of Object.entries(banderas)) expect(svg, c).toMatch(/^<svg [^>]*viewBox[\s\S]*<\/svg>$/);
   });
 
   it('los países en corto llevan sus claves y su voz, con licencia libre', () => {

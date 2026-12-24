@@ -39,6 +39,12 @@
 .ace-ficha-cab small { color: var(--ink2); font-size: 14px; }
 .ace-logo { display: grid; place-items: center; flex: none; width: 56px; height: 56px; border-radius: 50%; background: #fffdf6; border: 3px solid var(--c); }
 .ace-logo .ace-icono { width: 40px; height: 40px; }
+/* La bandera llena el círculo; en las ciudades va pequeña, en la esquina de su dibujo. */
+.ace-logo { position: relative; }
+.ace-bandera { display: block; width: 100%; height: 100%; border-radius: 50%; }
+.ace-logo > .ace-bandera.chica { position: absolute; right: -7px; bottom: -5px; width: 24px; height: 24px; border: 2px solid #fffdf6; }
+.ace-famoso { display: flex; align-items: center; gap: 10px; }
+.ace-famoso .ace-icono { flex: none; width: 40px; height: 40px; }
 
 .ace-pasaporte { display: grid; gap: 8px; }
 .ace-pasaporte-cab { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }

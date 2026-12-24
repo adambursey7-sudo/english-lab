@@ -1,10 +1,11 @@
 // Voces de VCTK 0.92 (Universidad de Edimburgo, CC BY 4.0): gente de cada sitio leyendo las MISMAS frases (COMUNES) y otras
 // solo suyas (propias). Se preparan con scripts/voces-acentos/ (recortadas y niveladas). Con ellas van «The same sentence»,
 // «Odd one out», «Write what you hear», «Your turn», «Train your ear» y los botones de voz de «Sounds».
+// Singapur y Filipinas no están en VCTK: sus voces son de Common Voice (`cv`, CC0) y solo tienen frases propias.
 import { CLAVES_MAS } from './claves-mas';
 import type { Muestra, SitioId } from './datos';
 
-export interface Voz { id: string; sitio: SitioId; sexo: 'F' | 'M'; /** Frases comunes que no grabó. */ faltan?: number[]; propias: [number, string][] }
+export interface Voz { id: string; sitio: SitioId; sexo: 'F' | 'M'; /** Frases comunes que no grabó. */ faltan?: number[]; /** De Common Voice: no leyó ninguna de las comunes. */ cv?: true; propias: [number, string][] }
 
 /** Las frases que leen todos. `clave`: en qué palabra fijarse en cada sitio y qué suele pasar ahí. */
 export interface FraseComun { n: number; texto: string; clave: Partial<Record<SitioId, [palabra: string, nota: string]>> }
@@ -322,6 +323,48 @@ export const VOCES: Voz[] = [
     [74, 'The team this year is going places.'],
     [62, 'I think, overall, they were the best team in the tournament.'],
   ] },
+  { id: 'sgp-a', sitio: 'sgp', sexo: 'M', cv: true, propias: [
+    [201, 'Only a few of the nearest villages are shown.'],
+    [202, 'Something strange is going on.'],
+    [203, 'Several other lawsuits have followed.'],
+    [204, 'Few officers have taken part in so many general actions.'],
+  ] },
+  { id: 'sgp-b', sitio: 'sgp', sexo: 'F', cv: true, propias: [
+    [201, 'So many flashes mean a certain thing.'],
+    [202, 'This doesn’t mean it’s bad to any extent, but I would’ve enjoyed some originality.'],
+    [203, 'It is a resident breeder endemic to the Bahamas.'],
+  ] },
+  { id: 'sgp-c', sitio: 'sgp', sexo: 'M', cv: true, propias: [
+    [201, 'He only played three games for them.'],
+    [202, 'It takes many days to catch on to the story.'],
+    [203, 'This foundation was set up to help those with cancer fight it.'],
+    [204, 'He started working in the coal mines at the age of nine.'],
+    [205, 'As a diplomat, his career was a failure.'],
+    [206, 'The couple now resides in the Bahamas with their two children.'],
+  ] },
+  { id: 'sgp-d', sitio: 'sgp', sexo: 'M', cv: true, propias: [
+    [201, 'He directed his first play at the age of seventeen.'],
+    [202, 'For the most part, this model is restricted to colleges and universities.'],
+  ] },
+  { id: 'phl-a', sitio: 'phl', sexo: 'F', cv: true, propias: [
+    [201, 'Other interests include meeting people, and travelling the world.'],
+    [202, 'Discussion is better than just sitting alone and doing.'],
+    [203, 'He took an interest in Australian artists.'],
+    [205, 'Cork, however, had other ideas.'],
+  ] },
+  { id: 'phl-b', sitio: 'phl', sexo: 'M', cv: true, propias: [
+    [201, 'They do both at the same time.'],
+    [202, 'Their uniforms have become their trademark.'],
+    [203, 'Former pupils have gone on to become commercial pilots.'],
+    [204, 'The lyrics remained unchanged.'],
+    [205, 'The film has not yet been released on Blu-ray.'],
+  ] },
+  { id: 'phl-c', sitio: 'phl', sexo: 'M', cv: true, propias: [
+    [201, 'Many shops, hotels and restaurants have settled there.'],
+    [202, 'The need for participation also applies to us.'],
+    [203, 'He also wrote children’s books and novels.'],
+    [204, 'I really need you.'],
+  ] },
 ];
 
 for (const f of COMUNES) Object.assign(f.clave, CLAVES_MAS[f.n]);
@@ -380,15 +423,23 @@ export const SONIDO_CON_VOZ: Record<string, { n: number; palabra: string; contra
 };
 
 const CREDITO = { autor: 'CSTR VCTK Corpus, University of Edinburgh (Yamagishi, Veaux and MacDonald), trimmed', licencia: 'CC BY 4.0', enlace: 'https://doi.org/10.7488/ds/2645' };
+const CREDITO_CV = { autor: 'Mozilla Common Voice, volunteer speaker, trimmed', licencia: 'CC0', enlace: 'https://commonvoice.mozilla.org/en/datasets' };
 
 export const vocesDe = (sitio: SitioId) => VOCES.filter((v) => v.sitio === sitio);
-/** Las frases comunes que grabó una voz (casi siempre, todas). */
-export const comunesDe = (voz: Voz) => COMUNES.filter((f) => !voz.faltan?.includes(f.n));
+/** Las frases comunes que grabó una voz (casi siempre, todas; las de Common Voice, ninguna). */
+export const comunesDe = (voz: Voz) => (voz.cv ? [] : COMUNES.filter((f) => !voz.faltan?.includes(f.n)));
+/** ¿Tiene el sitio gente leyendo las frases comunes? */
+export const conComunes = (sitio: SitioId) => vocesDe(sitio).some((v) => comunesDe(v).length > 0);
+/** Una frase para oír el acento de un sitio de un vistazo. */
+export function primeraDe(sitio: SitioId, quien: string): Muestra {
+  const v = vocesDe(sitio)[0];
+  return muestraDeVoz(v, comunesDe(v)[0]?.n ?? v.propias[0][0], quien);
+}
 export const archivoDeVoz = (voz: string, n: number) => `acentos/voces/${voz}-${String(n).padStart(3, '0')}.mp3`;
 
 /** La grabación de una voz leyendo la frase n (de las comunes o de las suyas), lista para el botón de audio. */
 export function muestraDeVoz(voz: Voz, n: number, quien: string): Muestra {
   const comun = COMUNES.find((f) => f.n === n);
   const texto = comun?.texto ?? voz.propias.find(([m]) => m === n)?.[1];
-  return { id: `${voz.id}-${n}`, archivo: archivoDeVoz(voz.id, n), quien, texto, pista: comun?.clave[voz.sitio]?.[1] ?? '', ...CREDITO };
+  return { id: `${voz.id}-${n}`, archivo: archivoDeVoz(voz.id, n), quien, texto, pista: comun?.clave[voz.sitio]?.[1] ?? '', ...(voz.cv ? CREDITO_CV : CREDITO) };
 }

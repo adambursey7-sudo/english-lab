@@ -3,7 +3,14 @@
 import { useEffect, useRef, useState } from 'react';
 import { BotonAudio, Credito, reproducir, useAudio } from './Audio';
 import { SITIOS, sitioPorId, type SitioId } from './datos';
-import { COMUNES, comunesDe, muestraDeVoz, vocesDe } from './voces';
+import { COMUNES, comunesDe, conComunes, muestraDeVoz, vocesDe } from './voces';
+
+/** Lo que se puede copiar de un sitio: las frases comunes de su primera voz o, si no las leyó nadie, las propias de todas. */
+function frasesDe(sitio: SitioId) {
+  const voces = vocesDe(sitio);
+  const comunes = comunesDe(voces[0]).map((f) => ({ n: f.n, texto: f.texto, clave: f.clave[sitio], voz: voces[0] }));
+  return comunes.length ? comunes : voces.flatMap((voz) => voz.propias.map(([n, texto]) => ({ n, texto, clave: undefined, voz })));
+}
 
 /** La frase con la palabra clave marcada. */
 function Frase({ texto, palabra }: { texto: string; palabra?: string }) {
@@ -35,6 +42,8 @@ function BotonSitio({ sitio, n, voz, activo, onTocar }: { sitio: SitioId; n: num
   );
 }
 
+const SIN_COMUNES = SITIOS.filter((s) => !conComunes(s.id)).map((s) => s.nombre.replace(/^The /, 'the '));
+
 export function MismaFrase() {
   const [i, setI] = useState(0);
   const [sel, setSel] = useState<{ sitio: SitioId; voz: number } | null>(null);
@@ -59,6 +68,7 @@ export function MismaFrase() {
       </div>
       {sel && total > 1 && <button type="button" className="btn sec" onClick={() => setSel({ sitio: sel.sitio, voz: (sel.voz + 1) % total })}>Another voice from {sitioPorId(sel.sitio)!.nombre}</button>}
       <p className="silencio pequeno">Not everyone from a place has a strong accent. The notes say what many people there do: can you hear it in this person?</p>
+      {SIN_COMUNES.length > 0 && <p className="silencio pequeno">{SIN_COMUNES.join(' and ')} aren’t here: the people in those recordings read other sentences.</p>}
       <Credito m={muestraDeVoz(vocesDe('dub')[0], f.n, '')} />
     </>
   );
@@ -84,11 +94,11 @@ export function TuTurno({ inicial }: { inicial: SitioId | null }) {
   const url = useRef<string | null>(null);
   const viva = useRef(true);
   const pidiendo = useRef(false);
-  const frases = comunesDe(vocesDe(sitio)[0]);
+  const frases = frasesDe(sitio);
   const n = Math.min(i, frases.length - 1);
   const f = frases[n];
   const s = sitioPorId(sitio)!;
-  const muestra = muestraDeVoz(vocesDe(sitio)[0], f.n, `Someone from ${s.nombre}`);
+  const muestra = muestraDeVoz(f.voz, f.n, `Someone from ${s.nombre}`);
 
   const olvidar = () => { if (url.current) URL.revokeObjectURL(url.current); url.current = null; setMia(null); };
   const soltar = () => {
@@ -150,8 +160,8 @@ export function TuTurno({ inicial }: { inicial: SitioId | null }) {
       </div>
       <div className="hoja ace-comparar">
         <ElegirFrase i={n} total={frases.length} onElegir={(k) => cambiar(() => setI(k))} />
-        <Frase texto={f.texto} palabra={f.clave[sitio]?.[0]} />
-        {f.clave[sitio] && <p className="ace-pista" lang="en">{f.clave[sitio]![1]}</p>}
+        <Frase texto={f.texto} palabra={f.clave?.[0]} />
+        {f.clave && <p className="ace-pista" lang="en">{f.clave[1]}</p>}
         <BotonAudio key={muestra.id} muestra={muestra} texto={`1. Listen to ${s.nombre}`} />
         <button type="button" className={`btn${grabando ? ' peligro' : ''}`} onClick={() => void grabar()}>{grabando ? '■ Stop recording' : mia ? '2. Record again' : '2. Record yourself'}</button>
         {aviso && <p className="ace-aviso" role="alert">{aviso}</p>}

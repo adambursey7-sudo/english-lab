@@ -2,7 +2,7 @@
 // «Where's this from?», «Who said it?» y «Train your ear» mezclan todos los sitios; los demás se juegan en uno o con todos.
 import { CHARLAS, PREGUNTAS_CHARLA } from './charlas';
 import { SITIOS, sitioPorId, type Muestra, type Sitio, type SitioId } from './datos';
-import { COMUNES, comunesDe, muestraDeVoz, VOCES, vocesDe, type Voz } from './voces';
+import { COMUNES, comunesDe, conComunes, muestraDeVoz, VOCES, vocesDe, type Voz } from './voces';
 
 export type JuegoAcento = 'donde' | 'significa' | 'local' | 'sonido' | 'quien' | 'gramatica' | 'distinto' | 'escribe' | 'charla' | 'oido';
 type Azar = () => number;
@@ -20,8 +20,8 @@ export const JUEGOS_ACENTO: readonly { id: JuegoAcento; titulo: string; descripc
   { id: 'oido', titulo: 'Train your ear', descripcion: 'Start with two places and go up', mezcla: true, audio: true },
 ];
 
-/** «Real talk» solo existe donde hay grabaciones de gente hablando (no leyendo). */
-export const hayJuego = (juego: JuegoAcento, sitio: SitioId) => juego !== 'charla' || charlas().some((c) => c.sitio === sitio);
+/** «Real talk» solo existe donde hay grabaciones de gente hablando (no leyendo), y «Odd one out», donde leen las frases comunes. */
+export const hayJuego = (juego: JuegoAcento, sitio: SitioId) => (juego === 'charla' ? charlas().some((c) => c.sitio === sitio) : juego !== 'distinto' || conComunes(sitio));
 
 export const POR_PARTIDA = 8;
 /** Acierto mínimo para ganar el sello de un sitio. */
@@ -148,8 +148,8 @@ const LETRAS = ['Voice A', 'Voice B', 'Voice C'];
 
 /** Tres voces con la misma frase: dos de un sitio y una de otro. Que una sea hombre o mujer nunca da la respuesta. */
 function preguntasDistinto(sitio: SitioId | null, azar: Azar): Pregunta[] {
-  const parejas = SITIOS.flatMap((s) => { const v = vocesDe(s.id); return v.flatMap((a, i) => v.slice(i + 1).map((b) => [a, b] as const)); });
-  const trios = parejas.flatMap(([a, b]) => VOCES.filter((x) => x.sitio !== a.sitio && !parecidos(a.sitio).includes(x.sitio) && (x.sexo === a.sexo || x.sexo === b.sexo)).map((x) => ({ a, b, x })))
+  const parejas = SITIOS.filter((s) => conComunes(s.id)).flatMap((s) => { const v = vocesDe(s.id); return v.flatMap((a, i) => v.slice(i + 1).map((b) => [a, b] as const)); });
+  const trios = parejas.flatMap(([a, b]) => VOCES.filter((x) => !x.cv && x.sitio !== a.sitio && !parecidos(a.sitio).includes(x.sitio) && (x.sexo === a.sexo || x.sexo === b.sexo)).map((x) => ({ a, b, x })))
     .filter((t) => !sitio || t.a.sitio === sitio || t.x.sitio === sitio);
   // Repartido por sitios: si no, Dublín (que tiene más voces) saldría casi siempre.
   const vistos = new Set<string>();
@@ -172,19 +172,23 @@ function preguntasDistinto(sitio: SitioId | null, azar: Azar): Pregunta[] {
 
 /** Palabras de una frase, sin puntuación y en minúsculas; vale la ortografía americana. */
 export function palabrasDe(t: string): string[] {
-  return (t.toLowerCase().replace(/[’‘`´]/g, "'").match(/[a-z']+/g) ?? []).map((p) => (p === 'colors' ? 'colours' : p));
+  return (t.toLowerCase().replace(/[’‘`´]/g, "'").match(/[a-z']+/g) ?? []).map((p) => (p === 'colors' ? 'colours' : p === 'traveling' ? 'travelling' : p));
+}
+
+/** Dónde puede ir un hueco: palabras con peso, que no se repitan en la frase ni sean nombres propios (tienen varias grafías). */
+function sirvenDeHueco(texto: string): number[] {
+  const ps = palabrasDe(texto);
+  return texto.split(' ').flatMap((t, i) => { const w = palabrasDe(t)[0] ?? ''; return w.length >= 4 && (i === 0 || !/^[A-Z]/.test(t)) && ps.filter((x) => x === w).length === 1 ? [i] : []; });
 }
 
 function preguntasEscribe(sitios: Sitio[], azar: Azar): Pregunta[] {
   const todas = barajar(sitios.flatMap((s) => vocesDe(s.id).flatMap((v) => [...comunesDe(v).map((f) => f.n), ...v.propias.map(([n]) => n)].map((n) => ({ s, m: muestraDeVoz(v, n, `Someone from ${s.nombre}`) })))), azar)
-    .filter(({ m }, i, l) => l.findIndex((o) => o.m.texto === m.texto) === i);
+    .filter(({ m }, i, l) => l.findIndex((o) => o.m.texto === m.texto) === i && sirvenDeHueco(m.texto!).length >= 2);
   const montar = ({ s, m }: { s: Sitio; m: Muestra }, entera: boolean): Pregunta => {
     const texto = m.texto!;
     const trozos = texto.split(' ');
-    const ps = palabrasDe(texto);
-    // Huecos: dos palabras con peso, que no se repitan en la frase, en el orden en que salen.
-    const sirven = trozos.map((_, i) => i).filter((i) => { const w = palabrasDe(trozos[i])[0] ?? ''; return w.length >= 4 && ps.filter((x) => x === w).length === 1; });
-    const huecos = barajar(sirven, azar).slice(0, 2).sort((a, b) => a - b);
+    // Dos huecos, en el orden en que salen.
+    const huecos = barajar(sirvenDeHueco(texto), azar).slice(0, 2).sort((a, b) => a - b);
     return {
       enunciado: entera ? 'Write the whole sentence.' : trozos.map((t, i) => (huecos.includes(i) ? t.replace(/[A-Za-z’'-]+/, '____') : t)).join(' '),
       instruccion: `${s.nombre}: ${entera ? 'listen and write everything' : 'listen and write the missing words'}`,
@@ -239,6 +243,7 @@ export const NIVELES_OIDO: readonly SitioId[][] = [
   ['ny', 'edi', 'aus', 'dub', 'new', 'man', 'bir', 'bel', 'car'],
   ['ny', 'edi', 'aus', 'dub', 'new', 'man', 'bir', 'bel', 'car', 'ind', 'zaf'],
   ['ny', 'edi', 'aus', 'dub', 'new', 'man', 'bir', 'bel', 'car', 'ind', 'zaf', 'can', 'nzl'],
+  ['ny', 'edi', 'aus', 'dub', 'new', 'man', 'bir', 'bel', 'car', 'ind', 'zaf', 'can', 'nzl', 'sgp', 'phl'],
 ];
 const CLAVE_OIDO = (perfilId: string) => `english-lab.acentos-oido:${perfilId}`;
 const pareja = (a: SitioId, b: SitioId) => [a, b].sort().join('|');

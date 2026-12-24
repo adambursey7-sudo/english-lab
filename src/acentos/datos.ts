@@ -4,10 +4,11 @@
 // Rasgos sacados de docs/loop-acentos/rasgos.md (Wells, Labov, Clark, Baranowski, Hickey, Cox y Palethorpe).
 // Los «suena» son pistas para un alumno español, no transcripciones fonéticas.
 
+import { SITIOS_ASIA } from './asia';
 import { SITIOS_MAS } from './mas';
 import { SITIOS_NUEVOS } from './nuevos';
 
-export type SitioId = 'ny' | 'bir' | 'man' | 'dub' | 'aus' | 'edi' | 'bel' | 'new' | 'car' | 'can' | 'ind' | 'zaf' | 'nzl';
+export type SitioId = 'ny' | 'bir' | 'man' | 'dub' | 'aus' | 'edi' | 'bel' | 'new' | 'car' | 'can' | 'ind' | 'zaf' | 'nzl' | 'sgp' | 'phl';
 
 export interface Ejemplo {
   palabra: string;
@@ -449,6 +450,7 @@ export const SITIOS: Sitio[] = [
   },
   ...SITIOS_NUEVOS,
   ...SITIOS_MAS,
+  ...SITIOS_ASIA,
 ];
 
 export const sitioPorId = (id: string): Sitio | undefined => SITIOS.find((s) => s.id === id);

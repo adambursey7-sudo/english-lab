@@ -1,4 +1,4 @@
-// Lo famoso de cada sitio, dibujado para el globo y las fichas de «Accents» (dibujos propios, 48×48).
+// Lo famoso de cada sitio (en las ciudades hace de logo; los países llevan su bandera, Emblema.tsx), dibujado para el globo y las fichas de «Accents» (dibujos propios, 48×48).
 import type { ReactNode } from 'react';
 import type { SitioId } from './datos';
 import type { PaisId } from './paises';
