@@ -88,16 +88,36 @@ const irA = async (id) => {
 };
 anota('El botón del mundo vuelve al principio', (await visibles()) === inicio, await visibles());
 // Los colores del inglés (24/12): leyenda, un país en corto con sus claves, un país sin dibujo y uno sin inglés.
-anota('Leyenda con los tres papeles', (await p.locator('.ace-leyenda li').count()) === 3);
+anota('Leyenda con los cinco azules y el gris', (await p.locator('.ace-leyenda li').count()) === 6);
 await p.locator('.ace-pin[data-sitio="jam"]').click();
 await p.waitForTimeout(1300);
-anota('Jamaica: papel, sonidos, gramática y palabras', /Main language[\s\S]*Sounds[\s\S]*Grammar[\s\S]*Words/.test(await p.locator('.ace-ficha').innerText()));
+anota('Jamaica: papel, sonidos, gramática y palabras', /Main language[\s\S]*80% or more[\s\S]*Sounds[\s\S]*Grammar[\s\S]*Words/.test(await p.locator('.ace-ficha').innerText()));
 await foto('1f-jamaica', true);
+for (const id of ['ken', 'sgp', 'phl', 'jam']) {
+  for (let k = 0; k < 9 && !(await p.locator(`.ace-pin[data-sitio="${id}"]`).isVisible()); k++) {
+    if (!k) { await p.getByRole('button', { name: 'See the whole world' }).click(); await p.waitForTimeout(1300); }
+    await dedo('touchStart', [gx + 60, gy]);
+    for (let q = 1; q <= 6; q++) { await dedo('touchMove', [gx + 60 - q * 20, gy - q * 2]); await p.waitForTimeout(16); }
+    await p.waitForTimeout(120); await dedo('touchEnd'); await p.waitForTimeout(200);
+  }
+  await p.locator(`.ace-pin[data-sitio="${id}"]`).click();
+  await p.waitForTimeout(1300);
+  const suena = p.waitForResponse((r) => r.url().includes(`/acentos/${id}/`) && r.url().endsWith('.mp3')).catch(() => null);
+  await p.locator('.ace-ficha .ace-oir').click();
+  const r = await suena;
+  await p.waitForTimeout(500);
+  anota(`Voz de ${id}: suena y lleva su crédito`, !!r && [200, 206].includes(r.status()) && /Tap to stop/.test(await p.locator('.ace-ficha .ace-oir').innerText()) && /CC/.test(await p.locator('.ace-ficha .ace-credito').innerText()));
+  await p.locator('.ace-ficha .ace-oir').click();
+  // Si el lienzo se quedara en blanco, todos estos puntos serían transparentes o del color del cielo.
+  const tonos = await p.locator('.ace-mapa canvas').evaluate((c) => { const g = c.getContext('2d'); return [0.2, 0.35, 0.65, 0.8].flatMap((x) => [0.2, 0.5, 0.8].map((y) => [...g.getImageData(c.width * x, c.height * y, 1, 1).data].join())); });
+  anota(`El globo sigue pintado en ${id}`, tonos.every((x) => x !== '16,27,63,255' && !x.endsWith(',0')), [...new Set(tonos)].length + ' tonos');
+  await foto(`1f-${id}`);
+}
 await p.getByRole('button', { name: 'See the whole world' }).click();
 await p.waitForTimeout(1300);
 const nyc = await p.locator('.ace-pin[data-sitio="ny"]').boundingBox();
 await p.touchscreen.tap(nyc.x - 28, nyc.y + 8);
-anota('Tocar Estados Unidos dice qué papel tiene el inglés', /United States[\s\S]*speak English/.test(await p.locator('.ace-ficha').innerText().catch(() => '')));
+anota('Tocar Estados Unidos dice qué papel tiene el inglés', /United States[\s\S]*Main language[\s\S]*80% or more/.test(await p.locator('.ace-ficha').innerText().catch(() => '')));
 await foto('1g-pais');
 await p.getByRole('button', { name: 'See the whole world' }).click();
 await p.waitForTimeout(1300);

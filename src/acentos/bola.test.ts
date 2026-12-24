@@ -3,7 +3,7 @@ import { arrastrar, GRADOS, LAT_MAX, leerMundo, paisEn, proyectar, volar, type P
 import { SITIOS } from './datos';
 import mundoCrudo from './mundo.json';
 import { existsSync } from 'node:fs';
-import { INGLES, PAISES_CORTOS } from './paises';
+import { HABLAN, INGLES, PAISES_CORTOS, SIN_DATO, TRAMOS } from './paises';
 
 const v: Vista = { lon: -4, lat: 54, escala: 3 };
 
@@ -58,7 +58,7 @@ describe('el globo de los acentos', () => {
     }
   });
 
-  it('tocar un punto da su país, también en el borde del mapa; el mar y los países sin inglés, nada', () => {
+  it('tocar un punto da su país, también en el borde del mapa; el mar y los países sin datos, nada', () => {
     const mundo = leerMundo(mundoCrudo as unknown as PaisCrudo[]);
     const toca = (lon: number, lat: number, giro = 0) => {
       const vista = { lon: lon + giro, lat, escala: 6 };
@@ -69,9 +69,10 @@ describe('el globo de los acentos', () => {
       expect(toca(-98, 39, giro)).toBe('USA');
       expect(toca(78, 22, giro)).toBe('IND');
       expect(toca(-1.5, 52.5, giro)).toBe('England');
-      expect(toca(2.5, 47, giro)).toBeNull();
+      expect(toca(2.5, 47, giro)).toBe('FRA');
       expect(toca(-30, 30, giro)).toBeNull();
-      expect(toca(100, 62, giro)).toBeNull();
+      expect(toca(100, 62, giro)).toBe('RUS');
+      expect(toca(-66, 7, giro)).toBeNull();
       expect(toca(28.2, -29.6, giro)).toBe('LSO');
     }
     expect(toca(-15.5, 13.2)).toBe('GMB');
@@ -84,12 +85,24 @@ describe('el globo de los acentos', () => {
     for (const [c, { nombre }] of Object.entries(INGLES)) { expect(claves.has(c), c).toBe(true); expect(nombre, c).toBeTruthy(); }
   });
 
-  it('los países en corto llevan sus claves y, si hay voz, con licencia libre', () => {
+  it('cada país con tramo existe en el mapa, se puede tocar y su tramo es uno de los cinco', () => {
+    const claves = new Set((mundoCrudo as unknown as PaisCrudo[]).map((p) => p[0]));
+    for (const [c, t] of Object.entries(HABLAN)) { expect(claves.has(c), c).toBe(true); expect(INGLES[c], c).toBeTruthy(); expect(TRAMOS[t], c).toBeTruthy(); }
+    // Los que solo están por su cifra tienen cifra; y unos cuantos conocidos, en su sitio.
+    for (const [c, { papel }] of Object.entries(INGLES)) if (papel === 'extranjera') expect(c in HABLAN, c).toBe(true);
+    expect([HABLAN.SWE, HABLAN.NLD, HABLAN.DEU, HABLAN.ESP, HABLAN.IND, HABLAN.CHN]).toEqual([4, 4, 3, 2, 1, 0]);
+    for (const c of ['VEN', 'IDN', 'GMB', 'ZWE', 'KEN', 'UKR', 'SLB']) expect(c in HABLAN, c).toBe(false);
+    expect(new Set([...TRAMOS, SIN_DATO].map((t) => t.color)).size).toBe(6);
+  });
+
+  it('los países en corto llevan sus claves y su voz, con licencia libre', () => {
     for (const p of PAISES_CORTOS) {
       expect(p.sonidos.length, p.nombre).toBeGreaterThanOrEqual(3);
       expect(p.gramatica.length, p.nombre).toBeGreaterThanOrEqual(2);
       expect(p.palabras.length, p.nombre).toBeGreaterThanOrEqual(5);
-      if (p.muestra) { expect(existsSync(`public/${p.muestra.archivo}`)).toBe(true); expect(p.muestra.licencia).toMatch(/^CC(0| BY(-SA)? \d\.\d)$/); }
+      expect(existsSync(`public/${p.muestra.archivo}`)).toBe(true);
+      expect(p.muestra.licencia).toMatch(/^CC(0| BY(-SA)? \d\.\d)$/);
+      expect(p.muestra.texto, p.nombre).toBeTruthy();
     }
   });
 

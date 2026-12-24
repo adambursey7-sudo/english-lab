@@ -26,8 +26,9 @@
 .ace-guia { margin: 0; text-align: center; }
 .ace-leyenda { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 16px; margin: 0; padding: 0; list-style: none; font-size: 13.5px; }
 .ace-leyenda li, .ace-papel { display: flex; align-items: center; gap: 7px; }
-.ace-leyenda i, .ace-papel i { flex: none; width: 16px; height: 16px; border-radius: 5px; border: 1.5px solid #0004; }
+.ace-leyenda i, .ace-papel i { flex: none; width: 16px; height: 16px; border-radius: 5px; border: 1.5px solid var(--ink2); }
 .ace-ficha .ace-papel { font-size: 14px; font-weight: 700; }
+.ace-papel small { display: block; font-size: 13px; font-weight: 400; color: var(--ink2); }
 .ace-claves { display: grid; gap: 4px; margin: 0; line-height: 1.45; }
 .ace-claves dt { margin-top: 6px; font-family: var(--display); font-size: 17px; font-weight: 700; }
 .ace-claves dd { margin: 0; padding-left: 10px; border-left: 3px solid var(--c); }

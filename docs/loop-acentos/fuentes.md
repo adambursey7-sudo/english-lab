@@ -174,3 +174,14 @@ La licencia va **archivo por archivo** (el campo de licencia de la ficha del hab
 ## Voces que leen las mismas frases (desde el 23/12/2026)
 
 CSTR VCTK Corpus 0.92, Universidad de Edimburgo (Yamagishi, Veaux y MacDonald, 2019), CC BY 4.0, doi 10.7488/ds/2645. Hablantes: Nueva York p297 p306; Birmingham p256; Mánchester p236 p244; Dublín p245 p288 p295 p340; Australia p326 (Sídney) p374; Edimburgo p262 p285; Belfast p238 p304; Newcastle p282 p286; Cardiff p253. Recortadas y niveladas (dicho en el crédito). Charlas de Dublín: EdAcc C50, CC BY-SA 4.0. Cómo se preparan: scripts/voces-acentos/LEEME.md.
+
+## Jamaica, Kenia, Singapur y Filipinas (24/12)
+
+| País | Lo que hay libre | Veredicto |
+|---|---|---|
+| Jamaica | EdAcc (CC BY-SA 4.0): 4 mujeres, 384 fragmentos de charla. En Common Voice solo «West Indies and Bermuda», que mezcla islas | **Bien** para charla; nadie lee frases comunes |
+| Kenia | EdAcc: 1 hombre, 574 fragmentos. Common Voice (CC0): unos pocos hablantes que declaran «Kenyan» | **Justo** |
+| Singapur | Common Voice (CC0): decenas de hablantes «Singaporean English», miles de frases. Commons: artículos leídos (Hason-LEK-SIN, CC BY-SA 4.0) y el National Speech Corpus (licencia abierta de Singapur, que no es CC) | **Muy bien** |
+| Filipinas | Common Voice (CC0): decenas de hablantes «Filipino», miles de frases | **Muy bien** |
+
+Piden cuenta en Hugging Face: `Reord-AI/kenya-philippines-twospeaker-english-dialogue` (CC BY 4.0, charlas de Kenia y Filipinas) y `cdli/kenyan_english_nonstandard_speech_v1.0` (habla con dificultades: no sirve). Descartados por no comerciales: AfriSpeech, AfricanVoices, Speech Accent Archive, IDEA. En Common Voice el origen lo declara la propia persona.

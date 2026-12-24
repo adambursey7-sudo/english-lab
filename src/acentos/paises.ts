@@ -1,26 +1,51 @@
-// El papel del inglés en cada país (los colores del globo) y los países con su propio inglés que van en corto: dibujo,
-// claves y, si hay grabación libre, voz. Sin juegos: no hay gente suya leyendo las mismas frases (los que sí, en mas.ts).
+// Cuánta gente habla inglés en cada país (los azules del globo), qué papel tiene allí (lo dice la ficha) y los países con su
+// propio inglés que van en corto: dibujo, claves y voz. Sin juegos: no hay gente suya leyendo las mismas frases (los que sí, en mas.ts).
 // Papeles: lista de países con el inglés como lengua oficial de Wikipedia (24/12/2026), con este criterio:
-//   principal = lo que habla la mayoría en su día a día (también donde lo de casa es un criollo de base inglesa);
-//   oficial   = oficial junto a otras lenguas o segunda lengua del país;
-//   comun     = no es oficial, pero se usa mucho en el trabajo, la universidad o el comercio (los más claros; la lista podría ser más larga).
+//   principal  = lo que habla la mayoría en su día a día (también donde lo de casa es un criollo de base inglesa);
+//   oficial    = oficial junto a otras lenguas o segunda lengua del país;
+//   comun      = no es oficial, pero se usa mucho en el trabajo, la universidad o el comercio;
+//   extranjera = ni oficial ni de uso diario: se aprende en la escuela.
 import type { Muestra } from './datos';
 
-export type Papel = 'principal' | 'oficial' | 'comun';
-export const PAPELES: Record<Papel, { titulo: string; frase: string; color: string }> = {
-  principal: { titulo: 'Main language', frase: 'Most people here speak English, or a creole that grew from it, every day.', color: '#7c4dff' },
-  oficial: { titulo: 'Official second language', frase: 'English is an official language here, but most people also speak another one.', color: '#ff8a1f' },
-  comun: { titulo: 'Not official, but common', frase: 'English isn’t official here, but people use it a lot at work or at university.', color: '#ffdf4d' },
+export type Papel = 'principal' | 'oficial' | 'comun' | 'extranjera';
+export const PAPELES: Record<Papel, { titulo: string; frase: string }> = {
+  principal: { titulo: 'Main language', frase: 'Most people here speak English, or a creole that grew from it, every day.' },
+  oficial: { titulo: 'Official, with other languages', frase: 'English is an official language here, but many people speak another language at home.' },
+  comun: { titulo: 'Not official, but common', frase: 'English isn’t official here, but people use it a lot at work or at university.' },
+  extranjera: { titulo: 'Foreign language', frase: 'English isn’t an official language here. Most people who speak it learned it at school.' },
 };
+
+/** Tramos de población que dice hablar inglés, de menos a más. Un solo azul, cada vez más oscuro (validado sobre el color del mar). */
+export const TRAMOS = [
+  { titulo: 'Under 10%', color: '#86b6ea' },
+  { titulo: '10–29%', color: '#5a94db' },
+  { titulo: '30–49%', color: '#3673c2' },
+  { titulo: '50–79%', color: '#1c529e' },
+  { titulo: '80% or more', color: '#0a2a5e' },
+] as const;
+export const SIN_DATO = { titulo: 'No reliable data', color: '#cbc5ba' } as const;
+
+/**
+ * Clave del mapa → tramo (índice de TRAMOS). Un país sin dato fiable no está, y sale en gris. Solo tramos, porque las cifras son
+ * de años y preguntas distintas. Cifra y fuente de cada uno, y los descartados: docs/loop-acentos/hablantes.md.
+ */
+export const HABLAN: Record<string, number> = Object.fromEntries([
+  'AFG BGD BRA CHL CHN COL CRI DZA ECU GTM MMR MWI NPL PER RUS SLV YEM',
+  'AND ARG COK IND JPN KAZ KHM LKA LSO MAR MDG MEX MUS NAM PAN ROU RWA THA TUN TUR TZA URY ZMB',
+  'ABW ASM BGR BRN BWA CHE CMR CZE EGY ESP FRA HRV HUN ISR ITA JOR LBN LCA LTU PAK POL PRI PRT SVK SWZ SYC TON UGA WSM',
+  'AUT BEL BLZ DEU EST FSM GHA GRC HKG KIR KNA LUX LVA MNP MSR MYS NGA PHL PNG SGP SVN VUT ZAF',
+  'AIA ATG AUS BHS BMU BRB CAN CYM CYP DMA DNK FIN FLK GRD GUM GUY IMN IRL ISL JAM JEY LBR MHL MLT NFK NLD NOR NRU NZL PLW SLE SWE TTO USA VCT VGB VIR',
+].flatMap((t, i) => t.split(' ').map((c) => [c, i])).concat(['England', 'Scotland', 'Wales', 'N. Ireland'].map((c) => [c, 4])));
 
 const lista = (papel: Papel, t: string): [string, { nombre: string; papel: Papel }][] =>
   t.split(';').map((x) => { const [clave, nombre] = x.trim().split('='); return [clave, { nombre, papel }]; });
 
-/** Clave del mapa (mundo.json) → nombre y papel. Lo que no está aquí va sin color. */
+/** Clave del mapa (mundo.json) → nombre y papel. Lo que no está aquí no se puede tocar. */
 export const INGLES: Record<string, { nombre: string; papel: Papel }> = Object.fromEntries([
   ...lista('principal', 'England=England;Scotland=Scotland;Wales=Wales;N. Ireland=Northern Ireland;IRL=Ireland;USA=the United States;CAN=Canada;AUS=Australia;NZL=New Zealand;JAM=Jamaica;BHS=the Bahamas;BRB=Barbados;TTO=Trinidad and Tobago;GUY=Guyana;BLZ=Belize;ATG=Antigua and Barbuda;GRD=Grenada;KNA=Saint Kitts and Nevis;VCT=Saint Vincent and the Grenadines;BMU=Bermuda;CYM=the Cayman Islands;VIR=the US Virgin Islands;VGB=the British Virgin Islands;TCA=the Turks and Caicos Islands;AIA=Anguilla;MSR=Montserrat;FLK=the Falkland Islands;IMN=the Isle of Man;JEY=Jersey;GGY=Guernsey;SHN=Saint Helena;GUM=Guam;SXM=Sint Maarten;PCN=the Pitcairn Islands;NFK=Norfolk Island'),
   ...lista('oficial', 'IND=India;PAK=Pakistan;SGP=Singapore;PHL=the Philippines;HKG=Hong Kong;MLT=Malta;ZAF=South Africa;NGA=Nigeria;GHA=Ghana;KEN=Kenya;UGA=Uganda;TZA=Tanzania;RWA=Rwanda;BDI=Burundi;CMR=Cameroon;SLE=Sierra Leone;LBR=Liberia;GMB=the Gambia;ZMB=Zambia;ZWE=Zimbabwe;MWI=Malawi;BWA=Botswana;NAM=Namibia;LSO=Lesotho;SWZ=Eswatini;SDN=Sudan;SDS=South Sudan;SYC=Seychelles;DMA=Dominica;LCA=Saint Lucia;PRI=Puerto Rico;PNG=Papua New Guinea;FJI=Fiji;SLB=the Solomon Islands;VUT=Vanuatu;WSM=Samoa;ASM=American Samoa;TON=Tonga;KIR=Kiribati;TUV=Tuvalu;NRU=Nauru;PLW=Palau;FSM=Micronesia;MHL=the Marshall Islands;MNP=the Northern Mariana Islands;COK=the Cook Islands;NIU=Niue'),
   ...lista('comun', 'MYS=Malaysia;BRN=Brunei;LKA=Sri Lanka;BGD=Bangladesh;MUS=Mauritius;ARE=the United Arab Emirates'),
+  ...lista('extranjera', 'BEL=Belgium;BGR=Bulgaria;CZE=the Czech Republic;DNK=Denmark;DEU=Germany;EST=Estonia;GRC=Greece;ESP=Spain;FRA=France;HRV=Croatia;ITA=Italy;CYP=Cyprus;LVA=Latvia;LTU=Lithuania;LUX=Luxembourg;HUN=Hungary;NLD=the Netherlands;AUT=Austria;POL=Poland;PRT=Portugal;ROU=Romania;SVN=Slovenia;SVK=Slovakia;FIN=Finland;SWE=Sweden;NOR=Norway;ISL=Iceland;CHE=Switzerland;AND=Andorra;RUS=Russia;TUR=Turkey;KAZ=Kazakhstan;ISR=Israel;JOR=Jordan;LBN=Lebanon;YEM=Yemen;EGY=Egypt;MAR=Morocco;DZA=Algeria;TUN=Tunisia;MDG=Madagascar;AFG=Afghanistan;NPL=Nepal;CHN=China;JPN=Japan;THA=Thailand;KHM=Cambodia;MMR=Myanmar;MEX=Mexico;GTM=Guatemala;SLV=El Salvador;CRI=Costa Rica;PAN=Panama;COL=Colombia;ECU=Ecuador;PER=Peru;BRA=Brazil;CHL=Chile;ARG=Argentina;URY=Uruguay;ABW=Aruba'),
 ]);
 
 export type PaisId = 'jam' | 'nga' | 'ken' | 'sgp' | 'phl';
@@ -37,7 +62,7 @@ export interface PaisCorto {
   sonidos: { titulo: string; explica: string }[];
   gramatica: { local: string; estandar: string }[];
   palabras: { palabra: string; significa: string; es: string }[];
-  muestra?: Muestra;
+  muestra: Muestra;
 }
 
 export const PAISES_CORTOS: PaisCorto[] = [
@@ -61,6 +86,7 @@ export const PAISES_CORTOS: PaisCorto[] = [
       { palabra: 'nyam', significa: 'to eat', es: 'comer' },
       { palabra: 'likkle more', significa: 'see you later', es: 'hasta luego' },
     ],
+    muestra: { id: 'jam-1', archivo: 'acentos/jam/jam-1.mp3', quien: 'A Jamaican woman chatting with a friend', texto: 'I loved going to the river. That’s one thing that I miss about Jamaica, the rivers. Like, I can’t wait to come back home.', pista: '', autor: 'Edinburgh International Accents of English Corpus (EdAcc), University of Edinburgh, trimmed', licencia: 'CC BY-SA 4.0', enlace: 'https://doi.org/10.7488/ds/7914' },
   },
   {
     id: 'nga', nombre: 'Nigeria', acento: 'Nigerian English', color: '#166534', lat: 9.1, lon: 8,
@@ -104,6 +130,7 @@ export const PAISES_CORTOS: PaisCorto[] = [
       { palabra: 'pole', significa: 'sorry (from Swahili; say “poh-leh”)', es: 'lo siento' },
       { palabra: 'chai', significa: 'tea with milk', es: 'té con leche' },
     ],
+    muestra: { id: 'ken-1', archivo: 'acentos/ken/ken-1.mp3', quien: 'A Kenyan woman reading a sentence', texto: 'They have five sons and three grandchildren.', pista: '', autor: 'Mozilla Common Voice, volunteer speaker', licencia: 'CC0', enlace: 'https://commonvoice.mozilla.org/en/datasets' },
   },
   {
     id: 'sgp', nombre: 'Singapore', acento: 'Singapore English (Singlish)', color: '#9d174d', lat: 1.35, lon: 103.8,
@@ -125,6 +152,7 @@ export const PAISES_CORTOS: PaisCorto[] = [
       { palabra: 'kiasu', significa: 'afraid of missing out or losing to others', es: 'que no quiere quedarse atrás' },
       { palabra: 'makan', significa: 'to eat; food', es: 'comer; comida' },
     ],
+    muestra: { id: 'sgp-1', archivo: 'acentos/sgp/sgp-1.mp3', quien: 'A man with a Singaporean accent reading a sentence', texto: 'Only a few of the nearest villages are shown.', pista: '', autor: 'Mozilla Common Voice, volunteer speaker', licencia: 'CC0', enlace: 'https://commonvoice.mozilla.org/en/datasets' },
   },
   {
     id: 'phl', nombre: 'The Philippines', acento: 'Philippine English', color: '#0369a1', lat: 13.5, lon: 122,
@@ -146,6 +174,7 @@ export const PAISES_CORTOS: PaisCorto[] = [
       { palabra: 'merienda', significa: 'an afternoon snack (yes, the same word!)', es: 'merienda' },
       { palabra: 'barkada', significa: 'your group of friends', es: 'pandilla' },
     ],
+    muestra: { id: 'phl-1', archivo: 'acentos/phl/phl-1.mp3', quien: 'A woman with a Filipino accent reading a sentence', texto: 'Other interests include meeting people, and travelling the world.', pista: '', autor: 'Mozilla Common Voice, volunteer speaker', licencia: 'CC0', enlace: 'https://commonvoice.mozilla.org/en/datasets' },
   },
 ];
 
