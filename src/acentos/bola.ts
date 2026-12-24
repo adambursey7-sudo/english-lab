@@ -74,6 +74,34 @@ export function proyectar(v: Vista, lon: number, lat: number): { x: number; y: n
   return { x: x * r, y: -y * r, delante: z > 0.08 };
 }
 
+/** Qué país hay en un punto de la pantalla (píxeles desde el centro), de los que diga `vale`. A los muy pequeños les basta con estar cerca. */
+export function paisEn(mundo: Pais[], v: Vista, x: number, y: number, vale: (clave: string) => boolean): string | null {
+  const R = v.escala * GRADOS, a = x / R, b = -y / R, h = a * a + b * b;
+  if (h > 1) return null;
+  const m = matriz(v), c = Math.sqrt(1 - h);
+  const p = [m[0] * a + m[3] * b + m[6] * c, m[1] * a + m[4] * b + m[7] * c, m[2] * a + m[5] * b + m[8] * c];
+  const lon = Math.atan2(p[0], p[2]) * GRADOS, lat = Math.asin(Math.max(-1, Math.min(1, p[1]))) * GRADOS;
+  let cerca = 14 / R, vecino: string | null = null, enOtro = false;
+  for (const pais of mundo) {
+    let dentro = false;
+    for (const { puntos: q } of pais.anillos) {
+      const n = q.length / 3;
+      const ll = Array.from({ length: n }, (_, i) => [Math.atan2(q[i * 3], q[i * 3 + 2]) * GRADOS, Math.asin(q[i * 3 + 1]) * GRADOS]);
+      for (let i = 0; i < n; i++) {
+        const [x1, y1] = ll[i], [x2, y2] = ll[(i + 1) % n];
+        // Un lado que salta de 180° a -180° no es un lado: es la costura del mapa.
+        if (Math.abs(x2 - x1) < 180 && y1 > lat !== y2 > lat && lon < ((x2 - x1) * (lat - y1)) / (y2 - y1) + x1) dentro = !dentro;
+        const d = Math.hypot(q[i * 3] - p[0], q[i * 3 + 1] - p[1], q[i * 3 + 2] - p[2]);
+        if (d < cerca && vale(pais.clave)) { cerca = d; vecino = pais.clave; }
+      }
+    }
+    if (dentro && vale(pais.clave)) return pais.clave;
+    if (dentro) enOtro = true;
+  }
+  // Dentro de otro país hay que tocar más cerca (Gambia, en medio de Senegal).
+  return enOtro && cerca > 7 / R ? null : vecino;
+}
+
 export const normalLon = (l: number) => ((((l + 180) % 360) + 360) % 360) - 180;
 
 /** Arrastrar con el dedo: el punto que se toca sigue más o menos al dedo, esté lejos o cerca. */

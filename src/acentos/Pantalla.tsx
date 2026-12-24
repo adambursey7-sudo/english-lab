@@ -15,7 +15,7 @@ import { AVISO_GRAMATICA, SITIOS, sitioPorId, type Sitio, type SitioId } from '.
 import { apuntarOido, apuntarSello, escritoBien, hayJuego, JUEGOS_ACENTO, juegoDeRonda, leerOido, leerSellos, masConfundidos, montarPartida, NIVELES_OIDO, PARA_SELLO, subirOido, type JuegoAcento, type Pregunta } from './motor';
 import { muestraDeVoz, SONIDO_CON_VOZ, vocesDe } from './voces';
 import { MismaFrase, TuTurno } from './Comparar';
-import { Globo } from './Globo';
+import { Globo, type LugarId } from './Globo';
 import { Icono } from './Iconos';
 
 type Pestana = 'sonidos' | 'gramatica' | 'palabras' | 'oir';
@@ -35,7 +35,7 @@ export function Acentos({ perfil, onSalir }: { perfil: Perfil; onSalir: () => vo
   const [pestana, setPestana] = useState<Pestana>('sonidos');
   const [partida, setPartida] = useState<Partida | null>(null);
   const [fin, setFin] = useState<{ r: Resultado[]; selloNuevo: boolean; oido?: { nivel: number; sube: boolean } } | null>(null);
-  const [enGlobo, setEnGlobo] = useState<SitioId | null>(null);
+  const [enGlobo, setEnGlobo] = useState<LugarId | null>(null);
   const [vista, setVista] = useState<Vista>(null);
   const [sellos, setSellos] = useState<SitioId[]>(() => leerSellos(perfil.id));
   const resultados = useRef<Resultado[]>([]);

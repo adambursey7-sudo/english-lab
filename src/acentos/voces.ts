@@ -1,9 +1,10 @@
 // Voces de VCTK 0.92 (Universidad de Edimburgo, CC BY 4.0): gente de cada sitio leyendo las MISMAS frases (COMUNES) y otras
 // solo suyas (propias). Se preparan con scripts/voces-acentos/ (recortadas y niveladas). Con ellas van «The same sentence»,
 // «Odd one out», «Write what you hear», «Your turn», «Train your ear» y los botones de voz de «Sounds».
+import { CLAVES_MAS } from './claves-mas';
 import type { Muestra, SitioId } from './datos';
 
-export interface Voz { id: string; sitio: SitioId; sexo: 'F' | 'M'; propias: [number, string][] }
+export interface Voz { id: string; sitio: SitioId; sexo: 'F' | 'M'; /** Frases comunes que no grabó. */ faltan?: number[]; propias: [number, string][] }
 
 /** Las frases que leen todos. `clave`: en qué palabra fijarse en cada sitio y qué suele pasar ahí. */
 export interface FraseComun { n: number; texto: string; clave: Partial<Record<SitioId, [palabra: string, nota: string]>> }
@@ -260,7 +261,70 @@ export const VOCES: Voz[] = [
     [109, 'While they went on holiday, we got the contract.'],
     [99, 'However, we have not come to any conclusions.'],
   ] },
+  { id: 'can-a', sitio: 'can', sexo: 'F', propias: [
+    [28, 'That is just a load of baloney.'],
+    [47, 'It was an easy decision to come here.'],
+    [49, 'However, you have just got to adjust to it.'],
+    [50, 'I saw them not long after it happened.'],
+    [51, 'This guy is never going to give up.'],
+    [37, 'Others may be trying to catch up.'],
+  ] },
+  { id: 'can-b', sitio: 'can', sexo: 'M', propias: [
+    [26, 'Everyone is taking a breath and waiting.'],
+    [47, 'This has come as a shock to everyone.'],
+    [49, 'I was not overly concerned about this.'],
+    [52, 'But real life is not like that.'],
+    [75, 'Today we must not repeat that mistake.'],
+    [40, 'I think we’re a long way forward.'],
+  ] },
+  { id: 'ind-a', sitio: 'ind', sexo: 'F', propias: [
+    [26, 'It’s a relief that a decision has finally been made.'],
+    [32, 'I am not interested in the money, it is the principle.'],
+    [90, 'Yesterday, he continued to keep a low profile.'],
+    [92, 'I decided to tell a bit of the story about myself.'],
+    [109, 'I thought it was a fantastic game.'],
+    [45, 'You must always attempt to raise the bar.'],
+  ] },
+  { id: 'ind-b', sitio: 'ind', sexo: 'M', propias: [
+    [53, 'We were surprised to see the photograph.'],
+    [47, 'Hopefully, it will be built by next year.'],
+    [87, 'Yesterday, he continued to keep a low profile.'],
+    [63, 'It was all in a short period of time.'],
+    [79, 'The tickets will be on sale today at the ticket office.'],
+    [100, 'No date has been set for the appeal.'],
+  ] },
+  { id: 'ind-c', sitio: 'ind', sexo: 'M', propias: [
+    [28, 'However, everyone should do it once in their life.'],
+    [30, 'I’ve got to be pleased with that.'],
+    [55, 'I’m looking forward to the next two weeks.'],
+    [74, 'This is a big game for them.'],
+    [76, 'We need to know more about her.'],
+  ] },
+  { id: 'zaf-a', sitio: 'zaf', sexo: 'F', propias: [
+    [25, 'I am very happy with the result.'],
+    [45, 'That, though, was just the start of it.'],
+    [74, 'Yet what is supposed to be said?'],
+    [81, 'The issues are not going to change.'],
+    [90, 'We have to get this sorted out.'],
+    [79, 'I might have been sitting at home, with her out here.'],
+  ] },
+  { id: 'zaf-b', sitio: 'zaf', sexo: 'M', propias: [
+    [26, 'We still have a long, long way to go.'],
+    [38, 'We have nothing to say about that.'],
+    [43, 'He had a really frustrating time last year.'],
+    [67, 'My game is in pretty good shape.'],
+    [76, 'You have to rely on each other.'],
+  ] },
+  { id: 'nzl-a', sitio: 'nzl', sexo: 'F', faltan: [9], propias: [
+    [56, 'I don’t want to hear any excuses.'],
+    [59, 'I’ve learned a lot, and tomorrow is another day.'],
+    [61, 'It’s the most beautiful place on earth.'],
+    [74, 'The team this year is going places.'],
+    [62, 'I think, overall, they were the best team in the tournament.'],
+  ] },
 ];
+
+for (const f of COMUNES) Object.assign(f.clave, CLAVES_MAS[f.n]);
 
 /** Cada sonido de las fichas que se puede oír: la frase, la palabra y con qué sitio compararlo. */
 export const SONIDO_CON_VOZ: Record<string, { n: number; palabra: string; contra: SitioId }> = {
@@ -299,11 +363,27 @@ export const SONIDO_CON_VOZ: Record<string, { n: number; palabra: string; contra
   'car-r': { n: 2, palabra: 'store', contra: 'edi' },
   'car-t': { n: 7, palabra: 'beautiful', contra: 'man' },
   'car-oh': { n: 9, palabra: 'gold', contra: 'bir' },
+  'can-out': { n: 20, palabra: 'about', contra: 'ny' },
+  'can-r': { n: 2, palabra: 'store', contra: 'aus' },
+  'can-d': { n: 7, palabra: 'beautiful', contra: 'man' },
+  'ind-th': { n: 5, palabra: 'three', contra: 'can' },
+  'ind-v': { n: 7, palabra: 'division', contra: 'can' },
+  'ind-p': { n: 9, palabra: 'pot', contra: 'ny' },
+  'ind-pura': { n: 5, palabra: 'train station', contra: 'aus' },
+  'zaf-a': { n: 5, palabra: 'bags', contra: 'man' },
+  'zaf-ai': { n: 7, palabra: 'white light', contra: 'can' },
+  'zaf-r': { n: 2, palabra: 'store', contra: 'edi' },
+  'nzl-i': { n: 3, palabra: 'Six', contra: 'aus' },
+  'nzl-e': { n: 5, palabra: 'red', contra: 'ny' },
+  'nzl-a': { n: 5, palabra: 'bags', contra: 'man' },
+  'nzl-r': { n: 2, palabra: 'store', contra: 'edi' },
 };
 
 const CREDITO = { autor: 'CSTR VCTK Corpus, University of Edinburgh (Yamagishi, Veaux and MacDonald), trimmed', licencia: 'CC BY 4.0', enlace: 'https://doi.org/10.7488/ds/2645' };
 
 export const vocesDe = (sitio: SitioId) => VOCES.filter((v) => v.sitio === sitio);
+/** Las frases comunes que grabó una voz (casi siempre, todas). */
+export const comunesDe = (voz: Voz) => COMUNES.filter((f) => !voz.faltan?.includes(f.n));
 export const archivoDeVoz = (voz: string, n: number) => `acentos/voces/${voz}-${String(n).padStart(3, '0')}.mp3`;
 
 /** La grabación de una voz leyendo la frase n (de las comunes o de las suyas), lista para el botón de audio. */

@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { BotonAudio, Credito, reproducir, useAudio } from './Audio';
 import { SITIOS, sitioPorId, type SitioId } from './datos';
-import { COMUNES, muestraDeVoz, vocesDe } from './voces';
+import { COMUNES, comunesDe, muestraDeVoz, vocesDe } from './voces';
 
 /** La frase con la palabra clave marcada. */
 function Frase({ texto, palabra }: { texto: string; palabra?: string }) {
@@ -11,12 +11,12 @@ function Frase({ texto, palabra }: { texto: string; palabra?: string }) {
   return <p className="voc-frase ace-frase" lang="en">“{i < 0 ? texto : <>{texto.slice(0, i)}<mark>{palabra}</mark>{texto.slice(i + palabra!.length)}</>}”</p>;
 }
 
-function ElegirFrase({ i, onElegir }: { i: number; onElegir: (i: number) => void }) {
-  const mover = (d: number) => onElegir((i + d + COMUNES.length) % COMUNES.length);
+function ElegirFrase({ i, total = COMUNES.length, onElegir }: { i: number; total?: number; onElegir: (i: number) => void }) {
+  const mover = (d: number) => onElegir((i + d + total) % total);
   return (
     <div className="ace-elegir">
       <button type="button" className="btn chico sec" aria-label="Previous sentence" onClick={() => mover(-1)}>‹</button>
-      <span className="silencio pequeno">Sentence {i + 1} of {COMUNES.length}</span>
+      <span className="silencio pequeno">Sentence {i + 1} of {total}</span>
       <button type="button" className="btn chico sec" aria-label="Next sentence" onClick={() => mover(1)}>›</button>
     </div>
   );
@@ -52,7 +52,7 @@ export function MismaFrase() {
         </div>
       </div>
       <div className="ace-voces" key={f.n}>
-        {SITIOS.map((s) => {
+        {SITIOS.filter((s) => vocesDe(s.id).every((v) => comunesDe(v).includes(f))).map((s) => {
           const voz = sel?.sitio === s.id ? sel.voz : 0;
           return <BotonSitio key={`${s.id}-${voz}`} sitio={s.id} n={f.n} voz={voz} activo={sel?.sitio === s.id} onTocar={() => setSel({ sitio: s.id, voz })} />;
         })}
@@ -84,7 +84,9 @@ export function TuTurno({ inicial }: { inicial: SitioId | null }) {
   const url = useRef<string | null>(null);
   const viva = useRef(true);
   const pidiendo = useRef(false);
-  const f = COMUNES[i];
+  const frases = comunesDe(vocesDe(sitio)[0]);
+  const n = Math.min(i, frases.length - 1);
+  const f = frases[n];
   const s = sitioPorId(sitio)!;
   const muestra = muestraDeVoz(vocesDe(sitio)[0], f.n, `Someone from ${s.nombre}`);
 
@@ -147,7 +149,7 @@ export function TuTurno({ inicial }: { inicial: SitioId | null }) {
         {SITIOS.map((x) => <button key={x.id} type="button" aria-pressed={x.id === sitio} className={`ficha mini${x.id === sitio ? ' act' : ''}`} onClick={() => cambiar(() => setSitio(x.id))}>{x.nombre}</button>)}
       </div>
       <div className="hoja ace-comparar">
-        <ElegirFrase i={i} onElegir={(n) => cambiar(() => setI(n))} />
+        <ElegirFrase i={n} total={frases.length} onElegir={(k) => cambiar(() => setI(k))} />
         <Frase texto={f.texto} palabra={f.clave[sitio]?.[0]} />
         {f.clave[sitio] && <p className="ace-pista" lang="en">{f.clave[sitio]![1]}</p>}
         <BotonAudio key={muestra.id} muestra={muestra} texto={`1. Listen to ${s.nombre}`} />

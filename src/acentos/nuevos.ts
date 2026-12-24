@@ -1,13 +1,7 @@
 // Los cuatro sitios que se sumaron el 23/12/2026 (idea «More places»): Edimburgo, Belfast, Newcastle y Cardiff.
 // Rasgos conocidos y descritos en la bibliografía de docs/loop-acentos/rasgos.md. Sus voces son las de VCTK (voces.ts).
-import type { Muestra, Sitio, SitioId } from './datos';
-import { muestraDeVoz, vocesDe } from './voces';
-
-/** Tres frases de las comunes, alternando las voces del sitio. */
-function leidas(sitio: SitioId, quien: string, frases: [number, number, number]): Muestra[] {
-  const voces = vocesDe(sitio);
-  return frases.map((n, i) => muestraDeVoz(voces[i % voces.length], n, quien));
-}
+import type { Sitio } from './datos';
+import { leidas } from './leidas';
 
 export const SITIOS_NUEVOS: Sitio[] = [
   {
@@ -49,7 +43,7 @@ export const SITIOS_NUEVOS: Sitio[] = [
       ] },
     ],
     palabras: [
-      { palabra: 'wee', significa: 'small, little', es: 'pequeño', ejemplo: 'Would you like a wee biscuit?', tambien: ['bel'] },
+      { palabra: 'wee', significa: 'small, little', es: 'pequeño', ejemplo: 'Would you like a wee biscuit?', tambien: ['bel', 'nzl'] },
       { palabra: 'aye', significa: 'yes', es: 'sí', ejemplo: 'Aye, that’s right.', tambien: ['bel', 'new', 'man'] },
       { palabra: 'ken', significa: 'to know', es: 'saber, conocer', ejemplo: 'I dinnae ken where he is.' },
       { palabra: 'bairn', significa: 'a child', es: 'niño, niña', ejemplo: 'The bairns are playing outside.', tambien: ['new'] },
@@ -65,7 +59,7 @@ export const SITIOS_NUEVOS: Sitio[] = [
       { estandar: 'I don’t know.', local: 'I dinnae ken.' },
       { estandar: 'The windows need to be cleaned.', local: 'The windows need cleaned.', tambien: ['bel', 'new'] },
       { estandar: 'What horrible, wet weather!', local: 'It’s awfy dreich!' },
-      { estandar: 'Yes, just a little one, please.', local: 'Aye, just a wee one.', tambien: ['bel'] },
+      { estandar: 'Yes, just a little one, please.', local: 'Aye, just a wee one.', tambien: ['bel', 'nzl'] },
       { estandar: 'I can’t do it.', local: 'I cannae do it.' },
       { estandar: 'Where do you live?', local: 'Where dae ye stay?' },
       { estandar: 'We had a great time.', local: 'We had a barry time.' },
@@ -116,7 +110,7 @@ export const SITIOS_NUEVOS: Sitio[] = [
     palabras: [
       { palabra: 'What about ye?', significa: 'Hello, how are you?', es: 'hola, ¿qué tal?', ejemplo: 'What about ye, big lad?' },
       { palabra: 'dead on', significa: 'OK, fine; also “nice, friendly” (about a person)', es: 'vale; buena gente', ejemplo: 'Seven o’clock? Dead on, see you then.' },
-      { palabra: 'wee', significa: 'small, little (they say it all the time!)', es: 'pequeño', ejemplo: 'Do you want a wee bag for that?', tambien: ['edi'] },
+      { palabra: 'wee', significa: 'small, little (they say it all the time!)', es: 'pequeño', ejemplo: 'Do you want a wee bag for that?', tambien: ['edi', 'nzl'] },
       { palabra: 'the craic', significa: 'fun, news', es: 'el buen rollo; las novedades', ejemplo: 'The craic was great last night.', tambien: ['dub'] },
       { palabra: 'scundered', significa: 'very embarrassed', es: 'muerto de vergüenza', ejemplo: 'I fell in front of everyone. I was scundered!' },
       { palabra: 'poke', significa: 'an ice cream cone', es: 'cucurucho de helado', ejemplo: 'It’s sunny, let’s get a poke.' },

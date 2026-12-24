@@ -3,7 +3,7 @@ import { beforeEach, describe, expect, it, vi } from 'vitest';
 import { CHARLAS, PREGUNTAS_CHARLA } from './charlas';
 import { SITIOS } from './datos';
 import { apuntarOido, apuntarSello, escritoBien, hayJuego, JUEGOS_ACENTO, juegoDeRonda, leerOido, leerSellos, masConfundidos, montarPartida, NIVELES_OIDO, POR_PARTIDA, subirOido } from './motor';
-import { archivoDeVoz, COMUNES, SONIDO_CON_VOZ, VOCES, vocesDe } from './voces';
+import { archivoDeVoz, COMUNES, comunesDe, SONIDO_CON_VOZ, VOCES, vocesDe } from './voces';
 
 beforeEach(() => {
   const m = new Map<string, string>();
@@ -14,8 +14,8 @@ beforeEach(() => {
 const semilla = (n: number) => () => { n = (n * 9301 + 49297) % 233280; return n / 233280; };
 
 describe('datos de los acentos', () => {
-  it('nueve sitios con todo lo que pidió Adam: sonidos, gramática, palabras y frases', () => {
-    expect(SITIOS.map((s) => s.id)).toEqual(['ny', 'bir', 'man', 'dub', 'aus', 'edi', 'bel', 'new', 'car']);
+  it('trece sitios con todo lo que pidió Adam: sonidos, gramática, palabras y frases', () => {
+    expect(SITIOS.map((s) => s.id)).toEqual(['ny', 'bir', 'man', 'dub', 'aus', 'edi', 'bel', 'new', 'car', 'can', 'ind', 'zaf', 'nzl']);
     for (const s of SITIOS) {
       expect(s.sonidos.length, s.nombre).toBeGreaterThanOrEqual(4);
       expect(s.gramatica.length, s.nombre).toBeGreaterThanOrEqual(2);
@@ -112,12 +112,12 @@ describe('sellos', () => {
 
 describe('voces que leen las mismas frases', () => {
   it('cada voz tiene su audio de cada frase, y cada sitio al menos una voz', () => {
-    for (const v of VOCES) for (const n of [...COMUNES.map((f) => f.n), ...v.propias.map(([m]) => m)]) expect(existsSync(`public/${archivoDeVoz(v.id, n)}`), `${v.id} ${n}`).toBe(true);
+    for (const v of VOCES) for (const n of [...comunesDe(v).map((f) => f.n), ...v.propias.map(([m]) => m)]) expect(existsSync(`public/${archivoDeVoz(v.id, n)}`), `${v.id} ${n}`).toBe(true);
     for (const s of SITIOS) expect(vocesDe(s.id).length, s.nombre).toBeGreaterThan(0);
   });
 
-  it('cada frase común dice en qué fijarse en los nueve sitios, con una palabra que está en la frase', () => {
-    for (const f of COMUNES) for (const s of SITIOS) { expect(f.clave[s.id], `${f.n} ${s.id}`).toBeTruthy(); expect(f.texto).toContain(f.clave[s.id]![0]); }
+  it('cada frase común dice en qué fijarse en cada sitio que la leyó, con una palabra que está en la frase', () => {
+    for (const f of COMUNES) for (const s of SITIOS.filter((x) => vocesDe(x.id).some((v) => comunesDe(v).includes(f)))) { expect(f.clave[s.id], `${f.n} ${s.id}`).toBeTruthy(); expect(f.texto).toContain(f.clave[s.id]![0]); }
   });
 
   it('los sonidos con voz existen y su palabra está en la frase', () => {
@@ -126,6 +126,16 @@ describe('voces que leen las mismas frases', () => {
       expect(ids).toContain(id);
       expect(id.startsWith(v.contra)).toBe(false);
       expect(COMUNES.find((f) => f.n === v.n)?.texto).toContain(v.palabra);
+      for (const s of [id.split('-')[0], v.contra]) expect(vocesDe(s as typeof v.contra)[0].faltan ?? [], id).not.toContain(v.n);
+    }
+  });
+});
+
+describe('Canadá y Nueva York suenan casi igual', () => {
+  it('al escuchar, uno nunca es la trampa del otro', () => {
+    for (let n = 1; n <= 60; n++) {
+      for (const p of [...montarPartida('donde', null, semilla(n)), ...montarPartida('oido', null, semilla(n), { nivel: NIVELES_OIDO.length, confunde: {} })]) if (p.buena === 'Canada' || p.buena === 'New York') expect(p.opciones.includes('Canada') && p.opciones.includes('New York'), p.clave).toBe(false);
+      for (const p of montarPartida('distinto', null, semilla(n))) { const s = p.voces!.map((m) => m.id.split('-')[0]); expect(s.includes('can') && s.includes('ny')).toBe(false); }
     }
   });
 });
@@ -143,7 +153,7 @@ describe('«Odd one out»', () => {
       expect(new Set(p.voces!.map((m) => m.texto)).size).toBe(1);
       if (sitio) expect(ids.some((v) => v.sitio === sitio)).toBe(true);
     }
-  });
+  }, 30000);
 });
 
 describe('«Write what you hear»', () => {

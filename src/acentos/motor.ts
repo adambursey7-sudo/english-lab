@@ -2,7 +2,7 @@
 // «Where's this from?», «Who said it?» y «Train your ear» mezclan todos los sitios; los demás se juegan en uno o con todos.
 import { CHARLAS, PREGUNTAS_CHARLA } from './charlas';
 import { SITIOS, sitioPorId, type Muestra, type Sitio, type SitioId } from './datos';
-import { COMUNES, muestraDeVoz, VOCES, vocesDe, type Voz } from './voces';
+import { COMUNES, comunesDe, muestraDeVoz, VOCES, vocesDe, type Voz } from './voces';
 
 export type JuegoAcento = 'donde' | 'significa' | 'local' | 'sonido' | 'quien' | 'gramatica' | 'distinto' | 'escribe' | 'charla' | 'oido';
 type Azar = () => number;
@@ -68,6 +68,10 @@ function otrosSitios(bueno: SitioId, tambien: SitioId[] = [], azar: Azar, n = 3)
   return barajar(SITIOS.filter((s) => s.id !== bueno && !tambien.includes(s.id)), azar).slice(0, n);
 }
 
+/** De oído casi no se distinguen: al escuchar, uno nunca es la trampa del otro. */
+const PARECIDOS: Partial<Record<SitioId, SitioId[]>> = { can: ['ny'], ny: ['can'] };
+const parecidos = (s: SitioId) => PARECIDOS[s] ?? [];
+
 function preguntasSonido(sitios: Sitio[]): Pregunta[] {
   return sitios.flatMap((s) => s.sonidos.flatMap((son) => son.ejemplos.map((e) => ({
     enunciado: e.palabra, instruccion: `How does someone from ${s.nombre} say it?`,
@@ -110,7 +114,7 @@ function preguntasQuien(azar: Azar): Pregunta[] {
   return SITIOS.flatMap((s) => [
     ...s.frases.map((f) => ({ texto: f.local, tambien: f.tambien })),
     ...s.palabras.map((p) => ({ texto: p.ejemplo, tambien: p.tambien })),
-  ].map(({ texto, tambien }) => {
+  ].filter((a, i, l) => l.findIndex((b) => b.texto === a.texto) === i).map(({ texto, tambien }) => {
     const falsos = otrosSitios(s.id, tambien, azar);
     return {
       enunciado: `“${texto}”`, instruccion: 'Who said it?',
@@ -122,7 +126,8 @@ function preguntasQuien(azar: Azar): Pregunta[] {
 /** Una voz del sitio leyendo una frase al azar (de las comunes o suya). */
 function lectura(s: Sitio, azar: Azar, soloComunes = false): Muestra {
   const voz = barajar(vocesDe(s.id), azar)[0];
-  const frases = soloComunes ? COMUNES.map((f) => f.n) : [...COMUNES.map((f) => f.n), ...voz.propias.map(([n]) => n)];
+  const comunes = comunesDe(voz).map((f) => f.n);
+  const frases = soloComunes ? comunes : [...comunes, ...voz.propias.map(([n]) => n)];
   return muestraDeVoz(voz, barajar(frases, azar)[0], `Someone from ${s.nombre} reading a sentence`);
 }
 
@@ -133,7 +138,7 @@ function preguntasDonde(azar: Azar): Pregunta[] {
     const nueva = lectura(s, azar);
     return [...s.muestras, ...(s.muestras.some((m) => m.id === nueva.id) ? [] : [nueva])].map((m) => ({
       enunciado: 'Listen. Where is this person from?', instruccion: 'Where’s this from?',
-      opciones: [s.nombre, ...otrosSitios(s.id, [], azar).map((o) => o.nombre)], buena: s.nombre,
+      opciones: [s.nombre, ...otrosSitios(s.id, parecidos(s.id), azar).map((o) => o.nombre)], buena: s.nombre,
       explica: explicaMuestra(m), sitio: s.id, muestra: m, clave: `donde ${m.id}`,
     }));
   });
@@ -144,14 +149,14 @@ const LETRAS = ['Voice A', 'Voice B', 'Voice C'];
 /** Tres voces con la misma frase: dos de un sitio y una de otro. Que una sea hombre o mujer nunca da la respuesta. */
 function preguntasDistinto(sitio: SitioId | null, azar: Azar): Pregunta[] {
   const parejas = SITIOS.flatMap((s) => { const v = vocesDe(s.id); return v.flatMap((a, i) => v.slice(i + 1).map((b) => [a, b] as const)); });
-  const trios = parejas.flatMap(([a, b]) => VOCES.filter((x) => x.sitio !== a.sitio && (x.sexo === a.sexo || x.sexo === b.sexo)).map((x) => ({ a, b, x })))
+  const trios = parejas.flatMap(([a, b]) => VOCES.filter((x) => x.sitio !== a.sitio && !parecidos(a.sitio).includes(x.sitio) && (x.sexo === a.sexo || x.sexo === b.sexo)).map((x) => ({ a, b, x })))
     .filter((t) => !sitio || t.a.sitio === sitio || t.x.sitio === sitio);
   // Repartido por sitios: si no, Dublín (que tiene más voces) saldría casi siempre.
   const vistos = new Set<string>();
   const elegidos = barajar(trios, azar).filter(({ a, x }) => { const c = `${a.sitio}|${x.sitio}`; return !vistos.has(c) && vistos.add(c); });
   const frases = barajar(COMUNES, azar);
   return elegidos.slice(0, POR_PARTIDA).map(({ a, b, x }, i) => {
-    const f = frases[i % frases.length];
+    const f = [...frases.slice(i % frases.length), ...frases].find((c) => [a, b, x].every((v) => comunesDe(v).includes(c)))!;
     const orden = barajar<Voz>([a, b, x], azar);
     const casa = sitioPorId(a.sitio)!;
     const fuera = sitioPorId(x.sitio)!;
@@ -171,7 +176,7 @@ export function palabrasDe(t: string): string[] {
 }
 
 function preguntasEscribe(sitios: Sitio[], azar: Azar): Pregunta[] {
-  const todas = barajar(sitios.flatMap((s) => vocesDe(s.id).flatMap((v) => [...COMUNES.map((f) => f.n), ...v.propias.map(([n]) => n)].map((n) => ({ s, m: muestraDeVoz(v, n, `Someone from ${s.nombre}`) })))), azar)
+  const todas = barajar(sitios.flatMap((s) => vocesDe(s.id).flatMap((v) => [...comunesDe(v).map((f) => f.n), ...v.propias.map(([n]) => n)].map((n) => ({ s, m: muestraDeVoz(v, n, `Someone from ${s.nombre}`) })))), azar)
     .filter(({ m }, i, l) => l.findIndex((o) => o.m.texto === m.texto) === i);
   const montar = ({ s, m }: { s: Sitio; m: Muestra }, entera: boolean): Pregunta => {
     const texto = m.texto!;
@@ -232,6 +237,8 @@ export const NIVELES_OIDO: readonly SitioId[][] = [
   ['ny', 'edi', 'aus', 'dub', 'new'],
   ['ny', 'edi', 'aus', 'dub', 'new', 'man', 'bir', 'bel'],
   ['ny', 'edi', 'aus', 'dub', 'new', 'man', 'bir', 'bel', 'car'],
+  ['ny', 'edi', 'aus', 'dub', 'new', 'man', 'bir', 'bel', 'car', 'ind', 'zaf'],
+  ['ny', 'edi', 'aus', 'dub', 'new', 'man', 'bir', 'bel', 'car', 'ind', 'zaf', 'can', 'nzl'],
 ];
 const CLAVE_OIDO = (perfilId: string) => `english-lab.acentos-oido:${perfilId}`;
 const pareja = (a: SitioId, b: SitioId) => [a, b].sort().join('|');
@@ -290,7 +297,7 @@ function preguntasOido(o: Oido, azar: Azar): Pregunta[] {
     for (let i = 0; i < 40 && usadas.has(m.id); i++) m = lectura(s, azar);
     usadas.add(m.id);
     const socio = duda.length === 2 && duda.some((d) => d.id === id) ? duda.find((d) => d.id !== id)! : null;
-    const otros = barajar(ids.filter((x) => x !== id && x !== socio?.id), azar).slice(0, socio ? 2 : 3).map((x) => sitioPorId(x)!.nombre);
+    const otros = barajar(ids.filter((x) => x !== id && x !== socio?.id && ![...parecidos(id), ...(socio ? parecidos(socio.id) : [])].includes(x)), azar).slice(0, socio ? 2 : 3).map((x) => sitioPorId(x)!.nombre);
     return {
       enunciado: 'Listen. Where is this person from?', instruccion: `Ear level ${o.nivel}`,
       opciones: [s.nombre, ...(socio ? [socio.nombre] : []), ...otros], buena: s.nombre, explica: explicaMuestra(m), sitio: s.id, muestra: m, clave: `oido ${m.id}`,

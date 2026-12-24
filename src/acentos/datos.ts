@@ -4,9 +4,10 @@
 // Rasgos sacados de docs/loop-acentos/rasgos.md (Wells, Labov, Clark, Baranowski, Hickey, Cox y Palethorpe).
 // Los «suena» son pistas para un alumno español, no transcripciones fonéticas.
 
+import { SITIOS_MAS } from './mas';
 import { SITIOS_NUEVOS } from './nuevos';
 
-export type SitioId = 'ny' | 'bir' | 'man' | 'dub' | 'aus' | 'edi' | 'bel' | 'new' | 'car';
+export type SitioId = 'ny' | 'bir' | 'man' | 'dub' | 'aus' | 'edi' | 'bel' | 'new' | 'car' | 'can' | 'ind' | 'zaf' | 'nzl';
 
 export interface Ejemplo {
   palabra: string;
@@ -132,12 +133,12 @@ export const SITIOS: Sitio[] = [
     ],
     palabras: [
       { palabra: 'bodega', significa: 'a small corner shop that stays open late', es: 'tienda de barrio', ejemplo: 'I’ll grab some milk at the bodega.' },
-      { palabra: 'stoop', significa: 'the steps at the front door of a building', es: 'escalones de la entrada', ejemplo: 'We sat on the stoop all evening.' },
+      { palabra: 'stoop', significa: 'the steps at the front door of a building', es: 'escalones de la entrada', ejemplo: 'We sat on the stoop all evening.', tambien: ['can', 'zaf'] },
       { palabra: 'hero', significa: 'a long sandwich', es: 'bocadillo largo', ejemplo: 'Can I get a turkey hero?' },
-      { palabra: 'regular coffee', significa: 'coffee with milk and sugar', es: 'café con leche y azúcar', ejemplo: 'A regular coffee and a bagel, please.' },
+      { palabra: 'regular coffee', significa: 'coffee with milk and sugar', es: 'café con leche y azúcar', ejemplo: 'A regular coffee and a bagel, please.', tambien: ['can'] },
       { palabra: 'the city', significa: 'Manhattan (said by people from the other boroughs)', es: 'Manhattan', ejemplo: 'I’m taking the subway into the city tomorrow.' },
-      { palabra: 'schlep', significa: 'to carry something heavy, or to make a long, tiring trip', es: 'cargar con algo, ir a cuestas', ejemplo: 'I had to schlep my bags up five floors.' },
-      { palabra: 'schmooze', significa: 'to chat with people so they like you', es: 'charlar para caer bien', ejemplo: 'He’s schmoozing with the boss again.' },
+      { palabra: 'schlep', significa: 'to carry something heavy, or to make a long, tiring trip', es: 'cargar con algo, ir a cuestas', ejemplo: 'I had to schlep my bags up five floors.', tambien: ['can', 'zaf'] },
+      { palabra: 'schmooze', significa: 'to chat with people so they like you', es: 'charlar para caer bien', ejemplo: 'He’s schmoozing with the boss again.', tambien: ['can'] },
       { palabra: 'bubkes', significa: 'nothing at all', es: 'nada de nada', ejemplo: 'I worked all day and got bubkes.' },
       { palabra: 'have a catch', significa: 'to throw a ball to each other', es: 'pasarse la pelota', ejemplo: 'Let’s go to the park and have a catch.' },
       { palabra: 'mad', significa: 'very, really (young people’s slang)', es: 'muy', ejemplo: 'That pizza was mad good.' },
@@ -146,9 +147,9 @@ export const SITIOS: Sitio[] = [
     frases: [
       { estandar: 'Forget about it.', local: 'Fuhgeddaboudit.' },
       { estandar: 'I was waiting in the queue.', local: 'I was standing on line.' },
-      { estandar: 'A coffee with milk and sugar, please.', local: 'Lemme get a regular coffee.' },
-      { estandar: 'We sat on the front steps.', local: 'We sat on the stoop.' },
-      { estandar: 'I had to carry this bag all the way.', local: 'I had to schlep this bag all the way.' },
+      { estandar: 'A coffee with milk and sugar, please.', local: 'Lemme get a regular coffee.', tambien: ['can'] },
+      { estandar: 'We sat on the front steps.', local: 'We sat on the stoop.', tambien: ['can', 'zaf'] },
+      { estandar: 'I had to carry this bag all the way.', local: 'I had to schlep this bag all the way.', tambien: ['can', 'zaf'] },
       { estandar: 'That pizza was really good.', local: 'That pizza was mad good.' },
     ],
     muestras: [
@@ -281,7 +282,7 @@ export const SITIOS: Sitio[] = [
       { palabra: 'scran', significa: 'food', es: 'comida', ejemplo: 'I’m starving, let’s get some scran.', tambien: ['edi', 'new'] },
       { palabra: 'bobbins', significa: 'rubbish, no good', es: 'una porquería', ejemplo: 'That match was bobbins.' },
       { palabra: 'hangin’', significa: 'disgusting', es: 'asqueroso', ejemplo: 'This milk’s gone off, it’s hangin’.', tambien: ['dub', 'edi', 'car'] },
-      { palabra: 'mint', significa: 'great, excellent', es: 'genial', ejemplo: 'Your new trainers are mint.', tambien: ['new'] },
+      { palabra: 'mint', significa: 'great, excellent', es: 'genial', ejemplo: 'Your new trainers are mint.', tambien: ['new', 'nzl'] },
       { palabra: 'gaff', significa: 'house, home', es: 'casa', ejemplo: 'Come round to my gaff later.', tambien: ['dub', 'bel'] },
     ],
     frases: [
@@ -419,25 +420,25 @@ export const SITIOS: Sitio[] = [
       ] },
     ],
     palabras: [
-      { palabra: 'arvo', significa: 'afternoon', es: 'la tarde', ejemplo: 'See you this arvo, mate.' },
-      { palabra: 'brekkie', significa: 'breakfast', es: 'desayuno', ejemplo: 'Let’s grab some brekkie at the servo.' },
+      { palabra: 'arvo', significa: 'afternoon', es: 'la tarde', ejemplo: 'See you this arvo, mate.', tambien: ['nzl'] },
+      { palabra: 'brekkie', significa: 'breakfast', es: 'desayuno', ejemplo: 'Let’s grab some brekkie at the servo.', tambien: ['nzl'] },
       { palabra: 'servo', significa: 'petrol station', es: 'gasolinera', ejemplo: 'Pull in at the next servo.' },
-      { palabra: 'barbie', significa: 'barbecue', es: 'barbacoa', ejemplo: 'Come over this arvo, we’re having a barbie.' },
+      { palabra: 'barbie', significa: 'barbecue', es: 'barbacoa', ejemplo: 'Come over this arvo, we’re having a barbie.', tambien: ['nzl'] },
       { palabra: 'thongs', significa: 'flip-flops (in the UK and US it’s underwear!)', es: 'chanclas', ejemplo: 'Don’t forget your thongs for the beach.' },
       { palabra: 'doona', significa: 'a duvet', es: 'edredón nórdico', ejemplo: 'It’s cold, grab another doona.' },
-      { palabra: 'ute', significa: 'a small truck with an open back', es: 'camioneta pick-up (con caja abierta)', ejemplo: 'Chuck the bikes in the back of the ute.' },
-      { palabra: 'smoko', significa: 'a short break at work', es: 'descanso del trabajo', ejemplo: 'Let’s finish this before smoko.' },
-      { palabra: 'hard yakka', significa: 'hard work', es: 'trabajo duro', ejemplo: 'Building that fence was hard yakka.' },
-      { palabra: 'fair dinkum', significa: 'real, true; also “really?”', es: 'auténtico; ¿en serio?', ejemplo: 'He’s a fair dinkum hero.' },
-      { palabra: 'no worries', significa: 'no problem, you’re welcome', es: 'no pasa nada; de nada', ejemplo: '“Thanks for the lift this arvo.” “No worries.”' },
-      { palabra: 'heaps', significa: 'a lot, very much', es: 'mucho', ejemplo: 'Thanks heaps for your help.' },
+      { palabra: 'ute', significa: 'a small truck with an open back', es: 'camioneta pick-up (con caja abierta)', ejemplo: 'Chuck the bikes in the back of the ute.', tambien: ['nzl'] },
+      { palabra: 'smoko', significa: 'a short break at work', es: 'descanso del trabajo', ejemplo: 'Let’s finish this before smoko.', tambien: ['nzl'] },
+      { palabra: 'hard yakka', significa: 'hard work', es: 'trabajo duro', ejemplo: 'Building that fence was hard yakka.', tambien: ['nzl'] },
+      { palabra: 'fair dinkum', significa: 'real, true; also “really?”', es: 'auténtico; ¿en serio?', ejemplo: 'He’s a fair dinkum hero.', tambien: ['nzl'] },
+      { palabra: 'no worries', significa: 'no problem, you’re welcome', es: 'no pasa nada; de nada', ejemplo: '“Thanks for the lift this arvo.” “No worries.”', tambien: ['nzl'] },
+      { palabra: 'heaps', significa: 'a lot, very much', es: 'mucho', ejemplo: 'Thanks heaps for your help.', tambien: ['nzl'] },
     ],
     frases: [
-      { estandar: 'See you this afternoon.', local: 'See you this arvo.' },
-      { estandar: 'No problem.', local: 'No dramas, mate.' },
-      { estandar: 'Thanks a lot.', local: 'Thanks heaps.' },
-      { estandar: 'Let’s have a barbecue this afternoon.', local: 'Let’s have a barbie this arvo.' },
-      { estandar: 'Everything will be fine.', local: 'She’ll be right.' },
+      { estandar: 'See you this afternoon.', local: 'See you this arvo.', tambien: ['nzl'] },
+      { estandar: 'No problem.', local: 'No dramas, mate.', tambien: ['nzl'] },
+      { estandar: 'Thanks a lot.', local: 'Thanks heaps.', tambien: ['nzl'] },
+      { estandar: 'Let’s have a barbecue this afternoon.', local: 'Let’s have a barbie this arvo.', tambien: ['nzl'] },
+      { estandar: 'Everything will be fine.', local: 'She’ll be right.', tambien: ['nzl'] },
       { estandar: 'We stopped at the petrol station.', local: 'We stopped at the servo.' },
     ],
     muestras: [
@@ -447,6 +448,7 @@ export const SITIOS: Sitio[] = [
     ],
   },
   ...SITIOS_NUEVOS,
+  ...SITIOS_MAS,
 ];
 
 export const sitioPorId = (id: string): Sitio | undefined => SITIOS.find((s) => s.id === id);

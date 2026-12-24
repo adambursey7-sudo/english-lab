@@ -37,7 +37,7 @@ p.on('response', (r) => { if (r.url().includes('/acentos/') && r.url().endsWith(
 const foto = async (n, entera = false) => { await p.waitForTimeout(350); await p.screenshot({ path: join(salida, `${n}.png`), fullPage: entera }); };
 const cabe = async () => (await p.evaluate(() => document.documentElement.scrollWidth - innerWidth)) <= 1;
 
-await p.goto(url, { waitUntil: 'domcontentloaded' });
+await p.goto(url, { waitUntil: 'domcontentloaded', timeout: 30000 });
 await p.getByRole('button', { name: /saltar/i }).first().click({ timeout: 8000 }).catch(() => {});
 await p.waitForSelector('.contenido.inicio', { timeout: 20000 });
 await p.locator('nav button', { hasText: 'New' }).click();
@@ -48,8 +48,8 @@ await p.locator('.nue-tema.t-acentos').click();
 await p.waitForSelector('.ace-mapa');
 await foto('1-mapa');
 await foto('1-mapa-entera', true);
-anota('El globo tiene los nueve sitios', (await p.locator('.ace-pin[data-sitio]').count()) === 9);
-anota('Pasaporte con nueve sellos vacíos', (await p.locator('.ace-pasaporte .ace-sello').count()) === 9 && (await p.locator('.ace-pasaporte .ace-sello.ok').count()) === 0);
+anota('El globo tiene los dieciocho sitios (13 completos y 5 en corto)', (await p.locator('.ace-pin[data-sitio]').count()) === 18);
+anota('Pasaporte con trece sellos vacíos', (await p.locator('.ace-pasaporte .ace-sello').count()) === 13 && (await p.locator('.ace-pasaporte .ace-sello.ok').count()) === 0);
 anota('Nueve juegos con todos los sitios', (await p.locator('section.bloque', { hasText: 'Play with all' }).locator('.tarjeta').count()) === 9);
 anota('Cabe en el móvil', await cabe());
 // El globo: gira con el dedo, no deja de bajar la página y las islas se abren en siete sitios que no se pisan.
@@ -59,7 +59,8 @@ const globo = await p.locator('.ace-mapa').boundingBox();
 const cdp = await contexto.newCDPSession(p);
 const dedo = async (type, ...puntos) => cdp.send('Input.dispatchTouchEvent', { type, touchPoints: puntos.map(([x, y], id) => ({ x, y, id })) });
 const [gx, gy] = [globo.x + globo.width / 2, globo.y + globo.height / 2];
-anota('De entrada se ven Nueva York y el grupo de las islas', (await visibles()) === 'islas,ny', await visibles());
+const inicio = await visibles();
+anota('De entrada se ven Nueva York, Canadá, Jamaica y el grupo de las islas', ['islas', 'ny', 'can', 'jam'].every((x) => inicio.split(',').includes(x)), inicio);
 const antesDeGirar = await huella();
 const bajada = await p.evaluate(() => scrollY);
 await dedo('touchStart', [gx + 40, gy + 60]);
@@ -85,7 +86,21 @@ const irA = async (id) => {
   await p.locator('.ace-ficha .btn').click();
   await p.waitForSelector('.ace-intro');
 };
-anota('El botón del mundo vuelve al principio', (await visibles()) === 'islas,ny', await visibles());
+anota('El botón del mundo vuelve al principio', (await visibles()) === inicio, await visibles());
+// Los colores del inglés (24/12): leyenda, un país en corto con sus claves, un país sin dibujo y uno sin inglés.
+anota('Leyenda con los tres papeles', (await p.locator('.ace-leyenda li').count()) === 3);
+await p.locator('.ace-pin[data-sitio="jam"]').click();
+await p.waitForTimeout(1300);
+anota('Jamaica: papel, sonidos, gramática y palabras', /Main language[\s\S]*Sounds[\s\S]*Grammar[\s\S]*Words/.test(await p.locator('.ace-ficha').innerText()));
+await foto('1f-jamaica', true);
+await p.getByRole('button', { name: 'See the whole world' }).click();
+await p.waitForTimeout(1300);
+const nyc = await p.locator('.ace-pin[data-sitio="ny"]').boundingBox();
+await p.touchscreen.tap(nyc.x - 28, nyc.y + 8);
+anota('Tocar Estados Unidos dice qué papel tiene el inglés', /United States[\s\S]*speak English/.test(await p.locator('.ace-ficha').innerText().catch(() => '')));
+await foto('1g-pais');
+await p.getByRole('button', { name: 'See the whole world' }).click();
+await p.waitForTimeout(1300);
 await p.locator('.ace-pin.grupo').click();
 await p.waitForTimeout(1300);
 await foto('1d-islas');
@@ -162,7 +177,7 @@ const abrir = async (t) => { await alMapa(); await p.locator('.tarjeta', { hasTe
 const sonado = async (n) => { const antes = audios.length; await n.click(); for (let k = 0; k < 20 && audios.length === antes; k++) await p.waitForTimeout(100); return audios.slice(antes).some((x) => x === 200 || x === 206); };
 await abrir('The same sentence');
 await p.waitForSelector('.ace-voz');
-anota('Misma frase: nueve sitios', (await p.locator('.ace-voz').count()) === 9);
+anota('Misma frase: trece sitios', (await p.locator('.ace-voz').count()) === 13);
 anota('Misma frase: suena y marca la palabra', (await sonado(p.locator('.ace-voz', { hasText: 'Dublin' }))) && (await p.locator('.ace-frase mark').innerText()) === 'things');
 await p.getByRole('button', { name: /Another voice/ }).click();
 anota('Misma frase: cambia de voz', /Voice 2 of 4/.test(await p.locator('.ace-voz', { hasText: 'Dublin' }).innerText()));
@@ -208,7 +223,7 @@ for (let k = 0; k < 20; k++) {
 await p.waitForSelector('.ace-nivel-fin');
 await foto('18-oido-fin', true);
 await alMapa();
-anota('Oído: vuelve al mapa con su nivel', /Level [12] of 5/.test(await p.locator('.ace-oido').innerText()));
+anota('Oído: vuelve al mapa con su nivel', /Level [12] of 7/.test(await p.locator('.ace-oido').innerText()));
 await foto('19-mapa-final', true);
 await irA('car');
 await p.waitForSelector('.ace-sonido-voz');

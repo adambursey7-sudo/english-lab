@@ -1,7 +1,9 @@
 import { describe, expect, it } from 'vitest';
-import { arrastrar, GRADOS, LAT_MAX, leerMundo, proyectar, volar, type PaisCrudo, type Vista } from './bola';
+import { arrastrar, GRADOS, LAT_MAX, leerMundo, paisEn, proyectar, volar, type PaisCrudo, type Vista } from './bola';
 import { SITIOS } from './datos';
 import mundoCrudo from './mundo.json';
+import { existsSync } from 'node:fs';
+import { INGLES, PAISES_CORTOS } from './paises';
 
 const v: Vista = { lon: -4, lat: 54, escala: 3 };
 
@@ -35,7 +37,7 @@ describe('el globo de los acentos', () => {
 
   it('cada sitio cae dentro de su país', () => {
     const mundo = leerMundo(mundoCrudo as unknown as PaisCrudo[]);
-    const pais = { ny: 'USA', aus: 'AUS', dub: 'IRL', bel: 'N. Ireland', edi: 'Scotland', car: 'Wales', bir: 'England', man: 'England', new: 'England' };
+    const pais = { ny: 'USA', aus: 'AUS', dub: 'IRL', bel: 'N. Ireland', edi: 'Scotland', car: 'Wales', bir: 'England', man: 'England', new: 'England', can: 'CAN', ind: 'IND', zaf: 'ZAF', nzl: 'NZL' };
     for (const s of SITIOS) {
       const vista = { lon: s.lon, lat: s.lat, escala: 1 };
       let mejor = 9, cual = '';
@@ -56,8 +58,44 @@ describe('el globo de los acentos', () => {
     }
   });
 
+  it('tocar un punto da su país, también en el borde del mapa; el mar y los países sin inglés, nada', () => {
+    const mundo = leerMundo(mundoCrudo as unknown as PaisCrudo[]);
+    const toca = (lon: number, lat: number, giro = 0) => {
+      const vista = { lon: lon + giro, lat, escala: 6 };
+      const p = proyectar(vista, lon, lat);
+      return paisEn(mundo, vista, p.x, p.y, (c) => c in INGLES);
+    };
+    for (const giro of [0, 25, -25]) {
+      expect(toca(-98, 39, giro)).toBe('USA');
+      expect(toca(78, 22, giro)).toBe('IND');
+      expect(toca(-1.5, 52.5, giro)).toBe('England');
+      expect(toca(2.5, 47, giro)).toBeNull();
+      expect(toca(-30, 30, giro)).toBeNull();
+      expect(toca(100, 62, giro)).toBeNull();
+      expect(toca(28.2, -29.6, giro)).toBe('LSO');
+    }
+    expect(toca(-15.5, 13.2)).toBe('GMB');
+    expect(toca(-15, 15.5)).toBeNull();
+    for (const s of PAISES_CORTOS) expect(toca(s.lon, s.lat), s.nombre).toBe(s.id.toUpperCase());
+  });
+
+  it('cada país con color existe en el mapa', () => {
+    const claves = new Set((mundoCrudo as unknown as PaisCrudo[]).map((p) => p[0]));
+    for (const [c, { nombre }] of Object.entries(INGLES)) { expect(claves.has(c), c).toBe(true); expect(nombre, c).toBeTruthy(); }
+  });
+
+  it('los países en corto llevan sus claves y, si hay voz, con licencia libre', () => {
+    for (const p of PAISES_CORTOS) {
+      expect(p.sonidos.length, p.nombre).toBeGreaterThanOrEqual(3);
+      expect(p.gramatica.length, p.nombre).toBeGreaterThanOrEqual(2);
+      expect(p.palabras.length, p.nombre).toBeGreaterThanOrEqual(5);
+      if (p.muestra) { expect(existsSync(`public/${p.muestra.archivo}`)).toBe(true); expect(p.muestra.licencia).toMatch(/^CC(0| BY(-SA)? \d\.\d)$/); }
+    }
+  });
+
   it('cada sitio tiene su color y su frase', () => {
-    expect(new Set(SITIOS.map((s) => s.color)).size).toBe(SITIOS.length);
+    const colores = [...SITIOS, ...PAISES_CORTOS].map((s) => s.color);
+    expect(new Set(colores).size).toBe(colores.length);
     for (const s of SITIOS) expect(s.famoso.length, s.nombre).toBeGreaterThan(10);
   });
 });

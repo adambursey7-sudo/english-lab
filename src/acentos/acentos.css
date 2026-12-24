@@ -12,16 +12,25 @@
 .ace-pin b { position: absolute; right: -6px; top: -6px; width: 17px; height: 17px; border-radius: 50%; background: #2e7d32; color: #fff; font-size: 11px; line-height: 17px; }
 .ace-pin > span { position: absolute; left: 41px; top: 50%; transform: translateY(-50%); padding: 2px 7px; border-radius: 999px; background: var(--c); color: #fff; font-size: 12px; font-weight: 700; white-space: nowrap; box-shadow: 0 1px 4px #0006; }
 .ace-pin.izq > span { left: auto; right: 41px; }
-.ace-pin.abajo > span { left: 50%; top: 40px; transform: translateX(-50%); }
+.ace-pin[data-lado="abajo"] > span { left: 50%; top: 40px; transform: translateX(-50%); }
+.ace-pin[data-lado="arriba"] > span { left: 50%; top: -19px; transform: translateX(-50%); }
+.ace-pin[data-lado="izq"] > span { left: auto; right: 41px; }
+.ace-pin[data-lado="nada"] > span { opacity: 0; }
 .ace-pin.act { z-index: 2; }
 .ace-pin.act i { background: #ffe9a3; outline: 3px solid #fff; }
 .ace-pin.grupo { --c: #b4232f; }
 .ace-pin.grupo i { background: var(--c); color: #fff; border-color: #fff; font-size: 19px; font-weight: 800; }
-.ace-pin.grupo > span { left: 50%; top: -20px; transform: translateX(-50%); }
 .ace-pin:focus-visible { outline: 3px solid #fff; outline-offset: 2px; border-radius: 50%; }
 .ace-mandos { display: flex; justify-content: center; gap: 10px; }
 .ace-mandos button { width: 64px; height: 44px; padding: 0; border: 1.5px solid var(--line); border-radius: 12px; background: var(--paper2); color: var(--ink); font: inherit; font-size: 22px; font-weight: 700; line-height: 1; cursor: pointer; }
 .ace-guia { margin: 0; text-align: center; }
+.ace-leyenda { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 16px; margin: 0; padding: 0; list-style: none; font-size: 13.5px; }
+.ace-leyenda li, .ace-papel { display: flex; align-items: center; gap: 7px; }
+.ace-leyenda i, .ace-papel i { flex: none; width: 16px; height: 16px; border-radius: 5px; border: 1.5px solid #0004; }
+.ace-ficha .ace-papel { font-size: 14px; font-weight: 700; }
+.ace-claves { display: grid; gap: 4px; margin: 0; line-height: 1.45; }
+.ace-claves dt { margin-top: 6px; font-family: var(--display); font-size: 17px; font-weight: 700; }
+.ace-claves dd { margin: 0; padding-left: 10px; border-left: 3px solid var(--c); }
 .ace-ficha { display: grid; gap: 10px; border-top: 6px solid var(--c); }
 .ace-ficha p { margin: 0; }
 .ace-ficha-cab { display: flex; align-items: center; gap: 12px; }

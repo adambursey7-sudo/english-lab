@@ -3,14 +3,23 @@
 import { useEffect, useMemo, useRef, useState, type CSSProperties } from 'react';
 import { BotonAudio, Credito } from './Audio';
 import { SITIOS, sitioPorId, type SitioId } from './datos';
-import { arrastrar, girar, GRADOS, leerMundo, matriz, proyectar, volar, type Pais, type PaisCrudo, type Vista } from './bola';
+import { arrastrar, girar, GRADOS, leerMundo, matriz, paisEn, proyectar, volar, type Pais, type PaisCrudo, type Vista } from './bola';
 import { Icono } from './Iconos';
 import mundoCrudo from './mundo.json';
+import { INGLES, paisCortoPorId, PAISES_CORTOS, PAPELES, type PaisId, type Papel } from './paises';
 import { muestraDeVoz, vocesDe } from './voces';
 
-// Colores vivos y de sobra distintos; los países con acento llevan el suyo.
-const COLORES = ['#fff', '#ffd166', '#f78c6b', '#8bd17c', '#c9a0ee', '#f7a1c4', '#7ddcc3', '#ffb35c'];
-const PROPIOS: Record<string, string> = { USA: '#4f6df5', IRL: '#1fae4f', England: '#ffc400', Scotland: '#9b4df0', Wales: '#f0304f', 'N. Ireland': '#14b8c4', AUS: '#ff7a1a', ATA: '#fff' };
+// El color dice el papel del inglés (paises.ts, con leyenda debajo). El resto va en verdes claros, para no confundirse.
+const RESTO = ['#fff', '#d3ecd0', '#c4e4d4', '#dcefc9', '#cbe8dd', '#d8ecd9', '#c9e6c8', '#e0f0d6'];
+const colorDe = (clave: string, color: number) => (clave === 'ATA' ? '#fff' : INGLES[clave] ? PAPELES[INGLES[clave].papel].color : RESTO[color] ?? RESTO[1]);
+
+/** Un sitio completo (con juegos) o un país en corto. */
+export type LugarId = SitioId | PaisId;
+const lugarPorId = (id: string) => sitioPorId(id) ?? paisCortoPorId(id);
+const LUGARES = [...SITIOS, ...PAISES_CORTOS];
+/** Países que en el globo son un solo sitio: tocar el país es tocar su dibujo. */
+const DE_PAIS: Record<string, LugarId> = { CAN: 'can', AUS: 'aus', NZL: 'nzl', IND: 'ind', ZAF: 'zaf', JAM: 'jam', NGA: 'nga', KEN: 'ken', SGP: 'sgp', PHL: 'phl' };
+const PAPEL_DE: Record<LugarId, Papel> = { ny: 'principal', bir: 'principal', man: 'principal', dub: 'principal', aus: 'principal', edi: 'principal', bel: 'principal', new: 'principal', car: 'principal', can: 'principal', nzl: 'principal', jam: 'principal', ind: 'oficial', zaf: 'oficial', nga: 'oficial', ken: 'oficial', sgp: 'oficial', phl: 'oficial' };
 
 const ISLAS: SitioId[] = ['edi', 'new', 'man', 'bir', 'car', 'bel', 'dub'];
 const A_LA_IZQUIERDA: SitioId[] = ['bel', 'dub', 'car'];
@@ -22,6 +31,13 @@ const SUELTOS = 40;
 /** Las islas enteras con sus nombres, según lo que mida el globo. */
 const cercaDe = (lado: number) => Math.max(SUELTOS, Math.min(47, lado * 0.135));
 const MAXIMA = 75;
+
+type Caja = [x1: number, y1: number, x2: number, y2: number];
+/** Dónde queda el nombre de un dibujo según el lado, desde su centro (medidas de acentos.css). */
+const LADOS: Record<string, (w: number) => Caja> = {
+  abajo: (w) => [-w / 2, 18, w / 2, 41], arriba: (w) => [-w / 2, -41, w / 2, -18], der: (w) => [19, -12, 19 + w, 12], izq: (w) => [-19 - w, -12, -19, 12],
+};
+const pisa = (a: Caja, b: Caja) => a[0] < b[2] && b[0] < a[2] && a[1] < b[3] && b[1] < a[3];
 
 let mundo: Pais[] | null = null;
 const elMundo = () => (mundo ??= leerMundo(mundoCrudo as unknown as PaisCrudo[]));
@@ -81,7 +97,7 @@ function pintar(c: CanvasRenderingContext2D, ancho: number, alto: number, v: Vis
       }
       cara.closePath();
     }
-    c.fillStyle = PROPIOS[p.clave] ?? COLORES[p.color] ?? COLORES[1];
+    c.fillStyle = colorDe(p.clave, p.color);
     c.fill(cara, 'evenodd');
     c.stroke(borde);
   }
@@ -95,13 +111,14 @@ function pintar(c: CanvasRenderingContext2D, ancho: number, alto: number, v: Vis
   c.restore();
 }
 
-export function Globo({ sellos, elegido, onElegir, onAbrir }: { sellos: SitioId[]; elegido: SitioId | null; onElegir: (id: SitioId | null) => void; onAbrir: (id: SitioId) => void }) {
+export function Globo({ sellos, elegido, onElegir, onAbrir }: { sellos: SitioId[]; elegido: LugarId | null; onElegir: (id: LugarId | null) => void; onAbrir: (id: SitioId) => void }) {
   const caja = useRef<HTMLDivElement>(null);
   const lienzo = useRef<HTMLCanvasElement>(null);
   const bola = useRef<HTMLDivElement>(null);
   const pines = useRef(new Map<string, HTMLButtonElement>());
-  const mando = useRef<{ ir: (v: Partial<Vista>) => void; islas: () => void; acercar: (k: number) => void; entero: () => void } | null>(null);
+  const mando = useRef<{ ir: (v: Partial<Vista>) => void; islas: () => void; acercar: (k: number) => void; entero: () => void; pais: (x: number, y: number) => string | null } | null>(null);
   const [cerca, setCerca] = useState(false);
+  const [pais, setPais] = useState<string | null>(null);
   const inicial = useRef(elegido);
 
   useEffect(() => {
@@ -113,6 +130,7 @@ export function Globo({ sellos, elegido, onElegir, onAbrir }: { sellos: SitioId[
     let inercia: [number, number] | null = null;
     // Gira solo, despacio, hasta que se toca por primera vez.
     let paseo = !quieto && !inicial.current;
+    const anchos = new Map<string, number>();
     let cuadro = 0, antes = 0, visible = true, eraCerca = false;
 
     const limitar = (e: number) => Math.max(minima, Math.min(MAXIMA, e));
@@ -122,13 +140,31 @@ export function Globo({ sellos, elegido, onElegir, onAbrir }: { sellos: SitioId[
       if (sueltos !== eraCerca) { eraCerca = sueltos; setCerca(sueltos); }
       const d = Math.min(v.escala * GRADOS * 2, 4000);
       bola.current!.style.width = bola.current!.style.height = `${d}px`;
+      const vistos: { id: string; b: HTMLButtonElement; x: number; y: number }[] = [];
       for (const [id, b] of pines.current) {
-        const s = id === 'islas' ? CENTRO_ISLAS : sitioPorId(id)!;
+        const s = id === 'islas' ? CENTRO_ISLAS : lugarPorId(id)!;
         const p = proyectar(v, s.lon, s.lat);
         const toca = id === 'islas' ? !sueltos : sueltos || !ISLAS.includes(id as SitioId);
         const ver = toca && p.delante && Math.abs(p.x) < ancho / 2 + 20 && Math.abs(p.y) < alto / 2 + 20;
         b.style.visibility = ver ? 'visible' : 'hidden';
+        if (ver) vistos.push({ id, b, x: ancho / 2 + p.x, y: alto / 2 + p.y });
         b.style.transform = `translate(${(ancho / 2 + p.x).toFixed(1)}px, ${(alto / 2 + p.y).toFixed(1)}px) translate(-50%, -50%)`;
+      }
+      // Cada nombre busca un lado libre, empezando por el que ya tenía; si no cabe en ninguno, espera a que se acerque.
+      const ocupado = vistos.map(({ x, y }): Caja => [x - 20, y - 20, x + 20, y + 20]);
+      for (const { id, b, x, y } of [...vistos].sort((q, r) => Number(r.id === 'islas') - Number(q.id === 'islas'))) {
+        if (ISLAS.includes(id as SitioId)) continue;
+        if (!anchos.get(id)) anchos.set(id, (b.lastElementChild as HTMLElement).offsetWidth);
+        const w = anchos.get(id)!, propio = ocupado[vistos.findIndex((q) => q.id === id)];
+        const cabe = (lado: string) => {
+          const [x1, y1, x2, y2] = LADOS[lado](w), c: Caja = [x + x1, y + y1, x + x2, y + y2];
+          return c[0] >= 0 && c[1] >= 0 && c[2] <= ancho && c[3] <= alto && !ocupado.some((o) => o !== propio && pisa(c, o)) ? c : null;
+        };
+        const lados = id === 'islas' ? ['arriba'] : [b.dataset.lado ?? 'abajo', 'abajo', 'arriba', 'der', 'izq'];
+        const lado = lados.find((l) => l in LADOS && cabe(l)) ?? (id === 'islas' ? 'arriba' : 'nada');
+        if (b.dataset.lado !== lado) b.dataset.lado = lado;
+        const c = lado !== 'nada' && cabe(lado);
+        if (c) ocupado.push(c);
       }
     };
     const paso = (t: number) => {
@@ -162,7 +198,7 @@ export function Globo({ sellos, elegido, onElegir, onAbrir }: { sellos: SitioId[
       if (quieto) { v = b; vuelo = null; } else vuelo = { a: v, b, t0: performance.now(), ms: 1100 };
       pedir();
     };
-    mando.current = { ir, islas: () => ir({ ...CENTRO_ISLAS, escala: cercaDe(Math.min(ancho, alto)) }), acercar: (k) => { const base = vuelo?.b ?? v; ir({ ...base, escala: base.escala * k }); }, entero: () => ir({ ...INICIO, escala: minima }) };
+    mando.current = { ir, islas: () => ir({ ...CENTRO_ISLAS, escala: cercaDe(Math.min(ancho, alto)) }), acercar: (k) => { const base = vuelo?.b ?? v; ir({ ...base, escala: base.escala * k }); }, entero: () => ir({ ...INICIO, escala: minima }), pais: (x, y) => { const r = el.getBoundingClientRect(); return paisEn(elMundo(), v, x - r.left - ancho / 2, y - r.top - alto / 2, (c) => c in INGLES); } };
 
     const medir = () => {
       const nuevo = el.clientWidth, h = el.clientHeight;
@@ -175,8 +211,9 @@ export function Globo({ sellos, elegido, onElegir, onAbrir }: { sellos: SitioId[
       if (!v.escala) {
         v.escala = minima;
         // Al volver de la ficha de un sitio, el globo sigue donde estaba.
-        const s = inicial.current && sitioPorId(inicial.current);
-        if (s) v = { ...(ISLAS.includes(s.id) ? CENTRO_ISLAS : { lon: s.lon, lat: s.lat }), escala: ISLAS.includes(s.id) ? cercaDe(Math.min(ancho, alto)) : minima * 2 };
+        const s = inicial.current && lugarPorId(inicial.current);
+        const isla = !!s && ISLAS.includes(s.id as SitioId);
+        if (s) v = { ...(isla ? CENTRO_ISLAS : { lon: s.lon, lat: s.lat }), escala: isla ? cercaDe(Math.min(ancho, alto)) : minima * 2 };
       } else v = { ...v, escala: entera ? minima : limitar(v.escala) };
       pedir();
     };
@@ -247,47 +284,82 @@ export function Globo({ sellos, elegido, onElegir, onAbrir }: { sellos: SitioId[
   }, []);
 
   const pin = (id: string) => (b: HTMLButtonElement | null) => { if (b) pines.current.set(id, b); else pines.current.delete(id); };
-  const tocar = (id: SitioId) => {
-    onElegir(id);
-    const s = sitioPorId(id)!;
-    if (!ISLAS.includes(id)) mando.current?.ir({ lon: s.lon, lat: s.lat, escala: 6 });
+  const elegir = (id: LugarId | null) => { setPais(null); onElegir(id); };
+  const tocar = (id: LugarId) => {
+    elegir(id);
+    const s = lugarPorId(id)!;
+    if (!ISLAS.includes(id as SitioId)) mando.current?.ir({ lon: s.lon, lat: s.lat, escala: 6 });
   };
-  const s = elegido ? sitioPorId(elegido)! : null;
-  const voz = useMemo(() => (s ? muestraDeVoz(vocesDe(s.id)[0], 2, s.nombre) : null), [s]);
+  const tocarMapa = (x: number, y: number) => {
+    const clave = mando.current?.pais(x, y) ?? null;
+    if (clave && DE_PAIS[clave]) return tocar(DE_PAIS[clave]);
+    onElegir(null);
+    setPais(clave);
+  };
+  const s = elegido ? sitioPorId(elegido) ?? null : null;
+  const corto = elegido ? paisCortoPorId(elegido) ?? null : null;
+  const lugar = s ?? corto;
+  const voz = useMemo(() => (s ? muestraDeVoz(vocesDe(s.id)[0], 2, s.nombre) : corto?.muestra ?? null), [s, corto]);
 
   return (
     <div className="ace-mundo">
       <div className="ace-mapa" ref={caja}>
         <canvas ref={lienzo} aria-hidden="true" />
-        <div className="ace-bola" ref={bola} />
-        <button type="button" ref={pin('islas')} className="ace-pin grupo" onClick={() => { onElegir(null); mando.current?.islas(); }}>
+        <div className="ace-bola" ref={bola} onClick={(e) => tocarMapa(e.clientX, e.clientY)} />
+        <button type="button" ref={pin('islas')} className="ace-pin grupo" onClick={() => { elegir(null); mando.current?.islas(); }}>
           <i>{ISLAS.length}</i><span>UK &amp; Ireland</span>
         </button>
-        {SITIOS.map((x) => (
-          <button key={x.id} type="button" ref={pin(x.id)} data-sitio={x.id} aria-pressed={elegido === x.id} className={`ace-pin${A_LA_IZQUIERDA.includes(x.id) ? ' izq' : ISLAS.includes(x.id) ? '' : ' abajo'}${elegido === x.id ? ' act' : ''}`} style={{ '--c': x.color } as CSSProperties} onClick={() => tocar(x.id)}>
-            <i><Icono sitio={x.id} />{sellos.includes(x.id) && <b title="Stamp won">✓</b>}</i><span>{x.nombre}</span>
+        {LUGARES.map((x) => (
+          <button key={x.id} type="button" ref={pin(x.id)} data-sitio={x.id} aria-pressed={elegido === x.id} className={`ace-pin${A_LA_IZQUIERDA.includes(x.id as SitioId) ? ' izq' : ''}${elegido === x.id ? ' act' : ''}`} style={{ '--c': x.color } as CSSProperties} onClick={() => tocar(x.id)}>
+            <i><Icono sitio={x.id} />{sellos.includes(x.id as SitioId) && <b title="Stamp won">✓</b>}</i><span>{x.nombre}</span>
           </button>
         ))}
       </div>
       <div className="ace-mandos">
         <button type="button" aria-label="Zoom in" onClick={() => mando.current?.acercar(2)}>+</button>
         <button type="button" aria-label="Zoom out" onClick={() => mando.current?.acercar(0.5)}>−</button>
-        <button type="button" aria-label="See the whole world" onClick={() => { onElegir(null); mando.current?.entero(); }}>🌍</button>
+        <button type="button" aria-label="See the whole world" onClick={() => { elegir(null); mando.current?.entero(); }}>🌍</button>
       </div>
-      {s && voz ? (
-        <div className="hoja ace-ficha" style={{ '--c': s.color } as CSSProperties}>
+      <ul className="ace-leyenda" aria-label="What the colours mean">
+        {Object.values(PAPELES).map((p) => <li key={p.titulo}><i style={{ background: p.color }} aria-hidden="true" />{p.titulo}</li>)}
+      </ul>
+      {lugar ? (
+        <div className="hoja ace-ficha" style={{ '--c': lugar.color } as CSSProperties}>
           <div className="ace-ficha-cab">
-            <span className="ace-logo"><Icono sitio={s.id} /></span>
-            <p><b>{s.nombre}</b><small>{s.acento}</small></p>
+            <span className="ace-logo"><Icono sitio={lugar.id} /></span>
+            <p><b>{lugar.nombre}</b><small>{lugar.acento}</small></p>
           </div>
-          <p lang="en">{s.famoso}.</p>
-          <BotonAudio key={s.id} muestra={voz} texto="Hear the accent" />
-          <Credito m={voz} />
-          <button type="button" className="btn" onClick={() => onAbrir(s.id)}>Explore {s.nombre}</button>
+          <p className="ace-papel"><i style={{ background: PAPELES[PAPEL_DE[lugar.id]].color }} aria-hidden="true" />{PAPELES[PAPEL_DE[lugar.id]].titulo}</p>
+          <p lang="en">{lugar.famoso}.</p>
+          {corto && <p lang="en">{corto.intro}</p>}
+          {voz && <><BotonAudio key={lugar.id} muestra={voz} texto="Hear the accent" />{corto && <p className="voc-frase" lang="en">“{voz.texto}”</p>}<Credito m={voz} /></>}
+          {s && <Claves sonidos={s.sonidos.slice(0, 2).map((x) => ({ titulo: x.titulo }))} gramatica={s.gramatica.slice(0, 1).map((g) => g.ejemplos[0])} palabras={s.palabras.slice(0, 3)} />}
+          {corto && <Claves sonidos={corto.sonidos} gramatica={corto.gramatica} palabras={corto.palabras} />}
+          {s ? <button type="button" className="btn" onClick={() => onAbrir(s.id)}>Explore {s.nombre}</button>
+            : !voz && <p className="silencio pequeno">There’s no recording here yet: we only use real voices with a free licence.</p>}
+        </div>
+      ) : pais ? (
+        <div className="hoja ace-ficha" style={{ '--c': PAPELES[INGLES[pais].papel].color } as CSSProperties} role="status">
+          <div className="ace-ficha-cab"><p><b>{INGLES[pais].nombre.replace(/^the /, 'The ')}</b></p></div>
+          <p lang="en">{PAPELES[INGLES[pais].papel].frase}</p>
         </div>
       ) : (
-        <p className="silencio pequeno ace-guia">{cerca ? 'Tap a place to hear it.' : 'Spin the world with your finger. One place is on the other side!'}</p>
+        <p className="silencio pequeno ace-guia">{cerca ? 'Tap a place to hear it.' : 'Spin the world with your finger. Tap a picture to hear the accent, or a coloured country to see how it uses English.'}</p>
       )}
     </div>
+  );
+}
+
+/** Lo que hay que saber de cómo hablan allí, de un vistazo. */
+function Claves({ sonidos, gramatica, palabras }: { sonidos: { titulo: string; explica?: string }[]; gramatica: { local: string; estandar: string }[]; palabras: { palabra: string; significa: string; es: string }[] }) {
+  return (
+    <dl className="ace-claves" lang="en">
+      <dt>Sounds</dt>
+      {sonidos.map((x) => <dd key={x.titulo}><b>{x.titulo}</b>{x.explica && <> {x.explica}</>}</dd>)}
+      <dt>Grammar</dt>
+      {gramatica.map((x) => <dd key={x.local}><b>{x.local}</b> = {x.estandar}</dd>)}
+      <dt>Words</dt>
+      {palabras.map((x) => <dd key={x.palabra}><b>{x.palabra}</b> = {x.significa} <span lang="es" className="silencio">({x.es})</span></dd>)}
+    </dl>
   );
 }

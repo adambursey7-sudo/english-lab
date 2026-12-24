@@ -26,6 +26,18 @@ for (const [nombre, width, height, colorScheme] of [['oscuro', 390, 844, 'dark']
     console.log('ms por cuadro girando, procesador 4 veces más lento:', await p.evaluate(() => new Promise((ok) => { const t0 = performance.now(); let n = 0; const f = () => (++n < 60 ? requestAnimationFrame(f) : ok(((performance.now() - t0) / 60).toFixed(1))); requestAnimationFrame(f); })));
     await s.send('Emulation.setCPUThrottlingRate', { rate: 1 });
   }
+  // El mundo entero, cara a cara: qué dibujos se ven y si alguno tapa a otro.
+  await p.getByRole('button', { name: 'See the whole world' }).click();
+  await p.waitForTimeout(1300);
+  for (let k = 0; k < 6; k++) {
+    const pisan = await p.locator('.ace-pin').evaluateAll((l) => { const c = l.filter((e) => getComputedStyle(e).visibility === 'visible').flatMap((e) => [...e.querySelectorAll(':scope > i, :scope > span')].filter((x) => getComputedStyle(x).opacity !== '0').map((x) => ({ de: e.dataset.sitio ?? 'islas', r: x.getBoundingClientRect() }))); return c.flatMap((a, i) => c.slice(i + 1).filter((b) => b.de !== a.de && a.r.left + 3 < b.r.right && b.r.left + 3 < a.r.right && a.r.top + 2 < b.r.bottom && b.r.top + 2 < a.r.bottom).map((b) => `${a.de}/${b.de}`)); });
+    console.log(nombre, 'cara', k, 'se pisan:', [...new Set(pisan)].join() || 'ninguno');
+    await p.locator('.ace-mundo').screenshot({ path: join(salida, `${nombre}-cara${k}.png`) });
+    const g = await p.locator('.ace-mapa').boundingBox(), [gx, gy] = [g.x + g.width / 2, g.y + g.height / 2], paso = g.height * 0.23;
+    await p.mouse.move(gx + paso, gy + 20); await p.mouse.down(); await p.mouse.move(gx - paso, gy + (k < 1 ? -8 : 20), { steps: 6 }); await p.waitForTimeout(150); await p.mouse.up(); await p.waitForTimeout(150);
+  }
+  await p.getByRole('button', { name: 'See the whole world' }).click();
+  await p.waitForTimeout(1300);
   await p.locator('.ace-pin.grupo').click();
   await p.waitForTimeout(1500);
   const caja = await p.locator('.ace-mapa').boundingBox();

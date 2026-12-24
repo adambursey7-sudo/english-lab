@@ -5,3 +5,6 @@ Voces de la sala de acentos. Se ejecutan en este orden desde una carpeta tempora
 4. `4-comprobar.py 0|1|2`: transcribe cada tercio y avisa si un audio no dice su texto.
 El servidor de Edimburgo a veces devuelve trozos corruptos: por eso se comprueba el CRC y se reintenta.
 Descartados a mano después: car-a 92 y 113, new-a 92, man-a 41, man-b 66, edi-b 71 y charla-8257.
+
+Tanda del 24/12 (mismos guiones, cambiando `H_` y `P`): can-a p303, can-b p363, ind-a p248, ind-b p251, ind-c p376, zaf-a p336, zaf-b p347, nzl-a p335 (no grabó la frase 9). Quitadas: ind-c 66 (muy corta), zaf-b 36 y nzl-a 68 (dicen «it's» / «I'm»).
+`public/acentos/nga/nga-1.mp3`: OpenSLR 70 (CC BY-SA 4.0), en_ng_female.zip, ngf_07049_00351629570, con el mismo filtro de audio.
