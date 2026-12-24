@@ -29,6 +29,7 @@ await contexto.route('http://127.0.0.1:59999/**', (ruta) => {
 });
 await contexto.addInitScript(() => localStorage.setItem('english-lab.sesion', 'adam:1234'));
 const p = await contexto.newPage();
+p.setDefaultTimeout(8000);
 const errores = [];
 p.on('pageerror', (e) => errores.push(e.message));
 const audios = [];
@@ -47,16 +48,58 @@ await p.locator('.nue-tema.t-acentos').click();
 await p.waitForSelector('.ace-mapa');
 await foto('1-mapa');
 await foto('1-mapa-entera', true);
-anota('El mapa tiene los nueve sitios', (await p.locator('.ace-pin').count()) === 9);
+anota('El globo tiene los nueve sitios', (await p.locator('.ace-pin[data-sitio]').count()) === 9);
 anota('Pasaporte con nueve sellos vacíos', (await p.locator('.ace-pasaporte .ace-sello').count()) === 9 && (await p.locator('.ace-pasaporte .ace-sello.ok').count()) === 0);
 anota('Nueve juegos con todos los sitios', (await p.locator('section.bloque', { hasText: 'Play with all' }).locator('.tarjeta').count()) === 9);
 anota('Cabe en el móvil', await cabe());
-// Los pines no se pisan.
-const cajas = await p.locator('.ace-pin').evaluateAll((l) => l.map((e) => { const r = e.getBoundingClientRect(); return [r.left, r.top, r.right, r.bottom]; }));
-const pisan = cajas.some((a, i) => cajas.some((b, j) => j > i && a[0] < b[2] && b[0] < a[2] && a[1] < b[3] && b[1] < a[3]));
+// El globo: gira con el dedo, no deja de bajar la página y las islas se abren en siete sitios que no se pisan.
+const huella = () => p.locator('.ace-mapa canvas').evaluate((c) => c.toDataURL().length + c.toDataURL().slice(20000, 20400));
+const visibles = () => p.locator('.ace-pin').evaluateAll((l) => l.filter((e) => getComputedStyle(e).visibility === 'visible').map((e) => e.dataset.sitio ?? 'islas').sort().join());
+const globo = await p.locator('.ace-mapa').boundingBox();
+const cdp = await contexto.newCDPSession(p);
+const dedo = async (type, ...puntos) => cdp.send('Input.dispatchTouchEvent', { type, touchPoints: puntos.map(([x, y], id) => ({ x, y, id })) });
+const [gx, gy] = [globo.x + globo.width / 2, globo.y + globo.height / 2];
+anota('De entrada se ven Nueva York y el grupo de las islas', (await visibles()) === 'islas,ny', await visibles());
+const antesDeGirar = await huella();
+const bajada = await p.evaluate(() => scrollY);
+await dedo('touchStart', [gx + 40, gy + 60]);
+for (let k = 1; k <= 12; k++) { await dedo('touchMove', [gx + 40 - k * 14, gy + 60 - k * 5]); await p.waitForTimeout(16); }
+await dedo('touchEnd');
+await p.waitForTimeout(1500);
+anota('Gira con el dedo y la página no se mueve', (await huella()) !== antesDeGirar && (await p.evaluate(() => scrollY)) === bajada);
+await foto('1b-girado');
+await p.getByRole('button', { name: 'See the whole world' }).click();
+await p.waitForTimeout(1300);
+await dedo('touchStart', [gx - 30, gy], [gx + 30, gy]);
+for (let k = 1; k <= 10; k++) { await dedo('touchMove', [gx - 30 - k * 9, gy], [gx + 30 + k * 9, gy]); await p.waitForTimeout(16); }
+await dedo('touchEnd');
+await foto('1c-pellizco');
+await p.getByRole('button', { name: 'See the whole world' }).click();
+await p.waitForTimeout(1300);
+/** Abre la ficha de un sitio desde el globo. */
+const irA = async (id) => {
+  if (!(await p.locator(`.ace-pin[data-sitio="${id}"]`).isVisible())) { await p.getByRole('button', { name: 'See the whole world' }).click(); await p.waitForTimeout(1300); }
+  const islas = p.locator('.ace-pin.grupo');
+  if (await islas.isVisible()) { await islas.click(); await p.waitForTimeout(1300); }
+  await p.locator(`.ace-pin[data-sitio="${id}"]`).click();
+  await p.locator('.ace-ficha .btn').click();
+  await p.waitForSelector('.ace-intro');
+};
+anota('El botón del mundo vuelve al principio', (await visibles()) === 'islas,ny', await visibles());
+await p.locator('.ace-pin.grupo').click();
+await p.waitForTimeout(1300);
+await foto('1d-islas');
+anota('Las islas se abren en sus siete sitios', (await visibles()) === 'bel,bir,car,dub,edi,man,new', await visibles());
+const cajas = await p.locator('.ace-pin').evaluateAll((l) => l.filter((e) => getComputedStyle(e).visibility === 'visible').flatMap((e) => [...e.querySelectorAll('i, span')]).map((e) => { const r = e.getBoundingClientRect(); return [r.left, r.top, r.right, r.bottom]; }));
+anota('Los nombres caben en el globo', cajas.every((r) => r[0] >= globo.x && r[2] <= globo.x + globo.width && r[1] >= globo.y && r[3] <= globo.y + globo.height));
+const pisan = cajas.some((a, i) => cajas.some((b, j) => j > i && a[0] + 4 < b[2] && b[0] + 4 < a[2] && a[1] + 1 < b[3] && b[1] + 1 < a[3]));
 anota('Los nombres del mapa no se pisan', !pisan);
 
-await p.locator('.ace-pin', { hasText: 'Dublin' }).click();
+await p.locator('.ace-pin[data-sitio="dub"]').click();
+await p.waitForSelector('.ace-ficha');
+await foto('1e-ficha-dublin', true);
+anota('La ficha del globo dice por qué se conoce y suena', /Book of Kells/.test(await p.locator('.ace-ficha').innerText()));
+await p.locator('.ace-ficha .btn').click();
 await p.waitForSelector('.ace-intro');
 await foto('2-dublin-sonidos', true);
 anota('Dublín abre en «Sounds» con sus ejemplos', (await p.locator('.ace-rasgo').count()) >= 4 && (await p.locator('.ace-ejemplos li').count()) >= 8);
@@ -167,7 +210,7 @@ await foto('18-oido-fin', true);
 await alMapa();
 anota('Oído: vuelve al mapa con su nivel', /Level [12] of 5/.test(await p.locator('.ace-oido').innerText()));
 await foto('19-mapa-final', true);
-await p.locator('.ace-pin', { hasText: 'Cardiff' }).click();
+await irA('car');
 await p.waitForSelector('.ace-sonido-voz');
 anota('Cardiff: sonidos con voz', (await p.locator('.ace-sonido-voz').count()) === 3 && await sonado(p.locator('.ace-sonido-voz .ace-oir').first()));
 await foto('20-cardiff', true);

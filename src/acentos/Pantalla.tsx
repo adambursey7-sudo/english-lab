@@ -15,6 +15,8 @@ import { AVISO_GRAMATICA, SITIOS, sitioPorId, type Sitio, type SitioId } from '.
 import { apuntarOido, apuntarSello, escritoBien, hayJuego, JUEGOS_ACENTO, juegoDeRonda, leerOido, leerSellos, masConfundidos, montarPartida, NIVELES_OIDO, PARA_SELLO, subirOido, type JuegoAcento, type Pregunta } from './motor';
 import { muestraDeVoz, SONIDO_CON_VOZ, vocesDe } from './voces';
 import { MismaFrase, TuTurno } from './Comparar';
+import { Globo } from './Globo';
+import { Icono } from './Iconos';
 
 type Pestana = 'sonidos' | 'gramatica' | 'palabras' | 'oir';
 const PESTANAS: { id: Pestana; titulo: string }[] = [
@@ -33,6 +35,7 @@ export function Acentos({ perfil, onSalir }: { perfil: Perfil; onSalir: () => vo
   const [pestana, setPestana] = useState<Pestana>('sonidos');
   const [partida, setPartida] = useState<Partida | null>(null);
   const [fin, setFin] = useState<{ r: Resultado[]; selloNuevo: boolean; oido?: { nivel: number; sube: boolean } } | null>(null);
+  const [enGlobo, setEnGlobo] = useState<SitioId | null>(null);
   const [vista, setVista] = useState<Vista>(null);
   const [sellos, setSellos] = useState<SitioId[]>(() => leerSellos(perfil.id));
   const resultados = useRef<Resultado[]>([]);
@@ -147,6 +150,7 @@ export function Acentos({ perfil, onSalir }: { perfil: Perfil; onSalir: () => vo
         {cabecera}
         <main className="contenido">
           <div className="ace-intro" style={{ ['--c' as string]: sitio.color }}>
+            <span className="ace-logo"><Icono sitio={sitio.id} /></span>
             <p lang="en">{sitio.intro}</p>
             <span className={`ace-sello${sellos.includes(sitio.id) ? ' ok' : ''}`} title={sellos.includes(sitio.id) ? 'Stamp won' : 'No stamp yet'}>{sitio.codigo}</span>
           </div>
@@ -181,14 +185,14 @@ export function Acentos({ perfil, onSalir }: { perfil: Perfil; onSalir: () => vo
     <div className="app">
       {cabecera}
       <main className="contenido">
+        <Globo sellos={sellos} elegido={enGlobo} onElegir={setEnGlobo} onAbrir={(id) => { setSitioId(id); setPestana('sonidos'); arriba(); }} />
         <div className="hoja ace-pasaporte">
           <div className="ace-pasaporte-cab"><b>Accent passport</b><span className="silencio pequeno">{sellos.length} of {SITIOS.length} stamps</span></div>
           <div className="ace-sellos">
             {SITIOS.map((s) => <span key={s.id} className={`ace-sello${sellos.includes(s.id) ? ' ok' : ''}`} style={{ ['--c' as string]: s.color }} title={s.nombre}>{s.codigo}</span>)}
           </div>
-          <p className="silencio pequeno">Tap a place on the map. Win its stamp with {Math.round(PARA_SELLO * 100)} % in any of its games.</p>
+          <p className="silencio pequeno">Pick a place on the globe. Win its stamp with {Math.round(PARA_SELLO * 100)} % in any of its games.</p>
         </div>
-        <Mapa onElegir={(id) => { setSitioId(id); setPestana('sonidos'); arriba(); }} />
         <section className="bloque">
           <h2>Listen first</h2>
           <div className="lista">
@@ -218,6 +222,7 @@ export function Acentos({ perfil, onSalir }: { perfil: Perfil; onSalir: () => vo
           <div className="lista">
             {SITIOS.map((s) => (
               <button key={s.id} type="button" className="tarjeta ace-sitio" style={{ ['--c' as string]: s.color }} onClick={() => { setSitioId(s.id); setPestana('sonidos'); arriba(); }}>
+                <span className="ace-logo"><Icono sitio={s.id} /></span>
                 <b>{s.nombre}</b>
                 <small>{s.acento}{sellos.includes(s.id) ? ' · stamp won' : ''}</small>
                 <span className="flecha" aria-hidden="true">›</span>
@@ -227,24 +232,6 @@ export function Acentos({ perfil, onSalir }: { perfil: Perfil; onSalir: () => vo
         </section>
         <p className="silencio pequeno">The voices are real people from each place, shared with free licences. You’ll find where each recording comes from next to it.</p>
       </main>
-    </div>
-  );
-}
-
-function Mapa({ onElegir }: { onElegir: (id: SitioId) => void }) {
-  return (
-    <div className="ace-mapa">
-      <svg viewBox="0 0 100 92" preserveAspectRatio="none" aria-hidden="true">
-        <path d="M2 66 Q12 60 27 64 Q31 72 24 82 Q18 90 12 86 Q3 80 2 66 Z" />
-        <path d="M70 76 Q82 69 94 75 Q98 82 92 88 Q82 91 74 88 Q67 82 70 76 Z" />
-        <ellipse cx="53" cy="36" rx="42" ry="35" className="zoom" />
-        <path d="M22 26 Q30 15 41 22 Q45 34 39 46 Q30 54 23 46 Q17 36 22 26 Z" />
-        <path d="M53 5 Q66 1 67 13 Q76 20 76 30 Q86 40 83 52 Q80 62 66 63 Q54 71 45 65 Q48 58 54 54 Q50 44 56 36 Q48 20 53 5 Z" />
-      </svg>
-      <span className="ace-mapa-zoom" aria-hidden="true">UK &amp; Ireland, zoomed in</span>
-      {SITIOS.map((s) => (
-        <button key={s.id} type="button" className="ace-pin" style={{ left: `${s.x}%`, top: `${s.y}%`, ['--c' as string]: s.color }} onClick={() => onElegir(s.id)}>{s.nombre}</button>
-      ))}
     </div>
   );
 }

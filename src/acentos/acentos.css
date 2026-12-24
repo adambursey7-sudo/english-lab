@@ -1,21 +1,48 @@
 /* La sala de acentos. Cada sitio trae su color en --c (oscuro a propósito: lleva letra blanca encima). */
-.ace-mapa { position: relative; aspect-ratio: 100 / 92; border-radius: 16px; background: #d6e6f1; overflow: hidden; border: 1.5px solid var(--line); }
-.ace-mapa svg { position: absolute; inset: 0; width: 100%; height: 100%; }
-.ace-mapa path { fill: #b7cdaa; stroke: #93ad85; stroke-width: .4; }
-.ace-mapa .zoom { fill: #e6f0f7; stroke: #7e9bb0; stroke-width: .4; stroke-dasharray: 1.5 1; }
-.ace-mapa-zoom { position: absolute; left: 3%; top: 1.5%; font-size: 10.5px; font-weight: 600; color: #4b6476; white-space: nowrap; }
-.ace-pin { position: absolute; transform: translate(-50%, -50%); border: 2px solid #fff; border-radius: 999px; padding: 3px 8px; min-height: 28px; background: var(--c); color: #fff; font: inherit; font-size: 12px; font-weight: 700; box-shadow: 0 2px 6px #0004; cursor: pointer; white-space: nowrap; }
-.ace-pin:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; }
+/* El globo (Globo.tsx): el lienzo debajo, la bola que recoge el dedo encima y los sitios como botones. */
+.ace-mundo { display: grid; gap: 10px; }
+.ace-mapa { position: relative; height: min(100vw - 32px, 520px, 68vh); border-radius: 18px; background: #101b3f; overflow: hidden; overflow: clip; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; }
+.ace-mapa canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+/* Solo la bola se queda con el dedo: por las esquinas se sigue bajando la página. */
+.ace-bola { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); border-radius: 50%; touch-action: none; cursor: grab; }
+.ace-bola:active { cursor: grabbing; }
+.ace-pin { position: absolute; left: 0; top: 0; width: 44px; height: 44px; padding: 0; border: 0; background: none; font: inherit; cursor: pointer; touch-action: none; visibility: hidden; }
+.ace-pin i { position: relative; display: grid; place-items: center; width: 42px; height: 42px; margin: 1px; border-radius: 50%; background: #fffdf6; border: 3px solid var(--c); box-shadow: 0 2px 7px #0007; font-style: normal; }
+.ace-pin .ace-icono { width: 29px; height: 29px; }
+.ace-pin b { position: absolute; right: -6px; top: -6px; width: 17px; height: 17px; border-radius: 50%; background: #2e7d32; color: #fff; font-size: 11px; line-height: 17px; }
+.ace-pin > span { position: absolute; left: 41px; top: 50%; transform: translateY(-50%); padding: 2px 7px; border-radius: 999px; background: var(--c); color: #fff; font-size: 12px; font-weight: 700; white-space: nowrap; box-shadow: 0 1px 4px #0006; }
+.ace-pin.izq > span { left: auto; right: 41px; }
+.ace-pin.abajo > span { left: 50%; top: 40px; transform: translateX(-50%); }
+.ace-pin.act { z-index: 2; }
+.ace-pin.act i { background: #ffe9a3; outline: 3px solid #fff; }
+.ace-pin.grupo { --c: #b4232f; }
+.ace-pin.grupo i { background: var(--c); color: #fff; border-color: #fff; font-size: 19px; font-weight: 800; }
+.ace-pin.grupo > span { left: 50%; top: -20px; transform: translateX(-50%); }
+.ace-pin:focus-visible { outline: 3px solid #fff; outline-offset: 2px; border-radius: 50%; }
+.ace-mandos { display: flex; justify-content: center; gap: 10px; }
+.ace-mandos button { width: 64px; height: 44px; padding: 0; border: 1.5px solid var(--line); border-radius: 12px; background: var(--paper2); color: var(--ink); font: inherit; font-size: 22px; font-weight: 700; line-height: 1; cursor: pointer; }
+.ace-guia { margin: 0; text-align: center; }
+.ace-ficha { display: grid; gap: 10px; border-top: 6px solid var(--c); }
+.ace-ficha p { margin: 0; }
+.ace-ficha-cab { display: flex; align-items: center; gap: 12px; }
+.ace-ficha-cab b { display: block; font-family: var(--display); font-size: 22px; line-height: 1.1; }
+.ace-ficha-cab small { color: var(--ink2); font-size: 14px; }
+.ace-logo { display: grid; place-items: center; flex: none; width: 56px; height: 56px; border-radius: 50%; background: #fffdf6; border: 3px solid var(--c); }
+.ace-logo .ace-icono { width: 40px; height: 40px; }
 
 .ace-pasaporte { display: grid; gap: 8px; }
 .ace-pasaporte-cab { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
-.ace-sellos { display: grid; grid-template-columns: repeat(5, 1fr); gap: 8px; }
+.ace-sellos { display: grid; grid-template-columns: repeat(5, minmax(0, 72px)); justify-content: space-between; gap: 8px; }
 .ace-sello { aspect-ratio: 1; min-width: 44px; border-radius: 50%; border: 2.5px dashed var(--line); display: grid; place-items: center; font-size: 12px; font-weight: 800; letter-spacing: .04em; color: var(--ink2); }
 .ace-sello.ok { border-style: solid; border-color: var(--c); background: var(--c); color: #fff; transform: rotate(-8deg); }
 .ace-sello-nuevo { display: grid; grid-template-columns: 64px 1fr; gap: 12px; align-items: center; }
 
-.tarjeta.ace-sitio { border-left: 6px solid var(--c); }
-.ace-intro { display: grid; grid-template-columns: 1fr 56px; gap: 12px; align-items: center; background: var(--c); color: #fff; border-radius: 16px; padding: 14px; }
+.tarjeta.ace-sitio { border-left: 6px solid var(--c); grid-template-columns: auto 1fr auto; column-gap: 12px; }
+.tarjeta.ace-sitio .ace-logo { grid-column: 1; grid-row: 1 / span 2; width: 48px; height: 48px; }
+.tarjeta.ace-sitio .ace-logo .ace-icono { width: 34px; height: 34px; }
+.tarjeta.ace-sitio b, .tarjeta.ace-sitio small { grid-column: 2; }
+.tarjeta.ace-sitio .flecha { grid-column: 3; }
+.ace-intro { display: grid; grid-template-columns: 56px 1fr 56px; gap: 12px; align-items: center; background: var(--c); color: #fff; border-radius: 16px; padding: 14px; }
 .ace-intro p { margin: 0; line-height: 1.45; }
 .ace-intro .ace-sello { border-color: #fff9; color: #fff; }
 .ace-intro .ace-sello.ok { background: #fff; color: var(--c); border-color: #fff; }

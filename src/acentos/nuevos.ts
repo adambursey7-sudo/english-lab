@@ -11,7 +11,8 @@ function leidas(sitio: SitioId, quien: string, frases: [number, number, number])
 
 export const SITIOS_NUEVOS: Sitio[] = [
   {
-    id: 'edi', nombre: 'Edinburgh', acento: 'Scottish English', codigo: 'EDI', color: '#1f4e79', x: 60, y: 11,
+    id: 'edi', nombre: 'Edinburgh', acento: 'Scottish English', codigo: 'EDI', color: '#7e22ce', lat: 55.95, lon: -3.19,
+    famoso: 'The castle on the rock, bagpipes and a huge arts festival',
     intro: 'The capital of Scotland. People here speak English with a Scottish accent and mix in words from Scots, a sister language of English.',
     sonidos: [
       { id: 'edi-r', titulo: 'You can hear every “r”', explica: 'Unlike most of England, Scots say the “r” at the end of a word and before a consonant. Sometimes it’s a quick tap, like the “r” in the Spanish word “pero”.', ejemplos: [
@@ -72,7 +73,8 @@ export const SITIOS_NUEVOS: Sitio[] = [
     muestras: leidas('edi', 'Someone from Edinburgh reading a sentence', [2, 5, 9]),
   },
   {
-    id: 'bel', nombre: 'Belfast', acento: 'Belfast English', codigo: 'BEL', color: '#7a3a12', x: 32, y: 25,
+    id: 'bel', nombre: 'Belfast', acento: 'Belfast English', codigo: 'BEL', color: '#0e7490', lat: 54.6, lon: -5.93,
+    famoso: 'The Titanic was built here',
     intro: 'The capital of Northern Ireland. The accent mixes Irish and Scottish sounds, and its tune often goes up at the end of the sentence, even when it isn’t a question.',
     sonidos: [
       { id: 'bel-ow', titulo: '“now” is the big clue', explica: 'The vowel in now, house and about moves to the front of the mouth. To other people it sounds almost like “nigh” or “noy”.', ejemplos: [
@@ -136,7 +138,8 @@ export const SITIOS_NUEVOS: Sitio[] = [
     muestras: leidas('bel', 'Someone from Belfast reading a sentence', [20, 5, 12]),
   },
   {
-    id: 'new', nombre: 'Newcastle', acento: 'Geordie', codigo: 'NCL', color: '#33363b', x: 73, y: 24,
+    id: 'new', nombre: 'Newcastle', acento: 'Geordie', codigo: 'NCL', color: '#33363b', lat: 54.97, lon: -1.61,
+    famoso: 'The Tyne Bridge and black-and-white football shirts',
     intro: 'A city in the north-east of England, near Scotland. People from here are “Geordies”, and many British people say theirs is one of the friendliest accents.',
     sonidos: [
       { id: 'new-u', titulo: '“bus” has the vowel of “push”', explica: 'As in all the north of England, “u” in but, bus and love sounds like the “u” in put.', ejemplos: [
@@ -201,7 +204,8 @@ export const SITIOS_NUEVOS: Sitio[] = [
     muestras: leidas('new', 'Someone from Newcastle reading a sentence', [3, 5, 10]),
   },
   {
-    id: 'car', nombre: 'Cardiff', acento: 'Welsh English (Cardiff)', codigo: 'CDF', color: '#8c1d40', x: 51, y: 65,
+    id: 'car', nombre: 'Cardiff', acento: 'Welsh English (Cardiff)', codigo: 'CDF', color: '#be123c', lat: 51.48, lon: -3.18,
+    famoso: 'Daffodils, the red dragon and rugby',
     intro: 'The capital of Wales. Most people speak English, and about one in eight can speak Welsh too. Cardiff has its own accent, different from the famous sing-song accent of the Welsh Valleys.',
     sonidos: [
       { id: 'car-a', titulo: 'The Cardiff “ah”', explica: 'The long vowel in Cardiff, park and dark goes to the front of the mouth, close to a long “a” of “cat”.', ejemplos: [
