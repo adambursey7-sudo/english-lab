@@ -41,7 +41,9 @@ describe('qué examen ve cada uno', () => {
 
   it('Alba sale en B1 y en B2 y en ningún otro examen', () => {
     expect(perfilesDe('b1').map((p) => p.id)).toEqual(['alba', 'maria-l', 'claudia']);
-    expect(perfilesDe('b2').map((p) => p.id)).toEqual(['alba', 'maria-l', 'claudia', 'sergio']);
+    // En B2, los tres de B1 y después los que solo preparan B2.
+    expect(perfilesDe('b2').slice(0, 3)).toEqual(perfilesDe('b1'));
+    expect(perfilesDe('b2').slice(3).map((p) => p.examenes ?? p.examen)).toEqual(['b2', 'b2', 'b2']);
     expect(perfilesDe('c1').map((p) => p.id)).not.toContain('alba');
     expect(perfilesDe('pau').map((p) => p.id)).not.toContain('alba');
     expect(etiquetaExamenes(PERFILES.find((p) => p.id === 'alba')!)).toBe('Cambridge B1 + B2');

@@ -35,6 +35,8 @@ export const PERFILES: Perfil[] = import.meta.env.MODE === 'producto' ? [] : [
   { id: 'claudia', nombre: 'Claudia', examen: 'b1', examenes: ['b1', 'b2', 'pau'] },
   { id: 'sergio', nombre: 'Sergio', examen: 'b2' },
   { id: 'javi', nombre: 'Javi', examen: 'c1', examenes: ['c1', 'pau'] },
+  { id: 'fran', nombre: 'Fran', examen: 'b2' },
+  { id: 'kate', nombre: 'Kate', examen: 'b2' },
 ];
 
 // La sesión guarda `<id>:<PIN>`, ya comprobado por el servidor al entrar. Al abrir la app se le vuelve a preguntar
